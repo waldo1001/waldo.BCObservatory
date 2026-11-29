@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:03.754Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -172,7 +172,6 @@ links:
     - change/bcapps/9365
     - change/bcapps/9482
     - change/bcapps/9541
-    - change/bcapps/9572
     - change/bcapps/9606
     - change/bcapps/9693
     - change/bcapps/9708
@@ -319,7 +318,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9365 [SOA] Prevent translated username token and remove dead GetAgent helpers](../../../../changes/bcapps/9365.md) (code change): "Sales Order Agent usernames are now prevented from being translated by marking the label as locked"
 - [#9482 Make service-invoked System Application facades callable by any user (Privacy Notice + Page Summary Provider)](../../../../changes/bcapps/9482.md) (code change): "allows Copilot capabilities and agent tasks to function for all users"
 - [#9541 [SOA] Bound outbound reply retries](../../../../changes/bcapps/9541.md) (code change): "Outbound replies in the Sales Order Agent now limit retry attempts to five per message"
-- [#9572 Obsolete E-Document Purchase Order Matching Copilot](../../../../changes/bcapps/9572.md) (code change): "E-Document Purchase Order Matching Copilot objects are marked obsolete pending"
 - [#9606 [SOA] Disable available-items-only search by default](../../../../changes/bcapps/9606.md) (code change): "The Sales Order Agent now initializes the Search Only Available Items setting"
 - [#9693 Rename email review option 'Only untrusted senders' to 'Manage per sender'](../../../../changes/bcapps/9693.md) (code change): "Caption of enum option OnlyIfUntrusted changed to 'Manage per sender"
 - [#9708 Enable manual task creation for Sales Order Agent](../../../../changes/bcapps/9708.md) (code change): "The Sales Order Agent now allows users to manually create tasks directly"

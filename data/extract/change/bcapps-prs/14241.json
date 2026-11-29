@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14241",
+  "number": 14241,
+  "title": "[Expense Agent] Fix corporate card data integrity",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Five corporate card data integrity issues are fixed: settlement membership serialization, configured card preservation, mapped import failure handling, feed-linked expense deletion checks, and LCY amount rounding to configured precision.",
+  "key_points": [
+    "Settlement membership changes are serialized on shared statement rows with exclusive ownership rechecked before posting",
+    "Configured CSV/XML card and employee mappings are preserved when applying defaults instead of blanket deletion",
+    "Mapped imports fail when all rows are rejected, preserving diagnostics while skipping acknowledgement",
+    "Deletion of feed-linked expenses is rejected before related data is deleted to prevent stranded transactions",
+    "Converted and cached historical LCY amounts are rounded to configured precision before storage"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Address five corporate-card data-integrity issues",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004482,
+    "changes_in_call": 1
+  }
+}

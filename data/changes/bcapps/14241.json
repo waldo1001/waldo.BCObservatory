@@ -1,0 +1,173 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14241,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14241",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-11-27T10:46:49Z",
+  "merge_commit_sha": "26849205a1bcd6a4a477ed167758793366aa0591",
+  "author": "Alexander-Ya",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "ExpenseManagement",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Expense Agent] Fix corporate card data integrity",
+  "body_hash": "84e78a00f69c97ae3064e649ed94440c0b49000742ce470307fd7498b3f05549",
+  "fixes_issues": [],
+  "work_items": [
+    630366
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardDataExchProv.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardSettlementMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlement.Table.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlementLine.Table.al",
+      "status": "modified",
+      "additions": 62,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardTrans.Table.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Tables/Expense.Table.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/EACreateCorpCardSetup.Codeunit.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 30,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardImportBasicTests.Codeunit.al",
+      "status": "modified",
+      "additions": 89,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardLiabilityTests.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardPhase3Tests.Codeunit.al",
+      "status": "modified",
+      "additions": 157,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardSelectionTests.Codeunit.al",
+      "status": "modified",
+      "additions": 211,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardSettlementTests.Codeunit.al",
+      "status": "modified",
+      "additions": 270,
+      "deletions": 8,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "additions": 849,
+    "deletions": 54,
+    "al": 7
+  },
+  "join": {
+    "major": "30",
+    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Tables/Expense.Table.al",
+        "status": "modified",
+        "key": "table/6900",
+        "type": "table",
+        "id": 6900,
+        "name": "Expense",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/6900"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardDataExchProv.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardSettlementMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlement.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlementLine.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardTrans.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/EACreateCorpCardSetup.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

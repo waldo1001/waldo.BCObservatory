@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14578",
+  "number": 14578,
+  "title": "Improve Business Skills list actions and content authoring",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Business Skills authoring improves with promoted Activate/Deactivate actions on the list, a Markdown editor using ListPart, reorganized card fields with guidance, and refined content history handling that skips initial empty entries.",
+  "key_points": [
+    "Promoted Activate and Deactivate actions on the Business Skills list for selected rows, reusing existing lifecycle validation",
+    "Existing native Markdown content editor is now hosted in a ListPart",
+    "Card groups Title and Description with guidance, mandatory indicators and tooltips; Read-Only shown as Additional",
+    "Card shows Activate or Deactivate based on state and hides Export and Copy for unsaved or app-owned skills",
+    "Initial empty manual content is no longer recorded in history; About text explains how skills guide Copilot and agents"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Add promoted Activate and Deactivate actions for the selected list rows, reusing the existing lifecycle validation.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005045,
+    "changes_in_call": 1
+  }
+}

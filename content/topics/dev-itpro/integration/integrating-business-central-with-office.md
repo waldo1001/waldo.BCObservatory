@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -156,6 +156,7 @@ links:
     - post/yzhums-com/69818
   guidelines: []
   changes:
+    - change/bcapps/8742
     - change/bcapps/9454
 learn_toc_path:
   - Integration
@@ -223,6 +224,7 @@ Start with the overview page to find the right integration. Then go to the match
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#8742 Enhance SharePoint error handling and add tests](../../../changes/bcapps/8742.md) (code change): "SharePoint error handling and add tests"
 - [#9454 Fix site scoped contextinfo](../../../changes/bcapps/9454.md) (code change): "SharePoint request-digest calls now correctly target site-scoped URLs"
 - [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../posts/yzhums-com/63735.md) (community post): "storing document attachments outside the database without customization. Files can be uploaded to and imported from SharePoint"
 - [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../posts/yzhums-com/69433.md) (community post): "Open in Excel action lets users view and edit Business Central records in Excel."

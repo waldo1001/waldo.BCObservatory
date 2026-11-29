@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-29T00:47:16.359Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -346,7 +346,7 @@ narrative: generated
 
 > Integration with AI in Business Central covers developer tools for Copilot, machine learning APIs, Model Context Protocol (MCP) servers, and designing and coding custom agents (preview). It answers questions on building AI features, connecting AI clients to Business Central, and choosing the right API or tool.
 
-Path: Integration with AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Integration with AI · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 

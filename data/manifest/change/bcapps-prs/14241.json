@@ -6,14 +6,39 @@
   "title": "[Expense Agent] Fix corporate card data integrity",
   "url": "https://github.com/microsoft/BCApps/pull/14241",
   "published_at": "2026-11-27T10:46:49Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-28T00:12:53.289Z"
+    },
+    "fetched": {
+      "at": "2026-11-29T00:17:13.425Z",
+      "change_class": "code",
+      "files": 12,
+      "al": 7,
+      "objects": 1,
+      "unjoined": 6
+    },
+    "extracted": {
+      "at": "2026-11-29T00:17:20.147Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004482
+    },
+    "linked": {
+      "at": "2026-11-29T00:17:20.307Z",
+      "objects": 1,
+      "unjoined": 6,
+      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0"
+    },
+    "published": {
+      "at": "2026-11-29T00:17:20.310Z",
+      "path": "content/changes/bcapps/14241.md"
     }
   },
   "input_hash": "26849205a1bcd6a4a477ed167758793366aa0591:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14241,
@@ -31,6 +56,12 @@
     "community_contribution": false,
     "title_key": "expense agent fix corporate card data integrity"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-11-28T02:16:11.968Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1aef1b30a3ba8a25aeb3f53e6d8cb8b32a90e2ad440025723c7494d533759c23",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:46:33.213Z"
+  }
 }

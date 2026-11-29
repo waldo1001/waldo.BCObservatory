@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/13671",
+  "input_hash": "a21e843614d5f458660e84bc8d297bc4756f0f0fa37705a851ca13871a87be6b",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-11-29T00:46:33.213Z",
+  "issues": [
+    "Summary and key points are supported by the description; additive field with blank fallback, not breaking."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024913,
+    "changes_in_call": 6
+  }
+}

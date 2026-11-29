@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:02.098Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -53,7 +53,8 @@ links:
     - change/bcapps/12468
     - change/bcapps/12561
     - change/bcapps/13052
-    - change/bcapps/9138
+    - change/bcapps/14284
+    - change/bcapps/14491
 learn_toc_path:
   - Copilot and agent capabilities
   - Shopify tax matching (preview)
@@ -109,9 +110,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11722 [Shopify] Rename tax matching and add configurable processing limit](../../../changes/bcapps/11722.md) (code change): "Shopify Tax Matching and add configurable processing limit"
 - [#11899 [Shopify] Tax matching fixes for country, Canadian HST, and zero-rate lines](../../../changes/bcapps/11899.md) (code change): "Shopify Tax Matching Agent now runs only for US and Canadian orders"
 - [#12468 [Shopify] Clarify VAT Bus. Posting Group tooltip](../../../changes/bcapps/12468.md) (code change): "Shopify Tax Areas page tooltip now clarifies when the VAT business posting group applies"
-- [#12561 [Shopify] Preserve tax match after rate conflict](../../../changes/bcapps/12561.md) (code change): "Shopify order processing now preserves tax mappings and holds document creation"
+- [#12561 [Shopify] Preserve tax match after rate conflict](../../../changes/bcapps/12561.md) (code change): "Shopify order processing now preserves tax mappings and holds document creation when a tax rate conflict occurs"
 - [#13052 [Shopify] Upgrade tax matching to GPT-5.6 Ceres](../../../changes/bcapps/13052.md) (code change): "Shopify tax matching agent upgrades from GPT-4.1 to GPT-5.6 Ceres"
-- [#9138 [Shopify] Add Belgium localization for company tax id mapping (Enterprise No.)](../../../changes/bcapps/9138.md) (code change): "mapping customer tax IDs to the Enterprise No. field"
+- [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../../../changes/bcapps/14284.md) (code change): "E-Document PO Copilot Matching now defaults to Ceres GPT"
+- [#14491 Emit the E-Document LLM calls under the Payables Agent copilot capability](../../../changes/bcapps/14491.md) (code change): "E-Document LLM calls under the Payables Agent copilot capability"
 - [What's new: Shopify Tax Matching (preview) (2026 release wave 2)](../../../videos/5OZ0g5IgC8Q.md) (video): "Shopify Tax Matching AI Capability; Tax Area Code Auto-Population"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

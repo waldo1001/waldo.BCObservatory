@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14623",
+  "number": 14623,
+  "title": "Allow agent eval suites to run on a selected model from UI",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Agent eval suites now support selecting a model from the UI to run tasks on a specific model without modifying test code or creating separate agents.",
+  "key_points": [
+    "New Model setting added to agent eval suites for selecting which model tasks run on",
+    "Users can clear the model setting to revert to the default model",
+    "Model information is included in agent task exports for visibility",
+    "New fields added to AIT Test Suite table with blank defaults for backward compatibility",
+    "Model selection is validated only when a model is chosen"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "development"
+  ],
+  "quote": "Agent eval suites now have a Model setting. Select a model, and the suite's agent tasks run on it, without touching tests or agents.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004049,
+    "changes_in_call": 1
+  }
+}

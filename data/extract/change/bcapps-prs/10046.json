@@ -1,0 +1,35 @@
+{
+  "item_id": "change/bcapps-prs/10046",
+  "number": 10046,
+  "title": "Obsolete objects and add deprecation notices for PTE upload/install in Extension Management",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development",
+    "administration",
+    "integration"
+  ],
+  "summary": "Legacy SaaS PTE upload actions, pages, public codeunit methods, Automation API upload and status pages, and supporting types are marked pending obsolete in 30.0, with removal behind CLEAN30. Page 2500 Extension Management and AppSource installation stay supported. A SaaS notification now points users to migrate to the admin center API.",
+  "key_points": [
+    "APIV1 and APIV2 Automation API upload and deployment pages, plus related public codeunit methods, enums and pages, are marked pending obsolete in 30.0 and removed under CLEAN30",
+    "The PTE upload action on Extension Management and on the shared status page is obsoleted, while viewing and managing installed extensions stays available",
+    "Table 5447 API Extension Upload keeps its schema in normal builds, is marked Removed under CLEAN30, and is physically removed only under CLEANSCHEMA30",
+    "SaaS users get a migration notification with a Read more here documentation link until the CLEAN30 boundary",
+    "Integrations should move to the Business Central admin center API for PTE upload and operation status"
+  ],
+  "change_kind": "obsoletion",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "administration"
+  ],
+  "quote": "Online integrations should migrate to the Business Central admin center API for PTE upload and operation status.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011111,
+    "changes_in_call": 1
+  }
+}

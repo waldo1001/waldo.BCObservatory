@@ -6,14 +6,39 @@
   "title": "Improve Business Skills list actions and content authoring",
   "url": "https://github.com/microsoft/BCApps/pull/14578",
   "published_at": "2026-11-27T10:00:37Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-28T00:12:53.289Z"
+    },
+    "fetched": {
+      "at": "2026-11-29T00:17:06.258Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 9,
+      "objects": 0,
+      "unjoined": 9
+    },
+    "extracted": {
+      "at": "2026-11-29T00:17:14.865Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005045
+    },
+    "linked": {
+      "at": "2026-11-29T00:17:15.055Z",
+      "objects": 0,
+      "unjoined": 9,
+      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0"
+    },
+    "published": {
+      "at": "2026-11-29T00:17:15.060Z",
+      "path": "content/changes/bcapps/14578.md"
     }
   },
   "input_hash": "e3b00696e0dce856884f95ffbd5cc0d3f1d065d5:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14578,
@@ -32,6 +57,12 @@
     "community_contribution": false,
     "title_key": "improve business skills list actions and content authoring"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-11-28T02:16:53.257Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "644cd5e64837d50d43979ccf74af92f8092e76af76538b7df95e8e9ab1e7491f",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:46:33.213Z"
+  }
 }

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:59.535Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -53,9 +53,12 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11400
-    - change/bcapps/12214
-    - change/bcapps/12215
-    - change/bcapps/12260
+    - change/bcapps/9313
+    - change/bcapps/9316
+    - change/bcapps/9318
+    - change/bcapps/9320
+    - change/bcapps/9321
+    - change/bcapps/9357
 learn_toc_path:
   - Business functionality
   - Online store with Shopify
@@ -117,9 +120,12 @@ Start with the account page if you have no Shopify store to test with. Otherwise
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11400 [Shopify] Handle missing variant mapping in product action](../../../../changes/bcapps/11400.md) (code change): "Show product in Shopify action on the Item Card and Item List is now enabled only when"
-- [#12214 [Shopify] Store currency handling for auto-created orders](../../../../changes/bcapps/12214.md) (code change): "Shopify connector now persists the currency handling mode used"
-- [#12215 [Shopify] Link grouped invoice to all originating orders](../../../../changes/bcapps/12215.md) (code change): "Invoice document linking to Shopify orders now correctly associates"
-- [#12260 [Shopify] Fix shop card transaction navigation](../../../../changes/bcapps/12260.md) (code change): "Shopify Shop Card payment transaction navigation now opens the correct"
+- [#9313 [Shopify] Fix Product Sync deleting mapped variants on stale Updated At timestamp](../../../../changes/bcapps/9313.md) (code change): "Shopify variant sync now correctly distinguishes between variants that have stale"
+- [#9316 [Shopify] Preserve manually set Sell-to Customer No. when Bill-to mapping fails](../../../../changes/bcapps/9316.md) (code change): "Preserve manually set Sell-to Customer No. when Bill-to mapping fails"
+- [#9318 [Shopify] Fix Get Catalogs tooltip to explain company dependency](../../../../changes/bcapps/9318.md) (code change): "Get Catalogs action now displays a clearer tooltip explaining that it only retrieves"
+- [#9320 [Shopify] Import HS code and country of origin from Shopify](../../../../changes/bcapps/9320.md) (code change): "The Shopify connector now imports harmonized system codes and country of origin"
+- [#9321 [Shopify] Add Unlisted product status](../../../../changes/bcapps/9321.md) (code change): "The Shopify Connector's product status enum now includes the Unlisted value"
+- [#9357 [Shopify] Add Compare-at Price field to Shopify Variants page for personalization](../../../../changes/bcapps/9357.md) (code change): "Shopify Variants page now includes a Compare at Price field control"
 - [What's New in Shopify Connector: Shopify B2B Companies and Company Locations (2025 release wave 2)](../../../../videos/VjYMhjjc3uw.md) (video): "customer mapping; sell-to customer; bill-to customer; payment terms"
 
 ## Business Central pages and reports

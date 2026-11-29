@@ -7,12 +7,12 @@ tier: official
 language: en
 system: service
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-29T00:47:14.563Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -418,7 +418,7 @@ narrative: generated
 
 > Service management in Business Central covers scheduling service calls, managing service orders and contracts, planning prices and statuses, delivering service, and analyzing service data. It answers how-to questions about the service flow from quote to invoice and about service reports. It is available only with the Premium experience.
 
-Path: [Business functionality](../business-functionality.md) > Service management · tier official · system service · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Service management · tier official · system service · narrative reviewed (checked by Opus)
 
 ## Overview
 

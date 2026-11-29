@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:53.587Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,9 +76,6 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes:
-    - change/bcapps/9702
-    - change/bcapps/9711
 learn_toc_path:
   - Integration
   - Connect apps
@@ -139,12 +136,5 @@ The remaining pages support day-to-day API use: filter expressions in OData call
   - Limit: Applications cannot be assigned SUPER permission set; use least-privilege principle and assign only required permissions for integration.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
-
-## Videos, posts and code changes
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [#9702 Default new E-Document services to import v2 and let users select the draft format](../../../changes/bcapps/9702.md) (code change): "New E-Document services now default to the v2 import pipeline, and the Import Process selector"
-- [#9711 Fix E-Document purchase draft header Sub Total overwrite; notify on mismatch](../../../changes/bcapps/9711.md) (code change): "E-Document purchase draft no longer silently overwrites the header Sub Total when lines are edited"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

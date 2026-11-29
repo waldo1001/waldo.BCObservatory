@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:12.958Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -60,7 +60,6 @@ links:
   videos:
     - video/06vgkq2EXmA
     - video/2isrH3RcSK8
-    - video/BofJJPqgrTI
     - video/mhfjycxWTyY
     - video/TSLXzbeyE7Y
     - video/V7NgFOIcGgM
@@ -88,7 +87,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 9
+  video: 8
   blog: 7
   guideline: 0
 bc_forms: []
@@ -143,7 +142,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Microsoft Announces New Business Central + Copilot Bundles Starting January 2027](../../../posts/yzhums-com/77170.md) (community post): "From BC29 (2026 release wave 2), Copilot is available directly inside Business Central"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "How we built Copilot Chat in Business Central. Topics: copilot chat; prompt engineering"
 - [Business Central Launch Event 2024 Release Wave 2 - Recording of Live Opening](../../../videos/2isrH3RcSK8.md) (video): "Copilot Chat for data inquiries; Copilot Chat multilingual support; Copilot for Finance"
-- [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../videos/BofJJPqgrTI.md) (video): "Excel Copilot for Data Analysis; OneDrive Integration for Copilot"
 - [Business Central Gets a New Microsoft Copilot Chat Experience](../../../videos/mhfjycxWTyY.md) (video): "Business Central Gets a New Microsoft Copilot Chat Experience"
 - [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/TSLXzbeyE7Y.md) (video): "Microsoft Copilot Chat in Business Central; Sales data analysis with Copilot"
 - [What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/V7NgFOIcGgM.md) (video): "Microsoft Copilot Chat in Business Central; Agentic Loop; Citations and Verification"

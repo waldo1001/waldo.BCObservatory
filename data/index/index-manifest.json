@@ -1,29 +1,29 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 30751,
+  "pages": 30759,
   "shards": [
     {
-      "file": "pages-hubs-57517db42b4f.json",
+      "file": "pages-hubs-ccc095c4e309.json",
       "count": 1466,
-      "sha256": "57517db42b4f1ebc11b5bf75524dcbaac6387e9d87a04f59b006306a61ee02b9",
+      "sha256": "ccc095c4e3092b1f15f7e9a757aed33b3ecf5c4da1929b07153b74a67617de9c",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-e18831ffffe8.json",
-      "count": 3438,
-      "sha256": "e18831ffffe8b46dd2722c95a21e037754e807e9128b1ac9215b635b1c77e47a",
+      "file": "pages-media-ae5d25a14b1c.json",
+      "count": 3446,
+      "sha256": "ae5d25a14b1cd33dc7c16d3dcdc4577bddabf5ce8d596083eaf7a087c787cb0e",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-33f15f326c71.json",
+      "file": "pages-objects-1-9c4c2774080a.json",
       "count": 14428,
-      "sha256": "33f15f326c71e25729526d00f33499ac46255ed9f35c4fffe61dbb40f618a94f",
+      "sha256": "9c4c2774080a4869a02998081e08ecd801b9d0bf47895d965e7a08a66988ab5d",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-5b57ce38133f.json",
+      "file": "pages-objects-2-9a468591e9c2.json",
       "count": 11419,
-      "sha256": "5b57ce38133fb31330290b81d27eae97f6bdf8385a23be1deea8b419b057ec99",
+      "sha256": "9a468591e9c2c65a485b64ad4061e8ac1b687f632411bcb85412b970055a3998",
       "kind": "objects"
     }
   ],
@@ -39,14 +39,14 @@
   },
   "by_type": {
     "app": 98,
-    "change": 1634,
+    "change": 1641,
     "digest": 11,
     "feature": 134,
     "guideline": 485,
     "hotfix": 3,
     "localization": 22,
     "object": 25847,
-    "post": 1172,
+    "post": 1173,
     "release": 64,
     "source": 41,
     "topic": 608,

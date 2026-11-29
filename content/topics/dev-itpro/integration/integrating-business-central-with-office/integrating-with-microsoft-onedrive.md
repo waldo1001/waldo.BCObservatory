@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -47,8 +47,6 @@ links:
     - post/yzhums-com/63803
     - post/yzhums-com/69433
   guidelines: []
-  changes:
-    - change/bcapps/8742
 learn_toc_path:
   - Integration
   - Integrating Business Central with Office apps and Microsoft 365
@@ -96,11 +94,10 @@ The section has two pages. The first, "Business Central and OneDrive for Busines
 - [Extending Document Sharing and OneDrive for Business](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-document-sharing-onedrive): Learn how the document sharing capability is used with OneDrive for Business, and how you can extend it.
   - In the observatory: [Codeunit 9510 "Document Service Management"](../../../../objects/codeunit/9510.md), [Codeunit 9560 "Document Sharing"](../../../../objects/codeunit/9560.md), [Table 9560 "Document Sharing"](../../../../objects/table/9560.md)
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#8742 Enhance SharePoint error handling and add tests](../../../../changes/bcapps/8742.md) (code change): "SharePoint error handling now correctly parses OData verbose error responses"
 - [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "Integrate Business Central with OneDrive, including file import and export via AL and Graph API"
 - [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../../posts/yzhums-com/63803.md) (community post): "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive) are available"
 - [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../../posts/yzhums-com/69433.md) (community post): "When OneDrive for system features is enabled, the Excel workbook opens directly in Excel for the web."

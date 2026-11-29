@@ -2,7 +2,7 @@
   "open": [
     {
       "number": 12453,
-      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2827292",
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2828114",
       "url": "https://github.com/microsoft/BCApps/pull/12453",
       "base": "main",
       "major": "30",
@@ -14,7 +14,7 @@
       ],
       "draft": false,
       "created_at": "2026-10-06T23:37:44Z",
-      "updated_at": "2026-11-27T23:40:14Z",
+      "updated_at": "2026-11-28T23:39:42Z",
       "community_contribution": false
     },
     {
@@ -31,7 +31,104 @@
       ],
       "draft": false,
       "created_at": "2026-11-26T10:58:19Z",
-      "updated_at": "2026-11-27T22:18:21Z",
+      "updated_at": "2026-11-28T19:54:52Z",
+      "community_contribution": false
+    },
+    {
+      "number": 13606,
+      "title": "Bug 657603: Withholding tax for employees - wrong calculation",
+      "url": "https://github.com/microsoft/BCApps/pull/13606",
+      "base": "main",
+      "major": "30",
+      "author": "ViditGupta1277",
+      "labels": [
+        "AL: Apps (W1)",
+        "Build: scripts & configs",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-11-04T03:48:37Z",
+      "updated_at": "2026-11-28T18:05:58Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14117,
+      "title": "Bug 659454: [29.x] - Withholding tax for employees - wrong calculation",
+      "url": "https://github.com/microsoft/BCApps/pull/14117",
+      "base": "releases/29.x",
+      "major": "29",
+      "author": "ViditGupta1277",
+      "labels": [
+        "AL: Apps (W1)",
+        "Build: scripts & configs",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-11-16T09:42:46Z",
+      "updated_at": "2026-11-28T17:40:15Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14409,
+      "title": "[Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
+      "url": "https://github.com/microsoft/BCApps/pull/14409",
+      "base": "main",
+      "major": "30",
+      "author": "v-rohangarg20",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-11-22T05:46:12Z",
+      "updated_at": "2026-11-28T14:36:41Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14389,
+      "title": "[Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals",
+      "url": "https://github.com/microsoft/BCApps/pull/14389",
+      "base": "main",
+      "major": "30",
+      "author": "v-rohangarg20",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-11-20T12:27:47Z",
+      "updated_at": "2026-11-28T14:30:28Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14128,
+      "title": "[Main] - Bug 640772: Expense Agent: If the accountant wants to change some simple things like dimensions or accounts to post to, the entire approval flow has to be redone",
+      "url": "https://github.com/microsoft/BCApps/pull/14128",
+      "base": "main",
+      "major": "30",
+      "author": "v-rohangarg20",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-11-16T11:40:07Z",
+      "updated_at": "2026-11-28T13:32:51Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14613,
+      "title": "Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails",
+      "url": "https://github.com/microsoft/BCApps/pull/14613",
+      "base": "main",
+      "major": "30",
+      "author": "VolodySyn",
+      "labels": [
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-11-26T13:22:59Z",
+      "updated_at": "2026-11-28T10:14:02Z",
       "community_contribution": false
     },
     {
@@ -47,7 +144,53 @@
       ],
       "draft": true,
       "created_at": "2026-11-27T21:13:08Z",
-      "updated_at": "2026-11-27T21:19:06Z",
+      "updated_at": "2026-11-28T09:39:58Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14228,
+      "title": "Fix Permissions Mock lifecycle for native test execution",
+      "url": "https://github.com/microsoft/BCApps/pull/14228",
+      "base": "main",
+      "major": "30",
+      "author": "thloke",
+      "labels": [
+        "AL: Tools",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-11-18T03:09:01Z",
+      "updated_at": "2026-11-28T00:35:31Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14247,
+      "title": "Purchase External Report New body layouts and obsolete current",
+      "url": "https://github.com/microsoft/BCApps/pull/14247",
+      "base": "main",
+      "major": "30",
+      "author": "MSlenejennum",
+      "labels": [
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-11-18T12:02:04Z",
+      "updated_at": "2026-11-28T00:35:24Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14296,
+      "title": "Projects external new body layouts and obsolete current",
+      "url": "https://github.com/microsoft/BCApps/pull/14296",
+      "base": "main",
+      "major": "30",
+      "author": "MSlenejennum",
+      "labels": [
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-11-18T17:47:03Z",
+      "updated_at": "2026-11-28T00:35:15Z",
       "community_contribution": false
     },
     {
@@ -111,38 +254,6 @@
       "draft": false,
       "created_at": "2026-11-27T14:10:00Z",
       "updated_at": "2026-11-27T16:58:08Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14117,
-      "title": "Bug 659454: [29.x] - Withholding tax for employees - wrong calculation",
-      "url": "https://github.com/microsoft/BCApps/pull/14117",
-      "base": "releases/29.x",
-      "major": "29",
-      "author": "ViditGupta1277",
-      "labels": [
-        "AL: Apps (W1)",
-        "Build: scripts & configs",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-11-16T09:42:46Z",
-      "updated_at": "2026-11-27T16:51:34Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14613,
-      "title": "Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails",
-      "url": "https://github.com/microsoft/BCApps/pull/14613",
-      "base": "main",
-      "major": "30",
-      "author": "VolodySyn",
-      "labels": [
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-11-26T13:22:59Z",
-      "updated_at": "2026-11-27T16:04:32Z",
       "community_contribution": false
     },
     {
@@ -719,23 +830,6 @@
       "community_contribution": true
     },
     {
-      "number": 13606,
-      "title": "Bug 657603: Withholding tax for employees - wrong calculation",
-      "url": "https://github.com/microsoft/BCApps/pull/13606",
-      "base": "main",
-      "major": "30",
-      "author": "ViditGupta1277",
-      "labels": [
-        "AL: Apps (W1)",
-        "Build: scripts & configs",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-11-04T03:48:37Z",
-      "updated_at": "2026-11-27T09:14:25Z",
-      "community_contribution": false
-    },
-    {
       "number": 14358,
       "title": "[29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)",
       "url": "https://github.com/microsoft/BCApps/pull/14358",
@@ -1095,22 +1189,6 @@
       "community_contribution": false
     },
     {
-      "number": 14409,
-      "title": "[Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
-      "url": "https://github.com/microsoft/BCApps/pull/14409",
-      "base": "main",
-      "major": "30",
-      "author": "v-rohangarg20",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-11-22T05:46:12Z",
-      "updated_at": "2026-11-27T00:36:37Z",
-      "community_contribution": false
-    },
-    {
       "number": 14421,
       "title": "[29x]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled- #14243",
       "url": "https://github.com/microsoft/BCApps/pull/14421",
@@ -1453,21 +1531,6 @@
       "community_contribution": false
     },
     {
-      "number": 14296,
-      "title": "Projects external new body layouts and obsolete current",
-      "url": "https://github.com/microsoft/BCApps/pull/14296",
-      "base": "main",
-      "major": "30",
-      "author": "MSlenejennum",
-      "labels": [
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-11-18T17:47:03Z",
-      "updated_at": "2026-11-26T13:07:15Z",
-      "community_contribution": false
-    },
-    {
       "number": 14445,
       "title": "AB#658839 Update for SL Migration Bug 658839 with Next Year 1099 amounts.",
       "url": "https://github.com/microsoft/BCApps/pull/14445",
@@ -1485,58 +1548,6 @@
       "community_contribution": true
     },
     {
-      "number": 13872,
-      "title": "Concurrent Posting for General Ledger (follow up 1)",
-      "url": "https://github.com/microsoft/BCApps/pull/13872",
-      "base": "main",
-      "major": "30",
-      "author": "Alexander-Ya",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-11-10T09:25:26Z",
-      "updated_at": "2026-11-26T12:05:12Z",
-      "community_contribution": false
-    },
-    {
-      "number": 8058,
-      "title": "[E-Document] Add OnBeforeLogErrorIfItemNotFound publisher to V1.0 import",
-      "url": "https://github.com/microsoft/BCApps/pull/8058",
-      "base": "main",
-      "major": "30",
-      "author": "Franco111000",
-      "labels": [
-        "ADO: Sync",
-        "AL: Apps (W1)",
-        "From Fork",
-        "Team: Integrations",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-05-08T09:07:47Z",
-      "updated_at": "2026-11-26T09:28:30Z",
-      "community_contribution": true
-    },
-    {
-      "number": 14120,
-      "title": "Prod. Order Routing Line: skip the duplicate Routing Link Code question when the code is cleared",
-      "url": "https://github.com/microsoft/BCApps/pull/14120",
-      "base": "main",
-      "major": "30",
-      "author": "Franco111000",
-      "labels": [
-        "ADO: Sync",
-        "From Fork",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-11-16T10:08:53Z",
-      "updated_at": "2026-11-26T09:27:52Z",
-      "community_contribution": true
-    },
-    {
       "number": 13900,
       "title": "[29.X]-W2 2026 - Bug Bash I: Employee No. get exhausted very quickly for our bug bash tenant.",
       "url": "https://github.com/microsoft/BCApps/pull/13900",
@@ -1550,38 +1561,6 @@
       "draft": false,
       "created_at": "2026-11-10T14:12:00Z",
       "updated_at": "2026-11-26T09:19:35Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14239,
-      "title": "Let non-base unit of measure bin content be cleared at locations without directed put-away and pick",
-      "url": "https://github.com/microsoft/BCApps/pull/14239",
-      "base": "main",
-      "major": "30",
-      "author": "StefanMaron",
-      "labels": [
-        "From Fork",
-        "Team: SCM",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-11-18T09:02:17Z",
-      "updated_at": "2026-11-26T07:19:06Z",
-      "community_contribution": true
-    },
-    {
-      "number": 13818,
-      "title": "[Master][ALL-E] Total (LCY) on the Vendor Card FactBox is incorrectly calculated when an unposted Purchase Invoice is linked to a Purchase Order",
-      "url": "https://github.com/microsoft/BCApps/pull/13818",
-      "base": "main",
-      "major": "30",
-      "author": "sanjmaurya",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-11-09T13:35:53Z",
-      "updated_at": "2026-11-26T04:28:54Z",
       "community_contribution": false
     },
     {
@@ -1720,17 +1699,6 @@
       ],
       "author": "chochi2233",
       "created_at": "2026-11-26T16:23:12Z",
-      "comments": 1
-    },
-    {
-      "number": 14604,
-      "title": "[Feature]: Shopify – filter metafields by namespace",
-      "url": "https://github.com/microsoft/BCApps/issues/14604",
-      "labels": [
-        "Team: Integrations"
-      ],
-      "author": "spagr",
-      "created_at": "2026-11-26T11:34:40Z",
       "comments": 1
     }
   ],

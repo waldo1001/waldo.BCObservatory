@@ -1,0 +1,197 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14578,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14578",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-11-27T10:00:37Z",
+  "merge_commit_sha": "e3b00696e0dce856884f95ffbd5cc0d3f1d065d5",
+  "author": "nikolakukrika",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "AL: System Application",
+    "AL: Tools",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Improve Business Skills list actions and content authoring",
+  "body_hash": "5c779f3012d7fc4faaac3f5ffe4bae2c6edb8916151e75eb958d84039d81e2f4",
+  "fixes_issues": [],
+  "work_items": [
+    625753,
+    656445,
+    659227,
+    659228
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/AgentDesignExperience/test/Integration/CustomAgentTest.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/README.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "class": "docs"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkill.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillBuilder.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillBuilderImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillCard.Page.al",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 16,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillContentPart.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillTestImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkills.Page.al",
+      "status": "modified",
+      "additions": 57,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/History/BusinessSkillContentHistory.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/Business Skills/src/BusinessSkillBuilderTest.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/Business Skills/src/BusinessSkillTest.Codeunit.al",
+      "status": "modified",
+      "additions": 40,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/Business Skills/src/BusinessSkillUITest.Codeunit.al",
+      "status": "modified",
+      "additions": 92,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Tools/Test Framework/Test Libraries/LibraryBusinessSkill/src/LibraryBusinessSkill.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 15,
+    "additions": 262,
+    "deletions": 58,
+    "al": 9
+  },
+  "join": {
+    "major": "30",
+    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkill.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillBuilder.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillBuilderImpl.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillCard.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillContentPart.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillImpl.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillTestImpl.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkills.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/History/BusinessSkillContentHistory.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

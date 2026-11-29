@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14284",
+  "input_hash": "1755e1b71577aeee9c8d5df94df18522f71fb63ed9d87ae31e526cb16f4b4a7f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-29T00:46:33.213Z",
+  "issues": [
+    "behavior_change should be true: the legacy PO matching caller now defaults to a different model (Ceres) than before.",
+    "Summary label 'Ceres GPT-5.6' is an interpretation; the source only names GetGPT56CeresLatest.",
+    "Key points otherwise supported; only a fixed configuration-anomaly event is added to telemetry."
+  ],
+  "applied": [
+    "summary rewritten",
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024913,
+    "changes_in_call": 6
+  }
+}

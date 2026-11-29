@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1469 code changes in the knowledge base, 2026-07-07 to 2026-11-27, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1476 code changes in the knowledge base, 2026-07-07 to 2026-11-27, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:12:53.289Z"
+  at: "2026-11-29T00:16:19.301Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3f57290fe567614d8ec2b78fb0e35ee29618624bfac3f2ff7e380b7cf1652b76
+  input_hash: 84db95b2f5176d429701f8f7b750b78dedb5980231b1cf564f343a4f61a88b3f
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1473,9 +1473,11 @@ links:
     - change/bcapps/14481
     - change/bcapps/13871
     - change/bcapps/14186
+    - change/bcapps/10046
     - change/bcapps/13562
     - change/bcapps/14413
     - change/bcapps/14450
+    - change/bcapps/13671
     - change/bcapps/13786
     - change/bcapps/14429
     - change/bcapps/14501
@@ -1486,12 +1488,17 @@ links:
     - change/bcapps/13811
     - change/bcapps/14527
     - change/bcapps/14506
+    - change/bcapps/14105
     - change/bcapps/14432
     - change/bcapps/14502
     - change/bcapps/14243
     - change/bcapps/14420
+    - change/bcapps/14578
     - change/bcapps/14485
     - change/bcapps/14499
+    - change/bcapps/14241
+    - change/bcapps/14623
+    - change/bcapps/14284
     - change/bcapps/14448
     - change/bcapps/14534
     - change/bcapps/14579
@@ -1510,15 +1517,15 @@ url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1469
+item_count: 1476
 footprint:
   systems:
     - id: development
-      weight: 661
+      weight: 663
     - id: finance
       weight: 583
     - id: integration
-      weight: 448
+      weight: 452
     - id: inventory
       weight: 284
     - id: sales
@@ -1527,17 +1534,17 @@ footprint:
       weight: 212
   topics:
     - id: bc30
-      weight: 1334
+      weight: 1340
     - id: main
-      weight: 1334
+      weight: 1340
     - id: fix
-      weight: 924
+      weight: 926
     - id: feature
-      weight: 407
+      weight: 411
     - id: bc29
-      weight: 135
+      weight: 136
     - id: releases/29.x
-      weight: 135
+      weight: 136
     - id: refactor
       weight: 58
     - id: performance
@@ -1555,10 +1562,10 @@ footprint:
       weight: 24
     - id: table Expense Report Line
       weight: 21
+    - id: codeunit Expense Report-Post
+      weight: 20
     - id: table Expense Agent Setup
       weight: 20
-    - id: codeunit Expense Report-Post
-      weight: 19
     - id: permissionset Expense Agent - Objects
       weight: 19
     - id: permissionset Expense Management - Objects
@@ -1567,10 +1574,10 @@ footprint:
       weight: 19
     - id: page Expense Agent Setup
       weight: 18
+    - id: table Expense
+      weight: 18
     - id: table Sales Line
       weight: 18
-    - id: table Expense
-      weight: 17
   features: []
 first_item: "2026-07-07"
 last_item: "2026-11-27"
@@ -1578,7 +1585,7 @@ last_item: "2026-11-27"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1469 code changes in the knowledge base, 2026-07-07 to 2026-11-27, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1476 code changes in the knowledge base, 2026-07-07 to 2026-11-27, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1586,25 +1593,25 @@ last_item: "2026-11-27"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (661) | bc30 (1334) | codeunit Gen. Jnl.-Post Line (36) |
-| finance (583) | main (1334) | page Expense Agent Setup Wizard (27) |
-| integration (448) | fix (924) | table Expense Report Header (24) |
-| inventory (284) | feature (407) | table Expense Report Line (21) |
-| sales (264) | bc29 (135) | table Expense Agent Setup (20) |
-| manufacturing (212) | releases/29.x (135) | codeunit Expense Report-Post (19) |
+| development (663) | bc30 (1340) | codeunit Gen. Jnl.-Post Line (36) |
+| finance (583) | main (1340) | page Expense Agent Setup Wizard (27) |
+| integration (452) | fix (926) | table Expense Report Header (24) |
+| inventory (284) | feature (411) | table Expense Report Line (21) |
+| sales (264) | bc29 (136) | codeunit Expense Report-Post (20) |
+| manufacturing (212) | releases/29.x (136) | table Expense Agent Setup (20) |
 |  | refactor (58) | permissionset Expense Agent - Objects (19) |
 |  | performance (39) | permissionset Expense Management - Objects (19) |
 |  | codeunit gen. jnl.-post line (30) | table Purchase Line (19) |
 |  | other (24) | page Expense Agent Setup (18) |
+|  |  | table Expense (18) |
 |  |  | table Sales Line (18) |
-|  |  | table Expense (17) |
 
 ## Flight path
 
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 587
+- 2026-Q4: **************************************** 594
 
 ## Most recent
 
@@ -1620,13 +1627,13 @@ Items per quarter, oldest first:
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../changes/bcapps/14579.md) (2026-11-27)
 - [#14534 Fix Sales FR feature activation data migration](../changes/bcapps/14534.md) (2026-11-27)
 - [#14448 [main] Fix ELSTER UStVA 2026 XML export](../changes/bcapps/14448.md) (2026-11-27)
+- [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../changes/bcapps/14284.md) (2026-11-27)
+- [#14623 Allow agent eval suites to run on a selected model from UI](../changes/bcapps/14623.md) (2026-11-27)
+- [#14241 [Expense Agent] Fix corporate card data integrity](../changes/bcapps/14241.md) (2026-11-27)
 - [#14499 Job Queue: resume interrupted finalization on task retry](../changes/bcapps/14499.md) (2026-11-27)
 - [#14485 [Job Queue] Apply Job Timeout to tasks re-created by the dispatcher](../changes/bcapps/14485.md) (2026-11-27)
+- [#14578 Improve Business Skills list actions and content authoring](../changes/bcapps/14578.md) (2026-11-27)
 - [#14420 [Main]-Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../changes/bcapps/14420.md) (2026-11-27)
 - [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../changes/bcapps/14243.md) (2026-11-27)
-- [#14502 [main][Subcontracting] Create Return includes components and WIP from unrelated purchase orders](../changes/bcapps/14502.md) (2026-11-27)
-- [#14432 [Main]- Item Journal approval link fails after approver switches batches](../changes/bcapps/14432.md) (2026-11-27)
-- [#14506 [29.x]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../changes/bcapps/14506.md) (2026-11-27)
-- [#14527 Don't reuse a Payables Agent user that has no permissions in the company](../changes/bcapps/14527.md) (2026-11-26)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

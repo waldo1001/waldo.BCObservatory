@@ -1,0 +1,153 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14623,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14623",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-11-27T11:05:44Z",
+  "merge_commit_sha": "ca25d2b2f673baa355356ead421d0e6a9dd97b6a",
+  "author": "mbaranovych",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "AL: Tools",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Allow agent eval suites to run on a selected model from UI",
+  "body_hash": "e505f0532a48989c84f045808d68d38a380aecbf5df0c175056921ea812770d7",
+  "fixes_issues": [],
+  "work_items": [
+    633132
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/Agent/Interaction/AgentTaskBuilder.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Agent/Troubleshooting/Internal/AgentTaskLogExport.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/Agent/src/SDK/AgentTaskTest.codeunit.al",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/README.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/src/AITTestRunIteration.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/src/Agent/AgentTestContext.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/src/Agent/AgentTestContextImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/src/Agent/AgentTestSuite.PageExt.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/src/Agent/AgentTestSuite.TableExt.al",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Tools/AI Test Toolkit/src/TestSuite/AITTestSuiteMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/Tools/Test Framework/Test Libraries/LibraryAgent/src/Internal/LibraryAgentImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Tools/Test Framework/Test Libraries/LibraryAgent/src/LibraryAgent.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "additions": 136,
+    "deletions": 2,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "objects": [
+      {
+        "path": "src/System Application/App/Agent/Interaction/AgentTaskBuilder.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4315",
+        "type": "codeunit",
+        "id": 4315,
+        "name": "Agent Task Builder",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4315"
+      },
+      {
+        "path": "src/System Application/App/Agent/Troubleshooting/Internal/AgentTaskLogExport.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4313",
+        "type": "codeunit",
+        "id": 4313,
+        "name": "Agent Task Log Export",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4313"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

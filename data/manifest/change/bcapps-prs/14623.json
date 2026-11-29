@@ -6,14 +6,39 @@
   "title": "Allow agent eval suites to run on a selected model from UI",
   "url": "https://github.com/microsoft/BCApps/pull/14623",
   "published_at": "2026-11-27T11:05:44Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-28T00:12:53.289Z"
+    },
+    "fetched": {
+      "at": "2026-11-29T00:16:46.688Z",
+      "change_class": "code",
+      "files": 12,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-11-29T00:16:52.115Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004049
+    },
+    "linked": {
+      "at": "2026-11-29T00:16:52.252Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0"
+    },
+    "published": {
+      "at": "2026-11-29T00:16:52.330Z",
+      "path": "content/changes/bcapps/14623.md"
     }
   },
   "input_hash": "ca25d2b2f673baa355356ead421d0e6a9dd97b6a:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14623,
@@ -31,6 +56,12 @@
     "community_contribution": false,
     "title_key": "allow agent eval suites to run on a selected model from ui"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-11-28T02:15:38.622Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4732a345c2b7de37b8678a08c089b86e5411d112c13796ac320057c426a64b49",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:46:33.213Z"
+  }
 }

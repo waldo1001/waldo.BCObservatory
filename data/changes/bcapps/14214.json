@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14214,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14214",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-11-27T09:32:35Z",
+  "merge_commit_sha": "5332a79167311f4cfdd103241d99be974badd7e9",
+  "author": "nhsejth",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Fix web-service test permissions and application test fixtures",
+  "body_hash": "3e0ff92aa347040a1fc03c35e2430f1fc66f0e2aced0781693cba78cb69a015b",
+  "fixes_issues": [],
+  "work_items": [
+    659673
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 8,
+    "additions": 22,
+    "deletions": 36,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

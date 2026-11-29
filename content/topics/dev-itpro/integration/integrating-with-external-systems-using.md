@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,14 +49,10 @@ links:
   changes:
     - change/bcapps/10407
     - change/bcapps/10437
-    - change/bcapps/13065
-    - change/bcapps/13174
-    - change/bcapps/13507
-    - change/bcapps/13508
-    - change/bcapps/8874
-    - change/bcapps/9014
+    - change/bcapps/12855
+    - change/bcapps/12929
+    - change/bcapps/13579
     - change/bcapps/9124
-    - change/bcapps/9208
 learn_toc_path:
   - Integration
   - Integrating with external systems using events
@@ -111,14 +107,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10407 Shopify connector: persist order Tax Area Code, Tax Liable, and Tax Exempt (stack 1/3)](../../../changes/bcapps/10407.md) (code change): "Integration events and CommitBehavior added for extensibility"
 - [#10437 [FR E-Reporting] Add payment and invoice lifecycle messages](../../../changes/bcapps/10437.md) (code change): "New public E-Document message API with IMessageSender and IMessageResponseHandler contracts"
-- [#13065 Issue#10580:[Extensibility Request] Make Business Central's E-Document object extensible.](../../../changes/bcapps/13065.md) (code change): "E-Document Purchase Draft page is made extensible"
-- [#13174 [E-Documents] Remove the PDF reader service credit memo upgrade](../../../changes/bcapps/13174.md) (code change): "Removes obsolete upgrade code with no behavior change"
-- [#13507 [E-Document] Add AKV switch for PA-related LLM calls](../../../changes/bcapps/13507.md) (code change): "E-Document AI processing now supports switching between LLM models"
-- [#13508 [E-Document] Add AKV switch for PA LLM calls (29.x)](../../../changes/bcapps/13508.md) (code change): "E-Document AI processing now supports switching between different LLM models"
-- [#8874 [Field Service Integration] Rounding error on Service Line quantity write-back for Item-type service lines with non-divisible durations](../../../changes/bcapps/8874.md) (code change): "Service line quantities synced from Field Service are now properly rounded"
-- [#9014 [E-Document] Remove Access = Internal from E-Doc. Data Exchange Impl. codeunit](../../../changes/bcapps/9014.md) (code change): "Partners can now call its functions from their own E-Document implementations"
-- [#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page](../../../changes/bcapps/9124.md) (code change): "E-Document purchase draft lines subform now includes a read-only Name column"
-- [#9208 [Enforced Digital Vouchers] - Attaching EDocuments when using Digital Vouchers](../../../changes/bcapps/9208.md) (code change): "Digital Vouchers now automatically attach generated E-Documents to posted sales"
+- [#12855 [E-Documents] Add support for credit memos, recognised from the PDF and applied to the original invoice](../../../changes/bcapps/12855.md) (code change): "E-Documents now recognize vendor credit notes in PDFs"
+- [#12929 [Main]"Use GLN in Electronic Documents" on the Company Information is not respected when importing E-Docs from Inbound E-Documents page using the Import XML action.](../../../changes/bcapps/12929.md) (code change): "GLN setting on Company Information was ignored when importing electronic documents"
+- [#13579 Fix synchronization error event record context](../../../changes/bcapps/13579.md) (code change): "LogSynchError passes the populated, inserted IntegrationSynchJobErrors record to OnAfterLogSynchError event"
+- [#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page](../../../changes/bcapps/9124.md) (code change): "New OnAfterGetMatchedEntityName integration event for connector apps"
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"
 - [Dynamics 365 Business Central: How to deprecate external business events (ExternalBusinessEvent)](../../../posts/yzhums-com/65857.md) (community post): "External business events enable Business Central to notify and trigger actions in external systems"
 

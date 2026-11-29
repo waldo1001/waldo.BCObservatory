@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14105",
+  "number": 14105,
+  "title": "[29.x]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing",
+    "projects"
+  ],
+  "summary": "Purchase order G/L Account lines with projects now correctly pass the modified invoice discount amount to project ledger entries during partial invoicing, ensuring project costs match the actual invoiced amounts.",
+  "key_points": [
+    "Fixed project ledger entries not reflecting changed invoice discounts on G/L Account purchase lines during partial invoicing",
+    "Added CalcJobInvDiscAmountPerQtyDiff procedure to calculate per-unit discount gaps before amount division",
+    "Added UpdateJobPurchLineUnitCostForInvDiscToInvoice procedure to adjust unit costs in project lines after creation",
+    "Solution accounts for Indirect Cost %, Prices Including VAT, and currency differences",
+    "Issue affected Spanish and other localized versions; item lines were unaffected"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "projects",
+    "purchasing"
+  ],
+  "quote": "Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004812,
+    "changes_in_call": 1
+  }
+}

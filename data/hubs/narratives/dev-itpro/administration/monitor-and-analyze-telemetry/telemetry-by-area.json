@@ -5,7 +5,7 @@
   "overview": "This section has one page per telemetry area, with no subtopics. Each page lists the trace events for that area (many with IDs such as RT0001-RT0004, RT0009, RT0018, RT0028, RT0031, RT0032, RT0052, RT0054, RT0055, RT0056), their custom dimensions, the versions where they were introduced, and often sample KQL queries.\n\nThe areas cover several groups. Security and audit: authorization, permission changes and errors, field monitoring, changelog configuration. Performance: long running AL methods and SQL queries, SQL query trace, database deadlocks, lock timeouts, wait statistics, and incoming and outgoing web service calls. Extension and environment operations: extension lifecycle, update and upload validation, Marketplace validation, environment lifecycle and validation, and cloud migration. Newer AI areas: agent lifecycle, MCP configuration, MCP server tool calls, and AI consumption.\n\nStart with \"Business Central Telemetry Area Overview\" to see how the areas and event IDs map to the Application Insights traces and pageViews tables. Then open the page for the area you are diagnosing. \"Feature telemetry\" is the page for developers who want to log their own app's usage, errors and uptake.",
   "key_points": [
     "Business Central Telemetry Area Overview is the entry point. It describes telemetry logged in the Application Insights traces and pageViews tables.",
-    "Performance pages cover long running AL methods (RT0018), long running SQL queries (over 750 ms), SQL query trace (RT0009), deadlocks (RT0028, needs EnableDeadlockMonitoring), lock timeouts, and wait statistics.",
+    "Performance pages cover long running AL methods (RT0018), long running SQL queries (over 750 ms), SQL query trace (RT0009), deadlocks (RT0028, including the EnableDeadlockMonitoring server setting), lock timeouts, and wait statistics.",
     "Security and audit pages cover authorization (RT0001-RT0004), permission changes, permission errors (RT0031), permission dependency cycles (RT0032), sensitive field monitoring, and changelog configuration.",
     "Web service pages cover incoming requests (SOAP, OData, REST), outgoing HttpClient requests, certificate validation errors (RT0052), access key authentication, Azure Function calls, and publish failures.",
     "Extension and environment pages cover extension lifecycle, extension update and upgrade tags, PTE upload validation, AppSource submission and breaking changes validation, environment lifecycle, environment validation, and cloud migration.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.061393
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:47:26.278Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point on deadlocks said RT0028 'needs EnableDeadlockMonitoring'; the source only lists the EnableDeadlockMonitoring server setting as a feature and doesn't say the telemetry depends on it. Reworded.",
+      "Minor: some pages (page views, error method/dialog telemetry, client actions, metadata embeddings, app resource exposure policy RT0022) are not mentioned; acceptable for a hub overview."
+    ],
+    "input_hash": "0a879ea129d6ec686402da74c5a9fe0f8ab69f7fab1e9bae7c272cbcd43f0d52",
+    "cost_usd": 0.161428
   }
 }

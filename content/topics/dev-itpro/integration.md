@@ -12,7 +12,7 @@ review:
   at: "2026-11-22T01:00:28.230Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -399,7 +399,16 @@ links:
     - change/bcapps/11563
     - change/bcapps/11745
     - change/bcapps/12148
-    - change/bcapps/13765
+    - change/bcapps/13005
+    - change/bcapps/13065
+    - change/bcapps/13174
+    - change/bcapps/13507
+    - change/bcapps/13508
+    - change/bcapps/14471
+    - change/bcapps/8698
+    - change/bcapps/8874
+    - change/bcapps/9401
+    - change/bcapps/9426
 learn_toc_path:
   - Integration
 toc_file: dev-itpro/TOC.md
@@ -551,7 +560,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11563 [E-Documents Core] [Peppol] - Add PEPPOL Requested Delivery Period support (header + line)](../../changes/bcapps/11563.md) (code change): "Add PEPPOL Requested Delivery Period support at both header and line level"
 - [#11745 Bug 648781: check the party identifier that the PEPPOL export will use](../../changes/bcapps/11745.md) (code change): "PEPPOL validation now uses the same party identifier provider as export"
 - [#12148 [E-Documents Core] [Peppol] - Make PEPPOL Order Response conformant with BIS 28 (T76) and report the seller's decision](../../changes/bcapps/12148.md) (code change): "PEPPOL Order Response messages now conform to BIS 28"
-- [#13765 [E-Document] Set max output tokens for MLLM extraction](../../changes/bcapps/13765.md) (code change): "E-Document MLLM Handler sets an explicit maximum output token budget"
+- [#13005 [Master Data Management] Cleanup when copying environment](../../changes/bcapps/13005.md) (code change): "Master Data Management now performs cleanup when an environment is copied"
+- [#13065 Issue#10580:[Extensibility Request] Make Business Central's E-Document object extensible.](../../changes/bcapps/13065.md) (code change): "E-Document object extensible. The E-Document Purchase Draft page is modified to support extensibility"
+- [#13174 [E-Documents] Remove the PDF reader service credit memo upgrade](../../changes/bcapps/13174.md) (code change): "Remove the PDF reader service credit memo upgrade"
+- [#13507 [E-Document] Add AKV switch for PA-related LLM calls](../../changes/bcapps/13507.md) (code change): "E-Document AI processing now supports switching between LLM models for PA-related calls"
+- [#13508 [E-Document] Add AKV switch for PA LLM calls (29.x)](../../changes/bcapps/13508.md) (code change): "E-Document AI processing now supports switching between different LLM models for PA-related calls"
+- [#14471 Fix incoming document attachment overview Line No. type](../../changes/bcapps/14471.md) (code change): "incoming document attachment overview table is changed"
+- [#8698 [E-Documents Core] [Peppol] - Enabling EDI capabilities with E-Documents. PEPPOL Order Response Message Handling](../../changes/bcapps/8698.md) (code change): "Enabling EDI capabilities with E-Documents. PEPPOL Order Response"
+- [#8874 [Field Service Integration] Rounding error on Service Line quantity write-back for Item-type service lines with non-divisible durations](../../changes/bcapps/8874.md) (code change): "Field Service are now properly rounded before validation"
+- [#9401 Fix Incoming Documents default processed filter](../../changes/bcapps/9401.md) (code change): "Incoming Documents page now defaults to showing only unprocessed records"
+- [#9426 [E-Document Formats] Migrate NAV PRs 247170 and 247176 into BCApps](../../changes/bcapps/9426.md) (code change): "PINT A-NZ and Factura-E e-document formats are migrated to the structured import pipeline"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../posts/demiliani-com/13215.md) (community post): "redesign integrations using APIs and events instead of database connections"
 - [🤖 Manage your projects, repositories, and more with Azure DevOps MCP Server ✅](../../posts/gerardorenteria-blog/11401.md) (community post): "Manage your projects, repositories, and more with Azure DevOps MCP Server"
 - [BC Friday Tips #41 Line Separator in Data Exchange Definition](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135.md) (community post): "importing files with different line break formats without custom development"

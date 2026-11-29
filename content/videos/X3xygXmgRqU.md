@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:56:28.112Z"
   flags: []
 generated:
-  at: "2026-10-26T06:21:45.768Z"
+  at: "2026-11-29T00:44:30.727Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -84,7 +84,8 @@ links:
     - object/page/30
     - object/page/21
     - object/page/5740
-  features: []
+  features:
+    - feature/573347
   topics: []
   localizations: []
   videos: []
@@ -207,10 +208,12 @@ features:
     verified: false
     status_source: video
   - name: Direct Transfer
-    status: unclear
+    status: ga
     t: 98
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573347"
   - name: Transfer Routes
     status: unclear
     t: 110
@@ -298,10 +301,12 @@ It then covers buying and selling from specific locations by entering a location
 | Location Specification in Sales Documents | status not stated, demoed | [0:51](https://www.youtube.com/watch?v=X3xygXmgRqU&t=51s) |
 | Default Location on Customer Card | status not stated, demoed | [1:03](https://www.youtube.com/watch?v=X3xygXmgRqU&t=63s) |
 | Transfer Orders | status not stated, demoed | [1:24](https://www.youtube.com/watch?v=X3xygXmgRqU&t=84s) |
-| Direct Transfer | status not stated | [1:38](https://www.youtube.com/watch?v=X3xygXmgRqU&t=98s) |
+| Direct Transfer | generally available (roadmap [Post direct transfer orders from warehouse-enabled locations](../features/573347.md)) | [1:38](https://www.youtube.com/watch?v=X3xygXmgRqU&t=98s) |
 | Transfer Routes | status not stated | [1:50](https://www.youtube.com/watch?v=X3xygXmgRqU&t=110s) |
 | Out of Stock Notification | status not stated | [2:02](https://www.youtube.com/watch?v=X3xygXmgRqU&t=122s) |
 | Cross-Location Availability Check | status not stated | [2:14](https://www.youtube.com/watch?v=X3xygXmgRqU&t=134s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

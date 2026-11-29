@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -166,7 +166,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12117 [Job Queue] Clearer message and attempt number for runs interrupted by the platform](../../../../changes/bcapps/12117.md) (code change): "platform interrupts a job queue run, the log entry message now says"
 - [#14135 [Job Queue] Don't cancel the executed task when scheduling the next run](../../../../changes/bcapps/14135.md) (code change): "Job Queue schedules the next run after a successful recurring run or a retry"
 - [#14485 [Job Queue] Apply Job Timeout to tasks re-created by the dispatcher](../../../../changes/bcapps/14485.md) (code change): "Job Queue entries are now terminated according to their configured Job Timeout"
-- [#14499 Job Queue: resume interrupted finalization on task retry](../../../../changes/bcapps/14499.md) (code change): "Job Queue Dispatcher now resumes interrupted finalization when a task retries"
+- [#14499 Job Queue: resume interrupted finalization on task retry](../../../../changes/bcapps/14499.md) (code change): "Job Queue: resume interrupted finalization on task retry"
 - [#9820 Use ReadCommitted isolation for CalcFields in Job Queue Entry GetXmlContent](../../../../changes/bcapps/9820.md) (code change): "Job Queue Entry GetXmlContent method now uses ReadCommitted isolation when reading"
 - [#148 Add Job Queue reliability and scheduling guidance](../../../../changes/bcquality/148.md) (code change): "Require external side effects in Job Queue handlers to be idempotent"
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../changes/bcquality/237.md) (code change): "Deleting a Job Queue Entry can lose business state"

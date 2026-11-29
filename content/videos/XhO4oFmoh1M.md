@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:58:57.126Z"
   flags: []
 generated:
-  at: "2026-11-04T00:55:39.192Z"
+  at: "2026-11-29T00:44:30.727Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -138,7 +138,9 @@ links:
     - object/page/9807
     - object/page/41
     - object/page/42
-  features: []
+  features:
+    - feature/573363
+    - feature/573370
   topics: []
   localizations: []
   videos: []
@@ -252,10 +254,12 @@ features:
     verified: false
     status_source: video
   - name: Agent Task Pane
-    status: unclear
+    status: ga
     t: 326
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573363"
   - name: Item Availability Page
     status: unclear
     t: 652
@@ -297,10 +301,12 @@ features:
     verified: false
     status_source: video
   - name: Agent Permission Sets
-    status: unclear
+    status: ga
     t: 1309
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573370"
   - name: Agent Profile Configuration
     status: unclear
     t: 1389
@@ -408,7 +414,7 @@ It also covers filtering of irrelevant or harmful emails, the KPI dashboard, and
 |---|---|---|
 | Sales Order Agent | status not stated, demoed | [0:06](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=6s) |
 | Sales Order Agent Configuration | status not stated, demoed | [2:28](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=148s) |
-| Agent Task Pane | status not stated, demoed | [5:26](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=326s) |
+| Agent Task Pane | generally available (roadmap [Manage tasks from all agents in dedicated task pane](../features/573363.md)), demoed | [5:26](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=326s) |
 | Item Availability Page | status not stated, demoed | [10:52](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=652s) |
 | Item Search Across Multiple Tables | status not stated, demoed | [9:10](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=550s) |
 | Automatic Sales Quote Creation | status not stated, demoed | [12:31](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=751s) |
@@ -417,9 +423,11 @@ It also covers filtering of irrelevant or harmful emails, the KPI dashboard, and
 | Sales Order Agent Email Processing | status not stated, demoed | [13:11](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=791s) |
 | Sales Order Agent Natural Language Conversation | status not stated, demoed | [15:13](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=913s) |
 | Agent Email Safety and Relevance Filtering | status not stated, demoed | [16:34](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=994s) |
-| Agent Permission Sets | status not stated, demoed | [21:49](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=1309s) |
+| Agent Permission Sets | generally available (roadmap [Manage agent permissions easier](../features/573370.md)), demoed | [21:49](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=1309s) |
 | Agent Profile Configuration | status not stated, demoed | [23:09](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=1389s) |
 | Agent UI Access Model | status not stated | [20:17](https://www.youtube.com/watch?v=XhO4oFmoh1M&t=1217s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

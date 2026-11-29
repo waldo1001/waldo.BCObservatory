@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -110,6 +110,7 @@ links:
     - video/BofJJPqgrTI
     - video/fy96_jdL1PQ
     - video/hn92Al_x-s8
+    - video/PrGBqzTDsLw
     - video/vLcb31rfZ48
     - video/XLUAuUWtJDw
     - video/z7UTBiCNOo8
@@ -120,7 +121,7 @@ links:
     - post/thinkaboutit-be/7813
     - post/thinkaboutit-be/8096
     - post/thinkaboutit-be/8250
-    - post/yzhums-com/69812
+    - post/yzhums-com/69019
     - post/yzhums-com/76147
     - post/yzhums-com/76205
     - post/yzhums-com/76231
@@ -136,7 +137,7 @@ children: []
 coverage:
   learn: 9
   code: 7
-  video: 8
+  video: 9
   blog: 11
   guideline: 0
 bc_forms:
@@ -198,7 +199,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "table builder for layouts; lifecycle status management for user-defined layouts"
 - [Quick Tip: It’s Time to Move to the Word Add-in Data Picker](../../../../posts/thinkaboutit-be/8096.md) (community post): "New fields inserted via the XML Mapping pane stopped mapping correctly in August 2026"
 - [Business Central 29: Introducing Composite Document Layouts](../../../../posts/thinkaboutit-be/8250.md) (community post): "Composite Document Layouts, a modular approach to Word document layouts"
-- [Dynamics 365 Business Central: How to view excel reports (Excel Layout) directly from the web without downloading files (Excel Online)](../../../../posts/yzhums-com/69812.md) (community post): "Reports with Excel layouts can open in Excel for the web"
+- [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../posts/yzhums-com/69019.md) (community post): "Password protection works for both standard report exports and Attach as PDF"
 - [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../posts/yzhums-com/76147.md) (community post): "Brand document reports with composable layout themes"
 - [Business Central 2026 release wave 2 (BC29): Report layout subtype on Word layouts](../../../../posts/yzhums-com/76205.md) (community post): "Word layout report design introduces a new Subtype property"
 - [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../posts/yzhums-com/76231.md) (community post): "reuse and apply consistent header/footer layouts across document reports"
@@ -208,6 +209,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../../videos/BofJJPqgrTI.md) (video): "Translatable Excel Layouts; Refreshable Excel Reports via Power Query"
 - [Episode 520: Reports, Dashboards, and Scorecards: A Complete Guide to Reporting in Business Central](../../../../videos/fy96_jdL1PQ.md) (video): "Multiple report layouts; RDLC reports and layouts; Word report layouts; Excel report layouts"
 - [What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)](../../../../videos/hn92Al_x-s8.md) (video): "report layouts; word documents; excel reports; metadata; named formulas"
+- [Profiling Your Customers](../../../../videos/PrGBqzTDsLw.md) (video): "Excel layouts for reports"
 - [What's New: Document Reporting (2025 release wave 2)](../../../../videos/vLcb31rfZ48.md) (video): "word layouts; data picker; document reporting; word addin"
 - [What's new in Document Reporting: Word add-in (2026 release wave 2)](../../../../videos/XLUAuUWtJDw.md) (video): "Word add-in; document reporting; data picker; company information"
 - [What's Cooking in Business Central: Excel Reports that Become Generally Available](../../../../videos/z7UTBiCNOo8.md) (video): "Excel Layouts for Built-in Reports; Report Customization in Excel"

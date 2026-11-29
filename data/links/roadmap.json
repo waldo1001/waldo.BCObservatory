@@ -43028,10 +43028,10 @@
     "video/W_gve2ty7VM": {
       "kind": "video",
       "key": "video/W_gve2ty7VM",
-      "hash": "56806f86dd43c94e811fceef4cf674b8a5c31448489068a58dd954c762241f1e",
+      "hash": "b05d0399b73509f0b9b45ee841b0c178fa2abe57f75badf56eefd762804b654a",
       "video_id": "W_gve2ty7VM",
       "title": "What's New: AL-Go for GitHub on Security (2025 release wave 1)",
-      "at": "2026-10-25T12:36:24.182Z",
+      "at": "2026-11-29T00:43:39.689Z",
       "matches": []
     },
     "video/W003w36Isto": {
@@ -43221,10 +43221,10 @@
     "video/Wc8WlLZUCJc": {
       "kind": "video",
       "key": "video/Wc8WlLZUCJc",
-      "hash": "9fa08079bb2d01d3296570515f59836559fb83d012adf3c6fd25082e8ba9b09a",
+      "hash": "98eba423d617f733329d59cba2e5bbfd75bbf98c32105711bce8eee0e74b3244",
       "video_id": "Wc8WlLZUCJc",
       "title": "Infinity Group Internal AI Transformation",
-      "at": "2026-10-30T07:54:44.195Z",
+      "at": "2026-11-29T00:43:40.628Z",
       "matches": []
     },
     "video/weDf53bJOL4": {
@@ -43257,63 +43257,309 @@
     "video/WI_3mjpQ2JU": {
       "kind": "video",
       "key": "video/WI_3mjpQ2JU",
-      "hash": "b7daf0ee712fae1625b7cebbe2d239e9cdeb512dc150900d2bc26f0d5c269457",
+      "hash": "dd41a84e9519495b452433686fadd0a8571c2fa9e8710b9d5331568ad286a33a",
       "video_id": "WI_3mjpQ2JU",
       "title": "What's New: Automated IRS1099 Reporting (2024 release wave 1)",
-      "at": "2026-11-02T00:53:23.152Z",
-      "matches": []
+      "at": "2026-11-29T00:43:50.747Z",
+      "matches": [
+        {
+          "feature": 0,
+          "name": "Redesigned 1099 App",
+          "t": 427,
+          "roadmap_id": "573624",
+          "quote": "Complete redesign of the 1099 reporting functionality moving from the old setup to a new integrated app"
+        },
+        {
+          "feature": 1,
+          "name": "Multi-Year IRS Setup",
+          "t": 487,
+          "roadmap_id": "573624",
+          "quote": "New IRS setup configuration allows users to maintain different setups for different reporting periods"
+        },
+        {
+          "feature": 2,
+          "name": "1099 Forms with Document Headers and Lines",
+          "t": 548,
+          "roadmap_id": "573624",
+          "quote": "1099 forms now include document header and line structure, making it easier to review calculated 1099 data"
+        },
+        {
+          "feature": 3,
+          "name": "1099 Forms History and Retention Policy",
+          "t": 589,
+          "roadmap_id": "573624",
+          "quote": "Users can now maintain historical records of 1099 forms from previous years"
+        },
+        {
+          "feature": 4,
+          "name": "Electronic Filing through IRS Platform",
+          "t": 609,
+          "roadmap_id": "573624",
+          "quote": "Direct electronic filing to IRS through the IRS e-file platform via APIs"
+        },
+        {
+          "feature": 5,
+          "name": "PDF Copy Substitution for 1099 Forms",
+          "t": 670,
+          "roadmap_id": "573624",
+          "quote": "1099 forms can now be generated as PDF copy substitutions on plain paper"
+        },
+        {
+          "feature": 6,
+          "name": "1099 Layout Customization",
+          "t": 706,
+          "roadmap_id": "573624",
+          "quote": "New 1099 layout setup page allows users to add new boxes, configure descriptions"
+        },
+        {
+          "feature": 7,
+          "name": "Automated Email Distribution to Vendors",
+          "t": 777,
+          "roadmap_id": "573624",
+          "quote": "system can automatically send PDF copies via email to vendors"
+        },
+        {
+          "feature": 8,
+          "name": "Manual 1099 Form Printing",
+          "t": 797,
+          "roadmap_id": "573624",
+          "quote": "system can still generate and print 1099 forms on plain paper for manual distribution"
+        },
+        {
+          "feature": 9,
+          "name": "Data Transfer from Legacy 1099 App",
+          "t": 869,
+          "roadmap_id": "573624",
+          "quote": "Feature management allows users to migrate existing 1099 data from the old Business Central app"
+        },
+        {
+          "feature": 10,
+          "name": "Default Data Setup for New Customers",
+          "t": 909,
+          "roadmap_id": "573624",
+          "quote": "New customers can choose to create a fresh setup with default data provided"
+        },
+        {
+          "feature": 11,
+          "name": "IRS Reporting Periods with Configurable Dates",
+          "t": 950,
+          "roadmap_id": "573624",
+          "quote": "Setup of multiple IRS reporting periods with starting and ending dates"
+        },
+        {
+          "feature": 12,
+          "name": "Form Box Configuration with Minimum Amounts",
+          "t": 950,
+          "roadmap_id": "573624",
+          "quote": "Configuration of 1099 form boxes with specific minimum reportable amounts"
+        },
+        {
+          "feature": 13,
+          "name": "Vendor-Specific IRS Setup",
+          "t": 970,
+          "roadmap_id": "573624",
+          "quote": "IRS setup per vendor allowing configuration of different 1099 codes"
+        },
+        {
+          "feature": 14,
+          "name": "Single-Form-Type Document Constraint",
+          "t": 1010,
+          "roadmap_id": "573624",
+          "quote": "Each 1099 document is for one form type only"
+        },
+        {
+          "feature": 15,
+          "name": "Document Status Workflow",
+          "t": 1031,
+          "roadmap_id": "573624",
+          "quote": "1099 documents have configurable status workflow starting with open status"
+        },
+        {
+          "feature": 16,
+          "name": "Plain Paper Substitution Forms",
+          "t": 1072,
+          "roadmap_id": "573624",
+          "quote": "Users no longer need to order preprinted forms from IRS; instead they print"
+        },
+        {
+          "feature": 17,
+          "name": "Configurable IRS Responsible Person Email",
+          "t": 1102,
+          "roadmap_id": "573624",
+          "quote": "Option to configure a specific email address for sending 1099 documents to vendors"
+        },
+        {
+          "feature": 18,
+          "name": "Tax Identification Number Security Masking",
+          "t": 1143,
+          "roadmap_id": "573624",
+          "quote": "Setup option to hide full tax identification numbers on printed forms"
+        },
+        {
+          "feature": 19,
+          "name": "Flexible Form Statement Setup",
+          "t": 1399,
+          "roadmap_id": "573624",
+          "quote": "Customizable form statement setup allowing configuration of print value type"
+        },
+        {
+          "feature": 20,
+          "name": "Editable Form Instructions Setup",
+          "t": 1419,
+          "roadmap_id": "573624",
+          "quote": "Setup page for configuring printing instructions for form headers"
+        },
+        {
+          "feature": 21,
+          "name": "Adjustments Per Reporting Period",
+          "t": 1461,
+          "roadmap_id": "573624",
+          "quote": "Setup of vendor adjustments specific to each reporting period"
+        },
+        {
+          "feature": 22,
+          "name": "Copy Setup from Prior Period",
+          "t": 1501,
+          "roadmap_id": "573624",
+          "quote": "Action to copy all forms, form boxes, vendor configurations from a prior period"
+        },
+        {
+          "feature": 23,
+          "name": "Vendor Form Box Suggest Action",
+          "t": 1583,
+          "roadmap_id": "573624",
+          "quote": "Automated suggestion action to bulk-add vendors to form box setup"
+        },
+        {
+          "feature": 24,
+          "name": "Propagate Vendor Setup to Ledger Entries",
+          "t": 1640,
+          "roadmap_id": "573624",
+          "quote": "Action to propagate vendor form box and IRS code assignments to existing vendor ledger entries"
+        },
+        {
+          "feature": 25,
+          "name": "Vendor Card Form Box Fields",
+          "t": 1741,
+          "roadmap_id": "573624",
+          "quote": "New fields added to vendor card showing miscellaneous code lookup to vendor form box setup"
+        },
+        {
+          "feature": 26,
+          "name": "Form Document Creation from Purchase Invoices",
+          "t": 1875,
+          "roadmap_id": "573624",
+          "quote": "New experience where form documents are created from purchase invoices"
+        },
+        {
+          "feature": 27,
+          "name": "Replace Option for Form Documents",
+          "t": 1895,
+          "roadmap_id": "573624",
+          "quote": "Allows users to recreate existing form documents after modifying vendor ledger entries"
+        },
+        {
+          "feature": 28,
+          "name": "Form Document Line Details and Ledger Entry Lookup",
+          "t": 1933,
+          "roadmap_id": "573624",
+          "quote": "Users can view calculated amounts on form document lines and look up connected vendor ledger entries"
+        },
+        {
+          "feature": 29,
+          "name": "Including 1099 Field on Form Document Lines",
+          "t": 1974,
+          "roadmap_id": "573624",
+          "quote": "Field on form document lines that indicates whether an amount will be included in the 1099 report"
+        },
+        {
+          "feature": 30,
+          "name": "Mark Submitted Action",
+          "t": 2031,
+          "roadmap_id": "573624",
+          "quote": "Temporary solution allowing users to mark form documents as submitted to enable printing"
+        },
+        {
+          "feature": 31,
+          "name": "Print Form Document with Copy Types",
+          "t": 2092,
+          "roadmap_id": "573624",
+          "quote": "Printing functionality allowing users to generate form documents in different copy types"
+        },
+        {
+          "feature": 32,
+          "name": "Edit Instructions Text for Form Documents",
+          "t": 2153,
+          "roadmap_id": "573624",
+          "quote": "Flexible setup page allowing customization of recipient instructions that appear on printed 1099 forms"
+        },
+        {
+          "feature": 33,
+          "name": "Email 1099 Forms to Vendors",
+          "t": 2174,
+          "roadmap_id": "573624",
+          "quote": "Allows sending PDF form documents to vendors via email with consent validation"
+        },
+        {
+          "feature": 34,
+          "name": "Configurable Email Subject and Body for 1099 Forms",
+          "t": 2235,
+          "roadmap_id": "573624",
+          "quote": "IRS form setup page allows customization of email subject line and body"
+        }
+      ]
     },
     "video/WjF_sESaIPo": {
       "kind": "video",
       "key": "video/WjF_sESaIPo",
-      "hash": "f011bfd2a6d884c8eac87666e531dd633754a0ba9dcec5282f4f3f8d6cecfa4d",
+      "hash": "4692f8c26e2deb63ccee0d24cd6a5baedabf2e2890d5784c043c8571cae825be",
       "video_id": "WjF_sESaIPo",
       "title": "Interfrucht GmbH",
-      "at": "2026-10-30T07:54:46.317Z",
+      "at": "2026-11-29T00:43:43.381Z",
       "matches": []
     },
     "video/WL3m2dffwU8": {
       "kind": "video",
       "key": "video/WL3m2dffwU8",
-      "hash": "8c6deb05c030c4e86841f45825bdd8d01b75ca4c154a5d78131a57e971f1ec88",
+      "hash": "7c5d71a65cba4c32535a239427d0143e4f0100041515dff4e8c904264f208e07",
       "video_id": "WL3m2dffwU8",
       "title": "Introducing: New Microsoft Copilot Chat in Business Central (2026 release wave 2)",
-      "at": "2026-10-30T07:54:39.598Z",
+      "at": "2026-11-29T00:43:39.827Z",
       "matches": [
         {
           "feature": 0,
           "name": "Unified Microsoft Copilot Chat",
           "t": 18,
           "roadmap_id": "573362",
-          "quote": "Unified Microsoft Copilot Chat. A new unified Copilot experience"
+          "quote": "Unified Microsoft Copilot Chat experience across Microsoft products"
         },
         {
           "feature": 2,
           "name": "Copilot button in Business Central",
           "t": 92,
           "roadmap_id": "573362",
-          "quote": "Copilot button in Business Central that opens the updated unified Copilot experience"
+          "quote": "Copilot button in the Business Central interface that opens"
         },
         {
           "feature": 3,
           "name": "Copilot question answering on Business Central data",
           "t": 103,
           "roadmap_id": "573362",
-          "quote": "Copilot can answer questions about Business Central data as well as general questions"
+          "quote": "Copilot can answer questions about Business Central data"
         },
         {
           "feature": 4,
           "name": "Side-by-side data viewing with Copilot",
           "t": 162,
           "roadmap_id": "573362",
-          "quote": "Side-by-side data viewing with Copilot. Users can open data side by side with Copilot responses"
+          "quote": "Side-by-side data viewing with Copilot responses"
         },
         {
           "feature": 5,
           "name": "Multi-turn Copilot conversation",
           "t": 162,
           "roadmap_id": "573362",
-          "quote": "Multi-turn Copilot conversation. Users can continue conversations with Copilot"
+          "quote": "Multi-turn Copilot conversation asking follow-up questions"
         }
       ]
     },
@@ -43362,58 +43608,58 @@
     "video/WU2fLjIQSuU": {
       "kind": "video",
       "key": "video/WU2fLjIQSuU",
-      "hash": "244dc3dc186451d63976b47a3f965508529966ea7290772d7fef9dbdfe17b165",
+      "hash": "bccf22b59f2117a6b4005b887ab853e7853f8cf8e3c37c84b657eb338c818095",
       "video_id": "WU2fLjIQSuU",
       "title": "What's New: AL Go for GitHub (2023 release wave 2)",
-      "at": "2026-10-25T12:36:22.529Z",
+      "at": "2026-11-29T00:43:41.127Z",
       "matches": []
     },
     "video/WvG4EOHQuiw": {
       "kind": "video",
       "key": "video/WvG4EOHQuiw",
-      "hash": "385f91caa102ba4aeae23d15205074ecb5642b9f3e6a22fab1eb95c99972218a",
+      "hash": "87d5273268c8ac7020cd536b130a592e908bd20b440ce4074c149bdea82765b9",
       "video_id": "WvG4EOHQuiw",
       "title": "What's New: Field Service Integration to Service Management (2024 release wave 2)",
-      "at": "2026-11-03T00:53:55.962Z",
+      "at": "2026-11-29T00:43:45.454Z",
       "matches": []
     },
     "video/WYd8Qn3wVQQ": {
       "kind": "video",
       "key": "video/WYd8Qn3wVQQ",
-      "hash": "9167c82d10a46dd3db857e93352bd9de4ff37865e7869302ac46c249ecff7b9a",
+      "hash": "2795e577445f6756f989cd78aa4a7f09beda459969cd16d02c978fc003159cbc",
       "video_id": "WYd8Qn3wVQQ",
       "title": "Edit G/L Budgets in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)",
-      "at": "2026-10-30T07:54:41.427Z",
+      "at": "2026-11-29T00:43:39.533Z",
       "matches": []
     },
     "video/WZUQ9X26MLo": {
       "kind": "video",
       "key": "video/WZUQ9X26MLo",
-      "hash": "32d558a2c88c6ea71d15d10d13b2e2a79e446ff18bc73892f8c37e37c13f2867",
+      "hash": "3d8d64093f0cb4fead22a88fb3bea03d063d39f87ad17dad91010e027be5a655",
       "video_id": "WZUQ9X26MLo",
       "title": "What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)",
-      "at": "2026-11-03T00:53:55.371Z",
+      "at": "2026-11-29T00:43:37.278Z",
       "matches": [
         {
           "feature": 0,
           "name": "EUDR item marking on item card",
           "t": 59,
           "roadmap_id": "573251",
-          "quote": "mark items as EUDR relevant and assign commodity classification"
+          "quote": "Dedicated fields on the item card sustainability tab to mark items as EUDR relevant"
         },
         {
           "feature": 1,
           "name": "Lot number certificate information capture",
           "t": 99,
           "roadmap_id": "573251",
-          "quote": "Certificate details captured on the lot number information card"
+          "quote": "Certificate details captured on the lot number information card, including certificate number"
         },
         {
           "feature": 3,
           "name": "Certification information on sales invoices",
           "t": 171,
           "roadmap_id": "573251",
-          "quote": "display certification details on sales invoice layout"
+          "quote": "Ability to display certification details on sales invoice layout, showing lot number, certification schema"
         }
       ]
     },
@@ -43444,17 +43690,17 @@
     "video/X3xygXmgRqU": {
       "kind": "video",
       "key": "video/X3xygXmgRqU",
-      "hash": "64890436443397d2a476b7cb29b6767b2fca78e290b7acde3ebec6a34584825d",
+      "hash": "f734998162a85c602f3a2649d66c6d4a57c7bfb16923ddd6a98a86da7c7e2e90",
       "video_id": "X3xygXmgRqU",
       "title": "How to Set Up Locations in Business Central (2025)",
-      "at": "2026-11-03T00:53:57.347Z",
+      "at": "2026-11-29T00:43:45.190Z",
       "matches": [
         {
           "feature": 8,
           "name": "Direct Transfer",
           "t": 98,
           "roadmap_id": "573347",
-          "quote": "move items between locations all at once without using an intransit location"
+          "quote": "Direct Transfer. Transfer orders can use a direct transfer checkbox"
         }
       ]
     },
@@ -43479,34 +43725,27 @@
     "video/Xc3ISQ7NAaQ": {
       "kind": "video",
       "key": "video/Xc3ISQ7NAaQ",
-      "hash": "0d77db3bb92e39649e98b43b185b7b19105f9b10921f7a8475844f846654af52",
+      "hash": "35440f33b79640a0b2fea58a3c35c1497824a9ed1c0082203e123a67dff14a88",
       "video_id": "Xc3ISQ7NAaQ",
       "title": "What's New: Payables Agent Update (2025 release wave 2)",
-      "at": "2026-10-30T07:54:50.018Z",
+      "at": "2026-11-29T00:43:51.407Z",
       "matches": [
-        {
-          "feature": 5,
-          "name": "Vendor matching improvements",
-          "t": 640,
-          "roadmap_id": "573380",
-          "quote": "Vendor matching improvements. Future enhancement to improve the agent's ability"
-        },
         {
           "feature": 6,
           "name": "Purchase order matching",
           "t": 640,
           "roadmap_id": "573380",
-          "quote": "Purchase order matching. The agent will handle two-way and three-way matching"
+          "quote": "Purchase order matching. The agent will handle two-way and three-way matching with purchase orders"
         }
       ]
     },
     "video/XcQFvNnKpxk": {
       "kind": "video",
       "key": "video/XcQFvNnKpxk",
-      "hash": "c7df22db21d26d90da151ee6f6d8356e986fe71b7bf87860d3d42047c2b977c9",
+      "hash": "910978abdc140ff8dfed5210a970cf43001fad886c1b71bb6db9b71eebb90e87",
       "video_id": "XcQFvNnKpxk",
       "title": "What's New: Performance Testing before Go-Live with Performance Toolkit (2023 release wave 2)",
-      "at": "2026-10-25T12:36:36.049Z",
+      "at": "2026-11-29T00:43:55.456Z",
       "matches": []
     },
     "video/xez5m71_Yig": {
@@ -43521,10 +43760,10 @@
     "video/XGEDwzIZQj4": {
       "kind": "video",
       "key": "video/XGEDwzIZQj4",
-      "hash": "a0f2c93d1b91d0135d59deed709929df2e4fd76a9832c3f28c871ccd8d214bf7",
+      "hash": "80414b684f223c8260f59202cdd73d642d03a30ec0745958bd07f3eedc79c236",
       "video_id": "XGEDwzIZQj4",
       "title": "What's New: BC-Bench (2026 release wave 1)",
-      "at": "2026-10-30T07:54:48.145Z",
+      "at": "2026-11-29T00:43:46.447Z",
       "matches": []
     },
     "video/xh63GaWwZqA": {
@@ -43539,90 +43778,90 @@
     "video/XhO4oFmoh1M": {
       "kind": "video",
       "key": "video/XhO4oFmoh1M",
-      "hash": "3d7ec63ef426adeb0066b6469ae539004d1ed58e17ddda97ecd3b952864a637f",
+      "hash": "611199138be56fc8f81d6924cefe2f186309ad0ed7c007233bdaa43b926695ea",
       "video_id": "XhO4oFmoh1M",
       "title": "Introducing: Sales Order Agent (2025 release wave 1)",
-      "at": "2026-11-03T00:53:58.590Z",
+      "at": "2026-11-29T00:43:56.979Z",
       "matches": [
         {
           "feature": 0,
           "name": "Sales Order Agent",
           "t": 6,
           "roadmap_id": "578068",
-          "quote": "Sales Order Agent. An AI agent that automates the process"
-        },
-        {
-          "feature": 0,
-          "name": "Sales Order Agent",
-          "t": 6,
-          "roadmap_id": "578065",
-          "quote": "Sales Order Agent. An AI agent that automates the process of managing sales team operations"
+          "quote": "An AI agent that automates the process of managing sales team operations"
         },
         {
           "feature": 1,
           "name": "Sales Order Agent Configuration",
           "t": 148,
-          "roadmap_id": "578065",
-          "quote": "Sales Order Agent Configuration. An activation dialog that allows administrators to configure"
+          "roadmap_id": "578068",
+          "quote": "An activation dialog that allows administrators to configure the sales order agent"
         },
         {
           "feature": 2,
           "name": "Agent Task Pane",
           "t": 326,
           "roadmap_id": "573363",
-          "quote": "Agent Task Pane. A view accessible from the Copilot pane where users can see tasks coming in"
+          "quote": "A view accessible from the Copilot pane where users can see tasks coming in"
         },
         {
           "feature": 4,
           "name": "Item Search Across Multiple Tables",
           "t": 550,
-          "roadmap_id": "578065",
-          "quote": "Item Search Across Multiple Tables. The agent searches inventory across multiple data sources"
+          "roadmap_id": "578068",
+          "quote": "The agent searches inventory across multiple data sources including the item table"
         },
         {
           "feature": 5,
           "name": "Automatic Sales Quote Creation",
           "t": 751,
           "roadmap_id": "578068",
-          "quote": "Automatic Sales Quote Creation. The agent automatically creates sales quotes based on customer email requests"
+          "quote": "The agent automatically creates sales quotes based on customer email requests"
         },
         {
-          "feature": 6,
-          "name": "Agent KPIs Dashboard",
-          "t": 306,
-          "roadmap_id": "578065",
-          "quote": "Agent KPIs Dashboard. A dashboard showing key performance indicators for the sales order agent"
+          "feature": 7,
+          "name": "Contact Registration During Processing",
+          "t": 468,
+          "roadmap_id": "578068",
+          "quote": "The agent can notify users when an incoming email is from an unknown contact"
         },
         {
           "feature": 8,
           "name": "Sales Order Agent Email Processing",
           "t": 791,
           "roadmap_id": "578068",
-          "quote": "Sales Order Agent Email Processing. The agent automatically reads inbound emails, scans for items"
+          "quote": "The agent automatically reads inbound emails, scans for items, checks availability"
         },
         {
           "feature": 9,
           "name": "Sales Order Agent Natural Language Conversation",
           "t": 913,
           "roadmap_id": "578068",
-          "quote": "Sales Order Agent Natural Language Conversation. The agent converses with customers in natural language through email"
+          "quote": "The agent converses with customers in natural language through email"
         },
         {
-          "feature": 10,
-          "name": "Agent Email Safety and Relevance Filtering",
-          "t": 994,
-          "roadmap_id": "578065",
-          "quote": "Agent Email Safety and Relevance Filtering. The agent filters inbound emails and tags those"
+          "feature": 11,
+          "name": "Agent Permission Sets",
+          "t": 1309,
+          "roadmap_id": "573370",
+          "quote": "Administrators control agent authorization scope through permission sets"
+        },
+        {
+          "feature": 12,
+          "name": "Agent Profile Configuration",
+          "t": 1389,
+          "roadmap_id": "573372",
+          "quote": "Administrators can assign profiles to agents to control their interaction surface"
         }
       ]
     },
     "video/XJ0JHHQ7GzA": {
       "kind": "video",
       "key": "video/XJ0JHHQ7GzA",
-      "hash": "02e9ebeaa2c01028eb6cfdc94c62b8c251e3ceeca6e5d7e8005a2defa011e581",
+      "hash": "f2ec4724d9939ce9aa4b6438f99693f446b8b34eaf01b54f6efe21db195b5d81",
       "video_id": "XJ0JHHQ7GzA",
       "title": "Comparing Posting Accounts and posting groups between Dynamics SL and Dynamics 365 Business Cent",
-      "at": "2026-11-03T00:53:57.961Z",
+      "at": "2026-11-29T00:43:46.584Z",
       "matches": []
     },
     "video/xJ8gYzvWnTI": {
@@ -43675,17 +43914,17 @@
     "video/XLUAuUWtJDw": {
       "kind": "video",
       "key": "video/XLUAuUWtJDw",
-      "hash": "ec7fe2500c51ea9d0bbce9721079962b2a7996a3d3cfda30c4ee179b377d4388",
+      "hash": "e7f553357ebd0c18216717a37c3bd945bf702557565099fa061cdb8f0ebbe2ab",
       "video_id": "XLUAuUWtJDw",
       "title": "What's new in Document Reporting: Word add-in (2026 release wave 2)",
-      "at": "2026-10-23T23:49:54.974Z",
+      "at": "2026-11-29T00:43:48.097Z",
       "matches": [
         {
           "feature": 0,
           "name": "Company information dataset",
           "t": 29,
           "roadmap_id": "573321",
-          "quote": "Company information dataset. A new pre-populated dataset automatically available"
+          "quote": "A new pre-populated dataset automatically available in all Word layouts containing company data"
         },
         {
           "feature": 2,
@@ -43748,19 +43987,19 @@
     "video/XN8a2zZe2a8": {
       "kind": "video",
       "key": "video/XN8a2zZe2a8",
-      "hash": "f012560086fb41e0bf643aa30834da4af249759134038748ac047cd2c0d6ea01",
+      "hash": "6555525291d15c80f2ca30b3bb4923d7d9fb10cc6ee93b1de3214e232006d5e8",
       "video_id": "XN8a2zZe2a8",
       "title": "Become More Efficient With Background Posting",
-      "at": "2026-10-30T07:54:47.697Z",
+      "at": "2026-11-29T00:43:51.459Z",
       "matches": []
     },
     "video/XNfgf7tCeaw": {
       "kind": "video",
       "key": "video/XNfgf7tCeaw",
-      "hash": "aa301137f9b0f0c3227026db7ee383ecaf7509fd653c8254988ae2748788b966",
+      "hash": "08596c115e8d00a93994262ddd2e8e64b0f8eb81e0581e44f8a78b280bd2c016",
       "video_id": "XNfgf7tCeaw",
       "title": "Overview of Customer and Partner Onboarding Journeys",
-      "at": "2026-10-25T12:36:30.751Z",
+      "at": "2026-11-29T00:43:51.794Z",
       "matches": []
     },
     "video/xqFpiqmXjk0": {
@@ -43802,10 +44041,10 @@
     "video/XYr0xwgpomA": {
       "kind": "video",
       "key": "video/XYr0xwgpomA",
-      "hash": "c5d4e6a637f5e3e9d382c49428985afa4970a51e03b949fad4b2ac58e93cbd22",
+      "hash": "ac49201f57b72838e28d75353e68645c18048792cdb79c5def8bc1f1650333ca",
       "video_id": "XYr0xwgpomA",
       "title": "What's New in Sustainability: Sustainability Journals Approval (2025 release wave 2)",
-      "at": "2026-11-03T00:53:57.590Z",
+      "at": "2026-11-29T00:43:52.455Z",
       "matches": []
     },
     "video/y_8xralhVMM": {
@@ -43937,6 +44176,15 @@
           "quote": "Approval Entries API. API listing all approval entry records showing who approved what and when"
         }
       ]
+    },
+    "video/YBVqwzig8Qc": {
+      "kind": "video",
+      "key": "video/YBVqwzig8Qc",
+      "hash": "cfbed4d07788ca22f375e552e65535844a8caf7fc25a8bc16e5a5b71351cb191",
+      "video_id": "YBVqwzig8Qc",
+      "title": "What probem? I can stop whenever I want! (More Games in AL and Business Central)",
+      "at": "2026-11-29T00:43:57.411Z",
+      "matches": []
     },
     "video/yE6lNV3ALb4": {
       "kind": "video",

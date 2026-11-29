@@ -6,14 +6,39 @@
   "title": "[E-Document] Default legacy PO matching to Ceres with Key Vault override",
   "url": "https://github.com/microsoft/BCApps/pull/14284",
   "published_at": "2026-11-27T11:32:59Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-28T00:12:53.289Z"
+    },
+    "fetched": {
+      "at": "2026-11-29T00:16:46.349Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-11-29T00:16:54.885Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.004588
+    },
+    "linked": {
+      "at": "2026-11-29T00:16:55.037Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0"
+    },
+    "published": {
+      "at": "2026-11-29T00:16:55.041Z",
+      "path": "content/changes/bcapps/14284.md"
     }
   },
   "input_hash": "75b60da9a100e64af08ed7517a26812e5be6a75f:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14284,
@@ -30,6 +55,12 @@
     "community_contribution": false,
     "title_key": "e document default legacy po matching to ceres with key vault override"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-11-28T02:15:29.315Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b4d384b627f2ea91c3abb35dd65c768a4d5014eb2d35105e2d1a43d22b3d258c",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:46:33.213Z"
+  }
 }

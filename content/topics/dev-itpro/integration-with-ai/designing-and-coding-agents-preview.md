@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -216,6 +216,7 @@ links:
   posts:
     - post/aardvarklabs-blog/3097
     - post/aardvarklabs-blog/3348
+    - post/aardvarklabs-blog/4198
     - post/bertverbeek-nl/1219
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
@@ -249,7 +250,7 @@ coverage:
   learn: 23
   code: 0
   video: 10
-  blog: 11
+  blog: 12
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -318,6 +319,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#231 al-agents-review: derive the target BC version from app.json](../../../changes/bcquality/231.md) (code change): "al-agents-review skill now derives the target Business Central version from app.json"
 - [Step-by-Step Guide: Create Agents in AL Code](../../../posts/aardvarklabs-blog/3097.md) (community post): "Building agents in Business Central AL involves creating setup tables"
 - [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../../../posts/aardvarklabs-blog/3348.md) (community post): "secure AI agents in Business Central by implementing restrictive profiles"
+- [Boosting Software Development with AI: Manage Your Agents](../../../posts/aardvarklabs-blog/4198.md) (community post): "Boosting Software Development with AI: Manage Your Agents"
 - [Agents in Business Central – part 1 – the architecture](../../../posts/bertverbeek-nl/1219.md) (community post): "create custom agents that process tasks asynchronously using an orchestrator architecture"
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "create, configure, and register agents programmatically in Business Central using AL"

@@ -6,7 +6,7 @@
   "title": "Obsolete objects and add deprecation notices for PTE upload/install in Extension Management",
   "url": "https://github.com/microsoft/BCApps/pull/10046",
   "published_at": "2026-11-26T14:45:02Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-27T00:13:11.976Z"
@@ -18,6 +18,23 @@
       "al": 26,
       "objects": 24,
       "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-11-29T00:16:54.698Z",
+      "prompt": "extract-change@1",
+      "kind": "obsoletion",
+      "behavior": true,
+      "cost_usd": 0.011111
+    },
+    "linked": {
+      "at": "2026-11-29T00:16:54.874Z",
+      "objects": 24,
+      "unjoined": 2,
+      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0"
+    },
+    "published": {
+      "at": "2026-11-29T00:16:54.883Z",
+      "path": "content/changes/bcapps/10046.md"
     }
   },
   "input_hash": "a751b15368453c5fc15e40bd1a4037b1dee3553f:c1",
@@ -41,5 +58,10 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "82d8fb72ff763c8f3238184add62720083dcd405ada1d6b00692845ee2ff24c7"
+  "output_hash": "17448c69735c9e7676e3d799107c5f196883bf7dfdf78b254cdae069c5e280c5",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:46:25.577Z"
+  }
 }

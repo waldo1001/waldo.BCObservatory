@@ -199,6 +199,17 @@
         }
       ]
     },
+    "change/bcapps/10046": {
+      "kind": "change",
+      "hash": "2529f9c0bdd9cc0b6e9d883945586292202100a13c311cf58a3b93197010c497",
+      "at": "2026-11-29T00:45:46.627Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/administration-center-api_app_management",
+          "reason": "Documents REST API for managing app installations and PTE extension deployments being deprecated."
+        }
+      ]
+    },
     "change/bcapps/10047": {
       "kind": "change",
       "hash": "1af8278222bd98a071cd0ff6cbd248711ee2b4bfe8e92266d23b7f18a4918e1e",
@@ -10058,77 +10069,339 @@
         }
       ]
     },
+    "change/bcapps/13627": {
+      "kind": "change",
+      "hash": "919ae68189178b86f0f141c1ebb6bfc2921c97fd46d474bd59df61b5eba4dba3",
+      "at": "2026-11-29T00:45:46.627Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/check-purchase-amounts",
+          "reason": "Documents amount validation on purchase invoice lines where division by zero error occurs."
+        }
+      ]
+    },
+    "change/bcapps/13628": {
+      "kind": "change",
+      "hash": "d39e83830a3fea27315b38426c0bb643d8ae0b3be33fcc2d32a8a857509eae38",
+      "at": "2026-11-29T00:45:46.627Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-drop-shipment",
+          "reason": "Documents drop shipment purchase order and receipt posting where reference fields were blank."
+        }
+      ]
+    },
     "change/bcapps/13630": {
       "kind": "change",
-      "hash": "a2eca8b3f9858cb6cbec5f304c9e700745b2359f029773f2a80fcfcdd2c954a2",
-      "at": "2026-11-06T00:58:24.813Z",
+      "hash": "f76b041e5ac5acc2107f1e491c3571343f6bd1f4901c394ea07ff5994078a7c0",
+      "at": "2026-11-29T00:45:46.627Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-payment-tolerance-and-payment-discount-tolerance",
-          "reason": "Documents payment tolerance settings for invoices closing with minor payment differences."
+          "reason": "Documents payment tolerance and applies-to ID handling in payment management."
+        }
+      ]
+    },
+    "change/bcapps/13631": {
+      "kind": "change",
+      "hash": "6f2ce2707146186ff41e5e8fd622930629665382f72e96abb215263ce774a84d",
+      "at": "2026-11-29T00:45:46.627Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/ui-extensions-advanced-localization-pack-cz",
+          "reason": "Documents Czech localization for exchange gain/loss posting configuration."
+        }
+      ]
+    },
+    "change/bcapps/13641": {
+      "kind": "change",
+      "hash": "c116329438d81a9a33b3956dd790695b4ecca31f493610ab75c265e7f9d41266",
+      "at": "2026-11-29T00:45:46.627Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
+          "reason": "Documents subcontracting worksheet usage and legacy page migration."
         }
       ]
     },
     "change/bcapps/13642": {
       "kind": "change",
-      "hash": "57c668b20f2700d807cb9a585eca48e07bc68a2d6185c0a2b8387f4ffea36aaa",
-      "at": "2026-11-06T00:58:26.043Z",
+      "hash": "cc42aaf2500f95fca364f42bd82f6c4dbaae525b7712436ed4986e33d599f8bc",
+      "at": "2026-11-29T00:45:46.627Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/walkthrough-setting-up-and-invoicing-sales-prepayments",
-          "reason": "Documents sales prepayment setup and invoicing process where work descriptions matter."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-to-correct-prepayments",
+          "reason": "Documents prepayment credit memo and invoice posting preserving work descriptions."
+        }
+      ]
+    },
+    "change/bcapps/13669": {
+      "kind": "change",
+      "hash": "15498d7f2c327a885ad6cd9de6fd4cd14d4f566ad2e651c2d4f6c78aa4f79217",
+      "at": "2026-11-29T00:45:46.627Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/assembly-how-to-undo-assembly-posting",
+          "reason": "Documents reversing production entry postings with non-base units of measure."
+        }
+      ]
+    },
+    "change/bcapps/13671": {
+      "kind": "change",
+      "hash": "d2685c3869a0bb26d2f12b1ee9328584906da9673397a417bd181a6a3ea3def0",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": []
+    },
+    "change/bcapps/13672": {
+      "kind": "change",
+      "hash": "395babf3c8dfd23a4d78646c852f1a8fabd5e62f001ec16785042ececf4c0ca9",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
+          "reason": "Setup wizard page that covers VAT setup in Expense Agent configuration"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-edit-posted-document",
-          "reason": "Covers editing posted documents, relevant to preserving data on posted prepayment documents."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-setup",
+          "reason": "Documents VAT reclaim settings in expense management setup"
+        }
+      ]
+    },
+    "change/bcapps/13673": {
+      "kind": "change",
+      "hash": "836a819a790b60facaa3664f057644bb99e490a6a0514cf6e7d0003287639985",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": []
+    },
+    "change/bcapps/13674": {
+      "kind": "change",
+      "hash": "13b09a1d2b268e337b8e1dabd3274b49385477223c7f4d40b3438062d62d570d",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
+          "reason": "Documents interim approvers, approval outcomes, and approver management"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports",
+          "reason": "Covers approval workflows, approver assignment, and approval decisions"
+        }
+      ]
+    },
+    "change/bcapps/13676": {
+      "kind": "change",
+      "hash": "d971f520c8593b73498f67b56bf9c7a6c903cff7fcfbc1a7dc4401ffb06525e5",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-how-handling-payment-disputes",
+          "reason": "Documents On Hold status for vendor ledger entries in dispute handling"
+        }
+      ]
+    },
+    "change/bcapps/13679": {
+      "kind": "change",
+      "hash": "e083524f677506bb68be1ad71cda8cabef8530acd68b553fd58cb252cd18f27b",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissions-on-database-objects",
+          "reason": "Documents permission sets and execute permissions on Business Central objects"
+        }
+      ]
+    },
+    "change/bcapps/13680": {
+      "kind": "change",
+      "hash": "08759784c741dea55ffd09d8c7abe65afbe1075b89e48dcaf84e8079ded1d9ce",
+      "at": "2026-11-29T00:45:47.289Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-4404",
+          "reason": "Vendor Top List Excel report that handles vendor numbers"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-4409",
+          "reason": "Customer Top List Excel report that handles customer numbers"
         }
       ]
     },
     "change/bcapps/13690": {
       "kind": "change",
-      "hash": "f0b623af24c80e7485818407908c715c51d0020771b4ca07c22030b2ede22a3c",
-      "at": "2026-11-08T00:57:22.630Z",
+      "hash": "91e85b17a54330294eaf9c6d7503b5e9de4bde745b4a3d3190d9055ec3e020b2",
+      "at": "2026-11-29T00:45:47.289Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports",
-          "reason": "Documents expense report approval workflows that interim approvers affect."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
+          "reason": "Documents interim approver assignment in expense approval workflows"
         }
       ]
     },
     "change/bcapps/13692": {
       "kind": "change",
-      "hash": "497149b7a18fa663e4d479075247de385de2b472bb4c1e8a41ea3f5ae9311459",
-      "at": "2026-11-08T00:57:22.630Z",
+      "hash": "f815a1c3dcce90646fb24cb09141220e449973c741fe9ab65c0e45dad493c2aa",
+      "at": "2026-11-29T00:45:48.491Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-store-document-attachments-externally",
-          "reason": "Documents external file storage including SharePoint for document attachments."
+          "reason": "Covers external file storage configuration including SharePoint for document attachments"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/m365-integration-overview",
+          "reason": "Documents integration with Office apps and Microsoft 365 including SharePoint functionality"
+        }
+      ]
+    },
+    "change/bcapps/13699": {
+      "kind": "change",
+      "hash": "351df59943c0b9e55fedaa6f40d18ea42f915723aaa9d6b1e452cffac3560b27",
+      "at": "2026-11-29T00:45:48.491Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/warehouse-how-to-split-warehouse-activity-lines",
+          "reason": "Procedures for splitting warehouse activity lines during warehouse operations"
+        }
+      ]
+    },
+    "change/bcapps/13704": {
+      "kind": "change",
+      "hash": "135eb643e3fca175da3047d881f4d414fb82ee90a38e30ed26b63cd87ddfd6a8",
+      "at": "2026-11-29T00:45:48.491Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/manufacturing-powerbi-prod-order-routing-gantt",
+          "reason": "Production order routing Gantt report covers production scheduling and routing line details"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000764",
+          "reason": "Prod. Order - Precalc. Time report displays routing times and production order details"
+        }
+      ]
+    },
+    "change/bcapps/13717": {
+      "kind": "change",
+      "hash": "5458b8da7a78368900a3a6f7208ba55c71d5fbd48f5ae7c5aa2f8794dd48f69e",
+      "at": "2026-11-29T00:45:48.491Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Spain/how-to-export-electronic-payments",
+          "reason": "Export electronic payments in Spanish Business Central covering payment export functionality"
+        }
+      ]
+    },
+    "change/bcapps/13720": {
+      "kind": "change",
+      "hash": "7f687004a5552d358f64d6b13c80770a578b82f91b4996a3e5354e404c746ed6",
+      "at": "2026-11-29T00:45:48.491Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/admin-manage-fabric-export",
+          "reason": "Microsoft Fabric mirroring setup controls table synchronization and data export configuration"
         }
       ]
     },
     "change/bcapps/13721": {
       "kind": "change",
-      "hash": "f3b7fde2cd70c7339afc8ba303022c4571cad11282b4b0a9fd35dc4d2349eaa3",
-      "at": "2026-11-08T00:57:22.630Z",
+      "hash": "8026a82e271a25c86f41666ce16a121ce38623b505bfb0f960b7531d1a3a869a",
+      "at": "2026-11-29T00:45:48.491Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
-          "reason": "Documents per diem allowances setup and calculation in expense management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
+          "reason": "Approve expense reports and travel requests with per diem handling workflows"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-travel-requisitions",
-          "reason": "Documents travel request management and approval workflows."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
+          "reason": "Configure per diem and mileage allowances for travel expense reimbursement"
+        }
+      ]
+    },
+    "change/bcapps/13724": {
+      "kind": "change",
+      "hash": "97159e350714869e5a16c8e492bb7a9f76535e681bb1c7242af59bc26db656a5",
+      "at": "2026-11-29T00:45:48.491Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/warehouse-how-to-pick-for-internal-operations-in-advanced-warehousing",
+          "reason": "Picking for production in advanced warehouse configurations with directed put-away and pick"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/warehouse-how-to-put-away-production-output",
+          "reason": "Put away production and assembly output in inventory using warehouse put-aways"
         }
       ]
     },
     "change/bcapps/13725": {
       "kind": "change",
-      "hash": "a81529eff34602e78fef3a999ab778f61ec4248382b0ea6547ac356814bf6f4e",
-      "at": "2026-11-08T00:57:22.630Z",
+      "hash": "7f10356295fdb24efe891e951784841d905a987f4d1f459e8edce285c9f6cc89",
+      "at": "2026-11-29T00:45:48.491Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-average-cost",
-          "reason": "Documents average cost calculation and cost adjustment mechanism in inventory."
+          "reason": "Average cost calculation methodology and cost adjustment through Adjust Cost batch job"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-cost-adjustment",
+          "reason": "Cost adjustment mechanism for processing cost adjustments from sources to recipients"
+        }
+      ]
+    },
+    "change/bcapps/13730": {
+      "kind": "change",
+      "hash": "6851e1f21a3bdb19a220b89a3ab450715af920d7de46b9a8afca940e436307c8",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-create-number-series",
+          "reason": "Documents creating and managing number series for vendors and sequential identification codes."
+        }
+      ]
+    },
+    "change/bcapps/13732": {
+      "kind": "change",
+      "hash": "67cf6278e278420ec5b1d06cf891b582b6dbe0c9da463028673ca327ed45db4e",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-permission-sets",
+          "reason": "Documents generating permission set XML files and packaging into extensions during report filename setup."
+        }
+      ]
+    },
+    "change/bcapps/13739": {
+      "kind": "change",
+      "hash": "65b6e4de8d85e99f8880e257a4c2262690fc571e4f960da60ca842aeb63a5718",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-prices-and-discounts",
+          "reason": "Documents setting up sales and purchase prices and price list activation with duplicate line handling."
+        }
+      ]
+    },
+    "change/bcapps/13757": {
+      "kind": "change",
+      "hash": "0bfd6139785f0877ac742f192a276954e089f87cf628fc830cd55fa76d262909",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-report-localization",
+          "reason": "Documents report localization and language resolution for report filename captions."
+        }
+      ]
+    },
+    "change/bcapps/13759": {
+      "kind": "change",
+      "hash": "2a81655ed38e8c5ecbfa2908cabdc74c79d48a49bceb84963c586136a39046cd",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": []
+    },
+    "change/bcapps/13760": {
+      "kind": "change",
+      "hash": "755aaa539f9962b307c9cbf756e03ecbf104e82c71d23fc6fab269ab3cc5d31a",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "Documents posting approved expense reports and VAT reclaim status verification before posting."
         }
       ]
     },
@@ -10140,6 +10413,114 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/al-agent-tools/al-tool-symbol-search",
           "reason": "Documents semantic search functionality for AL symbols in Business Central."
+        }
+      ]
+    },
+    "change/bcapps/13764": {
+      "kind": "change",
+      "hash": "a4c8938d47c1435da5fae76ae39e2b12f94f1babd4c934398a11fb8c57282d3b",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-query-objects-and-performance",
+          "reason": "Documents SIFT indexes and their management on query objects via the Indexes page part."
+        }
+      ]
+    },
+    "change/bcapps/13765": {
+      "kind": "change",
+      "hash": "625d49a21835b8604c62593bb4a8689259d0741cee4ffb23718e8ae5a92899f6",
+      "at": "2026-11-29T00:45:46.507Z",
+      "picks": []
+    },
+    "change/bcapps/13766": {
+      "kind": "change",
+      "hash": "339affdec50ecffab203ca74d5b6a90ed588bc23bdee2ac846845fb0ae87c13d",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentdownload-event",
+          "reason": "Documents document output handling and report generation artifacts relevant to E-Document MLLM extraction."
+        }
+      ]
+    },
+    "change/bcapps/13778": {
+      "kind": "change",
+      "hash": "9719d49b1a410ab7af8286ca3b268070b22b3402e7cf8a21862ff7fde435fe2f",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/order-planning-create-reserve-supply",
+          "reason": "Documents production order creation through Order Planning, the scenario where component dimensions are populated."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-plan-for-new-demand",
+          "reason": "Documents Order Planning page functionality for manually planning production orders with component handling."
+        }
+      ]
+    },
+    "change/bcapps/13786": {
+      "kind": "change",
+      "hash": "65b6e4de8d85e99f8880e257a4c2262690fc571e4f960da60ca842aeb63a5718",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-prices-and-discounts",
+          "reason": "Documents sales and purchase price list setup and management relevant to Price List activation."
+        }
+      ]
+    },
+    "change/bcapps/13787": {
+      "kind": "change",
+      "hash": "cbc3f3218ced535d0e64528596329393db9311703a0c635cb1ca9b0f077d04b1",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": []
+    },
+    "change/bcapps/13792": {
+      "kind": "change",
+      "hash": "8638c8b366906eb2c0bf9265ce30ab3aea07437471d7572b6fc8ac89dfda67d9",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview",
+          "reason": "Documents Expense Agent capabilities including consumption tracking and billing features."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-ai-consumption",
+          "reason": "Documents AI consumption trace telemetry for tracking Expense Agent consumption data."
+        }
+      ]
+    },
+    "change/bcapps/13801": {
+      "kind": "change",
+      "hash": "fffeba001185bd0e67ec055047ff7d020fce088e35bebcfd86a698becb7ec2a2",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5808",
+          "reason": "Documents Inventory reports showing item data aggregation and analysis by quantity and value."
+        }
+      ]
+    },
+    "change/bcapps/13805": {
+      "kind": "change",
+      "hash": "04f77fdd76b724c8391e4353815edd65ab48af2fe9a73ec64a71cd018b5ad34f",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-use-non-deductible-vat",
+          "reason": "Documents nondeductible VAT on purchase invoices including VAT amount calculations and posting."
+        }
+      ]
+    },
+    "change/bcapps/13807": {
+      "kind": "change",
+      "hash": "691c0070688f2033fc473d8f81780850dc06ba64c91ed732a62280a6d35a375c",
+      "at": "2026-11-29T00:45:47.173Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/vat-reporting",
+          "reason": "Documents VAT reporting in the German version including VAT report page and declarations."
         }
       ]
     },

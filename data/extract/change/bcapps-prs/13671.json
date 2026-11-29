@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13671",
+  "number": 13671,
+  "title": "Expense Agent: configure posting groups per subcategory",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense subcategories can now override posting groups from their parent category, allowing different G/L accounts for hotel rooms, meals, parking, and other subcategory types. The optional posting group field is exposed in setup pages and APIs, with blank values inheriting the category default.",
+  "key_points": [
+    "New optional Posting Group field on Expense Subcategory table that overrides the parent category posting group",
+    "Posting group is exposed in subcategory setup page, preview page, and read-only API",
+    "Financial itemizations split across separate accounts when subcategory override is configured",
+    "Blank posting group field maintains backward compatibility by inheriting category posting group",
+    "Posting groups referenced by subcategories are protected from deletion"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Allow hotel room, meals, parking, and other expense subcategories to use different expense G/L accounts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004542,
+    "changes_in_call": 1
+  }
+}

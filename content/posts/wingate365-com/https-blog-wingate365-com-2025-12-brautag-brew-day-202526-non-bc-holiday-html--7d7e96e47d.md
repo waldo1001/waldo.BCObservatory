@@ -16,7 +16,7 @@ review:
   at: "2026-10-29T22:03:30.374Z"
   flags: []
 generated:
-  at: "2026-10-29T21:55:00.611Z"
+  at: "2026-11-29T00:16:19.301Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -68,7 +68,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-10-29T21:59:52.411Z"
+  probed_at: "2026-11-29T00:39:36.678Z"
 ---
 
 # Brautag / Brew Day 2025/26 (Non-BC Holiday Post)

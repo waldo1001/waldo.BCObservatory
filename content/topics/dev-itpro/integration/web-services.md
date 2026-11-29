@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:51.939Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -325,12 +325,10 @@ links:
   guidelines: []
   changes:
     - change/bcapps/12324
-    - change/bcapps/12606
-    - change/bcapps/8051
-    - change/bcapps/8698
-    - change/bcapps/9737
-    - change/bcapps/9751
-    - change/bcapps/9772
+    - change/bcapps/12326
+    - change/bcapps/14500
+    - change/bcapps/14501
+    - change/bcapps/14650
     - change/bcapps/9784
     - change/bcapps/9796
     - change/bcapps/9872
@@ -400,13 +398,11 @@ This section covers how external systems connect to Business Central through web
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12324 Obsolete Http Web Request Mgt. usage in public API (webhooks, OData)](../../../changes/bcapps/12324.md) (code change): "webhook and OData public APIs by replacing DotNet-based code with native HttpClient"
-- [#12606 Obsolete Http Web Request Mgt. codeunit](../../../changes/bcapps/12606.md) (code change): "Http Web Request Mgt. codeunit and its test are marked obsolete"
-- [#8051 [Edit in Excel] Expose ExternalizeODataObjectName and add Page Control Field publisher](../../../changes/bcapps/8051.md) (code change): "Exposes ExternalizeODataObjectName as public procedure for external apps"
-- [#8698 [E-Documents Core] [Peppol] - Enabling EDI capabilities with E-Documents. PEPPOL Order Response Message Handling](../../../changes/bcapps/8698.md) (code change): "PEPPOL Order Response Message Handling. E-documents now track order responses and acknowledgements"
-- [#9737 [E-Document] Move Data Exchange definitions from labels to app resource files](../../../changes/bcapps/9737.md) (code change): "Move Data Exchange definitions from labels to app resource files"
-- [#9751 Extract invoice date into Invoice Date field and recover due date fro…](../../../changes/bcapps/9751.md) (code change): "Invoice Date field is mapped from extracted invoice date in both ADI and MLLM readers"
-- [#9772 [PA][Pioneer]: Numeric line fields mis-extracted (discount, quantity, unit of measure)](../../../changes/bcapps/9772.md) (code change): "E-Document importer now preserves zero quantities instead of forcing them to 1"
+- [#12324 Obsolete Http Web Request Mgt. usage in public API (webhooks, OData)](../../../changes/bcapps/12324.md) (code change): "Http Web Request Mgt usage is removed from webhook and OData public APIs"
+- [#12326 Migrate Doc. Exchange and OCR service callers off Http Web Request Mgt.](../../../changes/bcapps/12326.md) (code change): "Document Exchange and OCR service codeunits migrate from DotNet Http Web Request Mgt to native HttpClient"
+- [#14500 Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14500.md) (code change): "ZUGFeRD e-document export now writes the line's Description 2"
+- [#14501 29.x: Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14501.md) (code change): "ZUGFeRD export now includes Description 2 field when available"
+- [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../../../changes/bcapps/14650.md) (code change): "E-Document Purchase Draft page is now extensible"
 - [#9784 [E-Document Formats] Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E](../../../changes/bcapps/9784.md) (code change): "Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E"
 - [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
 - [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../../changes/bcapps/9872.md) (code change): "Added missing telemetry event IDs to 21 Session.LogMessage calls in E-Document"

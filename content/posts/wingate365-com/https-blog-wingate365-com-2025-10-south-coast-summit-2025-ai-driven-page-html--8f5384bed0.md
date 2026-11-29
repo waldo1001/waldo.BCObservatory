@@ -20,7 +20,7 @@ review:
   at: "2026-10-29T22:03:33.992Z"
   flags: []
 generated:
-  at: "2026-10-29T21:55:00.611Z"
+  at: "2026-11-29T00:16:19.301Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -114,7 +114,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-10-29T21:59:57.146Z"
+  probed_at: "2026-11-29T00:39:41.379Z"
 ---
 
 # South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365

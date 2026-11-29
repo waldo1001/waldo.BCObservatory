@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14284",
+  "number": 14284,
+  "title": "[E-Document] Default legacy PO matching to Ceres with Key Vault override",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "The legacy E-Document PO Copilot Matching codeunit now defaults to the Ceres deployment (GetGPT56CeresLatest) and accepts an optional Key Vault override limited to gpt-56-ceres-latest or gpt-41-latest. Unsupported override values log an anomaly event and fall back to Ceres.",
+  "key_points": [
+    "Codeunit 6163 updated to use AOAIDeployments.GetGPT56CeresLatest() as the default model",
+    "Key Vault override allows only trimmed, case-insensitive matches for 'gpt-56-ceres-latest' or 'gpt-41-latest'",
+    "Unsupported override values trigger a configuration-anomaly event and fall back to Ceres",
+    "Matching logic, prompts, tools, and telemetry remain unchanged",
+    "Import ordering corrected to maintain CLEAN29 guards and compile cleanly"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004588,
+    "changes_in_call": 1
+  }
+}

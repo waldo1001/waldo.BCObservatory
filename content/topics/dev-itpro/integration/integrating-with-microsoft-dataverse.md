@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,9 +206,10 @@ links:
     - change/bcapps/11626
     - change/bcapps/12196
     - change/bcapps/12261
-    - change/bcapps/12328
     - change/bcapps/13623
+    - change/bcapps/14200
     - change/bcapps/14203
+    - change/bcapps/14211
     - change/bcapps/14400
     - change/bcapps/9127
     - change/bcapps/9322
@@ -276,13 +277,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10753 Cross-environment Master Data synchronization (same tenant)](../../../changes/bcapps/10753.md) (code change): "Cross-environment Master Data Management now allows subsidiary environments to synchronize master data"
 - [#11626 [Master Data Management] Fixing synchronization of contacts, media, date, datetime, source watermarking, permission issue and minor UX issues](../../../changes/bcapps/11626.md) (code change): "Master Data Management synchronization is fixed to handle contacts, media caching, date/datetime values"
 - [#12196 [Master Data Management] Disable cross-env setup action OnPrem and fix field visibility issues](../../../changes/bcapps/12196.md) (code change): "Master Data Management cross-environment setup action is now disabled"
-- [#12261 Stop repeated rescheduling of Dataverse synch jobs on bulk changes](../../../changes/bcapps/12261.md) (code change): "Dataverse synchronization job reschedule logic now checks both the"
-- [#12328 [Master Data Management] Fix usage telemetry and make it emit max once per day](../../../changes/bcapps/12328.md) (code change): "Master Data Management usage telemetry distinguishing cross-environment and same-environment synchronizations"
-- [#13623 [Dataverse] Fix duplicate sales line numbers with automatic recurring lines](../../../changes/bcapps/13623.md) (code change): "creating a Business Central sales order from Dynamics 365 Sales"
-- [#14203 [Dataverse] Use commercial endpoints in Business Central online](../../../changes/bcapps/14203.md) (code change): "Business Central online now always uses commercial Dataverse endpoints regardless of the selected cloud"
-- [#14400 [Master Data Management] User-friendly errors for cross-environment connection and permission failures](../../../changes/bcapps/14400.md) (code change): "HTTP errors are mapped to actionable guidance about source environment names"
-- [#9127 Add Dataverse Cloud endpoints override for sovereign clouds](../../../changes/bcapps/9127.md) (code change): "New interface and enum enable partners to override Dataverse endpoints for sovereign cloud environments"
-- [#9322 [FS Integration] SVCITEM-CUSTASSET mapping ignores "Convert to Customer Asset" flag — every Service Item synced to FS unconditionally](../../../changes/bcapps/9322.md) (code change): "Field Service Integration now respects the Dataverse Product setting Convert to Customer Asset"
+- [#12261 Stop repeated rescheduling of Dataverse synch jobs on bulk changes](../../../changes/bcapps/12261.md) (code change): "Dataverse synchronization job reschedule logic now checks both"
+- [#13623 [Dataverse] Fix duplicate sales line numbers with automatic recurring lines](../../../changes/bcapps/13623.md) (code change): "creating a Business Central sales order from Dynamics 365 Sales could fail with duplicate line numbers"
+- [#14200 Refresh the purchase order match warnings of a draft line as soon as it is edited](../../../changes/bcapps/14200.md) (code change): "Purchase order match warnings now refresh immediately when a draft line is edited"
+- [#14203 [Dataverse] Use commercial endpoints in Business Central online](../../../changes/bcapps/14203.md) (code change): "Business Central online now always uses commercial Dataverse endpoints"
+- [#14211 Bug 659659: [Master Data Management] Fix cross-environment setup wizard UX quirks](../../../changes/bcapps/14211.md) (code change): "Master Data Management setup wizard improves certificate handling"
+- [#14400 [Master Data Management] User-friendly errors for cross-environment connection and permission failures](../../../changes/bcapps/14400.md) (code change): "Cross-environment master data synchronization now provides clear error"
+- [#9127 Add Dataverse Cloud endpoints override for sovereign clouds](../../../changes/bcapps/9127.md) (code change): "enable partners to override Dataverse endpoints for sovereign cloud environments"
+- [#9322 [FS Integration] SVCITEM-CUSTASSET mapping ignores "Convert to Customer Asset" flag — every Service Item synced to FS unconditionally](../../../changes/bcapps/9322.md) (code change): "Service Item synced to FS unconditionally respects the Dataverse Product setting"
 - [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Virtual Tables in Dataverse, supported in Power Pages"
 - [Dynamics 365 Business Central Blog Series: Preview files directly in the web client](../../../posts/yzhums-com/63730.md) (community post): "SharePoint-hosted files; sharepoint integration; document preview"
 - [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../posts/yzhums-com/63916.md) (community post): "Three integration approaches exist: standard connector (scheduled sync), integration tables (CDS TableType), and direct Dataverse API calls."

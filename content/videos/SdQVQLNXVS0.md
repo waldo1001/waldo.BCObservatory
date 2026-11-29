@@ -24,7 +24,7 @@ review:
   at: "2026-10-07T23:00:02.289Z"
   flags: []
 generated:
-  at: "2026-11-28T01:04:10.996Z"
+  at: "2026-11-29T00:44:30.727Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -78,8 +78,7 @@ links:
   objects:
     - object/page/99000852
     - object/page/99000768
-  features:
-    - feature/573345
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -162,12 +161,10 @@ features:
     verified: false
     status_source: video
   - name: Attachments in production order headers and lines
-    status: ga
+    status: unclear
     t: 81
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573345"
+    status_source: video
   - name: Default business posting group in production orders
     status: unclear
     t: 91
@@ -259,14 +256,12 @@ Most items are demoed. Production orders can be moved between statuses in bulk, 
 | Bulk status change for production orders | status not stated, demoed | [0:37](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=37s) |
 | Safety lead time buffer in production orders | status not stated | [0:57](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=57s) |
 | Rescheduling production orders without changing due date | status not stated, demoed | [0:57](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=57s) |
-| Attachments in production order headers and lines | generally available (roadmap [Carry subcontracting instructions into purchase orders](../features/573345.md)), demoed | [1:21](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=81s) |
+| Attachments in production order headers and lines | status not stated, demoed | [1:21](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=81s) |
 | Default business posting group in production orders | status not stated, demoed | [1:31](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=91s) |
 | Improved component availability information | status not stated, demoed | [1:43](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=103s) |
 | Enhanced routing overview and link code updates | status not stated, demoed | [2:00](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=120s) |
 | Item tracking in consumption and output journals | status not stated, demoed | [2:13](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=133s) |
 | Barcode label printing for tracked items | status not stated, demoed | [2:43](https://www.youtube.com/watch?v=SdQVQLNXVS0&t=163s) |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

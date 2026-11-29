@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:45:29.976Z"
   flags: []
 generated:
-  at: "2026-11-28T01:04:10.996Z"
+  at: "2026-11-29T00:44:30.727Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -186,12 +186,10 @@ features:
     verified: false
     status_source: video
   - name: Inventory put-away and pick for partial transfers
-    status: ga
+    status: unclear
     t: 810
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573355"
+    status_source: video
   - name: Quality inspection blocking transfers
     status: unclear
     t: 925
@@ -294,7 +292,7 @@ It then covers transfers: choosing a posting mode for direct transfers, partial 
 | Partial shipment for direct transfer shipment and receipt mode | generally available (roadmap [Post direct transfer orders from warehouse-enabled locations](../features/573347.md)), demoed | [10:45](https://www.youtube.com/watch?v=WACQbAEVOJg&t=645s) |
 | Transfer route specification for direct transfer mode | generally available (roadmap [Post direct transfer orders from warehouse-enabled locations](../features/573347.md)), demoed | [11:09](https://www.youtube.com/watch?v=WACQbAEVOJg&t=669s) |
 | In-transit location for transfers | status not stated, demoed | [12:23](https://www.youtube.com/watch?v=WACQbAEVOJg&t=743s) |
-| Inventory put-away and pick for partial transfers | generally available (roadmap [Use inventory put-aways and picks for subcontracting](../features/573355.md)), demoed | [13:30](https://www.youtube.com/watch?v=WACQbAEVOJg&t=810s) |
+| Inventory put-away and pick for partial transfers | status not stated, demoed | [13:30](https://www.youtube.com/watch?v=WACQbAEVOJg&t=810s) |
 | Quality inspection blocking transfers | status not stated, demoed | [15:25](https://www.youtube.com/watch?v=WACQbAEVOJg&t=925s) |
 | Quality inspection user role permissions | generally available (roadmap [Reduce manual work in quality tests and inspections](../features/573350.md)), demoed | [16:29](https://www.youtube.com/watch?v=WACQbAEVOJg&t=989s) |
 | Quality inspection auto-assignment recommendation | generally available (roadmap [Reduce manual work in quality tests and inspections](../features/573350.md)), demoed | [16:18](https://www.youtube.com/watch?v=WACQbAEVOJg&t=978s) |

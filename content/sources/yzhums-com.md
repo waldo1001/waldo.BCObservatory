@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 407 posts in the knowledge base, 2025-04-28 to 2026-11-26, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 408 posts in the knowledge base, 2025-04-28 to 2026-11-26, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T00:13:11.976Z"
+  at: "2026-11-29T00:16:19.301Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 088f977acdac2096d9d611d524d4527b9b00a7652c2e6e19c066fa5c4d278b24
+  input_hash: abb7d52f6b913c4c1ae699b8f4e37241bf034eb334e3ce6934620f70b4409f33
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -175,6 +175,7 @@ links:
     - post/yzhums-com/68624
     - post/yzhums-com/68075
     - post/yzhums-com/68672
+    - post/yzhums-com/68656
     - post/yzhums-com/68658
     - post/yzhums-com/68731
     - post/yzhums-com/68765
@@ -447,11 +448,11 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 407
+item_count: 408
 footprint:
   systems:
     - id: development
-      weight: 291
+      weight: 293
     - id: administration
       weight: 216
     - id: platform
@@ -500,10 +501,10 @@ footprint:
       weight: 7
     - id: table Sales Line
       weight: 7
+    - id: codeunit Temp Blob
+      weight: 6
     - id: page Vendor Card
       weight: 6
-    - id: codeunit Temp Blob
-      weight: 5
     - id: codeunit Type Helper
       weight: 5
     - id: page Item Ledger Entries
@@ -515,7 +516,7 @@ last_item: "2026-11-26"
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 407 posts in the knowledge base, 2025-04-28 to 2026-11-26, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 408 posts in the knowledge base, 2025-04-28 to 2026-11-26, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -523,7 +524,7 @@ last_item: "2026-11-26"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (291) | al development (67) | table Customer (14) |
+| development (293) | al development (67) | table Customer (14) |
 | administration (216) | bc28 (27) | table Sales Header (12) |
 | platform (204) | bc27 (23) | page Customer Card (10) |
 | sales (89) | customization (23) | page Item Card (9) |
@@ -531,8 +532,8 @@ last_item: "2026-11-26"
 | reporting (77) | release wave 2 (20) | page Customer List (7) |
 |  | on-premises (18) | page Sales Order (7) |
 |  | admin center (16) | table Sales Line (7) |
-|  | al language (16) | page Vendor Card (6) |
-|  | copilot (15) | codeunit Temp Blob (5) |
+|  | al language (16) | codeunit Temp Blob (6) |
+|  | copilot (15) | page Vendor Card (6) |
 |  |  | codeunit Type Helper (5) |
 |  |  | page Item Ledger Entries (5) |
 
@@ -542,7 +543,7 @@ Items per quarter, oldest first:
 
 - 2025-Q2: **************************************** 50
 - 2025-Q3: **************************************** 68
-- 2025-Q4: **************************************** 58
+- 2025-Q4: **************************************** 59
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71

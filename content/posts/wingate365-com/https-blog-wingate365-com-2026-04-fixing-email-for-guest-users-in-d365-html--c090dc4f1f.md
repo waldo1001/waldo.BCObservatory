@@ -20,7 +20,7 @@ review:
   at: "2026-10-29T22:03:30.374Z"
   flags: []
 generated:
-  at: "2026-10-29T21:55:00.611Z"
+  at: "2026-11-29T00:16:19.301Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -98,7 +98,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-10-29T21:59:48.898Z"
+  probed_at: "2026-11-29T00:39:33.182Z"
 ---
 
 # Fixing Email for Guest Users in D365 Business Central

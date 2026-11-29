@@ -6,7 +6,7 @@
   "title": "[29.x]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.",
   "url": "https://github.com/microsoft/BCApps/pull/14105",
   "published_at": "2026-11-27T04:42:30Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-28T00:12:53.289Z"
@@ -18,6 +18,23 @@
       "al": 14,
       "objects": 10,
       "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-11-29T00:16:52.462Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004812
+    },
+    "linked": {
+      "at": "2026-11-29T00:16:52.632Z",
+      "objects": 10,
+      "unjoined": 4,
+      "commit": "baedf68df311071024c0711fde8b1fbac33ec290"
+    },
+    "published": {
+      "at": "2026-11-29T00:16:52.639Z",
+      "path": "content/changes/bcapps/14105.md"
     }
   },
   "input_hash": "0c54f0fb8c232bd1e2f89663d18d1dbb59fab150:c1",
@@ -41,5 +58,10 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6365954953f7c6d63683f6f1489a010892df157f8d1f785482234256d3efafac"
+  "output_hash": "d4a888844077b1d23ba26f4b7f54a136bfae2594382f3f946ac5e12b8c429aea",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-29T00:46:33.213Z"
+  }
 }

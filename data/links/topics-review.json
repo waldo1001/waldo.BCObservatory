@@ -190,6 +190,38 @@
         "at": "2026-10-07T16:29:27.015Z"
       }
     },
+    "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to/microsoft-fabric-preview": {
+      "post/demiliani-com/15981@332050469cf4e869": {
+        "verdict": "keep",
+        "reason": "Covers Business Central data mirroring to Fabric: the setup, the Fabric capacity it needs and its costs, which is the subject of this section.",
+        "at": "2026-11-29T00:45:57.884Z",
+        "v": 2
+      },
+      "post/waldo-be/318707@6c18fe42b5483235": {
+        "verdict": "keep",
+        "reason": "Discusses native Fabric mirroring in preview, the Fabric integration app and its monitoring pages, all of which this section documents.",
+        "at": "2026-11-29T00:45:57.884Z",
+        "v": 2
+      },
+      "post/yzhums-com/77184@1846b2fd2a883b2e": {
+        "verdict": "keep",
+        "reason": "Gives detailed setup and troubleshooting steps for mirroring Business Central data to Fabric.",
+        "at": "2026-11-29T00:45:57.884Z",
+        "v": 2
+      },
+      "video/7lxkboRGw28@2f9a4854c4c1ee39": {
+        "verdict": "keep",
+        "reason": "Mostly about Power BI apps, but it also demonstrates mirroring to Fabric and setting up the mirrored database, which this section documents.",
+        "at": "2026-11-29T00:45:57.884Z",
+        "v": 2
+      },
+      "video/kOCiyVql0go@cc0c754dba7a7566": {
+        "verdict": "keep",
+        "reason": "Microsoft's introduction to the Fabric integration, covering mirroring, monitoring and permissions, which matches this section directly.",
+        "at": "2026-11-29T00:45:57.884Z",
+        "v": 2
+      }
+    },
     "topic/business-central/analytics-business-intelligence-and-repo/built-in-reports/finance": {
       "video/jricCM_04H4@af8c1572772f40c4": {
         "verdict": "keep",
@@ -244,136 +276,76 @@
       }
     },
     "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts": {
-      "post/yzhums-com/76231@1b4cbf7d4625abc9": {
-        "verdict": "keep",
-        "reason": "Covers reusable header/footer pieces and the new Subtype field on Word layouts, which are part of report layout design.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "post/yzhums-com/76763@364a862f2a91ff4e": {
-        "verdict": "keep",
-        "reason": "Shows how to copy and then customize report layouts on the Report Layouts page, which is part of working with layouts.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/-vdhfNMNZQk@bbe7afb04c2ac108": {
-        "verdict": "keep",
-        "reason": "Demonstrates composite document layouts (body, theme and header-footer), which is a report layout capability.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/1ft4o9lQzsU@8080a420e7126b95": {
-        "verdict": "keep",
-        "reason": "Walks through developing Excel report layouts, from the data contract to refreshable reports.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/BofJJPqgrTI@c0db061a5384c7fa": {
-        "verdict": "keep",
-        "reason": "Covers Excel layout features for developers, such as the metadata worksheet and translatable layouts.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/hn92Al_x-s8@0b8efc57607d6620": {
-        "verdict": "keep",
-        "reason": "Covers developer reporting features for layouts: exporting the Word report schema, creating blank layouts and layout lifecycle telemetry.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/mS6NDhj20yI@131879ac7f0154e9": {
-        "verdict": "keep",
-        "reason": "Covers designing document layouts with the Word add-in data picker and managing layout lifecycle.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
-        "verdict": "drop",
-        "reason": "The video is about onboarding and customer profiling, and Excel layouts appear only as a passing mention.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/vLcb31rfZ48@dc7434b09f901ead": {
-        "verdict": "keep",
-        "reason": "Covers building Word layouts with the Word add-in data picker, fields and repeaters.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/XLUAuUWtJDw@58e19e4f16f34241": {
-        "verdict": "keep",
-        "reason": "Covers Word add-in design controls, themes and header-footer templates used to build document layouts.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
-      "video/z7UTBiCNOo8@4dd7107140d29097": {
-        "verdict": "keep",
-        "reason": "Covers Excel layouts for built-in reports and how to customize them in Excel.",
-        "at": "2026-11-23T00:56:11.245Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/2271@de7854386541a124": {
         "verdict": "keep",
         "reason": "Explains RDLC layout fundamentals and editing layouts with Report Builder.",
-        "at": "2026-11-23T00:56:13.381Z",
-        "v": 2
-      },
-      "post/bccaptain-com-au/https://bccaptain.com.au/2026/11/22/bc-word-layout-mcp-2-1-0/@c38981ce498856a0": {
-        "verdict": "keep",
-        "reason": "Tool that edits Word report layouts, including themes and conditional text.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/miljan-rs/698@bec4356f9f787950": {
         "verdict": "keep",
-        "reason": "Covers page break techniques in Word report layouts.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Covers page break design in Word report layouts.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@9e099687770af155": {
         "verdict": "keep",
-        "reason": "Walks through composite Word layouts with AL Subtype, HeaderFooterPart and ThemePart properties.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Walks through building composite Word layouts in AL and the UI.",
+        "at": "2026-11-29T00:46:13.761Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
+        "verdict": "keep",
+        "reason": "Covers the Word add-in data picker and table builder used to build layouts.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/thinkaboutit-be/7920@5794d3d99a4f73cf": {
         "verdict": "drop",
-        "reason": "General release roundup; layout lifecycle statuses are only a passing admin-side mention.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Release roundup mostly about Expense Agent; only mentions admin layout statuses, not layout development.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/thinkaboutit-be/8096@af9a75e67b746936": {
         "verdict": "keep",
-        "reason": "Practical guidance on inserting fields into Word layouts with the Word add-in data picker.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Advises on Word layout field mapping using the add-in data picker versus the XML Mapping pane.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/thinkaboutit-be/8250@4d0d426b1ccd0819": {
         "verdict": "keep",
-        "reason": "Introduces composite Word document layouts, a layout design model.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Introduces composite Word document layouts, a layout design capability.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/yzhums-com/69019@2093bd6814c10a11": {
+        "verdict": "keep",
+        "reason": "OnPreRendering trigger affects how report output is rendered; related to layout rendering development.",
+        "at": "2026-11-29T00:46:13.761Z",
+        "v": 2
+      },
+      "post/yzhums-com/69812@42a528337b3e1020": {
         "verdict": "drop",
-        "reason": "About PDF password protection through the OnPreRendering trigger, not about designing layouts.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "About viewing Excel report output via OneDrive setup, not developing layouts.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/yzhums-com/69896@8073357e89ccd37f": {
         "verdict": "drop",
-        "reason": "Mainly about getting Notes data into a report extension, which the datasets sibling covers better.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "About adding Record Link data through report extension datasets, better fit for the dataset section.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/yzhums-com/76147@b9cb3ba829ead137": {
         "verdict": "keep",
-        "reason": "Covers report themes and layout subtypes for Word layouts.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Covers report themes as composable Word layout parts.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       },
       "post/yzhums-com/76205@ee3ec203d4776f87": {
         "verdict": "keep",
-        "reason": "Explains the new Subtype property on Word layouts used in layout development.",
-        "at": "2026-11-23T00:56:13.381Z",
+        "reason": "Explains the new Word layout Subtype property for composite layouts.",
+        "at": "2026-11-29T00:46:13.761Z",
         "v": 2
       }
     },
@@ -4250,128 +4222,128 @@
     "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr": {
       "video/06vgkq2EXmA@415e929b6b56e8ad": {
         "verdict": "keep",
-        "reason": "Explains how Copilot Chat in Business Central works inside: intent detection, data grounding and multi-turn conversation.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Explains how Copilot Chat in Business Central works inside: intent detection, data grounding and safety. That is the chat experience this section documents.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
-      "video/2isrH3RcSK8@96278b9fcbfa908f": {
+      "video/2isrH3RcSK8@35cd1d29540a4a99": {
         "verdict": "keep",
-        "reason": "The launch event covers Copilot Chat for data questions and its support for multiple languages, among many other topics.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "This broad launch recording covers Copilot Chat for data questions, its multilingual support and Copilot being on by default, which are part of this section's subject.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
-      "video/BofJJPqgrTI@c0db061a5384c7fa": {
+      "video/BofJJPqgrTI@4894d7fc955b1107": {
         "verdict": "drop",
-        "reason": "About Excel report layouts and Excel's own Copilot, not Copilot Chat in Business Central.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "It is about Excel report layouts and Excel's own Copilot, not Microsoft Copilot in Business Central.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
       "video/lNASlydCidI@f18c09cb8ec277f1": {
         "verdict": "drop",
-        "reason": "About the developer toolkit for building your own AI features, which this section does not document.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "It is a developer toolkit for building generative AI features (prompt dialog, AI module), not the Copilot user experience this section documents.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
       "video/mhfjycxWTyY@c13bac69b1be408f": {
         "verdict": "keep",
-        "reason": "Directly about the new Microsoft Copilot Chat experience in Business Central, including licensing and how admins turn it on.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Covers the new Microsoft Copilot Chat experience in Business Central, including the admin settings and licensing for it.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
       "video/TSLXzbeyE7Y@115b88135d2b7633": {
         "verdict": "keep",
-        "reason": "Demonstrates the new Microsoft Copilot Chat in Business Central answering sales and setup questions.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Demonstrates using the new Microsoft Copilot Chat in Business Central for sales analysis and setup tasks.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
-      "video/V7NgFOIcGgM@33fa3f6007423f1b": {
+      "video/V7NgFOIcGgM@531b8b7c4ca53dbf": {
         "verdict": "keep",
-        "reason": "Explains how the new Copilot Chat works, including permissions, citations and the settings that control it.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Explains how the new Microsoft Copilot Chat works: tools, citations, permissions and how it is controlled.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
       "video/wBx8TkIHJ04@dc3d2b8dd84c6624": {
         "verdict": "keep",
-        "reason": "Introduces Copilot Chat in Business Central, including multi-turn conversations and permission-based data access.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Introduces Copilot Chat in Business Central, with multi-turn conversations and permission-based access to data.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
       "video/WL3m2dffwU8@875181de76274573": {
         "verdict": "keep",
-        "reason": "Introduces the unified Microsoft Copilot Chat in Business Central and how it answers questions about Business Central data.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Introduces the unified Microsoft Copilot Chat in Business Central and its question answering on Business Central data.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
-      "video/YX9UfUF0EsA@8d0160ba05894eb6": {
+      "video/YX9UfUF0EsA@59354e3647ff5480": {
         "verdict": "keep",
-        "reason": "Covers M365 Copilot Chat in Business Central, including licensing, admin setup, permissions and data access.",
-        "at": "2026-11-22T00:56:34.285Z",
+        "reason": "Presents M365 Copilot Chat in Business Central, covering data access, permissions, admin configuration and licensing.",
+        "at": "2026-11-29T00:46:03.830Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3496@6eeadec8a4c6e41b": {
         "verdict": "drop",
-        "reason": "Covers Microsoft 365 Copilot Cowork skills, which this section doesn't document; it isn't the Business Central chat.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Copilot Cowork skills are a Microsoft 365 Copilot capability, not the Copilot chat in Business Central.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/demiliani-com/12439@560f52bcca4c1aad": {
         "verdict": "drop",
-        "reason": "The Summary FactBox belongs to the Summarize (preview) section beside this one.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "The Summary FactBox is documented by the sibling Summarize (preview) section.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@0690ec4825bfeb69": {
         "verdict": "keep",
-        "reason": "Explains the unified Copilot chat in Business Central, including licensing and how admins turn it on.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Covers the unified Microsoft Copilot chat in Business Central and how to enable it.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8342@4a230f2efa38bf14": {
+      "post/thinkaboutit-be/8342@3ff8d6091deec1f5": {
         "verdict": "keep",
-        "reason": "Explores the new Microsoft Copilot chat in Business Central 29, including its data sources, permissions and how to check answers.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Explores the new Microsoft Copilot chat in BC29, including permissions and verifying answers.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/thinkaboutit-be/8348@6c35f85cccb4784c": {
         "verdict": "keep",
-        "reason": "Edit with Copilot adds natural-language actions to the Copilot chat in Business Central, so it's related to this section.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Edit with Copilot extends the Copilot experience in Business Central to acting on records in natural language.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/yzhums-com/65164@58b70bb97b57d7c9": {
         "verdict": "drop",
-        "reason": "Ask Learn is an assistant on the Microsoft Learn site, not a Business Central capability.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Ask Learn is an AI assistant on the Microsoft Learn website, not a Copilot feature inside Business Central.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/yzhums-com/65781@c7a43bd0a11dba53": {
         "verdict": "keep",
-        "reason": "Covers the Copilot chat in Business Central explaining installed add-on apps; this is the older chat the new one replaces, and no section beside this one documents it.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Covers the Copilot chat answering questions about installed add-on apps, the predecessor of this chat experience.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/yzhums-com/67542@63d1f73752e6bba5": {
         "verdict": "keep",
-        "reason": "Covers improvements to the Copilot chat in Business Central: more languages, finding data in plain language, and task help.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Covers the Copilot chat's abilities to find data, give task help and explain fields, which this section's experience carries forward.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
       "post/yzhums-com/67675@4367633bdb1dbcd3": {
         "verdict": "drop",
-        "reason": "Covers a general change to resizing side panes, not the Copilot chat capability this section documents.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "About resizing side panes in general; pane widths aren't what this section documents.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
-      "post/yzhums-com/75811@dee39f6485728482": {
+      "post/yzhums-com/75811@ffb4672174d40231": {
         "verdict": "keep",
-        "reason": "Directly covers turning on and using the unified Microsoft Copilot chat in Business Central 29.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Directly describes enabling and using the unified Microsoft Copilot chat in BC29.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       },
-      "post/yzhums-com/77170@644b4d8d294e3869": {
+      "post/yzhums-com/77170@95af7ec1608b2f30": {
         "verdict": "keep",
-        "reason": "Discusses the licensing for Copilot in Business Central and the unified chat built into Business Central 29.",
-        "at": "2026-11-22T00:56:39.258Z",
+        "reason": "Covers Copilot licensing bundles and Copilot built into Business Central, which ties to the section's license benefits.",
+        "at": "2026-11-29T00:46:09.434Z",
         "v": 2
       }
     },
@@ -9461,82 +9433,64 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/importing-and-exporting-data": {
-      "post/aardvarklabs-blog/1826@4a9c30dc06ccffd2": {
+      "post/aardvarklabs-blog/2202@61e5cfc619db4369": {
         "verdict": "keep",
-        "reason": "Shows how to parse JSON into AL code and export records as JSON through streams, which is importing and exporting data.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Demonstrates importing Excel data in AL using Excel Buffer and a staging table.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/2204@e6224d12f9134d4d": {
+      "post/aardvarklabs-blog/2603@855e8b60037ba0fc": {
         "verdict": "keep",
-        "reason": "Shows how to import CSV files in AL using UploadIntoStream and a staging table.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Shows parsing and importing delimited header/detail files with AL.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/2603@9f2756f38c78832f": {
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4218333995173748236@5c19cec6b7bb078f": {
         "verdict": "keep",
-        "reason": "Shows how to import delimited files with header and detail records in AL.",
-        "at": "2026-11-13T00:58:40.542Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2838@bc19963bb21ddd6b": {
-        "verdict": "keep",
-        "reason": "Shows how to import multi-tab Excel files in AL code.",
-        "at": "2026-11-13T00:58:40.542Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2866@ad0fbd69fadaf746": {
-        "verdict": "keep",
-        "reason": "Shows how to import XML files into custom tables with AL code, and mentions XMLports.",
-        "at": "2026-11-13T00:58:40.542Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3631@faa854679a128fec": {
-        "verdict": "keep",
-        "reason": "Brings files into Business Central through a BLOB table so they can be parsed and imported, and also pushes files back out.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Developer guide to exporting data to CSV with CSV Buffer in AL.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-82-excel-buffer-character-limit/@4595d09b714a6398": {
         "verdict": "keep",
-        "reason": "Covers a 250-character limit in Excel Buffer that can make Excel exports from AL fail.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Covers an Excel Buffer limitation that affects AL data export.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2026/04/trying-out-github-copilot-agent-for.html@9f6b3402fad55cc6": {
-        "verdict": "drop",
-        "reason": "Its subject is using GitHub Copilot agents to check CSV files, not importing or exporting data in AL.",
-        "at": "2026-11-13T00:58:40.542Z",
-        "v": 2
-      },
-      "post/yzhums-com/63762@7d6a2acc5b5bc04d": {
+      "post/yzhums-com/63762@ae8d0709df3f5975": {
         "verdict": "keep",
-        "reason": "Index of a blog series on import and export methods, including XMLports, Excel Buffer and CSV files.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Series covering import/export methods including XMLports, Excel and CSV buffers.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
       "post/yzhums-com/65326@48449cb68de280af": {
         "verdict": "keep",
-        "reason": "Uses a custom XMLport to bulk import CSV data into a system table.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Bulk import via a custom XMLport with CSV format in AL.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
-      "post/yzhums-com/65426@af78a7e7f76b838d": {
+      "post/yzhums-com/65426@090ef5b44e849b6f": {
         "verdict": "keep",
-        "reason": "Uses an XMLport and an OutStream to import long text into Blob fields from external files.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Explains importing long text via XMLport and compares it with Excel/CSV Buffer limits.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
-      "post/yzhums-com/68672@16648031ef380a70": {
+      "post/yzhums-com/66461@53121762f10ee02c": {
         "verdict": "keep",
-        "reason": "Index of articles on importing and exporting table data as CSV files.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "Helper for cleaning file names when exporting files from AL; works directly with export.",
+        "at": "2026-11-29T00:46:01.426Z",
+        "v": 2
+      },
+      "post/yzhums-com/68672@f3939f3ddee4e920": {
+        "verdict": "keep",
+        "reason": "Index of posts on importing and exporting CSV data in Business Central.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       },
       "video/Ug_uM59DRRE@646917f6e1d49b29": {
         "verdict": "drop",
-        "reason": "Its subject is the Contoso demo data framework; configuration packages only come up in passing.",
-        "at": "2026-11-13T00:58:40.542Z",
+        "reason": "About building demo data with the Contoso framework, not about AL data import/export.",
+        "at": "2026-11-29T00:46:01.426Z",
         "v": 2
       }
     },
@@ -11179,94 +11133,88 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central": {
-      "post/aardvarklabs-blog/2759@5ed95368f7334ba4": {
+      "post/aardvarklabs-blog/1816@51e1277de707eaaf": {
         "verdict": "keep",
-        "reason": "Builds a Copilot capability in AL with a PromptDialog page and Azure OpenAI, which is exactly what extending Copilot covers.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Shows how to build a Copilot capability in AL using Azure OpenAI and a prompt UI.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/2965@d2bf757344173418": {
+      "post/aardvarklabs-blog/2759@9372b0a4a18dc232": {
         "verdict": "keep",
-        "reason": "Builds AI features in AL using Business Central's managed AI resource, which falls under developer extension of Copilot/AI.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Builds a PromptDialog Copilot experience in AL, which is the Copilot UX the section documents.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
-      "post/demiliani-com/12927@564448969ad4db99": {
+      "post/thinkaboutit-be/8204@2471d3c14e2a90cf": {
         "verdict": "keep",
-        "reason": "Explains how an extension adds its documentation to Copilot Chat through the app.json help setting, a form of extending Copilot.",
-        "at": "2026-11-12T00:54:50.832Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3585@5064168e4ed6fbc3": {
-        "verdict": "keep",
-        "reason": "Describes an extension built with Microsoft's Copilot capability tools for AL, including system prompts and Azure OpenAI setup.",
-        "at": "2026-11-12T00:54:50.832Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3605@671e0072eccfd4bd": {
-        "verdict": "keep",
-        "reason": "A partner-built Copilot extension for the Planning Worksheet, showing how Copilot is extended in Business Central.",
-        "at": "2026-11-12T00:54:50.832Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3630@dbcf5dd0f6c91453": {
-        "verdict": "keep",
-        "reason": "A custom Copilot extension using Azure OpenAI with predefined prompts and JSON output, illustrating how to build a Copilot capability.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Covers Microsoft-managed Azure OpenAI resources for developers building Copilot extensions.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "post/yzhums-com/67462@7326f70831dc1c68": {
         "verdict": "keep",
-        "reason": "Covers setting the billing type in RegisterCapability/ModifyCapability, part of registering a Copilot capability in AL.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Covers how developers set the billing type when registering Copilot capabilities in AL.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "video/7SSNcUMFtCw@3c48524ce85d7ab2": {
         "verdict": "keep",
-        "reason": "Covers developer tools for AI resources, managed authorization and Azure OpenAI deployments used when building Copilot extensions.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Covers developer AI resources, authorization and deployment patterns for Copilot extensions.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
-      "video/jdevJbGgB-k@cf8174533d95244f": {
+      "video/jdevJbGgB-k@3b95c296c2040e38": {
         "verdict": "keep",
-        "reason": "Discusses developing AI in Business Central with the developer toolkit, prompting techniques and testing.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Covers developing Copilot features in BC with the AI toolkit, prompting and testing.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "video/lNASlydCidI@f18c09cb8ec277f1": {
         "verdict": "keep",
-        "reason": "Demonstrates the PromptDialog page type, the AI module and capability registration used to build Copilot experiences.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Demonstrates the PromptDialog page type, system actions and the AI module for building Copilot UX.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "video/MNwTt06ZxwY@84b9b76fb70d705a": {
         "verdict": "keep",
-        "reason": "Covers building agents in AL, including the Copilot capability feature gate and AI test tooling related to testing Copilot capabilities.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Covers the Copilot capability feature gate and the AI test toolkit for testing AI features in AL.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "video/NE7NIjpkX3c@2e5bec9bf8a81635": {
         "verdict": "keep",
-        "reason": "Practical guidance on preparing Copilot extensions, including prompt engineering, test automation and function calling.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Gives practical guidance on preparing Copilot extensions, including test automation and validation.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "video/qP0id91bIlA@b03f67d5924fede0": {
         "verdict": "keep",
-        "reason": "Covers designing the Copilot user experience with the prompt dialog, matching the Build Copilot user experience subtopic.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Covers designing Copilot UX with the prompt dialog page type and its system actions.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
-      "video/sv1utmneaXA@8b1176fdcec643ca": {
+      "video/sv1utmneaXA@1ee66df1a8733a3e": {
         "verdict": "keep",
-        "reason": "Shows how to extend Copilot Chat with an app's documentation through the app.json help property.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Shows how partners extend Copilot Chat with their app documentation; a related way to extend Copilot.",
+        "at": "2026-11-29T00:46:09.554Z",
+        "v": 2
+      },
+      "video/UgagVZVKCso@c8c07512c41c96bb": {
+        "verdict": "keep",
+        "reason": "Shares partner lessons on building Copilot features, prompt engineering and automated testing.",
+        "at": "2026-11-29T00:46:09.554Z",
+        "v": 2
+      },
+      "video/V7NgFOIcGgM@531b8b7c4ca53dbf": {
+        "verdict": "keep",
+        "reason": "Explains Copilot Chat, including extension guidelines and capability controls relevant to extending Copilot.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       },
       "video/ytYKvn2MiGs@4f05883f6bec6557": {
         "verdict": "keep",
-        "reason": "Directly about extending Copilot with AL code: prompt dialog, function calling, token counting and the AI module.",
-        "at": "2026-11-12T00:54:50.832Z",
+        "reason": "Directly covers extending Copilot in AL: prompt dialogs, function calling and token counting.",
+        "at": "2026-11-29T00:46:09.554Z",
         "v": 2
       }
     },
@@ -11922,6 +11870,50 @@
         "verdict": "keep",
         "reason": "It gives step-by-step setup and troubleshooting for Business Central data mirroring to Fabric.",
         "at": "2026-11-26T01:03:09.983Z",
+        "v": 2
+      }
+    },
+    "topic/dev-itpro/integration/integrating-with-microsoft-fabric/integrating-with-microsoft-copilot-studi": {
+      "post/aardvarklabs-blog/1818@77cc6965c4a0af4a": {
+        "verdict": "keep",
+        "reason": "It walks through building a Copilot Studio agent that uses the Business Central connector's Find Records tool.",
+        "at": "2026-11-29T00:46:00.018Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/12682@a8ed3154f01d1017": {
+        "verdict": "keep",
+        "reason": "The AboutText property sets the tool descriptions Copilot Studio reads when it connects to Business Central APIs through MCP.",
+        "at": "2026-11-29T00:46:00.018Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7797@7ee0656dce168aca": {
+        "verdict": "drop",
+        "reason": "It's a list of all the launch sessions, and Copilot Studio integration is only one item named in passing.",
+        "at": "2026-11-29T00:46:00.018Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7977@7fa37c9d1e203bae": {
+        "verdict": "drop",
+        "reason": "This roundup of the 28.2 update doesn't cover Copilot Studio integration at all.",
+        "at": "2026-11-29T00:46:00.018Z",
+        "v": 2
+      },
+      "video/6Zb7VAvLVm4@bc4464bb059e30ef": {
+        "verdict": "keep",
+        "reason": "It demonstrates the Copilot Studio connector for Business Central and Copilot Studio's generative AI mode.",
+        "at": "2026-11-29T00:46:00.018Z",
+        "v": 2
+      },
+      "video/GK6hM-nBYZk@4860913eeb496a13": {
+        "verdict": "keep",
+        "reason": "The video is directly about Business Central integration with Copilot Studio, covering agent building, the MCP server and the connector.",
+        "at": "2026-11-29T00:46:00.018Z",
+        "v": 2
+      },
+      "video/uMKLsKfKPc0@0bf15ee4e4d6825f": {
+        "verdict": "keep",
+        "reason": "It shows how to build Copilot Studio agents that connect to Business Central through MCP and connectors.",
+        "at": "2026-11-29T00:46:00.018Z",
         "v": 2
       }
     },

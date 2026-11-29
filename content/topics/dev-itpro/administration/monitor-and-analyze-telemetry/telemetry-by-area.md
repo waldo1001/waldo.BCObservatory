@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-29T00:47:26.278Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-29T00:47:26.279Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -392,7 +392,7 @@ narrative: generated
 
 > Telemetry by area documents the Business Central telemetry events written to Application Insights, grouped by functional area. It answers which events exist, their event IDs and custom dimensions, and how to analyze them with KQL. Areas include security, performance, extensions, AI and MCP, web services, jobs, and environment lifecycle.
 
-Path: [Administration](../../administration.md) > [Monitor and analyze telemetry](../monitor-and-analyze-telemetry.md) > Telemetry by area · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../administration.md) > [Monitor and analyze telemetry](../monitor-and-analyze-telemetry.md) > Telemetry by area · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -405,7 +405,7 @@ Start with "Business Central Telemetry Area Overview" to see how the areas and e
 ## Key points
 
 - Business Central Telemetry Area Overview is the entry point. It describes telemetry logged in the Application Insights traces and pageViews tables.
-- Performance pages cover long running AL methods (RT0018), long running SQL queries (over 750 ms), SQL query trace (RT0009), deadlocks (RT0028, needs EnableDeadlockMonitoring), lock timeouts, and wait statistics.
+- Performance pages cover long running AL methods (RT0018), long running SQL queries (over 750 ms), SQL query trace (RT0009), deadlocks (RT0028, including the EnableDeadlockMonitoring server setting), lock timeouts, and wait statistics.
 - Security and audit pages cover authorization (RT0001-RT0004), permission changes, permission errors (RT0031), permission dependency cycles (RT0032), sensitive field monitoring, and changelog configuration.
 - Web service pages cover incoming requests (SOAP, OData, REST), outgoing HttpClient requests, certificate validation errors (RT0052), access key authentication, Azure Function calls, and publish failures.
 - Extension and environment pages cover extension lifecycle, extension update and upgrade tags, PTE upload validation, AppSource submission and breaking changes validation, environment lifecycle, environment validation, and cloud migration.

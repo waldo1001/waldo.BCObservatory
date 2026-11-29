@@ -770,6 +770,28 @@
         }
       ]
     },
+    "change/bcapps/10046": {
+      "kind": "change",
+      "key": "change/bcapps/10046",
+      "hash": "b2a47f31d7982b2f68ec7208e14fb53aa0ac4590ec3be4d0865d313997d570f5",
+      "title": "#10046 Obsolete objects and add deprecation notices for PTE upload/install in Extension Management",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:44:52.411Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/automation-api/extension",
+          "quote": "Marks legacy SaaS extension upload and deployment functionality as pending obsolete"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "Marks legacy SaaS extension upload and deployment functionality as pending obsolete"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deprecating-code",
+          "quote": "Adds deprecation notices to affected public codeunit methods"
+        }
+      ]
+    },
     "change/bcapps/10047": {
       "kind": "change",
       "key": "change/bcapps/10047",
@@ -8780,14 +8802,14 @@
     "change/bcapps/12206": {
       "kind": "change",
       "key": "change/bcapps/12206",
-      "hash": "71e1efbed87e3a4d98e6719bdf6e71d53e766a37b21edcfc8a0a2dea51f1f48e",
+      "hash": "f5803012f7848797ed81ab1eb4baafe9c3f67a6981f6db50c8a89b36f9fb31ef",
       "title": "#12206 Track C5 migration usage consistently",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:19.595Z",
+      "at": "2026-11-29T00:44:54.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/cloud-migration-api",
-          "quote": "C5 2012 migration now emits standard cloud migration telemetry events"
+          "quote": "C5 migration now emits standard cloud migration telemetry events"
         }
       ]
     },
@@ -8817,27 +8839,27 @@
     "change/bcapps/12214": {
       "kind": "change",
       "key": "change/bcapps/12214",
-      "hash": "39cb11c478a4ae0c50f7e84a09278ffa4d1cb9c39979e0b57836ae1431c70fc6",
+      "hash": "fe9fb01710b22bd5274bdafa7125c6a9a96858af1b0a610a337d55e8829bd154",
       "title": "#12214 [Shopify] Store currency handling for auto-created orders",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:19.595Z",
+      "at": "2026-11-29T00:44:54.229Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
-          "quote": "Shopify connector now persists the currency handling mode used"
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "currency handling mode used during order processing to the Shopify order"
         }
       ]
     },
     "change/bcapps/12215": {
       "kind": "change",
       "key": "change/bcapps/12215",
-      "hash": "15af57cf0301e65f0d58e6c97492ab549f050ad09469a587f16621233a10b486",
+      "hash": "3e14614f9eb6c7e390a9b14ab85d7ef17a5bf6eea832d5c4c26c1639348c5fbf",
       "title": "#12215 [Shopify] Link grouped invoice to all originating orders",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:19.595Z",
+      "at": "2026-11-29T00:44:54.229Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
           "quote": "Invoice document linking to Shopify orders now correctly associates"
         }
       ]
@@ -8854,10 +8876,10 @@
     "change/bcapps/12229": {
       "kind": "change",
       "key": "change/bcapps/12229",
-      "hash": "592a6c8bc31bb54b7f8f383ffb6553a514e6086d5b494de52d972d4c149efaa9",
+      "hash": "a094f1b7cee0dd78cd59ed15b6c65b5688ca1c380b65d0d36cdaa66b3bf2e0eb",
       "title": "#12229 #12144 Enable Inbound E-Documents page extensibility",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:19.595Z",
+      "at": "2026-11-29T00:44:54.229Z",
       "matches": []
     },
     "change/bcapps/12242": {
@@ -8900,13 +8922,13 @@
     "change/bcapps/12260": {
       "kind": "change",
       "key": "change/bcapps/12260",
-      "hash": "54f46971277b37b99f7275a57aea3842048fd51bf89a8a3e8abcdda6732ce078",
+      "hash": "e9542de3ceee27c91327e468397d63c9494cfb162734e7fd28a81a4c34630d79",
       "title": "#12260 [Shopify] Fix shop card transaction navigation",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:19.595Z",
+      "at": "2026-11-29T00:44:54.229Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
           "quote": "Shopify Shop Card payment transaction navigation now opens the correct"
         }
       ]
@@ -8914,14 +8936,14 @@
     "change/bcapps/12261": {
       "kind": "change",
       "key": "change/bcapps/12261",
-      "hash": "127fa95a514d0ba49bb5d370a36e2c23c5585e6a8937fcdbac13597d22191ea9",
+      "hash": "e59d61e591d9bdd96cd6826d29c41f04a6f03e5cd9eacb3d8539825f87d0d758",
       "title": "#12261 Stop repeated rescheduling of Dataverse synch jobs on bulk changes",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:19.595Z",
+      "at": "2026-11-29T00:44:54.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "Dataverse synchronization job reschedule logic now checks both the"
+          "quote": "Dataverse synchronization job reschedule logic now checks both"
         }
       ]
     },
@@ -8970,10 +8992,10 @@
     "change/bcapps/12292": {
       "kind": "change",
       "key": "change/bcapps/12292",
-      "hash": "9c4c71ea6903f13efc248d7ef72fc5ad39deb6ee24817c822681a88d77e0b0b3",
+      "hash": "a472c499eeb7a781bb1ad568040236398d79a214d3ebc8756ee0d09ba5f6eb0d",
       "title": "#12292 Fix #10964: Use VAT registration number fallback in FatturaPA file name",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.116Z",
+      "at": "2026-11-29T00:44:56.673Z",
       "matches": []
     },
     "change/bcapps/12293": {
@@ -9007,10 +9029,10 @@
     "change/bcapps/12306": {
       "kind": "change",
       "key": "change/bcapps/12306",
-      "hash": "2ae5ab84cebc445b857106a2374435e21e7a081ddc49da07ed9c98ea61887aee",
+      "hash": "c161569456cbcc21654def9ffd2eaed7a93e2784a7fba6819b6f0439e407df28",
       "title": "#12306 Warn before releasing a purchase order that was already sent electronically",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.116Z",
+      "at": "2026-11-29T00:44:56.673Z",
       "matches": []
     },
     "change/bcapps/12307": {
@@ -9085,17 +9107,21 @@
     "change/bcapps/12324": {
       "kind": "change",
       "key": "change/bcapps/12324",
-      "hash": "fbeb53e09b6628ae7e5af59e0f3c4a4b702c61a6c37970b439071b21a952bad6",
+      "hash": "f1634eec5fb9318c209ae05712968d79eb9c13627d3b60173b3e31d12656aae6",
       "title": "#12324 Obsolete Http Web Request Mgt. usage in public API (webhooks, OData)",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.116Z",
+      "at": "2026-11-29T00:44:56.673Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services",
-          "quote": "webhook and OData public APIs by replacing DotNet-based code with native HttpClient"
+          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "quote": "SendRequest in API Webhook Notification Send now uses native HttpClient"
         },
         {
-          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "topic": "topic/dev-itpro/integration/web-services/odata",
+          "quote": "ODataUtility CreateMetadataWebRequest is pending obsolete; build requests with native HttpClient"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/web-services",
           "quote": "Http Web Request Mgt usage is removed from webhook and OData public APIs"
         }
       ]
@@ -9117,13 +9143,13 @@
     "change/bcapps/12326": {
       "kind": "change",
       "key": "change/bcapps/12326",
-      "hash": "97574e3a9096e92bb5f3c0eca2fc1b11f83d876cb38dc58d04d256956f8be820",
+      "hash": "1c26ee9c0ef5e8111e8aeb1ee4b9da28a70e2b05573e05a299e3c80da7c92b04",
       "title": "#12326 Migrate Doc. Exchange and OCR service callers off Http Web Request Mgt.",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.116Z",
+      "at": "2026-11-29T00:44:56.673Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-infrastructure-services",
+          "topic": "topic/dev-itpro/integration/web-services",
           "quote": "Document Exchange and OCR service codeunits migrate from DotNet Http Web Request Mgt to native HttpClient"
         }
       ]
@@ -9131,16 +9157,11 @@
     "change/bcapps/12328": {
       "kind": "change",
       "key": "change/bcapps/12328",
-      "hash": "10160671228cfe6456955df8f3f3512fd37f4c9756df5eb06e59cd4c76b4e441",
+      "hash": "4c1469ed8374908b7aec7960256fea52c8e5fb20b649e5aefe4b55c28e9fd4b4",
       "title": "#12328 [Master Data Management] Fix usage telemetry and make it emit max once per day",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.116Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "Master Data Management usage telemetry distinguishing cross-environment and same-environment synchronizations"
-        }
-      ]
+      "at": "2026-11-29T00:44:56.673Z",
+      "matches": []
     },
     "change/bcapps/12332": {
       "kind": "change",
@@ -9159,10 +9180,10 @@
     "change/bcapps/12333": {
       "kind": "change",
       "key": "change/bcapps/12333",
-      "hash": "8f4e5679f2ccabebd1847af119e23f446fb6732e098e6fbf83e517ed847d4724",
+      "hash": "ecf68e490caecdbd5c05c97d48b6f12e664ce0d285bf7bd7f7bca49e05a8d276",
       "title": "#12333 Keep the draft unit of measure and variant code when creating the purchase line",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.116Z",
+      "at": "2026-11-29T00:44:56.673Z",
       "matches": []
     },
     "change/bcapps/12337": {
@@ -9224,10 +9245,10 @@
     "change/bcapps/12418": {
       "kind": "change",
       "key": "change/bcapps/12418",
-      "hash": "fa4a789754ab10bb80f85cbc2528fdeef515b029590c9e6b635c97ac2cb1734b",
+      "hash": "af6c5ccec7cae3378872f0ee14faa2ee795dff99cbaf2ee2c5b4ac251cc9fbd8",
       "title": "#12418 #12375 Make OpenEDocument method public",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:21.290Z",
+      "at": "2026-11-29T00:44:53.556Z",
       "matches": []
     },
     "change/bcapps/12428": {
@@ -9312,14 +9333,14 @@
     "change/bcapps/12443": {
       "kind": "change",
       "key": "change/bcapps/12443",
-      "hash": "f3c3cdd0f1ddb6ddf3b295a5c87da4cd750ad2f97a17d28de87a42ceaa8c29e2",
+      "hash": "12f4fc1b748c01c035dd1b2b6967579aa2e36acfc1bdcd1b8100e2490ac53d28",
       "title": "#12443 Renumber SII objects for ES",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:21.290Z",
+      "at": "2026-11-29T00:44:53.556Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/local-functionality/spain/core-finance",
-          "quote": "Renumber SII objects for ES. Renumbers the SII table extensions"
+          "topic": "topic/business-central/business-functionality/local-functionality/spain/vat",
+          "quote": "Renumbers the SII table extensions, page extensions and codeunits in the Spanish (ES) Base Application layer"
         }
       ]
     },
@@ -9400,10 +9421,10 @@
     "change/bcapps/12468": {
       "kind": "change",
       "key": "change/bcapps/12468",
-      "hash": "c5f308a4bd2049e8a5106ae6986938e839bb77f2bfbde0d24a6b061e89d7885e",
+      "hash": "d92d74500c2fb50460109251e6deee7ba6580275bec316ebe9e14bb7d7cc6bf7",
       "title": "#12468 [Shopify] Clarify VAT Bus. Posting Group tooltip",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:21.290Z",
+      "at": "2026-11-29T00:44:53.556Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
@@ -9752,14 +9773,14 @@
     "change/bcapps/12561": {
       "kind": "change",
       "key": "change/bcapps/12561",
-      "hash": "b223c7b03dbe4fb30907b5ae457ebf1fb47d136c1ae5395327eb57aafc6e2482",
+      "hash": "f428911fd11d48003588fc6933f477edf81f48d74ad5fae52fe530bd65d57014",
       "title": "#12561 [Shopify] Preserve tax match after rate conflict",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:21.290Z",
+      "at": "2026-11-29T00:44:53.556Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
-          "quote": "Shopify order processing now preserves tax mappings and holds document creation"
+          "quote": "Shopify order processing now preserves tax mappings and holds document creation when a tax rate conflict occurs"
         }
       ]
     },
@@ -9784,10 +9805,10 @@
     "change/bcapps/12575": {
       "kind": "change",
       "key": "change/bcapps/12575",
-      "hash": "73491a4c9dc150a38a8834e84c3cf8303882d1efbd5cfdaa24954c47d73a3f63",
+      "hash": "4f725e904e3596df33759474c7776cac1645df77f4b3753f76d837313162c4d9",
       "title": "#12575 [Backport 29.x] E-Documents supported type direction configuration",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:21.290Z",
+      "at": "2026-11-29T00:44:53.556Z",
       "matches": []
     },
     "change/bcapps/12579": {
@@ -9843,16 +9864,11 @@
     "change/bcapps/12606": {
       "kind": "change",
       "key": "change/bcapps/12606",
-      "hash": "c254514dd394b008852c307ab0ca7720bf24052fbfc0ef6ee68df44b5f3ffa6b",
+      "hash": "fcd408ec9eb6c5f7003472886a020d143b0cdbac40d30bc6f3f127bdf2cc5f9b",
       "title": "#12606 Obsolete Http Web Request Mgt. codeunit",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:21.290Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/web-services",
-          "quote": "Http Web Request Mgt. codeunit and its test are marked obsolete"
-        }
-      ]
+      "at": "2026-11-29T00:44:53.556Z",
+      "matches": []
     },
     "change/bcapps/12607": {
       "kind": "change",
@@ -10005,14 +10021,14 @@
     "change/bcapps/12683": {
       "kind": "change",
       "key": "change/bcapps/12683",
-      "hash": "a4f7781cf1aa74c158d8180e440f8d3d7efb6bea5d29306c482e13075b614aa0",
+      "hash": "041f69b4d8f47d026eec78c43a4ce59f905854ea5e13f500a638f8744f2f9786",
       "title": "#12683 [API tests] Return shipment PDF selection and pdfDocument test isolation",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:23.163Z",
+      "at": "2026-11-29T00:44:55.408Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/web-services/apis",
-          "quote": "Return shipment PDF selection and pdfDocument test isolation. The return shipment PDF handler"
+          "quote": "API can produce a PDF for a posted return shipment"
         }
       ]
     },
@@ -10037,23 +10053,28 @@
     "change/bcapps/12691": {
       "kind": "change",
       "key": "change/bcapps/12691",
-      "hash": "24ad1de2525a4e903dbf305f37a8f09a25812f26e0fb2f803c1d27d21610140e",
+      "hash": "2ac33c668b0cb2b43c9878fb41c17bba2a6d427c9d60f7e506d3464bd13704ca",
       "title": "#12691 Support customer registration number as e-document party identifier for DE",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:23.163Z",
-      "matches": []
+      "at": "2026-11-29T00:44:55.408Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "German customers can now use their registration number as the buyer identifier"
+        }
+      ]
     },
     "change/bcapps/12694": {
       "kind": "change",
       "key": "change/bcapps/12694",
-      "hash": "ea885b1e3ea718e626a13d284763a5b2cee6392083a971562cc94f8c4727220d",
+      "hash": "580134c0e3721d0aeecd8ed1c9c04b776e2c2cad675778834691087f41868804",
       "title": "#12694 Allow API tests to issue local HTTP requests",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:23.163Z",
+      "at": "2026-11-29T00:44:55.408Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/web-services/apis",
-          "quote": "API tests can now issue local HTTP requests by declaring explicit test HTTP request policies"
+          "quote": "API tests can now issue local HTTP requests"
         }
       ]
     },
@@ -10401,11 +10422,16 @@
     "change/bcapps/12855": {
       "kind": "change",
       "key": "change/bcapps/12855",
-      "hash": "63305f8f2c851a0a9954d0498c311abd5e89ed3d5e8f314b2ce9a27318fc5f69",
+      "hash": "6789bf52c032ab760ee217c59383da8339922474d0a1dfb45ddefd2a3c1c1cbc",
       "title": "#12855 [E-Documents] Add support for credit memos, recognised from the PDF and applied to the original invoice",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:23.163Z",
-      "matches": []
+      "at": "2026-11-29T00:44:55.408Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "E-Documents now recognize vendor credit notes in PDFs"
+        }
+      ]
     },
     "change/bcapps/12857": {
       "kind": "change",
@@ -10538,11 +10564,16 @@
     "change/bcapps/12929": {
       "kind": "change",
       "key": "change/bcapps/12929",
-      "hash": "50c0f1d688e1267f60403d0e689a12a2379814c179be852e9be9b0562e0765e3",
+      "hash": "59c8f0260c26aff7abed7d95a599c98bfcebdea3e48e5bbd8154557e78d88d46",
       "title": "#12929 [Main]\"Use GLN in Electronic Documents\" on the Company Information is not respected when importing E-Docs from Inbound E-Documents page using the Import XML action.",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:23.163Z",
-      "matches": []
+      "at": "2026-11-29T00:44:55.408Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "GLN setting on Company Information was ignored when importing electronic documents"
+        }
+      ]
     },
     "change/bcapps/12931": {
       "kind": "change",
@@ -10713,13 +10744,13 @@
     "change/bcapps/13005": {
       "kind": "change",
       "key": "change/bcapps/13005",
-      "hash": "438d246819c32e6e9154baa834095f1385feade2367cb40b4fa7b0abb8fd7d15",
+      "hash": "feaa049adce6079bcae5047911116fa20e315ad414c0668a947acc09359d8cd6",
       "title": "#13005 [Master Data Management] Cleanup when copying environment",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:23.163Z",
+      "at": "2026-11-29T00:44:55.408Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/cloud-migration-api",
+          "topic": "topic/dev-itpro/integration",
           "quote": "Master Data Management now performs cleanup when an environment is copied"
         }
       ]
@@ -10741,10 +10772,10 @@
     "change/bcapps/13052": {
       "kind": "change",
       "key": "change/bcapps/13052",
-      "hash": "222ddf184f3b4b31ee3c7d774759f0f233103c97907cec3d9338983093948b44",
+      "hash": "36c68a64a946368d840fff7ae8bc063d47945b56b90f46b85fff34b4f723aea5",
       "title": "#13052 [Shopify] Upgrade tax matching to GPT-5.6 Ceres",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:24.236Z",
+      "at": "2026-11-29T00:44:52.905Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
@@ -10841,14 +10872,14 @@
     "change/bcapps/13065": {
       "kind": "change",
       "key": "change/bcapps/13065",
-      "hash": "01a177e24401e956e78d83c72c912cbbd0f1ffcead22ce7a2436fcebae1d6deb",
+      "hash": "df9d014e0dd7008ba1ca1cd5174986ff1857545300e6b5c46674289158a0c94a",
       "title": "#13065 Issue#10580:[Extensibility Request] Make Business Central's E-Document object extensible.",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:24.236Z",
+      "at": "2026-11-29T00:44:52.905Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "E-Document Purchase Draft page is made extensible"
+          "topic": "topic/dev-itpro/integration",
+          "quote": "E-Document object extensible. The E-Document Purchase Draft page is modified to support extensibility"
         }
       ]
     },
@@ -11086,14 +11117,14 @@
     "change/bcapps/13174": {
       "kind": "change",
       "key": "change/bcapps/13174",
-      "hash": "857d3e2ac5283b5e71116ce81a2bc58080e51b989253a2d437a869ace38d50fb",
+      "hash": "0ee40a058646f7bcfeb34240212e8aab39999aabe41870c613f22d1b0a1ba21f",
       "title": "#13174 [E-Documents] Remove the PDF reader service credit memo upgrade",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:24.236Z",
+      "at": "2026-11-29T00:44:52.905Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "Removes obsolete upgrade code with no behavior change"
+          "topic": "topic/dev-itpro/integration",
+          "quote": "Remove the PDF reader service credit memo upgrade"
         }
       ]
     },
@@ -12307,28 +12338,28 @@
     "change/bcapps/13507": {
       "kind": "change",
       "key": "change/bcapps/13507",
-      "hash": "4430294ef770875712ca5694a32724f955ac409d4fb3c1899097d5ab7251ebd5",
+      "hash": "4e023712bb61d34ff88dd46f9e5b4f4317a9c8dced936d5e5b2071b248e4f728",
       "title": "#13507 [E-Document] Add AKV switch for PA-related LLM calls",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:24.236Z",
+      "at": "2026-11-29T00:44:52.905Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "E-Document AI processing now supports switching between LLM models"
+          "topic": "topic/dev-itpro/integration",
+          "quote": "E-Document AI processing now supports switching between LLM models for PA-related calls"
         }
       ]
     },
     "change/bcapps/13508": {
       "kind": "change",
       "key": "change/bcapps/13508",
-      "hash": "bf17875eefbac43129ce9697af1cfca269ef818fcf5690755e0acebf1dd9dde9",
+      "hash": "5f572e863bf6b26b1a9c07dff149f1f964de625d531a2b01732f41b406e5eaa1",
       "title": "#13508 [E-Document] Add AKV switch for PA LLM calls (29.x)",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:24.236Z",
+      "at": "2026-11-29T00:44:52.905Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "E-Document AI processing now supports switching between different LLM models"
+          "topic": "topic/dev-itpro/integration",
+          "quote": "E-Document AI processing now supports switching between different LLM models for PA-related calls"
         }
       ]
     },
@@ -12477,14 +12508,14 @@
     "change/bcapps/13579": {
       "kind": "change",
       "key": "change/bcapps/13579",
-      "hash": "e989d730291c17fdebf9ecfce5f714ec52b3d9ccb79dd1d9d2d68f0f23ea5052",
+      "hash": "c4a67785fa121e73f4a885a090bef5c0a30b99e87f70dd37ddde3556f9f8235c",
       "title": "#13579 Fix synchronization error event record context",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:24.236Z",
+      "at": "2026-11-29T00:44:52.905Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization",
-          "quote": "LogSynchError passes the populated, inserted IntegrationSynchJobErrors record"
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "LogSynchError passes the populated, inserted IntegrationSynchJobErrors record to OnAfterLogSynchError event"
         }
       ]
     },
@@ -12649,24 +12680,24 @@
     "change/bcapps/13623": {
       "kind": "change",
       "key": "change/bcapps/13623",
-      "hash": "fc04ce54d876de4ca97f554bca5372a5c19f69013d274d835d69f383242d1d3d",
+      "hash": "5b6e96ddbca8791d1055768d766c967eda7453138bec05f441c4ff9543df3fa3",
       "title": "#13623 [Dataverse] Fix duplicate sales line numbers with automatic recurring lines",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.605Z",
+      "at": "2026-11-29T00:44:58.921Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "creating a Business Central sales order from Dynamics 365 Sales"
+          "quote": "creating a Business Central sales order from Dynamics 365 Sales could fail with duplicate line numbers"
         }
       ]
     },
     "change/bcapps/13627": {
       "kind": "change",
       "key": "change/bcapps/13627",
-      "hash": "c2a2f5377d86164760fee94ee93ce97642f4e7d28c1ff17f3d423f8dd8186e00",
+      "hash": "f5b4e7a868ad54c04b192b57fba65cdbb11ad649cf4f70581a524b998ff9dbaa",
       "title": "#13627 [E-Documents] Fix division by zero importing zero-amount purchase order lines",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:59.902Z",
+      "at": "2026-11-29T00:44:58.921Z",
       "matches": []
     },
     "change/bcapps/13628": {
@@ -12802,10 +12833,10 @@
     "change/bcapps/13679": {
       "kind": "change",
       "key": "change/bcapps/13679",
-      "hash": "e242f6e506395c351106450fb73bb5066e14d0af96788598d8fb312f2b8d08cc",
+      "hash": "2abfaa41151df3062aa3ef47d5dc22fbd6dbc67f4d21afbdfb85a292ac03a417",
       "title": "#13679 [E-Document Core] Grant Execute on the status factbox, PDF preview and Navigate handler",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:23.123Z",
+      "at": "2026-11-29T00:44:58.921Z",
       "matches": []
     },
     "change/bcapps/13680": {
@@ -13064,24 +13095,19 @@
     "change/bcapps/13765": {
       "kind": "change",
       "key": "change/bcapps/13765",
-      "hash": "3c0cb18b03b565353a610092385fd08982b01f00a47a1e65cf8840f9a45e6acd",
+      "hash": "607b627dfd6ec2a1126b141d833c23adcb3c47eedbf483f05ef0fb3446a36a66",
       "title": "#13765 [E-Document] Set max output tokens for MLLM extraction",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.605Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration",
-          "quote": "E-Document MLLM Handler sets an explicit maximum output token budget"
-        }
-      ]
+      "at": "2026-11-29T00:44:58.921Z",
+      "matches": []
     },
     "change/bcapps/13766": {
       "kind": "change",
       "key": "change/bcapps/13766",
-      "hash": "64e928f01ff015cf0864cf3d4606696d3ab57af3272aa890e9f0ee2bf077462d",
+      "hash": "a4a721bae7fa250a57dc270cb3aba535125e73b845e0a128af92b8755a84e103",
       "title": "#13766 [E-Document] Set max output tokens for MLLM extraction (29.x)",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:59.902Z",
+      "at": "2026-11-29T00:44:58.921Z",
       "matches": []
     },
     "change/bcapps/13778": {
@@ -13193,10 +13219,10 @@
     "change/bcapps/13822": {
       "kind": "change",
       "key": "change/bcapps/13822",
-      "hash": "a0abe5d00a7aea129354b772af8c5e44bce51caa354291942db555a48dea8920",
+      "hash": "db4e336fa9c657c6536a1bf61a98d55c80eb9d52dd1068e72808590572a5cd95",
       "title": "#13822 Fix XRechnung export truncating item name to 40 characters",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:59.902Z",
+      "at": "2026-11-29T00:44:58.921Z",
       "matches": []
     },
     "change/bcapps/13824": {
@@ -13286,10 +13312,10 @@
     "change/bcapps/13883": {
       "kind": "change",
       "key": "change/bcapps/13883",
-      "hash": "8dd4412e17ffa316b9191882b9d7d45f2e4de57d60cbb4ebed6f61ca169867ba",
+      "hash": "8c5a03382fb3ca640bbc8d7646425c1cafd9ed34bcc428dbb5ff89968913ee2b",
       "title": "#13883 [Shopify] Initialize return processing for existing shops on upgrade",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:00.611Z",
+      "at": "2026-11-29T00:44:59.208Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
@@ -13323,18 +13349,14 @@
     "change/bcapps/13899": {
       "kind": "change",
       "key": "change/bcapps/13899",
-      "hash": "7809eda22a96cf7e6299567155bed9382e8f7443d339c90a5e89a26f6fe14c0c",
+      "hash": "9fdd833c4f7fa69b6a8fc91b541c3efae322febf3fd16d2da44fb28c346696ae",
       "title": "#13899 Bugfix/issue 13425 shopify wrong curr amount refund",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:14.277Z",
+      "at": "2026-11-29T00:44:59.208Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
           "quote": "Fixed Shopify refund sales line creation to use the correct amount"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
-          "quote": "Shopify refund sales line creation when shop and presentment currencies differ"
         }
       ]
     },
@@ -13443,16 +13465,11 @@
     "change/bcapps/13928": {
       "kind": "change",
       "key": "change/bcapps/13928",
-      "hash": "ac1f18bfafe2340120f19e6791ba651ba9d1f72dddb98bfdc8ccf0a56ceebfd2",
+      "hash": "b75fff0399264366fb9d20aab6d744e761ef8f9232162ac5de309a52a7f17787",
       "title": "#13928 Bug 658681: [Master Data Management] Support certificate secret for cross-environment synchronization",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:00.611Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization",
-          "quote": "cross-environment master data synchronization now supports certificate authentication"
-        }
-      ]
+      "at": "2026-11-29T00:44:59.208Z",
+      "matches": []
     },
     "change/bcapps/13952": {
       "kind": "change",
@@ -13714,10 +13731,10 @@
     "change/bcapps/14018": {
       "kind": "change",
       "key": "change/bcapps/14018",
-      "hash": "f0e394dd53cdb5338ae97f36e6f7ca05c570e4f183102425fa70cbaf75f5f5fc",
+      "hash": "32223c4f3150e0106402e3342f19eb60a0bf9a93f1d99e6c8f3f977d9fdb6bc6",
       "title": "#14018 [29.X]-ZUGFeRD: Custom Ship-to Address is not transferred to XML Delivery Address in the German version.",
       "source": "bcapps-prs",
-      "at": "2026-11-19T00:54:33.822Z",
+      "at": "2026-11-29T00:44:59.208Z",
       "matches": []
     },
     "change/bcapps/14020": {
@@ -13799,13 +13816,22 @@
         }
       ]
     },
+    "change/bcapps/14077": {
+      "kind": "change",
+      "key": "change/bcapps/14077",
+      "hash": "7fde2c190446987cdbc5f68b20cdccb5219320445a3f35d59dea5a137a19c292",
+      "title": "#14077 [Master Data Management] Avoid duplicate excluded record insertion after match-based coupling",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:44:59.208Z",
+      "matches": []
+    },
     "change/bcapps/14078": {
       "kind": "change",
       "key": "change/bcapps/14078",
-      "hash": "1717ec5cdd4b6a5d784e549699daf665cb4cbcdee189975e5337325d89c12147",
+      "hash": "611a141ec69438ab4f25f4c0131d6dbb88208de8dbc19e142685e5028f87400d",
       "title": "#14078 #10373 Fix Sales Cr.Memo - PEPPOL30 XSD scheme validity",
       "source": "bcapps-prs",
-      "at": "2026-11-18T00:54:29.358Z",
+      "at": "2026-11-29T00:44:59.208Z",
       "matches": []
     },
     "change/bcapps/14080": {
@@ -13908,14 +13934,14 @@
     "change/bcapps/14123": {
       "kind": "change",
       "key": "change/bcapps/14123",
-      "hash": "6eaa5c3a77b519eb7fae29411a68ae328ea4fb7825ca253492d0cf731b36b04a",
+      "hash": "791e8a172ecbe6301bdfcee213961c3a4402f42ebc9635b784e9fad4804b1a84",
       "title": "#14123 [Shopify] Keep gift cards from unverified POS returns on the sales invoice",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:40.467Z",
+      "at": "2026-11-29T00:44:58.333Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Keep gift cards from unverified POS returns on the sales invoice"
+          "quote": "Shopify gift card handling on POS unverified returns so they remain on sales invoices"
         }
       ]
     },
@@ -14051,10 +14077,10 @@
     "change/bcapps/14148": {
       "kind": "change",
       "key": "change/bcapps/14148",
-      "hash": "b29ee7d65f3eb080b1f1a2ca78a77a680f216224171fc7243c723e8d3edb0a19",
+      "hash": "3065b558e4c2669429856bf38ebbd8751fae2ee4b00c1af8673ce7781f141b62",
       "title": "#14148 Only skip draft preparation for the Payables Agent's own e-documents with agent-driven line matching",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:14.277Z",
+      "at": "2026-11-29T00:44:58.333Z",
       "matches": []
     },
     "change/bcapps/14154": {
@@ -14110,42 +14136,52 @@
     "change/bcapps/14200": {
       "kind": "change",
       "key": "change/bcapps/14200",
-      "hash": "d1d81de06915cdab7e475198ec7e8cf0f09ae8eec8938022de4e7a52d293cada",
+      "hash": "6b4a5138d8b2711ff42fe9780f559f91e13d40243fb393d9f8a76194ef4f6172",
       "title": "#14200 Refresh the purchase order match warnings of a draft line as soon as it is edited",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:23.123Z",
-      "matches": []
+      "at": "2026-11-29T00:44:58.333Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
+          "quote": "Purchase order match warnings now refresh immediately when a draft line is edited"
+        }
+      ]
     },
     "change/bcapps/14203": {
       "kind": "change",
       "key": "change/bcapps/14203",
-      "hash": "2005609330799914a417e8e0cd8c3c1a32694a4a13b8616761ce3595973bec5b",
+      "hash": "f73ec603dd23147a147c1bcb177ee8948457dd904fd93e2cac8a20f81d84fee2",
       "title": "#14203 [Dataverse] Use commercial endpoints in Business Central online",
       "source": "bcapps-prs",
-      "at": "2026-11-18T00:54:29.358Z",
+      "at": "2026-11-29T00:44:58.333Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "Business Central online now always uses commercial Dataverse endpoints regardless of the selected cloud"
+          "quote": "Business Central online now always uses commercial Dataverse endpoints"
         }
       ]
     },
     "change/bcapps/14211": {
       "kind": "change",
       "key": "change/bcapps/14211",
-      "hash": "64cce0867154e461684b06d16f455a020a4483088ab1a86c2aabf59db09c3e97",
+      "hash": "b09598c0b6a4c9d52d0e6513756d37d45f947272399b295ea70d33258b82b1a7",
       "title": "#14211 Bug 659659: [Master Data Management] Fix cross-environment setup wizard UX quirks",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:14.277Z",
-      "matches": []
+      "at": "2026-11-29T00:44:58.333Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
+          "quote": "Master Data Management setup wizard improves certificate handling"
+        }
+      ]
     },
     "change/bcapps/14212": {
       "kind": "change",
       "key": "change/bcapps/14212",
-      "hash": "08fdb09ee1ed31c56c8b94a537a43af4ceb65227aeb4515045e4c50641a7f2c3",
+      "hash": "74645bd63f27a293078e311f89b9c94b1e2b18936b02cc3f530234b00e061b49",
       "title": "#14212 Power BI autodeployment UX fixes: clearing records should affect only the selected + reorganizing actions",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:40.467Z",
+      "at": "2026-11-29T00:44:58.333Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
@@ -14212,18 +14248,14 @@
     "change/bcapps/14229": {
       "kind": "change",
       "key": "change/bcapps/14229",
-      "hash": "3b1a94694b6ec6a9943e25342465eaf5284a21c1fe701ebcc5bb8169ed6d96f5",
+      "hash": "88ca64e815cfb97a6bc62def27135a33795ec257cbdb33394bec5346faee9efc",
       "title": "#14229 29.x: Power BI autodeployment UX fixes: clearing records should affect only the selected + reorganizing actions",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:23.123Z",
+      "at": "2026-11-29T00:45:00.543Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
-          "quote": "Power BI auto-deployment clearing now affects only the selected record instead of all records"
-        },
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
-          "quote": "Power BI auto-deployment clearing now affects only the selected record instead of all records"
+          "quote": "Power BI Report Deployments page have been reorganized"
         }
       ]
     },
@@ -14292,6 +14324,20 @@
         {
           "topic": "topic/business-central/business-functionality/sales",
           "quote": "Prepmt. Line Amount no longer drifts below Prepmt. Amt. Inv. after partial invoices"
+        }
+      ]
+    },
+    "change/bcapps/14284": {
+      "kind": "change",
+      "key": "change/bcapps/14284",
+      "hash": "23b37a6a4399b8da3b9ad45dac3a3eacbe86fcfb9a7d01f11fb674e155ad2abf",
+      "title": "#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:00.543Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
+          "quote": "E-Document PO Copilot Matching now defaults to Ceres GPT"
         }
       ]
     },
@@ -14494,25 +14540,31 @@
         }
       ]
     },
+    "change/bcapps/14390": {
+      "kind": "change",
+      "key": "change/bcapps/14390",
+      "hash": "efb3551a5fed488400b04087ba652f1a7e55a1c095f739fff917b45bca05747e",
+      "title": "#14390 [main] [E-Documents][PEPPOL] V1 import fails for UBL invoices using alternate cac/cbc namespace prefixes",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:00.543Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "PEPPOL import for UBL invoices now handles alternate"
+        }
+      ]
+    },
     "change/bcapps/14400": {
       "kind": "change",
       "key": "change/bcapps/14400",
-      "hash": "3df175d989d9e09ec3fa3db3c06acbb84b4c35875b54c5d5e03621dc09b8fcd8",
+      "hash": "2e52df5eb85cc4873ed3bed3f5540e050d0080ad04364a37e0e2e8b3fc4156a1",
       "title": "#14400 [Master Data Management] User-friendly errors for cross-environment connection and permission failures",
       "source": "bcapps-prs",
-      "at": "2026-11-24T01:01:51.801Z",
+      "at": "2026-11-29T00:45:00.543Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization",
-          "quote": "Cross-environment master data synchronization now provides clear error messages"
-        },
-        {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "HTTP errors are mapped to actionable guidance about source environment names"
-        },
-        {
-          "topic": "topic/dev-itpro/integration/web-services/web-services-security",
-          "quote": "explicit permission errors instead of silently stopping synchronization"
+          "quote": "Cross-environment master data synchronization now provides clear error"
         }
       ]
     },
@@ -14641,6 +14693,20 @@
         }
       ]
     },
+    "change/bcapps/14471": {
+      "kind": "change",
+      "key": "change/bcapps/14471",
+      "hash": "74bdae12ac2251512063efba68a2f6e7e769f342ad56311c9c99c2c8d7bf9c0c",
+      "title": "#14471 Fix incoming document attachment overview Line No. type",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:00.543Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration",
+          "quote": "incoming document attachment overview table is changed"
+        }
+      ]
+    },
     "change/bcapps/14480": {
       "kind": "change",
       "key": "change/bcapps/14480",
@@ -14678,6 +14744,20 @@
         }
       ]
     },
+    "change/bcapps/14491": {
+      "kind": "change",
+      "key": "change/bcapps/14491",
+      "hash": "ddf37cc96857d8d0ccddb51489adfe9e06f5e2b81717e0056de84337b15b0af5",
+      "title": "#14491 Emit the E-Document LLM calls under the Payables Agent copilot capability",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:00.543Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
+          "quote": "E-Document LLM calls under the Payables Agent copilot capability"
+        }
+      ]
+    },
     "change/bcapps/14492": {
       "kind": "change",
       "key": "change/bcapps/14492",
@@ -14695,14 +14775,42 @@
     "change/bcapps/14499": {
       "kind": "change",
       "key": "change/bcapps/14499",
-      "hash": "5994e9de5f4cd94f5be13e7495eac51403e2718a1e61a659e873d9f58aa22c96",
+      "hash": "0bb41d86aeac1535d5246a805113068de68fc26f92f1624342641331597a84ee",
       "title": "#14499 Job Queue: resume interrupted finalization on task retry",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:47.332Z",
+      "at": "2026-11-29T00:44:52.411Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/running-things-in-the-background",
-          "quote": "Job Queue Dispatcher now resumes interrupted finalization when a task retries"
+          "quote": "Job Queue: resume interrupted finalization on task retry"
+        }
+      ]
+    },
+    "change/bcapps/14500": {
+      "kind": "change",
+      "key": "change/bcapps/14500",
+      "hash": "1905f774d74c9e7186ec2b8c6d3c70afcef8fe5c2918669c71dac9b3c05365c3",
+      "title": "#14500 Adding \"Description 2\"  when available under ram:Description",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:03.229Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/web-services",
+          "quote": "ZUGFeRD e-document export now writes the line's Description 2"
+        }
+      ]
+    },
+    "change/bcapps/14501": {
+      "kind": "change",
+      "key": "change/bcapps/14501",
+      "hash": "d0c98cca9e9044d7bf8db7f0f5c7480c2da2683defd511d097cc9f91dc1fabf2",
+      "title": "#14501 29.x: Adding \"Description 2\"  when available under ram:Description",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:03.229Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/web-services",
+          "quote": "ZUGFeRD export now includes Description 2 field when available"
         }
       ]
     },
@@ -14749,6 +14857,20 @@
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
           "quote": "Fabric installation now guards the database upgrade tag insert to prevent duplicate-key errors"
+        }
+      ]
+    },
+    "change/bcapps/14650": {
+      "kind": "change",
+      "key": "change/bcapps/14650",
+      "hash": "088c654b15fbb588501002a7b3256349bf59d1081d16bcab6bf4ef2067ae6785",
+      "title": "#14650 [main] Forward-port E-Document Purchase Draft extensibility",
+      "source": "bcapps-prs",
+      "at": "2026-11-29T00:45:03.229Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/web-services",
+          "quote": "E-Document Purchase Draft page is now extensible"
         }
       ]
     },
@@ -14811,14 +14933,14 @@
     "change/bcapps/8051": {
       "kind": "change",
       "key": "change/bcapps/8051",
-      "hash": "36f3b7f9ecf7e4c628c9249047d0a5060a9b67971ab40e47a101b127479f4266",
+      "hash": "62185b1797e291e5ce1e894b3404f58bd9de61e8f9b988d3da0f3a4b39fb5935",
       "title": "#8051 [Edit in Excel] Expose ExternalizeODataObjectName and add Page Control Field publisher",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.605Z",
+      "at": "2026-11-29T00:45:03.229Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services",
-          "quote": "Exposes ExternalizeODataObjectName as public procedure for external apps"
+          "topic": "topic/dev-itpro/integration/web-services/odata",
+          "quote": "Edit in Excel codeunit now exposes a public procedure for OData object name conversion"
         }
       ]
     },
@@ -14867,10 +14989,10 @@
     "change/bcapps/8318": {
       "kind": "change",
       "key": "change/bcapps/8318",
-      "hash": "2b8ca01def7dd2e6077479b06109d8a3bb7e53823721378efb48dcf557cf0c71",
+      "hash": "9511a5668bd4d1d74247080d288d9838a1dde70a37bdf1c26f31931f553e57e2",
       "title": "#8318 SharePoint Graph Module - extend functionality with additional methods",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:22.605Z",
+      "at": "2026-11-29T00:45:03.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
@@ -14913,14 +15035,14 @@
     "change/bcapps/8554": {
       "kind": "change",
       "key": "change/bcapps/8554",
-      "hash": "d7d4cc8bb092c37dc81c629d425d7bfbebfd88c1cbdc9730646fea8696426c5a",
+      "hash": "5cd8147dff7146829e85763a8a6fe58cd95780f19842f6706963bdacccfdd77a",
       "title": "#8554 [Shopify] Fix incorrect G/L line on credit memo for refund with exchange item",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:25.121Z",
+      "at": "2026-11-29T00:45:03.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify connector now correctly handles credit memos for refunds involving exchange items"
+          "quote": "Shopify connector now correctly handles credit memos for refunds"
         }
       ]
     },
@@ -14941,28 +15063,28 @@
     "change/bcapps/8577": {
       "kind": "change",
       "key": "change/bcapps/8577",
-      "hash": "e86be31f1b721b5763b413b6d31b0693aa09ff9bf03268b23bce5ee3f2b88892",
+      "hash": "2b7d1c97cc8016b30a3a8076398dbb0c2aade5da847a69402478b1da1774e93d",
       "title": "#8577 [Shopify] Fix #7724: Resolve Option 1 Name from existing Shopify Variant records",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:25.121Z",
+      "at": "2026-11-29T00:45:01.658Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Option 1 Name for Shopify product variants was being incorrectly reset to 'Variant'"
+          "quote": "Fix #7724: Resolve Option 1 Name from existing Shopify Variant records"
         }
       ]
     },
     "change/bcapps/8587": {
       "kind": "change",
       "key": "change/bcapps/8587",
-      "hash": "d5683504de541ec1f59d0829e7719b19e25e4b9df716f7dac0f6ad17fd1c1f28",
+      "hash": "439708e51c9248984527085c35ecfdd9cad642a6f002ababfb47d90588146d46",
       "title": "#8587 [Shopify] Make codeunit 30272 \"Shpfy Update Price Source\" public",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:25.121Z",
+      "at": "2026-11-29T00:45:01.658Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Codeunit 30272 \"Shpfy Update Price Source\" is now public, allowing partners to reference it"
+          "quote": "Make codeunit 30272 \"Shpfy Update Price Source\" public. Codeunit 30272"
         }
       ]
     },
@@ -14983,70 +15105,74 @@
     "change/bcapps/8646": {
       "kind": "change",
       "key": "change/bcapps/8646",
-      "hash": "709946cf7fdea74c9499a65806210f9782136159ae0d76784ac3cca663a3bf53",
+      "hash": "febcf10b28df25baed2c5df903b1915fa9fdcca90085766277004b0684e971c9",
       "title": "#8646 [PEPPOL] Add PEPPOL SE localization: Swedish organisation number for endpoints under scheme 0007",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:25.121Z",
+      "at": "2026-11-29T00:45:01.658Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/sweden",
-          "quote": "Swedish organisation number for endpoints under scheme 0007 in PEPPOL"
+          "quote": "Add PEPPOL SE localization: Swedish organisation number for endpoints"
         }
       ]
     },
     "change/bcapps/8679": {
       "kind": "change",
       "key": "change/bcapps/8679",
-      "hash": "580f167d6bae05c1da4878fac3a873141974461f8d94b72662a19414ff854176",
+      "hash": "56cd7856b52c09b66d51cff36a63ba19a309ebd9e3f1741956dd4b2ef1cb3c64",
       "title": "#8679 [Shopify] Fix missing shop currency mapping on order transactions",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:25.121Z",
+      "at": "2026-11-29T00:45:01.658Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shop currency code mapping on Shopify order transactions was accidentally removed"
+          "quote": "Fix missing shop currency mapping on order transactions. Shop currency"
         }
       ]
     },
     "change/bcapps/8698": {
       "kind": "change",
       "key": "change/bcapps/8698",
-      "hash": "0c8b36617574d9dc74af8cb557960195e0fe6d69587afdb871f67022c64a018d",
+      "hash": "10f26c69bc4c27a458a7d9299a3589b591d7b974569a7985cf12f8477d320754",
       "title": "#8698 [E-Documents Core] [Peppol] - Enabling EDI capabilities with E-Documents. PEPPOL Order Response Message Handling",
       "source": "bcapps-prs",
-      "at": "2026-11-12T00:53:25.121Z",
+      "at": "2026-11-29T00:45:01.658Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services",
-          "quote": "PEPPOL Order Response Message Handling. E-documents now track order responses and acknowledgements"
+          "topic": "topic/dev-itpro/integration",
+          "quote": "Enabling EDI capabilities with E-Documents. PEPPOL Order Response"
         }
       ]
     },
     "change/bcapps/8713": {
       "kind": "change",
       "key": "change/bcapps/8713",
-      "hash": "94c54db9f0962f0604f3f634f7d745ee1d3eb27a87e9639885303a97f44b5637",
+      "hash": "54de7425a16b059e2cfebe3c6a910f98e38edbfbd4fb0c3d8c80a1638a1fbd17",
       "title": "#8713 [Shopify] Expose Product facade procedures for Add to Shopify parity",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:00.611Z",
+      "at": "2026-11-29T00:45:01.658Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Three new public procedures are added to the Shopify Product facade"
+          "quote": "Expose Product facade procedures for Add to Shopify parity"
         }
       ]
     },
     "change/bcapps/8742": {
       "kind": "change",
       "key": "change/bcapps/8742",
-      "hash": "8f9c982bc0a40cf28ab34038ec4f716f64d6f6d589f79e5367e532057ec90ece",
+      "hash": "30a6410f4edf2e5cfbf0883f448abbce6f73701063f09eee6d1b4c324381b6a7",
       "title": "#8742 Enhance SharePoint error handling and add tests",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:00.611Z",
+      "at": "2026-11-29T00:45:05.327Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-onedrive",
-          "quote": "SharePoint error handling now correctly parses OData verbose error responses"
+          "topic": "topic/dev-itpro/integration/web-services/odata",
+          "quote": "OData verbose error responses to show meaningful error messages"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
+          "quote": "SharePoint error handling and add tests"
         }
       ]
     },
@@ -15151,28 +15277,28 @@
     "change/bcapps/8871": {
       "kind": "change",
       "key": "change/bcapps/8871",
-      "hash": "240d792e1e8c7898810d18872711b7c88d31f518cc63129ac4eced2646a1db9c",
+      "hash": "aa8a1e7efc7d8563c303b7a7d945d2ea5adab00c9f0667fb70fb8392194020bd",
       "title": "#8871 Issue#7867: Removed the access restriction for procedures in the confirmation window.",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:00.611Z",
+      "at": "2026-11-29T00:45:05.327Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Removed the access restriction for procedures in the confirmation window"
+          "quote": "Shopify Add Item Confirm page now allows unrestricted access"
         }
       ]
     },
     "change/bcapps/8874": {
       "kind": "change",
       "key": "change/bcapps/8874",
-      "hash": "700536665b055d20dc1e0d3ee0a309a99309dbe9ba925f492f1fca9e76ee1e00",
+      "hash": "83bcc87926aa906f82200698f458ae1735807b29dd563224036f5466c9e9814e",
       "title": "#8874 [Field Service Integration] Rounding error on Service Line quantity write-back for Item-type service lines with non-divisible durations",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:00.611Z",
+      "at": "2026-11-29T00:45:05.327Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "Service line quantities synced from Field Service are now properly rounded"
+          "topic": "topic/dev-itpro/integration",
+          "quote": "Field Service are now properly rounded before validation"
         }
       ]
     },
@@ -15370,16 +15496,11 @@
     "change/bcapps/9014": {
       "kind": "change",
       "key": "change/bcapps/9014",
-      "hash": "292009a91cefb4e7f567621f6c2abd256ea80359f95f70c9224bf2d93cde493a",
+      "hash": "01f05d860d3ad94deec986e44165baa9c92306397a4346adc73ff5116fae14ed",
       "title": "#9014 [E-Document] Remove Access = Internal from E-Doc. Data Exchange Impl. codeunit",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:01.255Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "Partners can now call its functions from their own E-Document implementations"
-        }
-      ]
+      "at": "2026-11-29T00:45:05.327Z",
+      "matches": []
     },
     "change/bcapps/9024": {
       "kind": "change",
@@ -15786,28 +15907,28 @@
     "change/bcapps/9109": {
       "kind": "change",
       "key": "change/bcapps/9109",
-      "hash": "f1eb52038d2e1dc0845385816fd17d03b432e7971325b384b1ad08c573c7eb8c",
+      "hash": "c549de55f6888c1f47b92ffda214eb8479f9f7e276747e7559b1f3d827f0684e",
       "title": "#9109 [Shopify] Add Transactions navigation action to Shopify Refund page",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:01.255Z",
+      "at": "2026-11-29T00:45:05.327Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify Refund page now includes a Transactions navigation action"
+          "quote": "Shopify Refund page now includes a Transactions navigation"
         }
       ]
     },
     "change/bcapps/9112": {
       "kind": "change",
       "key": "change/bcapps/9112",
-      "hash": "81c2d27298173090b1710f13f8211f80092fdf6bf8ecc43e0ed1fc9a730c59bb",
+      "hash": "fa05b4619d1be463b6bbd588455c5b010b33d10d697c9bdf4716d50bf5ab7240",
       "title": "#9112 [Shopify] Skip refund credit memo while transaction is pending",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:01.255Z",
+      "at": "2026-11-29T00:45:05.327Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify refund processing now skips credit memo creation when the refund transaction is still pending"
+          "quote": "Shopify refund processing now skips credit memo creation"
         }
       ]
     },
@@ -15901,42 +16022,42 @@
     "change/bcapps/9124": {
       "kind": "change",
       "key": "change/bcapps/9124",
-      "hash": "35434ae5872c57daaa6588276c3899903c09d16abb58541a8e6aa389b7f8ad1f",
+      "hash": "83e0985c9c6ed3c37555456aa87ac92ef7174352b8217e186b6513f9a65ce7ab",
       "title": "#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:01.255Z",
+      "at": "2026-11-29T00:45:03.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "E-Document purchase draft lines subform now includes a read-only Name column"
+          "quote": "New OnAfterGetMatchedEntityName integration event for connector apps"
         }
       ]
     },
     "change/bcapps/9126": {
       "kind": "change",
       "key": "change/bcapps/9126",
-      "hash": "0fa27dded3a623e00b626e091b8d71da02c1bbb7f298d538ae6a0e9ed648d343",
+      "hash": "956eeaa0fc49e158608fe04030ca504f4fc882d06c1638798d05ce4d7e94a934",
       "title": "#9126 [Shopify] Base price-sync bulk threshold on changed price count",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:01.255Z",
+      "at": "2026-11-29T00:45:03.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Product price synchronization with Shopify now triggers bulk operations based on the count of changed variants"
+          "quote": "Product price synchronization with Shopify now triggers bulk operations"
         }
       ]
     },
     "change/bcapps/9127": {
       "kind": "change",
       "key": "change/bcapps/9127",
-      "hash": "13cc41b124dec5dbe4a3af0ccc0ebed02da2b1e8bc6e6ca43a4bd9f4dd4ac093",
+      "hash": "5371660726a5e25ffaf689ec0230e318a2163e7bdb1a34bf6cfb16f01e6da448",
       "title": "#9127 Add Dataverse Cloud endpoints override for sovereign clouds",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:01.255Z",
+      "at": "2026-11-29T00:45:03.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "New interface and enum enable partners to override Dataverse endpoints for sovereign cloud environments"
+          "quote": "enable partners to override Dataverse endpoints for sovereign cloud environments"
         }
       ]
     },
@@ -15985,18 +16106,14 @@
     "change/bcapps/9138": {
       "kind": "change",
       "key": "change/bcapps/9138",
-      "hash": "4707233587ab290628aa9d0cc997ef29a2ac8d1a65695e086cf8c6a245f1c7da",
+      "hash": "51271936eff0f384d232df0b677bfc5cda68655381d44bd373a0c1eefd348265",
       "title": "#9138 [Shopify] Add Belgium localization for company tax id mapping (Enterprise No.)",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:58.852Z",
+      "at": "2026-11-29T00:45:03.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Belgium localization app for Shopify Connector enables mapping customer tax IDs"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
-          "quote": "mapping customer tax IDs to the Enterprise No. field"
+          "quote": "enables mapping customer tax IDs to the Enterprise No. field"
         }
       ]
     },
@@ -16068,14 +16185,14 @@
     "change/bcapps/9146": {
       "kind": "change",
       "key": "change/bcapps/9146",
-      "hash": "c63e37aa7f9309e4b836b9272308b4203b44d608443eb4053338b91654c3941c",
+      "hash": "3162beaf7b5c81bcac97e4e72a7ddc715cf4ad0f47da24d87cc17e013562587e",
       "title": "#9146 [Shopify] Fix GraphQL rate limiter under-waiting after elapsed time",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:58.852Z",
+      "at": "2026-11-29T00:45:03.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify connector's GraphQL rate limiter was waiting incorrectly when time had elapsed"
+          "quote": "The Shopify connector's GraphQL rate limiter was waiting incorrectly"
         }
       ]
     },
@@ -16170,14 +16287,14 @@
     "change/bcapps/9188": {
       "kind": "change",
       "key": "change/bcapps/9188",
-      "hash": "7aa40e02da767dfd2c5d41b299f297155394e993d6cdecf92e7b59ff4c2b8284",
+      "hash": "fc468140e90d348c87a3f682110b652cc65d55ca600322cd5f8bf75551f0f041",
       "title": "#9188 [Shopify] Create BC customer on order import when Shopify customer has no default address",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:58.852Z",
+      "at": "2026-11-29T00:45:03.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify connector now handles customer sync when no default address is set"
+          "quote": "The Shopify connector now handles customer sync when no default address is set"
         }
       ]
     },
@@ -16212,14 +16329,14 @@
     "change/bcapps/9194": {
       "kind": "change",
       "key": "change/bcapps/9194",
-      "hash": "a001190ee2f71c581022999f9bc4b3da6bda5fac14e83ffb3137c3bb6349a1e0",
+      "hash": "0471be2dd9a80a916fab67a16571b04086a51f6ad5feec05ffb19c6a795adf1c",
       "title": "#9194 Add API Overview page (page 812)",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:58.852Z",
+      "at": "2026-11-29T00:45:06.330Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/web-services/apis",
-          "quote": "New admin page shows all available APIs pages and queries from all publishers"
+          "quote": "shows all available APIs (pages and queries) from all publishers in the environment"
         }
       ]
     },
@@ -16318,28 +16435,23 @@
     "change/bcapps/9208": {
       "kind": "change",
       "key": "change/bcapps/9208",
-      "hash": "98beb47296255ca59d42140fa08a62d0bd497cf4c980cb3767cf419e7f39e61b",
+      "hash": "905571dbf103fce0370c297ef87266ae00cb5d0a879492b32fe04415475bd3d9",
       "title": "#9208 [Enforced Digital Vouchers] - Attaching EDocuments when using Digital Vouchers",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:58.852Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
-          "quote": "Digital Vouchers now automatically attach generated E-Documents to posted sales"
-        }
-      ]
+      "at": "2026-11-29T00:45:06.330Z",
+      "matches": []
     },
     "change/bcapps/9211": {
       "kind": "change",
       "key": "change/bcapps/9211",
-      "hash": "662163e45570fb530df89168510aa83c4f169fbe1fa0eefa4534cd73bb184ba3",
+      "hash": "5f6734c34f89f71f768371e9b702c7d8caf81abb333329c83efac1bbfb8cce9d",
       "title": "#9211 [Shopify] Surface skipped records and sent JSONL for bulk price sync",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:44:58.852Z",
+      "at": "2026-11-29T00:45:06.330Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "bulk price sync reverts variants that Shopify rejected, the Shopify connector now logs"
+          "quote": "bulk price sync now logs a Shopify Skipped Record with the Shopify error message"
         }
       ]
     },
@@ -16406,10 +16518,10 @@
     "change/bcapps/9221": {
       "kind": "change",
       "key": "change/bcapps/9221",
-      "hash": "8a4e089849764683cfee7d8d39b9674ab49b3df629048374d8e2464ae4677f44",
+      "hash": "0190f84c573b29d70c44712dc0c0bb2d38c11f84d64b39c147d5be2373043240",
       "title": "#9221 [Shopify] Uptake Admin GraphQL API to version 2026-07",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.634Z",
+      "at": "2026-11-29T00:45:06.330Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
@@ -16470,14 +16582,14 @@
     "change/bcapps/9253": {
       "kind": "change",
       "key": "change/bcapps/9253",
-      "hash": "606267f316cbcbc0de604e59f64641a94b9fa29807919b05ba7544983af61b23",
+      "hash": "0cbe4ce38f4fb6a1422e524aeac75cf76c16d14a1faf6f60f7b328b5d7c47a43",
       "title": "#9253 [Shopify] Disambiguate Shopify timestamp field captions and tooltips",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.634Z",
+      "at": "2026-11-29T00:45:06.330Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify timestamp field captions and tooltips are now clearly marked"
+          "quote": "timestamp field captions and tooltips are now clearly marked with a (Shopify) suffix"
         }
       ]
     },
@@ -16498,10 +16610,10 @@
     "change/bcapps/9257": {
       "kind": "change",
       "key": "change/bcapps/9257",
-      "hash": "95f3437943372da647d592fa6fc0289e773f036e782309e2d1a1d1d8f8ec4041",
+      "hash": "8a04f9c0d29dc313c3bf292197095cb9168041c530faa395f3172523b3afbe4f",
       "title": "#9257 Hide Provide feedback action on E-Document Purchase Draft when user-i…",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.634Z",
+      "at": "2026-11-29T00:45:06.330Z",
       "matches": []
     },
     "change/bcapps/9260": {
@@ -16762,13 +16874,13 @@
     "change/bcapps/9313": {
       "kind": "change",
       "key": "change/bcapps/9313",
-      "hash": "1adef51b0f00e84b33b3a8cd5a3c5c67908b7efe0c087d8f37c6abc1e4d9c5e5",
+      "hash": "d58c4bb1275028e631cfe43d0c191c82eecfa0f702b7814a4781792ae180bc71",
       "title": "#9313 [Shopify] Fix Product Sync deleting mapped variants on stale Updated At timestamp",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.634Z",
+      "at": "2026-11-29T00:45:07.903Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
           "quote": "Shopify variant sync now correctly distinguishes between variants that have stale"
         }
       ]
@@ -16790,84 +16902,84 @@
     "change/bcapps/9316": {
       "kind": "change",
       "key": "change/bcapps/9316",
-      "hash": "030d27a3827ef1359d2490ecf77e25a0c433acda7906e3c878744dc8ae4f18eb",
+      "hash": "9fd1386f5358f465c86708a57471e49864f38161cdd08b0c85c813b5ba2ad93f",
       "title": "#9316 [Shopify] Preserve manually set Sell-to Customer No. when Bill-to mapping fails",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.634Z",
+      "at": "2026-11-29T00:45:07.903Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify Connector bug where manually set Sell-to Customer No. was overwritten"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Preserve manually set Sell-to Customer No. when Bill-to mapping fails"
         }
       ]
     },
     "change/bcapps/9317": {
       "kind": "change",
       "key": "change/bcapps/9317",
-      "hash": "2aa138c4805b26a32100148f2a071fdc08382e87248926711980aa1b808cca7c",
+      "hash": "cf85e9dd29bcb60073365ac3723f6cd9d19539538a2ccc96679f6c63a0b192c6",
       "title": "#9317 [Shopify] Add Companies to Shopify navigation menu",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.634Z",
+      "at": "2026-11-29T00:45:07.903Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify Companies list is now accessible from the Shopify navigation"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "The Shopify Companies list is now accessible from the Shopify navigation group"
         }
       ]
     },
     "change/bcapps/9318": {
       "kind": "change",
       "key": "change/bcapps/9318",
-      "hash": "5a160c1fdc743256335aa24fe3359c6a9931ea77a3c27751c9ff13d26a520205",
+      "hash": "92ea89bf01e5892225b707c5ecc453f0bd03991714b8dad43a15d772c4b6dc33",
       "title": "#9318 [Shopify] Fix Get Catalogs tooltip to explain company dependency",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.453Z",
+      "at": "2026-11-29T00:45:07.903Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Get Catalogs action on the Shopify Catalogs page now displays a clearer tooltip"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Get Catalogs action now displays a clearer tooltip explaining that it only retrieves"
         }
       ]
     },
     "change/bcapps/9320": {
       "kind": "change",
       "key": "change/bcapps/9320",
-      "hash": "db6d483029a8223682bc6ed7d4ef27e9bdfa98db86e21c736e8a0b709ae15f86",
+      "hash": "8b1e0821b47ac21564ee6e513ee4e2dfee8649555d0b14349a60a017e1fc0e98",
       "title": "#9320 [Shopify] Import HS code and country of origin from Shopify",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.453Z",
+      "at": "2026-11-29T00:45:07.903Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify connector now imports harmonized system codes and country of origin from Shopify"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "The Shopify connector now imports harmonized system codes and country of origin"
         }
       ]
     },
     "change/bcapps/9321": {
       "kind": "change",
       "key": "change/bcapps/9321",
-      "hash": "33047d2735caedc8e9c345dcf0be9d5250f5921b28943e97ff4b2dbb3bc409c6",
+      "hash": "3e9b5eb51b1f5927d1de4103e555693ff2826fbc27dfb939b0322a36d8659ce3",
       "title": "#9321 [Shopify] Add Unlisted product status",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.453Z",
+      "at": "2026-11-29T00:45:07.903Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify Connector's product status enum now includes the Unlisted value"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "The Shopify Connector's product status enum now includes the Unlisted value"
         }
       ]
     },
     "change/bcapps/9322": {
       "kind": "change",
       "key": "change/bcapps/9322",
-      "hash": "3fc3c8239268d05ec5f264d86e8ec370fce801a55bb20250e06a14ac1530df5f",
+      "hash": "20a6f6fe8876607057ebd386ba0d6441cc71af5c25d3e002aed509295b7d22ef",
       "title": "#9322 [FS Integration] SVCITEM-CUSTASSET mapping ignores \"Convert to Customer Asset\" flag — every Service Item synced to FS unconditionally",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.453Z",
+      "at": "2026-11-29T00:45:06.425Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
-          "quote": "Field Service Integration now respects the Dataverse Product setting Convert to Customer Asset"
+          "quote": "Service Item synced to FS unconditionally respects the Dataverse Product setting"
         }
       ]
     },
@@ -16896,10 +17008,10 @@
     "change/bcapps/9327": {
       "kind": "change",
       "key": "change/bcapps/9327",
-      "hash": "553af92ebbadd1a74fa98226e8ff6ba756912910401c12b18f99087efc4d9aac",
+      "hash": "cb32c9404b8b83e4d6c90999f536ca3c19e943d496c215941e6e3d30fdcf092c",
       "title": "#9327 [Shopify] Migrate Shopify Connector to Expiring Offline Access Tokens",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.453Z",
+      "at": "2026-11-29T00:45:06.425Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
@@ -17119,14 +17231,14 @@
     "change/bcapps/9357": {
       "kind": "change",
       "key": "change/bcapps/9357",
-      "hash": "848ee4c4199d5dba71025ac8455ef4d7158541448e58925de74045778d2b3182",
+      "hash": "d6de874bfa023b3edb57201f87f7f175060936fc86bfb4c535c2f5344c458da0",
       "title": "#9357 [Shopify] Add Compare-at Price field to Shopify Variants page for personalization",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.453Z",
+      "at": "2026-11-29T00:45:06.425Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify Variants page now includes a Compare at Price field control for personalization"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Shopify Variants page now includes a Compare at Price field control"
         }
       ]
     },
@@ -17310,11 +17422,16 @@
     "change/bcapps/9401": {
       "kind": "change",
       "key": "change/bcapps/9401",
-      "hash": "b6e0a1ce1d1c0b4f3b9a0c7ad0c3a1d1f18ac572da3d524132548d3f061c01f4",
+      "hash": "83e8b6632235caa2f27b62d0e122a73455d50ae2ffee592210489ae089bfe590",
       "title": "#9401 Fix Incoming Documents default processed filter",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.150Z",
-      "matches": []
+      "at": "2026-11-29T00:45:06.425Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration",
+          "quote": "Incoming Documents page now defaults to showing only unprocessed records"
+        }
+      ]
     },
     "change/bcapps/9402": {
       "kind": "change",
@@ -17328,10 +17445,10 @@
     "change/bcapps/9404": {
       "kind": "change",
       "key": "change/bcapps/9404",
-      "hash": "84fe58daab206a5ea0aa39f57346ac514fa3c4acd7462a00bf76c92c54c89412",
+      "hash": "33933039fac31151445e56473bb1659087c65457c78000da8dd3c8ee9508218f",
       "title": "#9404 [Shopify] Fix Sync Prices using stale WorkDate from SingleInstance cache",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.150Z",
+      "at": "2026-11-29T00:45:06.425Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
@@ -17454,11 +17571,16 @@
     "change/bcapps/9426": {
       "kind": "change",
       "key": "change/bcapps/9426",
-      "hash": "760401b88415913ad8444709655b9a1562b872c275de31e17fa5daa3d7e1fafc",
+      "hash": "d15d9c474b601bd229fe1dc64575f43a84f8dc9a0c4d6d40888ced914e8e750b",
       "title": "#9426 [E-Document Formats] Migrate NAV PRs 247170 and 247176 into BCApps",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.150Z",
-      "matches": []
+      "at": "2026-11-29T00:45:06.425Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration",
+          "quote": "PINT A-NZ and Factura-E e-document formats are migrated to the structured import pipeline"
+        }
+      ]
     },
     "change/bcapps/9428": {
       "kind": "change",
@@ -17477,14 +17599,14 @@
     "change/bcapps/9430": {
       "kind": "change",
       "key": "change/bcapps/9430",
-      "hash": "0f0f9d5d72238bc44348ad953affc62e956df7ca5868f13eba58f6a1e3fb06c4",
+      "hash": "7e4516e7f0ec316297d5295fcda2f8133d4c9f5e8b3c1cb565feec688ccbfccf",
       "title": "#9430 Fix untrappable JSON error in E-Document ADI import (Bug 640122)",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.150Z",
+      "at": "2026-11-29T00:45:10.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
-          "quote": "E-Document matching assistance import now handles malformed Azure Document Intelligence responses"
+          "quote": "E-Document matching assistance import now handles malformed Azure Document Intelligence responses gracefully"
         }
       ]
     },
@@ -17505,10 +17627,10 @@
     "change/bcapps/9434": {
       "kind": "change",
       "key": "change/bcapps/9434",
-      "hash": "0d9c9ccbc5a9a8712c4fc029f174bc8793e8d21a886d9b04833b6ac5a4e57a95",
+      "hash": "e4fd9fc6898aebbcdbc991f2e12aa0f4e8511e33985d761e9bd6fc206bc73e04",
       "title": "#9434 [Main]-\"Factura Duplicada\" error message appears under SII History if you use the same Vendor Invoice No. for the same Vendor (VAT Registration No.) in different documents in the Spanish version.",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.150Z",
+      "at": "2026-11-29T00:45:10.229Z",
       "matches": []
     },
     "change/bcapps/9437": {
@@ -17717,10 +17839,10 @@
     "change/bcapps/9454": {
       "kind": "change",
       "key": "change/bcapps/9454",
-      "hash": "fc5a813742af77c5052b646eda72d9045eb43e003c0963f161596ba9197a456a",
+      "hash": "d798f93d9da8e9c13e15508d435b9a5bfff1e786d8d022557af05a10977632d6",
       "title": "#9454 Fix site scoped contextinfo",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.150Z",
+      "at": "2026-11-29T00:45:10.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
@@ -17948,10 +18070,10 @@
     "change/bcapps/9525": {
       "kind": "change",
       "key": "change/bcapps/9525",
-      "hash": "9b01448b6aaba68582a0979d1fd154ce7c249cfd4f7a0cc07d46815ab6e22b58",
+      "hash": "a101357c925f3bb392a15647328ad3aec5b368e67d235460aa5bbaf7a7a5e970",
       "title": "#9525 [Shopify] Automatic Transaction Posting",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:04.820Z",
+      "at": "2026-11-29T00:45:10.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
@@ -17962,10 +18084,10 @@
     "change/bcapps/9527": {
       "kind": "change",
       "key": "change/bcapps/9527",
-      "hash": "8dab2909915e8e4d575a85114e2933823505c13b9c6efc2debb07b4896b2d0db",
+      "hash": "8ae67f2ac1f48c252bb4c75d1cce6eea7b063444056d4be65551ae467c6c05aa",
       "title": "#9527 removed access internal  to edocument mailing",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:04.820Z",
+      "at": "2026-11-29T00:45:10.229Z",
       "matches": []
     },
     "change/bcapps/9528": {
@@ -18017,10 +18139,10 @@
     "change/bcapps/9537": {
       "kind": "change",
       "key": "change/bcapps/9537",
-      "hash": "a7a61fc1dde92f274b0cc6f026558aac017b085129ebd087c693d4bc4d7eeeb2",
+      "hash": "2e34c5211b09ee23a3dc3bb9035b15a4c3bdad377d0864697b1eaf6e90081676",
       "title": "#9537 [Shopify] Store tax lines linked to order shipping charges",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:04.820Z",
+      "at": "2026-11-29T00:45:10.229Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-shopify",
@@ -18234,14 +18356,14 @@
     "change/bcapps/9572": {
       "kind": "change",
       "key": "change/bcapps/9572",
-      "hash": "8564036214412fbedda629a0633cddb6fb91413a7f2f27943ce6d0624f7919d3",
+      "hash": "2c2954267dc69cbf54b4bd5fafe83b33f7d8d7fc97b0a49209c72b8dba6b7a6d",
       "title": "#9572 Obsolete E-Document Purchase Order Matching Copilot",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:04.820Z",
+      "at": "2026-11-29T00:45:09.193Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "E-Document Purchase Order Matching Copilot objects are marked obsolete pending"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
+          "quote": "Obsolete E-Document Purchase Order Matching Copilot. The five E-Document Purchase Order Matching Copilot objects are marked obsolete"
         }
       ]
     },
@@ -18262,10 +18384,10 @@
     "change/bcapps/9575": {
       "kind": "change",
       "key": "change/bcapps/9575",
-      "hash": "071bf873be3bcb6795693264dcba0c088f70bfa17cba5bbe7b3583610748964a",
+      "hash": "a8a3b18d6bd3384073260944cad51831d9992f1cdb8896d5fbecb216e7b6c994",
       "title": "#9575 [Payables Agent] set Document Date and Due Date on Incomming Document when Draft is created",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:04.820Z",
+      "at": "2026-11-29T00:45:09.193Z",
       "matches": []
     },
     "change/bcapps/9578": {
@@ -18299,14 +18421,14 @@
     "change/bcapps/9581": {
       "kind": "change",
       "key": "change/bcapps/9581",
-      "hash": "51578661ac2849db51bb748c24295b2907bec14c104cf2bc2de34dad91f77ae2",
+      "hash": "b04fc5588e6615249c2cffd75c45f333f37b954408f308c0e9ef524a56c50c80",
       "title": "#9581 [Shopify] Add Unlisted to Status for Created Products and update status tooltip",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:04.820Z",
+      "at": "2026-11-29T00:45:09.193Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
-          "quote": "Shopify Status for Created Products option on the Shop Card now offers Unlisted"
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Add Unlisted to Status for Created Products and update status tooltip"
         }
       ]
     },
@@ -18645,10 +18767,10 @@
     "change/bcapps/9643": {
       "kind": "change",
       "key": "change/bcapps/9643",
-      "hash": "eebbe3b19a1d38413731cd4a5dffd6dc3dd29fb88c18489c3197802015898487",
+      "hash": "8665cbaea3b9bdaae12d3525b8b442cb259d146c85c8dd030ec2fb21b9787c70",
       "title": "#9643 Update SII subscribers SkipMissingPermissions",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:05.872Z",
+      "at": "2026-11-29T00:45:09.193Z",
       "matches": []
     },
     "change/bcapps/9644": {
@@ -18853,10 +18975,10 @@
     "change/bcapps/9682": {
       "kind": "change",
       "key": "change/bcapps/9682",
-      "hash": "6bf7b9582f175468557b8d6d334c40b38059a01ea769e93804062e9645753a19",
+      "hash": "bdec19decabb4095071d4047d834a1e8f2aca2d6895a822b065fb3136db7ebe4",
       "title": "#9682 [E-Document Formats][OIOUBL] Migrate NAV PR 247162 into BCApps",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:05.872Z",
+      "at": "2026-11-29T00:45:09.193Z",
       "matches": []
     },
     "change/bcapps/9686": {
@@ -18904,14 +19026,14 @@
     "change/bcapps/9690": {
       "kind": "change",
       "key": "change/bcapps/9690",
-      "hash": "2d242c5b65daa7aef785f5387a8ab5989404fdc6e8db2449220820d2ce40f09b",
+      "hash": "215ca3821f25d0fd62ee814a04fee9981c4476740fa4ddd6a4932bbf1e7648e9",
       "title": "#9690 Add XRechnung structured format reader for inbound e-documents",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:05.872Z",
+      "at": "2026-11-29T00:45:09.193Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/germany/general",
-          "quote": "Adds a structured format reader for German XRechnung e-documents that parses inbound XML"
+          "quote": "Add XRechnung structured format reader for inbound e-documents. Adds a structured format reader for German XRechnung e-documents"
         }
       ]
     },
@@ -18946,11 +19068,16 @@
     "change/bcapps/9697": {
       "kind": "change",
       "key": "change/bcapps/9697",
-      "hash": "2a33baa4df9db6c36af7c614e9bf52e0e696a87bf2bef2a8872cfee85e1e5c64",
+      "hash": "254f5d6b4774b54b6a8673c8841a9b88ea9593a205e14f52671262bc5ce917cd",
       "title": "#9697 Features/494919 master mx cfdi rounding e invoice docs",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:05.872Z",
-      "matches": []
+      "at": "2026-11-29T00:45:14.126Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Mexican CFDI stamp requests now recalculate SubTotal as the sum of line amounts"
+        }
+      ]
     },
     "change/bcapps/9700": {
       "kind": "change",
@@ -18969,14 +19096,14 @@
     "change/bcapps/9702": {
       "kind": "change",
       "key": "change/bcapps/9702",
-      "hash": "f6e79d386b7d439752a703689ff077ca4a15787fd394ecf1efa354c49046ee6f",
+      "hash": "c4df2ac5ed7e0acc6e4d22984b1c6cdf5228cdb7e7f68ffdf6c4ca5b922d3bfe",
       "title": "#9702 Default new E-Document services to import v2 and let users select the draft format",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:05.872Z",
+      "at": "2026-11-29T00:45:14.126Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/connect-apps",
-          "quote": "New E-Document services now default to the v2 import pipeline, and the Import Process selector"
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "New E-Document services now default to the v2 import pipeline"
         }
       ]
     },
@@ -19025,14 +19152,14 @@
     "change/bcapps/9711": {
       "kind": "change",
       "key": "change/bcapps/9711",
-      "hash": "fee836a1ec01bee785858a82aa26ce978b269c5e9d80433c245d00df8b9471f2",
+      "hash": "91e99a51a5d9f1dbe85aa932ad1ae1ef147089292d05350761d3cb5648157bb3",
       "title": "#9711 Fix E-Document purchase draft header Sub Total overwrite; notify on mismatch",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:05.872Z",
+      "at": "2026-11-29T00:45:14.126Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/connect-apps",
-          "quote": "E-Document purchase draft no longer silently overwrites the header Sub Total when lines are edited"
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "E-Document purchase draft no longer silently overwrites the header Sub Total"
         }
       ]
     },
@@ -19177,14 +19304,14 @@
     "change/bcapps/9737": {
       "kind": "change",
       "key": "change/bcapps/9737",
-      "hash": "491fe473fdced96c503067ad22f6027ffe38912ad3dc12c4f23751f0c8ec5a41",
+      "hash": "6f32f3adf9ee3f570ea8acf0aa6948220acf0143e6e394f019010a309a0ce2e4",
       "title": "#9737 [E-Document] Move Data Exchange definitions from labels to app resource files",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.622Z",
+      "at": "2026-11-29T00:45:14.126Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services",
-          "quote": "Move Data Exchange definitions from labels to app resource files"
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "E-Document installation moved eight PEPPOL Data Exchange Definition XMLs from translatable AL labels"
         }
       ]
     },
@@ -19284,14 +19411,14 @@
     "change/bcapps/9751": {
       "kind": "change",
       "key": "change/bcapps/9751",
-      "hash": "ccbabc80690b37c1a26e03ea047a17ca4349b66c769790620016366a4ffc17da",
+      "hash": "55dde4d6a409fe6acb137393de47d167371481facba0a4a07a46f023669196dd",
       "title": "#9751 Extract invoice date into Invoice Date field and recover due date fro…",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.622Z",
+      "at": "2026-11-29T00:45:14.126Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services",
-          "quote": "Invoice Date field is mapped from extracted invoice date in both ADI and MLLM readers"
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Invoice Date on the purchase draft is now filled from the extracted invoice date"
         }
       ]
     },
@@ -19312,13 +19439,13 @@
     "change/bcapps/9772": {
       "kind": "change",
       "key": "change/bcapps/9772",
-      "hash": "1156ccb3ada565e2a065e53acdaaa555af28d8f0a460dc47be15611297068154",
+      "hash": "83417cc6e23dec5a32a5e3d55ec3ed308fc9821e7e7bbf1284022b065d27946c",
       "title": "#9772 [PA][Pioneer]: Numeric line fields mis-extracted (discount, quantity, unit of measure)",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:06.622Z",
+      "at": "2026-11-29T00:45:14.126Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services",
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
           "quote": "E-Document importer now preserves zero quantities instead of forcing them to 1"
         }
       ]
@@ -23671,11 +23798,16 @@
     "post/aardvarklabs-blog/4198": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4198",
-      "hash": "1da3a73d782c10b05ecc16f405469827414476632862f9119e773a0e4cbfe7b2",
+      "hash": "c530cc31a757c75273445a2a12af9b4cd33811dc684f2656cf1a29649ada5a1b",
       "title": "Boosting Software Development with AI: Manage Your Agents",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-28T01:04:47.332Z",
-      "matches": []
+      "at": "2026-11-29T00:44:52.411Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Boosting Software Development with AI: Manage Your Agents"
+        }
+      ]
     },
     "post/bccaptain-com-au/https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/": {
       "kind": "post",
