@@ -14,6 +14,12 @@ the owner applies `spec-approved` to that issue: branch `league/<issue>-<topic>`
 whose issue carries that label, or that has such a branch or PR, is the League's: do not build it by hand (take it over
 with `CLAUDE.md` "Taking over from the League"), and do not approve a spec you are building. `/sdd-build <spec>` builds
 one in either mode.
+- **Procedures in a #if region after the global variables, D131** (`docs/specs/extract-procedures-after-var.md`, M64,
+  issue #64). Status: proposed 2026-11-29, nothing implemented. tree-sitter-al 4.4.1 parses such a region as part of
+  the var block, so the extractor skips its procedures: 59 in BC29 (30 objects, 41 obsolete, 9 events). Start at task
+  1: the fixture `tests/fixtures/al/var-region.al` and tests 1-7, then `members()` in `pipeline/code/extract.ts`.
+  Phase 2 is the owner's: one catch-up run of the code pillar after merge. Until it lands, object pages, the symbol
+  search, the diffs and the deprecation radar miss those procedures (codeunit 7106 lacks `GetLastSyncStartDateTime`).
 - **Layered answers, D106** (`docs/specs/layered-answers.md`, M44, issue #26). Status: built 2026-10-23 on stacked
   branches `build/layered-answers` and `-p1` to `-p6`, one PR per phase (#27 docs, #28 cross-links, #29 key facts, #30
   cautions, then hotfix lists, brief and search, never-less); merge in order. Not done until the first nightly ran:
