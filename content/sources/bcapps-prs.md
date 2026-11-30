@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1476 code changes in the knowledge base, 2026-07-07 to 2026-11-27, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1477 code changes in the knowledge base, 2026-07-07 to 2026-11-29, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:16:19.301Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 84db95b2f5176d429701f8f7b750b78dedb5980231b1cf564f343a4f61a88b3f
+  input_hash: c6c7f0254f6a7624b988e3b67f8641be72e74138f23ea1e9c12e50e0266a9156
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1511,13 +1511,14 @@ links:
     - change/bcapps/14437
     - change/bcapps/14650
     - change/bcapps/13200
+    - change/bcapps/14598
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1476
+item_count: 1477
 footprint:
   systems:
     - id: development
@@ -1534,13 +1535,13 @@ footprint:
       weight: 212
   topics:
     - id: bc30
-      weight: 1340
+      weight: 1341
     - id: main
-      weight: 1340
+      weight: 1341
     - id: fix
       weight: 926
     - id: feature
-      weight: 411
+      weight: 412
     - id: bc29
       weight: 136
     - id: releases/29.x
@@ -1561,31 +1562,31 @@ footprint:
     - id: table Expense Report Header
       weight: 24
     - id: table Expense Report Line
-      weight: 21
+      weight: 22
     - id: codeunit Expense Report-Post
+      weight: 20
+    - id: permissionset Expense Agent - Objects
+      weight: 20
+    - id: permissionset Expense Management - Objects
       weight: 20
     - id: table Expense Agent Setup
       weight: 20
-    - id: permissionset Expense Agent - Objects
-      weight: 19
-    - id: permissionset Expense Management - Objects
+    - id: table Expense
       weight: 19
     - id: table Purchase Line
       weight: 19
     - id: page Expense Agent Setup
       weight: 18
-    - id: table Expense
-      weight: 18
     - id: table Sales Line
       weight: 18
   features: []
 first_item: "2026-07-07"
-last_item: "2026-11-27"
+last_item: "2026-11-29"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1476 code changes in the knowledge base, 2026-07-07 to 2026-11-27, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1477 code changes in the knowledge base, 2026-07-07 to 2026-11-29, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1593,17 +1594,17 @@ last_item: "2026-11-27"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (663) | bc30 (1340) | codeunit Gen. Jnl.-Post Line (36) |
-| finance (583) | main (1340) | page Expense Agent Setup Wizard (27) |
+| development (663) | bc30 (1341) | codeunit Gen. Jnl.-Post Line (36) |
+| finance (583) | main (1341) | page Expense Agent Setup Wizard (27) |
 | integration (452) | fix (926) | table Expense Report Header (24) |
-| inventory (284) | feature (411) | table Expense Report Line (21) |
+| inventory (284) | feature (412) | table Expense Report Line (22) |
 | sales (264) | bc29 (136) | codeunit Expense Report-Post (20) |
-| manufacturing (212) | releases/29.x (136) | table Expense Agent Setup (20) |
-|  | refactor (58) | permissionset Expense Agent - Objects (19) |
-|  | performance (39) | permissionset Expense Management - Objects (19) |
-|  | codeunit gen. jnl.-post line (30) | table Purchase Line (19) |
-|  | other (24) | page Expense Agent Setup (18) |
-|  |  | table Expense (18) |
+| manufacturing (212) | releases/29.x (136) | permissionset Expense Agent - Objects (20) |
+|  | refactor (58) | permissionset Expense Management - Objects (20) |
+|  | performance (39) | table Expense Agent Setup (20) |
+|  | codeunit gen. jnl.-post line (30) | table Expense (19) |
+|  | other (24) | table Purchase Line (19) |
+|  |  | page Expense Agent Setup (18) |
 |  |  | table Sales Line (18) |
 
 ## Flight path
@@ -1611,10 +1612,11 @@ last_item: "2026-11-27"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 594
+- 2026-Q4: **************************************** 595
 
 ## Most recent
 
+- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../changes/bcapps/14598.md) (2026-11-29)
 - [#13200 [Backport 29.x] Batch SCM extensibility requests](../changes/bcapps/13200.md) (2026-11-27)
 - [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../changes/bcapps/14650.md) (2026-11-27)
 - [#14437 Bugs/659500 NO SAF-T: ExchangeRate is inverted and calculated CurrencyAmount is wrong for customer/vendor transactions](../changes/bcapps/14437.md) (2026-11-27)
@@ -1634,6 +1636,5 @@ Items per quarter, oldest first:
 - [#14485 [Job Queue] Apply Job Timeout to tasks re-created by the dispatcher](../changes/bcapps/14485.md) (2026-11-27)
 - [#14578 Improve Business Skills list actions and content authoring](../changes/bcapps/14578.md) (2026-11-27)
 - [#14420 [Main]-Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../changes/bcapps/14420.md) (2026-11-27)
-- [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../changes/bcapps/14243.md) (2026-11-27)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

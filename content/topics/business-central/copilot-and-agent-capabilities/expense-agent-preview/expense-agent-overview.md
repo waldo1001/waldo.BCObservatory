@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -78,6 +78,8 @@ links:
     - change/bcapps/10670
     - change/bcapps/12544
     - change/bcapps/13587
+    - change/bcapps/13671
+    - change/bcapps/13674
     - change/bcapps/13920
     - change/bcapps/13927
     - change/bcapps/13978
@@ -85,7 +87,10 @@ links:
     - change/bcapps/14081
     - change/bcapps/14082
     - change/bcapps/14136
+    - change/bcapps/14241
     - change/bcapps/14492
+    - change/bcapps/14541
+    - change/bcapps/14598
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -148,6 +153,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10670 Add Agent Task Log JSON export](../../../../changes/bcapps/10670.md) (code change): "Agent Task Log now supports JSON export of selected rows with detailed context"
 - [#12544 Slice 626931: [Expense Agent] Lost receipt workflow and document creation (November '26)](../../../../changes/bcapps/12544.md) (code change): "The Expense Agent now allows users to submit expenses without a receipt"
 - [#13587 Update Corp Card manual selection](../../../../changes/bcapps/13587.md) (code change): "Updates corporate card manual selection in the Expense Agent app"
+- [#13671 Expense Agent: configure posting groups per subcategory](../../../../changes/bcapps/13671.md) (code change): "Expense subcategories can now override posting groups from their parent category"
+- [#13674 Add expense interim approval controls, approval outcomes, and approver lookup](../../../../changes/bcapps/13674.md) (code change): "Expense Agent now supports interim approval controls with explicit approval outcomes"
 - [#13920 [Main] - Bug 656559: Mileage: starting/ending point addresses over 50 characters fail to save on report lines (BC Text[50] limit not enforced)](../../../../changes/bcapps/13920.md) (code change): "Fixes mileage starting and ending point addresses longer than 50 characters"
 - [#13927 [29.x]-Bug 658800: [Expense Agent] Expense User Card rejects manual approval setup with duplicate error](../../../../changes/bcapps/13927.md) (code change): "Expense Agent where manually adding an approval setup from the Expense User Card failed"
 - [#13978 [Main] - Bug 658633: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver](../../../../changes/bcapps/13978.md) (code change): "Fixed approval handling in Expense Agent to allow limited self-approval"
@@ -155,7 +162,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14081 [Main] - Bug 656406: [Expense Agent] Setup wizard access text should mention the mobile app (Android/iOS) alongside Web](../../../../changes/bcapps/14081.md) (code change): "Expense Agent setup wizard updates UI text to clarify that the submission channels option"
 - [#14082 [29.x]-Bug 656406: [Expense Agent] Setup wizard access text should mention the mobile app (Android/iOS) alongside Web](../../../../changes/bcapps/14082.md) (code change): "Expense Agent setup wizard text is updated to clarify that users can submit expenses"
 - [#14136 [Main] - Bug 659462: [Expense Agent] Add configurable rounding precision for partial-day per diem](../../../../changes/bcapps/14136.md) (code change): "Expense Agent now supports configurable rounding precision for partial-day per diem calculations"
+- [#14241 [Expense Agent] Fix corporate card data integrity](../../../../changes/bcapps/14241.md) (code change): "Five corporate card data integrity issues are fixed: settlement membership serialization"
 - [#14492 [Main] Expense Agent: register the Copilot capability as generally available](../../../../changes/bcapps/14492.md) (code change): "Expense Agent Copilot capability is now registered as Generally Available"
+- [#14541 [Expense Agent] Send company scope header on company-bound requests](../../../../changes/bcapps/14541.md) (code change): "Expense Agent now sends an X-ERP-Scope header on company-bound requests"
+- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../../videos/4TE8uwIi91k.md) (video): "Receipt scanning with auto capture; Bulk receipt upload; Mileage expense creation"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-25T01:06:03.789Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -629,7 +629,6 @@ links:
   localizations: []
   videos:
     - video/_1onqwZz4rA
-    - video/1QuV_vkbNVU
     - video/6dEZQlmBlyI
     - video/eDi32pS8eMo
     - video/VuULbBjzPcs
@@ -652,7 +651,7 @@ children:
 coverage:
   learn: 69
   code: 315
-  video: 5
+  video: 4
   blog: 3
   guideline: 0
 bc_forms:
@@ -1014,7 +1013,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Community 2025 Wrapped - Blogs, Videos, etc](../../posts/wingate365-com/https-blog-wingate365-com-2025-12-bc-community-2025-wrapped-blogs-videos-html--2d9bff194b.md) (community post): "AI-assisted tools can efficiently process large datasets"
 - [Business Central 2025 wave 2 (BC27.1): Demo analytics with new enhanced demo data](../../posts/yzhums-com/68975.md) (community post): "provides enhanced sample data for sales and purchasing documents"
 - [What's New: Demo Data for Analytics (2025 release wave 2)](../../videos/_1onqwZz4rA.md) (video): "Enhanced Demo Data Tool for Analytics"
-- [Introducing Spreadsheets for Business Central](../../videos/1QuV_vkbNVU.md) (video): "Spreadsheets for Business Central; Regions; Virtual Fields; Page Regions"
 - [Use Data from a Report inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../videos/6dEZQlmBlyI.md) (video): "advanced spreadsheets; report regions; live data; charting"
 - [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../../videos/eDi32pS8eMo.md) (video): "AI-powered Reporting Skills; Built-in Skill Templates; Agent-driven Spreadsheet Building"
 - [What's Cooking in Business Central: More Contoso Document Data for Analytics](../../videos/VuULbBjzPcs.md) (video): "More Contoso Document Data for Analytics"

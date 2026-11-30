@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-24T01:05:28.728Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -149,6 +149,7 @@ links:
     - change/bcapps/13608
     - change/bcapps/13787
     - change/bcapps/14423
+    - change/bcapps/14579
     - change/bcapps/9545
     - change/bcapps/9943
 learn_toc_path:
@@ -260,6 +261,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13608 [main] Unable to receive the material returned from subcontracting Vendor](../../../../changes/bcapps/13608.md) (code change): "Subcontracting material returns from vendors now correctly preserve"
 - [#13787 [Main]error in allocation account function](../../../../changes/bcapps/13787.md) (code change): "error in the allocation account function, by changing Purchase Alloc. Acc. Mgt"
 - [#14423 Bug 659561: Make FI depreciation posting buffer temporary](../../../../changes/bcapps/14423.md) (code change): "FI depreciation posting buffer table is now marked as temporary"
+- [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14579.md) (code change): "allocation account entries calculated incorrect non-deductible VAT amounts"
 - [#9545 636017 Move Cost Accounting report action tooltips to report objects](../../../../changes/bcapps/9545.md) (code change): "Report action tooltips for Cost Accounting reports are moved from page actions to report objects"
 - [#9943 [Master]-Purchase invoice in USD with deferral shows 0 "Amount LCY" in Deferral Schedule View"](../../../../changes/bcapps/9943.md) (code change): "Purchase invoices in a foreign currency with deferrals"
 

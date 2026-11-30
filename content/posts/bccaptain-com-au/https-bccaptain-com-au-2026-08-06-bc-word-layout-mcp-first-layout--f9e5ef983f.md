@@ -18,7 +18,7 @@ review:
   at: "2026-10-30T08:07:45.919Z"
   flags: []
 generated:
-  at: "2026-10-30T07:47:07.587Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -100,12 +100,12 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-10-30T07:51:50.996Z"
+  probed_at: "2026-11-30T00:39:06.744Z"
 ---
 
 # BC Word Layout MCP (Part 2): Build your first sales quote layout
 
-[Read the post](https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/) · BC Captain (Tom Kapitan) · 2026-08-06 · 855 words · tier community · reviewed (checked by Opus)
+[Read the post](https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/) · BC Captain (Tom Kapitan, MVP) · 2026-08-06 · 855 words · tier community · reviewed (checked by Opus)
 
 > This walkthrough guides creating a custom Word layout for a Business Central sales quote report using BC Word Layout MCP v2.0.0, covering schema preparation, field mapping, layout design with repeating line tables, validation, and preview testing with both sample and real data.
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -42,7 +42,10 @@ links:
     - topic/dev-itpro/development/get-started
   localizations: []
   videos:
+    - video/KN-X4gBu8nE
+    - video/QT3RKx9rGJA
     - video/urLsKPqOSbc
+    - video/vcKHOR4p1MQ
   posts:
     - post/nataliekarolak-com/3995
     - post/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee
@@ -65,7 +68,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 1
+  video: 4
   blog: 3
   guideline: 0
 bc_forms: []
@@ -116,6 +119,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "MCP tooling grows, including an Admin Center API MCP server usable from VS Code"
 - [Microsoft Ships an AL MCP Server. So Why Did I Build My Own?](../../../../posts/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee.md) (community post): "code coverage, interactive debugging, profiling analysis, call graphs, breaking change detection"
 - [Quick Tip: What’s Coming in Business Central – 2025 Release Wave 2](../../../../posts/thinkaboutit-be/7052.md) (community post): "Developer experience improvements make building, testing, and deploying AL solutions"
+- [20261123 - GitHub for Azure DevOps users](../../../../videos/KN-X4gBu8nE.md) (video): "AL-Go for GitHub; GitHub workflows"
+- [AL Go for GitHub January Office Hour](../../../../videos/QT3RKx9rGJA.md) (video): "AL-Go for GitHub; Conditional Settings; preprocessor symbols"
 - [Exploring Rabbit Holes with AL Tool Graphs](../../../../videos/urLsKPqOSbc.md) (video): "AL Tool Graphs; AL tools; call graphs; code analysis"
+- [Microsoft presents: Looking ahead: the future of AL-Go and BCContainerHelper](../../../../videos/vcKHOR4p1MQ.md) (video): "AL-Go for GitHub; Workspace compilation; build hooks"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

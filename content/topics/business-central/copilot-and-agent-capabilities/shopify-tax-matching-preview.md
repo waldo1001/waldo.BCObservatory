@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:02.098Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,6 +55,7 @@ links:
     - change/bcapps/13052
     - change/bcapps/14284
     - change/bcapps/14491
+    - change/bcapps/9792
 learn_toc_path:
   - Copilot and agent capabilities
   - Shopify tax matching (preview)
@@ -112,8 +113,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12468 [Shopify] Clarify VAT Bus. Posting Group tooltip](../../../changes/bcapps/12468.md) (code change): "Shopify Tax Areas page tooltip now clarifies when the VAT business posting group applies"
 - [#12561 [Shopify] Preserve tax match after rate conflict](../../../changes/bcapps/12561.md) (code change): "Shopify order processing now preserves tax mappings and holds document creation when a tax rate conflict occurs"
 - [#13052 [Shopify] Upgrade tax matching to GPT-5.6 Ceres](../../../changes/bcapps/13052.md) (code change): "Shopify tax matching agent upgrades from GPT-4.1 to GPT-5.6 Ceres"
-- [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../../../changes/bcapps/14284.md) (code change): "E-Document PO Copilot Matching now defaults to Ceres GPT"
+- [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../../../changes/bcapps/14284.md) (code change): "legacy E-Document PO Copilot Matching codeunit now defaults to the Ceres deployment"
 - [#14491 Emit the E-Document LLM calls under the Payables Agent copilot capability](../../../changes/bcapps/14491.md) (code change): "E-Document LLM calls under the Payables Agent copilot capability"
+- [#9792 Migrate ZUGFeRD, PEPPOL BIS 3.0 DE, Factur-X FR and Peppol BIS 3.0 FR to the V2 draft import pipeline](../../../changes/bcapps/9792.md) (code change): "Copilot-assisted matching previously unavailable for these localized e-document formats"
 - [What's new: Shopify Tax Matching (preview) (2026 release wave 2)](../../../videos/5OZ0g5IgC8Q.md) (video): "Shopify Tax Matching AI Capability; Tax Area Code Auto-Population"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

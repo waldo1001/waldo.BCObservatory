@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -306,10 +306,10 @@ links:
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
   localizations: []
   videos:
+    - video/6SyNNeHQDUo
     - video/cwCZUHgDb9Q
     - video/iHgaNJucyvI
   posts:
-    - post/demiliani-com/13215
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-why-is-my-job-queue-tasks-cue-in-red--5ef8045384
     - post/yzhums-com/66714
@@ -327,8 +327,8 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 2
-  blog: 7
+  video: 3
+  blog: 6
   guideline: 0
 bc_forms:
   - 1
@@ -496,13 +496,13 @@ The subtopic Customize with extensions covers installing, uninstalling and manag
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../posts/demiliani-com/13215.md) (community post): "upgrade-safe layering in Business Central means extensions survive updates"
 - [Business Central v29: Use System Audit Fields in Analysis Mode and Profiles](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72.md) (community post): "administrators to use system audit fields in Analysis Mode and Profile customizations"
 - [D365 Business Central: Why is my Job Queue Tasks Cue in Red?](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-why-is-my-job-queue-tasks-cue-in-red--5ef8045384.md) (community post): "You can adjust this threshold through the Cue Setup page"
 - [Dynamics 365 Business Central: How to add custom pages, reports, and queries to Role Explorer (Customizing Role Explorer)](../../../posts/yzhums-com/66714.md) (community post): "adding custom pages, reports, and queries to role centers"
 - [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"
 - [Dynamics 365 Business Central: How to display/add “Sent To” on the Sent Emails (8883, List) page?](../../../posts/yzhums-com/72539.md) (community post): "page extension that reads the internal Message Id"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "Administrators can clear all customized pages for a Business Central profile to return it to its original state"
+- [What's New: Co-Development Initiative (2024 release wave 2)](../../../videos/6SyNNeHQDUo.md) (video): "co-development; community contributions; github collaboration; copilot features; setup improvements"
 - [Tips and Tricks for Better Pasting with Magic Page for Business Central](../../../videos/cwCZUHgDb9Q.md) (video): "Magic Paste bulk customer creation; Magic Paste key-based record updates; Magic Paste selective column pasting"
 - [What's new: Add existing table fields to pages (2023 release wave 2)](../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; role customization; personalization; page design"
 

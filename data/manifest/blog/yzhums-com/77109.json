@@ -1,0 +1,50 @@
+{
+  "id": "blog/yzhums-com/77109",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central Blog Series: Configuration Packages",
+  "url": "https://yzhums.com/77109/",
+  "published_at": "2026-11-30T00:06:24.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T00:15:18.424Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T00:15:57.895Z",
+      "path": "vault:posts/yzhums-com/77109.md",
+      "words": 687
+    },
+    "extracted": {
+      "at": "2026-11-30T00:16:12.515Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.005707
+    },
+    "summarized": {
+      "at": "2026-11-30T00:16:12.517Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-11-30T00:16:12.517Z"
+    },
+    "published": {
+      "at": "2026-11-30T00:16:12.663Z",
+      "path": "content/posts/yzhums-com/77109.md"
+    }
+  },
+  "input_hash": "2026-11-30T00:06:26.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1ea8d8cfd4dd815872870b59fe34b1d046317a2fec6f13b4b39dc7472fb7f588",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T00:46:13.401Z"
+  }
+}

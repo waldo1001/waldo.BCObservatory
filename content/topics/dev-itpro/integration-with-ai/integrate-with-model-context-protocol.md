@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,6 +99,7 @@ links:
     - post/katson-com/5026
     - post/thinkaboutit-be/8400
     - post/wingate365-com/https-blog-wingate365-com-2026-02-ai-context-is-king-bc-mcp-for-mcs-html--94f99e5d2a
+    - post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2
     - post/yzhums-com/68873
     - post/yzhums-com/76419
   guidelines: []
@@ -112,7 +113,7 @@ coverage:
   learn: 6
   code: 3
   video: 12
-  blog: 11
+  blog: 12
   guideline: 0
 bc_forms:
   - 8350
@@ -168,6 +169,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How to Connect Business Central MCP to Claude Desktop](../../../posts/katson-com/5026.md) (community post): "Business Central's native MCP server with Claude Desktop"
 - [Business Central 29: What’s New in the MCP Server?](../../../posts/thinkaboutit-be/8400.md) (community post): "new MCP server Data Query Tools that let AI agents dynamically construct and execute AL queries"
 - [AI context is king - BC MCP for MCS Agents - London D365PPUG - Feb 2026](../../../posts/wingate365-com/https-blog-wingate365-com-2026-02-ai-context-is-king-bc-mcp-for-mcs-html--94f99e5d2a.md) (community post): "Business Central now has a built-in MCP (Model Context Protocol) server"
+- [M365 Cowork Plugins for Business Central and Everything Else](../../../posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md) (community post): "build custom plugins using the BC MCP server and Azure Function wrappers"
 - [Business Central 2025 wave 2 (BC27.1): Connect AI agents to Business Central through MCP server (Dynamics 365 Business Central MCP)](../../../posts/yzhums-com/68873.md) (community post): "Connect AI agents to Business Central through MCP server"
 - [Business Central 2026 release wave 2 (BC29): Run data queries with MCP Server (no APIs required)](../../../posts/yzhums-com/76419.md) (community post): "Data Query Tools is a new preview feature that adds system tools"
 - [What's New: Enhanced MCP Server (2026 release wave 1)](../../../videos/0WAOtNaKjws.md) (video): "MCP Server; configuration validation; import export; connection string; telemetry"

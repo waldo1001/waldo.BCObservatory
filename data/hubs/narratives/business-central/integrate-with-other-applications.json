@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016185
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T00:47:21.521Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the overview gives Field Service only one sentence while its key point carries the detail; acceptable.",
+      "Minor: the Dataverse key point says 'change notifications' where the source specifies Power Automate change notifications; not wrong, just less precise."
+    ],
+    "input_hash": "9eb725a7ae503621e45ff0bb3feaace406b8836428f088ca538a202e9658c4bb",
+    "cost_usd": 0.047608
   }
 }

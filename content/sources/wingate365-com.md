@@ -2,7 +2,7 @@
 id: source/wingate365-com
 type: source
 title: Wingate365
-summary: "Wingate365 (Andy Wingate): 15 posts in the knowledge base, 2025-05-03 to 2026-10-17, mostly about integration, development, copilot."
+summary: "Wingate365 (Andy Wingate): 16 posts in the knowledge base, 2025-05-03 to 2026-11-28, mostly about integration, development, copilot."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:55:00.611Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ee7a8cc3d5de026fd030cf1cd6d2f374bd32b64ed59bd34b559271ec3cd59e39
+  input_hash: c109731743bd9f30e6f0216c11f5bd900147ba2569f4a48d8fe68af6390a0987
 evidence:
   - kind: blog
     url: https://blog.wingate365.com
@@ -48,6 +48,7 @@ links:
     - post/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51
     - post/wingate365-com/https-blog-wingate365-com-2026-07-how-ai-rebuilt-this-blog-blogger-to-hugo-in-one-sitting-html--c38ffc269c
     - post/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d
+    - post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2
   guidelines: []
 source_id: wingate365-com
 kind: blog
@@ -55,20 +56,20 @@ url: https://blog.wingate365.com
 author: Andy Wingate
 mvp: false
 full_text: false
-item_count: 15
+item_count: 16
 footprint:
   systems:
     - id: integration
-      weight: 12
+      weight: 13
     - id: development
       weight: 11
     - id: copilot
-      weight: 6
+      weight: 8
     - id: administration
       weight: 5
     - id: sales
       weight: 3
-    - id: platform
+    - id: finance
       weight: 2
   topics:
     - id: integration
@@ -102,6 +103,8 @@ footprint:
       weight: 1
     - id: other Email Setup Card
       weight: 1
+    - id: other MCP Server Configuration page
+      weight: 1
     - id: table Customer
       weight: 1
     - id: table G/L Account
@@ -112,12 +115,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-05-03"
-last_item: "2026-10-17"
+last_item: "2026-11-28"
 ---
 
 # Wingate365
 
-> Wingate365 (Andy Wingate): 15 posts in the knowledge base, 2025-05-03 to 2026-10-17, mostly about integration, development, copilot.
+> Wingate365 (Andy Wingate): 16 posts in the knowledge base, 2025-05-03 to 2026-11-28, mostly about integration, development, copilot.
 
 [https://blog.wingate365.com](https://blog.wingate365.com) · blog · tier community
 
@@ -125,16 +128,16 @@ last_item: "2026-10-17"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| integration (12) | integration (3) | other App Registrations page (1) |
+| integration (13) | integration (3) | other App Registrations page (1) |
 | development (11) | agents (2) | other Connect Current User Email API page (1) |
-| copilot (6) | ai agents (2) | other Current User (Microsoft Graph) (1) |
+| copilot (8) | ai agents (2) | other Current User (Microsoft Graph) (1) |
 | administration (5) | al development (2) | other Email Accounts page (1) |
 | sales (3) | automation (2) | other Email Setup Card (1) |
-| platform (2) | business central (2) | table Customer (1) |
-|  | conference (2) | table G/L Account (1) |
-|  | copilot (2) | table Item (1) |
-|  | governance (2) | table Vendor (1) |
-|  | guest users (2) |  |
+| finance (2) | business central (2) | other MCP Server Configuration page (1) |
+|  | conference (2) | table Customer (1) |
+|  | copilot (2) | table G/L Account (1) |
+|  | governance (2) | table Item (1) |
+|  | guest users (2) | table Vendor (1) |
 
 ## Flight path
 
@@ -146,10 +149,11 @@ Items per quarter, oldest first:
 - 2026-Q1: * 1
 - 2026-Q2: **** 4
 - 2026-Q3: * 1
-- 2026-Q4: * 1
+- 2026-Q4: ** 2
 
 ## Most recent
 
+- [M365 Cowork Plugins for Business Central and Everything Else](../posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md) (2026-11-28)
 - [Directions EMEA 2026 - Paris, the Consultant Zone, and Two Panels](../posts/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d.md) (2026-10-17)
 - [How AI Rebuilt This Blog: Blogger to Hugo in One Sitting](../posts/wingate365-com/https-blog-wingate365-com-2026-07-how-ai-rebuilt-this-blog-blogger-to-hugo-in-one-sitting-html--c38ffc269c.md) (2026-07-18)
 - [Graph API Email account types for D365 BC](../posts/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51.md) (2026-06-07)

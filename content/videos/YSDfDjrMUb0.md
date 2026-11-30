@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:46:16.312Z"
   flags: []
 generated:
-  at: "2026-11-04T00:55:39.192Z"
+  at: "2026-11-30T00:43:51.238Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -145,7 +145,7 @@ links:
     - feature/573342
     - feature/573343
     - feature/573344
-    - feature/576836
+    - feature/574128
   topics: []
   localizations: []
   videos: []
@@ -231,7 +231,6 @@ features:
     status_source: roadmap
     roadmap_ids:
       - "573342"
-      - "576836"
   - name: Market-based catalogs
     status: ga
     t: 467
@@ -283,15 +282,19 @@ features:
     verified: false
     status_source: video
   - name: Tax details on Shopify refunds and orders
-    status: unclear
+    status: preview
     t: 1218
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "574128"
   - name: Tax area code and tax liable mapping override
-    status: unclear
+    status: preview
     t: 1278
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "574128"
 objects_mentioned: []
 quotes:
   - t: 18
@@ -388,7 +391,7 @@ It then covers B2B company synchronization and catalogs (with a recommendation f
 | Unlisted product status | status not stated, demoed | [2:57](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=177s) |
 | Skipped records tracking | status not stated, demoed | [3:57](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=237s) |
 | Provide feedback mechanism | status not stated, demoed | [5:12](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=312s) |
-| B2B company synchronization | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md), [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md)), demoed | [6:39](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=399s) |
+| B2B company synchronization | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [6:39](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=399s) |
 | Market-based catalogs | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [7:47](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=467s) |
 | Company location tax registration import | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [12:31](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=751s) |
 | Shopify Connector localization extensions - Belgium and US | status not stated, demoed | [13:24](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=804s) |
@@ -397,8 +400,8 @@ It then covers B2B company synchronization and catalogs (with a recommendation f
 | Multi-line order handling and returns | generally available (roadmap [Process Shopify order changes, exchanges, and refunds](../features/573343.md)), demoed | [17:08](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1028s) |
 | Return order processing from Shopify refunds | generally available (roadmap [Process Shopify order changes, exchanges, and refunds](../features/573343.md)), demoed | [18:11](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1091s) |
 | Move negative lines in return orders | status not stated, demoed | [18:58](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1138s) |
-| Tax details on Shopify refunds and orders | status not stated, demoed | [20:18](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1218s) |
-| Tax area code and tax liable mapping override | status not stated, demoed | [21:18](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1278s) |
+| Tax details on Shopify refunds and orders | preview (roadmap [[US] Match Shopify tax lines to tax jurisdictions](../features/574128.md)), demoed | [20:18](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1218s) |
+| Tax area code and tax liable mapping override | preview (roadmap [[US] Match Shopify tax lines to tax jurisdictions](../features/574128.md)), demoed | [21:18](https://www.youtube.com/watch?v=YSDfDjrMUb0&t=1278s) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 

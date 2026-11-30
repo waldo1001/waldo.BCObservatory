@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -391,6 +391,7 @@ links:
     - change/bcapps/10500
     - change/bcapps/12770
     - change/bcapps/13211
+    - change/bcapps/14105
     - change/bcapps/9083
     - change/bcapps/9280
     - change/bcapps/9315
@@ -525,6 +526,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10500 [Bug Fix] #190: Additional-Currency Total Cost incorrect on Project Ledger Entries](../../../changes/bcapps/10500.md) (code change): "Project ledger entries now correctly record additional-currency total cost"
 - [#12770 [Main]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.](../../../changes/bcapps/12770.md) (code change): "Project ledger entries now use the invoiced discount when partial invoices are posted"
 - [#13211 Copy time sheet skips deleted work types and absence reasons](../../../changes/bcapps/13211.md) (code change): "Copy time sheet skips deleted work types and absence reasons"
+- [#14105 [29.x]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.](../../../changes/bcapps/14105.md) (code change): "project ledger entries not reflecting changed invoice discounts"
 - [#9083 Bug 639857: Project journal ignores task-level Bill-to Customer for pricing](../../../changes/bcapps/9083.md) (code change): "Project journal pricing now respects task-level bill-to customer settings"
 - [#9280 Project Task Billing Method reverts to original value in project card without validation or error](../../../changes/bcapps/9280.md) (code change): "Project Task Billing Method field now persists correctly when changed from One Customer to Multiple Customers"
 - [#9315 [Projects] Add Assigned Resources to projects and project tasks](../../../changes/bcapps/9315.md) (code change): "Projects now support assigning resources at the project level or to specific posting-type tasks"

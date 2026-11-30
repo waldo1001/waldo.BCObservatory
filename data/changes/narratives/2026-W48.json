@@ -1,24 +1,24 @@
 {
   "week": "2026-W48",
-  "input_hash": "a70e18eb50daf3591e094a7d2fdf6c3195d705c1e921f08132678dde297b7348",
-  "text": "Most of the week's changes in BCApps were fixes, and none are flagged as breaking. Posting and finance fixes include #13885 (prepayment deduction line on final sales invoices), #14490 (repeated partial returns), #14413 (unit of measure on credit memos), #13015 (Mexican cash basis VAT) and #14437 (Norwegian SAF-T exchange rates). Several localized exports changed: #14448 updates the German ELSTER XML for 2026, #14297 sets the VAT report to Exported, and #14500 and #14501 add Description 2 to ZUGFeRD. Warehouse and manufacturing fixes cover item tracking in #14240 and #14506, pick splitting in #13331, and production orders in #13562, #12153 and #14450. Job Queue fixes #14499 and #14485 resume interrupted finalization and apply Job Timeout. The Expense Agent changed most: #14492 registers it as generally available, #13671 adds posting groups per subcategory, #13674 adds interim approval, and #14528 adds lost-receipt expenses. Business Skills moved into System Application in #14372, with authoring changes in #14578 and #14651. #10046 marks legacy PTE upload objects pending obsolete in 30.0. Extensibility work includes #14650, #13200 and #14346. #14405 renumbers three Expense Agent codeunits to avoid installation collisions.",
-  "changes": 78,
+  "input_hash": "8f46d31caa960c6e33c8af94c4a665dda4526af1606d7b7b0241fdcbd2c7c8cf",
+  "text": "The clearest behaviour changes this week came from obsoletion and defaults. #10046 marks the legacy SaaS PTE upload pages, actions and Automation API upload and status pages as pending obsolete in 30.0, with removal behind CLEAN30, and #14284 makes legacy E-Document PO matching default to the Ceres deployment. The Expense Agent also moved on: #14492 registers its Copilot capability as generally available, #14598 lets corporate card transactions be added to reports before receipts are known, #13671 adds posting groups per subcategory, and #14528 adds a Lost Receipt option. Separately, #14405 renumbers three Expense Agent codeunits to avoid collisions with deprecated country apps, without a flagged behaviour change. Job Queue fixes in #14499 and #14485 cover retried finalization and Job Timeout. Many posting and inventory fixes landed, including #13885, #14490, #14413, #13112, #14506, #14240, #14450 and #12153. Localization fixes cover the German ELSTER 2026 export in #14448, ZUGFeRD in #14500 and #14501, Norwegian SAF-T in #14437, and Mexican cash basis VAT in #13015. #14372 moves Business Skills core into System Application. Extensibility work includes #14650, #13200 and #14346.",
+  "changes": 79,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.082024,
-  "at": "2026-11-29T00:16:19.301Z",
+  "cost_usd": 0.08262800000000001,
+  "at": "2026-11-30T00:15:18.424Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-11-29T00:46:53.355Z",
-    "verdict": "approve",
+    "at": "2026-11-30T00:46:55.933Z",
+    "verdict": "fix",
     "issues": [
-      "'The Expense Agent changed most' is an editorial judgement, but many of the week's pull requests touch the Expense Agent, so it holds up.",
-      "#14501 is flagged as a feature, not a fix. The paragraph only says the exports 'changed', so it is still accurate.",
-      "Optional addition: the paragraph could mention duplicate pairs merged this week, such as #14481 and #14579, #13854 and #14507, #14225 and #14429, and #14184 and #14420."
+      "#14405 (renumbering three Expense Agent codeunits) is not flagged as a behaviour change, but the paragraph lists it among the week's clearest behaviour changes. The fix moves it into its own sentence and leaves the other claims unchanged."
     ],
-    "input_hash": "a70e18eb50daf3591e094a7d2fdf6c3195d705c1e921f08132678dde297b7348",
-    "cost_usd": 0.18834,
-    "applied": [],
+    "input_hash": "8f46d31caa960c6e33c8af94c4a665dda4526af1606d7b7b0241fdcbd2c7c8cf",
+    "cost_usd": 0.191828,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }

@@ -18,7 +18,7 @@ review:
   at: "2026-10-30T08:07:45.919Z"
   flags: []
 generated:
-  at: "2026-10-30T07:47:07.587Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -100,12 +100,12 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-10-30T07:51:49.930Z"
+  probed_at: "2026-11-30T00:39:05.601Z"
 ---
 
 # BC Word Layout MCP (Part 3): Add totals and page numbers
 
-[Read the post](https://bccaptain.com.au/2026/08/24/bc-word-layout-mcp-totals-and-page-numbers/) · BC Captain (Tom Kapitan) · 2026-08-24 · 796 words · tier community · reviewed (checked by Opus)
+[Read the post](https://bccaptain.com.au/2026/08/24/bc-word-layout-mcp-totals-and-page-numbers/) · BC Captain (Tom Kapitan, MVP) · 2026-08-24 · 796 words · tier community · reviewed (checked by Opus)
 
 > Adding document totals and page numbers to Word layouts in Business Central using BC Word Layout MCP requires distinguishing between document totals (once after all lines) and group subtotals (once per group). The post explains how to insert non-repeating total rows with proper formatting and real Word page numbers that update automatically.
 

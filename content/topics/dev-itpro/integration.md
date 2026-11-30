@@ -12,7 +12,7 @@ review:
   at: "2026-11-22T01:00:28.230Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -381,12 +381,10 @@ links:
   localizations: []
   videos:
     - video/aXM5Kuo3DHM
-    - video/qqWj_2uM0ek
+    - video/oN0XfuCe6Qg
     - video/xqwJTCPD9tA
   posts:
     - post/demiliani-com/13215
-    - post/gerardorenteria-blog/11401
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135
   guidelines: []
   changes:
     - change/bcapps/10141
@@ -409,6 +407,9 @@ links:
     - change/bcapps/8874
     - change/bcapps/9401
     - change/bcapps/9426
+    - change/bcapps/9784
+    - change/bcapps/9796
+    - change/bcapps/9872
 learn_toc_path:
   - Integration
 toc_file: dev-itpro/TOC.md
@@ -428,7 +429,7 @@ coverage:
   learn: 378
   code: 62
   video: 3
-  blog: 3
+  blog: 1
   guideline: 0
 bc_forms:
   - 1
@@ -570,11 +571,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8874 [Field Service Integration] Rounding error on Service Line quantity write-back for Item-type service lines with non-divisible durations](../../changes/bcapps/8874.md) (code change): "Field Service are now properly rounded before validation"
 - [#9401 Fix Incoming Documents default processed filter](../../changes/bcapps/9401.md) (code change): "Incoming Documents page now defaults to showing only unprocessed records"
 - [#9426 [E-Document Formats] Migrate NAV PRs 247170 and 247176 into BCApps](../../changes/bcapps/9426.md) (code change): "PINT A-NZ and Factura-E e-document formats are migrated to the structured import pipeline"
-- [SaaS ERP misconceptions: the “on-premises thinking trap”](../../posts/demiliani-com/13215.md) (community post): "redesign integrations using APIs and events instead of database connections"
-- [🤖 Manage your projects, repositories, and more with Azure DevOps MCP Server ✅](../../posts/gerardorenteria-blog/11401.md) (community post): "Manage your projects, repositories, and more with Azure DevOps MCP Server"
-- [BC Friday Tips #41 Line Separator in Data Exchange Definition](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135.md) (community post): "importing files with different line break formats without custom development"
+- [#9784 [E-Document Formats] Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E](../../changes/bcapps/9784.md) (code change): "V2 draft import for XRechnung, PINT A-NZ and Factura-E"
+- [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
+- [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../changes/bcapps/9872.md) (code change): "telemetry event IDs to E-Document and Avalara connector apps"
+- [SaaS ERP misconceptions: the “on-premises thinking trap”](../../posts/demiliani-com/13215.md) (community post): "SaaS ERP deployments often fail when organizations apply on-premises thinking"
 - [FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central](../../videos/aXM5Kuo3DHM.md) (video): "file transfer; ssh; encryption; al development; business central api"
-- [20260420 - What is GitOps and why should you care](../../videos/qqWj_2uM0ek.md) (video): "gitops; infrastructure as code; devops; click-ops; drift reconciliation"
+- [What's Cooking in Business Central: External File Storage Module](../../videos/oN0XfuCe6Qg.md) (video): "external file storage; api; azure blob storage; file accounts; file scenarios"
 - [Designing Modern Integrations in Business Central](../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; integration messages; spec-driven development"
 
 ## Business Central pages and reports

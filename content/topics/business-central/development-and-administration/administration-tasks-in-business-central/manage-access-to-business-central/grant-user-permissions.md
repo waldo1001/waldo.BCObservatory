@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,16 +67,12 @@ links:
     - video/YbuO1n_Lqj0
   posts:
     - post/demiliani-com/17568
-    - post/demiliani-com/17653
     - post/thedynamicsexplorer-com/37042
-    - post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f
     - post/yzhums-com/22035
-    - post/yzhums-com/64474
     - post/yzhums-com/65999
     - post/yzhums-com/71200
     - post/yzhums-com/72087
     - post/yzhums-com/73365
-    - post/yzhums-com/77046
   guidelines: []
   changes:
     - change/bcapps/10449
@@ -99,7 +95,7 @@ coverage:
   learn: 2
   code: 21
   video: 2
-  blog: 11
+  blog: 7
   guideline: 0
 bc_forms:
   - 119
@@ -175,16 +171,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card based on client signals"
 - [#9692 Fix effective permission filtering](../../../../../changes/bcapps/9692.md) (code change): "Permission buffer population prioritizes exact object IDs over wildcard object ID 0"
 - [Giving an AI agent the keys to Business Central: practical security tips.](../../../../../posts/demiliani-com/17568.md) (community post): "AI agents need their own application identity with narrow permissions built from the task backwards"
-- [Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.](../../../../../posts/demiliani-com/17653.md) (community post): "Named MCP configurations let you choose API pages and queries and set read, create, modify, delete and action permissions"
 - [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "New users get default permissions from their security groups and from the licence they are assigned"
-- [Fixing Email for Guest Users in D365 Business Central](../../../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f.md) (community post): "Guest users in Dynamics 365 Business Central cannot use the built-in email connectors"
 - [Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)](../../../../../posts/yzhums-com/22035.md) (community post): "Temporary tables do not require Table Data permissions"
-- [Dynamics 365 Business Central: How to check whether the current user has only the Microsoft 365 Plan in AL](../../../../../posts/yzhums-com/64474.md) (community post): "Use the Users In Plans query filtered by User Security ID to determine license type"
 - [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../../posts/yzhums-com/65999.md) (community post): "Permission sets contain permissions for specific database objects and must be assigned to users"
 - [Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)](../../../../../posts/yzhums-com/71200.md) (community post): "Administrators can filter permissions by object, scope, extension, or permission set"
 - [Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)](../../../../../posts/yzhums-com/72087.md) (community post): "Excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
 - [Dynamics 365 Business Central: Why can’t a Super User create a new Company](../../../../../posts/yzhums-com/73365.md) (community post): "Only users with the SUPER permission set can create a new company"
-- [Dynamics 365 Business Central: How to easily check users and their licenses (User Details)](../../../../../posts/yzhums-com/77046.md) (community post): "view all users and their assigned licenses in Business Central"
 - [What's Cooking in Business Central: Replace Permission Sets Upon Import](../../../../../videos/asSSBl8Cj34.md) (video): "Replace permission sets upon import; Import permission sets action"
 - [What's New: Enhanced IT Audit Reporting (2026 release wave 1)](../../../../../videos/YbuO1n_Lqj0.md) (video): "Permission Overview page; Approval User Overview page; Approval Entry Overview page"
 

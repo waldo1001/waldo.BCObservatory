@@ -6,12 +6,12 @@ summary: "Integration of Business Central with other applications: Microsoft 365
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T00:47:21.521Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -363,7 +363,7 @@ narrative: generated
 
 > Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric, and Shopify. It answers questions about which integrations exist, what they do, and where to find setup and sync details.
 
-Path: Integrate with other applications · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Integrate with other applications · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:51.939Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -320,8 +320,7 @@ links:
   videos:
     - video/sk5CaXnvvng
     - video/VpNQ-CYNrkM
-  posts:
-    - post/aardvarklabs-blog/1826
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/12324
@@ -329,9 +328,6 @@ links:
     - change/bcapps/14500
     - change/bcapps/14501
     - change/bcapps/14650
-    - change/bcapps/9784
-    - change/bcapps/9796
-    - change/bcapps/9872
 learn_toc_path:
   - Integration
   - Web services
@@ -347,7 +343,7 @@ coverage:
   learn: 294
   code: 1
   video: 2
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 812
@@ -403,10 +399,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14500 Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14500.md) (code change): "ZUGFeRD e-document export now writes the line's Description 2"
 - [#14501 29.x: Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14501.md) (code change): "ZUGFeRD export now includes Description 2 field when available"
 - [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../../../changes/bcapps/14650.md) (code change): "E-Document Purchase Draft page is now extensible"
-- [#9784 [E-Document Formats] Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E](../../../changes/bcapps/9784.md) (code change): "Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E"
-- [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
-- [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../../changes/bcapps/9872.md) (code change): "Added missing telemetry event IDs to 21 Session.LogMessage calls in E-Document"
-- [How to Work with JSON in Business Central’s AL Code](../../../posts/aardvarklabs-blog/1826.md) (community post): "Working with JSON in Business Central AL involves understanding JSON structures"
 - [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../videos/sk5CaXnvvng.md) (video): "web services; odata; http status codes; error handling"
 - [What's New: Web Services in Business Central (2024 release wave 1)](../../../videos/VpNQ-CYNrkM.md) (video): "cookies support; http client; odata; api performance; web service queue"
 

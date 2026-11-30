@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,6 +98,7 @@ links:
     - change/bcapps/13467
     - change/bcapps/13482
     - change/bcapps/13805
+    - change/bcapps/14579
     - change/bcapps/9352
 learn_toc_path:
   - Business functionality
@@ -182,6 +183,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13467 [29.x[All-e]Payment Discount with Prices Incl. VAT provides unexpected results in the Spanish version](../../../../../changes/bcapps/13467.md) (code change): "Payment discount calculation corrected for prices including VAT"
 - [#13482 [Master][all-e]Purchase Invoice Statistics Non-Deductible VAT Amount does not match VAT Entries and G/L Entries when Non-Deductible VAT is enabled.](../../../../../changes/bcapps/13482.md) (code change): "Purchase Invoice Statistics Non-Deductible VAT Amount does not match VAT Entries"
 - [#13805 [29.x][all-e]Purchase Invoice Statistics Non-Deductible VAT Amount does not match VAT Entries and G/L Entries when Non-Deductible VAT is enabled. - CopyInitial commit](../../../../../changes/bcapps/13805.md) (code change): "Non-Deductible VAT Amount in Purchase Invoice Statistics and the VAT"
+- [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../../changes/bcapps/14579.md) (code change): "non-deductible VAT calculation in purchase allocation account line generation"
 - [#9352 [FI] Obsolete unused 'Print on Invoice' VAT setting](../../../../../changes/bcapps/9352.md) (code change): "Obsolete unused 'Print on Invoice' VAT setting. The unused 'Print on Invoice' VAT field"
 - [New Application Ideas of Dynamics 365 Business Central (2026 AUG)](../../../../../posts/gerardorenteria-blog/15390.md) (community post): "Financial management improvements include fixed payment tolerance, bonus depreciation, and VAT validation"
 - [What's New: VAT Date in Business Central (2023 release wave 2)](../../../../../videos/MWXwtRr6-Wk.md) (video): "VAT Date Usage field options; Default VAT Date setting; Control VAT Period setup"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:23.185Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,7 +62,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/9690
-    - change/bcapps/9955
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -117,6 +116,5 @@ Start with the page that matches your task. Use the currency exchange rates page
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#9690 Add XRechnung structured format reader for inbound e-documents](../../../../../changes/bcapps/9690.md) (code change): "Add XRechnung structured format reader for inbound e-documents. Adds a structured format reader for German XRechnung e-documents"
-- [#9955 XRechnung – Invalid XML Generated When Invoice Discount Percentage Exceeds 2 Decimals](../../../../../changes/bcapps/9955.md) (code change): "XRechnung – Invalid XML Generated When Invoice Discount Percentage Exceeds 2 Decimals"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

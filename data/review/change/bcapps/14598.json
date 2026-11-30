@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14598",
+  "input_hash": "3ce950ae36cbc0ae7f12c49f91742c4c0278436fcaeb48b3830ca56160c7a84d",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-30T00:46:36.165Z",
+  "issues": [
+    "Summary, change_kind, behavior_change and the empty obsoletions all match the description.",
+    "Key point 5 mostly repeated earlier points and left out that top-level corporateCards requests now return 400, so only the nested route works. It also left out the new cardExpenseAwaitingReport FlowField. I replaced it.",
+    "Breaking stays false. The 400 on top-level corporateCards affects API clients, not extensions. Making CalculateSimilarity internal seems to widen its access for reuse, not narrow it."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.075704,
+    "changes_in_call": 1
+  }
+}

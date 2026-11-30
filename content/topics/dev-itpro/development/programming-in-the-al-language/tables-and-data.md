@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T21:13:11.932Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -342,6 +342,7 @@ links:
   videos:
     - video/a1LQ3-SCtPE
   posts:
+    - post/aardvarklabs-blog/1826
     - post/aardvarklabs-blog/2838
     - post/aardvarklabs-blog/2866
     - post/demiliani-com/15968
@@ -382,7 +383,7 @@ coverage:
   learn: 56
   code: 24
   video: 1
-  blog: 12
+  blog: 13
   guideline: 0
 bc_forms:
   - 16
@@ -465,6 +466,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9168 [QM] Fix internal put-away from Quality Inspection sourcing wrong bin](../../../../changes/bcapps/9168.md) (code change): "Internal put-away disposition from Quality Inspection now resolves the source bin"
 - [#203 knowledge(data-modeling): Prices Including VAT decides the basis of sales/purchase/service line amounts](../../../../changes/bcquality/203.md) (code change): "Prices Including VAT header flag affects the basis of line amount fields in sales, purchase, and service documents"
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Call CalcFields on a BLOB before reading its stream"
+- [How to Work with JSON in Business Central’s AL Code](../../../../posts/aardvarklabs-blog/1826.md) (community post): "working with JSON in Business Central AL involves understanding JSON structures; parse incoming JSON data"
 - [Importing Multi-Tab Excel Files into Business Central](../../../../posts/aardvarklabs-blog/2838.md) (community post): "Read each sheet independently using TempExcelBuffer OpenBookStream with the sheet name parameter"
 - [Importing XML into Business Central with AL](../../../../posts/aardvarklabs-blog/2866.md) (community post): "demonstrates how to parse cXML commerce eXtensible Markup Language files in Business Central using AL"
 - [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../../../../posts/demiliani-com/15968.md) (community post): "AL query objects now support the ReadState property in Dynamics 365 Business Central"

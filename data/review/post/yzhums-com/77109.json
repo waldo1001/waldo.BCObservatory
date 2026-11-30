@@ -1,0 +1,25 @@
+{
+  "item_id": "blog/yzhums-com/77109",
+  "input_hash": "69ac979b96ea25d59370729e5aec624a37b8a4f91f55d170a557013ed1362bb0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-30T00:46:13.401Z",
+  "issues": [
+    "The post is only an index of linked articles with short teasers, and the summary did not make that clear.",
+    "The reporting system has no support in the post. Integration is also weak, because the post is about import and export through configuration packages, not integrations.",
+    "The summary and key points leave out linked topics such as showing all error messages, bulk deleting from list pages and viewing primary key fields."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "dropped 2 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.048322,
+    "posts_in_call": 2
+  }
+}

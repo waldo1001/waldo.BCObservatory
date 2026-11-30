@@ -6,12 +6,12 @@ summary: "Everyday use of Business Central: basic settings, data entry, dates, s
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T00:47:19.905Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -435,7 +435,7 @@ narrative: generated
 
 > Everyday use of Business Central: basic settings, data entry, dates, search (Tell Me, Role Explorer, filters), notifications, errors, attachments, company switching, performance tips and Copilot. Subtopics cover Microsoft 365 apps, personalization, reports, document layouts, sharing and accessibility.
 
-Path: [Get started](../get-started.md) > Get productive in Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Get productive in Business Central · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -451,7 +451,7 @@ Six subtopics go deeper: Microsoft 365 apps, personalization, running and printi
 - Data entry pages cover Quick Entry, copy and paste, keyboard navigation, line item filtering and Copilot autofill.
 - Red asterisks mark fields expected for a process, but they do not enforce validation or block posting.
 - Tell Me finds actions, pages, reports, data and help. The Advanced tab adds AI-powered semantic search. Role Explorer offers a similar semantic search preview by role.
-- Filters support operators such as >, <, =, <>, |, .., &, * and ?, and tokens such as %me and %user. Modern search with word matching is described for 2024 release wave 1.
+- Filters support operators such as >, <, =, <>, |, .., &, * and ?, and tokens such as %me and %user. Lists offer both modern search with word matching and legacy search with exact matching.
 - Warnings and errors can offer navigation links and can be shared through Teams or email.
 - Attachments, links and notes are managed in the FactBox Attachments tab, including on document lines.
 - Copilot in Business Central (preview) gives read-only question answering and is available starting in version 29.

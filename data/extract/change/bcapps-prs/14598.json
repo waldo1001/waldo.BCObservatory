@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14598",
+  "number": 14598,
+  "title": "[Expense Agent] Corporate card transactions as expense report lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Corporate card transactions can now be added to expense reports before receipt information is known, and receipts can be matched, attached, and their extracted data applied to expenses and report lines through new APIs.",
+  "key_points": [
+    "The Card Expense Matches API finds a card expense waiting for a receipt, or checks a given one. It matches on user, currency, exact amount, a date window, card last 4 digits or merchant similarity, and writes nothing.",
+    "The new addCardExpenseToReport action releases a card expense and adds it to an open report without needing a category. The standard add and release still require one.",
+    "The Card Receipt Data API stages the receipt file and its extracted values, with participants, items and VAT. Apply then attaches the receipt and fills only empty fields, keeping the expense status.",
+    "Amount, currency, date, card and payment method are locked on card expenses and their report lines. A blank merchant can be filled once.",
+    "Corporate cards are now only available nested under expenseUsers; top-level corporateCards requests return 400. A new cardExpenseAwaitingReport FlowField is exposed on expenses."
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Importing a card statement already creates a card-sourced expense for each transaction that has no existing expense.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011785,
+    "changes_in_call": 1
+  }
+}

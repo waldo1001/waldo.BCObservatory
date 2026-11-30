@@ -12,7 +12,7 @@ review:
   at: "2026-10-25T12:53:08.395Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -262,6 +262,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/9792
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -344,6 +346,12 @@ Start with the landing page to see the overall scope and the 2026 release wave 2
 ## More Learn pages
 
 - [France local functionality](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/France/france-local-functionality): This article describes the various local functionalities in the French version of Business Central.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#9792 Migrate ZUGFeRD, PEPPOL BIS 3.0 DE, Factur-X FR and Peppol BIS 3.0 FR to the V2 draft import pipeline](../../../../changes/bcapps/9792.md) (code change): "French Factur-X and PEPPOL BIS 3.0 FR formats are now migrated"
 
 ## Business Central pages and reports
 

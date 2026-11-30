@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 408 posts in the knowledge base, 2025-04-28 to 2026-11-26, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 408 posts in the knowledge base, 2025-04-28 to 2026-11-30, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:16:19.301Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: abb7d52f6b913c4c1ae699b8f4e37241bf034eb334e3ce6934620f70b4409f33
+  input_hash: 01a8ec2ebb6f3723e3c91e9551ea1c5685f47938ed3df03cc7f5ccaadc490015
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -175,7 +175,6 @@ links:
     - post/yzhums-com/68624
     - post/yzhums-com/68075
     - post/yzhums-com/68672
-    - post/yzhums-com/68656
     - post/yzhums-com/68658
     - post/yzhums-com/68731
     - post/yzhums-com/68765
@@ -441,6 +440,7 @@ links:
     - post/yzhums-com/77607
     - post/yzhums-com/75960
     - post/yzhums-com/77663
+    - post/yzhums-com/77109
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -452,9 +452,9 @@ item_count: 408
 footprint:
   systems:
     - id: development
-      weight: 293
+      weight: 291
     - id: administration
-      weight: 216
+      weight: 218
     - id: platform
       weight: 204
     - id: sales
@@ -501,22 +501,22 @@ footprint:
       weight: 7
     - id: table Sales Line
       weight: 7
-    - id: codeunit Temp Blob
-      weight: 6
     - id: page Vendor Card
       weight: 6
+    - id: codeunit Temp Blob
+      weight: 5
     - id: codeunit Type Helper
       weight: 5
     - id: page Item Ledger Entries
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-11-26"
+last_item: "2026-11-30"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 408 posts in the knowledge base, 2025-04-28 to 2026-11-26, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 408 posts in the knowledge base, 2025-04-28 to 2026-11-30, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -524,16 +524,16 @@ last_item: "2026-11-26"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (293) | al development (67) | table Customer (14) |
-| administration (216) | bc28 (27) | table Sales Header (12) |
+| development (291) | al development (67) | table Customer (14) |
+| administration (218) | bc28 (27) | table Sales Header (12) |
 | platform (204) | bc27 (23) | page Customer Card (10) |
 | sales (89) | customization (23) | page Item Card (9) |
 | integration (79) | bc29 (21) | page Item List (9) |
 | reporting (77) | release wave 2 (20) | page Customer List (7) |
 |  | on-premises (18) | page Sales Order (7) |
 |  | admin center (16) | table Sales Line (7) |
-|  | al language (16) | codeunit Temp Blob (6) |
-|  | copilot (15) | page Vendor Card (6) |
+|  | al language (16) | page Vendor Card (6) |
+|  | copilot (15) | codeunit Temp Blob (5) |
 |  |  | codeunit Type Helper (5) |
 |  |  | page Item Ledger Entries (5) |
 
@@ -543,14 +543,15 @@ Items per quarter, oldest first:
 
 - 2025-Q2: **************************************** 50
 - 2025-Q3: **************************************** 68
-- 2025-Q4: **************************************** 59
+- 2025-Q4: **************************************** 58
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: ************************************** 38
+- 2026-Q4: *************************************** 39
 
 ## Most recent
 
+- [Dynamics 365 Business Central Blog Series: Configuration Packages](../posts/yzhums-com/77109.md) (2026-11-30)
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../posts/yzhums-com/77663.md) (2026-11-26)
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../posts/yzhums-com/75960.md) (2026-11-25)
 - [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../posts/yzhums-com/77607.md) (2026-11-24)
@@ -570,6 +571,5 @@ Items per quarter, oldest first:
 - [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../posts/yzhums-com/77038.md) (2026-10-30)
 - [Business Central 2026 release wave 2 (BC29): Page Scripting enters General Availability with two new capabilities](../posts/yzhums-com/77021.md) (2026-10-29)
 - [Dynamics 365 Business Central: An error occurred when communicating with Dataverse (User does not have required privileges to access the org when it is in Admin Only mode)](../posts/yzhums-com/76990.md) (2026-10-28)
-- [Dynamics 365 Business Central: The AL Table Proxy Generator is distributed in the Microsoft.Dynamics.BusinessCentral.Development.Tools.Altpgen NuGet package (altpgen.exe missing from AL Language extension)](../posts/yzhums-com/76918.md) (2026-10-26)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

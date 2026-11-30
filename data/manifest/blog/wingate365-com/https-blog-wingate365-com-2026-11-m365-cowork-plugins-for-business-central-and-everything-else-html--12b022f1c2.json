@@ -1,0 +1,50 @@
+{
+  "id": "blog/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html",
+  "pillar": "blog",
+  "source": "wingate365-com",
+  "tier": "community",
+  "title": "M365 Cowork Plugins for Business Central and Everything Else",
+  "url": "https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html",
+  "published_at": "2026-11-28T09:00:00.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T00:15:18.424Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T00:15:57.090Z",
+      "path": "vault:posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md",
+      "words": 2186
+    },
+    "extracted": {
+      "at": "2026-11-30T00:16:14.736Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.013378
+    },
+    "summarized": {
+      "at": "2026-11-30T00:16:14.737Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-11-30T00:16:14.739Z"
+    },
+    "published": {
+      "at": "2026-11-30T00:16:14.751Z",
+      "path": "content/posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2fbfffc211d17ff6c0fd073c6ab1a1d8099d549ea1047716279aab15ed245ff2",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T00:46:13.401Z"
+  }
+}

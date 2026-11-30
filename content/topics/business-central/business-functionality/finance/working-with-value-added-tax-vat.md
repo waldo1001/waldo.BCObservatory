@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-24T01:05:28.728Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -230,6 +230,7 @@ links:
     - change/bcapps/12141
     - change/bcapps/12474
     - change/bcapps/12982
+    - change/bcapps/13015
     - change/bcapps/13054
     - change/bcapps/13085
     - change/bcapps/13216
@@ -241,6 +242,9 @@ links:
     - change/bcapps/13854
     - change/bcapps/14008
     - change/bcapps/14373
+    - change/bcapps/14481
+    - change/bcapps/14507
+    - change/bcapps/14579
     - change/bcapps/9089
     - change/bcapps/9260
     - change/bcapps/9340
@@ -398,6 +402,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12141 [Master]-Incorrect project ledger costs when non-deductible VAT is posted to a foreign-currency project](../../../../changes/bcapps/12141.md) (code change): "Fixed incorrect project ledger costs when posting non-deductible VAT to a foreign-currency project"
 - [#12474 [Master]-Non-Deductible Reverse-Charge VAT Correction Is Posted to Purchase VAT Account Instead of Payment Discount Account.](../../../../changes/bcapps/12474.md) (code change): "When posting non-deductible reverse-charge VAT corrections with payment discounts"
 - [#12982 [29x][All-e]Since Business Central 28.4, we have observed changed behaviour when the VAT Prod](../../../../changes/bcapps/12982.md) (code change): "VAT Product Posting Group behavior was corrected in Sales Line handling"
+- [#13015 Bug/648925 VAT charged in Sales Invoice with Cash Basis (Unrealized VAT) is not paid on Sales Credit Note applied to that Posted Sales Invoice if we use a similar Cash Basis VAT Prod Posting Group in the Mexican version - regression.](../../../../changes/bcapps/13015.md) (code change): "VAT charged in Sales Invoice with Cash Basis is not paid on Sales Credit Note"
 - [#13054 [FR] Delocalize delayed VAT and SEPA payment-slip integration](../../../../changes/bcapps/13054.md) (code change): "Delayed VAT recognition and percentage validation now run through"
 - [#13085 [Main]- Since Business Central 28.4, we have observed changed behaviour when the VAT Prod.](../../../../changes/bcapps/13085.md) (code change): "VAT Rate Change Conversion codeunit fixes a behavior change"
 - [#13216 Fix VAT adjustment register](../../../../changes/bcapps/13216.md) (code change): "Fix VAT adjustment register. Fixes how the VAT adjustment register is handled"
@@ -409,6 +414,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13854 [Main]-All VAT Entries are gone through without filters with "Set G/L Account No." function.](../../../../changes/bcapps/13854.md) (code change): "VAT Entries page and G/L - VAT Reconciliation report now respect user filters"
 - [#14008 [MAIN] Fix customer GST application posting sequence (Bug 659070)](../../../../changes/bcapps/14008.md) (code change): "Fixed a posting sequence error when applying GST advance payments"
 - [#14373 [MAIN] Subcontracting Receipt Extensibility Events.](../../../../changes/bcapps/14373.md) (code change): "Integration events are added to subcontracting receipt posting in the India GST application"
+- [#14481 [Main] Generate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14481.md) (code change): "generating lines from allocation account lines produced incorrect non-deductible VAT amounts"
+- [#14507 [29.x]-All VAT Entries are gone through without filters with "Set G/L Account No." function.](../../../../changes/bcapps/14507.md) (code change): "Set G/L Account No. action on the VAT Entries page now correctly processes"
+- [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14579.md) (code change): "non-deductible VAT amounts when Prices Including VAT is enabled"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "ES Excluded from Calculation functionality is merged into W1"
 - [#9260 Bug 637507: [master] [Report 743 VAT Reconciliation Report] Incorrect VAT Base and Amount when using Non-Deductible VAT](../../../../changes/bcapps/9260.md) (code change): "VAT Reconciliation Report now includes a configurable option to report either the total VAT amount"
 - [#9340 [main][Gen. Jnl.-Post Line]` Add var NextVATEntryNo to OnAfterGLFinishPosting in Code](../../../../changes/bcapps/9340.md) (code change): "OnAfterGLFinishPosting now exposes NextVATEntryNo as a var parameter"
