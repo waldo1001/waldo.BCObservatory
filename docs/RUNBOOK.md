@@ -86,6 +86,13 @@ a `claude setup-token` token returns `unavailable:scope`.
   For extractor 4: `grep -c '"controls":\[{' data/code/30/apps/objects-page-1.jsonl` is about 1,400 (BC30 apps, measured on a scratch run).
 - Until a major is re-extracted its records lack the new members; readers must not depend on them. Version and
   country diffs ignore page controls and actions, so they do not churn while majors are at different extractors.
+- Extractor 5 (D131, members in a `#if` region after the global variables) changes procedure lists and therefore
+  object hashes, unlike extractor 4. Run it as one catch-up of the code pillar
+  (`gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true`) so every major is at 5 before the
+  diffs and timelines are computed. At nightly pace a version diff between a major at 5 and one at 4 lists the newly
+  visible procedures as added or removed until both are at 5. Check: `data/code/<major>/w1/manifest.json`
+  `extractor` is `"5"` for all eight majors, and
+  `grep -c '"name":"GetLastSyncStartDateTime"' data/code/29/w1/objects-codeunit-*.jsonl` finds it.
 
 ## Call graph (D67, graphify-al)
 
