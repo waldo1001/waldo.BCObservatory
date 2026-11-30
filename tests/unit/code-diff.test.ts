@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, mkdtempSync, readFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { validate } from "../../pipeline/lib/schema.js";
@@ -111,6 +111,19 @@ test("refresh writes diffs, timelines and radar once, and again only when a snap
   writeSnapshot(dataDir, (await objs(V29, "29")).slice(0, 1), man("29", "w1", "c29"));
   const r3 = refreshCodeDerived(dataDir, ["28", "29"]);
   assert.ok(r3.written >= 3 && r3.timelines > 0, `same commit, fewer objects: rewritten (${r3.written} files)`);
+});
+
+test("timelines follow the extractor of the W1 manifests (D131)", async () => {
+  const dataDir = join(mkdtempSync(join(tmpdir(), "bcobs-derive-ext-")), "data");
+  const man = (major: string, commit: string) => ({ major, country: "w1", layer: "base" as const, source: "bcapps", repo: "r", branch: "b", commit, build: null, apps: ["Base Application"], files: 1, parse_errors: 0 });
+  writeSnapshot(dataDir, await objs(V28, "28"), man("28", "c28"));
+  writeSnapshot(dataDir, await objs(V29, "29"), man("29", "c29"));
+  refreshCodeDerived(dataDir, ["28", "29"]);
+  assert.equal(refreshCodeDerived(dataDir, ["28", "29"]).written, 0);
+  const mp = join(dataDir, "code/29/w1/manifest.json");
+  writeFileSync(mp, JSON.stringify({ ...JSON.parse(readFileSync(mp, "utf8")), extractor: "99" }));
+  assert.ok(refreshCodeDerived(dataDir, ["28", "29"]).timelines > 0);
+  assert.ok(readFileSync(join(dataDir, "code/timelines/_inputs.json"), "utf8").includes("99"));
 });
 
 test("an older major kept as a diff: skeleton in data, full copy in the cache, history reaching back (D62)", async () => {

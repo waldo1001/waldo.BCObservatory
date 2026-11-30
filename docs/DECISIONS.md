@@ -1499,6 +1499,20 @@ Numbered, append-only. Each entry: decision, why, consequence. See `docs/PLAN.md
   in place (npm hashes the spec as typed). Also fixed: `tests/unit/mcp-telemetry.test.ts` set
   `BC_OBSERVATORY_LOCAL` after its first import of the server, so `npm test` loaded the live index into the
   developer's real cache folder.
+- **D131 The extractor reads object members out of a var block's preprocessor regions (2026-11-29).** tree-sitter-al
+  4.4.1 parses a `#if` region that follows an object's global variables as part of the `var_section`
+  (`preproc_conditional_var` in `var_body`), procedures, attributes and triggers included, without a parse error, so
+  `procedures()` never saw them (issue #64, reported by Radek Zebrowski). `members(body)` is `flat(body)` with each
+  `var_section` followed by the flattened nodes of its body, guards merged; `procedures()` and the trigger list read
+  it. Measured on BCApps `releases/29.x` at `4c1c1638`: 55 procedures in 30 objects (W1 BaseApp 13, System Application
+  8, apps 9, country layers 25), 41 obsolete, 9 events, all in `#if not CLEANnn` (4 more sit in the `#else` of such a
+  region in GB table 747 and stay out, as the build does not compile them). `EXTRACTOR_VERSION` 5; affected
+  objects get a new hash. The timelines stamp now holds each W1 manifest's extractor. Rolled out with one catch-up run
+  of the code pillar so no night has majors at two extractors. Rejected: a grammar major bump (unverified, renames
+  nodes), a whole-object search for procedures (loses branch selection), no version bump (history branches would
+  never heal), a mixed-extractor guard (the catch-up run avoids the state). Built with the spec's fixture
+  `tests/fixtures/al/var-region.al` on 2026-11-30 (PR #65); no deviation in the code, the spec's count of 59 corrected
+  to 55 by the review.
 - **D132 A cross-linked page's title is no repeat; a published post without a page is rendered again (2026-11-30).**
   Extends D120 and D121 to the cross-links of D106. The nightly of 2026-11-30 (`60f7d34c467`) deleted
   `content/posts/yzhums-com/68656.md`: new "possibly related" rows (both name Codeunit 4100 "Temp Blob") put the titles

@@ -17,12 +17,15 @@
  * `#if not CLEAN27` is taken and its `#else` is not. Whatever sits inside a `#if not CLEAN<n>` /
  * `#if not CLEANSCHEMA<n>` region carries `clean: ["CLEAN27"]`: Microsoft's own marker for "removed in version n",
  * the deprecation radar's best input next to ObsoleteState.
+ *
+ * A `#if` region right after an object's global `var` block is parsed by tree-sitter-al as part of that block, so
+ * procedures and triggers in it are read out of the var_section too (D131, version 5).
  */
 import { createRequire } from "node:module";
 import { Language, Parser, type Node } from "web-tree-sitter";
 import { canonicalJson, sha256 } from "../lib/text.js";
 
-export const EXTRACTOR_VERSION = "4"; // 4: Tooltip spelling; page controls (D65). 3: country extension apps (D58)
+export const EXTRACTOR_VERSION = "5"; // 5: members in a #if region after the global variables (D131). 4: Tooltip spelling; page controls (D65). 3: country extension apps (D58)
 export const OBJECT_TYPES = [
   "table", "tableextension", "page", "pageextension", "codeunit", "report", "reportextension", "query", "xmlport", "enum",
   "enumextension", "interface", "permissionset", "permissionsetextension", "entitlement", "profile", "controladdin",
@@ -143,6 +146,20 @@ function flatList(nodes: Node[], guard: string[]): Flat[] {
 }
 const named = (n: Node | null): Node[] => flat(n).map((f) => f.node);
 const field = (n: Node, name: string) => n.childForFieldName(name);
+/**
+ * flat(body) plus what tree-sitter-al parsed into a var block: a #if region that follows an object's global
+ * variables becomes part of the var_section (preproc_conditional_var in var_body), procedures, attributes and
+ * triggers included (D131). Each var_section is followed by the flattened nodes of its body, guards merged.
+ */
+function members(body: Node | null): Flat[] {
+  const out: Flat[] = [];
+  for (const f of flat(body)) {
+    out.push(f);
+    if (f.node.type !== "var_section") continue;
+    for (const m of flat(field(f.node, "body"))) out.push({ node: m.node, clean: [...f.clean, ...m.clean] });
+  }
+  return out;
+}
 const text = (n: Node | null) => (n ? unquote(n.text) : "");
 
 function properties(body: Node | null): Record<string, string> {
@@ -241,7 +258,7 @@ function procedure(p: Node, attrs: AlAttribute[], comments: string[], withDocs: 
 function procedures(body: Node | null, withDocs: boolean): AlProcedure[] {
   const out: AlProcedure[] = [];
   let attrs: AlAttribute[] = [], comments: string[] = [];
-  for (const { node: c, clean } of flat(body)) {
+  for (const { node: c, clean } of members(body)) {
     if (c.type === "attribute_item") { attrs.push(attribute(c)); continue; }
     if (c.type === "comment") { if (c.text.trimStart().startsWith("///")) comments.push(c.text); continue; }
     if (c.type === "procedure" || c.type === "interface_procedure") out.push(procedure(c, attrs, comments, withDocs, clean));
@@ -386,7 +403,7 @@ export function extractSource(parser: Parser, src: string, ctx: FileContext): Al
         namespace, type, id: idText ? Number(idText) : null, name: text(field(n, "object_name")), extends: field(n, "base_object") ? text(field(n, "base_object")) : null,
         file: ctx.file, file_hash, commit: ctx.commit ?? null, properties: props, obsolete: obsoleteOf(props),
         fields: fields(body), values: values(body), keys: keys(body), procedures: procedures(body, !!ctx.docs),
-        triggers: named(body).filter((c) => c.type === "trigger_declaration").map((t) => text(field(t, "name"))),
+        triggers: members(body).filter((c) => c.node.type === "trigger_declaration").map((c) => text(field(c.node, "name"))),
         ...(type === "page" || type === "pageextension" ? { controls: controls(body), actions: actions(body) } : {}),
         parse_error: n.hasError, ...(clean.length ? { clean: [...new Set(clean)] } : {}),
       };

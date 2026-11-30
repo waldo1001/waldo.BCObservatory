@@ -349,7 +349,7 @@ export function refreshCodeDerived(dataDir: string, majors: string[], o: { cache
       countryMatrix([...newest].sort(([a], [b]) => a.localeCompare(b)).map(([cc, { m }]) => ({ cc, diff: readJson<AlDiff>(resolve(root, "diffs", "country", `${m}-${cc}.json`)) }))));
     if (run.matrix) run.written++;
   }
-  const inputs = [DERIVED_VERSION, ...all.map((m) => { const mw = manifestOf(dataDir, m, "w1")!; return [m, mw.commit, mw.objects]; })];
+  const inputs = [DERIVED_VERSION, ...all.map((m) => { const mw = manifestOf(dataDir, m, "w1")!; return [m, mw.commit, mw.extractor, mw.objects]; })];
   const tlDir = resolve(root, "timelines");
   const stamp = resolve(tlDir, "_inputs.json");
   if (!exists(stamp) || !same(readJson(stamp), inputs)) {

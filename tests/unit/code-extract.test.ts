@@ -76,7 +76,7 @@ test("field ToolTips: both spellings BCApps uses (ToolTip, Tooltip) land in `too
 });
 
 test("page controls: fields with their binding, ToolTip and Caption, grouped by container, CLEAN marks kept (D65)", async () => {
-  assert.equal(EXTRACTOR_VERSION, "4");
+  assert.equal(EXTRACTOR_VERSION, "5");
   const m = await objects("pages.al");
   assert.deepEqual([...m.keys()], ["page/8060", "page/8059", "pageextension/8061"]);
   for (const o of m.values()) {
@@ -144,5 +144,23 @@ test("controls and actions stay out of the hash and off other object types; fixt
   for (const o of all) assert.equal("controls" in o || "actions" in o, o.type === "page" || o.type === "pageextension", objectKey(o));
   assert.deepEqual(all.find((o) => o.type === "pageextension")!.controls, [], "an empty extension has empty lists, not missing ones");
   const errors = (f: string) => extractSource(p, fx(f), ctx).filter((o) => o.parse_error).length;
-  assert.deepEqual(["objects.al", "preproc.al", "broken.al", "pages.al"].map(errors), [0, 0, 1, 0]);
+  assert.deepEqual(["objects.al", "preproc.al", "broken.al", "pages.al", "var-region.al"].map(errors), [0, 0, 1, 0, 0]);
+  for (const o of (await objects("var-region.al")).values()) assert.ok(validate("al-object", o).ok, `${objectKey(o)}: ${validate("al-object", o).errors.join("; ")}`);
+});
+
+test("procedures and triggers in a #if region after the global variables are extracted (D131)", async () => {
+  const cu = (await objects("var-region.al", true)).get("codeunit/50000")!;
+  assert.deepEqual(cu.procedures.map((p) => [p.name, p.clean ?? null]), [["Old1", ["CLEAN27"]], ["OnOld2", ["CLEAN27"]], ["Shipped", null], ["Nested", ["CLEAN29", "CLEAN30"]], ["After", null]]);
+  const [old1, onOld2] = cu.procedures;
+  assert.deepEqual([old1.obsolete, old1.line, old1.doc], [{ state: "Pending", tag: "27.0", reason: "gone" }, 7, null]);
+  assert.deepEqual([onOld2.scope, onOld2.event, onOld2.doc, onOld2.obsolete], ["local", "integration", "Doc of Old2.", null]);
+  assert.equal((await objects("var-region.al")).get("codeunit/50000")!.procedures[1].doc, null);
+  assert.deepEqual(cu.triggers, ["OnRun"]);
+  const t = (await objects("var-region.al")).get("table/50001")!;
+  assert.deepEqual([t.triggers, t.procedures.map((p) => p.name)], [["OnInsert"], ["After"]]);
+  const p = await loadParser();
+  const src = fx("var-region.al");
+  const without = src.replace("    [Obsolete('gone', '27.0')]\n    procedure Old1() begin end;\n", "");
+  assert.notEqual(without, src);
+  assert.notEqual(extractSource(p, src, ctx)[0].hash, extractSource(p, without, ctx)[0].hash);
 });
