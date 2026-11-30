@@ -87,12 +87,22 @@ a `claude setup-token` token returns `unavailable:scope`.
 - Until a major is re-extracted its records lack the new members; readers must not depend on them. Version and
   country diffs ignore page controls and actions, so they do not churn while majors are at different extractors.
 - Extractor 5 (D131, members in a `#if` region after the global variables) changes procedure lists and therefore
-  object hashes, unlike extractor 4. Run it as one catch-up of the code pillar
-  (`gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true`) so every major is at 5 before the
-  diffs and timelines are computed. At nightly pace a version diff between a major at 5 and one at 4 lists the newly
+  object hashes, unlike extractor 4. At nightly pace a version diff between a major at 5 and one at 4 lists the newly
   visible procedures as added or removed until both are at 5. Check: `data/code/<major>/w1/manifest.json`
   `extractor` is `"5"` for all eight majors, and
   `grep -c '"name":"GetLastSyncStartDateTime"' data/code/29/w1/objects-codeunit-*.jsonl` finds it.
+- **`unlimited=true` is not a code-only switch.** `-f pillars=code` limits which items run; the linking and review
+  phases after them run in every full run, and `unlimited` lifts their quotas and both spend caps too. The extractor
+  5 rollout of 2026-11-30 (`pillars=code unlimited=true`, run 46381089339) re-extracted the eight majors in 20
+  minutes and rebuilt three call graphs in 73, then cleared the whole link backlog: 675 roadmap link calls, 327 Learn
+  confirm calls, 29 topic link calls and reviews of 220 hubs, before it was cancelled at 10:31Z in its last phase.
+  Nothing after its last checkpoint (09:22Z) was committed. So: an extractor bump goes at nightly pace (one major a
+  night, mixed extractors meanwhile), or as an unlimited run that the owner starts knowing it also spends on the
+  backlog, and that is left to finish.
+- **A derive run does not finish a code rollout.** `-f stages=derive` rebuilds the indexes and the graph only. The
+  version diffs, the deprecation radar, the timelines and the object pages are written by a full run
+  (`code-derived`, `code-pages`): `gh workflow run nightly.yml --ref main -f pillars=code` with normal quotas does
+  it in about 40 minutes when no major needs extracting.
 
 ## Call graph (D67, graphify-al)
 

@@ -31,15 +31,17 @@ questions in its section 12).
 
 ## Where things stand
 
-**Built 2026-11-30 (League build of issue #64, PR #65, taken over and reviewed by hand; nothing generated yet):**
+**Shipped 2026-11-30 (League build of issue #64, PR #65, taken over and reviewed by hand; rolled out the same day):**
 - **Procedures in a #if region after the global variables (D131, M64).** The extractor now reads procedures and
   triggers out of a `#if` region that follows an object's global variables (`members()` in
   `pipeline/code/extract.ts`), `EXTRACTOR_VERSION` 5, and the timelines stamp takes each W1 manifest's extractor.
-  Readers see nothing yet: object pages, the symbol search, the diffs and the deprecation radar miss those 55 BC29
-  procedures until the rollout runs. **Rollout open, the owner's:**
-  `gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true` (`docs/RUNBOOK.md`, "Re-extraction after
-  an extractor bump"); check with section 7 of the spec. The spec's section 12 has what the review of PR #65
-  verified and corrected (the count was 59 in the spec, 55 measured).
+  Rolled out 2026-11-30: all eight majors at extractor 5, the BC29 radar went from 817 to 838 procedure rows,
+  codeunit 7106 lists `GetLastSyncStartDateTime`, the timelines stamp holds the extractor, Pages deployed from
+  `44ecb928133`. It took three runs, not one: the unlimited run also cleared the link backlog and was cancelled
+  before its final commit, a derive run rebuilt only the indexes, and a quota-bound `pillars=code` run wrote the
+  rest (`docs/RUNBOOK.md`, "Re-extraction after an extractor bump"; spec section 12). The link and review results
+  of the cancelled run were not committed: the backlog counts are where they were (roadmap links 3,493 of 3,995
+  units stale).
 
 **Shipped 2026-10-30 (MCP 0.15.0 published, release mcp-v0.15.0; plugin 0.11.0):**
 - **The observatory in Claude Desktop without Node (D105, M43, issue #24).** A Claude Desktop extension
