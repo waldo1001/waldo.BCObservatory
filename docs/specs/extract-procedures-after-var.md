@@ -251,7 +251,8 @@ Phase 2, the rollout (owner, after merge; not the builder's, the League has no n
 6. One catch-up run of the code pillar: `gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true`
    (inputs at `.github/workflows/nightly.yml:16-34`). `unlimited` lifts `code_jobs: 1` (`config/budget.json:43`), so
    the eight code items (`bcapps/29`, `bcapps/30`, `sandbox-history/23` to `28`) re-extract in one run and the derived
-   files are computed once, with every major at extractor 5. The code pillar makes no model call.
+   files are computed once, with every major at extractor 5. The code pillar makes no model call. (Wrong as a
+   statement about the run: see section 12, "Rollout".)
 7. The run's commit rewrites the snapshot lines of the affected objects in 28, 29 and 30 (W1, apps, countries), the
    skeleton hashes of the same objects in 23-27, the version diffs, the timelines, the radar files, the symbol index
    and the object pages of those objects. One content commit, small: tens of objects per major, not every page.
@@ -372,8 +373,26 @@ D131; PLAN M64; the HANDOFF entry.
   `main`, one conflict in `docs/DECISIONS.md`, both entries kept.
 - No deviation in the code.
 
-**Operator steps open:** the catch-up run of task 6,
-`gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true`, then the phase 2 checks of section 7.
+**Rollout (2026-11-30), and where task 6 was wrong:**
+
+- Task 6 says the catch-up run makes no model call. The code items make none, but `unlimited=true` also lifts the
+  quotas and both spend caps of the linking and review phases that follow them in every full run. Run 46381089339
+  re-extracted the eight majors (08:22Z to 08:42Z) and rebuilt the call graphs of 29, 28 and 30 (to 09:39Z; section
+  7 said the call graph would not rerun, but all three source branches had moved). It then made 675 roadmap link
+  calls, 327 Learn confirm calls, 29 topic link calls and reviewed 220 hubs. It was cancelled by hand at 10:31Z, in
+  its last phase, when the unbounded review calls were noticed; nothing after its 09:22Z checkpoint was committed,
+  so those link and review results are not on `main`.
+- `stages=derive` (run 46400986321) rebuilt the indexes only; it does not write the diffs, the radar, the timelines
+  or the object pages.
+- A quota-bound `pillars=code` run (46401699531, 10:37Z to 11:16Z) wrote them. Pages deployed from `44ecb928133`.
+- Phase 2 checks of section 7, on `main` at `44ecb928133`: all eight W1 manifests say extractor 5; parse errors 2, 2,
+  1, 0, 0, 0, 0, 1 for 23 to 30 (BC30 went from 0 to 1 because BCApps `main` moved and brought pageextension 2510
+  "Extension Subscribers", not because of the extractor); `GetLastSyncStartDateTime` is in the BC29 snapshot, the
+  radar and the page of codeunit 7106; every row of `data/code/timelines/_inputs.json` holds `5`; the BC29 radar has
+  838 procedure rows, 817 before.
+- `docs/RUNBOOK.md` now says what `unlimited=true` covers and that a derive run does not finish a code rollout.
+
+**Operator steps open:** none.
 
 ## 13. Proposed edits to other files (applied 2026-11-30, see section 12)
 

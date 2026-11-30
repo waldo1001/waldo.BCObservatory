@@ -1512,7 +1512,10 @@ Numbered, append-only. Each entry: decision, why, consequence. See `docs/PLAN.md
   nodes), a whole-object search for procedures (loses branch selection), no version bump (history branches would
   never heal), a mixed-extractor guard (the catch-up run avoids the state). Built with the spec's fixture
   `tests/fixtures/al/var-region.al` on 2026-11-30 (PR #65); no deviation in the code, the spec's count of 59 corrected
-  to 55 by the review.
+  to 55 by the review. Rolled out the same day in three runs, not one: `unlimited=true` also lifts the quotas of
+  the linking and review phases, so the catch-up run spent on the whole link backlog and was cancelled before its
+  final commit; a quota-bound `pillars=code` run wrote the diffs, radar, timelines and pages (RUNBOOK, "Re-extraction
+  after an extractor bump").
 - **D132 A cross-linked page's title is no repeat; a published post without a page is rendered again (2026-11-30).**
   Extends D120 and D121 to the cross-links of D106. The nightly of 2026-11-30 (`60f7d34c467`) deleted
   `content/posts/yzhums-com/68656.md`: new "possibly related" rows (both name Codeunit 4100 "Temp Blob") put the titles
