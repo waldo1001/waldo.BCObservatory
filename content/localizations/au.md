@@ -2,7 +2,7 @@
 id: localization/au
 type: localization
 title: Australia (AU)
-summary: Australia (AU) localization of Business Central 29. It covers GST posting, withholding tax (WHT), Business Activity Statements (BAS), ABN and adjustment notes, EFT payments, tax invoices and credit memos, post-dated checks, address validation and cost-plus pricing. Use it for questions on Australian tax setup, posting and reporting.
+summary: Australia (AU) localization adds GST, withholding tax (WHT), Business Activity Statement (BAS) reporting, ABN handling, adjustment notes, tax invoices, EFT payments, post-dated checks and AMAS address validation. It answers how AU tax posting, settlement and reporting work and which W1 objects carry the extra fields.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-11-04T00:48:06.759Z"
+  at: "2026-11-30T11:04:18.401Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: c12d2568e49d858ba99e8eabbbf1931788bed540c06c82c78db39c6c58500c47
+  input_hash: 30630405dbb5d9a25d7ec78082f73a00f194c9d02963b748f58aafb7876ba589
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-au
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -171,28 +171,24 @@ learn_folder: LocalFunctionality/Australia
 
 # Australia (AU)
 
-> Australia (AU) localization of Business Central 29. It covers GST posting, withholding tax (WHT), Business Activity Statements (BAS), ABN and adjustment notes, EFT payments, tax invoices and credit memos, post-dated checks, address validation and cost-plus pricing. Use it for questions on Australian tax setup, posting and reporting.
+> Australia (AU) localization adds GST, withholding tax (WHT), Business Activity Statement (BAS) reporting, ABN handling, adjustment notes, tax invoices, EFT payments, post-dated checks and AMAS address validation. It answers how AU tax posting, settlement and reporting work and which W1 objects carry the extra fields.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/australia.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The Australian layer replaces 121 W1 objects and adds 171 of its own. Most of the change is fields on W1 tables (468 in total) plus posting procedures. Tax is the core: GST with ACY amounts and full GST on prepayments; WHT with its own posting group, revenue type, posting setup and entry pages, a WHTManagement codeunit and certificate reports; and BAS setup, calculation, export and settlement. These hook into Gen. Jnl.-Post Line, Sales-Post and Purch.-Post and their invoice and prepayment helpers.
-
-Master and document data carry ABN, ABN Division Part No., WHT posting groups, adjustment note fields (Adjustment, BAS Adjustment, Adjustment Applies-to) and tax document flags. The banking side adds EFT setup, an EFT register, EFT file creation and post-dated checks. Other additions are address and AMAS validation with bar codes, posted tax invoice and credit memo pages and reports, and cost-plus pricing fields.
-
-Learn documents this under "Australia local functionality": Australian Tax overview, Withholding Tax, ABN and adjustment notes, GST posting and prepayments, BAS business units, EFT, addresses, e-invoicing with Peppol PINT A-NZ, and Payment Times Reporting.
+The Australian layer is built around tax compliance. GST is enabled in General Ledger Setup (table 98 \"General Ledger Setup\") and posted through changes to posting codeunits (Gen. Jnl.-Post Line, Sales-Post, Purch.-Post, prepayment and invoice posting codeunits). Withholding tax has its own posting groups, setup, entries and certificate reports, driven by codeunit 28040 \"WHTManagement\". BAS has its own setup, calculation sheet, business units, export and settlement objects (codeunits 11601 \"BAS Management\", 11602 \"Import Subsidiary\" and 11604 \"BAS Export\", pages 11600 to 11614, report 11603 \"Calculate GST Settlement\"), and extends the VAT report objects. ABN and EFT logic sit in codeunits 11600 \"ABN Management\" and 11603 \"EFT Management\". Learn documents these under the Australian Tax overview, withholding tax, GST and BAS pages.\n\nMany W1 tables get ABN, ABN Division Part No., WHT group, Adjustment, BAS Adjustment and additional reporting currency (ACY) fields. This covers customers, vendors, contacts, templates, journal lines, ledger entries and the sales and purchase document and posted document tables. Own objects add tax invoice and tax credit memo pages and reports, EFT register and file creation, post-dated checks, bar code and post code checking, and local financial reports.\n\nThe code also adds cost-plus pricing fields on price tables. Learn also documents Peppol PINT A-NZ e-invoicing through the E-Documents framework and Payment Times Reporting. Several objects carry APAC in their names, which points to a shared Asia-Pacific code base. The layer also ships reports that are not Australian, such as the Thai-labelled WHT certificate and WHT PND reports, and reports like \"Certificate of Creditable tax\", \"Monthly Remittance Return WHT\" and \"Quarterly VAT Return\".
 
 ## Key points
 
-- GST: Enable GST (Australia) in General Ledger Setup, ACY amount fields on lines and buffers, full GST on prepayments, GST sales and purchase entry pages, and a Calculate GST Settlement report.
-- WHT: WHT business and product posting groups, WHT posting setup, revenue types and WHT entries, with settlement and certificate reports. Learn says vendors without an ABN get WHT calculated automatically from the WHT posting setup.
-- BAS: BAS setup, calculation sheet, business units (lodged as a group), BAS export and BAS fields on G/L, VAT and VAT report tables.
-- ABN and adjustment notes: ABN fields on company, customer, vendor and contact; Adjustment, BAS Adjustment and Adjustment Applies-to on documents and ledgers; Adjustment Mandatory setting.
-- EFT: bank account and vendor bank EFT fields, EFT Management codeunit, EFT Register and the Create EFT File and Transfer EFT Register reports.
-- Posted tax invoice and tax credit memo pages and reports for sales and purchases, with dedicated number series in the sales and purchases setup.
-- Address validation with AMAS and DPID bar codes; cost-plus pricing fields on price lines; post-dated checks.
-- Extensibility: events such as OnBeforePostWHT, OnBeforeUpdateCostPlusPrices and OnAfterSetDefaultCancelReasonCode, plus GST and WHT procedures on posting codeunits.
+- GST: Enable GST (Australia) in General Ledger Setup, with full GST on prepayments, ACY amounts on lines, and GST sales and purchase entry pages.
+- Withholding tax: WHT business and product posting groups, WHT posting setup, revenue types, WHT entries, minimum invoice amounts, WHT settlement and certificate reports.
+- BAS: BAS setup, calculation sheet, business units, group lodgement, export, and BAS fields on VAT entries, G/L entries and the VAT report header.
+- ABN and adjustment notes: ABN and ABN Division Part No. on company, customer, vendor and contact, plus Adjustment, BAS Adjustment and Adjustment Applies-to on documents and ledger entries, with an Adjustment Mandatory setting.
+- Tax invoices and tax credit memos: separate number series, posted tax invoice pages and print reports for sales and purchases.
+- EFT payments: EFT fields on bank account and vendor, EFT Register table, and reports to transfer the register and create the EFT file.
+- Post-dated checks, address validation (AMAS, DPID bar codes), cost-plus pricing and Peppol PINT A-NZ e-invoicing round out the local features.
+- Extensibility: events such as OnBeforePostWHT, OnBeforeCheckAdjustmentAppliesto and OnBeforeUpdateCostPlusPrices.
 
 Narrative written by Sonnet from the code diff and 29 Learn page summaries. In numbers: Australia (AU) localization of Business Central in BC29: 171 objects of its own, 121 W1 objects changed (468 fields and 22 events added). From the code; country apps outside the Base Application are not included yet.
 
@@ -221,39 +217,39 @@ Narrative written by Sonnet from the code diff and 29 Learn page summaries. In n
 
 ### Finance
 
-Adds GST, WHT and BAS handling to general ledger posting. New objects include ABN Management, BAS Management, WHT Management, BAS pages, WHT pages, GST entry pages and tax invoice codeunits. W1 tables gain BAS, adjustment and settlement fields, and Gen. Jnl.-Post Line gains WHT and GST procedures and events.
+Adds the core AU tax engine: GST and WHT posting in Gen. Jnl.-Post Line and Post Batch, reversal of WHT and GST, and VAT settlement changes. It adds BAS, adjustment, settlement-rate and ACY fields on G/L, VAT and journal tables. Own objects include ABN, BAS and WHT management, BAS setup and calculation pages, tax invoice management and post-dated check management.
 
-Why: Learn describes GST and WHT setup, posting, settlement and BAS reporting to the ATO as the Australian tax requirements.
+Why: Learn describes GST posting for BAS reporting to the ATO, and WHT withheld from payments to vendors without an ABN.
 
-Objects: [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [table/98 "General Ledger Setup"](../objects/table/98.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [table/254 "VAT Entry"](../objects/table/254.md), [codeunit/11601 "BAS Management"](../objects/codeunit/11601-au.md) (own), [codeunit/28040 "WHTManagement"](../objects/codeunit/28040-au.md) (own), [page/11600 "BAS Setup"](../objects/page/11600-au.md) (own), [report/20 "Calc. and Post VAT Settlement"](../objects/report/20.md).
+Objects: [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [table/98 "General Ledger Setup"](../objects/table/98.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [table/254 "VAT Entry"](../objects/table/254.md), [codeunit/28040 "WHTManagement"](../objects/codeunit/28040-au.md) (own), [codeunit/11601 "BAS Management"](../objects/codeunit/11601-au.md) (own), [page/11601 "BAS Calculation Sheet"](../objects/page/11601-au.md) (own), [report/20 "Calc. and Post VAT Settlement"](../objects/report/20.md).
 
 [All 174 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Purchases
 
-Adds ABN, WHT groups, adjustment note fields, tax document tracking and ACY amounts to purchase documents, lines and vendors. Posting codeunits gain GST, WHT, prepayment and vendor exchange rate ACY procedures. Purchases setup gets GST groups, WHT and tax invoice number series.
+Adds ABN, WHT, adjustment and ACY fields to vendor, purchase header, line and posted tables. Purch.-Post and the prepayment and invoice posting codeunits gain WHT and GST procedures. Purchases & Payables Setup gets tax invoice number series, WHT and post-dated check settings.
 
-Why: Learn explains ABNs, adjustment notes and WHT on vendors without an ABN.
+Why: Learn explains that WHT applies to vendors without an ABN and that adjustment notes document changes to taxable supplies.
 
-Objects: [table/38 "Purchase Header"](../objects/table/38.md), [table/39 "Purchase Line"](../objects/table/39.md), [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [codeunit/444 "Purchase-Post Prepayments"](../objects/codeunit/444.md), [codeunit/816 "Purch. Post Invoice"](../objects/codeunit/816.md), [table/23 "Vendor"](../objects/table/23.md), [table/312 "Purchases & Payables Setup"](../objects/table/312.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md).
+Objects: [table/38 "Purchase Header"](../objects/table/38.md), [table/39 "Purchase Line"](../objects/table/39.md), [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [codeunit/444 "Purchase-Post Prepayments"](../objects/codeunit/444.md), [codeunit/816 "Purch. Post Invoice"](../objects/codeunit/816.md), [table/312 "Purchases & Payables Setup"](../objects/table/312.md), [table/23 "Vendor"](../objects/table/23.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md).
 
 [All 30 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Sales
 
-Adds WHT groups, adjustment notes, sales tax exemption fields, tax document types and ACY amounts to sales documents and customers. Sales-Post and prepayment codeunits get GST and WHT procedures. Own objects include the AU/NZ Statement report.
+Adds WHT, adjustment, tax document and ACY fields to customer, sales header, line and posted tables, plus full GST handling. Sales-Post and prepayment codeunits gain WHT and GST procedures. Own report 17110 "AU/NZ Statement" is added.
 
-Why: Learn covers GST on prepayments, adjustment notes and posted tax invoices and credit memos.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/37 "Sales Line"](../objects/table/37.md), [table/36 "Sales Header"](../objects/table/36.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [codeunit/442 "Sales-Post Prepayments"](../objects/codeunit/442.md), [codeunit/815 "Sales Post Invoice"](../objects/codeunit/815.md), [table/18 "Customer"](../objects/table/18.md), [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [report/17110 "AU/NZ Statement"](../objects/report/17110-au.md) (own).
+Objects: [table/36 "Sales Header"](../objects/table/36.md), [table/37 "Sales Line"](../objects/table/37.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [codeunit/442 "Sales-Post Prepayments"](../objects/codeunit/442.md), [codeunit/815 "Sales Post Invoice"](../objects/codeunit/815.md), [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [table/18 "Customer"](../objects/table/18.md), [report/17110 "AU/NZ Statement"](../objects/report/17110-au.md) (own).
 
 [All 27 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Foundation
 
-Adds ABN, WHT registration and tax period fields to Company Information, address validation with AMAS and a County table. Format Address gets bar code and tax invoice address procedures, and DateFilter-Calc gets period checks.
+Adds ABN, tax period and WHT registration fields to Company Information, and address handling with counties, post code checks and AMAS validation flags on Country/Region. Format Address gains bar code and tax invoice address procedures.
 
-Why: Learn describes Australian addresses with DPID bar codes and AMAS validation.
+Why: Learn describes DPID bar codes and AMAS address validation to reduce postal returns.
 
 Objects: [table/79 "Company Information"](../objects/table/79.md), [codeunit/365 "Format Address"](../objects/codeunit/365.md), [table/9 "Country/Region"](../objects/table/9.md), [table/28004 "County"](../objects/table/28004-au.md) (own), [page/28003 "Counties"](../objects/page/28003-au.md) (own), [codeunit/358 "DateFilter-Calc"](../objects/codeunit/358.md), [table/242 "Source Code Setup"](../objects/table/242.md), [codeunit/28020 "Report Management APAC"](../objects/codeunit/28020-au.md) (own).
 
@@ -261,39 +257,39 @@ Objects: [table/79 "Company Information"](../objects/table/79.md), [codeunit/365
 
 ### Bank
 
-Adds EFT payments with a register, file creation and bank BSB fields. Adds post-dated check fields on bank ledger entries, WHT in bank reconciliation posting, plus reports for reconciliation, deposit slips, cash flow comparison and back-dated aging.
+Adds EFT fields on Bank Account, an EFT Register table and page, EFT management, and reports to transfer the register and create the EFT file. Also adds post-dated check fields on bank and check ledger entries, WHT handling in bank reconciliation posting, and bank reports such as deposit slip, reconciliation and aged back-dating reports.
 
-Why: Learn documents EFT vendor payments, bank reconciliation, deposit slip and cash flow comparison reports.
+Why: Learn documents EFT as the way to pay vendors through the Australian EFT system.
 
-Objects: [table/270 "Bank Account"](../objects/table/270.md), [codeunit/11603 "EFT Management"](../objects/codeunit/11603-au.md) (own), [table/11609 "EFT Register"](../objects/table/11609-au.md) (own), [report/11608 "Create EFT File"](../objects/report/11608-au.md) (own), [report/11607 "Transfer EFT Register"](../objects/report/11607-au.md) (own), [report/28021 "Bank Account Reconciliation"](../objects/report/28021-au.md) (own), [report/28023 "Deposit Slip"](../objects/report/28023-au.md) (own), [codeunit/370 "Bank Acc. Reconciliation Post"](../objects/codeunit/370.md).
+Objects: [table/270 "Bank Account"](../objects/table/270.md), [codeunit/11603 "EFT Management"](../objects/codeunit/11603-au.md) (own), [table/11609 "EFT Register"](../objects/table/11609-au.md) (own), [page/11615 "EFT Register"](../objects/page/11615-au.md) (own), [report/11607 "Transfer EFT Register"](../objects/report/11607-au.md) (own), [report/11608 "Create EFT File"](../objects/report/11608-au.md) (own), [report/28021 "Bank Account Reconciliation"](../objects/report/28021-au.md) (own), [report/28023 "Deposit Slip"](../objects/report/28023-au.md) (own).
 
 [All 15 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### Inventory
 
-Adds a WHT Product Posting Group to items, templates and item charges. Adds vendor exchange rate ACY on item journal lines, cost-plus price updating in ItemCostManagement, and the Stock Card and Stock Movement reports.
+Adds the WHT Product Posting Group to Item, Item Template and Item Charge, a vendor exchange rate field on Item Journal Line, and cost-plus price updates in ItemCostManagement. Adds the Stock Card and Stock Movement reports.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/5804 "ItemCostManagement"](../objects/codeunit/5804.md), [table/27 "Item"](../objects/table/27.md), [table/5800 "Item Charge"](../objects/table/5800.md), [table/1382 "Item Templ."](../objects/table/1382.md), [table/83 "Item Journal Line"](../objects/table/83.md), [report/14311 "Stock Card"](../objects/report/14311-au.md) (own), [report/28022 "Stock Movement"](../objects/report/28022-au.md) (own).
+Objects: [table/27 "Item"](../objects/table/27.md), [codeunit/5804 "ItemCostManagement"](../objects/codeunit/5804.md), [table/5800 "Item Charge"](../objects/table/5800.md), [table/1382 "Item Templ."](../objects/table/1382.md), [table/83 "Item Journal Line"](../objects/table/83.md), [report/14311 "Stock Card"](../objects/report/14311-au.md) (own), [report/28022 "Stock Movement"](../objects/report/28022-au.md) (own).
 
 [All 8 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### (no namespace)
 
-Adds the BAS Export codeunit, which produces the BAS export file, and the G/L-BAS permission set. A source code table extension supports local source codes.
+Adds BAS Export codeunit 11604 and permission set G/L-BAS.
 
-Why: Learn describes BAS reporting to the ATO.
+Why: Learn documents BAS reporting to the ATO.
 
-Objects: [codeunit/11604 "BAS Export"](../objects/codeunit/11604-au.md) (own), [permissionset/11600 "G/L-BAS"](../objects/permissionset/11600-au.md) (own), [tableextension/28160 "SourcecodeAPAC"](../objects/tableextension/28160-au.md) (own).
+Objects: [codeunit/11604 "BAS Export"](../objects/codeunit/11604-au.md) (own), [permissionset/11600 "G/L-BAS"](../objects/permissionset/11600-au.md) (own).
 
 [All 3 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
 
 ### Text
 
-Adds bar code management with the BarCode Checking and BarCode Batch Job reports, used for address bar codes.
+Adds bar code management with checking and batch job reports, supporting address bar codes.
 
-Why: Learn describes DPID bar code printing for Australian addresses.
+Why: Learn describes DPID bar code printing for addresses.
 
 Objects: [codeunit/28001 "BarCode Management"](../objects/codeunit/28001-au.md) (own), [report/28000 "BarCode Checking"](../objects/report/28000-au.md) (own), [report/28001 "BarCode Batch Job"](../objects/report/28001-au.md) (own).
 
@@ -301,9 +297,9 @@ Objects: [codeunit/28001 "BarCode Management"](../objects/codeunit/28001-au.md) 
 
 ### Pricing
 
-Adds Published Price, Cost, Cost-plus % and Discount Amount to price list lines and worksheet lines, with procedures to update the unit price from the cost-plus percentage.
+Adds Published Price, Cost, Cost-plus % and Discount Amount fields and a unit price update from cost-plus percentage to price list and worksheet lines.
 
-Why: Learn has a page on determining sales price by cost plus percentage.
+Why: Learn documents determining the sales price by cost plus percentage.
 
 Objects: [table/7001 "Price List Line"](../objects/table/7001.md), [table/7022 "Price Worksheet Line"](../objects/table/7022.md).
 
@@ -311,7 +307,7 @@ Objects: [table/7001 "Price List Line"](../objects/table/7001.md), [table/7022 "
 
 ### Security
 
-Changes the LOCAL and LOCAL READ permission sets for the Australian objects.
+Extends the LOCAL and LOCAL READ permission sets for the AU objects.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -321,7 +317,7 @@ Objects: [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md), [permis
 
 ### Service
 
-Adds a service document management codeunit for APAC and a Service Manager role center page extension.
+Adds a service document management codeunit and a service manager role center page extension for the APAC layer.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -333,7 +329,7 @@ Objects: [codeunit/11612 "Serv. Document Mgt. APAC"](../objects/codeunit/11612-a
 
 Adds ABN, Registered, ABN Division Part No. and IRD No. fields to Contact.
 
-Why: Learn says ABNs are entered on company, customer, vendor and contact cards.
+Why: Learn says ABNs can be entered on company, customer, vendor and contact cards.
 
 Objects: [table/5050 "Contact"](../objects/table/5050.md).
 
@@ -341,7 +337,7 @@ Objects: [table/5050 "Contact"](../objects/table/5050.md).
 
 ### ExpenseAgent
 
-Adds the Expense Event Subscriber AU codeunit for Australian expense handling.
+Adds codeunit 6915 "Expense Event Subscriber AU" for the expense agent.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -351,7 +347,7 @@ Objects: [codeunit/6915 "Expense Event Subscriber AU"](../objects/codeunit/6915-
 
 ### FixedAssets
 
-Adds a WHT Product Posting Group field to Fixed Asset.
+Adds the WHT Product Posting Group field to Fixed Asset.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -361,7 +357,7 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 
 ### Integration
 
-Data Migration Facade Helper gets a procedure that creates a county when needed.
+Adds a procedure to the data migration facade helper to create counties when needed.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -371,7 +367,7 @@ Objects: [codeunit/1797 "Data Migration Facade Helper"](../objects/codeunit/1797
 
 ### IO
 
-Pre-map Incoming Purch. Doc can find a vendor by ABN and has a new event after incoming document header data is set.
+Adds vendor lookup by ABN and a new event in the incoming purchase document pre-mapping.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -381,7 +377,7 @@ Objects: [codeunit/1217 "Pre-map Incoming Purch. Doc"](../objects/codeunit/1217.
 
 ### Projects
 
-Adds a WHT Product Posting Group field to Resource.
+Adds the WHT Product Posting Group field to Resource.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -451,7 +447,7 @@ Objects: [page/28001 "CodeUnit Selection"](../objects/page/28001-au.md) (own).
 | [permissionset/1002 "LOCAL READ"](../objects/permissionset/1002.md) | 3 properties |
 | [report/8 "Budget"](../objects/report/8.md) | +1 procedures |
 | [report/20 "Calc. and Post VAT Settlement"](../objects/report/20.md) | +1 events, +4 procedures |
-| [report/113 "Customer/Item Sales"](../objects/report/113.md) | +1 procedures, 2 properties |
+| [report/113 "Customer/Item Sales"](../objects/report/113.md) | 1 procedures changed, 2 properties |
 | [report/114 "Salesperson - Sales Statistics"](../objects/report/114.md) | 1 properties |
 | [report/292 "Copy Sales Document"](../objects/report/292.md) | +1 events |
 | [report/310 "Vendor - Labels"](../objects/report/310.md) | 1 procedures changed |
@@ -703,6 +699,6 @@ Objects: [page/28001 "CodeUnit Selection"](../objects/page/28001-au.md) (own).
 
 ## Other versions
 
-- BC30: 292 objects differ from W1 (468 fields, 22 events added)
+- BC30: 291 objects differ from W1 (468 fields, 22 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

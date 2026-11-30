@@ -1,5 +1,4 @@
-{"inputs":[7,["d2abc1d2ceae394331716c8183ef60e1534c2ce0","d2abc1d2ceae394331716c8183ef60e1534c2ce0","4",[],9502,1262]],"schema":"al-diff@1","kind":"country","from":{"version":"30","country":"w1","commit":"d2abc1d2ceae394331716c8183ef60e1534c2ce0"},"to":{"version":"30","country":"in","commit":"d2abc1d2ceae394331716c8183ef60e1534c2ce0"},"summary":{"objects":1262,"by_change":{"added":{"codeunit":178,"dotnet":1,"enum":114,"enumextension":2,"page":207,"pageextension":292,"permissionset":6,"permissionsetextension":57,"query":70,"report":59,"reportextension":1,"table":124,"tableextension":150,"xmlport":1}},"fields_added":0,"events_added":0,"procedures_added":0,"objects_obsoleted":0},"objects":[
-{"key":"codeunit/18000","name":"GST Use Case Config","change":"added","ns":"Microsoft.Finance.TaxEngine.JsonExchange"},
+{"inputs":[7,["4d60d10920084a35a6231e5a0ffbd0577b0c399e","4d60d10920084a35a6231e5a0ffbd0577b0c399e","5",[],9508,1260]],"schema":"al-diff@1","kind":"country","from":{"version":"30","country":"w1","commit":"4d60d10920084a35a6231e5a0ffbd0577b0c399e"},"to":{"version":"30","country":"in","commit":"4d60d10920084a35a6231e5a0ffbd0577b0c399e"},"summary":{"objects":1260,"by_change":{"added":{"codeunit":176,"dotnet":1,"enum":114,"enumextension":2,"page":207,"pageextension":292,"permissionset":6,"permissionsetextension":57,"query":70,"report":59,"reportextension":1,"table":124,"tableextension":150,"xmlport":1}},"fields_added":0,"events_added":0,"procedures_added":0,"objects_obsoleted":0},"objects":[
 {"key":"codeunit/18001","name":"GST Base Validation","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18002","name":"GST Navigate","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18003","name":"GST Preview Handler","change":"added","ns":"Microsoft.Finance.GST.Base"},
@@ -18,7 +17,6 @@
 {"key":"codeunit/18016","name":"Upgrade GST Tax Config","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18017","name":"GST Tax Configuration","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18018","name":"GST Upgrade Subscribers","change":"added","ns":"Microsoft.Finance.TaxEngine.JsonExchange"},
-{"key":"codeunit/18019","name":"GST Use Case Labels","change":"added","ns":"Microsoft.Finance.TaxEngine.JsonExchange"},
 {"key":"codeunit/18020","name":"GST Data Senstivity Mgmt.","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18021","name":"EInvTransshptJsonManagement","change":"added","ns":"Microsoft.Finance.GST.StockTransfer"},
 {"key":"codeunit/18022","name":"Import GST Use Case","change":"added","ns":null},

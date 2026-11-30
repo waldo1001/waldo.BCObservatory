@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -298,6 +298,7 @@ links:
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
+    - post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f
     - post/yzhums-com/65781
   guidelines: []
   changes:
@@ -314,7 +315,7 @@ coverage:
   learn: 26
   code: 61
   video: 0
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 30
@@ -509,6 +510,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace"
 - [Managing Apps in the Business Central Admin Center](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "per-tenant extensions, all reviewed on the admin center Manage Apps page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
+- [Fixing Email for Guest Users in D365 Business Central](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f.md) (community post): "Current User Email API extension that uses Microsoft Graph to enable guest users to send email"
 - [Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps](../../../../posts/yzhums-com/65781.md) (community post): "Copilot can now answer questions about ISV add-on apps installed"
 
 ## Business Central pages and reports

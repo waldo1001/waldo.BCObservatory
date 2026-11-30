@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -348,6 +348,7 @@ links:
     - post/thinkaboutit-be/8291
     - post/yzhums-com/62513
     - post/yzhums-com/63559
+    - post/yzhums-com/63735
     - post/yzhums-com/65570
     - post/yzhums-com/69019
     - post/yzhums-com/69896
@@ -386,7 +387,7 @@ coverage:
   learn: 54
   code: 13
   video: 2
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms:
   - 21
@@ -491,6 +492,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 29: What’s New in the Word Add-in?](../../../../posts/thinkaboutit-be/8291.md) (community post): "reusable design components provide predefined formatting for addresses, field groups, amounts, signatures"
 - [Business Central 2025 wave 1 (BC26): Running objects in actions defaults to UI descriptors on target object](../../../../posts/yzhums-com/62513.md) (community post): "Reports now have a ToolTip property"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "demonstrates two approaches to save Business Central documents as Word attachments instead of PDF files"
+- [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../../posts/yzhums-com/63735.md) (community post): "Reports can be saved directly to SharePoint both manually and automatically via AL integration"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../../posts/yzhums-com/65570.md) (community post): "barcode generation in reports, barcode scanning through AL code, printing barcodes from production orders"
 - [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../posts/yzhums-com/69019.md) (community post): "OnPreRendering trigger enables developers to add PDF password protection"
 - [Dynamics 365 Business Central: How to add Notes (System Parts) from FactBox to a report](../../../../posts/yzhums-com/69896.md) (community post): "retrieve Notes stored in the Record Link system table and display them in Business Central reports"

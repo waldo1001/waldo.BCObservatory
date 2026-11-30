@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-05T00:47:59.172Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: f04739d9bcc8363b23e365754dbfb4f43aa3c5d9989180d42cc591800a347bb6
+  input_hash: d2fe8eb0203d82091f80235535fd626379abae30fc25bcbad00bfb69da344099
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SAF-T/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SAF-T/app
     title: src/Apps/W1/SAF-T/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -242,4 +242,4 @@ Possibly related: these roadmap features have "SAF-T" in their title. A name mat
 - [Enable SAF-T audit file format](../features/573619.md) (preview, GA 2027-04)
 - [Enable SAF-T audit file format](../features/573620.md) (preview, GA 2027-04)
 
-Source: [src/Apps/W1/SAF-T/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SAF-T/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SAF-T/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SAF-T/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

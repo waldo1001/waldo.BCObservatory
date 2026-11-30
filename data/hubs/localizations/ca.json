@@ -1,68 +1,66 @@
 {
   "country": "CA",
   "version": "29",
-  "input_hash": "b271287a3a019d999196ab64bcc358de59f29c515363ab6142f6860d6490580c",
-  "summary": "Canada localization of Business Central 29: GST/HST, provincial and sales tax with tax areas and jurisdictions, GIFI codes, Sales Tax Journal, deposits, bank reconciliation, EFT payment export and NA reports. It also carries Mexican CFDI/DIOT, Yodlee, Ceridian, PEPPOL NA and Shopify tax match objects.",
-  "overview": "The Canadian layer is built around the North American sales tax model. Tax Area, Tax Jurisdiction and Tax Detail get added fields such as country/region, tax rounding, an external tax engine option, print order and expense or capitalize. Sales Tax Calculate adds sales tax calculation with an external tax engine hook. Sales-Post, Purch.-Post and Serv-Documents Mgt. add sales tax posting, and Purch.-Post also calculates and posts provincial sales tax. Purchase documents carry provincial tax area, GST/HST and expense or capitalize handling. Learn documents GST/HST and sales tax reporting, including the GST/HST Internet File Transfer batch job, plus unrealized sales tax with payment discounts and use tax setup.\n\nBanking adds electronic funds transfer export, deposits, bank reconciliation and check printing, mostly as own codeunits, pages and reports. G/L accounts get GIFI codes for reporting to the Canada Revenue Agency. Further own objects cover Yodlee, Ceridian payroll, PEPPOL NA, a Shopify tax match feature and many NA reports.\n\nThe input also shows Mexican objects (CFDI, SAT, DIOT, RFC fields) and US-style EFT and IRS 1099 fields shared in this North American base. Learn pages for them are not in the input. Many objects are own additions, and 103 events and 236 procedures were added to W1 objects.",
+  "input_hash": "3941beba84190f447373fd5e907d15ea0df640d2a68ce5b54a51b7b561ceb588",
+  "summary": "Canada (CA) localization of Business Central 29: sales tax (GST/HST, provincial tax, use tax, unrealized tax), GIFI codes, deposits, bank reconciliation, EFT and check printing, and many North American reports. The code layer also carries Mexican CFDI e-invoicing and DIOT objects, a Yodlee bank feed, Ceridian payroll and a Shopify tax matching add-on.",
+  "overview": "The Canadian layer is built on the North American sales tax engine. Tax Area, Tax Jurisdiction and Tax Detail are extended. Codeunit 398 \\\"Sales Tax Calculate\\\" gains external tax engine calls and many events. Sales-Post and Purch.-Post add procedures for posting sales tax and its rounding to G/L, and Purch.-Post also calculates and posts provincial sales tax. The prepayment codeunits update sales tax on lines, and service posting gets matching sales tax events. Gen. Jnl.-Post Line adds unrealized VAT procedures. Header and line tables carry tax exemption number, provincial tax area, GST/HST and IRS 1099 fields.\\n\\nBanking adds deposits, bank reconciliation worksheets, EFT export (ACH, RB, Cecoban, IAT, using data exchange mapping codeunits) and check printing helpers. Fields on Bank Account, Vendor, Customer and bank account tables drive electronic payments. G/L Account gets a GIFI code, with a GIFI Codes page.\\n\\nLearn documents this under Canada Local Functionality, Reporting GST/HST in Canada, Reporting Sales Tax [CA], How to Set Up Use Tax and Purchase Tax [CA], Unrealized Sales Tax Sales Payment Disc [CA], GIFI Codes in Canada, and the deposit and troubleshooting report pages. The shared code also holds many objects for Mexico (CFDI, SAT, DIOT), plus Yodlee, Ceridian, PEPPOL NA and Shopify tax matching.",
   "key_points": [
-    "Sales tax model: Tax Area, Tax Jurisdiction and Tax Detail with GST/HST and provincial sales tax, unrealized sales tax and use tax.",
-    "Sales Tax Calculate has an external tax engine hook, with the External Tax Engine interface and enum.",
-    "GIFI codes are set on G/L accounts, with a GIFI Codes page for CRA reporting and Excel export.",
-    "Sales Tax Journal page with the Post Sales Tax Jnl and Manage Sales Tax Journal codeunits.",
-    "EFT export through data exchange (ACH, RB, Cecoban, IAT) with bank account and vendor bank account setup.",
-    "Deposits, bank reconciliation and check printing objects, with bank permission sets.",
-    "Posting codeunits (Sales-Post, Purch.-Post, Serv-Documents Mgt.) expose many sales tax events for extension. Purch.-Post also posts provincial sales tax.",
-    "The code also holds Mexican CFDI and DIOT, Yodlee, Ceridian payroll, PEPPOL NA and a Shopify tax match."
+    "Sales tax engine: Tax Area, Tax Jurisdiction and Tax Detail extended; codeunit 398 adds external tax engine hooks and events.",
+    "GST/HST and provincial sales tax: Purch.-Post computes and posts provincial tax; GST/HST fields on Purchase Line, G/L Entry and VAT Entry.",
+    "Use tax and unrealized sales tax: Gen. Jnl.-Post Line adds unrealized VAT procedures; Tax Detail gets an Expense/Capitalize field.",
+    "GIFI codes: GIFI Code field on G/L Account and a GIFI Codes page, for balances by code and Excel export.",
+    "Banking: deposits, bank reconciliation, EFT export codeunits and check printing fields on Bank Account.",
+    "Local reports: a large set of NA reports for sales, purchases, inventory, projects and bank reconciliation.",
+    "Extras shipped in the layer: Mexican CFDI/DIOT, Yodlee bank feed, Ceridian payroll, PEPPOL NA, Shopify tax matching."
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Adds the sales tax engine: Tax Area and Tax Jurisdiction fields, Tax Detail, a Sales Tax Journal with posting codeunits, GIFI codes on G/L accounts, and an external tax engine interface. Sales Tax Calculate and Gen. Jnl.-Post Line gain events and procedures for unrealized VAT, tax detail lookup and EFT file checks. Mexican DIOT and SAT account objects also sit here.",
-      "why": "Learn describes Canadian GST/HST, provincial sales tax, unrealized sales tax and GIFI codes for electronic reporting to the Canada Revenue Agency.",
+      "what": "Sales tax calculation and posting, with external tax engine support, unrealized VAT procedures, GIFI codes on G/L Account, and a Sales Tax Journal. Tax Area, Tax Jurisdiction and Tax Detail are extended, and journal tables get tax and EFT fields.",
+      "why": "Learn documents GST/HST, sales tax, use tax, unrealized sales tax and GIFI codes for Canada.",
       "objects": [
         "codeunit/398",
+        "codeunit/12",
+        "table/15",
         "table/318",
         "table/320",
         "table/322",
-        "codeunit/12",
-        "table/15",
-        "page/10017",
+        "table/254",
         "page/10101"
       ]
     },
     {
       "area": "eServices",
-      "what": "Holds the Mexican electronic invoice (CFDI) layer: e-invoice management and communication codeunits for on-premises and SaaS, PAC web service setup, SAT catalogs and a CFDI wizard. Also includes chart of accounts export objects.",
+      "what": "Mexican electronic invoicing (CFDI) with PAC communication, SAT catalogs and a setup wizard, and accounts export. These are shared with the Mexican layer.",
       "why": null,
       "objects": [
         "codeunit/10145",
         "codeunit/10146",
-        "codeunit/10174",
-        "codeunit/10175",
         "codeunit/27030",
-        "page/10457",
         "page/27010",
-        "codeunit/27000"
+        "page/10457",
+        "codeunit/27000",
+        "interface/einvoice communication v2"
       ]
     },
     {
       "area": "Bank",
-      "what": "Adds electronic funds transfer export (ACH, RB, Cecoban, IAT) built on the data exchange framework, bank reconciliation, deposits and check printing support. Bank Account carries many E-Pay and export format fields, and Check Ledger Entry gets trace and transmission file fields.",
+      "what": "Deposits, bank reconciliation, EFT export and payment export codeunits, and check printing. Bank Account gets electronic payment and export format fields.",
       "why": "Learn covers deposits and electronic payments in the Canadian version.",
       "objects": [
         "table/270",
         "codeunit/10098",
         "codeunit/10331",
-        "codeunit/10094",
-        "codeunit/10095",
+        "codeunit/10090",
         "codeunit/10130",
         "table/272",
-        "page/370"
+        "page/370",
+        "report/1401"
       ]
     },
     {
       "area": "Sales",
-      "what": "Sales Header, Line and posted document tables get sales tax rounding, tax exemption number, UPS zone and CFDI e-document fields. Sales-Post and prepayment codeunits gain sales tax events and procedures, and the standard sales reports get tax summary totals. Own order status pages, statistics pages and ship/invoice post codeunits are included.",
+      "what": "Sales tax calculation and posting on documents, with tax exemption number, UPS zone and statistics pages. Standard sales reports get tax summary procedures. CFDI stamping fields sit on posted documents and Customer.",
       "why": null,
       "objects": [
         "codeunit/80",
@@ -77,8 +75,8 @@
     },
     {
       "area": "Purchases",
-      "what": "Purch.-Post gains sales tax and provincial sales tax posting with many events. Purchase Header and Line carry provincial tax area, GST/HST, expense or capitalize and IRS 1099 fields. Also adds NA purchasing reports, statistics pages and DIOT page extensions.",
-      "why": "Learn explains GST/HST and provincial sales tax calculation for purchases, and use tax and purchase tax setup.",
+      "what": "Provincial sales tax, GST/HST tax type and IRS 1099 fields on purchase documents, plus tax posting in Purch.-Post. Adds purchasing reports and DIOT page extensions.",
+      "why": "Learn explains GST/HST and provincial sales tax calculation for purchases.",
       "objects": [
         "codeunit/90",
         "table/39",
@@ -86,13 +84,12 @@
         "table/23",
         "codeunit/444",
         "table/288",
-        "page/10039",
-        "report/10085"
+        "page/50"
       ]
     },
     {
       "area": "Inventory",
-      "what": "Adds NA inventory reports and Vendor Location. Transfer documents, Item, Item Templ. and Unit of Measure get SAT and customs fields for the Mexican transfer e-document.",
+      "what": "Item and transfer documents get SAT fields for CFDI, and transfer shipments carry stamping data. Adds inventory reports and vendor locations.",
       "why": null,
       "objects": [
         "table/5744",
@@ -100,143 +97,117 @@
         "table/27",
         "table/10013",
         "report/10139",
-        "report/10138",
-        "codeunit/10461",
-        "table/5741"
+        "codeunit/333"
       ]
     },
     {
       "area": "Service",
-      "what": "Service posting, document test and print objects gain sales tax events and external tax engine support. Adds NA page and table extensions for service documents, plus service sales tax reports and statistics pages.",
+      "what": "Sales tax on service documents, with posting events, NA page and table extensions, statistics pages and tax reports.",
       "why": null,
       "objects": [
         "codeunit/5988",
         "codeunit/5987",
         "table/5902",
-        "codeunit/10288",
+        "report/5915",
         "report/10470",
-        "report/10471",
-        "page/10052",
-        "tableextension/10011"
+        "codeunit/10288"
       ]
     },
     {
       "area": "Integration",
-      "what": "Adds a Shopify tax match feature: matching of order tax lines to tax areas and jurisdictions, with a review page, install, upgrade and notify codeunits. Extends the Shopify shop, order and sales header tables.",
+      "what": "Shopify tax matching add-on that maps order tax lines to tax areas and jurisdictions, with review pages and extensions on shop and order tables.",
       "why": null,
       "objects": [
         "codeunit/30471",
         "codeunit/30472",
         "page/30471",
         "tableextension/30470",
-        "codeunit/30470",
-        "enum/30471",
-        "tableextension/30480",
         "pageextension/30479"
       ]
     },
     {
       "area": "(no namespace)",
-      "what": "Mostly upgrade codeunits for CFDI, EFT, data exchange definitions and sales tax. Also holds the bank reconciliation report and print codeunit, bank permission sets, role profiles and the CFDI Subject to Tax table, page and XMLport.",
+      "what": "Bank reconciliation and deposit permission sets, role profiles, CFDI subject-to-tax table and upgrade codeunits.",
       "why": null,
       "objects": [
         "report/10408",
         "codeunit/10124",
-        "table/27008",
         "permissionset/27004",
-        "enum/27030",
-        "profile/credit manager"
+        "table/27008",
+        "codeunit/104154"
       ]
     },
     {
       "area": "Projects",
-      "what": "Adds NA job and resource reports such as job actual to budget, cost breakdown and resource usage. Job Difference Buffer gets budgeted quantity, cost and amount fields.",
+      "what": "A set of job and resource reports, and extra budget fields on Job Difference Buffer.",
       "why": null,
       "objects": [
         "table/1019",
         "report/10210",
         "report/10211",
-        "report/10195",
-        "report/10054",
-        "report/10092"
+        "report/10216",
+        "report/10200"
       ]
     },
     {
       "area": "Foundation",
-      "what": "Company Information gains tax area, federal ID, QST registration, UPS and SAT fields plus an IsCanada check. No. Series Line, Unit of Measure, Payment Terms and Country/Region get local fields. Source Code Setup adds bank rec adjustment and deposit codes, and Navigate can find deposits.",
+      "what": "Company Information gets Canadian tax fields such as QST registration and provincial tax area, with an IsCanada check. No. Series Line, Navigate and Source Code Setup are extended for deposits and bank reconciliation.",
       "why": null,
       "objects": [
         "table/79",
+        "page/344",
         "table/242",
         "table/309",
-        "page/344",
-        "codeunit/229",
-        "table/9"
+        "codeunit/229"
       ]
     },
     {
       "area": "Payroll",
-      "what": "Adds the Ceridian payroll import: setup table and page, import XMLport, management codeunits, plus permission set extensions.",
+      "what": "Ceridian payroll import with setup page and permission set extensions.",
       "why": null,
       "objects": [
         "codeunit/1668",
-        "codeunit/1666",
-        "xmlport/1661",
         "table/1665",
-        "page/1665"
+        "page/1665",
+        "xmlport/1661"
       ]
     },
     {
       "area": "Utilities",
-      "what": "Document Totals and Copy Document Mgt. gain sales tax and retention procedures. Own objects cover paragraph handling, entry application, a data dictionary report and table. Assisted setup is changed for tax area code.",
+      "what": "Document totals without rounding, sales tax handling in Copy Document, and assisted setup for the tax area.",
       "why": null,
       "objects": [
-        "codeunit/6620",
         "codeunit/57",
+        "codeunit/6620",
         "codeunit/1814",
         "page/1803",
-        "codeunit/10202",
-        "report/10315",
         "table/10040"
       ]
     },
     {
       "area": "Peppol",
-      "what": "Adds a North America PEPPOL 3.0 format with its own codeunit, install, upgrade and subscribers, registered through an enum extension.",
+      "what": "PEPPOL 3.0 North America format with install, upgrade and subscriber codeunits.",
       "why": null,
       "objects": [
         "codeunit/37350",
         "enumextension/37350",
-        "codeunit/37353",
-        "codeunit/37351",
-        "codeunit/37352"
+        "codeunit/37353"
       ]
     },
     {
       "area": "IO",
-      "what": "Data Exch. Def gets procedures for EFT payment codeunits and export file type checks. Config. Setup adds a tax area code.",
+      "what": "Data exchange definitions get EFT export checks and codeunit updates. Config. Setup gets a Tax Area Code.",
       "why": null,
       "objects": [
         "table/1222",
-        "table/1224",
         "table/8627",
+        "table/1224",
         "enum/1222"
       ]
     },
     {
-      "area": "Microsoft",
-      "what": "Holds a few miscellaneous own objects: a B10 Adjustment table and page, and Spanish declaration 347 and 349 label reports.",
-      "why": null,
-      "objects": [
-        "table/10240",
-        "page/10240",
-        "report/14022",
-        "report/14023"
-      ]
-    },
-    {
       "area": "Security",
-      "what": "Changes the LOCAL and LOCAL READ permission sets and the Payables Journals Post and Edit sets.",
+      "what": "Local and payables journal permission sets are changed.",
       "why": null,
       "objects": [
         "permissionset/1001",
@@ -247,7 +218,7 @@
     },
     {
       "area": "HumanResources",
-      "what": "Employee gets RFC No. and License No. fields. Adds Human Resources and Payroll role centers.",
+      "what": "Employee gets RFC and license number fields; adds HR and Payroll role centers.",
       "why": null,
       "objects": [
         "table/5200",
@@ -256,46 +227,44 @@
       ]
     },
     {
-      "area": "ExpenseAgent",
-      "what": "Adds an Expense Event Subscriber CA codeunit for the expense agent.",
-      "why": null,
-      "objects": [
-        "codeunit/6916"
-      ]
-    },
-    {
       "area": "FixedAssets",
-      "what": "Fixed Asset gets vehicle and SAT transport fields such as licence plate, gross weight, trailer type and permission details.",
+      "what": "Fixed Asset gets vehicle and SAT transport fields.",
       "why": null,
       "objects": [
         "table/5600"
+      ]
+    },
+    {
+      "area": "ExpenseAgent",
+      "what": "An expense event subscriber for Canada.",
+      "why": null,
+      "objects": [
+        "codeunit/6916"
       ]
     }
   ],
   "learn_pages_used": 8,
   "prompt_version": 2,
-  "at": "2026-10-16T01:02:47.066Z",
+  "at": "2026-11-30T11:04:17.092Z",
   "llm": {
     "model": "claude-sonnet-5-5",
-    "cached": false,
-    "cost_usd": 0.253892
+    "cached": true,
+    "cost_usd": null
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-10-16T01:07:57.720Z",
+    "at": "2026-11-30T11:04:18.421Z",
     "verdict": "fix",
     "issues": [
-      "Overview said Tax Area, Tax Jurisdiction and Tax Detail carry 'Canadian fields'. The added fields (Country/Region, Round Tax, Use External Tax Engine, Print Order, Print Description, Expense/Capitalize) are general North American sales tax fields, and the input does not mark them as Canadian.",
-      "Overview said Sales Tax Calculate, Sales-Post, Purch.-Post and Serv-Documents Mgt. all add sales tax and provincial sales tax posting. Only Purch.-Post has provincial sales tax procedures and events. Sales Tax Calculate covers calculation and the external tax engine hook, not posting.",
-      "Key point 'Sales Tax Journal ... for manual tax entries' states a purpose the input does not give. It now names only the page and codeunits that are in the input.",
-      "Small addition: the Learn pages list the GST/HST Internet File Transfer batch job, which the overview now mentions."
+      "Overview says the Sales-Post, Purch.-Post, prepayment and service posting codeunits add unrealized VAT procedures. In the input those procedures (CustUnrealizedVAT, VendUnrealizedVAT, PostUnrealVATEntry) are in Gen. Jnl.-Post Line.",
+      "Overview implies service posting adds procedures for posting sales tax to G/L. The input shows only an added event and its runner in Serv-Posting Journals Mgt.",
+      "Overview lists tax area fields on header and line tables. The input adds Tax Area Code only to VAT Amount Line, Company Information and Config. Setup; Sales Header gets tax area procedures, not a new field."
     ],
-    "input_hash": "b271287a3a019d999196ab64bcc358de59f29c515363ab6142f6860d6490580c",
-    "cost_usd": 0.4528708,
+    "input_hash": "3941beba84190f447373fd5e907d15ea0df640d2a68ce5b54a51b7b561ceb588",
+    "cost_usd": null,
     "applied": [
-      "overview",
-      "key_points"
+      "overview"
     ],
     "rejected_edits": []
   }

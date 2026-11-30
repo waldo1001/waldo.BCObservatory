@@ -39,16 +39,26 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-    "objects": [],
-    "unjoined": [
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+    "objects": [
       {
         "path": "src/Apps/W1/Subscription Billing/App/Permission Sets/SubBillingD365SDocEdit.PermissionSetExt.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "permissionsetextension/8002",
+        "type": "permissionsetextension",
+        "id": 8002,
+        "name": "Sub. Billing D365 S. Doc Edit",
+        "app": "Subscription Billing",
+        "cc": "w1",
+        "page": "permissionsetextension/8002"
       }
-    ]
+    ],
+    "unjoined": []
   },
-  "systems": [],
-  "apps": []
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Subscription Billing"
+  ]
 }

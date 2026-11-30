@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 99efeae1d2bf91e890dc7efe309ac2c602569790a676ad2c8b187273cfe2e1b9
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/US/IRSForms/app/src/Interface/IRS1099CreateFormDocs.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/US/IRSForms/app/src/Interface/IRS1099CreateFormDocs.Interface.al
     title: src/Apps/US/IRSForms/app/src/Interface/IRS1099CreateFormDocs.Interface.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -74,7 +74,7 @@ relations:
 
 > Interface "IRS 1099 Create Form Docs" (US) in the US country layer (Microsoft.Finance.VAT.Reporting). 1 public procedures. Introduced in BC29, still in BC30.
 
-US country layer · Microsoft.Finance.VAT.Reporting · BC29-30 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/US/IRSForms/app/src/Interface/IRS1099CreateFormDocs.Interface.al) · facts from BC29
+US country layer · Microsoft.Finance.VAT.Reporting · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/US/IRSForms/app/src/Interface/IRS1099CreateFormDocs.Interface.al) · facts from BC29
 
 An object of the [US localization](../../localizations/us.md), not part of W1.
 

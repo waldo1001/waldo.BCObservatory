@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 802e519a227b8cb32585163b5ae10c46a359d6b402a5ed3e9ad41789c6d9930f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADelegatedBCAdminAgentPartner.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADelegatedBCAdminAgentPartner.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADelegatedBCAdminAgentPartner.Entitlement.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -84,7 +84,7 @@ relations:
 
 > Entitlement "EA - Delegated BC Admin agent - Partner" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADelegatedBCAdminAgentPartner.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADelegatedBCAdminAgentPartner.Entitlement.al) · facts from BC29
 
 ## Recent changes
 

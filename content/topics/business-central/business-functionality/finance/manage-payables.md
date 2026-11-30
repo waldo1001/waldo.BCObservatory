@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -310,6 +310,7 @@ links:
   videos:
     - video/-SGaVGOkiF0
     - video/OvI9jaA1mJY
+    - video/Wc8WlLZUCJc
     - video/Xc3ISQ7NAaQ
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030
@@ -347,7 +348,7 @@ children:
 coverage:
   learn: 25
   code: 94
-  video: 3
+  video: 4
   blog: 5
   guideline: 0
 bc_forms:
@@ -547,6 +548,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../../posts/yzhums-com/76268.md) (community post): "Organizations can now define and assign dedicated numbering sequences per vendor"
 - [Introducing Payment Times Analysis in Business Central (2023 release wave 2)](../../../../videos/-SGaVGOkiF0.md) (video): "vendor payments; payment practices; due dates"
 - [What's New: Payables Agent (2026 release wave 1)](../../../../videos/OvI9jaA1mJY.md) (video): "One-to-one invoice and purchase order line matching; Receipt quantity validation"
+- [Infinity Group Internal AI Transformation](../../../../videos/Wc8WlLZUCJc.md) (video): "Supplier invoicing automation"
 - [What's New: Payables Agent Update (2025 release wave 2)](../../../../videos/Xc3ISQ7NAaQ.md) (video): "payables agent; invoice processing; vendor invoices; ai-powered automation"
 
 ## Business Central pages and reports

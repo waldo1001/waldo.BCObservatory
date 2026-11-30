@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:12.562Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -228,8 +228,7 @@ links:
     - topic/business-central/business-functionality/local-functionality/germany/general
   localizations: []
   videos: []
-  posts:
-    - post/miljan-rs/812
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10342
@@ -252,7 +251,7 @@ coverage:
   learn: 28
   code: 0
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 11002
@@ -330,7 +329,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9347 Fix IssueDate in E-Documents for Germany](../../../../changes/bcapps/9347.md) (code change): "Fixed the IssueDate field in German E-Document exports"
 - [#9792 Migrate ZUGFeRD, PEPPOL BIS 3.0 DE, Factur-X FR and Peppol BIS 3.0 FR to the V2 draft import pipeline](../../../../changes/bcapps/9792.md) (code change): "German ZUGFeRD and PEPPOL BIS 3.0 DE formats and French Factur-X"
 - [#9955 XRechnung – Invalid XML Generated When Invoice Discount Percentage Exceeds 2 Decimals](../../../../changes/bcapps/9955.md) (code change): "XRechnung – Invalid XML Generated When Invoice Discount Percentage"
-- [Polishing xRechnung and ZUGFeRD in Business Central](../../../../posts/miljan-rs/812.md) (community post): "xRechnung and ZUGFeRD formats built on the E-Documents framework"
 
 ## Business Central pages and reports
 

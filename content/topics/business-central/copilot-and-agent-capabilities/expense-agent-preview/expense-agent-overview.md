@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -65,6 +65,7 @@ links:
     - video/ARKckFygbWQ
     - video/cVfZoDwKYpI
     - video/egE6UdOfar0
+    - video/Hct_HE0KzEc
     - video/q-udoJPGUKE
     - video/qZALauRY_So
     - video/vyQnSxRGJDA
@@ -101,7 +102,7 @@ children: []
 coverage:
   learn: 4
   code: 3
-  video: 7
+  video: 8
   blog: 2
   guideline: 0
 bc_forms:
@@ -165,13 +166,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14241 [Expense Agent] Fix corporate card data integrity](../../../../changes/bcapps/14241.md) (code change): "Five corporate card data integrity issues are fixed: settlement membership serialization"
 - [#14492 [Main] Expense Agent: register the Copilot capability as generally available](../../../../changes/bcapps/14492.md) (code change): "Expense Agent Copilot capability is now registered as Generally Available"
 - [#14541 [Expense Agent] Send company scope header on company-bound requests](../../../../changes/bcapps/14541.md) (code change): "Expense Agent now sends an X-ERP-Scope header on company-bound requests"
-- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
+- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../../changes/bcapps/14598.md) (code change): "receipts can be matched, attached, and their extracted data applied to expenses"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../../videos/4TE8uwIi91k.md) (video): "Receipt scanning with auto capture; Bulk receipt upload; Mileage expense creation"
 - [Expense Agent: Web App Experience (2026 release wave 1)](../../../../videos/ARKckFygbWQ.md) (video): "receipt capture; receipt extraction; automatic categorization; itemization; compliance rules"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../../../videos/cVfZoDwKYpI.md) (video): "Expense Agent; Receipt Extraction via AI; Mobile Expense Submission"
 - [Introducing: Expense Agent in Business Central (2026 release wave 1)](../../../../videos/egE6UdOfar0.md) (video): "expense agent in business central; receipt processing; expense categorization"
+- [Episode 516: Business Central Is Transforming Business Management: Insights from Mike Morton](../../../../videos/Hct_HE0KzEc.md) (video): "Expense Agent; Natural Language Invoice Processing; AI-Enhanced Payables Processing"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction; Automatic Expense Report Creation"
 - [Introducing: Approvals for the Expense Agent (2026 release wave 1)](../../../../videos/qZALauRY_So.md) (video): "Approvals for the Expense Agent expense agent; workflow; notification; policy compliance"
 - [Expense Agent: Per Diem Allowances (2026 release wave 1)](../../../../videos/vyQnSxRGJDA.md) (video): "Per Diem Allowance Calculation; Expense Agent Wizard Configuration"

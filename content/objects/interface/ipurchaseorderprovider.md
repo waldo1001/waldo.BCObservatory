@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: b6f4cb1e419212e9e17bc53d523d1726cf37f518921117f45e7a0c1470fa307b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseOrderProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseOrderProvider.Interface.al
     title: src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseOrderProvider.Interface.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "IPurchaseOrderProvider" in EDocument (Microsoft.eServices.EDocument.Processing.Interfaces). 1 public procedures. Introduced in BC29, still in BC30.
 
-EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29-30 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseOrderProvider.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseOrderProvider.Interface.al) · facts from BC29
 
 ## Procedures
 

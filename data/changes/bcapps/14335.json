@@ -530,7 +530,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Enums/ExpFullPerDiemCalculation.Enum.al",
@@ -685,6 +685,116 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "tableextension/6902"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardMatchType.Enum.al",
+        "status": "modified",
+        "key": "enum/7433",
+        "type": "enum",
+        "id": 7433,
+        "name": "EA Corp Card Match Type",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/7433"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardSettleStatus.Enum.al",
+        "status": "modified",
+        "key": "enum/7437",
+        "type": "enum",
+        "id": 7437,
+        "name": "EA Corp Card Settle Status",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/7437"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardStmtStatus.Enum.al",
+        "status": "modified",
+        "key": "enum/7436",
+        "type": "enum",
+        "id": 7436,
+        "name": "EA Corp Card Stmt Status",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/7436"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardTransStatus.Enum.al",
+        "status": "modified",
+        "key": "enum/7432",
+        "type": "enum",
+        "id": 7432,
+        "name": "EA Corp Card Trans Status",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/7432"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EABankAccLedgerEntry.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/7442",
+        "type": "tableextension",
+        "id": 7442,
+        "name": "EA Bank Acc. Ledger Entry",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "tableextension/7442"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EABankAccRecLine.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/7440",
+        "type": "tableextension",
+        "id": 7440,
+        "name": "EA Bank Acc. Rec. Line",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "tableextension/7440"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EABankAccountStmtLine.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/7441",
+        "type": "tableextension",
+        "id": 7441,
+        "name": "EA Bank Account Stmt. Line",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "tableextension/7441"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EAGenJournalLine.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/7443",
+        "type": "tableextension",
+        "id": 7443,
+        "name": "EA Gen. Journal Line",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "tableextension/7443"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al",
+        "status": "modified",
+        "key": "interface/ea corp card provider",
+        "type": "interface",
+        "id": null,
+        "name": "EA Corp Card Provider",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "interface/ea-corp-card-provider"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardStatement.Table.al",
+        "status": "modified",
+        "key": "table/7422",
+        "type": "table",
+        "id": 7422,
+        "name": "EA Corp Card Statement",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7422"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Codeunits/ReleaseExpenseDocument.Codeunit.al",
@@ -1204,58 +1314,7 @@
         "page": "table/6845"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardMatchType.Enum.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardSettleStatus.Enum.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardStmtStatus.Enum.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardTransStatus.Enum.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EABankAccLedgerEntry.TableExt.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EABankAccRecLine.TableExt.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EABankAccountStmtLine.TableExt.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Extensions/EAGenJournalLine.TableExt.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardStatement.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot",

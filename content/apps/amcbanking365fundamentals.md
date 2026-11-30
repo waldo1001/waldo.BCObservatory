@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b6f3425c73217e7a398dcec56fd8cf549faa568bbd397d511042aeade298f36f
+  input_hash: cd66892d311a49418e63d14b3dd8d2a14c81ad149cda8bbf54ff7384edcd00cb
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/AMCBanking365Fundamentals/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AMCBanking365Fundamentals/app
     title: src/Apps/W1/AMCBanking365Fundamentals/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -236,4 +236,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 20107 | [INTELLIGENT CLOUD - AMC](../objects/permissionsetextension/20107.md) |  |
 | 20108 | [D365 BANKING - AMC](../objects/permissionsetextension/20108.md) |  |
 
-Source: [src/Apps/W1/AMCBanking365Fundamentals/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/AMCBanking365Fundamentals/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/AMCBanking365Fundamentals/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AMCBanking365Fundamentals/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

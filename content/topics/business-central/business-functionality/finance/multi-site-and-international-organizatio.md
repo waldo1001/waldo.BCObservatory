@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:27.163Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -130,7 +130,8 @@ links:
     - topic/business-central/business-functionality/finance/multi-site-and-international-organizatio/consolidate-financial-data-from-multiple
     - topic/business-central/business-functionality/finance/multi-site-and-international-organizatio/manage-intercompany-transactions
   localizations: []
-  videos: []
+  videos:
+    - video/whtP2i7zeso
   posts: []
   guidelines: []
 learn_toc_path:
@@ -145,7 +146,7 @@ children:
 coverage:
   learn: 8
   code: 46
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -233,6 +234,12 @@ Start with the landing page for the overall model. Then use the consolidation pa
 ## More Learn pages
 
 - [Business Central for multi-site and international organizations](https://learn.microsoft.com/dynamics365/business-central/finance-multi-site-organizations): Business Central provides capabilities that support a hub-and-spoke business model.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [What's New: Enhancements in Intrastat (2025 release wave 1)](../../../../videos/whtP2i7zeso.md) (video): "intrastat; regulatory compliance; intercompany reporting"
 
 ## Business Central pages and reports
 

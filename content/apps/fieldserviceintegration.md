@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 03ffa6872c9d141c527943cbd6a59da748e4546fb21aecc1bedb21e29742f775
+  input_hash: d16d05ee8cd345a3da51a3a24573dd2b855b5aee7662412a97cb97520d40aebf
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/FieldServiceIntegration/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/FieldServiceIntegration/app
     title: src/Apps/W1/FieldServiceIntegration/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -275,4 +275,4 @@ First-party app · folder `src/Apps/W1/FieldServiceIntegration/app` · namespace
 | 6619 | [FS D365 BUS PREMIUM](../objects/permissionsetextension/6619.md) |  |
 | 6620 | [FS D365 FULL ACCESS](../objects/permissionsetextension/6620.md) |  |
 
-Source: [src/Apps/W1/FieldServiceIntegration/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/FieldServiceIntegration/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/FieldServiceIntegration/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/FieldServiceIntegration/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

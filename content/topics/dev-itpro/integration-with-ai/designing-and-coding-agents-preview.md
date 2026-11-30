@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -214,6 +214,7 @@ links:
     - video/V4zCPAsYi_Y
     - video/Vq9Nk6_uxmQ
     - video/WFAZLsUTk20
+    - video/WjF_sESaIPo
   posts:
     - post/aardvarklabs-blog/3097
     - post/aardvarklabs-blog/3348
@@ -234,6 +235,7 @@ links:
     - change/bcapps/13811
     - change/bcapps/13831
     - change/bcapps/14346
+    - change/bcapps/14598
     - change/bcapps/14623
     - change/bcapps/14651
     - change/bcapps/8967
@@ -254,7 +256,7 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 11
+  video: 12
   blog: 12
   guideline: 0
 bc_forms: []
@@ -316,6 +318,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13811 Enable custom agent task creation from the timeline](../../../changes/bcapps/13811.md) (code change): "Custom agents now support creating tasks directly from the timeline"
 - [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field instead of a WebPageViewer"
 - [#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public](../../../changes/bcapps/14346.md) (code change): "Expense management adds integration events for partners to customize expense report"
+- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "new APIs.. The Card Expense Matches API finds a card expense"
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
@@ -349,5 +352,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; yaml configuration"
 - [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Custom agents; agent instructions; agent profiles; permissions; prompt engineering"
 - [What's New: Business Central Agent Instruction History](../../../videos/WFAZLsUTk20.md) (video): "agent instruction history; autosave; version control; instruction playground; download instructions"
+- [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "agent automation; purchase order creation; mailbox monitoring"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

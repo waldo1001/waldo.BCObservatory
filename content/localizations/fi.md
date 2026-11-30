@@ -14,17 +14,17 @@ review:
   at: "2026-10-17T01:02:52.180Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: bec14ce24e70f44b81b7ae8380cb6f6c3e5f9a8a9d5a51d9443f88bdc8922cfd
+  input_hash: 53fd8b3c8bf806d7b0e76346892c6cb6dd643ee982061afa91cf69d3f1df1feb
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-fi
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -367,6 +367,6 @@ Objects: [report/394 "Suggest Employee Payments"](../objects/report/394.md).
 
 ## Other versions
 
-- BC30: 106 objects differ from W1 (79 fields, 0 events added)
+- BC30: 123 objects differ from W1 (79 fields, 0 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

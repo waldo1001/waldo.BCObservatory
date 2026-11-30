@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -364,8 +364,9 @@ links:
   localizations: []
   videos:
     - video/6NuJOL8DEqA
+    - video/HvgGcTnYo9g
   posts:
-    - post/gerardorenteria-blog/11616
+    - post/olofsimren-com/3865
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -380,7 +381,7 @@ children:
 coverage:
   learn: 48
   code: 52
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -480,8 +481,9 @@ The page on viewing load on work and machine centers explains load versus capaci
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What’s new and planned Business Central 2025 Wave 2 – v27🔔](../../../../posts/gerardorenteria-blog/11616.md) (community post): "Manufacturing gains focus on quality management and outsourcing"
+- [Business Central Case Study: How World Emblem Automated High-Volume Manufacturing Processes](../../../../posts/olofsimren-com/3865.md) (community post): "Automated warehouse routing and order decisions that previously required manual tribal knowledge"
 - [What's New: Manufacturing Analytics (Updated Power BI App) Electronic Documents(2025 release wave 1)](../../../../videos/6NuJOL8DEqA.md) (video): "manufacturing analytics; updated reports; work center load; expected capacity"
+- [Bartek Ingredients Inc.](../../../../videos/HvgGcTnYo9g.md) (video): "Production reporting and analytics; Workflow automation for order processing; AI-assisted demand planning"
 
 ## Business Central pages and reports
 

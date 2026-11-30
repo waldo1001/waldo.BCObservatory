@@ -2,7 +2,7 @@
 id: object/interface/ea-corp-card-expense-match
 type: object
 title: Interface "EA Corp Card Expense Match"
-summary: Interface "EA Corp Card Expense Match" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, gone after BC29.
+summary: Interface "EA Corp Card Expense Match" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, still in BC30.
 tier: official
 language: en
 tags:
@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 52912318535f0feda1bcedb75703e2ffb9926b2b6192f196bc6a490e3adf3583
+  input_hash: 6a351eba45065cbc5e8d321c5a89c20ba76f810bd7104889e3c67516542525b3
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseMatch.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseMatch.Interface.al
     title: src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseMatch.Interface.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/13587
 object_type: interface
 object_id: null
 name: EA Corp Card Expense Match
@@ -46,9 +48,10 @@ namespace: Microsoft.ExpenseAgent
 app: ExpenseAgent
 extends: null
 first_version: "29"
-last_version: "29"
+last_version: "30"
 present_in:
   - "29"
+  - "30"
 changed_in: []
 source_major: "29"
 obsolete: null
@@ -73,9 +76,9 @@ relations:
 
 # Interface "EA Corp Card Expense Match"
 
-> Interface "EA Corp Card Expense Match" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, gone after BC29.
+> Interface "EA Corp Card Expense Match" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseMatch.Interface.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseMatch.Interface.al) · facts from BC29
 
 ## Properties
 
@@ -89,9 +92,13 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29 · [source at baedf68d](https://g
 - `LinkExpense(var CorpCardTrans: Record "EA Corp Card Trans"; MatchedDocumentId: RecordId)`
 - `LinkExpense(var CorpCardTrans: Record "EA Corp Card Trans"; ExpenseNo: Code[20])`
 
+## Recent changes
+
+- 2026-11-16 [#13587 Update Corp Card manual selection](../../changes/bcapps/13587.md) (main, BC30, feature, added)
+
 ## Across versions
 
-- Present in: BC29
+- Present in: BC29-30
 - Changed (declaration) in: none
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).

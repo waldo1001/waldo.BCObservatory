@@ -14,17 +14,17 @@ review:
   at: "2026-11-27T00:50:36.218Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 6cb765dd01be279cd2a37732fb6a58b91d9d8032844a73a089e5fd00cb893437
+  input_hash: 919648269e57a4ede14d41f163dfef6cb89f39162d555371baeb39d4427c75fb
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-dk
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -638,6 +638,6 @@ Objects: [tableextension/13661 "OIOUBL-Record Export Buffer"](../objects/tableex
 
 ## Other versions
 
-- BC30: 432 objects differ from W1 (0 fields, 0 events added)
+- BC30: 409 objects differ from W1 (0 fields, 0 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

@@ -14,17 +14,17 @@ review:
   at: "2026-10-28T10:37:59.835Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: cd7bd4a7ad7514e36f60c54554b907b6017dcf4725e9cdf0e509e364fc784ed8
+  input_hash: 9fef5a05cb96e7cce13cb11c5ca3cb35dd0399f9deafa5778e5deabcb3a16a16
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-it
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -1042,6 +1042,6 @@ Objects: [codeunit/1004 "Job Transfer Line"](../objects/codeunit/1004.md).
 
 ## Other versions
 
-- BC30: 548 objects differ from W1 (829 fields, 92 events added)
+- BC30: 540 objects differ from W1 (829 fields, 92 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

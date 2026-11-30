@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-13T00:54:21.330Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a90329c0bf1d0a7af5079abf8d591f9ec151562d22a5338afda9e83293972fb8
+  input_hash: adb375c894242117a8e263837af2e16cb38d8b6661660a7f943743fec17975e9
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Sustainability/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Sustainability/app
     title: src/Apps/W1/Sustainability/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -856,4 +856,4 @@ Possibly related: these roadmap features have "Sustainability" in their title. A
 - [Reverse Sustainability Ledger entries transaction](../features/573376.md) (ga, GA 2026-10)
 - [Use new APIs in Sustainability for better integration](../features/576874.md) (ga, GA 2026-06)
 
-Source: [src/Apps/W1/Sustainability/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Sustainability/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Sustainability/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Sustainability/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

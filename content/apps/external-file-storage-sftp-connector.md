@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 13d02346ec65d61a888743e7253a93ed1c72d3687532ad1a42dcca57901582cb
+  input_hash: c47b596b6e8df1b2c056215c868d0d7e9232e06bc04f3d4f0be55c6c6cd51455
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/External%20File%20Storage%20-%20SFTP%20Connector/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/External%20File%20Storage%20-%20SFTP%20Connector/app
     title: src/Apps/W1/External File Storage - SFTP Connector/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -131,4 +131,4 @@ First-party app · folder `src/Apps/W1/External File Storage - SFTP Connector/ap
 |---|---|---|
 |  | [Ext. SFTP Connector](../objects/entitlement/ext-sftp-connector.md) |  |
 
-Source: [src/Apps/W1/External File Storage - SFTP Connector/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/External%20File%20Storage%20-%20SFTP%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/External File Storage - SFTP Connector/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/External%20File%20Storage%20-%20SFTP%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

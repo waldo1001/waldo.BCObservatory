@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,6 +155,9 @@ links:
   videos:
     - video/bCIcq1zESKk
     - video/eA7CENx7se0
+    - video/jWJc_D67Vfw
+    - video/oFG9gBkd2NU
+    - video/Wc8WlLZUCJc
   posts:
     - post/demiliani-com/15935
   guidelines: []
@@ -168,7 +171,7 @@ children: []
 coverage:
   learn: 16
   code: 0
-  video: 2
+  video: 5
   blog: 1
   guideline: 0
 bc_forms: []
@@ -229,5 +232,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs from Copilot processing geography"
 - [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"
+- [20260518 - Learning AI the Way I Learned NAV](../../videos/jWJc_D67Vfw.md) (video): "ai adoption; learning patterns; privacy concerns"
+- [What's New: Enhancements to Chat with Copilot (2025 release wave 2)](../../videos/oFG9gBkd2NU.md) (video): "Copilot Safety and Data Handling"
+- [Infinity Group Internal AI Transformation](../../videos/Wc8WlLZUCJc.md) (video): "ai transformation; data consolidation; workflow automation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

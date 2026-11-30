@@ -2,24 +2,24 @@
   "inputs": [
     7,
     [
-      "b10d303b55a69f4f56e717216ee1b60bc0054e06",
-      "4",
+      "dddaee1295f853b8738c8757bcf0db1ab924cd32",
+      "5",
       9419
     ]
   ],
   "major": "28",
-  "count": 1465,
+  "count": 1486,
   "by_tag": {
-    "untagged": 393,
+    "untagged": 398,
     "23.0": 3,
     "24.0": 11,
     "25.0": 164,
     "25.2": 7,
     "26.0": 257,
-    "27.0": 465,
+    "27.0": 476,
     "27.2": 1,
-    "28.0": 144,
-    "29.0": 20
+    "28.0": 146,
+    "29.0": 23
   },
   "items": [
     {
@@ -1217,6 +1217,19 @@
         "CLEAN26"
       ],
       "clean_version": "26"
+    },
+    {
+      "key": "codeunit/1302",
+      "object": "Customer Mgt.",
+      "member": "GetAvgDaysToPay",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
     },
     {
       "key": "codeunit/1432",
@@ -3414,6 +3427,58 @@
         "CLEAN26"
       ],
       "clean_version": "26"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oLatest",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oMiniLatest",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oMiniPreview",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oPreview",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
     },
     {
       "key": "codeunit/7772",
@@ -11942,6 +12007,19 @@
       "clean_version": "27"
     },
     {
+      "key": "codeunit/1302",
+      "object": "Customer Mgt.",
+      "member": "AvgDaysToPay",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "Use procedure CalculatePaymentStats(CustomerNo: Code[20]; var Stats: Dictionary of [Text, Text]) instead.",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
       "key": "codeunit/1311",
       "object": "Activities Mgt.",
       "member": "CalcSalesThisMonthAmount",
@@ -11988,6 +12066,19 @@
       "state": "Pending",
       "tag": "27.0",
       "reason": "This is very non-performant code. Existing callers should implement a query instead.",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/2114",
+      "object": "O365 HTML Templ. Mgt.",
+      "member": "CreateEmailBodyFromReportSelections",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "Replaced with CreateEmailBodyFromReportSelections that accepts a TempBlob as additional parameter.",
       "clean": [
         "CLEAN27"
       ],
@@ -13316,6 +13407,58 @@
       "state": "Pending",
       "tag": "27.0",
       "reason": "Moved to codeunit MfgWhseActivityPost",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oLatest",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "GPT4o deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oMiniLatest",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "GPT4o mini deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oMiniPreview",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "GPT4o mini deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oPreview",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "GPT4o deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
       "clean": [
         "CLEAN27"
       ],
@@ -14884,6 +15027,19 @@
     {
       "key": "codeunit/99000854",
       "object": "Inventory Profile Offsetting",
+      "member": "CalculatePlanFromWorksheet",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "Replaced by same procedure without parameter Manufacturing Setup",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/99000854",
+      "object": "Inventory Profile Offsetting",
       "member": "OnAfterGetComponents",
       "kind": "procedure",
       "state": "Pending",
@@ -15838,6 +15994,19 @@
       "clean_version": "27"
     },
     {
+      "key": "table/334",
+      "object": "Column Layout",
+      "member": "ParsePeriodFormula",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "Moved to codeunit Period Formula Parser",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
       "key": "table/339",
       "object": "Item Application Entry",
       "member": "SetSearchedItemLedgerEntry",
@@ -16384,6 +16553,19 @@
       "clean_version": "27"
     },
     {
+      "key": "table/7118",
+      "object": "Analysis Column",
+      "member": "ParsePeriodFormula",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "Moved to codeunit Period Formula Parser",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
       "key": "table/7312",
       "object": "Warehouse Entry",
       "member": "InsertRecord",
@@ -16609,6 +16791,32 @@
     {
       "key": "tableextension/99000750",
       "object": "Mfg. Item",
+      "member": "SetHideNonInventoryValidateOnStdCost",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "procedure that was implemented to bypass the error has now been identified as unnecessary",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "tableextension/99000759",
+      "object": "Mfg. Stockkeeping Unit",
+      "member": "CanHideNonInventoryValidateOnStdCost",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "procedure that was implemented to bypass the error has now been identified as unnecessary",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "tableextension/99000759",
+      "object": "Mfg. Stockkeeping Unit",
       "member": "SetHideNonInventoryValidateOnStdCost",
       "kind": "procedure",
       "state": "Pending",
@@ -17539,6 +17747,19 @@
       "clean_version": "28"
     },
     {
+      "key": "report/108",
+      "object": "Customer - Order Detail",
+      "member": "InitializeRequest",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "28.0",
+      "reason": "The New Page per Customer option is only supported by the RDLC layout which has been deprecated.",
+      "clean": [
+        "CLEAN28"
+      ],
+      "clean_version": "28"
+    },
+    {
       "key": "report/111",
       "object": "Customer - Top 10 List",
       "member": null,
@@ -17559,6 +17780,19 @@
       "state": "Pending",
       "tag": "28.0",
       "reason": "This report is obsolete and will be removed in a future version.",
+      "clean": [
+        "CLEAN28"
+      ],
+      "clean_version": "28"
+    },
+    {
+      "key": "report/113",
+      "object": "Customer/Item Sales",
+      "member": "InitializeRequest",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "28.0",
+      "reason": "The New Page per Customer option is only supported by the RDLC layout which has been deprecated.",
       "clean": [
         "CLEAN28"
       ],
@@ -18560,6 +18794,45 @@
       "state": "Pending",
       "tag": "29.0",
       "reason": "Removed and will be deleted in future release.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "codeunit/7102",
+      "object": "Contact Sync Processor",
+      "member": "ProcessBidirectionalSync",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "Removed due to Contact Sync redesign, will be deleted in future release.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "codeunit/7106",
+      "object": "O365 Bidirectional Sync",
+      "member": "GetContacts",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "Removed due to Contact Sync redesign, will be deleted in future release.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "codeunit/7106",
+      "object": "O365 Bidirectional Sync",
+      "member": "GetLastSyncStartDateTime",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "Removed due to Contact Sync redesign, will be deleted in future release.",
       "clean": [
         "CLEAN29"
       ],

@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:57:33.406Z"
   flags: []
 generated:
-  at: "2026-11-30T00:43:51.238Z"
+  at: "2026-11-30T11:11:33.593Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -248,7 +248,6 @@ links:
     - object/page/21
   features:
     - feature/573319
-    - feature/573374
     - feature/573384
     - feature/576776
     - feature/576777
@@ -427,12 +426,10 @@ features:
     verified: false
     status_source: video
   - name: Copilot Suggest Emissions
-    status: ga
+    status: unclear
     t: 1137
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573374"
+    status_source: video
   - name: E-Document Send by Email
     status: unclear
     t: 1207
@@ -822,7 +819,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Copilot Autofill | announced (roadmap [Fill forms faster with Autofill - Auto paste](../features/579980.md)), demoed | [16:10](https://www.youtube.com/watch?v=_JkZCp64jNw&t=970s) |  |
 | Copilot Summarize | status not stated, demoed | [17:24](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1044s) |  |
 | Sustainability Module Expansion | status not stated | [18:13](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1093s) |  |
-| Copilot Suggest Emissions | generally available (roadmap [Use formulas to calculate emissions in purchase documents](../features/573374.md)) | [18:57](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1137s) |  |
+| Copilot Suggest Emissions | status not stated | [18:57](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1137s) |  |
 | E-Document Send by Email | status not stated | [20:07](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1207s) |  |
 | Copilot Order Matching for E-Documents | status not stated | [20:18](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1218s) |  |
 | Block Production Order Output | status not stated | [21:19](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1279s) |  |

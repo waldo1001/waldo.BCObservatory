@@ -184,7 +184,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/DE/EDocumentDE/app/src/EDocItemChargesDE.PageExt.al",
@@ -207,6 +207,17 @@
         "app": "EDocumentDE",
         "cc": "de",
         "page": "codeunit/11038-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/EDocumentServiceDE.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/13915",
+        "type": "pageextension",
+        "id": 13915,
+        "name": "E-Document Service DE",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "pageextension/13915-de"
       },
       {
         "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
@@ -330,13 +341,7 @@
         "page": "enum/6533"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/DE/EDocumentDE/app/src/EDocumentServiceDE.PageExt.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "integration",

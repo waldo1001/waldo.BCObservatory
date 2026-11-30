@@ -81,8 +81,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/General/SubcFeatureTelemetry.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/20579",
+        "type": "codeunit",
+        "id": 20579,
+        "name": "Subc. Feature Telemetry",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20579"
+      },
       {
         "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcReqWkshMakeOrd.Codeunit.al",
         "status": "modified",
@@ -150,13 +161,7 @@
         "page": "page/20504"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/Subcontracting/App/src/General/SubcFeatureTelemetry.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "manufacturing"

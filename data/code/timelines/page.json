@@ -1069,7 +1069,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -1780,7 +1782,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -5101,8 +5104,7 @@
         "26",
         "27",
         "28",
-        "29",
-        "30"
+        "29"
       ],
       "obsoleted": [],
       "removed": null
@@ -7614,6 +7616,7 @@
         "24",
         "26",
         "27",
+        "28",
         "29",
         "30"
       ],
@@ -7772,7 +7775,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -8212,7 +8216,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -9778,7 +9783,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -9795,7 +9802,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -9812,7 +9821,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -12109,7 +12120,8 @@
       "introduced": "23",
       "changed": [
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -15099,7 +15111,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -15286,7 +15300,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -20895,7 +20911,9 @@
         "30"
       ],
       "introduced": "28",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -21068,6 +21086,16 @@
         "30"
       ],
       "introduced": "24",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "1999": {
+      "name": "Early Access Feature Details",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
       "changed": [],
       "obsoleted": [],
       "removed": null
@@ -23224,7 +23252,8 @@
       "changed": [
         "24",
         "25",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -23351,8 +23380,16 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
-      "obsoleted": [],
+      "changed": [
+        "30"
+      ],
+      "obsoleted": [
+        {
+          "version": "30",
+          "state": "Pending",
+          "tag": "30.0"
+        }
+      ],
       "removed": null
     },
     "2508": {
@@ -23369,7 +23406,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "25"
+        "25",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -23584,7 +23622,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -23601,7 +23641,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -24010,7 +24052,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -24287,8 +24330,7 @@
         "26",
         "27",
         "28",
-        "29",
-        "30"
+        "29"
       ],
       "introduced": "23",
       "changed": [
@@ -24301,6 +24343,46 @@
           "tag": "27.0"
         }
       ],
+      "removed": "30"
+    },
+    "4160": {
+      "name": "Business Skills",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4161": {
+      "name": "Business Skill Card",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4162": {
+      "name": "Bus Skill Content Versions",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4163": {
+      "name": "Business Skill Content Part",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
       "removed": null
     },
     "4300": {
@@ -25605,6 +25687,7 @@
       ],
       "introduced": "23",
       "changed": [
+        "25",
         "27"
       ],
       "obsoleted": [],
@@ -28949,8 +29032,16 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
-      "obsoleted": [],
+      "changed": [
+        "30"
+      ],
+      "obsoleted": [
+        {
+          "version": "30",
+          "state": "Pending",
+          "tag": "30.0"
+        }
+      ],
       "removed": null
     },
     "5460": {
@@ -29801,8 +29892,7 @@
       "introduced": "23",
       "changed": [
         "25",
-        "29",
-        "30"
+        "29"
       ],
       "obsoleted": [],
       "removed": null
@@ -31882,12 +31972,13 @@
     "5813": {
       "name": "Post Value Entries to G/L",
       "versions": [
-        "29"
+        "29",
+        "30"
       ],
       "introduced": "29",
       "changed": [],
       "obsoleted": [],
-      "removed": "30"
+      "removed": null
     },
     "5814": {
       "name": "Item Charge Assignment (Sales)",
@@ -34372,7 +34463,8 @@
       "introduced": "23",
       "changed": [
         "24",
-        "25"
+        "25",
+        "28"
       ],
       "obsoleted": [],
       "removed": null
@@ -34547,7 +34639,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -34651,7 +34745,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -35918,7 +36014,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "25"
+        "25",
+        "28"
       ],
       "obsoleted": [],
       "removed": null
@@ -36216,8 +36313,7 @@
         "26",
         "27",
         "28",
-        "29",
-        "30"
+        "29"
       ],
       "introduced": "23",
       "changed": [
@@ -36230,7 +36326,7 @@
           "tag": "27.0"
         }
       ],
-      "removed": null
+      "removed": "30"
     },
     "6322": {
       "name": "Power BI WS Report Selection",
@@ -36345,8 +36441,7 @@
       ],
       "introduced": "28",
       "changed": [
-        "29",
-        "30"
+        "29"
       ],
       "obsoleted": [],
       "removed": null
@@ -36896,7 +36991,8 @@
         "26",
         "27",
         "28",
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -36953,7 +37049,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "27"
       ],
       "obsoleted": [],
       "removed": null
@@ -36972,7 +37069,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "27"
       ],
       "obsoleted": [],
       "removed": null
@@ -37010,7 +37108,8 @@
       "changed": [
         "24",
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -37137,7 +37236,8 @@
       "introduced": "23",
       "changed": [
         "24",
-        "25"
+        "25",
+        "27"
       ],
       "obsoleted": [],
       "removed": null
@@ -43559,7 +43659,8 @@
       ],
       "introduced": "28",
       "changed": [
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -44561,8 +44662,7 @@
         "26",
         "27",
         "28",
-        "29",
-        "30"
+        "29"
       ],
       "introduced": "23",
       "changed": [
@@ -44575,7 +44675,7 @@
           "tag": "27.0"
         }
       ],
-      "removed": null
+      "removed": "30"
     },
     "9026": {
       "name": "Sales & Relationship Mgr. RC",
@@ -45465,7 +45565,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -47171,7 +47273,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -47801,7 +47905,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -47818,7 +47924,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -48358,7 +48466,8 @@
       "introduced": "23",
       "changed": [
         "24",
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -49844,7 +49953,8 @@
       "introduced": "23",
       "changed": [
         "24",
-        "25"
+        "25",
+        "27"
       ],
       "obsoleted": [],
       "removed": null
@@ -53490,7 +53600,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -53524,7 +53636,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -53858,7 +53972,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "25"
+        "25",
+        "28"
       ],
       "obsoleted": [],
       "removed": null

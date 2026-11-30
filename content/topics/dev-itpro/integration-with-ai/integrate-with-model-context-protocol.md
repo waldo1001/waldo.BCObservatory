@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -81,17 +81,18 @@ links:
     - video/4HE3BBCcV84
     - video/AMVAiPTfSrU
     - video/C5cmG3sNjUg
+    - video/EpDIrJE0HzA
     - video/GeT5E_f9A9Q
     - video/iViHfCgL2L8
     - video/LerAo-GGl8U
     - video/q3xnjJD32kk
     - video/qs1cg-GoDeQ
     - video/rm-FstU_I80
-    - video/uMKLsKfKPc0
     - video/zei-IszvYNU
   posts:
     - post/aardvarklabs-blog/2724
     - post/aardvarklabs-blog/3775
+    - post/bertverbeek-nl/1183
     - post/demiliani-com/13470
     - post/demiliani-com/17653
     - post/gerardorenteria-blog/12682
@@ -113,7 +114,7 @@ coverage:
   learn: 6
   code: 3
   video: 12
-  blog: 12
+  blog: 13
   guideline: 0
 bc_forms:
   - 8350
@@ -162,11 +163,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Exploring Model Context Protocol (MCP) for Business Automation in Business Central](../../../posts/aardvarklabs-blog/2724.md) (community post): "Model Context Protocol (MCP) servers enable AI agents to interact with Business Central data"
 - [Connect Claude to Business Central MCP: A Step-by-Step Guide](../../../posts/aardvarklabs-blog/3775.md) (community post): "Connect Claude to Business Central MCP: connecting Claude Desktop to a Business Central MCP server"
+- [Microsoft Agent Framework and Business Central MCP server](../../../posts/bertverbeek-nl/1183.md) (community post): "Business Central MCP server enables AI agents to connect to Business Central through the Microsoft Agent Framework"
 - [Creating MCP servers for Dynamics 365 Business Central with Azure Logic Apps.](../../../posts/demiliani-com/13470.md) (community post): "Azure Logic Apps Standard now supports Model Context Protocol servers, allowing organizations to create AI-powered agent tools"
 - [Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.](../../../posts/demiliani-com/17653.md) (community post): "Curating a tight MCP catalog for Dynamics 365 Business Central agents improves both security and agent performance"
 - [🤖 AboutText: Teaching AI to Understand Your APIs ✨](../../../posts/gerardorenteria-blog/12682.md) (community post): "AboutText property allows APIs to describe themselves to AI assistants"
 - [Connect Any Agent to Business Central](../../../posts/katson-com/4678.md) (community post): "Connect Any Agent to Business Central using the Model Context Protocol"
-- [How to Connect Business Central MCP to Claude Desktop](../../../posts/katson-com/5026.md) (community post): "Business Central's native MCP server with Claude Desktop"
+- [How to Connect Business Central MCP to Claude Desktop](../../../posts/katson-com/5026.md) (community post): "Business Central's native MCP server enabling third-party AI agents to access BC data"
 - [Business Central 29: What’s New in the MCP Server?](../../../posts/thinkaboutit-be/8400.md) (community post): "new MCP server Data Query Tools that let AI agents dynamically construct and execute AL queries"
 - [AI context is king - BC MCP for MCS Agents - London D365PPUG - Feb 2026](../../../posts/wingate365-com/https-blog-wingate365-com-2026-02-ai-context-is-king-bc-mcp-for-mcs-html--94f99e5d2a.md) (community post): "Business Central now has a built-in MCP (Model Context Protocol) server"
 - [M365 Cowork Plugins for Business Central and Everything Else](../../../posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md) (community post): "build custom plugins using the BC MCP server and Azure Function wrappers"
@@ -174,15 +176,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Run data queries with MCP Server (no APIs required)](../../../posts/yzhums-com/76419.md) (community post): "Data Query Tools is a new preview feature that adds system tools"
 - [What's New: Enhanced MCP Server (2026 release wave 1)](../../../videos/0WAOtNaKjws.md) (video): "MCP Server; configuration validation; import export; connection string; telemetry"
 - [MCP Server and API Queries (2026 release wave 1)](../../../videos/4HE3BBCcV84.md) (video): "API queries in MCP server; Analytics API reference documentation; MCP server configuration"
-- [How 3 Partners are Building Powerful Agents for Business Central](../../../videos/AMVAiPTfSrU.md) (video): "Business Central MCP server; Copilot Studio agent creation; Reusable agent development"
+- [How 3 Partners are Building Powerful Agents for Business Central](../../../videos/AMVAiPTfSrU.md) (video): "agents; copilot studio; mcp server; payroll automation; industry-specific agents; agent reusability"
 - [MCP Server for Business Central - Advanced Topics (Part 3)](../../../videos/C5cmG3sNjUg.md) (video): "MCP Server for Business Central; Default Configuration Mode; Named Configurations; Dynamic Tools System"
+- [Build an Agent in Microsoft Copilot Studio for Business Central (2025)](../../../videos/EpDIrJE0HzA.md) (video): "Copilot Studio agents for Business Central; Model Context Protocol (MCP) server for Business Central"
 - [Introducing MCP Server Configurations for Business Central (Part 2)](../../../videos/GeT5E_f9A9Q.md) (video): "MCP Server Configurations; Dynamic Tool Mode; Discover Additional Objects; Bound Actions in MCP"
 - [Introducing MCP Server for Business Central (Part 1)](../../../videos/iViHfCgL2L8.md) (video): "MCP Server for Business Central; Copilot Studio Integration"
 - [Microsoft presents: Next level administration skills with the admin MCP server and agents](../../../videos/LerAo-GGl8U.md) (video): "Admin MCP Server for Business Central; Model Context Protocol (MCP) Fundamentals; OAuth 2.1 Authentication"
 - [What's new: MCP Server (2026 release wave 2)](../../../videos/q3xnjJD32kk.md) (video): "MCP query data access without APIs; MCP configuration UX improvements"
 - [What's new: MCP Server (2026 release wave 2)](../../../videos/qs1cg-GoDeQ.md) (video): "mcp server; data tools; query tool; agents; al queries; copilot studio"
 - [20260831 - Business Central MCP Server, standard and custom](../../../videos/rm-FstU_I80.md) (video): "model context protocol; mcp server; copilot studio; business central integration"
-- [Microsoft presents: Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot Chat](../../../videos/uMKLsKfKPc0.md) (video): "MCP Connector; MCP server connection for Business Central"
 - [MCP Server and All Microsoft API's (2026 release wave 1)](../../../videos/zei-IszvYNU.md) (video): "mcp server; microsoft apis; agents; api configuration"
 
 ## Business Central pages and reports

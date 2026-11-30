@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: feebb2cf1163642ceb22d5b69975242d86b8bfda0b62cb9a423599f0bf11dcd6
+  input_hash: 733cf0fb789039174947e72365505b1df49cb48a3da15a4e46b47fe6c3a73e49
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SalesLinesSuggestions/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SalesLinesSuggestions/app
     title: src/Apps/W1/SalesLinesSuggestions/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -189,4 +189,4 @@ First-party app · folder `src/Apps/W1/SalesLinesSuggestions/app` · namespace `
 |  | [File Handler](../objects/interface/file-handler.md) |  |
 |  | [SalesAzureOpenAITools](../objects/interface/salesazureopenaitools.md) |  |
 
-Source: [src/Apps/W1/SalesLinesSuggestions/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SalesLinesSuggestions/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SalesLinesSuggestions/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SalesLinesSuggestions/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

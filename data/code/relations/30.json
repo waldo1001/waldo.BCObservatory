@@ -2,12 +2,12 @@
   "inputs": [
     7,
     [
-      "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-      "4",
-      9502,
-      "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-      "4",
-      6994
+      "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+      "5",
+      9508,
+      "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+      "5",
+      7174
     ]
   ],
   "schema": "al-relations@1",
@@ -3249,6 +3249,21 @@
       "k": "runs_on"
     },
     {
+      "s": "codeunit/7423",
+      "t": "table/7428",
+      "k": "runs_on"
+    },
+    {
+      "s": "codeunit/7432",
+      "t": "table/7422",
+      "k": "runs_on"
+    },
+    {
+      "s": "codeunit/7433",
+      "t": "table/472",
+      "k": "runs_on"
+    },
+    {
       "s": "codeunit/744",
       "t": "table/740",
       "k": "runs_on"
@@ -3707,6 +3722,16 @@
       "s": "codeunit/99000813",
       "t": "table/246",
       "k": "runs_on"
+    },
+    {
+      "s": "enumextension/13687",
+      "t": "enum/5280",
+      "k": "extends"
+    },
+    {
+      "s": "enumextension/13695",
+      "t": "enum/5260",
+      "k": "extends"
     },
     {
       "s": "enumextension/1690",
@@ -5426,6 +5451,11 @@
     {
       "s": "page/1367",
       "t": "table/405",
+      "k": "source_table"
+    },
+    {
+      "s": "page/13688",
+      "t": "table/13687",
       "k": "source_table"
     },
     {
@@ -7724,6 +7754,16 @@
       "k": "source_table"
     },
     {
+      "s": "page/20580",
+      "t": "table/5405",
+      "k": "source_table"
+    },
+    {
+      "s": "page/20581",
+      "t": "table/123",
+      "k": "source_table"
+    },
+    {
       "s": "page/206",
       "t": "table/206",
       "k": "source_table"
@@ -9844,6 +9884,11 @@
       "k": "source_table"
     },
     {
+      "s": "page/3315",
+      "t": "table/3303",
+      "k": "source_table"
+    },
+    {
       "s": "page/332",
       "t": "table/391",
       "k": "source_table"
@@ -9861,6 +9906,16 @@
     {
       "s": "page/333",
       "t": "table/392",
+      "k": "source_table"
+    },
+    {
+      "s": "page/3333",
+      "t": "table/3332",
+      "k": "source_table"
+    },
+    {
+      "s": "page/3338",
+      "t": "table/3332",
       "k": "source_table"
     },
     {
@@ -10841,6 +10896,16 @@
     {
       "s": "page/416",
       "t": "table/926",
+      "k": "source_table"
+    },
+    {
+      "s": "page/4160",
+      "t": "page/4161",
+      "k": "card_page"
+    },
+    {
+      "s": "page/4162",
+      "t": "table/4160",
       "k": "source_table"
     },
     {
@@ -14529,6 +14594,11 @@
       "k": "source_table"
     },
     {
+      "s": "page/5813",
+      "t": "table/5811",
+      "k": "source_table"
+    },
+    {
       "s": "page/5814",
       "t": "table/5809",
       "k": "source_table"
@@ -16610,11 +16680,6 @@
     },
     {
       "s": "page/6320",
-      "t": "table/6310",
-      "k": "source_table"
-    },
-    {
-      "s": "page/6321",
       "t": "table/6310",
       "k": "source_table"
     },
@@ -18914,6 +18979,11 @@
       "k": "source_table"
     },
     {
+      "s": "page/7141",
+      "t": "table/6941",
+      "k": "source_table"
+    },
+    {
       "s": "page/7147",
       "t": "table/6940",
       "k": "source_table"
@@ -19784,8 +19854,93 @@
       "k": "source_table"
     },
     {
+      "s": "page/7420",
+      "t": "table/6923",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7421",
+      "t": "table/7427",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7422",
+      "t": "table/7432",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7423",
+      "t": "table/7433",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7424",
+      "t": "table/7434",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7425",
+      "t": "table/7420",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7429",
+      "t": "table/7422",
+      "k": "source_table"
+    },
+    {
       "s": "page/743",
       "t": "table/743",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7430",
+      "t": "page/7447",
+      "k": "card_page"
+    },
+    {
+      "s": "page/7430",
+      "t": "table/7430",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7431",
+      "t": "table/7421",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7432",
+      "t": "table/7423",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7433",
+      "t": "table/7428",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7434",
+      "t": "table/7426",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7435",
+      "t": "table/7424",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7436",
+      "t": "table/7429",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7437",
+      "t": "table/7425",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7439",
+      "t": "table/7426",
       "k": "source_table"
     },
     {
@@ -19799,8 +19954,68 @@
       "k": "source_table"
     },
     {
+      "s": "page/7440",
+      "t": "table/7422",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7441",
+      "t": "table/7422",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7443",
+      "t": "page/7444",
+      "k": "card_page"
+    },
+    {
+      "s": "page/7443",
+      "t": "table/7422",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7444",
+      "t": "table/7422",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7445",
+      "t": "table/472",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7446",
+      "t": "table/7428",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7447",
+      "t": "table/7430",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7448",
+      "t": "table/7431",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7449",
+      "t": "table/7449",
+      "k": "source_table"
+    },
+    {
       "s": "page/745",
       "t": "table/745",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7450",
+      "t": "table/7421",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7451",
+      "t": "table/7421",
       "k": "source_table"
     },
     {
@@ -23929,6 +24144,11 @@
       "k": "extends"
     },
     {
+      "s": "pageextension/13687",
+      "t": "page/5266",
+      "k": "extends"
+    },
+    {
       "s": "pageextension/1440",
       "t": "page/1440",
       "k": "extends"
@@ -24756,6 +24976,11 @@
     {
       "s": "pageextension/20577",
       "t": "page/7391",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/20580",
+      "t": "page/5806",
       "k": "extends"
     },
     {
@@ -25611,6 +25836,11 @@
     {
       "s": "pageextension/4412",
       "t": "page/9006",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/4413",
+      "t": "page/5050",
       "k": "extends"
     },
     {
@@ -27569,6 +27799,21 @@
       "k": "extends"
     },
     {
+      "s": "pageextension/6904",
+      "t": "page/9027",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/6905",
+      "t": "page/9045",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/6906",
+      "t": "page/9022",
+      "k": "extends"
+    },
+    {
       "s": "pageextension/6976",
       "t": "page/279",
       "k": "extends"
@@ -27691,6 +27936,21 @@
     {
       "s": "pageextension/7419",
       "t": "page/38",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/7440",
+      "t": "page/1290",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/7441",
+      "t": "page/384",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/7442",
+      "t": "page/372",
       "k": "extends"
     },
     {
@@ -28451,6 +28711,36 @@
     {
       "s": "permissionsetextension/10639",
       "t": "permissionset/732",
+      "k": "extends"
+    },
+    {
+      "s": "permissionsetextension/13687",
+      "t": "permissionset/732",
+      "k": "extends"
+    },
+    {
+      "s": "permissionsetextension/13688",
+      "t": "permissionset/207",
+      "k": "extends"
+    },
+    {
+      "s": "permissionsetextension/13689",
+      "t": "permissionset/1044",
+      "k": "extends"
+    },
+    {
+      "s": "permissionsetextension/13695",
+      "t": "permissionset/7931",
+      "k": "extends"
+    },
+    {
+      "s": "permissionsetextension/13696",
+      "t": "permissionset/6121",
+      "k": "extends"
+    },
+    {
+      "s": "permissionsetextension/13697",
+      "t": "permissionset/1001",
       "k": "extends"
     },
     {
@@ -29954,6 +30244,11 @@
       "k": "extends"
     },
     {
+      "s": "permissionsetextension/8002",
+      "t": "permissionset/9783",
+      "k": "extends"
+    },
+    {
       "s": "permissionsetextension/8005",
       "t": "permissionset/36951",
       "k": "extends"
@@ -30306,11 +30601,6 @@
     {
       "s": "reportextension/99000965",
       "t": "report/35",
-      "k": "extends"
-    },
-    {
-      "s": "reportextension/99001048",
-      "t": "report/99001048",
       "k": "extends"
     },
     {
@@ -49589,6 +49879,12 @@
     },
     {
       "s": "table/271",
+      "t": "table/45",
+      "k": "table_relation",
+      "via": "G/L Register No."
+    },
+    {
+      "s": "table/271",
       "t": "table/480",
       "k": "calc_formula",
       "via": "Shortcut Dimension 3 Code"
@@ -54079,6 +54375,12 @@
       "t": "table/4",
       "k": "table_relation",
       "via": "Currency Code"
+    },
+    {
+      "s": "table/3327",
+      "t": "table/8886",
+      "k": "table_relation",
+      "via": "Email Inbox Id"
     },
     {
       "s": "table/333",
@@ -59009,6 +59311,18 @@
       "k": "table_relation",
       "via": "Sales Code",
       "cond": true
+    },
+    {
+      "s": "table/4590",
+      "t": "table/1173",
+      "k": "table_relation",
+      "via": "Document Attachment ID"
+    },
+    {
+      "s": "table/4590",
+      "t": "table/36",
+      "k": "table_relation",
+      "via": "Sales Header ID"
     },
     {
       "s": "table/4592",
@@ -72659,6 +72973,12 @@
     },
     {
       "s": "table/5601",
+      "t": "table/45",
+      "k": "table_relation",
+      "via": "G/L Register No."
+    },
+    {
+      "s": "table/5601",
       "t": "table/480",
       "k": "calc_formula",
       "via": "Shortcut Dimension 3 Code"
@@ -73822,6 +74142,12 @@
       "t": "table/349",
       "k": "table_relation",
       "via": "Global Dimension 2 Code"
+    },
+    {
+      "s": "table/5625",
+      "t": "table/45",
+      "k": "table_relation",
+      "via": "G/L Register No."
     },
     {
       "s": "table/5625",
@@ -76915,6 +77241,16 @@
       "t": "table/5800",
       "k": "table_relation",
       "via": "Item Charge No."
+    },
+    {
+      "s": "table/5811",
+      "t": "page/5813",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/5811",
+      "t": "page/5813",
+      "k": "lookup_page"
     },
     {
       "s": "table/5811",
@@ -93442,12 +93778,6 @@
       "k": "lookup_page"
     },
     {
-      "s": "table/6753",
-      "t": "table/6752",
-      "k": "calc_formula",
-      "via": "Number of Errors"
-    },
-    {
       "s": "table/6754",
       "t": "page/6759",
       "k": "drilldown_page"
@@ -93975,6 +94305,12 @@
     },
     {
       "s": "table/6900",
+      "t": "table/6900",
+      "k": "calc_formula",
+      "via": "Card Expense Awaiting Report"
+    },
+    {
+      "s": "table/6900",
       "t": "table/6903",
       "k": "calc_formula",
       "via": "Rule Violations"
@@ -94032,6 +94368,12 @@
       "t": "table/7108",
       "k": "table_relation",
       "via": "Vehicle Type"
+    },
+    {
+      "s": "table/6900",
+      "t": "table/7421",
+      "k": "table_relation",
+      "via": "Corporate Card Id"
     },
     {
       "s": "table/6901",
@@ -94481,6 +94823,12 @@
       "via": "Vehicle Type"
     },
     {
+      "s": "table/6907",
+      "t": "table/7421",
+      "k": "table_relation",
+      "via": "Corporate Card Id"
+    },
+    {
       "s": "table/6908",
       "t": "page/6912",
       "k": "lookup_page"
@@ -94542,6 +94890,12 @@
       "s": "table/6911",
       "t": "page/6931",
       "k": "lookup_page"
+    },
+    {
+      "s": "table/6911",
+      "t": "table/4",
+      "k": "table_relation",
+      "via": "Currency Code"
     },
     {
       "s": "table/6911",
@@ -94840,6 +95194,12 @@
     },
     {
       "s": "table/6916",
+      "t": "table/15",
+      "k": "table_relation",
+      "via": "Card Payable Account No."
+    },
+    {
+      "s": "table/6916",
       "t": "table/156",
       "k": "table_relation",
       "via": "Account No.",
@@ -94963,6 +95323,12 @@
       "via": "Vehicle Type"
     },
     {
+      "s": "table/6916",
+      "t": "table/7421",
+      "k": "table_relation",
+      "via": "Corporate Card Id"
+    },
+    {
       "s": "table/6917",
       "t": "page/6940",
       "k": "lookup_page"
@@ -95029,6 +95395,12 @@
       "s": "table/6919",
       "t": "page/6943",
       "k": "lookup_page"
+    },
+    {
+      "s": "table/6919",
+      "t": "table/4",
+      "k": "table_relation",
+      "via": "Currency Code"
     },
     {
       "s": "table/6919",
@@ -95312,6 +95684,12 @@
       "via": "Expense Category Code"
     },
     {
+      "s": "table/6929",
+      "t": "table/6928",
+      "k": "table_relation",
+      "via": "Posting Group"
+    },
+    {
       "s": "table/6930",
       "t": "table/204",
       "k": "table_relation",
@@ -95334,6 +95712,12 @@
       "t": "table/6923",
       "k": "table_relation",
       "via": "Default Approver No."
+    },
+    {
+      "s": "table/6930",
+      "t": "table/7426",
+      "k": "table_relation",
+      "via": "Corp Card Default Provider"
     },
     {
       "s": "table/6931",
@@ -95514,6 +95898,66 @@
       "t": "table/6923",
       "k": "table_relation",
       "via": "Primary Approver No."
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6900",
+      "k": "calc_formula",
+      "via": "Expenses - Policy Violated"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6900",
+      "k": "calc_formula",
+      "via": "Expenses - Released"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Exp. Reports - Interim Appr."
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Exp. Reports - Pending Appr."
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Exp. Reports - Processed Pay"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Expense Reports - Approved"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Expense Reports - Completed"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Expense Reports - Open"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Expense Reports - Rejected"
+    },
+    {
+      "s": "table/6941",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Expense Reports - Released"
     },
     {
       "s": "table/6943",
@@ -99697,6 +100141,222 @@
       "via": "VAT Report Config. Code"
     },
     {
+      "s": "table/7421",
+      "t": "page/7431",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7421",
+      "t": "page/7431",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7421",
+      "t": "table/6923",
+      "k": "table_relation",
+      "via": "Expense User No."
+    },
+    {
+      "s": "table/7421",
+      "t": "table/7426",
+      "k": "calc_formula",
+      "via": "Provider Short Name"
+    },
+    {
+      "s": "table/7421",
+      "t": "table/7426",
+      "k": "table_relation",
+      "via": "Provider Code"
+    },
+    {
+      "s": "table/7422",
+      "t": "page/7440",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7422",
+      "t": "page/7444",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7422",
+      "t": "table/1220",
+      "k": "table_relation",
+      "via": "Data Exch Entry No."
+    },
+    {
+      "s": "table/7422",
+      "t": "table/7426",
+      "k": "table_relation",
+      "via": "Provider Code"
+    },
+    {
+      "s": "table/7422",
+      "t": "table/7428",
+      "k": "calc_formula",
+      "via": "Imported Transactions"
+    },
+    {
+      "s": "table/7422",
+      "t": "table/7428",
+      "k": "calc_formula",
+      "via": "Matched Transactions"
+    },
+    {
+      "s": "table/7422",
+      "t": "table/7428",
+      "k": "calc_formula",
+      "via": "Transaction Total"
+    },
+    {
+      "s": "table/7422",
+      "t": "table/7431",
+      "k": "calc_formula",
+      "via": "Settlement Entry No."
+    },
+    {
+      "s": "table/7423",
+      "t": "page/7432",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7423",
+      "t": "page/7432",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7423",
+      "t": "table/7422",
+      "k": "table_relation",
+      "via": "Statement Entry No."
+    },
+    {
+      "s": "table/7423",
+      "t": "table/7428",
+      "k": "table_relation",
+      "via": "Trans Entry No."
+    },
+    {
+      "s": "table/7424",
+      "t": "page/7435",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7424",
+      "t": "page/7435",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7424",
+      "t": "table/323",
+      "k": "table_relation",
+      "via": "VAT Bus. Posting Group"
+    },
+    {
+      "s": "table/7424",
+      "t": "table/6921",
+      "k": "table_relation",
+      "via": "Expense Category"
+    },
+    {
+      "s": "table/7425",
+      "t": "table/6921",
+      "k": "table_relation",
+      "via": "Expense Category"
+    },
+    {
+      "s": "table/7426",
+      "t": "page/7434",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7426",
+      "t": "page/7434",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7426",
+      "t": "table/1222",
+      "k": "table_relation",
+      "via": "Data Exch Def Code"
+    },
+    {
+      "s": "table/7426",
+      "t": "table/270",
+      "k": "table_relation",
+      "via": "Corp Card Bank Account No."
+    },
+    {
+      "s": "table/7426",
+      "t": "table/270",
+      "k": "table_relation",
+      "via": "Payment Bank Account No."
+    },
+    {
+      "s": "table/7428",
+      "t": "page/7433",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7428",
+      "t": "page/7433",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7428",
+      "t": "table/271",
+      "k": "table_relation",
+      "via": "Liability Bank Entry No."
+    },
+    {
+      "s": "table/7428",
+      "t": "table/6915",
+      "k": "table_relation",
+      "via": "Posted Expense Report No."
+    },
+    {
+      "s": "table/7428",
+      "t": "table/7421",
+      "k": "table_relation",
+      "via": "Card Id"
+    },
+    {
+      "s": "table/7428",
+      "t": "table/7422",
+      "k": "calc_formula",
+      "via": "Provider Statement No."
+    },
+    {
+      "s": "table/7428",
+      "t": "table/7422",
+      "k": "table_relation",
+      "via": "Statement Entry No."
+    },
+    {
+      "s": "table/7428",
+      "t": "table/7424",
+      "k": "table_relation",
+      "via": "MCC"
+    },
+    {
+      "s": "table/7428",
+      "t": "table/7426",
+      "k": "table_relation",
+      "via": "Provider Code"
+    },
+    {
+      "s": "table/7428",
+      "t": "table/9",
+      "k": "table_relation",
+      "via": "Country"
+    },
+    {
+      "s": "table/7429",
+      "t": "table/7428",
+      "k": "table_relation",
+      "via": "Trans Entry No."
+    },
+    {
       "s": "table/743",
       "t": "page/743",
       "k": "lookup_page"
@@ -99726,6 +100386,112 @@
       "via": "Report Version"
     },
     {
+      "s": "table/7430",
+      "t": "page/7430",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7430",
+      "t": "page/7447",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7430",
+      "t": "table/270",
+      "k": "table_relation",
+      "via": "Corp Card Bank Account No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/270",
+      "k": "table_relation",
+      "via": "Payment Bank Account No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/271",
+      "k": "table_relation",
+      "via": "Corp Card Bank Acc. Entry No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/271",
+      "k": "table_relation",
+      "via": "Corp Card Reversal Entry No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/271",
+      "k": "table_relation",
+      "via": "Payment Bank Acc. Entry No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/271",
+      "k": "table_relation",
+      "via": "Payment Reversal Entry No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/45",
+      "k": "table_relation",
+      "via": "G/L Register No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/45",
+      "k": "table_relation",
+      "via": "Reversal G/L Register No."
+    },
+    {
+      "s": "table/7430",
+      "t": "table/7426",
+      "k": "table_relation",
+      "via": "Provider Code"
+    },
+    {
+      "s": "table/7430",
+      "t": "table/7431",
+      "k": "calc_formula",
+      "via": "Statement Count"
+    },
+    {
+      "s": "table/7430",
+      "t": "table/7431",
+      "k": "calc_formula",
+      "via": "Statement Total"
+    },
+    {
+      "s": "table/7431",
+      "t": "table/7422",
+      "k": "table_relation",
+      "via": "Statement Entry No."
+    },
+    {
+      "s": "table/7431",
+      "t": "table/7430",
+      "k": "table_relation",
+      "via": "Settlement Entry No."
+    },
+    {
+      "s": "table/7432",
+      "t": "table/7427",
+      "k": "table_relation",
+      "via": "Receipt Data Id"
+    },
+    {
+      "s": "table/7433",
+      "t": "table/7427",
+      "k": "table_relation",
+      "via": "Receipt Data Id"
+    },
+    {
+      "s": "table/7434",
+      "t": "table/7427",
+      "k": "table_relation",
+      "via": "Receipt Data Id"
+    },
+    {
       "s": "table/744",
       "t": "table/740",
       "k": "table_relation",
@@ -99736,6 +100502,48 @@
       "t": "table/741",
       "k": "table_relation",
       "via": "VAT Report Line No."
+    },
+    {
+      "s": "table/7449",
+      "t": "table/6900",
+      "k": "calc_formula",
+      "via": "Open Expenses"
+    },
+    {
+      "s": "table/7449",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Approved Reports"
+    },
+    {
+      "s": "table/7449",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Open Expense Reports"
+    },
+    {
+      "s": "table/7449",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Pending Approval"
+    },
+    {
+      "s": "table/7449",
+      "t": "table/6906",
+      "k": "calc_formula",
+      "via": "Rejected Reports"
+    },
+    {
+      "s": "table/7449",
+      "t": "table/7423",
+      "k": "calc_formula",
+      "via": "Unresolved Card Exceptions"
+    },
+    {
+      "s": "table/7449",
+      "t": "table/7428",
+      "k": "calc_formula",
+      "via": "Card Transactions to Review"
     },
     {
       "s": "table/746",
@@ -113336,6 +114144,11 @@
       "k": "extends"
     },
     {
+      "s": "tableextension/6174",
+      "t": "table/18",
+      "k": "extends"
+    },
+    {
       "s": "tableextension/6210",
       "t": "table/91",
       "k": "extends"
@@ -116058,6 +116871,74 @@
     {
       "s": "tableextension/7419",
       "t": "table/14",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/7440",
+      "t": "table/274",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/7440",
+      "t": "table/6915",
+      "k": "table_relation",
+      "via": "EA Posted Exp. Report No."
+    },
+    {
+      "s": "tableextension/7440",
+      "t": "table/7428",
+      "k": "table_relation",
+      "via": "EA Corp Card Trans Entry No."
+    },
+    {
+      "s": "tableextension/7441",
+      "t": "table/276",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/7441",
+      "t": "table/6915",
+      "k": "table_relation",
+      "via": "EA Posted Exp. Report No."
+    },
+    {
+      "s": "tableextension/7441",
+      "t": "table/7428",
+      "k": "table_relation",
+      "via": "EA Corp Card Trans Entry No."
+    },
+    {
+      "s": "tableextension/7442",
+      "t": "table/271",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/7442",
+      "t": "table/7428",
+      "k": "table_relation",
+      "via": "EA Corp Card Trans Entry No."
+    },
+    {
+      "s": "tableextension/7442",
+      "t": "table/7430",
+      "k": "table_relation",
+      "via": "EA Corp Card Settle Entry No."
+    },
+    {
+      "s": "tableextension/7443",
+      "t": "table/7428",
+      "k": "table_relation",
+      "via": "EA Corp Card Trans Entry No."
+    },
+    {
+      "s": "tableextension/7443",
+      "t": "table/7430",
+      "k": "table_relation",
+      "via": "EA Corp Card Settle Entry No."
+    },
+    {
+      "s": "tableextension/7443",
+      "t": "table/81",
       "k": "extends"
     },
     {
@@ -118875,11 +119756,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnSetSourceForReservationOnBeforeUpdateReservation": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnUpdateReservationsWhenPostingJobPlaningLineNegativeAdjFromPOOnAfterTempReservationEntryInserted": {
         "kind": "integration",
         "obsolete": null,
@@ -119029,11 +119905,6 @@
       "OnAfterGetBusinessUnitConsolidationImplementations": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnImportAndConsolidateOnBeforeSetConsolidationProcessParameters": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       }
     },
@@ -121958,7 +122829,13 @@
       "OnGLCalcAddCurrencyPostingNone": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/117",
+            "proc": "UseClosedACYAmount",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnHandleAddCurrResidualGLEntryOnBeforeInsertGLEntry": {
         "kind": "integration",
@@ -122144,7 +123021,13 @@
       "OnPostBankAccOnBeforeBankAccLedgEntryInsert": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/7443",
+            "proc": "CopyCorpCardReferencesToBankAccountLedgerEntry",
+            "app": "ExpenseAgent"
+          }
+        ]
       },
       "OnPostBankAccOnBeforeCheckCurrencyCode": {
         "kind": "integration",
@@ -123094,7 +123977,13 @@
       "OnSetFieldOnBeforeFieldRefValidate": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/7437",
+            "proc": "OnSetFieldOnBeforeFieldRefValidate",
+            "app": "ExpenseAgent"
+          }
+        ]
       },
       "OnSetFieldOnBeforeGetTransformedValue": {
         "kind": "integration",
@@ -125764,6 +126653,13 @@
         "subs": []
       }
     },
+    "codeunit/13698": {
+      "OnGetAmountForDateRangeOnCaseElse": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "codeunit/1371": {
       "OnAfterCanPostDocument": {
         "kind": "integration",
@@ -127093,7 +127989,7 @@
         "obsolete": null,
         "subs": [
           {
-            "s": "codeunit/3315",
+            "s": "codeunit/3334",
             "proc": "RegisterSubscribersOnAfterLogin",
             "app": "PayablesAgent"
           },
@@ -128030,6 +128926,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeIsFAJournalBatchApprovalsWorkflowEnabled": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeIsGeneralJournalBatchApprovalsWorkflowEnabled": {
         "kind": "integration",
         "obsolete": null,
@@ -128202,6 +129103,22 @@
           {
             "s": "codeunit/1541",
             "proc": "HandleOnCancelCustomerApprovalRequest",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnCancelFAJournalBatchApprovalRequest": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1520",
+            "proc": "RunWorkflowOnCancelFAJournalBatchApprovalRequest",
+            "app": "Base Application"
+          },
+          {
+            "s": "codeunit/1541",
+            "proc": "HandleOnCancelFAJournalBatchApprovalRequest",
             "app": "Base Application"
           }
         ]
@@ -128631,6 +129548,17 @@
           {
             "s": "codeunit/1520",
             "proc": "RunWorkflowOnSendCustomerForApproval",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnSendFAJournalBatchForApproval": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1520",
+            "proc": "RunWorkflowOnSendFAJournalBatchForApproval",
             "app": "Base Application"
           }
         ]
@@ -130481,7 +131409,7 @@
             "app": "Base Application"
           },
           {
-            "s": "codeunit/3303",
+            "s": "codeunit/3352",
             "proc": "ClassifyDataSensitivity",
             "app": "PayablesAgent"
           },
@@ -130879,6 +131807,11 @@
             "app": "System Application"
           },
           {
+            "s": "codeunit/48500",
+            "proc": "OnClearDatabaseConfig",
+            "app": "MicrosoftFabricMirroring"
+          },
+          {
             "s": "codeunit/6153",
             "proc": "HandleOnClearCompanyConfig",
             "app": "Base Application"
@@ -131025,7 +131958,13 @@
       "OnBeforeShowAllEntries": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/6997",
+            "proc": "OnBeforeShowAllEntries",
+            "app": "ExpenseAgent"
+          }
+        ]
       },
       "OnBeforeThrowError": {
         "kind": "integration",
@@ -131691,6 +132630,11 @@
             "s": "codeunit/3999",
             "proc": "AddAllowedTablesOnBeforeCompanyInit",
             "app": "Base Application"
+          },
+          {
+            "s": "codeunit/8144",
+            "proc": "OnBeforeCompanyInitialize",
+            "app": "ReportFilenameManager"
           }
         ]
       },
@@ -131728,6 +132672,11 @@
             "s": "codeunit/1160",
             "proc": "OnCompanyInitialize",
             "app": "CompanyHub"
+          },
+          {
+            "s": "codeunit/13688",
+            "proc": "CompanyInitialize",
+            "app": "SAFTModificationDK"
           },
           {
             "s": "codeunit/1436",
@@ -131863,6 +132812,11 @@
             "s": "codeunit/8051",
             "proc": "OnCompanyInitialize",
             "app": "Subscription Billing"
+          },
+          {
+            "s": "codeunit/8144",
+            "proc": "OnCompanyInitialize",
+            "app": "ReportFilenameManager"
           },
           {
             "s": "codeunit/8821",
@@ -132449,17 +133403,6 @@
           {
             "s": "codeunit/2027",
             "proc": "OnEnableImageAnalysisSubscriber",
-            "app": "ImageAnalysis"
-          }
-        ]
-      },
-      "OnSendEnableNotification": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": [
-          {
-            "s": "codeunit/2027",
-            "proc": "OnSendEnableNotificationSubscriber",
             "app": "ImageAnalysis"
           }
         ]
@@ -133749,6 +134692,11 @@
           }
         ]
       },
+      "OnAfterInsertConsumpEntry": {
+        "kind": "integration",
+        "obsolete": "Pending 27.0",
+        "subs": []
+      },
       "OnAfterInsertCorrItemLedgEntry": {
         "kind": "integration",
         "obsolete": null,
@@ -133959,6 +134907,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterUpdateProdOrderLine": {
+        "kind": "integration",
+        "obsolete": "Pending 27.0",
+        "subs": []
+      },
       "OnAfterUpdateUnitCost": {
         "kind": "integration",
         "obsolete": null,
@@ -133967,6 +134920,11 @@
       "OnAfterValuateAppliedAvgEntry": {
         "kind": "integration",
         "obsolete": null,
+        "subs": []
+      },
+      "OnApplyCapNeedOnAfterSetFilters": {
+        "kind": "integration",
+        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnApplyItemLedgEntryOnAfterCalcAppliedQty": {
@@ -134463,6 +135421,16 @@
       "OnBeforeProcedureInsertCapLedgEntry": {
         "kind": "integration",
         "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeProdOrderCompModify": {
+        "kind": "integration",
+        "obsolete": "Pending 27.0",
+        "subs": []
+      },
+      "OnBeforeProdOrderLineModify": {
+        "kind": "integration",
+        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnBeforeReApply": {
@@ -135591,11 +136559,6 @@
       }
     },
     "codeunit/22200": {
-      "OnAfterReviewEntries": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnAfterReviewEntriesLog": {
         "kind": "integration",
         "obsolete": null,
@@ -137315,11 +138278,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnBeforeEmailFileInternal": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnBeforeEmailItemPreparation": {
         "kind": "integration",
         "obsolete": null,
@@ -138919,21 +139877,6 @@
       "OnSalesLineCheckOnBeforeShowWarning": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnServiceContractHeaderCheckOnBeforeShowWarning": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnServiceHeaderCheckOnBeforeShowWarning": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnServiceLineCheckOnBeforeShowWarning": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       }
     },
@@ -140978,6 +141921,13 @@
     },
     "codeunit/372": {
       "OnBeforeOnRun": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
+    "codeunit/37216": {
+      "OnBeforeCheckShipToAddress": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -143427,11 +144377,6 @@
       "OnAfterTypeToTableID4": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnAfterTypeToTableID5": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnAfterUpdateDefaultDim": {
@@ -146168,18 +147113,6 @@
         "subs": []
       }
     },
-    "codeunit/4410": {
-      "OnBeforeInsertDimensionFiltersFromDimensionValues": {
-        "kind": "integration",
-        "obsolete": "Pending 28.0",
-        "subs": []
-      },
-      "OnIsPerformantTrialBalanceFeatureActive": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      }
-    },
     "codeunit/442": {
       "OnAfterApplyFilter": {
         "kind": "integration",
@@ -147402,13 +148335,6 @@
             "app": "SalesOrderAgent"
           }
         ]
-      }
-    },
-    "codeunit/4583": {
-      "OnGetEmailProcessLimitPer24Hours": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
       }
     },
     "codeunit/4591": {
@@ -149122,27 +150048,27 @@
     },
     "codeunit/48520": {
       "OnBeforeDisableExport": {
-        "kind": "integration",
+        "kind": "internal",
         "obsolete": null,
         "subs": []
       },
       "OnBeforeEnableExport": {
-        "kind": "integration",
+        "kind": "internal",
         "obsolete": null,
         "subs": []
       },
       "OnBeforeStartExport": {
-        "kind": "integration",
+        "kind": "internal",
         "obsolete": null,
         "subs": []
       },
       "OnBeforeStopExport": {
-        "kind": "integration",
+        "kind": "internal",
         "obsolete": null,
         "subs": []
       },
       "OnBeforeTestConnection": {
-        "kind": "integration",
+        "kind": "internal",
         "obsolete": null,
         "subs": []
       }
@@ -149170,14 +150096,9 @@
         "obsolete": null,
         "subs": []
       },
-      "OnBeforeRunReport": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnRunReportOnAfterAssignFields": {
         "kind": "integration",
-        "obsolete": "Pending 27.0",
+        "obsolete": null,
         "subs": []
       },
       "OnRunReportOnAfterCalcShouldModifyNotifyOnSuccess": {
@@ -149192,7 +150113,7 @@
       },
       "OnRunReportOnBeforeCommit": {
         "kind": "integration",
-        "obsolete": "Pending 27.0",
+        "obsolete": null,
         "subs": []
       },
       "OnRunReportOnBeforeReportInboxInsert": {
@@ -149704,12 +150625,12 @@
       },
       "OnDeliverEmailWithAttachmentOnBeforeSendEmail": {
         "kind": "integration",
-        "obsolete": "Pending 27.0",
+        "obsolete": null,
         "subs": []
       },
       "OnDeliverHTMLEmailOnBeforeSendEmail": {
         "kind": "integration",
-        "obsolete": "Pending 27.0",
+        "obsolete": null,
         "subs": []
       },
       "OnInsertAttachmentOnAfterAttachmentInserted": {
@@ -151143,11 +152064,6 @@
           }
         ]
       },
-      "OnGetTableIDCRMEntityNameMappingOnAfterAddFSEntityTableMapping": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnResetBidirectionalSalesOrderLineMappingOnAfterInsertFieldsMapping": {
         "kind": "integration",
         "obsolete": null,
@@ -152502,6 +153418,13 @@
         ]
       }
     },
+    "codeunit/5389": {
+      "OnDefineDeferralAccountNo": {
+        "kind": "integration",
+        "obsolete": "Pending 28.0",
+        "subs": []
+      }
+    },
     "codeunit/5400": {
       "OnAfterCalcAvailableQty": {
         "kind": "integration",
@@ -152584,38 +153507,6 @@
       "OnBeforeWeightRndPrecision": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      }
-    },
-    "codeunit/5403": {
-      "OnAfterResetReqLineFields": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnAfterTransferFromReqLineToPurchLine": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnBeforeCheckReceiptOrderStatus": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnBeforeTransferFromReqLineToPurchLine": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnBeforeValidateProdOrderOnPurchLine": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
-      "OnTransferFromReqLineToPurchLineOnBeforeBeforeAssignOverheadRate": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       }
     },
@@ -155494,6 +156385,11 @@
         "subs": []
       },
       "OnCalculateOnBeforeTransferValue": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnGetDepreciationCalculationBase": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -159691,6 +160587,17 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnCodeOnBeforeTestBinCode": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/20563",
+            "proc": "HandleWipTransferOnCodeOnBeforeTestBinCode",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnCreatePostedShptLineOnBeforePostedWhseShptLineInsert": {
         "kind": "integration",
@@ -167232,6 +168139,16 @@
         "obsolete": null,
         "subs": []
       },
+      "OnCodeOnBeforeConfirmPostAndSend": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnCodeOnBeforePost": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnConfirmPostAndSendOnBeforeGetDocumentSendingProfile": {
         "kind": "integration",
         "obsolete": null,
@@ -170893,6 +171810,16 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnCancelEDocumentReturnsFalse": {
+        "kind": "integration",
+        "obsolete": "Pending 26.0",
+        "subs": []
+      },
+      "OnGetEDocumentApprovalReturnsFalse": {
+        "kind": "integration",
+        "obsolete": "Pending 26.0",
+        "subs": []
       }
     },
     "codeunit/6135": {
@@ -170999,26 +171926,16 @@
         "obsolete": null,
         "subs": [
           {
-            "s": "codeunit/3303",
-            "proc": "CreateAgentTask",
+            "s": "codeunit/3312",
+            "proc": "ImportStepOfEDocumentCompleted",
             "app": "PayablesAgent"
           },
           {
-            "s": "codeunit/3316",
+            "s": "codeunit/3312",
             "proc": "RecordKnownSenderOnAgentProcessingStep",
-            "app": "PayablesAgent"
-          },
-          {
-            "s": "codeunit/3316",
-            "proc": "TrackFinalizedEDocuments",
             "app": "PayablesAgent"
           }
         ]
-      },
-      "OnAfterUpdateDocument": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
       },
       "OnBeforeCreateDocument": {
         "kind": "integration",
@@ -171038,11 +171955,6 @@
       "OnBeforePrepareReceivedDoc": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeUpdateDocument": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       }
     },
@@ -171234,10 +172146,28 @@
       "OnAfterSetIStructureReceivedEDocumentForPdf": {
         "kind": "integration",
         "obsolete": "Pending 29.0",
+        "subs": []
+      }
+    },
+    "codeunit/6195": {
+      "OnGenerateChatCompletion": {
+        "kind": "internal",
+        "obsolete": null,
         "subs": [
           {
-            "s": "codeunit/3316",
-            "proc": "UseMLLMWhenEnabledInSetup",
+            "s": "codeunit/3329",
+            "proc": "GenerateChatCompletionUnderPayablesAgent",
+            "app": "PayablesAgent"
+          }
+        ]
+      },
+      "OnIsCopilotCapabilityActive": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/3329",
+            "proc": "IsPayablesAgentCapabilityActive",
             "app": "PayablesAgent"
           }
         ]
@@ -171478,7 +172408,7 @@
         "obsolete": null,
         "subs": [
           {
-            "s": "codeunit/3316",
+            "s": "codeunit/3312",
             "proc": "UpdateAgentTaskTitleOnPurchaseDocumentDraftCreated",
             "app": "PayablesAgent"
           }
@@ -171865,6 +172795,17 @@
           {
             "s": "codeunit/36950",
             "proc": "OnAfterDeleteAllDeploymentRecords",
+            "app": "PowerBIReports"
+          }
+        ]
+      },
+      "OnAfterDeleteDeploymentRecord": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/36959",
+            "proc": "OnAfterDeleteDeploymentRecord",
             "app": "PowerBIReports"
           }
         ]
@@ -177343,7 +178284,13 @@
       "OnAfterClose": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/6908",
+            "proc": "OnAfterCloseSpendRequest",
+            "app": "ExpenseAgent"
+          }
+        ]
       },
       "OnAfterRelease": {
         "kind": "integration",
@@ -177385,6 +178332,13 @@
     },
     "codeunit/689": {
       "OnBeforeDetectReportingScheme": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
+    "codeunit/6911": {
+      "OnAfterCalculatePerDiemForSingleDay": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -177484,6 +178438,13 @@
         "subs": []
       }
     },
+    "codeunit/6983": {
+      "OnAfterCopyExpenseFieldsToReportLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "codeunit/6984": {
       "OnAfterReleaseExpenseReport": {
         "kind": "integration",
@@ -177503,6 +178464,11 @@
           }
         ]
       },
+      "OnAfterPostExpenseReport": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterProcessExpenseReportLine": {
         "kind": "integration",
         "obsolete": null,
@@ -177511,6 +178477,11 @@
             "s": "codeunit/7057",
             "proc": "OnAfterProcessExpenseReportLine",
             "app": "ExpenseWithholdingTax"
+          },
+          {
+            "s": "codeunit/7440",
+            "proc": "OnAfterProcessExpenseReportLine",
+            "app": "ExpenseAgent"
           }
         ]
       },
@@ -177524,6 +178495,16 @@
             "app": "ExpenseWithholdingTax"
           }
         ]
+      },
+      "OnBeforePostExpenseGenJournalLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforePostExpenseReport": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "codeunit/699": {
@@ -177989,6 +178970,11 @@
             "app": "Base Application"
           }
         ]
+      },
+      "OnGetFAJournalTemplatePageID": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       },
       "OnGetItemJournalTemplatePageID": {
         "kind": "integration",
@@ -180900,6 +181886,13 @@
         "subs": []
       }
     },
+    "codeunit/7275": {
+      "OnAICallOnAfterGenerateChatCompletion": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "codeunit/73": {
       "OnAfterCheckPurchaseLine": {
         "kind": "integration",
@@ -182820,6 +183813,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterIsPickByExactRequestedUnitOfMeasure": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterPickAccordingToFEFO": {
         "kind": "integration",
         "obsolete": null,
@@ -183546,6 +184544,11 @@
         "subs": []
       },
       "OnAfterCode": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterGetExcludedPutAwayBinFilter": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -185942,6 +186945,23 @@
         "subs": []
       }
     },
+    "codeunit/7434": {
+      "OnAfterAck": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterDownload": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeInjectSourceContent": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "codeunit/7500": {
       "OnAfterInheritAttributesFromItemCategory": {
         "kind": "integration",
@@ -187055,11 +188075,6 @@
       "OnAfterFindNotShippedLines": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnAfterGetAmountsForDeferral": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnAfterGetCurrency": {
@@ -188906,11 +189921,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnGetPostingPreviewDocumentNos": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnGetSalesLinesOnAfterFillTempLines": {
         "kind": "integration",
         "obsolete": null,
@@ -189878,11 +190888,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnSetPostingPreviewDocumentNo": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnSumSalesLines2OnAfterCalcTotalAdjCostLCY": {
         "kind": "integration",
         "obsolete": null,
@@ -190434,6 +191439,16 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterCreatePurchaseHeaderForVendorNo": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterCreatePurchaseHeaderFromContract": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterCreateSalesHeaderForCustomerNo": {
         "kind": "integration",
         "obsolete": null,
@@ -190455,6 +191470,11 @@
         "subs": []
       },
       "OnAfterInsertAddressInfoForCollectiveInvoice": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterInsertContractDescriptionPurchaseLines": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -190499,6 +191519,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeInsertContractDescriptionPurchaseLines": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeInsertContractDescriptionSalesLines": {
         "kind": "integration",
         "obsolete": null,
@@ -190509,7 +191534,17 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeInsertPurchaseLineFromTempBillingLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeInsertSalesLineFromContractLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeInsertSalesLineFromTempBillingLine": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -190588,6 +191623,11 @@
       }
     },
     "codeunit/8062": {
+      "OnAfterCalculateBillingPeriodForUsageBasedSubscriptionLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterCalculateNextBillingToDateForSubscriptionLine": {
         "kind": "integration",
         "obsolete": null,
@@ -193692,6 +194732,11 @@
         "obsolete": null,
         "subs": [
           {
+            "s": "codeunit/3331",
+            "proc": "OnBeforePostingCommit",
+            "app": "PayablesAgent"
+          },
+          {
             "s": "codeunit/5579",
             "proc": "CheckPurchVoucherOnAfterFinalizePostingOnBeforeCommit",
             "app": "EnforcedDigitalVouchers"
@@ -193842,11 +194887,6 @@
       "OnAfterPostItemJnlLine": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnAfterPostItemJnlLineCopyProdOrder": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnAfterPostItemJnlLineItemCharges": {
@@ -194671,11 +195711,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnBeforePostItemJnlLineCopyProdOrder": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnBeforePostItemJnlLineItemCharges": {
         "kind": "integration",
         "obsolete": null,
@@ -195392,11 +196427,6 @@
       "OnGetItemChargeLineOnAfterGet": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnGetPostingPreviewDocumentNos": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnGetPurchLinesOnAfterFillTempLines": {
@@ -196182,11 +197212,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnSetPostingPreviewDocumentNo": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnSumPurchLines2OnAfterDivideAmount": {
         "kind": "integration",
         "obsolete": null,
@@ -196764,43 +197789,6 @@
       },
       "OnInitializeRoleCenter": {
         "kind": "internal",
-        "obsolete": null,
-        "subs": []
-      }
-    },
-    "codeunit/9025": {
-      "OnBeforeRunAgedAccountsPayableReport": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeRunAgedAccountsReceivableReport": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeRunCustomerStatementReport": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeRunCustomerTop10ListReport": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeRunDetailTrialBalanceReport": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeRunTrialBalanceReport": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeRunVendorTop10ListReport": {
-        "kind": "integration",
         "obsolete": null,
         "subs": []
       }
@@ -198628,11 +199616,6 @@
       }
     },
     "codeunit/9520": {
-      "OnAfterDeleteTempAttachments": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnAfterDownloadPDFAttachment": {
         "kind": "integration",
         "obsolete": null,
@@ -198697,11 +199680,6 @@
       "OnBeforeQualifyFromAddress": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeSendMailOnWinClient": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnBeforeSendViaEmailModule": {
@@ -199266,24 +200244,12 @@
       "OnBeforeRunReport": {
         "kind": "integration",
         "obsolete": null,
-        "subs": [
-          {
-            "s": "codeunit/487",
-            "proc": "OnBeforeRunReportBase",
-            "app": "Base Application"
-          }
-        ]
+        "subs": []
       },
       "OnBeforeRunReportInterface": {
         "kind": "integration",
         "obsolete": null,
-        "subs": [
-          {
-            "s": "codeunit/487",
-            "proc": "OnBeforeRunReportInterfaceBase",
-            "app": "Base Application"
-          }
-        ]
+        "subs": []
       }
     },
     "codeunit/9810": {
@@ -199308,13 +200274,7 @@
       "OnAfterRunReport": {
         "kind": "integration",
         "obsolete": null,
-        "subs": [
-          {
-            "s": "codeunit/487",
-            "proc": "OnAfterRunReportInterface",
-            "app": "Base Application"
-          }
-        ]
+        "subs": []
       }
     },
     "codeunit/9852": {
@@ -200910,11 +201870,6 @@
       "OnOrderTrackingEntryExistsOnBeforeFindTrackingEntry": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnSetSourceLine": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnSetSourceRecord": {
@@ -203239,11 +204194,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnAfterSetSourceForReservation": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnAfterTestSourceTableFields": {
         "kind": "integration",
         "obsolete": null,
@@ -203367,11 +204317,6 @@
       "OnRetrieveInvoiceSpecificationOnBeforeInsert": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnSetSourceForReservationOnBeforeUpdateReservation": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnTestSalesLineModificationOnBeforeTestBinCode": {
@@ -203623,11 +204568,6 @@
       "OnRetrieveInvoiceSpecification2OnBeforeInsert": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnSetSourceForReservationOnBeforeUpdateReservation": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnTransferPurchLineToItemJnlLineOnBeforeInitRecordSet": {
@@ -204058,11 +204998,6 @@
       }
     },
     "codeunit/99000839": {
-      "OnGetDemandOnBeforeSetTempSalesLine": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnSyncSalesOrderLinesOnBeforeInsertReservationWkshLine": {
         "kind": "integration",
         "obsolete": null,
@@ -204309,11 +205244,6 @@
       "OnAfterInitFromJobJnlLine": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnSetSourceForReservationOnBeforeUpdateReservation": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnVerifyChangeOnBeforeHasError": {
@@ -205475,11 +206405,6 @@
       }
     },
     "codeunit/99000847": {
-      "OnGetDemandOnBeforeSetTempJobPlanningLine": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnSyncJobPlanningLinesOnBeforeInsertReservationWkshLine": {
         "kind": "integration",
         "obsolete": null,
@@ -205868,6 +206793,11 @@
         "obsolete": null,
         "subs": [
           {
+            "s": "codeunit/928",
+            "proc": "OnAfterShouldDeleteReservEntry",
+            "app": "Base Application"
+          },
+          {
             "s": "codeunit/99000869",
             "proc": "OnAfterShouldDeleteReservEntry",
             "app": "Base Application"
@@ -206016,6 +206946,11 @@
         "subs": []
       },
       "OnBeforeDecreaseQty": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeDecreaseQtyForMaxQty": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -206331,7 +207266,13 @@
       "OnDeleteTrackingOnAfterSetReservEntryFilters": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/928",
+            "proc": "OnDeleteTrackingOnAfterSetReservEntryFilters",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnDemandMatchedSupplyOnAfterSetFiltersToInvProfile": {
         "kind": "integration",
@@ -206476,6 +207417,11 @@
         ]
       },
       "OnGetRoutingOnAfterSetResiliencyOn": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnIncreaseQtyOnBeforeSupplyInvtProfileModify": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -207953,6 +208899,18 @@
         "subs": []
       }
     },
+    "codeunit/99000894": {
+      "OnAfterCalcQtyReadyToStart": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeCalcQtyReadyToStart": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "codeunit/99000898": {
       "OnAfterGetCompSubst": {
         "kind": "integration",
@@ -208265,6 +209223,11 @@
             "app": "Intrastat"
           },
           {
+            "s": "codeunit/48528",
+            "proc": "OnGetPerCompanyUpgradeTags",
+            "app": "MicrosoftFabricMirroring"
+          },
+          {
             "s": "codeunit/4889",
             "proc": "RegisterPerCompanyTags",
             "app": "EU3PartyTradePurchase"
@@ -208340,6 +209303,11 @@
             "app": "Subscription Billing"
           },
           {
+            "s": "codeunit/8145",
+            "proc": "RegisterPerCompanyUpgradeTags",
+            "app": "ReportFilenameManager"
+          },
+          {
             "s": "codeunit/8390",
             "proc": "OnGetPerCompanyUpgradeTags",
             "app": "Base Application"
@@ -208391,9 +209359,19 @@
             "app": "SalesOrderAgent"
           },
           {
+            "s": "codeunit/48528",
+            "proc": "RegisterPerDatabaseUpgradeTags",
+            "app": "MicrosoftFabricMirroring"
+          },
+          {
             "s": "codeunit/6978",
             "proc": "RegisterPerDatabaseUpgradeTags",
             "app": "ExpenseAgent"
+          },
+          {
+            "s": "codeunit/7332",
+            "proc": "RegisterPerDatabaseUpgradeTags",
+            "app": "CreateProductInformationWithCopilot"
           },
           {
             "s": "codeunit/7781",
@@ -209624,6 +210602,11 @@
             "s": "codeunit/7233",
             "proc": "OnInitializingNotificationWithDefaultState",
             "app": "MasterDataManagement"
+          },
+          {
+            "s": "codeunit/7346",
+            "proc": "OnInitializingNotificationWithDefaultState",
+            "app": "CreateProductInformationWithCopilot"
           },
           {
             "s": "codeunit/7499",
@@ -214946,6 +215929,11 @@
           }
         ]
       },
+      "OnBeforeUpdateColumnCaptions": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeUpdateDimFilterControls": {
         "kind": "integration",
         "obsolete": null,
@@ -218618,8 +219606,8 @@
         "obsolete": null,
         "subs": [
           {
-            "s": "codeunit/3303",
-            "proc": "OnOpenInboundEDocumentsPage",
+            "s": "codeunit/3308",
+            "proc": "ScopeAgentSession",
             "app": "PayablesAgent"
           }
         ]
@@ -220743,7 +221731,7 @@
             "app": "Business Foundation"
           },
           {
-            "s": "codeunit/3303",
+            "s": "codeunit/3352",
             "proc": "OnRegisterCopilotCapability",
             "app": "PayablesAgent"
           },
@@ -220786,11 +221774,6 @@
             "s": "codeunit/7275",
             "proc": "OnRegisterCopilotCapability",
             "app": "SalesLinesSuggestions"
-          },
-          {
-            "s": "codeunit/7330",
-            "proc": "OnRegisterCopilotCapability",
-            "app": "CreateProductInformationWithCopilot"
           },
           {
             "s": "codeunit/7760",
@@ -225568,7 +226551,7 @@
             "app": "Shopify"
           },
           {
-            "s": "codeunit/3307",
+            "s": "codeunit/3344",
             "proc": "HandleOnAfterCreatedNewCompanyByCopyCompany",
             "app": "PayablesAgent"
           },
@@ -231046,18 +232029,6 @@
       },
       "OnWorkCenterOnAfterGetRecordOnBeforeInsertConsolidatedCalendarEntry": {
         "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      }
-    },
-    "report/99001048": {
-      "OnCollectData": {
-        "kind": "integration",
-        "obsolete": null,
-        "subs": []
-      },
-      "OnRequisitionLineOnBeforeTempPlanningBufferInsert": {
-        "kind": "internal",
         "obsolete": null,
         "subs": []
       }
@@ -239233,7 +240204,13 @@
       "OnAfterCreateDim": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000866",
+            "proc": "OnAfterCreateDim",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnAfterDeleteMultiLevel": {
         "kind": "integration",
@@ -239580,6 +240557,17 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnBeforeModifyEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000814",
+            "proc": "ClearTargetWhenActionChanges",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnBeforeOnDelete": {
         "kind": "integration",
@@ -246200,11 +247188,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnBeforeIsNotFullyCancelled": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnBeforeLinkSalesDocWithOpportunity": {
         "kind": "integration",
         "obsolete": null,
@@ -246641,11 +247624,6 @@
       "OnBeforeValidateBillToCustomerName": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeValidateBillToName": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnBeforeValidateBillToPostCode": {
@@ -247192,11 +248170,6 @@
       "OnBeforeValidateVATRegistrationNo": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnCalcOutstandingQuantityBaseOnAfterSalesLineSetFilters": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnCalcQuoteValidUntilDateOnBeforeAssign": {
@@ -248601,6 +249574,11 @@
         "subs": []
       },
       "OnAfterIsCreditDocType": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterIsExcludedFromDocumentTotals": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -251066,6 +252044,11 @@
             "s": "codeunit/1854",
             "proc": "OnAfterTableInsert",
             "app": "SalesAndInventoryForecast"
+          },
+          {
+            "s": "codeunit/3306",
+            "proc": "CountPurchaseInvoiceCreatedByAgent",
+            "app": "PayablesAgent"
           },
           {
             "s": "codeunit/5497",
@@ -255269,7 +256252,13 @@
       "OnUpdateVATAmountsOnAfterSetFilters": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/2674",
+            "proc": "PurchaseExcludeAllocationSourceLinesOnUpdateVATAmounts",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnUpdateVATAmountsOnBeforeCalcAmounts": {
         "kind": "integration",
@@ -260810,6 +261799,16 @@
         "obsolete": null,
         "subs": []
       },
+      "OnGetNeededQtyOnBeforeCalcCompQtyBase": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnGetNeededQtyOnBeforeExitAfterPreviousPosting": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnGetNeededQtyOnBeforeExitWithPreviousPosting": {
         "kind": "integration",
         "obsolete": null,
@@ -261849,6 +262848,11 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnInitializeDepreciationDifferenceAccounts": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "table/5612": {
@@ -262006,10 +263010,43 @@
       }
     },
     "table/5620": {
+      "OnAfterDeleteEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1535",
+            "proc": "DeleteApprovalEntriesAfterDeleteFAJournalBatch",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnAfterRenameEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1550",
+            "proc": "UpdateFAJournalBatchRestrictionsAfterRename",
+            "app": "Base Application"
+          }
+        ]
+      },
       "OnAfterSetupNewBatch": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnBeforeDeleteEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1550",
+            "proc": "RemoveFAJournalBatchRestrictionsBeforeDelete",
+            "app": "Base Application"
+          }
+        ]
       }
     },
     "table/5621": {
@@ -262029,10 +263066,43 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterInsertEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1550",
+            "proc": "RestrictFAJournalLineAfterInsert",
+            "app": "Base Application"
+          }
+        ]
+      },
       "OnAfterIsAcquisitionCost": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnAfterModifyEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1550",
+            "proc": "RestrictFAJournalLineAfterModify",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnAfterRenameEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1550",
+            "proc": "UpdateFAJournalLineRestrictionsAfterRename",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnAfterSetUpNewLine": {
         "kind": "integration",
@@ -262068,6 +263138,17 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnCheckFAJournalLinePostRestrictions": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/1550",
+            "proc": "FAJournalBatchCheckFAJournalLinePostRestrictions",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnConvertToLedgEntryCase": {
         "kind": "integration",
@@ -263990,6 +265071,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeOverReceiptProcessing": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeReNumberWhseActivityLines": {
         "kind": "integration",
         "obsolete": null,
@@ -264625,6 +265711,13 @@
     },
     "table/5809": {
       "OnAfterSalesLineInvoiced": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
+    "table/5811": {
+      "OnAfterIsFullyPostedToGL": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -271510,6 +272603,16 @@
       }
     },
     "table/6912": {
+      "OnAfterCopyFromGenJnlLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterCopyFromPostedExpenseReportLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterInsertEvent": {
         "kind": "trigger_event",
         "obsolete": null,
@@ -274418,19 +275521,9 @@
         "obsolete": null,
         "subs": []
       },
-      "OnAfterGetEmailBodyCustomer": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnAfterGetEmailBodyCustomerProcedure": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnAfterGetEmailBodyVendor": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnAfterGetEmailBodyVendorProcedure": {
@@ -274517,11 +275610,6 @@
       "OnBeforeCopyCustomReportSectionToReportSelectionForTable": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeDoSaveReportAsHTML": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnBeforeDoSaveReportAsHTMLInTempBlob": {
@@ -274678,11 +275766,6 @@
           }
         ]
       },
-      "OnBeforeSendEmailDirectly": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnBeforeSendEmailToCust": {
         "kind": "integration",
         "obsolete": null,
@@ -274779,11 +275862,6 @@
         "obsolete": null,
         "subs": []
       },
-      "OnReplaceHTMLText": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
-        "subs": []
-      },
       "OnSaveAsDocumentAttachmentOnBeforeCanSaveReportAsPDF": {
         "kind": "integration",
         "obsolete": null,
@@ -274839,11 +275917,6 @@
       "OnSendEmailDirectlyOnBeforeSend": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnSendEmailDirectlyOnBeforeSendFileLoop": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnSendEmailDirectlyOnBeforeSendFiles": {
@@ -275038,11 +276111,6 @@
       "OnBeforeValidatePostCode": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
-      },
-      "OnBeforeValidateShipToCity": {
-        "kind": "integration",
-        "obsolete": "Pending 27.0",
         "subs": []
       },
       "OnBeforeValidateShipToPostCode": {
@@ -277528,6 +278596,50 @@
       }
     },
     "table/82": {
+      "OnAfterIsCapacityTemplateType": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000762",
+            "proc": "OnAfterIsCapacityTemplateType",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnAfterIsConsumptionTemplateType": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000762",
+            "proc": "OnAfterIsConsumptionTemplateType",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnAfterIsOutputTemplateType": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000762",
+            "proc": "OnAfterIsOutputTemplateType",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnAfterIsProdOrderTemplateType": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000762",
+            "proc": "OnAfterIsProdOrderTemplateType",
+            "app": "Base Application"
+          }
+        ]
+      },
       "OnAfterValidateType": {
         "kind": "integration",
         "obsolete": null,
@@ -277976,6 +279088,17 @@
           {
             "s": "codeunit/99000762",
             "proc": "OnAfterIsOrderTypeAsmOrProd",
+            "app": "Base Application"
+          }
+        ]
+      },
+      "OnAfterIsOrderTypeProduction": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000762",
+            "proc": "OnAfterIsOrderTypeProduction",
             "app": "Base Application"
           }
         ]
@@ -281155,6 +282278,11 @@
         "obsolete": null,
         "subs": [
           {
+            "s": "codeunit/20519",
+            "proc": "OnAfterModifyWorkCenter",
+            "app": "Subcontracting"
+          },
+          {
             "s": "codeunit/99000755",
             "proc": "OnAfterModifyWorkCenter",
             "app": "Base Application"
@@ -281873,7 +283001,13 @@
       "OnAfterCreateDim": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000780",
+            "proc": "PlanningComponentOnAfterCreateDim",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnAfterFilterLinesWithItemToPlan": {
         "kind": "integration",
@@ -283283,7 +284417,7 @@
     }
   },
   "dead_events": {
-    "count": 22509
+    "count": 22531
   },
   "unresolved": [
     {
@@ -283296,6 +284430,12 @@
       "s": "codeunit/1073",
       "k": "runs_on",
       "raw": "Webhook Notification",
+      "reason": "unknown"
+    },
+    {
+      "s": "codeunit/1306",
+      "k": "subscribes",
+      "raw": "Codeunit \"System Action Triggers\" GetCompanyDescription",
       "reason": "unknown"
     },
     {
@@ -283635,15 +284775,21 @@
       "reason": "unknown"
     },
     {
-      "s": "codeunit/3316",
+      "s": "codeunit/3312",
       "k": "subscribes",
       "raw": "Codeunit \"E-Doc. M365 Conn. Events\" OnGetOutlookCategoryDescription",
       "reason": "unknown"
     },
     {
-      "s": "codeunit/3316",
+      "s": "codeunit/3317",
       "k": "subscribes",
       "raw": "Codeunit \"System Action Triggers\" OnFeedbackEvent",
+      "reason": "unknown"
+    },
+    {
+      "s": "codeunit/3702",
+      "k": "subscribes",
+      "raw": "Codeunit \"System Action Triggers\" GetEnvironmentDescription",
       "reason": "unknown"
     },
     {
@@ -283920,6 +285066,12 @@
       "s": "codeunit/47012",
       "k": "subscribes",
       "raw": "Table \"Company\" OnAfterDeleteEvent",
+      "reason": "unknown"
+    },
+    {
+      "s": "codeunit/48535",
+      "k": "subscribes",
+      "raw": "Table \"Tenant Fabric Tables\" OnBeforeDeleteEvent",
       "reason": "unknown"
     },
     {
@@ -284916,6 +286068,18 @@
       "s": "page/40041",
       "k": "source_table",
       "raw": "Intelligent Cloud Status",
+      "reason": "unknown"
+    },
+    {
+      "s": "page/4160",
+      "k": "source_table",
+      "raw": "Business Skill",
+      "reason": "unknown"
+    },
+    {
+      "s": "page/4161",
+      "k": "source_table",
+      "raw": "Business Skill",
       "reason": "unknown"
     },
     {
@@ -287907,6 +289071,24 @@
       "reason": "unknown"
     },
     {
+      "s": "table/3327",
+      "k": "table_relation",
+      "raw": "\"Agent Task\".ID",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/3332",
+      "k": "table_relation",
+      "raw": "\"Agent Task\".ID",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/3332",
+      "k": "table_relation",
+      "raw": "Vendor.\"No.\"",
+      "reason": "unknown"
+    },
+    {
       "s": "table/337",
       "k": "table_relation",
       "raw": "User.\"User Name\"",
@@ -288555,6 +289737,12 @@
       "reason": "unknown"
     },
     {
+      "s": "table/4160",
+      "k": "table_relation",
+      "raw": "\"Business Skill\".\"ID\"",
+      "reason": "unknown"
+    },
+    {
       "s": "table/4325",
       "k": "calc_formula",
       "raw": "exist(Agent where(\"User Security ID\" = field(\"User Security ID\")))",
@@ -288694,6 +289882,18 @@
     },
     {
       "s": "table/4589",
+      "k": "table_relation",
+      "raw": "\"Agent Task\".ID",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/4590",
+      "k": "table_relation",
+      "raw": "\"Agent Task Message Attachment\".SystemId",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/4590",
       "k": "table_relation",
       "raw": "\"Agent Task\".ID",
       "reason": "unknown"
@@ -290897,6 +292097,12 @@
     {
       "s": "table/6916",
       "k": "table_relation",
+      "raw": "Currency.Code",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/6916",
+      "k": "table_relation",
       "raw": "Customer.\"No.\"",
       "reason": "unknown"
     },
@@ -291507,6 +292713,12 @@
       "reason": "clipped"
     },
     {
+      "s": "table/7340",
+      "k": "calc_formula",
+      "raw": "lookup(Location.\"Bin Mandatory\" where(Code = field(\"Location Code\")))",
+      "reason": "unknown"
+    },
+    {
       "s": "table/7341",
       "k": "table_relation",
       "raw": "if (\"Action Type\" = filter(<> Take)) Bin.Code where(\"Location Code\" = field(\"Location Code\"), \"Zone Code\" = field(\"Zone Code\")) else if (\"Action Type\" = filter(<> Take), \"Zone Code\" = filter('')) Bin.Code where(\"Location Code\" = field(\"Location Code\")) else if (\"Action Type\" = const(Take)) \"Bin Cont...",
@@ -291529,6 +292741,12 @@
       "k": "table_relation",
       "raw": "if (\"Source Type\" = const(120)) \"Purch. Rcpt. Header\" where(\"No.\" = field(\"Source No.\")) else if (\"Source Type\" = const(110)) \"Sales Shipment Header\" where(\"No.\" = field(\"Source No.\")) else if (\"Source Type\" = const(6650)) \"Return Shipment Header\" where(\"No.\" = field(\"Source No.\")) else if (\"Source ...",
       "reason": "clipped"
+    },
+    {
+      "s": "table/7342",
+      "k": "calc_formula",
+      "raw": "lookup(Location.\"Bin Mandatory\" where(Code = field(\"Location Code\")))",
+      "reason": "unknown"
     },
     {
       "s": "table/7343",
@@ -291591,6 +292809,36 @@
       "reason": "unknown"
     },
     {
+      "s": "table/7421",
+      "k": "table_relation",
+      "raw": "Currency.Code",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/7422",
+      "k": "table_relation",
+      "raw": "Currency.Code",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/7428",
+      "k": "table_relation",
+      "raw": "Currency.Code",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/7428",
+      "k": "table_relation",
+      "raw": "Expense.\"No.\"",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/7428",
+      "k": "table_relation",
+      "raw": "Expense.\"No.\"",
+      "reason": "unknown"
+    },
+    {
       "s": "table/743",
       "k": "table_relation",
       "raw": "\"CodeUnit Metadata\".ID",
@@ -291624,6 +292872,18 @@
       "s": "table/743",
       "k": "calc_formula",
       "raw": "lookup(AllObjWithCaption.\"Object Caption\" where(\"Object Type\" = const(Codeunit), \"Object ID\" = field(\"Receive Submitted Return CU ID\")))",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/7430",
+      "k": "table_relation",
+      "raw": "Currency.Code",
+      "reason": "unknown"
+    },
+    {
+      "s": "table/7431",
+      "k": "table_relation",
+      "raw": "Currency.Code",
       "reason": "unknown"
     },
     {
@@ -293554,20 +294814,20 @@
     }
   ],
   "stats": {
-    "runs_on": 739,
-    "unresolved_unknown": 1502,
-    "extends": 1836,
-    "source_table": 3633,
-    "card_page": 319,
-    "lookup_page": 823,
-    "table_relation": 10198,
-    "calc_formula": 2538,
-    "drilldown_page": 520,
+    "runs_on": 742,
+    "unresolved_unknown": 1523,
+    "extends": 1858,
+    "source_table": 3668,
+    "card_page": 322,
+    "lookup_page": 831,
+    "table_relation": 10254,
+    "calc_formula": 2563,
+    "drilldown_page": 528,
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 76,
-    "subscribes": 5230,
-    "edges": 20606,
-    "published_events": 26132,
-    "dead_events": 22509
+    "subscribes": 5266,
+    "edges": 20766,
+    "published_events": 26140,
+    "dead_events": 22531
   }
 }

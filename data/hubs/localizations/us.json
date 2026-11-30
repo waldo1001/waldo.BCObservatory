@@ -1,24 +1,24 @@
 {
   "country": "US",
   "version": "29",
-  "input_hash": "7d5786dc239050e8c5409a8e4f6596cd4be106a93c2abecf2a3295885ee34cb0",
-  "summary": "United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, details), IRS 1099 and 1096 reporting with IRIS e-filing, EFT and ACH payment export, bank reconciliation and deposits, and US reports. The code also carries shared North America content such as Canadian provincial tax and Mexican CFDI e-invoicing.",
-  "overview": "The US layer builds sales tax on the W1 Tax Area, Tax Jurisdiction and Tax Detail tables and extends them with fields such as Round Tax, Use External Tax Engine, Print Order and Expense/Capitalize. VAT objects are still extended as well, for example the VAT in Use field on General Ledger Setup. Codeunit 398 \"Sales Tax Calculate\" does the calculation. Sales-Post (80) and Purch.-Post (90) gain procedures and events to post sales tax to the G/L. Serv-Documents Mgt. (5988) and Serv-Posting Journals Mgt. (5987) gain matching sales tax events for service documents. Learn documents this under Basic Tax Setup, Sales tax in the US Version, Use Tax and Purchase Tax, and Unrealized sales tax and sales payment discounts. An external tax engine hook exists through the Tax Area field \"Use External Tax Engine\" and the ExternalTaxEngineDefault codeunit.\n\nIRS reporting is a large block of the country's own objects: IRS 1099 forms, form boxes, reporting periods, IRIS XML schemas, transmission, OAuth, vendor e-mail and printing, plus IRS 1096. The older 1099 fields (IRS 1099 Code, IRS 1099 Amount) remain on vendors, ledger entries and documents. Banking adds EFT export (ACH, RB, Cecoban, IAT), bank reconciliation worksheets, deposits and check printing. Learn covers deposits, bank reconciliation, 1099 setup and regulatory format changes.\n\nThe code also contains Mexican CFDI e-invoicing and SAT catalogs, DIOT, Canadian provincial tax and GST/HST fields, Yodlee bank feeds, Ceridian payroll, Shopify tax matching, and GP and SL 1099 migration. The Learn pages in the input do not document these.",
+  "input_hash": "ce01d902fba1a9edbbe8c8aa3c640a78782b6e4400050cd64f5f64364b15aea1",
+  "summary": "United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, tax details, external tax engine), IRS 1099 and 1096 forms with IRIS submission, EFT payment export, bank reconciliation and deposits. It also carries North American reports and Mexican CFDI e-invoicing objects.",
+  "overview": "The US layer replaces the W1 VAT model with sales tax. Tax Area, Tax Jurisdiction and Tax Detail tables, Sales Tax Calculate (codeunit 398), and the posting codeunits (Sales-Post, Purch.-Post, Serv-Documents Mgt.) add sales tax calculation, posting and many extension events. Learn documents basic tax setup, sales tax, use tax and purchase tax, and unrealized sales tax with payment discounts.\n\nThe IRS area is large. The 1099 forms use form documents, reporting periods, form boxes and IRIS transmission, and IRS 1096 has its own setup and printing. Learn covers the IRIS submission flow, the setup guide, the regulatory box changes and the legacy workflow before version 27.0. Banking adds EFT export (ACH, RB, Cecoban, IAT) driven by Data Exchange definitions, check printing fields, bank reconciliation worksheets and deposits.\n\nThe code also holds North American reports, Mexican CFDI and SAT objects, Canadian provincial tax fields, Yodlee and Ceridian payroll, Shopify tax matching, and GP and SL 1099 data migration.",
   "key_points": [
-    "Sales and use tax: Tax Area, Tax Jurisdiction and Tax Detail tables, with calculation in codeunit 398 and posting events in Sales-Post, Purch.-Post and Serv-Documents Mgt.",
-    "IRS 1099 forms with IRIS electronic submission, form boxes, reporting periods, vendor e-mail copies and printing; Learn notes regulatory box changes from version 24.0, mandatory from 27.0.",
-    "IRS 1096 setup and reporting for transmitting paper 1099 forms.",
-    "EFT and ACH payment export through data exchange codeunits, with new fields on Bank Account, Gen. Journal Line and Check Ledger Entry.",
-    "Bank reconciliation worksheet and deposits, with new setup fields (Deposit Nos., Bank Rec. Adj. Doc. Nos.) and permission sets.",
-    "Unrealized sales tax, handled by added procedures in Gen. Jnl.-Post Line.",
-    "Many NA reports (aged AP, vendor, inventory, job, resource) are added as own objects.",
-    "Includes Mexican CFDI/SAT e-invoicing, DIOT, Canadian GST/HST fields, Shopify tax matching, Ceridian payroll and GP/SL 1099 migration."
+    "Sales tax: Tax Area gains Round Tax and Use External Tax Engine; Sales Tax Calculate (codeunit 398) adds external tax engine procedures and events.",
+    "Sales, purchase and service posting add sales tax posting, prepayment tax handling and provincial tax (Canada) procedures.",
+    "IRS 1099 and 1096: IRIS XML schemas, OAuth client, transmission processing, vendor email, printing and reporting periods; Learn pages cover setup, submission and format changes.",
+    "EFT export for ACH, RB, Cecoban and IAT formats, with fields on Bank Account, Vendor Bank Account and Gen. Journal Line.",
+    "Bank reconciliation worksheet and deposits are US-specific; Source Code Setup and General Ledger Setup add number series for them.",
+    "Unrealized VAT and sales tax procedures in Gen. Jnl.-Post Line, and VAT Entry fields.",
+    "Mexican CFDI e-invoicing, SAT catalogs and DIOT objects are included, with e-document fields on sales headers.",
+    "Shopify tax matching, GP and SL 1099 migration, Ceridian payroll and Yodlee bank feeds extend integration."
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Adds the sales tax engine and IRS reporting. Sales Tax Calculate gains external tax engine procedures and events. Tax Area, Tax Jurisdiction and Tax Detail get new fields. Gen. Journal Line and VAT Entry gain tax, 1099 and EFT fields. Gen. Jnl.-Post Line gains unrealized VAT procedures. IRS 1099, 1096 and IRIS codeunits are own objects.",
-      "why": "Learn describes US tax areas, jurisdictions and details, unrealized sales tax, and IRS 1099 and 1096 reporting with IRIS.",
+      "what": "Sales tax core (tax areas, jurisdictions, details, tax calculation with an external tax engine option) and the IRS 1099/1096 reporting stack with IRIS interfaces. Gen. Jnl. Line gets tax, IRS 1099 and EFT fields. Gen. Jnl.-Post Line adds unrealized VAT procedures and EFT checks.",
+      "why": "Learn describes tax groups, jurisdictions, areas, unrealized sales tax, and IRS 1099 form reporting and submission through IRIS.",
       "objects": [
         "codeunit/398",
         "table/318",
@@ -26,118 +26,118 @@
         "table/322",
         "table/81",
         "codeunit/12",
-        "codeunit/10033",
-        "codeunit/10054"
-      ]
-    },
-    {
-      "area": "Bank",
-      "what": "Adds EFT and payment export (ACH, RB, Cecoban, IAT) through data exchange codeunits. Adds bank reconciliation worksheet, deposit and check printing objects. Bank Account, Check Ledger Entry and Bank Account Card get export and check-format fields and procedures.",
-      "why": "Learn documents bank reconciliation and deposit creation for the US.",
-      "objects": [
-        "table/270",
-        "codeunit/10098",
-        "codeunit/10090",
-        "codeunit/10331",
-        "codeunit/10130",
-        "table/272",
-        "page/370",
-        "report/10408"
-      ]
-    },
-    {
-      "area": "Sales",
-      "what": "Sales documents get sales tax fields and procedures, UPS zone, tax exemption number, and prepayment tax handling. Mexican CFDI fields are also added. Sales-Post gains sales tax posting events. Standard sales reports gain US total lines and tax summaries. US order, shipment and statistics pages and reports are added.",
-      "why": null,
-      "objects": [
-        "codeunit/80",
-        "table/36",
-        "table/37",
-        "table/112",
-        "table/18",
-        "report/1306",
-        "codeunit/442",
-        "table/44"
-      ]
-    },
-    {
-      "area": "Purchases",
-      "what": "Purch.-Post gains sales tax and Canadian provincial tax posting. Purchase and vendor tables get tax, IRS 1099 and bank fields. The own objects are US purchase statistics pages and vendor and AP reports.",
-      "why": "Learn covers use tax and purchase tax setup and IRS 1099 tracking on purchase documents.",
-      "objects": [
-        "codeunit/90",
-        "table/39",
-        "table/38",
-        "table/23",
-        "table/288",
-        "codeunit/444",
-        "report/10085",
-        "page/10039"
+        "codeunit/10045",
+        "codeunit/10036"
       ]
     },
     {
       "area": "eServices",
-      "what": "Own objects for Mexican CFDI e-invoicing: PAC communication, SAT catalogs, cancellation batches, CFDI wizard and setup pages, and electronic accounting export.",
+      "what": "Mexican electronic invoicing (CFDI) with PAC web services, SAT catalogs, cancellation and export accounts. Includes E-Invoice management and communication codeunits and setup pages.",
       "why": null,
       "objects": [
         "codeunit/10145",
         "codeunit/10146",
         "codeunit/27030",
         "page/10457",
-        "page/27010",
+        "page/10455",
         "codeunit/10174",
         "codeunit/10175",
-        "codeunit/27000"
+        "interface/einvoice communication v2"
+      ]
+    },
+    {
+      "area": "Bank",
+      "what": "EFT payment export for ACH, RB, Cecoban and IAT through Data Exchange codeunits, plus bank reconciliation worksheet, deposits and check printing. Bank Account and Check Ledger Entry get export and check formatting fields.",
+      "why": "Learn covers creating deposits and reconciling bank accounts with the Bank Rec. Worksheet.",
+      "objects": [
+        "table/270",
+        "codeunit/10098",
+        "codeunit/10090",
+        "codeunit/10094",
+        "codeunit/10130",
+        "codeunit/10331",
+        "table/272",
+        "page/370"
+      ]
+    },
+    {
+      "area": "Sales",
+      "what": "Sales tax on sales documents, with fields on headers and lines (tax exemption, UPS zone, CFDI e-document and retention fields), and tax calculation and posting events in Sales-Post. Standard sales reports add US total lines and tax summaries. Adds North American statistics pages and reports.",
+      "why": null,
+      "objects": [
+        "table/36",
+        "table/37",
+        "codeunit/80",
+        "table/112",
+        "table/18",
+        "codeunit/442",
+        "report/1306",
+        "table/21"
+      ]
+    },
+    {
+      "area": "Purchases",
+      "what": "Purchase tax posting, provincial tax, use tax and IRS 1099 fields on purchase documents and vendors. Purch.-Post adds many sales tax procedures and events. Adds NA purchase reports and DIOT page extensions.",
+      "why": "Learn covers use tax and purchase tax setup and tracking vendor data for IRS 1099 forms.",
+      "objects": [
+        "codeunit/90",
+        "table/39",
+        "table/38",
+        "table/23",
+        "codeunit/444",
+        "table/288",
+        "pageextension/10017",
+        "report/10086"
       ]
     },
     {
       "area": "Inventory",
-      "what": "Item, Item Template, Transfer Header and Transfer Shipment tables get SAT and CFDI fields. Own objects are inventory reports (valuation, availability, turnover) and Vendor Location.",
+      "what": "Adds NA inventory reports, vendor locations and SAT and customs fields on Item, Transfer Header and shipment tables for Mexican transfer e-documents.",
       "why": null,
       "objects": [
         "table/27",
-        "table/5744",
         "table/5740",
-        "report/10139",
-        "report/10130",
+        "table/5744",
         "table/10013",
+        "report/10139",
+        "report/10138",
         "codeunit/333",
-        "table/1382"
+        "codeunit/10461"
       ]
     },
     {
       "area": "Service",
-      "what": "Service posting and documents get sales tax events and procedures. NA page extensions and table extensions add tax fields to service documents. Sales-tax reports for service orders and quotes are added.",
+      "what": "Sales tax calculation and posting for service documents, with NA table and page extensions, statistics pages and sales tax reports for service orders and quotes.",
       "why": null,
       "objects": [
         "codeunit/5988",
         "codeunit/5987",
         "table/5902",
         "codeunit/10288",
+        "report/5915",
         "report/10470",
         "report/10471",
-        "tableextension/10011",
-        "report/5915"
+        "tableextension/10011"
       ]
     },
     {
       "area": "DataMigration",
-      "what": "Adds GP and SL cloud migration support for US 1099 data: box mapping, supported tax years, migration logs and validators.",
+      "what": "Migration of 1099 vendor data from GP and SL into IRS form data, with box mapping tables, logs and permission sets.",
       "why": null,
       "objects": [
         "codeunit/42003",
-        "codeunit/42005",
-        "codeunit/42006",
         "codeunit/47201",
         "table/41101",
         "table/47201",
+        "codeunit/42004",
+        "codeunit/47203",
         "page/41000",
         "page/47200"
       ]
     },
     {
       "area": "Integration",
-      "what": "Adds Shopify tax matching: a matcher, tax area builder and review page, with extensions on shop, order and tax line objects.",
+      "what": "Shopify tax match: a tax matching engine that builds tax areas and jurisdictions from Shopify order tax lines, with review pages and shop setup extensions.",
       "why": null,
       "objects": [
         "codeunit/30471",
@@ -145,72 +145,57 @@
         "codeunit/30474",
         "page/30471",
         "tableextension/30470",
-        "tableextension/30476",
+        "enum/30471",
         "tableextension/30481",
         "permissionset/30470"
       ]
     },
     {
-      "area": "(no namespace)",
-      "what": "Holds upgrade codeunits for EFT, sales tax and CFDI, the bank reconciliation permission sets, three profiles, and the Bank Reconciliation report and CFDI subject-to-tax objects.",
-      "why": "Learn describes the US bank reconciliation process.",
-      "objects": [
-        "report/10408",
-        "codeunit/10124",
-        "permissionset/27004",
-        "permissionset/27001",
-        "profile/credit manager",
-        "codeunit/104154",
-        "codeunit/104153",
-        "table/27008"
-      ]
-    },
-    {
       "area": "Foundation",
-      "what": "Company Information gets US and Canadian tax fields and SAT fields. No. Series Line, Unit of Measure, Payment Terms and Country/Region get SAT fields. Source Code Setup gets bank rec and deposit codes. Navigate can find deposits. IRS 1096 adds company information fields.",
-      "why": "Learn describes the IRS 1096 setup, which needs the company EIN and contact information.",
+      "what": "Company Information gets tax, federal ID, Canadian and Mexican identification fields. Country/Region, Payment Terms, Unit of Measure and No. Series Line gain SAT fields. Source Code Setup adds bank rec and deposit codes.",
+      "why": null,
       "objects": [
         "table/79",
-        "page/344",
         "table/242",
         "table/309",
-        "tableextension/10018",
-        "pageextension/10018",
         "table/204",
+        "table/9",
+        "table/3",
+        "page/344",
         "codeunit/229"
       ]
     },
     {
       "area": "Projects",
-      "what": "Adds US job and resource reports and extends Job Difference Buffer with budget fields.",
+      "what": "Adds NA job and resource reports and extends Job Difference Buffer with budget fields.",
       "why": null,
       "objects": [
+        "table/1019",
         "report/10210",
         "report/10211",
         "report/10216",
-        "report/10195",
-        "report/10197",
-        "table/1019",
         "report/10220",
-        "report/10219"
+        "report/10219",
+        "report/10195",
+        "report/10197"
       ]
     },
     {
       "area": "Payroll",
-      "what": "Own objects for Ceridian payroll import: setup, import xmlport, management codeunits and permission set extensions.",
+      "what": "Ceridian payroll import with setup table, import xmlport, install codeunit and permission set extensions.",
       "why": null,
       "objects": [
-        "codeunit/1668",
         "codeunit/1666",
-        "xmlport/1661",
+        "codeunit/1668",
         "page/1665",
         "table/1665",
+        "xmlport/1661",
         "codeunit/1667"
       ]
     },
     {
       "area": "Security",
-      "what": "Adds HybridGPUS permission sets and extensions. Changes the LOCAL and LOCAL READ sets and the payables journal sets.",
+      "what": "Hybrid GP US permission sets and extensions, plus changes to LOCAL and payables journal permission sets.",
       "why": null,
       "objects": [
         "permissionset/4713",
@@ -225,69 +210,50 @@
     },
     {
       "area": "Utilities",
-      "what": "Document Totals, Copy Document Mgt. and Assisted Setup get sales tax procedures. Own objects are Paragraph Handling, Entry Application Management and the Data Dictionary.",
+      "what": "Document Totals and Copy Document Mgt. get sales tax and retention procedures. Adds NA helpers, data dictionary report and DIOT data classification.",
       "why": null,
       "objects": [
         "codeunit/57",
         "codeunit/6620",
         "codeunit/1814",
         "page/1803",
-        "codeunit/10025",
+        "codeunit/1752",
         "codeunit/10202",
-        "report/10315",
-        "codeunit/1752"
+        "table/10040",
+        "report/10315"
       ]
     },
     {
       "area": "Peppol",
-      "what": "Adds a North America PEPPOL 3.0 format with install, upgrade and subscriber codeunits.",
+      "what": "PEPPOL 3.0 format for North America with install, upgrade and subscriber codeunits.",
       "why": null,
       "objects": [
         "codeunit/37350",
-        "codeunit/37353",
         "enumextension/37350",
+        "codeunit/37353",
         "codeunit/37351",
         "codeunit/37352"
       ]
     },
     {
       "area": "IO",
-      "what": "Data Exch. Def gets EFT payment procedures and the definition type enum is extended. Config. Setup gets Tax Area Code.",
+      "what": "Data Exch. Def gets procedures to update EFT payment codeunits and check EFT export file type. Config. Setup gets Tax Area Code.",
       "why": null,
       "objects": [
         "table/1222",
-        "enum/1222",
         "table/1224",
-        "table/8627"
-      ]
-    },
-    {
-      "area": "Microsoft",
-      "what": "Holds B10 Adjustment objects and the Declaration 347 and 349 label reports.",
-      "why": null,
-      "objects": [
-        "table/10240",
-        "page/10240",
-        "report/14022",
-        "report/14023"
+        "table/8627",
+        "enum/1222"
       ]
     },
     {
       "area": "HumanResources",
-      "what": "Employee gets RFC No. and License No. Human Resources and Payroll role centers are added.",
+      "what": "Employee gets RFC No. and License No. fields. Adds HR and Payroll role centers.",
       "why": null,
       "objects": [
         "table/5200",
         "page/36600",
         "page/36601"
-      ]
-    },
-    {
-      "area": "ExpenseAgent",
-      "what": "Adds an Expense Event Subscriber for the US.",
-      "why": null,
-      "objects": [
-        "codeunit/6913"
       ]
     },
     {
@@ -297,31 +263,48 @@
       "objects": [
         "table/5600"
       ]
+    },
+    {
+      "area": "ExpenseAgent",
+      "what": "Expense event subscriber for the US.",
+      "why": null,
+      "objects": [
+        "codeunit/6913"
+      ]
+    },
+    {
+      "area": "Microsoft",
+      "what": "Adds B10 adjustments and Spanish declaration label reports.",
+      "why": null,
+      "objects": [
+        "table/10240",
+        "page/10240",
+        "report/14022",
+        "report/14023"
+      ]
+    },
+    {
+      "area": "(no namespace)",
+      "what": "Bank rec and deposit permission sets, CFDI subject to tax objects, role profiles, bank reconciliation report and upgrade codeunits.",
+      "why": null,
+      "objects": [
+        "report/10408",
+        "codeunit/10124",
+        "table/27008",
+        "permissionset/27004",
+        "permissionset/27002",
+        "profile/credit manager",
+        "xmlport/27008",
+        "enum/27030"
+      ]
     }
   ],
   "learn_pages_used": 15,
   "prompt_version": 2,
-  "at": "2026-11-28T00:53:50.547Z",
+  "at": "2026-11-30T11:04:17.494Z",
   "llm": {
     "model": "claude-sonnet-5-5",
-    "cached": false,
-    "cost_usd": 0.277976
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-28T00:54:22.236Z",
-    "verdict": "fix",
-    "issues": [
-      "Overview claims the US layer 'replaces the W1 VAT model with sales tax'. The input does not support this: Tax Area, Tax Jurisdiction and Tax Detail are W1 objects that the US changes, and VAT objects are still extended (VAT in Use on General Ledger Setup, new fields on VAT Posting Setup). Reworded as adding sales tax on top of the W1 tax tables.",
-      "Overview calls 5988 (Serv-Documents Mgt.) a posting codeunit that posts sales tax to the G/L. The input shows it gaining sales tax events and procedures; the service G/L posting event is in Serv-Posting Journals Mgt. (5987). Reworded to be precise.",
-      "Small point: unrealized sales tax procedures in Gen. Jnl.-Post Line are named as VAT procedures (CustUnrealizedVAT, VendUnrealizedVAT). The key point is acceptable as written."
-    ],
-    "input_hash": "7d5786dc239050e8c5409a8e4f6596cd4be106a93c2abecf2a3295885ee34cb0",
-    "cost_usd": 0.497916,
-    "applied": [
-      "overview"
-    ],
-    "rejected_edits": []
+    "cached": true,
+    "cost_usd": null
   }
 }

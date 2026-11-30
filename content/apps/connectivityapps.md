@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 313bda872c7debd0a96884a59e76f6e1c1f4d82fa29687f39ffef6aef141d9a3
+  input_hash: c74d8425a2a09a2147ef02c64b387521a75913c41844764fcbf12b91b3b874ed
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ConnectivityApps/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ConnectivityApps/app
     title: src/Apps/W1/ConnectivityApps/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -164,4 +164,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 20351 | [Connectivity Apps - Read](../objects/permissionset/20351.md) |  |
 | 20352 | [Connectivity Apps - Objects](../objects/permissionset/20352.md) |  |
 
-Source: [src/Apps/W1/ConnectivityApps/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ConnectivityApps/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ConnectivityApps/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ConnectivityApps/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

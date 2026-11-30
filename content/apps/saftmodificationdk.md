@@ -2,7 +2,7 @@
 id: app/saftmodificationdk
 type: app
 title: SAFTModificationDK
-summary: "SAFTModificationDK (Microsoft.Finance): 23 objects in BC29 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 enum extensions, ...); no Learn hub documents its objects yet."
+summary: "SAFTModificationDK (Microsoft.Finance): 23 objects in BC29-30 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 enum extensions, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:58:16.514Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b02f689592cbd4bacb376b197c31b03b1b00830f6cbf89732f030e2eaa0afdcd
+  input_hash: 1a509098576d43d3f0892013817d961cb67a98e5ce6e9a95e6c4778a04745c23
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/SAFTModificationDK/app
-    title: src/Apps/W1/SAFTModificationDK/app (releases/29.x)
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SAFTModificationDK/app
+    title: src/Apps/W1/SAFTModificationDK/app (main)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -63,6 +63,7 @@ app: SAFTModificationDK
 namespace_root: Microsoft.Finance
 present_in:
   - "29"
+  - "30"
 counts:
   objects: 23
   by_type:
@@ -80,9 +81,9 @@ counts:
 
 # SAFTModificationDK
 
-> SAFTModificationDK (Microsoft.Finance): 23 objects in BC29 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 enum extensions, ...); no Learn hub documents its objects yet.
+> SAFTModificationDK (Microsoft.Finance): 23 objects in BC29-30 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 enum extensions, ...); no Learn hub documents its objects yet.
 
-First-party app · folder `src/Apps/W1/SAFTModificationDK/app` · namespace `Microsoft.Finance` · BC29 · system finance · facts from the code pillar and the joins, nothing machine-written
+First-party app · folder `src/Apps/W1/SAFTModificationDK/app` · namespace `Microsoft.Finance` · BC29-30 · system finance · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
@@ -146,4 +147,4 @@ First-party app · folder `src/Apps/W1/SAFTModificationDK/app` · namespace `Mic
 | 13696 | [INTELLIGENT CLOUD - SAF-T DK](../objects/permissionsetextension/13696.md) |  |
 | 13697 | [LOCAL - SAF-T DK](../objects/permissionsetextension/13697.md) |  |
 
-Source: [src/Apps/W1/SAFTModificationDK/app](https://github.com/microsoft/BCApps/tree/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/SAFTModificationDK/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SAFTModificationDK/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SAFTModificationDK/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -1,6 +1,6 @@
 # BC Observatory: Page objects
 
-4341 objects, by id.
+4361 objects, by id.
 
 - [Page 1 "Company Information"](1.md): Base Application
 - [Page 3 "Sales Stats. Per Period"](3.md): Base Application
@@ -1229,6 +1229,7 @@
 - [Page 1996 "Guided Experience Item List"](1996.md): System Application
 - [Page 1997 "Checklist Resurfacing"](1997.md): System Application
 - [Page 1998 "Guided Experience Item Cleanup"](1998.md): System Application
+- [Page 1999 "Early Access Feature Details"](1999.md): System Application
 - [Page 2011 "Entity Text Factbox Part"](2011.md): System Application
 - [Page 2020 "Image Analysis Setup"](2020.md): Base Application
 - [Page 2021 "Office Attachments"](2021.md): Base Application
@@ -1322,9 +1323,15 @@
 - [Page 3311 "PA MLLM Setup"](3311.md): PayablesAgent, obsolete 29.0
 - [Page 3312 "PA Agent Upload Task"](3312.md): PayablesAgent
 - [Page 3313 "PA Known Senders"](3313.md): PayablesAgent
+- [Page 3315 "PA V2 Preview Setup"](3315.md): PayablesAgent, obsolete 30.0
+- [Page 3316 "PA Work Item Pdf Preview"](3316.md): PayablesAgent
 - [Page 3318 "PA Trial Guide"](3318.md): PayablesAgent
 - [Page 3325 "PA Email Storage Cleanup"](3325.md): PayablesAgent
 - [Page 3326 "PA Email Duplicates"](3326.md): PayablesAgent
+- [Page 3333 "Payables Agent Work Items"](3333.md): PayablesAgent
+- [Page 3334 "PA Register Outcome"](3334.md): PayablesAgent
+- [Page 3337 "Payables Agent Role Center"](3337.md): PayablesAgent
+- [Page 3338 "PA Email Review"](3338.md): PayablesAgent
 - [Page 3563 "Allowed Languages"](3563.md): System Application
 - [Page 3712 "Translation"](3712.md): System Application
 - [Page 3731 "Product Video Topics"](3731.md): Base Application
@@ -1360,6 +1367,10 @@
 - [Page 4052 "GP Set All Dimensions Dialog"](4052.md): HybridGP
 - [Page 4100 "Hist. Migration Errors"](4100.md): HybridGP
 - [Page 4101 "Hist. Migration Status Factbox"](4101.md): HybridGP
+- [Page 4160 "Business Skills"](4160.md): System Application
+- [Page 4161 "Business Skill Card"](4161.md): System Application
+- [Page 4162 "Bus Skill Content Versions"](4162.md): System Application
+- [Page 4163 "Business Skill Content Part"](4163.md): System Application
 - [Page 4300 "Agent Task List"](4300.md): System Application
 - [Page 4301 "Agent Task Message List"](4301.md): System Application
 - [Page 4303 "Agent Task Log Entry List"](4303.md): System Application
@@ -1404,6 +1415,7 @@
 - [Page 4361 "Agent Task Templates"](4361.md): AgentDesignExperience
 - [Page 4362 "Agent Task Log Entry Instr"](4362.md): AgentDesignExperience
 - [Page 4363 "Agent Instruction Editor"](4363.md): AgentDesignExperience
+- [Page 4394 "Custom Agent Markdown Part"](4394.md): AgentDesignExperience
 - [Page 4400 "SOA Setup"](4400.md): SalesOrderAgent
 - [Page 4401 "SOA Role Center"](4401.md): SalesOrderAgent
 - [Page 4402 "SOA KPI"](4402.md): SalesOrderAgent
@@ -2791,6 +2803,12 @@
 - [Page 7416 "Item Excise Taxes"](7416.md): ExciseTaxes
 - [Page 7417 "Item Excise Tax API"](7417.md): ExciseTaxes
 - [Page 7418 "Excise Tax Rates"](7418.md): ExciseTaxes
+- [Page 7420 "Available Approvers API"](7420.md): ExpenseAgent
+- [Page 7421 "EA Card Receipt Data API"](7421.md): ExpenseAgent
+- [Page 7422 "EA Card Receipt Particip. API"](7422.md): ExpenseAgent
+- [Page 7423 "EA Card Receipt Items API"](7423.md): ExpenseAgent
+- [Page 7424 "EA Card Receipt VAT Spec. API"](7424.md): ExpenseAgent
+- [Page 7425 "EA Card Expense Matches API"](7425.md): ExpenseAgent
 - [Page 7429 "EA Corp Card Stmt. FactBox"](7429.md): ExpenseAgent
 - [Page 7430 "EA Corp Card Settlements"](7430.md): ExpenseAgent
 - [Page 7431 "EA Corp Card Cards"](7431.md): ExpenseAgent
@@ -3684,6 +3702,8 @@
 - [Page 20575 "Subc. Standard Task Comments"](20575.md): Subcontracting
 - [Page 20576 "Subc. Routing Comments"](20576.md): Subcontracting
 - [Page 20577 "Subc. Prod. Rtng. Comments"](20577.md): Subcontracting
+- [Page 20580 "Subc. Order Summary FactBox"](20580.md): Subcontracting
+- [Page 20581 "Subc. Summary Invoice Lines"](20581.md): Subcontracting
 - [Page 20600 "Assisted Setup BF"](20600.md): BasicExperience
 - [Page 20766 "APIV2 Expanded Permission Sets"](20766.md): APIV2
 - [Page 20767 "APIV2 - Access Control"](20767.md): APIV2

@@ -14,17 +14,17 @@ review:
   at: "2026-11-08T00:46:10.894Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: ce2be7376cafcf50a0038833c6c5a06156ce8121171014ae8b393fb3cede6b9d
+  input_hash: 665dedbb96543f59b82e50055c8f25e2b11126d9d8afe8ba9a8656ab5efbff8e
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-de
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -618,6 +618,6 @@ Objects: [codeunit/11501 "GeneralMgt"](../objects/codeunit/11501-de.md) (own).
 
 ## Other versions
 
-- BC30: 284 objects differ from W1 (92 fields, 4 events added)
+- BC30: 285 objects differ from W1 (92 fields, 4 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

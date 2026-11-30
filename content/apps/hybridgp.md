@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-21T00:50:16.968Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0383109f5093260f903a5f2822d92dc77c02027dbd15b3c668babe989f0b5bd8
+  input_hash: 241bafd5fcd222264857f6a85c7e0467fdae985867c8139aafaf1d92dfdb5a1d
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/HybridGP/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridGP/app
     title: src/Apps/W1/HybridGP/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -408,4 +408,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4027 | [D365 TEAM MEMBER - HGP](../objects/permissionsetextension/4027.md) |  |
 | 4028 | [INTELLIGENT CLOUD - HGP](../objects/permissionsetextension/4028.md) |  |
 
-Source: [src/Apps/W1/HybridGP/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/HybridGP/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/HybridGP/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridGP/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

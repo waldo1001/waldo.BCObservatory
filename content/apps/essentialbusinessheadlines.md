@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 14991a3623d975f730b4c5f47318db513f2fa635a44385cbb8d61dad227f79dc
+  input_hash: 763733740ff0786c9111b4fbba7067fbadc10d26494c4af46447b65e137df014
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/EssentialBusinessHeadlines/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/EssentialBusinessHeadlines/app
     title: src/Apps/W1/EssentialBusinessHeadlines/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -162,4 +162,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 30958 | [D365 TEAM MEMBER - Essential Business Headlines](../objects/permissionsetextension/30958.md) |  |
 | 37050 | [D365 BUS PREMIUM - Essential Business Headlines](../objects/permissionsetextension/37050.md) |  |
 
-Source: [src/Apps/W1/EssentialBusinessHeadlines/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/EssentialBusinessHeadlines/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/EssentialBusinessHeadlines/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/EssentialBusinessHeadlines/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

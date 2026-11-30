@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -45,6 +45,7 @@ links:
     - video/mS6NDhj20yI
   posts:
     - post/thinkaboutit-be/7813
+    - post/yzhums-com/63735
   guidelines: []
 learn_toc_path:
   - Integration
@@ -57,7 +58,7 @@ coverage:
   learn: 2
   code: 0
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 45ea8e5914f82b3e0f0eb2aa15e40f00f0aaae204120c7e6916381e5025bf59a
@@ -98,6 +99,7 @@ Start with the Word templates page if you need mail merge for communication. Sta
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "improved Word add-in with a redesigned data picker; company-level default document language"
+- [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../../posts/yzhums-com/63735.md) (community post): "storing document attachments outside the database without customization"
 - [What's New: Enhanced Document Reporting (2026 release wave 1)](../../../../videos/mS6NDhj20yI.md) (video): "word add-in; data picker; document layout; multi-language documents"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

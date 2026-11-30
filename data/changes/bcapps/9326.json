@@ -460,8 +460,206 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/permissions/DepDiffFIObjects.PermissionSetExt.al",
+        "status": "added",
+        "key": "permissionsetextension/13485",
+        "type": "permissionsetextension",
+        "id": 13485,
+        "name": "Dep Diff FI - Objects",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "permissionsetextension/13485-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIDataClass.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13482",
+        "type": "codeunit",
+        "id": 13482,
+        "name": "Dep Diff FI Data Class.",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13482-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIFeatureDataUpd.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13468",
+        "type": "codeunit",
+        "id": 13468,
+        "name": "Dep Diff FI Feature Data Upd.",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13468-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIHelperProcedures.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13481",
+        "type": "codeunit",
+        "id": 13481,
+        "name": "Dep Diff FI Helper Procedures",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13481-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFISetup.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13483",
+        "type": "codeunit",
+        "id": 13483,
+        "name": "Dep Diff FI Setup",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13483-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFISubscribers.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13467",
+        "type": "codeunit",
+        "id": 13467,
+        "name": "Dep Diff FI Subscribers",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13467-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIUpgradeTag.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13476",
+        "type": "codeunit",
+        "id": 13476,
+        "name": "Dep Diff FI Upgrade Tag",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13476-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/FIDepreciationDiffFeature.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/13466",
+        "type": "codeunit",
+        "id": 13466,
+        "name": "FI Depreciation Diff. Feature",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "codeunit/13466-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/EnumExtensions/DeprDiffFIFeatureToUpdate.EnumExt.al",
+        "status": "added",
+        "key": "enumextension/13474",
+        "type": "enumextension",
+        "id": 13474,
+        "name": "Depr Diff FI Feature To Update",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "enumextension/13474-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/FAPostingGroupCardDeprDiff.PageExt.al",
+        "status": "added",
+        "key": "pageextension/13472",
+        "type": "pageextension",
+        "id": 13472,
+        "name": "FA Posting Group Card DeprDiff",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "pageextension/13472-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/FAPostingGroupsDeprDiffFI.PageExt.al",
+        "status": "added",
+        "key": "pageextension/13473",
+        "type": "pageextension",
+        "id": 13473,
+        "name": "FA Posting Groups DeprDiff FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "pageextension/13473-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/FinanceManagerRCDeprDiffFI.PageExt.al",
+        "status": "added",
+        "key": "pageextension/13480",
+        "type": "pageextension",
+        "id": 13480,
+        "name": "Finance Manager RC DeprDiff FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "pageextension/13480-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/SourceCodeSetupDeprDiffPg.PageExt.al",
+        "status": "added",
+        "key": "pageextension/13479",
+        "type": "pageextension",
+        "id": 13479,
+        "name": "Source Code Setup DeprDiff Pg",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "pageextension/13479-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Reports/CalcandPostDeprDiffFI.Report.al",
+        "status": "added",
+        "key": "report/13478",
+        "type": "report",
+        "id": 13478,
+        "name": "Calc. and Post Depr. Diff. FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "report/13478-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/TableExtensions/FALedgerEntryDeprDiffFI.TableExt.al",
+        "status": "added",
+        "key": "tableextension/13470",
+        "type": "tableextension",
+        "id": 13470,
+        "name": "FA Ledger Entry DeprDiff FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "tableextension/13470-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/TableExtensions/FAPostingGroupDeprDiffFI.TableExt.al",
+        "status": "added",
+        "key": "tableextension/13469",
+        "type": "tableextension",
+        "id": 13469,
+        "name": "FA Posting Group DeprDiff FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "tableextension/13469-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/TableExtensions/SourceCodeSetupDeprDiffFI.TableExt.al",
+        "status": "added",
+        "key": "tableextension/13471",
+        "type": "tableextension",
+        "id": 13471,
+        "name": "Source Code Setup DeprDiff FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "tableextension/13471-fi"
+      },
+      {
+        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Tables/DeprDiffPostingBufferFI.Table.al",
+        "status": "added",
+        "key": "table/13477",
+        "type": "table",
+        "id": 13477,
+        "name": "Depr. Diff. Posting Buffer FI",
+        "app": "DepreciationDifferencesFI",
+        "cc": "fi",
+        "page": "table/13477-fi"
+      },
       {
         "path": "src/Apps/W1/HybridBCLast/app/src/codeunits/TableAndFieldMoveMappings.Codeunit.al",
         "status": "modified",
@@ -640,102 +838,12 @@
         "reason": "not-in-snapshot"
       },
       {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/permissions/DepDiffFIObjects.PermissionSetExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIDataClass.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIFeatureDataUpd.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIHelperProcedures.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFISetup.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFISubscribers.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/DepDiffFIUpgradeTag.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/FIDepreciationDiffFeature.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
         "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/InstallDepreciationDiffFI.Codeunit.al",
         "status": "added",
         "reason": "not-in-snapshot"
       },
       {
         "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Codeunits/UpgradeDepreciationDiffFI.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/EnumExtensions/DeprDiffFIFeatureToUpdate.EnumExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/FAPostingGroupCardDeprDiff.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/FAPostingGroupsDeprDiffFI.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/FinanceManagerRCDeprDiffFI.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/PageExtensions/SourceCodeSetupDeprDiffPg.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Reports/CalcandPostDeprDiffFI.Report.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/TableExtensions/FALedgerEntryDeprDiffFI.TableExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/TableExtensions/FAPostingGroupDeprDiffFI.TableExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/TableExtensions/SourceCodeSetupDeprDiffFI.TableExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/FI/DepreciationDifferencesFI/app/src/Tables/DeprDiffPostingBufferFI.Table.al",
         "status": "added",
         "reason": "not-in-snapshot"
       },
@@ -764,10 +872,12 @@
   "systems": [
     "fixed-assets",
     "administration",
-    "platform"
+    "platform",
+    "finance"
   ],
   "apps": [
     "Base Application",
+    "DepreciationDifferencesFI",
     "HybridBCLast"
   ]
 }

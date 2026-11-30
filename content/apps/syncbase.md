@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a0f20011fba73150babdda3438885aceba8e9e07f8fe8c397a6b1c38904ac50e
+  input_hash: 7a04e442d6628d7351604c7b3ee72eaccaf1074b19b58f3f6bf6062955f2b91b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SyncBase/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SyncBase/app
     title: src/Apps/W1/SyncBase/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -71,4 +71,4 @@ First-party app · folder `src/Apps/W1/SyncBase/app` · namespace `Microsoft.Int
 | 2401 | [Sync Change](../objects/table/2401.md) |  |
 | 2402 | [Sync Mapping](../objects/table/2402.md) |  |
 
-Source: [src/Apps/W1/SyncBase/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SyncBase/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SyncBase/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SyncBase/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a3f9d96e386cb4b0a7bf294031e3d56aa434b027c4227afca27bd46b2992bfcf
+  input_hash: 699847783b9a31dfc74e7693251e704faf9e6db0436c79a03c760cd350ad96f9
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/INTaxEngine/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/INTaxEngine/app
     title: src/Apps/W1/INTaxEngine/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -611,4 +611,4 @@ First-party app · folder `src/Apps/W1/INTaxEngine/app` · namespace `Microsoft.
 |---|---|---|
 |  | [Tax Information Addin](../objects/controladdin/tax-information-addin.md) |  |
 
-Source: [src/Apps/W1/INTaxEngine/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/INTaxEngine/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/INTaxEngine/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/INTaxEngine/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

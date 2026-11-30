@@ -138,7 +138,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/W1/AgentDesignExperience/app/CustomAgent/Import/AgentImportBuffer.Table.al",
@@ -263,6 +263,17 @@
         "page": "page/4353"
       },
       {
+        "path": "src/Apps/W1/AgentDesignExperience/app/CustomAgent/Setup/Instructions/CustomAgentMarkdownPart.Page.al",
+        "status": "added",
+        "key": "page/4394",
+        "type": "page",
+        "id": 4394,
+        "name": "Custom Agent Markdown Part",
+        "app": "AgentDesignExperience",
+        "cc": "w1",
+        "page": "page/4394"
+      },
+      {
         "path": "src/Apps/W1/AgentDesignExperience/app/InstructionEditor/AgentInstructionEditor.Page.al",
         "status": "modified",
         "key": "page/4363",
@@ -274,13 +285,7 @@
         "page": "page/4363"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/AgentDesignExperience/app/CustomAgent/Setup/Instructions/CustomAgentMarkdownPart.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

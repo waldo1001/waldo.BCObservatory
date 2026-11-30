@@ -14,17 +14,17 @@ review:
   at: "2026-10-23T23:41:34.588Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: fb84ed0eb6d9ed43d60bd2152e5a8a230dab69fa63aa314d534d9c6cc76f65e6
+  input_hash: 8b34954094ef31925bfef4ec0fef77133213cfba91fedbce23cbc1e68db63f1c
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-fr
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -669,6 +669,6 @@ Objects: [table/5200 "Employee"](../objects/table/5200.md).
 
 ## Other versions
 
-- BC30: 353 objects differ from W1 (78 fields, 10 events added)
+- BC30: 354 objects differ from W1 (78 fields, 10 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

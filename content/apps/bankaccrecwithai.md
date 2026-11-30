@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9bf80fb2f51e4b2aa494fe83afd5c6705ad265e27e8c9c47f7a48d5bf5b24b38
+  input_hash: bf8f12e35aa4ac37d34e4c1e521d41a5bb879dc58148b2cb7b373fc72d2a966c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/BankAccRecWithAI/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/BankAccRecWithAI/app
     title: src/Apps/W1/BankAccRecWithAI/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -113,4 +113,4 @@ First-party app · folder `src/Apps/W1/BankAccRecWithAI/app` · namespace `Micro
 |---|---|---|
 | 7250 | [Bank Rec. Copilot Capability](../objects/enumextension/7250.md) |  |
 
-Source: [src/Apps/W1/BankAccRecWithAI/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/BankAccRecWithAI/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/BankAccRecWithAI/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/BankAccRecWithAI/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

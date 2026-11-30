@@ -423,7 +423,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/EETManagementHandlerCZZ.Codeunit.al",
@@ -457,6 +457,17 @@
         "app": "CashDeskLocalization",
         "cc": "cz",
         "page": "codeunit/31083-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CashDeskLocalization/app/Src/Enums/CashDocumentAmountTypeCZP.Enum.al",
+        "status": "added",
+        "key": "enum/11737",
+        "type": "enum",
+        "id": 11737,
+        "name": "Cash Document Amount Type CZP",
+        "app": "CashDeskLocalization",
+        "cc": "cz",
+        "page": "enum/11737-cz"
       },
       {
         "path": "src/Apps/CZ/CashDeskLocalization/app/Src/Pages/CashDeskEventsCZP.Page.al",
@@ -690,6 +701,17 @@
         "page": "codeunit/31016-cz"
       },
       {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Enums/EETMessageLogLevelCZL.Enum.al",
+        "status": "added",
+        "key": "enum/11748",
+        "type": "enum",
+        "id": 11748,
+        "name": "EET Message Log Level CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "enum/11748-cz"
+      },
+      {
         "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/AccountantCZRoleCenterCZL.Page.al",
         "status": "modified",
         "key": "page/31210",
@@ -699,6 +721,17 @@
         "app": "CoreLocalizationPack",
         "cc": "cz",
         "page": "page/31210-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETActivitiesCZL.Page.al",
+        "status": "added",
+        "key": "page/11706",
+        "type": "page",
+        "id": 11706,
+        "name": "EET Activities CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "page/11706-cz"
       },
       {
         "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETBusinessPremisesCZL.Page.al",
@@ -866,6 +899,17 @@
         "page": "table/31127-cz"
       },
       {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Tables/EETCueCZL.Table.al",
+        "status": "added",
+        "key": "table/11725",
+        "type": "table",
+        "id": 11725,
+        "name": "EET Cue CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "table/11725-cz"
+      },
+      {
         "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Tables/EETEntryCZL.Table.al",
         "status": "modified",
         "key": "table/31128",
@@ -901,32 +945,12 @@
     ],
     "unjoined": [
       {
-        "path": "src/Apps/CZ/CashDeskLocalization/app/Src/Enums/CashDocumentAmountTypeCZP.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
         "path": "src/Apps/CZ/ContosoCoffeeDemoDatasetCZ/app/DemoData/ContosoCZLocalization.Codeunit.al",
         "status": "modified",
         "reason": "not-in-snapshot"
       },
       {
         "path": "src/Apps/CZ/ContosoCoffeeDemoDatasetCZ/app/DemoData/Foundation/1. Setup Data/CreateCueSetupCZ.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Enums/EETMessageLogLevelCZL.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETActivitiesCZL.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Tables/EETCueCZL.Table.al",
         "status": "added",
         "reason": "not-in-snapshot"
       }

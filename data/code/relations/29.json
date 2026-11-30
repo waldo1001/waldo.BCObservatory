@@ -2,11 +2,11 @@
   "inputs": [
     7,
     [
-      "baedf68df311071024c0711fde8b1fbac33ec290",
-      "4",
+      "0dc52b8d714a7f2d847ee8414cac3108b663d9aa",
+      "5",
       9478,
-      "baedf68df311071024c0711fde8b1fbac33ec290",
-      "4",
+      "0dc52b8d714a7f2d847ee8414cac3108b663d9aa",
+      "5",
       7079
     ]
   ],
@@ -153359,6 +153359,13 @@
         ]
       }
     },
+    "codeunit/5389": {
+      "OnDefineDeferralAccountNo": {
+        "kind": "integration",
+        "obsolete": "Pending 28.0",
+        "subs": []
+      }
+    },
     "codeunit/5400": {
       "OnAfterCalcAvailableQty": {
         "kind": "integration",
@@ -171857,6 +171864,16 @@
       "OnBeforeSendDocument": {
         "kind": "integration",
         "obsolete": null,
+        "subs": []
+      },
+      "OnCancelEDocumentReturnsFalse": {
+        "kind": "integration",
+        "obsolete": "Pending 26.0",
+        "subs": []
+      },
+      "OnGetEDocumentApprovalReturnsFalse": {
+        "kind": "integration",
+        "obsolete": "Pending 26.0",
         "subs": []
       }
     },
@@ -294978,7 +294995,7 @@
     "unresolved_ambiguous": 76,
     "subscribes": 5200,
     "edges": 20705,
-    "published_events": 26341,
+    "published_events": 26344,
     "dead_events": 22509
   }
 }

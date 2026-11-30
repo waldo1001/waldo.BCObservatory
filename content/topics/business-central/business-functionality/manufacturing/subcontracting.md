@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:24:24.212Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,7 +74,8 @@ links:
   videos:
     - video/nb_a42dmSqE
     - video/QdWPlIV3Avk
-  posts: []
+  posts:
+    - post/olofsimren-com/3928
   guidelines: []
   changes:
     - change/bcapps/10080
@@ -152,7 +153,7 @@ coverage:
   learn: 5
   code: 6
   video: 2
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 50
@@ -270,6 +271,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9797 Bug 641388: Fix WIP transfer remainder over-creation when open line quantity is reduced](../../../../changes/bcapps/9797.md) (code change): "Fix WIP transfer remainder over-creation when open line quantity is reduced"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Subcontracting app now includes a three-step assisted setup wizard"
 - [#9892 [main] Bug 644283: Renumber Subcontracting app object ids as it clashes with partner range](../../../../changes/bcapps/9892.md) (code change): "Subcontracting app object IDs renumbered to avoid clashing"
+- [Business Central Case Study: Engineer-to-Order Manufacturing at Zook](../../../../posts/olofsimren-com/3928.md) (community post): "custom configurator, certificate automation, a tool for merging data across environments"
 - [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "New global subcontracting app; Italian subcontracting migration app"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../../videos/QdWPlIV3Avk.md) (video): "Subcontracting extension; Component supply method; Vendor location tracking"
 

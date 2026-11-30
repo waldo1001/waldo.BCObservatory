@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,12 +70,13 @@ links:
   localizations: []
   videos:
     - video/DRUr4byy8xQ
+    - video/QK-Qsh_6YL4
     - video/UQmuMPRlHek
   posts:
+    - post/aardvarklabs-blog/3496
     - post/bertverbeek-nl/1263
     - post/demiliani-com/13755
     - post/demiliani-com/15935
-    - post/katson-com/5026
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-45-hide-agents-icon--83847372e0
     - post/wingate365-com/https-blog-wingate365-com-2025-12-ask-ai-about-dynamics-licensing-html--28d5fb7f97
     - post/yzhums-com/67462
@@ -103,7 +104,7 @@ children: []
 coverage:
   learn: 5
   code: 3
-  video: 2
+  video: 3
   blog: 14
   guideline: 0
 bc_forms:
@@ -156,10 +157,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12810 ExpenseAgent-CAUS-default-VAT-setup-fails](../../../changes/bcapps/12810.md) (code change): "Changes the Create Expense VAT Rates codeunit and the Expense Agent Setup table"
 - [#14218 Show notification only to super users in env. where copilot substitution suggestion was used](../../../changes/bcapps/14218.md) (code change): "notification about retired Copilot item substitution suggestions now appears only"
 - [#14329 Optimizing check for PA eligibility](../../../changes/bcapps/14329.md) (code change): "Speeds up opening the Purchase Invoice page and the agent runtime eligibility check"
+- [Maximizing Productivity with Copilot Cowork Skills](../../../posts/aardvarklabs-blog/3496.md) (community post): "Maximizing Productivity with Copilot Cowork Skills"
 - [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
 - [Dynamics 365 Business Central agents: announcing new updates.](../../../posts/demiliani-com/13755.md) (community post): "GPT-5.3-chat becomes the default Copilot model, rolling out gradually across regions"
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../../posts/demiliani-com/15935.md) (community post): "Copilot features in Dynamics 365 Business Central may move prompts across geographies"
-- [How to Connect Business Central MCP to Claude Desktop](../../../posts/katson-com/5026.md) (community post): "AI agents like Claude access Business Central data through a desktop client"
 - [BC Friday Tips #45 Hide Agents Icon](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-45-hide-agents-icon--83847372e0.md) (community post): "hide the Agents icon by going to Copilot & agent capabilities"
 - [Ask AI about Dynamics Licensing](../../../posts/wingate365-com/https-blog-wingate365-com-2025-12-ask-ai-about-dynamics-licensing-html--28d5fb7f97.md) (community post): "Copilot Credits, a consumption currency pooled per tenant"
 - [Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)](../../../posts/yzhums-com/67462.md) (community post): "Billing Type column on the Copilot and Agent Capabilities page"
@@ -171,6 +172,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies](../../../posts/yzhums-com/74703.md) (community post): "controls for managing Copilot and agent data movement across Azure geographies"
 - [Dynamics 365 Business Central: How to turn off feedback on AI-generated content](../../../posts/yzhums-com/76396.md) (community post): "Administrators can disable Copilot feedback controls in Business Central"
 - [Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)](../../../videos/DRUr4byy8xQ.md) (video): "Agent access control; permissions; profiles; Sales Order Agent"
+- [Copilot Completing Time Sheets by Pryme Global](../../../videos/QK-Qsh_6YL4.md) (video): "Copilot time sheet completion; Calendar view for time sheets"
 - [What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)](../../../videos/UQmuMPRlHek.md) (video): "Copilot setup; ai capabilities; data governance; azure openai; regional availability"
 
 ## Business Central pages and reports

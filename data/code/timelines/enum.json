@@ -5450,8 +5450,16 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
-      "obsoleted": [],
+      "changed": [
+        "30"
+      ],
+      "obsoleted": [
+        {
+          "version": "30",
+          "state": "Pending",
+          "tag": "30.0"
+        }
+      ],
       "removed": null
     },
     "2505": {
@@ -5467,8 +5475,16 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
-      "obsoleted": [],
+      "changed": [
+        "30"
+      ],
+      "obsoleted": [
+        {
+          "version": "30",
+          "state": "Pending",
+          "tag": "30.0"
+        }
+      ],
       "removed": null
     },
     "2610": {

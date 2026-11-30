@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,7 +204,6 @@ links:
   videos:
     - video/fdzTWZyT6mI
     - video/MWXwtRr6-Wk
-    - video/whtP2i7zeso
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825
     - post/thedynamicsexplorer-com/9815
@@ -262,7 +261,7 @@ children:
 coverage:
   learn: 15
   code: 60
-  video: 3
+  video: 2
   blog: 2
   guideline: 0
 bc_forms:
@@ -427,7 +426,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central – How to change the VAT amount on a Purchase Invoice or Purchase Order](../../../../posts/thedynamicsexplorer-com/9815.md) (community post): "Adjusting VAT amounts on purchase invoices and orders when Business Central's calculations differ"
 - [Introducing: Multiple VAT Numbers for Customers (2024 release wave 2)](../../../../videos/fdzTWZyT6mI.md) (video): "Multiple VAT Numbers for Customers (2024 release wave 2). Topics: multiple vat numbers; customers; vat registration"
 - [What's New: VAT Date in Business Central (2023 release wave 2)](../../../../videos/MWXwtRr6-Wk.md) (video): "VAT Date in Business Central; VAT Date field; VAT setup"
-- [What's New: Enhancements in Intrastat (2025 release wave 1)](../../../../videos/whtP2i7zeso.md) (video): "Enhancements in Intrastat; mandatory fields; vat numbers; regulatory compliance"
 
 ## Business Central pages and reports
 

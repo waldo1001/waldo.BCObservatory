@@ -109,8 +109,30 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcOrderSummaryFactBox.Page.al",
+        "status": "added",
+        "key": "page/20580",
+        "type": "page",
+        "id": 20580,
+        "name": "Subc. Order Summary FactBox",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "page/20580"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcOrderSummaryMgmt.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/20580",
+        "type": "codeunit",
+        "id": 20580,
+        "name": "Subc. Order Summary Mgmt.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20580"
+      },
       {
         "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcRelProdOrder.PageExt.al",
         "status": "modified",
@@ -121,6 +143,28 @@
         "app": "Subcontracting",
         "cc": "w1",
         "page": "pageextension/20504"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcSummaryInvoiceLines.Page.al",
+        "status": "added",
+        "key": "page/20581",
+        "type": "page",
+        "id": 20581,
+        "name": "Subc. Summary Invoice Lines",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "page/20581"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcSummaryReceiptLines.PageExt.al",
+        "status": "added",
+        "key": "pageextension/20580",
+        "type": "pageextension",
+        "id": 20580,
+        "name": "Subc. Summary Receipt Lines",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "pageextension/20580"
       },
       {
         "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
@@ -134,28 +178,7 @@
         "page": "permissionset/20501"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcOrderSummaryFactBox.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcOrderSummaryMgmt.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcSummaryInvoiceLines.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcSummaryReceiptLines.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "manufacturing"

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 38436397d790addc691519c87b32ae361b5df70b5727319bd0173321a8f42bf3
+  input_hash: 5423e3e82a8a3ab360462b6547030ad16c0bbf735303e31d12be3a057339b1e5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app
     title: src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -119,4 +119,4 @@ First-party app · folder `src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/ap
 |---|---|---|
 | 5212 | [Sust. Contoso Demo Data Module](../objects/enumextension/5212.md) |  |
 
-Source: [src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SustainabilityContosoCoffeeDemoDataset/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

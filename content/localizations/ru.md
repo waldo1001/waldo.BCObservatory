@@ -14,17 +14,17 @@ review:
   at: "2026-10-28T10:39:30.925Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 0088b0d9cdcc30fb22d786d5decd605ee09ee943303fb42d5a1c8b1ed78b4bf8
+  input_hash: c758ac1f46ea4657a98b971fa74a5e8972f653581ad8b865c7386c7e42621f78
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-ru
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -1346,6 +1346,6 @@ Objects: [pageextension/12420 "ReportSelectionProdOrderRU"](../objects/pageexten
 
 ## Other versions
 
-- BC30: 879 objects differ from W1 (1145 fields, 6 events added)
+- BC30: 880 objects differ from W1 (1145 fields, 53 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

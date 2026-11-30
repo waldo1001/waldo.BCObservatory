@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-07T00:56:27.777Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d468b58c750cd151c3392630bbe2d0e38352876dfc7539b69340c8c3ef667750
+  input_hash: 430d8a6297f50e6ea09893ae86c72af36fae785df8aaebe406a48a7dcc8160f7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Quality%20Management/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Quality%20Management/app
     title: src/Apps/W1/Quality Management/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -569,4 +569,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |---|---|---|
 |  | [Qlty. Manager](../objects/profile/qlty-manager.md) | Quality Manager |
 
-Source: [src/Apps/W1/Quality Management/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Quality%20Management/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Quality Management/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Quality%20Management/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

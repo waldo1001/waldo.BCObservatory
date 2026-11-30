@@ -2,7 +2,7 @@
 id: app/expenseagent
 type: app
 title: ExpenseAgent
-summary: "ExpenseAgent (Microsoft.ExpenseAgent): 487 objects in BC29-30 (177 pages, 101 codeunits, 68 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
+summary: "ExpenseAgent (Microsoft.ExpenseAgent): 499 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T00:54:34.767Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 13435c4210c59ac76da6fb8de44bf05dfadc5bfc7c6b3df805994bda135365a3
+  input_hash: c610edcf0c115426d0d0be0115d78290ed8d3f56d3eacff1f13738274182198b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ExpenseAgent/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ExpenseAgent/app
     title: src/Apps/W1/ExpenseAgent/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -87,16 +87,21 @@ links:
     - object/table/7105
     - object/table/7106
     - object/table/7108
+    - object/table/7420
     - object/table/7421
     - object/table/7422
     - object/table/7423
     - object/table/7424
     - object/table/7425
     - object/table/7426
+    - object/table/7427
     - object/table/7428
     - object/table/7429
     - object/table/7430
     - object/table/7431
+    - object/table/7432
+    - object/table/7433
+    - object/table/7434
     - object/table/7449
     - object/tableextension/6900
     - object/tableextension/6901
@@ -225,11 +230,6 @@ links:
     - object/page/7080
     - object/page/7081
     - object/page/7082
-    - object/page/7083
-    - object/page/7084
-    - object/page/7085
-    - object/page/7086
-    - object/page/7087
   features: []
   topics:
     - topic/business-central/business-functionality/expense-management-preview/set-up-expense-management
@@ -254,11 +254,11 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 487
+  objects: 499
   by_type:
-    page: 177
-    codeunit: 101
-    table: 68
+    page: 183
+    codeunit: 102
+    table: 73
     enum: 47
     entitlement: 25
     tableextension: 17
@@ -277,7 +277,7 @@ counts:
 
 # ExpenseAgent
 
-> ExpenseAgent (Microsoft.ExpenseAgent): 487 objects in BC29-30 (177 pages, 101 codeunits, 68 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
+> ExpenseAgent (Microsoft.ExpenseAgent): 499 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
 
 First-party app · folder `src/Apps/W1/ExpenseAgent/app` · namespace `Microsoft.ExpenseAgent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -294,9 +294,9 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-487 objects, by type.
+499 objects, by type.
 
-### Tables (68)
+### Tables (73)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -357,16 +357,21 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7105 | [Posted Exp. Policy Evaluation](../objects/table/7105.md) | Posted Expense Policy Evaluation |
 | 7106 | [Exp. Policy To Eval Buffer](../objects/table/7106.md) | Expense Policy To Evaluate Buffer |
 | 7108 | [Expense Vehicle Type](../objects/table/7108.md) | Vehicle Type |
+| 7420 | [EA Card Expense Match Buffer](../objects/table/7420.md) | Card Expense Match Buffer |
 | 7421 | [EA Corp Card](../objects/table/7421.md) | Corp Card |
 | 7422 | [EA Corp Card Statement](../objects/table/7422.md) | Corp Card Statement |
 | 7423 | [EA Corp Card Exception](../objects/table/7423.md) | Corp Card Exception |
 | 7424 | [EA Corp Card MCC Map](../objects/table/7424.md) | Corp Card MCC Map |
 | 7425 | [EA Corp Card Merchant Rule](../objects/table/7425.md) | Corp Card Merchant Rule |
 | 7426 | [EA Corp Card Provider](../objects/table/7426.md) | Corp Card Provider |
+| 7427 | [EA Card Receipt Data](../objects/table/7427.md) | Card Receipt Data |
 | 7428 | [EA Corp Card Trans](../objects/table/7428.md) | Corp Card Transaction |
 | 7429 | [EA Corp Card Trans Detail](../objects/table/7429.md) | Corp Card Transaction Detail |
 | 7430 | [EA Corp Card Settlement](../objects/table/7430.md) | Corp Card Settlement |
 | 7431 | [EA Corp Card Settlement Line](../objects/table/7431.md) | Corp Card Settlement Statement |
+| 7432 | [EA Card Receipt Participant](../objects/table/7432.md) | Card Receipt Participant |
+| 7433 | [EA Card Receipt Item](../objects/table/7433.md) | Card Receipt Item |
+| 7434 | [EA Card Receipt VAT Spec.](../objects/table/7434.md) | Card Receipt VAT Specification |
 | 7449 | [EA Expense Management Cue](../objects/table/7449.md) | Expense Management Cue |
 
 ### Table extensions (17)
@@ -391,7 +396,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7442 | [EA Bank Acc. Ledger Entry](../objects/tableextension/7442.md) |  |
 | 7443 | [EA Gen. Journal Line](../objects/tableextension/7443.md) |  |
 
-### Pages (177)
+### Pages (183)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -548,6 +553,12 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7140 | [Expense Alternate Approvers](../objects/page/7140.md) |  |
 | 7141 | [Expense Activities](../objects/page/7141.md) |  |
 | 7147 | [Exp. Alternate Approvers API](../objects/page/7147.md) |  |
+| 7420 | [Available Approvers API](../objects/page/7420.md) |  |
+| 7421 | [EA Card Receipt Data API](../objects/page/7421.md) |  |
+| 7422 | [EA Card Receipt Particip. API](../objects/page/7422.md) |  |
+| 7423 | [EA Card Receipt Items API](../objects/page/7423.md) |  |
+| 7424 | [EA Card Receipt VAT Spec. API](../objects/page/7424.md) |  |
+| 7425 | [EA Card Expense Matches API](../objects/page/7425.md) |  |
 | 7429 | [EA Corp Card Stmt. FactBox](../objects/page/7429.md) | Statement Reconciliation |
 | 7430 | [EA Corp Card Settlements](../objects/page/7430.md) | Corporate Card Settlements |
 | 7431 | [EA Corp Card Cards](../objects/page/7431.md) | Corporate Cards |
@@ -601,7 +612,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 6952 | [Expense Report Summary Page](../objects/report/6952.md) |  |
 | 6953 | [No Receipt Declaration](../objects/report/6953.md) |  |
 
-### Codeunits (101)
+### Codeunits (102)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -618,7 +629,6 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 6910 | [Expense Report](../objects/codeunit/6910.md) |  |
 | 6911 | [Expense Per Diem Calculation](../objects/codeunit/6911.md) |  |
 | 6912 | [Expense Auto Population](../objects/codeunit/6912.md) |  |
-| 6913 | [Expense Agent Quota Impl.](../objects/codeunit/6913.md) |  |
 | 6922 | [Expense Agent Entra App Mgt.](../objects/codeunit/6922.md) |  |
 | 6923 | [Expense Agent Quota Impl.](../objects/codeunit/6923.md) |  |
 | 6924 | [Travel Req. Linked Reports](../objects/codeunit/6924.md) |  |
@@ -695,6 +705,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7435 | [EA Corp Card Validate Mgt](../objects/codeunit/7435.md) |  |
 | 7436 | [EA Corp Card Dedup Mgt](../objects/codeunit/7436.md) |  |
 | 7437 | [EA Corp Card Map Mgt](../objects/codeunit/7437.md) |  |
+| 7438 | [EA Receipt Expense Match](../objects/codeunit/7438.md) |  |
 | 7439 | [EA Corp Card DE Noop](../objects/codeunit/7439.md) |  |
 | 7440 | [EA Corp Card Post Mgt](../objects/codeunit/7440.md) |  |
 | 7441 | [EA Corp Card Statement Mgt](../objects/codeunit/7441.md) |  |
@@ -706,6 +717,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7447 | [EA Corp Card Selection Mgt](../objects/codeunit/7447.md) |  |
 | 7448 | [EA Corp Card Expense Match](../objects/codeunit/7448.md) |  |
 | 7449 | [EA Corp Card Liability Mgt](../objects/codeunit/7449.md) |  |
+| 7450 | [EA Card Receipt Data Apply](../objects/codeunit/7450.md) |  |
 
 ### Queries (9)
 
@@ -864,4 +876,4 @@ Videos and posts that name this app's objects by exact type and name.
 - [Introducing: Expense Management (2026 release wave 1)](../videos/pjML7lXSsd0.md) (video, 2026-04-27): names Page 6996 "Expense Agent Setup"
 - [Introducing: Approvals for the Expense Agent (2026 release wave 1)](../videos/qZALauRY_So.md) (video, 2026-04-27): names Page 6951 "Expense Users"
 
-Source: [src/Apps/W1/ExpenseAgent/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ExpenseAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ExpenseAgent/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ExpenseAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

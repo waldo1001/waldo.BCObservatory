@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: f294eee9b26417a99fe0761545ac724b049a8a12d18e4aca28bb0d075130c68a
+  input_hash: 3875ebb33dc49288ab37990f8f9b873c3249c8d275c797043d6b69c4cfb40997
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ImageAnalysis/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ImageAnalysis/app
     title: src/Apps/W1/ImageAnalysis/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -152,4 +152,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 35981 | [D365 BUS FULL ACCESSImage Analyzer](../objects/permissionsetextension/35981.md) |  |
 | 42789 | [D365 FULL ACCESSImage Analyzer](../objects/permissionsetextension/42789.md) |  |
 
-Source: [src/Apps/W1/ImageAnalysis/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ImageAnalysis/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ImageAnalysis/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ImageAnalysis/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

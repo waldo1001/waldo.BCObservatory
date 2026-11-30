@@ -12,7 +12,7 @@ review:
   at: "2026-11-22T01:00:28.230Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -385,6 +385,7 @@ links:
     - video/xqwJTCPD9tA
   posts:
     - post/demiliani-com/13215
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3190647871313162275--85f2e3b376
   guidelines: []
   changes:
     - change/bcapps/10141
@@ -429,7 +430,7 @@ coverage:
   learn: 378
   code: 62
   video: 3
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 1
@@ -575,9 +576,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
 - [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../changes/bcapps/9872.md) (code change): "telemetry event IDs to E-Document and Avalara connector apps"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../posts/demiliani-com/13215.md) (community post): "SaaS ERP deployments often fail when organizations apply on-premises thinking"
+- [M365 Con 27: Free Online Microsoft Conference for Business Central, Dynamics 365 & Microsoft 365 Professionals](../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3190647871313162275--85f2e3b376.md) (community post): "M365 Con 27 is a free online community conference running January 11-22, 2027"
 - [FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central](../../videos/aXM5Kuo3DHM.md) (video): "file transfer; ssh; encryption; al development; business central api"
 - [What's Cooking in Business Central: External File Storage Module](../../videos/oN0XfuCe6Qg.md) (video): "external file storage; api; azure blob storage; file accounts; file scenarios"
-- [Designing Modern Integrations in Business Central](../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; integration messages; spec-driven development"
+- [Designing Modern Integrations in Business Central](../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; bc quality; integration messages; spec-driven development"
 
 ## Business Central pages and reports
 

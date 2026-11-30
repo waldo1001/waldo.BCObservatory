@@ -2,7 +2,7 @@
 id: object/interface/ea-corp-card-provider
 type: object
 title: Interface "EA Corp Card Provider"
-summary: Interface "EA Corp Card Provider" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, gone after BC29.
+summary: Interface "EA Corp Card Provider" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, still in BC30.
 tier: official
 language: en
 tags:
@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7c1e7c97308e017a5c27b6ee610db6e57d06788dd5ac2b88690e74e2e47d7b48
+  input_hash: b830f7bfd263d5b3d019862c35b2778418d1f462ffc68fcd16e493850e52a266
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al
     title: src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -39,6 +39,9 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/14335
+    - change/bcapps/12147
 object_type: interface
 object_id: null
 name: EA Corp Card Provider
@@ -46,9 +49,10 @@ namespace: Microsoft.ExpenseAgent
 app: ExpenseAgent
 extends: null
 first_version: "29"
-last_version: "29"
+last_version: "30"
 present_in:
   - "29"
+  - "30"
 changed_in: []
 source_major: "29"
 obsolete: null
@@ -73,9 +77,9 @@ relations:
 
 # Interface "EA Corp Card Provider"
 
-> Interface "EA Corp Card Provider" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, gone after BC29.
+> Interface "EA Corp Card Provider" in ExpenseAgent (Microsoft.ExpenseAgent). 3 public procedures. Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardProvider.Interface.al) · facts from BC29
 
 ## Properties
 
@@ -94,9 +98,14 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29 · [source at baedf68d](https://g
 - [Codeunit 7434 "EA Corp Card Data Exch Prov"](../codeunit/7434.md)
 - [Enum 7430 "EA Corp Card Feed Type"](../enum/7430.md)
 
+## Recent changes
+
+- 2026-11-20 [#14335 [Main] Expense Management: make Expense Management Setup public; keep agent and corporate card surface internal](../../changes/bcapps/14335.md) (main, BC30, feature)
+- 2026-10-28 [#12147 Bugs/add corp card basics](../../changes/bcapps/12147.md) (main, BC30, feature, added)
+
 ## Across versions
 
-- Present in: BC29
+- Present in: BC29-30
 - Changed (declaration) in: none
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).

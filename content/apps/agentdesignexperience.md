@@ -2,7 +2,7 @@
 id: app/agentdesignexperience
 type: app
 title: AgentDesignExperience
-summary: "AgentDesignExperience (System.Agents): 58 objects in BC29-30 (16 codeunits, 14 pages, 10 tables, 6 page extensions, 4 enums, ...); no Learn hub documents its objects yet."
+summary: "AgentDesignExperience (System.Agents): 59 objects in BC29-30 (16 codeunits, 15 pages, 10 tables, 6 page extensions, 4 enums, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8cb62dcceb860734c46db197047a3df1836a42e8da8a7273a4d9951483108846
+  input_hash: 78a3139db5ec9519ee8f144c66f9c05edff63b02ee82bc397d28a41801eaf874
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/AgentDesignExperience/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AgentDesignExperience/app
     title: src/Apps/W1/AgentDesignExperience/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -54,6 +54,7 @@ links:
     - object/page/4361
     - object/page/4362
     - object/page/4363
+    - object/page/4394
     - object/pageextension/4350
     - object/pageextension/4351
     - object/pageextension/4352
@@ -100,10 +101,10 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 58
+  objects: 59
   by_type:
     codeunit: 16
-    page: 14
+    page: 15
     table: 10
     pageextension: 6
     enum: 4
@@ -119,13 +120,13 @@ counts:
 
 # AgentDesignExperience
 
-> AgentDesignExperience (System.Agents): 58 objects in BC29-30 (16 codeunits, 14 pages, 10 tables, 6 page extensions, 4 enums, ...); no Learn hub documents its objects yet.
+> AgentDesignExperience (System.Agents): 59 objects in BC29-30 (16 codeunits, 15 pages, 10 tables, 6 page extensions, 4 enums, ...); no Learn hub documents its objects yet.
 
 First-party app · folder `src/Apps/W1/AgentDesignExperience/app` · namespace `System.Agents` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
-58 objects, by type.
+59 objects, by type.
 
 ### Tables (10)
 
@@ -142,7 +143,7 @@ First-party app · folder `src/Apps/W1/AgentDesignExperience/app` · namespace `
 | 4358 | [Agent Task Template Buffer](../objects/table/4358.md) |  |
 | 4359 | [Custom Agents Wizard Setup](../objects/table/4359.md) |  |
 
-### Pages (14)
+### Pages (15)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -160,6 +161,7 @@ First-party app · folder `src/Apps/W1/AgentDesignExperience/app` · namespace `
 | 4361 | [Agent Task Templates](../objects/page/4361.md) |  |
 | 4362 | [Agent Task Log Entry Instr](../objects/page/4362.md) | Log entries |
 | 4363 | [Agent Instruction Editor](../objects/page/4363.md) | Test agent |
+| 4394 | [Custom Agent Markdown Part](../objects/page/4394.md) | Designer - Instructions |
 
 ### Page extensions (6)
 
@@ -235,4 +237,4 @@ First-party app · folder `src/Apps/W1/AgentDesignExperience/app` · namespace `
 |---|---|---|
 |  | [Agent Designer](../objects/entitlement/agent-designer.md) |  |
 
-Source: [src/Apps/W1/AgentDesignExperience/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/AgentDesignExperience/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/AgentDesignExperience/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AgentDesignExperience/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -53,21 +53,37 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-    "objects": [],
-    "unjoined": [
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+    "objects": [
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/TestSupport/PADraftBasedTestFixtures.Codeunit.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3347",
+        "type": "codeunit",
+        "id": 3347,
+        "name": "PA Draft Based Test Fixtures",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3347"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/TestSupport/PATestFixtures.Codeunit.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3326",
+        "type": "codeunit",
+        "id": 3326,
+        "name": "PA Test Fixtures",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3326"
       }
-    ]
+    ],
+    "unjoined": []
   },
-  "systems": [],
-  "apps": []
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
 }

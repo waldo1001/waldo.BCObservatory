@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-16T00:52:24.356Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e02672dddb93e05361db00eb76e1abf45d5816c71ba12d2cb13bf28f203e7614
+  input_hash: 9f81330b75eacb589511b89077c4e72f1fdef22029cac45a0cd03d10acf256c6
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/CreateProductInformationWithCopilot/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/CreateProductInformationWithCopilot/app
     title: src/Apps/W1/CreateProductInformationWithCopilot/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -139,4 +139,4 @@ First-party app · folder `src/Apps/W1/CreateProductInformationWithCopilot/app` 
 |---|---|---|
 | 7330 | [Create Product Info Capability](../objects/enumextension/7330.md) |  |
 
-Source: [src/Apps/W1/CreateProductInformationWithCopilot/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/CreateProductInformationWithCopilot/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/CreateProductInformationWithCopilot/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/CreateProductInformationWithCopilot/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

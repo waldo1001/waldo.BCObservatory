@@ -259,7 +259,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCalculateSubcontracts.Report.al",
@@ -383,6 +383,17 @@
         "page": "table/246"
       },
       {
+        "path": "src/Layers/W1/BaseApp/Inventory/Requisition/RequisitionLineManagement.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/99000814",
+        "type": "codeunit",
+        "id": 99000814,
+        "name": "Requisition Line Management",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/99000814"
+      },
+      {
         "path": "src/Layers/W1/BaseApp/Manufacturing/Inventory/Requisition/MfgRequisitionLine.Codeunit.al",
         "status": "modified",
         "key": "codeunit/99000866",
@@ -451,11 +462,6 @@
       {
         "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseOrderList.Page.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Inventory/Requisition/RequisitionLineManagement.Codeunit.al",
-        "status": "added",
         "reason": "not-in-snapshot"
       }
     ]

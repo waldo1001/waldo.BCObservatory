@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5a659a316dcf58527acbe753673eefd7e582026c204569a8cda28dcbd1c9c39d
+  input_hash: d85a84500a34f95c2c6d8f009111bfb0e2e47e4a8eaf8d99b5738916957e3c84
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ServiceDeclaration/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ServiceDeclaration/app
     title: src/Apps/W1/ServiceDeclaration/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -314,4 +314,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 5016 | [D365 TEAM MEMBER - Serv. Decl.](../objects/permissionsetextension/5016.md) |  |
 | 5017 | [INTELLIGENT CLOUD - Serv. Decl.](../objects/permissionsetextension/5017.md) |  |
 
-Source: [src/Apps/W1/ServiceDeclaration/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ServiceDeclaration/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ServiceDeclaration/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ServiceDeclaration/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

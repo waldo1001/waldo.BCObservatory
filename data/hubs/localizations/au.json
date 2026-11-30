@@ -1,69 +1,69 @@
 {
   "country": "AU",
   "version": "29",
-  "input_hash": "f8ec11f82e822999ddd7857f3261de79eaa5635e8fe6d19b4f8e1335587a805d",
-  "summary": "Australia (AU) localization of Business Central 29. It covers GST posting, withholding tax (WHT), Business Activity Statements (BAS), ABN and adjustment notes, EFT payments, tax invoices and credit memos, post-dated checks, address validation and cost-plus pricing. Use it for questions on Australian tax setup, posting and reporting.",
-  "overview": "The Australian layer replaces 121 W1 objects and adds 171 of its own. Most of the change is fields on W1 tables (468 in total) plus posting procedures. Tax is the core: GST with ACY amounts and full GST on prepayments; WHT with its own posting group, revenue type, posting setup and entry pages, a WHTManagement codeunit and certificate reports; and BAS setup, calculation, export and settlement. These hook into Gen. Jnl.-Post Line, Sales-Post and Purch.-Post and their invoice and prepayment helpers.\n\nMaster and document data carry ABN, ABN Division Part No., WHT posting groups, adjustment note fields (Adjustment, BAS Adjustment, Adjustment Applies-to) and tax document flags. The banking side adds EFT setup, an EFT register, EFT file creation and post-dated checks. Other additions are address and AMAS validation with bar codes, posted tax invoice and credit memo pages and reports, and cost-plus pricing fields.\n\nLearn documents this under \"Australia local functionality\": Australian Tax overview, Withholding Tax, ABN and adjustment notes, GST posting and prepayments, BAS business units, EFT, addresses, e-invoicing with Peppol PINT A-NZ, and Payment Times Reporting.",
+  "input_hash": "79ade2ce5652c20c07ba98341a5716df307dd20a7f388d93c7a38d1d4c44c5ec",
+  "summary": "Australia (AU) localization adds GST, withholding tax (WHT), Business Activity Statement (BAS) reporting, ABN handling, adjustment notes, tax invoices, EFT payments, post-dated checks and AMAS address validation. It answers how AU tax posting, settlement and reporting work and which W1 objects carry the extra fields.",
+  "overview": "The Australian layer is built around tax compliance. GST is enabled in General Ledger Setup (table 98 \\\"General Ledger Setup\\\") and posted through changes to posting codeunits (Gen. Jnl.-Post Line, Sales-Post, Purch.-Post, prepayment and invoice posting codeunits). Withholding tax has its own posting groups, setup, entries and certificate reports, driven by codeunit 28040 \\\"WHTManagement\\\". BAS has its own setup, calculation sheet, business units, export and settlement objects (codeunits 11601 \\\"BAS Management\\\", 11602 \\\"Import Subsidiary\\\" and 11604 \\\"BAS Export\\\", pages 11600 to 11614, report 11603 \\\"Calculate GST Settlement\\\"), and extends the VAT report objects. ABN and EFT logic sit in codeunits 11600 \\\"ABN Management\\\" and 11603 \\\"EFT Management\\\". Learn documents these under the Australian Tax overview, withholding tax, GST and BAS pages.\\n\\nMany W1 tables get ABN, ABN Division Part No., WHT group, Adjustment, BAS Adjustment and additional reporting currency (ACY) fields. This covers customers, vendors, contacts, templates, journal lines, ledger entries and the sales and purchase document and posted document tables. Own objects add tax invoice and tax credit memo pages and reports, EFT register and file creation, post-dated checks, bar code and post code checking, and local financial reports.\\n\\nThe code also adds cost-plus pricing fields on price tables. Learn also documents Peppol PINT A-NZ e-invoicing through the E-Documents framework and Payment Times Reporting. Several objects carry APAC in their names, which points to a shared Asia-Pacific code base. The layer also ships reports that are not Australian, such as the Thai-labelled WHT certificate and WHT PND reports, and reports like \\\"Certificate of Creditable tax\\\", \\\"Monthly Remittance Return WHT\\\" and \\\"Quarterly VAT Return\\\".",
   "key_points": [
-    "GST: Enable GST (Australia) in General Ledger Setup, ACY amount fields on lines and buffers, full GST on prepayments, GST sales and purchase entry pages, and a Calculate GST Settlement report.",
-    "WHT: WHT business and product posting groups, WHT posting setup, revenue types and WHT entries, with settlement and certificate reports. Learn says vendors without an ABN get WHT calculated automatically from the WHT posting setup.",
-    "BAS: BAS setup, calculation sheet, business units (lodged as a group), BAS export and BAS fields on G/L, VAT and VAT report tables.",
-    "ABN and adjustment notes: ABN fields on company, customer, vendor and contact; Adjustment, BAS Adjustment and Adjustment Applies-to on documents and ledgers; Adjustment Mandatory setting.",
-    "EFT: bank account and vendor bank EFT fields, EFT Management codeunit, EFT Register and the Create EFT File and Transfer EFT Register reports.",
-    "Posted tax invoice and tax credit memo pages and reports for sales and purchases, with dedicated number series in the sales and purchases setup.",
-    "Address validation with AMAS and DPID bar codes; cost-plus pricing fields on price lines; post-dated checks.",
-    "Extensibility: events such as OnBeforePostWHT, OnBeforeUpdateCostPlusPrices and OnAfterSetDefaultCancelReasonCode, plus GST and WHT procedures on posting codeunits."
+    "GST: Enable GST (Australia) in General Ledger Setup, with full GST on prepayments, ACY amounts on lines, and GST sales and purchase entry pages.",
+    "Withholding tax: WHT business and product posting groups, WHT posting setup, revenue types, WHT entries, minimum invoice amounts, WHT settlement and certificate reports.",
+    "BAS: BAS setup, calculation sheet, business units, group lodgement, export, and BAS fields on VAT entries, G/L entries and the VAT report header.",
+    "ABN and adjustment notes: ABN and ABN Division Part No. on company, customer, vendor and contact, plus Adjustment, BAS Adjustment and Adjustment Applies-to on documents and ledger entries, with an Adjustment Mandatory setting.",
+    "Tax invoices and tax credit memos: separate number series, posted tax invoice pages and print reports for sales and purchases.",
+    "EFT payments: EFT fields on bank account and vendor, EFT Register table, and reports to transfer the register and create the EFT file.",
+    "Post-dated checks, address validation (AMAS, DPID bar codes), cost-plus pricing and Peppol PINT A-NZ e-invoicing round out the local features.",
+    "Extensibility: events such as OnBeforePostWHT, OnBeforeCheckAdjustmentAppliesto and OnBeforeUpdateCostPlusPrices."
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Adds GST, WHT and BAS handling to general ledger posting. New objects include ABN Management, BAS Management, WHT Management, BAS pages, WHT pages, GST entry pages and tax invoice codeunits. W1 tables gain BAS, adjustment and settlement fields, and Gen. Jnl.-Post Line gains WHT and GST procedures and events.",
-      "why": "Learn describes GST and WHT setup, posting, settlement and BAS reporting to the ATO as the Australian tax requirements.",
+      "what": "Adds the core AU tax engine: GST and WHT posting in Gen. Jnl.-Post Line and Post Batch, reversal of WHT and GST, and VAT settlement changes. It adds BAS, adjustment, settlement-rate and ACY fields on G/L, VAT and journal tables. Own objects include ABN, BAS and WHT management, BAS setup and calculation pages, tax invoice management and post-dated check management.",
+      "why": "Learn describes GST posting for BAS reporting to the ATO, and WHT withheld from payments to vendors without an ABN.",
       "objects": [
         "codeunit/12",
         "table/98",
         "table/81",
         "table/254",
-        "codeunit/11601",
         "codeunit/28040",
-        "page/11600",
+        "codeunit/11601",
+        "page/11601",
         "report/20"
       ]
     },
     {
       "area": "Purchases",
-      "what": "Adds ABN, WHT groups, adjustment note fields, tax document tracking and ACY amounts to purchase documents, lines and vendors. Posting codeunits gain GST, WHT, prepayment and vendor exchange rate ACY procedures. Purchases setup gets GST groups, WHT and tax invoice number series.",
-      "why": "Learn explains ABNs, adjustment notes and WHT on vendors without an ABN.",
+      "what": "Adds ABN, WHT, adjustment and ACY fields to vendor, purchase header, line and posted tables. Purch.-Post and the prepayment and invoice posting codeunits gain WHT and GST procedures. Purchases & Payables Setup gets tax invoice number series, WHT and post-dated check settings.",
+      "why": "Learn explains that WHT applies to vendors without an ABN and that adjustment notes document changes to taxable supplies.",
       "objects": [
         "table/38",
         "table/39",
         "codeunit/90",
         "codeunit/444",
         "codeunit/816",
-        "table/23",
         "table/312",
+        "table/23",
         "table/25"
       ]
     },
     {
       "area": "Sales",
-      "what": "Adds WHT groups, adjustment notes, sales tax exemption fields, tax document types and ACY amounts to sales documents and customers. Sales-Post and prepayment codeunits get GST and WHT procedures. Own objects include the AU/NZ Statement report.",
-      "why": "Learn covers GST on prepayments, adjustment notes and posted tax invoices and credit memos.",
+      "what": "Adds WHT, adjustment, tax document and ACY fields to customer, sales header, line and posted tables, plus full GST handling. Sales-Post and prepayment codeunits gain WHT and GST procedures. Own report 17110 \"AU/NZ Statement\" is added.",
+      "why": null,
       "objects": [
-        "table/37",
         "table/36",
+        "table/37",
         "codeunit/80",
         "codeunit/442",
         "codeunit/815",
-        "table/18",
         "table/311",
+        "table/18",
         "report/17110"
       ]
     },
     {
       "area": "Foundation",
-      "what": "Adds ABN, WHT registration and tax period fields to Company Information, address validation with AMAS and a County table. Format Address gets bar code and tax invoice address procedures, and DateFilter-Calc gets period checks.",
-      "why": "Learn describes Australian addresses with DPID bar codes and AMAS validation.",
+      "what": "Adds ABN, tax period and WHT registration fields to Company Information, and address handling with counties, post code checks and AMAS validation flags on Country/Region. Format Address gains bar code and tax invoice address procedures.",
+      "why": "Learn describes DPID bar codes and AMAS address validation to reduce postal returns.",
       "objects": [
         "table/79",
         "codeunit/365",
@@ -77,26 +77,26 @@
     },
     {
       "area": "Bank",
-      "what": "Adds EFT payments with a register, file creation and bank BSB fields. Adds post-dated check fields on bank ledger entries, WHT in bank reconciliation posting, plus reports for reconciliation, deposit slips, cash flow comparison and back-dated aging.",
-      "why": "Learn documents EFT vendor payments, bank reconciliation, deposit slip and cash flow comparison reports.",
+      "what": "Adds EFT fields on Bank Account, an EFT Register table and page, EFT management, and reports to transfer the register and create the EFT file. Also adds post-dated check fields on bank and check ledger entries, WHT handling in bank reconciliation posting, and bank reports such as deposit slip, reconciliation and aged back-dating reports.",
+      "why": "Learn documents EFT as the way to pay vendors through the Australian EFT system.",
       "objects": [
         "table/270",
         "codeunit/11603",
         "table/11609",
-        "report/11608",
+        "page/11615",
         "report/11607",
+        "report/11608",
         "report/28021",
-        "report/28023",
-        "codeunit/370"
+        "report/28023"
       ]
     },
     {
       "area": "Inventory",
-      "what": "Adds a WHT Product Posting Group to items, templates and item charges. Adds vendor exchange rate ACY on item journal lines, cost-plus price updating in ItemCostManagement, and the Stock Card and Stock Movement reports.",
+      "what": "Adds the WHT Product Posting Group to Item, Item Template and Item Charge, a vendor exchange rate field on Item Journal Line, and cost-plus price updates in ItemCostManagement. Adds the Stock Card and Stock Movement reports.",
       "why": null,
       "objects": [
-        "codeunit/5804",
         "table/27",
+        "codeunit/5804",
         "table/5800",
         "table/1382",
         "table/83",
@@ -106,18 +106,17 @@
     },
     {
       "area": "(no namespace)",
-      "what": "Adds the BAS Export codeunit, which produces the BAS export file, and the G/L-BAS permission set. A source code table extension supports local source codes.",
-      "why": "Learn describes BAS reporting to the ATO.",
+      "what": "Adds BAS Export codeunit 11604 and permission set G/L-BAS.",
+      "why": "Learn documents BAS reporting to the ATO.",
       "objects": [
         "codeunit/11604",
-        "permissionset/11600",
-        "tableextension/28160"
+        "permissionset/11600"
       ]
     },
     {
       "area": "Text",
-      "what": "Adds bar code management with the BarCode Checking and BarCode Batch Job reports, used for address bar codes.",
-      "why": "Learn describes DPID bar code printing for Australian addresses.",
+      "what": "Adds bar code management with checking and batch job reports, supporting address bar codes.",
+      "why": "Learn describes DPID bar code printing for addresses.",
       "objects": [
         "codeunit/28001",
         "report/28000",
@@ -126,8 +125,8 @@
     },
     {
       "area": "Pricing",
-      "what": "Adds Published Price, Cost, Cost-plus % and Discount Amount to price list lines and worksheet lines, with procedures to update the unit price from the cost-plus percentage.",
-      "why": "Learn has a page on determining sales price by cost plus percentage.",
+      "what": "Adds Published Price, Cost, Cost-plus % and Discount Amount fields and a unit price update from cost-plus percentage to price list and worksheet lines.",
+      "why": "Learn documents determining the sales price by cost plus percentage.",
       "objects": [
         "table/7001",
         "table/7022"
@@ -135,7 +134,7 @@
     },
     {
       "area": "Security",
-      "what": "Changes the LOCAL and LOCAL READ permission sets for the Australian objects.",
+      "what": "Extends the LOCAL and LOCAL READ permission sets for the AU objects.",
       "why": null,
       "objects": [
         "permissionset/1001",
@@ -144,7 +143,7 @@
     },
     {
       "area": "Service",
-      "what": "Adds a service document management codeunit for APAC and a Service Manager role center page extension.",
+      "what": "Adds a service document management codeunit and a service manager role center page extension for the APAC layer.",
       "why": null,
       "objects": [
         "codeunit/11612",
@@ -154,14 +153,14 @@
     {
       "area": "CRM",
       "what": "Adds ABN, Registered, ABN Division Part No. and IRD No. fields to Contact.",
-      "why": "Learn says ABNs are entered on company, customer, vendor and contact cards.",
+      "why": "Learn says ABNs can be entered on company, customer, vendor and contact cards.",
       "objects": [
         "table/5050"
       ]
     },
     {
       "area": "ExpenseAgent",
-      "what": "Adds the Expense Event Subscriber AU codeunit for Australian expense handling.",
+      "what": "Adds codeunit 6915 \"Expense Event Subscriber AU\" for the expense agent.",
       "why": null,
       "objects": [
         "codeunit/6915"
@@ -169,7 +168,7 @@
     },
     {
       "area": "FixedAssets",
-      "what": "Adds a WHT Product Posting Group field to Fixed Asset.",
+      "what": "Adds the WHT Product Posting Group field to Fixed Asset.",
       "why": null,
       "objects": [
         "table/5600"
@@ -177,7 +176,7 @@
     },
     {
       "area": "Integration",
-      "what": "Data Migration Facade Helper gets a procedure that creates a county when needed.",
+      "what": "Adds a procedure to the data migration facade helper to create counties when needed.",
       "why": null,
       "objects": [
         "codeunit/1797"
@@ -185,7 +184,7 @@
     },
     {
       "area": "IO",
-      "what": "Pre-map Incoming Purch. Doc can find a vendor by ABN and has a new event after incoming document header data is set.",
+      "what": "Adds vendor lookup by ABN and a new event in the incoming purchase document pre-mapping.",
       "why": null,
       "objects": [
         "codeunit/1217"
@@ -193,7 +192,7 @@
     },
     {
       "area": "Projects",
-      "what": "Adds a WHT Product Posting Group field to Resource.",
+      "what": "Adds the WHT Product Posting Group field to Resource.",
       "why": null,
       "objects": [
         "table/156"
@@ -210,27 +209,27 @@
   ],
   "learn_pages_used": 29,
   "prompt_version": 2,
-  "at": "2026-11-04T00:46:27.415Z",
+  "at": "2026-11-30T11:04:17.069Z",
   "llm": {
     "model": "claude-sonnet-5-5",
-    "cached": false,
-    "cost_usd": 0.19993
+    "cached": true,
+    "cost_usd": null
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-11-04T00:48:06.759Z",
+    "at": "2026-11-30T11:04:18.401Z",
     "verdict": "fix",
     "issues": [
-      "Key point 2 says foreign vendors get WHT calculated automatically. The input only says vendors without an ABN get WHT calculated automatically. The Foreign Vend field is listed as a feature, but nothing says what it does.",
-      "The overview says WHT has 'its own tables'. No WHT tables appear in the listed own objects; the input shows only WHT pages (posting groups, revenue types, posting setup, entries), the WHTManagement codeunit and the certificate and settlement reports. Reworded to match.",
-      "Small point: the added reports include objects named for other APAC countries (WHT PND, TH copies, Monthly VAT Declaration). The narrative does not mention them, and it does not have to."
+      "Overview calls codeunits 11600 to 11604 BAS objects, but 11600 is \"ABN Management\" and 11603 is \"EFT Management\". The BAS codeunits are 11601 \"BAS Management\", 11602 \"Import Subsidiary\" and 11604 \"BAS Export\".",
+      "Overview calls some reports \"Philippine-style\". The input does not link reports 16626 to 16632 to the Philippines; that label comes from outside knowledge.",
+      "Overview says \"most of the code comes from an APAC shared base\". The input only shows several objects with APAC in their names, so the claim is overstated.",
+      "Peppol PINT A-NZ e-invoicing and Payment Times Reporting appear only on the Learn pages and have no matching objects in the code input. Present them as documented features."
     ],
-    "input_hash": "f8ec11f82e822999ddd7857f3261de79eaa5635e8fe6d19b4f8e1335587a805d",
-    "cost_usd": 0.383548,
+    "input_hash": "79ade2ce5652c20c07ba98341a5716df307dd20a7f388d93c7a38d1d4c44c5ec",
+    "cost_usd": null,
     "applied": [
-      "overview",
-      "key_points"
+      "overview"
     ],
     "rejected_edits": []
   }

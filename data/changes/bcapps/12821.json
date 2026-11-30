@@ -60,8 +60,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/W1/SalesOrderAgent/app/src/Integration/SOAAttachmentTransfer.Table.al",
+        "status": "added",
+        "key": "table/4590",
+        "type": "table",
+        "id": 4590,
+        "name": "SOA Attachment Transfer",
+        "app": "SalesOrderAgent",
+        "cc": "w1",
+        "page": "table/4590"
+      },
       {
         "path": "src/Apps/W1/SalesOrderAgent/app/src/Integration/SOADocumentEvents.Codeunit.al",
         "status": "modified",
@@ -96,13 +107,7 @@
         "page": "codeunit/4592"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/SalesOrderAgent/app/src/Integration/SOAAttachmentTransfer.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

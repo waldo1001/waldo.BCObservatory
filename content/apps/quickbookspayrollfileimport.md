@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5d2fe6c1f29ffa7dad86e82de495ac0d46793b8f980043dab5b2beeb80fa1f16
+  input_hash: 597ad9688bf8c18eabf3eecb287a2d7f6b57744cee66417835ed755b133442a6
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/QuickbooksPayrollFileImport/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/QuickbooksPayrollFileImport/app
     title: src/Apps/W1/QuickbooksPayrollFileImport/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -67,4 +67,4 @@ First-party app · folder `src/Apps/W1/QuickbooksPayrollFileImport/app` · names
 |---|---|---|
 | 1676 | [MS - Quickbooks Payroll Import](../objects/codeunit/1676.md) |  |
 
-Source: [src/Apps/W1/QuickbooksPayrollFileImport/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/QuickbooksPayrollFileImport/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/QuickbooksPayrollFileImport/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/QuickbooksPayrollFileImport/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

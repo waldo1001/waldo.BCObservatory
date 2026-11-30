@@ -135,7 +135,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/W1/MicrosoftFabricMirroring/app/src/configpackage/FabricInstall.Codeunit.al",
@@ -158,6 +158,17 @@
         "app": "MicrosoftFabricMirroring",
         "cc": "w1",
         "page": "permissionset/48530"
+      },
+      {
+        "path": "src/Apps/W1/MicrosoftFabricMirroring/app/src/platform/FabricEnvCleanupSubs.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/48500",
+        "type": "codeunit",
+        "id": 48500,
+        "name": "Fabric Env. Cleanup Subs.",
+        "app": "MicrosoftFabricMirroring",
+        "cc": "w1",
+        "page": "codeunit/48500"
       },
       {
         "path": "src/Apps/W1/MicrosoftFabricMirroring/app/src/platform/FabricPlatformAdminClient.Codeunit.al",
@@ -237,13 +248,7 @@
         "page": "codeunit/48529"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/MicrosoftFabricMirroring/app/src/platform/FabricEnvCleanupSubs.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "development"

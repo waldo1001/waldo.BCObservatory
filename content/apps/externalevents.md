@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d29bc1fba9bed65c5ae81d3828ab03cf78407352a5509b437a53c4a84b5068b7
+  input_hash: 5e1c664e048028551e7a55009581b10dd4d5a80dbcb592bc11fd783b892405be
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ExternalEvents/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ExternalEvents/app
     title: src/Apps/W1/ExternalEvents/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -87,4 +87,4 @@ First-party app · folder `src/Apps/W1/ExternalEvents/app` · namespace `Microso
 |---|---|---|
 | 38500 | [External Events Category](../objects/enumextension/38500.md) |  |
 
-Source: [src/Apps/W1/ExternalEvents/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ExternalEvents/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ExternalEvents/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ExternalEvents/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

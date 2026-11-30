@@ -1,53 +1,53 @@
 {
   "country": "MX",
   "version": "29",
-  "input_hash": "164fddfb612e556a7245f006872ab2b00af34a9fbd7d58a68b06997d02c32da8",
-  "summary": "Mexico (MX) localization of Business Central 29. It covers CFDI 4.0 electronic invoicing with PAC stamping and SAT certificates, Carta de Porte for transfers and shipments, DIOT reports, electronic accounting export, cash-basis VAT, tax identification (RFC, CURP) and electronic bank payments. It also carries NA-derived sales tax, bank reconciliation and report objects.",
-  "overview": "The Mexican layer contains 758 objects: 147 W1 objects it changes and 611 objects of its own. Its core is electronic invoicing. Posted sales shipments, invoices and credit memos, customer ledger entries and transfer shipments get SAT/CFDI fields (digital stamps, signed XML, status, cancellation) and ExportEDocument, RequestStampEDocument and CancelEDocument procedures. Service documents are handled by Service E-Invoice Mgt. (27006). Codeunits such as E-Invoice Mgt. (10145), EInvoice Communication (10146) and SAT Utilities (27030) handle PAC communication, and General Ledger Setup, Company Information, Customer, Item and Unit of Measure carry the SAT mappings. Learn documents setup of PAC web services, SAT certificates, CFDI 4.0, Pagos 2.0, Comercio Exterior and Carta de Porte 3.1.\n\nTax and accounting features include DIOT reporting (codeunits 27020 to 27022), electronic accounting export (Export Accounts, SAT Account Code on G/L Account), tax identification types with RFC and CURP, and cash-basis VAT with unrealized VAT posting in Gen. Jnl.-Post Line.\n\nThe layer also contains a large body of North American (NA) objects: sales tax calculation with an external tax engine interface, EFT bank exports (ACH, Cecoban, RB, IAT), bank reconciliation and deposits, Yodlee and Ceridian connectors, many classic reports, and a Shopify tax matching extension.",
+  "input_hash": "5002d14e42f7135323e8afc1765f43303f2a0f72ffdbe457eca06efd4a4cccd0",
+  "summary": "Mexico (MX) localization for Business Central 29. It covers CFDI 4.0 electronic invoicing through PAC providers, Carta de Porte transfer documents, DIOT reports, electronic accounting export, cash-basis VAT, RFC/CURP tax identification and electronic bank payments (EFT). It also carries North American sales tax and reporting objects.",
+  "overview": "The Mexican layer adds CFDI electronic documents. Sales invoices, credit memos, shipments and transfer shipments get fields for the original XML, original string, SAT and PAC digital stamps, document status and cancellation dates. They also get ExportEDocument, RequestStampEDocument and CancelEDocument procedures. Setup lives in General Ledger Setup (SAT certificate, PAC code and environment, CFDI Enabled) and Company Information. Own objects include E-Invoice Mgt. (codeunit 10145), the PAC web service pages, the SAT catalog pages and the Mexican CFDI wizard. Learn documents setup, PAC web services, stamping, cancellation, Pagos 2.0, Comercio Exterior and Carta de Porte 3.1.\n\nTax and accounting features include the DIOT codeunits (27020 to 27022) and DIOT extensions on the vendor and purchase pages, plus Export Electr. Accounting with SAT account codes on G/L Account. Unrealized VAT procedures in Gen. Jnl.-Post Line support cash-basis VAT. Customers and vendors carry RFC No., CURP No. and Tax Identification Type, Company Information carries RFC No. and CURP No., and employees carry RFC No.\n\nA large part of the code is shared with the North American layer. It adds sales tax calculation and posting events, an external tax engine interface, EFT export formats (ACH, RB, Cecoban, IAT), bank reconciliation and deposits, many NA reports, a Peppol NA codeunit set, Yodlee, Ceridian payroll and Shopify tax matching.",
   "key_points": [
-    "CFDI 4.0 e-invoicing: stamp requests to a PAC, XML export, email, cancellation, QR code, multiple SAT certificates",
-    "Pagos 2.0 payment receipts and Comercio Exterior complement for export operations",
-    "Carta de Porte 3.1 on packing slips and transfer orders with vehicle, trailer, operator and hazardous material data",
-    "DIOT reports exported as TXT, set up through vendor, VAT posting group and concept configuration",
-    "Electronic accounting XML export of chart of accounts, trial balance, journals and auxiliary accounts using SAT account codes",
-    "Cash-basis VAT with unrealized VAT and exchange-rate adjustment, controlled in General Ledger Setup and VAT Posting Setup",
-    "Tax identification types with RFC No. and CURP No. on customers, vendors and company information; employees carry RFC No.",
-    "Electronic payment (EFT) exports and bank reconciliation and deposit objects from the NA layer"
+    "CFDI 4.0 e-invoicing: stamp, send and cancel through PAC web services, with SAT certificates and CFDI fields on sales, service and transfer documents.",
+    "Carta de Porte 3.1 on packing slips and transfer orders, with transport operator, vehicle, trailer, item classification and hazardous material setup.",
+    "DIOT report setup and TXT export, with vendor information and VAT posting group links.",
+    "Export Electr. Accounting (chart of accounts, trial balance, journal, auxiliary accounts) using SAT Account Code on G/L Account.",
+    "Cash-basis VAT and unrealized VAT handled by procedures in Gen. Jnl.-Post Line and fields on VAT Posting Setup and General Ledger Setup.",
+    "RFC No., CURP No. and Tax Identification Type on customers, vendors and company information.",
+    "EFT bank payment export (ACH, RB, Cecoban, IAT) and bank reconciliation and deposit objects.",
+    "Sales tax calculation events and an external tax engine interface for extensibility."
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Adds sales tax calculation with an external tax engine interface (codeunit 398 \"Sales Tax Calculate\"), DIOT objects, and unrealized VAT posting procedures in codeunit 12 \"Gen. Jnl.-Post Line\". General Ledger Setup, G/L Account, VAT Entry and VAT Posting Setup get fields for CFDI, SAT account codes and VAT handling.",
-      "why": "Cash-basis VAT records VAT when invoices are paid, with exchange-rate adjustments. DIOT reports go to SAT as TXT files.",
+      "what": "Adds sales tax calculation, journals and an external tax engine interface. It adds DIOT codeunits and unrealized VAT posting logic in Gen. Jnl.-Post Line. General Ledger Setup, G/L Account, VAT Posting Setup and VAT Entry get CFDI, SAT and tax fields.",
+      "why": "Learn explains DIOT reporting for SAT and cash-basis VAT, where VAT is recorded when invoices are paid, with exchange-rate adjustments.",
       "objects": [
         "table/98",
         "codeunit/12",
-        "codeunit/398",
         "table/15",
         "table/325",
         "table/254",
+        "codeunit/398",
         "codeunit/27020",
         "codeunit/27021"
       ]
     },
     {
       "area": "eServices",
-      "what": "Provides the CFDI electronic invoicing engine: PAC web services, SAT catalogs, CFDI setup pages and wizard, on-prem and SaaS communication codeunits, cancel request batches and electronic accounting export.",
-      "why": "Mexican invoices must be exported as digitally signed CFDI XML, stamped by a PAC and cancelled through defined procedures. Electronic accounting files are XML exports to the tax authority.",
+      "what": "Own CFDI electronic invoicing objects: e-invoice management, SaaS and on-premises PAC communication, cancel request batches, SAT catalogs, the CFDI wizard, PAC web service pages and Export Accounts for electronic accounting.",
+      "why": "Mexican tax authorities require CFDI XML documents with digital stamps from an authorized PAC, and electronic accounting XML files.",
       "objects": [
         "codeunit/10145",
         "codeunit/10146",
         "codeunit/10174",
         "codeunit/10175",
         "codeunit/27030",
+        "codeunit/27000",
         "page/10455",
-        "page/10457",
-        "codeunit/27000"
+        "page/27010"
       ]
     },
     {
       "area": "Bank",
-      "what": "Adds EFT export codeunits (ACH, Cecoban, RB, IAT), Data Exchange mapping codeunits, bank reconciliation, deposits and check printing. Bank Account and Check Ledger Entry gain fields for electronic payment export.",
+      "what": "Adds EFT export formats (ACH, RB, Cecoban, IAT) with data exchange mapping codeunits. It also adds bank reconciliation and deposit objects. Bank Account, Check Ledger Entry and the account cards get electronic payment fields.",
       "why": null,
       "objects": [
         "table/270",
@@ -55,15 +55,15 @@
         "codeunit/10098",
         "codeunit/10331",
         "codeunit/10333",
-        "codeunit/10130",
-        "table/272",
-        "page/370"
+        "codeunit/10335",
+        "page/370",
+        "table/272"
       ]
     },
     {
       "area": "Sales",
-      "what": "Sales headers, lines and posted documents get CFDI stamp fields, export and cancel procedures, transport (Carta de Porte) fields and retention fields. Customer gets RFC, CURP and CFDI defaults. Sales-Post adds sales tax events and procedures.",
-      "why": "Posted invoices and credit memos must carry the SAT digital stamp and signed XML, and shipments can carry Carta de Porte data.",
+      "what": "Adds CFDI stamp, status and cancellation fields and export procedures to sales headers, ledger entries and shipments. It adds Carta de Porte transport fields to Sales Header, and RFC, CURP and CFDI fields to Customer. Sales tax events appear in Sales-Post and the standard sales reports.",
+      "why": "Learn describes CFDI 4.0 invoices, Pagos 2.0 payment receipts, Comercio Exterior and Carta de Porte packing slips.",
       "objects": [
         "table/112",
         "table/114",
@@ -77,23 +77,23 @@
     },
     {
       "area": "Purchases",
-      "what": "Vendor, purchase headers and lines gain RFC, CURP, tax identification type and provincial tax fields. Purch.-Post adds sales tax procedures and events. DIOT page extensions sit on setup, vendor card and invoice, with many NA vendor reports.",
-      "why": "DIOT reporting needs vendor setup and VAT posting group linking.",
+      "what": "Adds sales tax, provincial tax and DIOT-related fields and logic to purchase documents, Vendor, and vendor bank accounts. It adds sales tax events to Purch.-Post and own NA purchasing reports.",
+      "why": "Learn explains DIOT setup per vendor and Tax Identification Types with RFC and CURP numbers.",
       "objects": [
         "codeunit/90",
+        "table/39",
         "table/23",
         "table/38",
-        "table/39",
+        "table/288",
         "pageextension/27030",
         "pageextension/27031",
-        "pageextension/27033",
-        "table/288"
+        "pageextension/27033"
       ]
     },
     {
       "area": "Inventory",
-      "what": "Transfer orders and shipments carry transport, stamp and customs fields so transfers can be issued as Carta de Porte. Item, Item Templ. and Item Charge get SAT classification, hazardous material and packaging fields. Many NA inventory reports are included.",
-      "why": "Carta de Porte 3.1 requires vehicle, trailer, item classification and hazardous material data for goods transport.",
+      "what": "Adds CFDI stamp fields and export procedures to Transfer Shipment Header, and Carta de Porte transport fields to Transfer Header. Item and Item Templ. get SAT classification, hazardous material and packaging type fields. It also adds NA inventory reports.",
+      "why": "Carta de Porte waybills for goods transportation need vehicle, trailer, item classification and hazardous material data.",
       "objects": [
         "table/5744",
         "table/5740",
@@ -102,142 +102,124 @@
         "table/5741",
         "table/5745",
         "codeunit/10461",
-        "page/10461"
+        "table/5800"
       ]
     },
     {
       "area": "Service",
-      "what": "Service documents get sales tax calculation events, external tax engine support, NA page and table extensions, statistics pages and CFDI cancellation batch support through service codeunits.",
+      "what": "Adds sales tax calculation and posting events to service posting codeunits and reports, plus NA page and table extensions on service documents and statistics pages.",
       "why": null,
       "objects": [
         "codeunit/5988",
-        "codeunit/10288",
-        "report/5915",
         "codeunit/5987",
-        "tableextension/10011",
+        "report/5915",
+        "codeunit/10288",
         "tableextension/10014",
         "report/10470",
-        "page/10052"
+        "page/10053"
       ]
     },
     {
       "area": "Integration",
-      "what": "Adds a Shopify tax matching extension that maps order tax lines to tax areas and jurisdictions, with review pages, install and upgrade codeunits and a permission set.",
+      "what": "Shopify tax match objects (TMA) that match order tax lines to tax areas and jurisdictions, with review pages, events and extensions on shop, order and sales header tables.",
       "why": null,
       "objects": [
         "codeunit/30471",
         "codeunit/30472",
+        "codeunit/30474",
         "page/30471",
         "tableextension/30470",
-        "tableextension/30481",
-        "codeunit/30470",
-        "permissionset/30470"
+        "pageextension/30470"
       ]
     },
     {
       "area": "(no namespace)",
-      "what": "Holds the CFDI Subject to Tax table, page and XML port, bank reconciliation printing and report, bank permission sets, role profiles, and upgrade codeunits for CFDI, EFT, sales tax and RFC numbers.",
+      "what": "Upgrade codeunits for CFDI, EFT, sales tax and RFC numbers, the CFDI Subject to Tax table, page and XMLport, DIOT operation type enum, bank rec and deposit permission sets and role profiles.",
       "why": null,
       "objects": [
         "table/27008",
         "page/27008",
-        "xmlport/27008",
-        "report/10408",
-        "codeunit/10124",
+        "enum/27030",
         "codeunit/104151",
         "codeunit/104155",
-        "enum/27030"
+        "report/10408",
+        "permissionset/27004"
       ]
     },
     {
       "area": "Projects",
-      "what": "Adds NA-style job and resource reports and extends the Job Difference Buffer with budget quantity, cost and amount fields.",
+      "what": "Own NA job and resource reports. Job Difference Buffer gets budget quantity and cost fields.",
       "why": null,
       "objects": [
         "table/1019",
         "report/10210",
         "report/10211",
         "report/10215",
-        "report/10219",
-        "report/10054"
+        "report/10216"
       ]
     },
     {
       "area": "Foundation",
-      "what": "Company Information gets RFC, CURP, tax scheme, SAT regime and postal code fields plus a check for missing e-invoice fields. Payment Terms, Country/Region and Unit of Measure get SAT mapping fields, and No. Series Line gets series and authorization fields.",
-      "why": null,
+      "what": "Company Information gets RFC, CURP, tax scheme, SAT tax regime and postal code fields, with a check for missing e-invoice fields. Payment Terms, Country/Region and Unit of Measure get SAT code fields. No. Series Line gets authorization fields.",
+      "why": "CFDI documents need SAT catalog codes and company tax identification.",
       "objects": [
         "table/79",
         "table/204",
-        "table/3",
         "table/9",
+        "table/3",
         "table/309",
         "table/242",
-        "page/344"
+        "codeunit/229"
       ]
     },
     {
       "area": "Payroll",
-      "what": "Includes the Ceridian payroll import: setup table and page, import XML port, management codeunits and permission set extensions.",
+      "what": "Ceridian payroll import: setup table and page, import codeunits, an XMLport and permission set extensions.",
       "why": null,
       "objects": [
         "codeunit/1668",
         "codeunit/1666",
-        "table/1665",
         "page/1665",
-        "xmlport/1661",
-        "codeunit/1667"
+        "table/1665",
+        "xmlport/1661"
       ]
     },
     {
       "area": "Utilities",
-      "what": "Adjusts Document Totals, Copy Document Mgt. (retention and sales tax lines), assisted setup for tax area, data classification for DIOT, and adds a data dictionary report and table.",
+      "what": "Changes Document Totals and Copy Document Mgt. for sales tax and retention lines, adds a DIOT data classification procedure and tax setup updates in the assisted setup.",
       "why": null,
       "objects": [
-        "codeunit/57",
         "codeunit/6620",
-        "codeunit/1814",
-        "page/1803",
+        "codeunit/57",
         "codeunit/1752",
-        "table/10040"
+        "codeunit/1814",
+        "page/1803"
       ]
     },
     {
       "area": "Peppol",
-      "what": "Adds PEPPOL 3.0 NA codeunits for install, upgrade and subscribers plus an enum extension for the format.",
+      "what": "North American PEPPOL 3.0 codeunits for format, install, upgrade and subscribers, and an enum extension for the format.",
       "why": null,
       "objects": [
         "codeunit/37350",
         "codeunit/37353",
-        "enumextension/37350",
-        "codeunit/37351"
+        "enumextension/37350"
       ]
     },
     {
       "area": "IO",
-      "what": "Data Exch. Def gains EFT export checks and codeunit updates, and Config. Setup gets a tax area code, supporting EFT payment file definitions.",
+      "what": "Data Exch. Def gets EFT payment procedures, with changes to the definition type enum and Config. Setup tax area field.",
       "why": null,
       "objects": [
         "table/1222",
-        "table/1224",
+        "enum/1222",
         "table/8627",
-        "enum/1222"
-      ]
-    },
-    {
-      "area": "Microsoft",
-      "what": "Contains a B10 adjustment table and page and Declaration 347 and 349 label reports.",
-      "why": null,
-      "objects": [
-        "table/10240",
-        "page/10240",
-        "report/14022",
-        "report/14023"
+        "table/1224"
       ]
     },
     {
       "area": "Security",
-      "what": "Changes the LOCAL and LOCAL READ permission sets and the payables journal edit and post sets.",
+      "what": "Changes to the LOCAL and LOCAL READ permission sets and the payables journal permission sets.",
       "why": null,
       "objects": [
         "permissionset/1001",
@@ -248,8 +230,8 @@
     },
     {
       "area": "HumanResources",
-      "what": "Employee gets RFC No. and License No. fields, and Human Resources and Payroll role center pages are added.",
-      "why": null,
+      "what": "Employee gets RFC No. and License No. fields. Human Resources and Payroll role centers are added.",
+      "why": "RFC numbers identify taxpayers under the Mexican tax identification rules.",
       "objects": [
         "table/5200",
         "page/36600",
@@ -258,8 +240,8 @@
     },
     {
       "area": "FixedAssets",
-      "what": "Fixed Asset gets vehicle fields (plate, year, weight) and SAT federal autotransport, trailer type and permission fields used for transport documents.",
-      "why": "Carta de Porte needs vehicle and permission data.",
+      "what": "Fixed Asset gets vehicle fields (plate, year, gross weight) and SAT federal autotransport, trailer type and SCT permission fields.",
+      "why": "Carta de Porte documents need vehicle and trailer configuration.",
       "objects": [
         "table/5600"
       ]
@@ -267,27 +249,25 @@
   ],
   "learn_pages_used": 12,
   "prompt_version": 2,
-  "at": "2026-10-28T10:33:15.274Z",
+  "at": "2026-11-30T11:04:17.367Z",
   "llm": {
     "model": "claude-sonnet-5-5",
-    "cached": false,
-    "cost_usd": 0.257578
+    "cached": true,
+    "cost_usd": null
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-10-28T10:38:27.099Z",
+    "at": "2026-11-30T11:04:18.457Z",
     "verdict": "fix",
     "issues": [
-      "Overview says the layer 'replaces or extends 758 objects'. Per the code summary, 758 is the total: 147 replaced W1 objects plus 611 objects of its own.",
-      "Key point says employees carry both RFC No. and CURP No. The Employee table only adds RFC No. (and License No.). CURP No. is on Customer, Vendor and Company Information.",
-      "Overview says service invoices get the SAT/CFDI fields and the ExportEDocument/RequestStampEDocument/CancelEDocument procedures. The input shows them only on Sales Shipment Header, Sales Invoice Header, Sales Cr.Memo Header, Cust. Ledger Entry and Transfer Shipment Header. Service e-invoicing is handled by Service E-Invoice Mgt. (27006)."
+      "Overview claims employee records carry RFC No., CURP No. and Tax Identification Type; the input shows Employee only adds RFC No. and License No.",
+      "Company Information in the input adds RFC No. and CURP No. (plus RFC Number and Tax Scheme) but no Tax Identification Type field; Tax Identification Type is on Customer and Vendor."
     ],
-    "input_hash": "164fddfb612e556a7245f006872ab2b00af34a9fbd7d58a68b06997d02c32da8",
-    "cost_usd": 0.4624988,
+    "input_hash": "5002d14e42f7135323e8afc1765f43303f2a0f72ffdbe457eca06efd4a4cccd0",
+    "cost_usd": null,
     "applied": [
-      "overview",
-      "key_points"
+      "overview"
     ],
     "rejected_edits": []
   }

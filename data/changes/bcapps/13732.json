@@ -144,8 +144,30 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameDefaults.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/8143",
+        "type": "codeunit",
+        "id": 8143,
+        "name": "Report Filename Defaults",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "codeunit/8143"
+      },
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameInstall.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/8144",
+        "type": "codeunit",
+        "id": 8144,
+        "name": "Report Filename Install",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "codeunit/8144"
+      },
       {
         "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameMgt.Codeunit.al",
         "status": "modified",
@@ -167,6 +189,17 @@
         "app": "ReportFilenameManager",
         "cc": "w1",
         "page": "codeunit/8126"
+      },
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameUpgrade.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/8145",
+        "type": "codeunit",
+        "id": 8145,
+        "name": "Report Filename Upgrade",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "codeunit/8145"
       },
       {
         "path": "src/Apps/W1/ReportFilenameManager/App/src/page/ReportFilenameSetup.Page.al",
@@ -213,23 +246,7 @@
         "page": "table/8130"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameDefaults.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameInstall.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameUpgrade.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "platform"

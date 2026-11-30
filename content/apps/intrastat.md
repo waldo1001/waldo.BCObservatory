@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d112c561a0e4b0a5abbdc9f8b28448786e7d5c92017f72596483d6c6d20418b8
+  input_hash: 569b634afbed03b1901088efd7e163475ca09587e078d544966acc61cc7c7311
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Intrastat/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Intrastat/app
     title: src/Apps/W1/Intrastat/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -276,4 +276,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4814 | [INTELLIGENT CLOUD - Intr. Core](../objects/permissionsetextension/4814.md) |  |
 | 4815 | [LOCAL - Intr. Core](../objects/permissionsetextension/4815.md) |  |
 
-Source: [src/Apps/W1/Intrastat/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Intrastat/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Intrastat/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Intrastat/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

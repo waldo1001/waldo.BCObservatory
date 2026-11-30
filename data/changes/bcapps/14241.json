@@ -117,8 +117,63 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardDataExchProv.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7434",
+        "type": "codeunit",
+        "id": 7434,
+        "name": "EA Corp Card Data Exch Prov",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7434"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardSettlementMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7443",
+        "type": "codeunit",
+        "id": 7443,
+        "name": "EA Corp Card Settlement Mgt",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7443"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlement.Table.al",
+        "status": "modified",
+        "key": "table/7430",
+        "type": "table",
+        "id": 7430,
+        "name": "EA Corp Card Settlement",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7430"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlementLine.Table.al",
+        "status": "modified",
+        "key": "table/7431",
+        "type": "table",
+        "id": 7431,
+        "name": "EA Corp Card Settlement Line",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7431"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardTrans.Table.al",
+        "status": "modified",
+        "key": "table/7428",
+        "type": "table",
+        "id": 7428,
+        "name": "EA Corp Card Trans",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7428"
+      },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Tables/Expense.Table.al",
         "status": "modified",
@@ -129,40 +184,20 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "table/6900"
-      }
-    ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardDataExchProv.Codeunit.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardSettlementMgt.Codeunit.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlement.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardSettlementLine.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardTrans.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/EACreateCorpCardSetup.Codeunit.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/7442",
+        "type": "codeunit",
+        "id": 7442,
+        "name": "EA Create Corp Card Setup",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7442"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
     "copilot"

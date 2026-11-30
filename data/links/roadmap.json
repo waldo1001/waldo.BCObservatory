@@ -31669,10 +31669,10 @@
     "video/_ynMUzh956w": {
       "kind": "video",
       "key": "video/_ynMUzh956w",
-      "hash": "2e9b1f36e27e688471742d38adb5aba5dde1c7e5ae1cd6807851687d8bc67329",
+      "hash": "2275487c61d7231fdc3ed89848d74fa57d979ae18ee1f7e3a7d2f19e126b4344",
       "video_id": "_ynMUzh956w",
       "title": "Introducing: Sustainability in Business Central (2024 release wave 1)",
-      "at": "2026-11-03T00:54:03.383Z",
+      "at": "2026-11-30T11:11:00.108Z",
       "matches": [
         {
           "feature": 2,
@@ -31682,25 +31682,18 @@
           "quote": "Built-in calculation methods and formulas to compute emissions amounts"
         },
         {
-          "feature": 3,
-          "name": "Sustainability ledger entries",
-          "t": 739,
-          "roadmap_id": "573376",
-          "quote": "Posted sustainability ledger entries that store all recorded emissions"
-        },
-        {
           "feature": 5,
           "name": "Sustainability APIs",
           "t": 768,
           "roadmap_id": "576874",
-          "quote": "API endpoints enabling external systems and solutions to connect"
+          "quote": "API endpoints enabling external systems and solutions to connect with Business Central sustainability"
         },
         {
           "feature": 9,
           "name": "Emission factor configuration in subcategories",
           "t": 1001,
           "roadmap_id": "573374",
-          "quote": "Ability to define emission factors in sustainability subcategories"
+          "quote": "emission factors in sustainability subcategories that are used in calculations within the sustainability journal"
         }
       ]
     },
@@ -33673,17 +33666,17 @@
     "video/a1LQ3-SCtPE": {
       "kind": "video",
       "key": "video/a1LQ3-SCtPE",
-      "hash": "d78d1d5343b3403bac4bb35858c402b8801d5ab6b4cd34c8de2aa599edd65524",
+      "hash": "6f1a982f8542aa476214b26434ac0b3a2eac7f1494ccad6e87552a1ffb4757c9",
       "video_id": "a1LQ3-SCtPE",
       "title": "What's New: Server and Database - A Faster Data Stack (2023 release wave 2)",
-      "at": "2026-10-30T07:55:06.712Z",
+      "at": "2026-11-30T11:11:00.109Z",
       "matches": [
         {
           "feature": 0,
           "name": "New companion table schema for table extensions",
           "t": 135,
           "roadmap_id": "573332",
-          "quote": "New companion table schema for table extensions"
+          "quote": "storing all extension fields reducing the number of database joins from n to 1"
         },
         {
           "feature": 1,
@@ -33718,44 +33711,86 @@
           "name": "Database size reduction from new schema",
           "t": 249,
           "roadmap_id": "573332",
-          "quote": "The new companion table model decreases overall database size"
+          "quote": "new companion table model decreases overall database size"
+        },
+        {
+          "feature": 6,
+          "name": "Cloud migration support for new schema",
+          "t": 536,
+          "roadmap_id": "573332",
+          "quote": "Version 23 includes full cloud migration support from earlier versions to the new schema"
+        },
+        {
+          "feature": 7,
+          "name": "Database views for on-premises ETL tools",
+          "t": 596,
+          "roadmap_id": "573332",
+          "quote": "new schema can be mimicked using database views so existing queries continue to work"
+        },
+        {
+          "feature": 8,
+          "name": "SetLoadFields continuing value with new schema",
+          "t": 674,
+          "roadmap_id": "573332",
+          "quote": "SetLoadFields remains useful even with the new schema because it limits the fields loaded into memory"
+        },
+        {
+          "feature": 9,
+          "name": "Set-based load fields method for base table owners",
+          "t": 747,
+          "roadmap_id": "573315",
+          "quote": "new method was introduced that allows owners of base tables to set loading of all base fields"
+        },
+        {
+          "feature": 13,
+          "name": "AutoIncrement Field Performance Optimization",
+          "t": 1501,
+          "roadmap_id": "573332",
+          "quote": "AutoIncrement Field Performance Optimization significantly faster even with 100 fields"
+        },
+        {
+          "feature": 14,
+          "name": "Set Range SQL Query Optimization",
+          "t": 1521,
+          "roadmap_id": "573332",
+          "quote": "Optimized SQL queries generated from set range to better enable index selection"
         }
       ]
     },
     "video/a3j6JjyWDv0": {
       "kind": "video",
       "key": "video/a3j6JjyWDv0",
-      "hash": "c6bcaec1ddedd2adc9446391ee956cc1d9dea154f17c54ed2e98b0485a68bf52",
+      "hash": "7be7cbba7c21127c9274baf98288fcfdc115d555273d34520b1b1e38d9c92a20",
       "video_id": "a3j6JjyWDv0",
       "title": "20261026 - The Rollback That Wasn’t Transaction & Error Handling",
-      "at": "2026-10-30T07:55:05.869Z",
+      "at": "2026-11-30T11:11:00.109Z",
       "matches": []
     },
     "video/a4DaacZvOMM": {
       "kind": "video",
       "key": "video/a4DaacZvOMM",
-      "hash": "3cecb73e29200ebf81956dac5223d851b7e536535c7f90e610cbcb7b975591a8",
+      "hash": "a13060c25faa53e03352a190bdb88391f3ac34e18e4ac950d347e8702c7b6a5b",
       "video_id": "a4DaacZvOMM",
       "title": "#BCTalent Stories: Sandlapper",
-      "at": "2026-10-25T12:36:58.580Z",
+      "at": "2026-11-30T11:11:00.109Z",
       "matches": []
     },
     "video/a8W1x0xwkv4": {
       "kind": "video",
       "key": "video/a8W1x0xwkv4",
-      "hash": "1b98b41b7bb8c63c4e00a81c529eef413492f3e75bc383d77f7893a35ca25e4b",
+      "hash": "7b14c425a8829170a580fe864106b50deb2412a3eee5399d5e5c7be7e173f130",
       "video_id": "a8W1x0xwkv4",
       "title": "... but can it play DOOM? (In Business Central)",
-      "at": "2026-10-25T12:36:57.618Z",
+      "at": "2026-11-30T11:11:00.109Z",
       "matches": []
     },
     "video/adsSh_dm9BY": {
       "kind": "video",
       "key": "video/adsSh_dm9BY",
-      "hash": "03dae8e21f44d9dbed4bb8559768a8169656923c512e31aacce83b21d08ff3ab",
+      "hash": "a4f7d077d6acbfdbb8b218288321c8bd311979f2af6f467e8d41b6bddcac5643",
       "video_id": "adsSh_dm9BY",
       "title": "What's Cooking in Business Central: Sneak Peek into New Financial Reporting Enhancements (part 1)",
-      "at": "2026-10-30T07:55:05.145Z",
+      "at": "2026-11-30T11:11:00.119Z",
       "matches": []
     },
     "video/ADXkUFI_VWI": {
@@ -33833,10 +33868,10 @@
     "video/aNRzlbxVPWE": {
       "kind": "video",
       "key": "video/aNRzlbxVPWE",
-      "hash": "1e26d0872beca40a2cc4d5b15d6b6c00424a1c09f1307d40fd6292009aba7173",
+      "hash": "9731deb9400c27d6d6488aa9ee78e662443c13b2dcc0aeaa3079897b28ae638b",
       "video_id": "aNRzlbxVPWE",
       "title": "Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)",
-      "at": "2026-10-30T07:55:08.809Z",
+      "at": "2026-11-30T11:11:00.109Z",
       "matches": [
         {
           "feature": 2,
@@ -33850,112 +33885,56 @@
           "name": "YAML test definition syntax",
           "t": 347,
           "roadmap_id": "573333",
-          "quote": "YAML test definition syntax. Structured YAML format with suit setup, test name"
-        },
-        {
-          "feature": 5,
-          "name": "Turn setup section",
-          "t": 467,
-          "roadmap_id": "573333",
-          "quote": "Turn setup section. Predefined YAML section allowing creation of test data"
-        },
-        {
-          "feature": 6,
-          "name": "Message arrival with attachments",
-          "t": 529,
-          "roadmap_id": "573333",
-          "quote": "Message arrival with attachments. YAML section allowing specification of task query"
-        },
-        {
-          "feature": 7,
-          "name": "Expected data verification",
-          "t": 625,
-          "roadmap_id": "573333",
-          "quote": "Expected data verification. YAML section for verifying agent output"
-        },
-        {
-          "feature": 8,
-          "name": "Multi-turn conversation testing",
-          "t": 669,
-          "roadmap_id": "573333",
-          "quote": "Multi-turn conversation testing. Support for multi-turn agent conversations"
-        },
-        {
-          "feature": 9,
-          "name": "Date and datetime placeholders in data-driven tests",
-          "t": 804,
-          "roadmap_id": "573333",
-          "quote": "Date and datetime placeholders in data-driven tests. Dynamic date calculation in YAML"
-        },
-        {
-          "feature": 10,
-          "name": "Agent picker in test execution",
-          "t": 966,
-          "roadmap_id": "573333",
-          "quote": "Agent picker in test execution. Functionality allowing tests to run against different agents"
+          "quote": "YAML format with suit setup, test name, description, and turns array"
         },
         {
           "feature": 11,
           "name": "Get eval suit setup data input keyword",
           "t": 1043,
           "roadmap_id": "573333",
-          "quote": "Get eval suit setup data input keyword. Built-in keyword in AL test library"
+          "quote": "Built-in keyword in AL test library that retrieves YAML-defined setup data"
         },
         {
           "feature": 12,
           "name": "Test library data creation and field defaulting",
           "t": 1095,
           "roadmap_id": "573333",
-          "quote": "Test library data creation and field defaulting. Test libraries automatically default unspecified fields"
+          "quote": "Test libraries automatically default unspecified fields"
         },
         {
           "feature": 13,
           "name": "Suite setup completion caching",
           "t": 1172,
           "roadmap_id": "573333",
-          "quote": "Suite setup completion caching. Suite setup code executes only once per test suite"
+          "quote": "Suite setup code executes only once per test suite run"
+        },
+        {
+          "feature": 3,
+          "name": "Extensible framework with atomic functions",
+          "t": 309,
+          "roadmap_id": "573333",
+          "quote": "Building blocks designed to be fully customizable, allowing users to arrange components"
         },
         {
           "feature": 14,
           "name": "Run turn and wait keyword",
           "t": 1254,
-          "roadmap_id": "573333",
-          "quote": "Run turn and wait keyword. Built-in helper method that provides both the input message"
-        },
-        {
-          "feature": 15,
-          "name": "Get expected data keyword for validation",
-          "t": 1323,
-          "roadmap_id": "573333",
-          "quote": "Get expected data keyword for validation. Built-in keyword that reads expected results"
-        },
-        {
-          "feature": 16,
-          "name": "Error reason field for test failure logging",
-          "t": 1346,
-          "roadmap_id": "573333",
-          "quote": "Error reason field for test failure logging. Alternative to traditional asserts"
-        },
-        {
-          "feature": 17,
-          "name": "Finalize turn keyword with history logging",
-          "t": 1379,
-          "roadmap_id": "573333",
-          "quote": "Finalize turn keyword with history logging. Built-in wrapper keyword that stores turn results"
+          "roadmap_id": "573334",
+          "quote": "Built-in helper method that provides both the input message and user intervention"
         },
         {
           "feature": 18,
           "name": "Log download with serialized task output",
           "t": 1454,
-          "roadmap_id": "573333",
-          "quote": "Log download with serialized task output. Downloaded log files contain serialized output"
+          "roadmap_id": "573334",
+          "quote": "Downloaded log files contain serialized output including tasks, steps, inputs"
         },
         {
           "feature": 19,
           "name": "Library agent public methods for customization",
           "t": 1510,
           "roadmap_id": "573333",
-          "quote": "Library agent public methods for customization. Agent test library exposes 27 public methods"
+          "quote": "Agent test library exposes 27 public methods supporting asynchronous operations"
         }
       ]
     },
@@ -34005,19 +33984,19 @@
     "video/asSSBl8Cj34": {
       "kind": "video",
       "key": "video/asSSBl8Cj34",
-      "hash": "6876174f21533f2bda2a6603cd30678ea5ddcf57e0ed73977239aec051d9d97d",
+      "hash": "dee5aa6a27c20225e824ce2b1114e307a0c27094b4a9234488a25119282633bd",
       "video_id": "asSSBl8Cj34",
       "title": "What's Cooking in Business Central: Replace Permission Sets Upon Import",
-      "at": "2026-10-25T12:37:02.554Z",
+      "at": "2026-11-30T11:11:00.119Z",
       "matches": []
     },
     "video/auoHUd24Gfw": {
       "kind": "video",
       "key": "video/auoHUd24Gfw",
-      "hash": "f41deff20c5b3fc2230999db9c55234f28907257dfc35a7b551b1830473a1b09",
+      "hash": "8ac02db8cd40390ed2e91158a116247c887a143f779f5b01fe849711adce288a",
       "video_id": "auoHUd24Gfw",
       "title": "What's New: Using Power Pages with Business Central (2024 release wave 1)",
-      "at": "2026-10-25T12:37:03.155Z",
+      "at": "2026-11-30T11:11:00.119Z",
       "matches": []
     },
     "video/Ax8yXCf7BY4": {
@@ -34037,31 +34016,40 @@
         }
       ]
     },
+    "video/aXM5Kuo3DHM": {
+      "kind": "video",
+      "key": "video/aXM5Kuo3DHM",
+      "hash": "362954646839f7e22dca80d40dd30dd2a38ea76b12d37bf972d619d6703a5384",
+      "video_id": "aXM5Kuo3DHM",
+      "title": "FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central",
+      "at": "2026-11-30T11:11:00.119Z",
+      "matches": []
+    },
     "video/axQegcPweNY": {
       "kind": "video",
       "key": "video/axQegcPweNY",
-      "hash": "3b326fa7a348e590c7674b0362b033858a88c420107610870787208d995c0a9a",
+      "hash": "4e56e891bcaa935b56af9871a88a8e3c5bd291a1fe0635f65a47ec99294a29b1",
       "video_id": "axQegcPweNY",
       "title": "What's New: Draft Page for Electronic Invoices (2025 release wave 2)",
-      "at": "2026-11-03T00:54:02.008Z",
+      "at": "2026-11-30T11:11:00.119Z",
       "matches": []
     },
     "video/ayXdXFyFEjY": {
       "kind": "video",
       "key": "video/ayXdXFyFEjY",
-      "hash": "ead107c2fdb08bc1b2b224e87674b51cfc467e4601c54c3b1916cb4faa961739",
+      "hash": "7c10da3127027f77b18741dfc9165feb581bc10e4af34212feccfbf18b9c3170",
       "video_id": "ayXdXFyFEjY",
       "title": "Drive Sales with AI-Generated Product Descriptions in Business Central (2024 release wave 1)",
-      "at": "2026-11-03T00:54:03.294Z",
+      "at": "2026-11-30T11:11:00.119Z",
       "matches": []
     },
     "video/b-ixzwDS41c": {
       "kind": "video",
       "key": "video/b-ixzwDS41c",
-      "hash": "d600a6b6365bbd12e8a77c18c2bb018b9a71325287e173cb3b54dd5a58ed5e8c",
+      "hash": "19cada5c6ddbb89a33b5da8cfe21e4938298a24b0c206cc25a3d2b275049cb68",
       "video_id": "b-ixzwDS41c",
       "title": "What's New: Customer-Managed Encryption Key (2025 release wave 1)",
-      "at": "2026-10-30T07:55:11.444Z",
+      "at": "2026-11-30T11:11:00.126Z",
       "matches": []
     },
     "video/B-pxLlb-UN0": {
@@ -34091,17 +34079,31 @@
     "video/b54ehH4AlFA": {
       "kind": "video",
       "key": "video/b54ehH4AlFA",
-      "hash": "b3ca229457cee5c74967bad11f38053c0ad2aa7636ee156c2ee3af5fd0172513",
+      "hash": "751cfaab67383ae01e170ce656a270732c10e2dc6b8fab38942bd9ce52f5e5c7",
       "video_id": "b54ehH4AlFA",
       "title": "What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry",
-      "at": "2026-10-30T07:55:12.404Z",
+      "at": "2026-11-30T11:11:00.126Z",
       "matches": [
         {
           "feature": 3,
           "name": "Financial Report Modification Telemetry",
           "t": 220,
           "roadmap_id": "573325",
-          "quote": "Financial Report Modification Telemetry for tracking modifications and deletion events"
+          "quote": "Telemetry events for tracking modifications to financial reports, row definitions, and column definitions, including deletion events"
+        },
+        {
+          "feature": 1,
+          "name": "Row Definition Telemetry",
+          "t": 180,
+          "roadmap_id": "573325",
+          "quote": "Telemetry events that capture the creation and modification of row definitions for financial reports"
+        },
+        {
+          "feature": 2,
+          "name": "Column Definition Telemetry",
+          "t": 200,
+          "roadmap_id": "573325",
+          "quote": "Telemetry events that track the creation and modification of column definitions for financial reports"
         }
       ]
     },
@@ -34279,19 +34281,19 @@
     "video/bCIcq1zESKk": {
       "kind": "video",
       "key": "video/bCIcq1zESKk",
-      "hash": "4015739bf04ff4b7acac563f02f076d2e344967cce65940eeb8aefad45a98754",
+      "hash": "715dda21384dcddd34d64687333ee19e5454e90a864f48ee48138ac383b63e96",
       "video_id": "bCIcq1zESKk",
       "title": "What's New: Item Substitution with Copilot (2024 release wave 2)",
-      "at": "2026-11-03T00:54:05.769Z",
+      "at": "2026-11-30T11:11:00.126Z",
       "matches": []
     },
     "video/bHXEbtsx0JY": {
       "kind": "video",
       "key": "video/bHXEbtsx0JY",
-      "hash": "106548469b0e71e44c0513b45b2966434796e4c88c95093f6705b9bd27c5fab9",
+      "hash": "584ec040e06ba2fd5ee7c7d87e966fadf4bfe54758799996c75ed46be83e3af5",
       "video_id": "bHXEbtsx0JY",
       "title": "What's New: Sustainability Copilot (2025 release wave 2)",
-      "at": "2026-11-03T00:54:08.631Z",
+      "at": "2026-11-30T11:11:00.126Z",
       "matches": []
     },
     "video/BlkW7VC52c0": {
@@ -34314,11 +34316,26 @@
     "video/bnqxycPzbeI": {
       "kind": "video",
       "key": "video/bnqxycPzbeI",
-      "hash": "75fa3d3e5c4bdbe200752fe9b3b0ccf2ce8c39f2edab7202ad125e3ee4f25440",
+      "hash": "e94461632482fb798171046f49a617255438f9e84d09339c1d67b353c9f618e0",
       "video_id": "bnqxycPzbeI",
       "title": "What's New: Value Chain Automation with Transfer Orders (2025 release wave 1)",
-      "at": "2026-11-03T00:54:07.933Z",
-      "matches": []
+      "at": "2026-11-30T11:11:00.127Z",
+      "matches": [
+        {
+          "feature": 4,
+          "name": "Value Chain Tracking Setup",
+          "t": 262,
+          "roadmap_id": "573374",
+          "quote": "New setup field in Sustainability Setup under Procurement fast tab to enable value chain tracking"
+        },
+        {
+          "feature": 6,
+          "name": "Automatic Emission Updates from Purchase Documents",
+          "t": 360,
+          "roadmap_id": "573374",
+          "quote": "When purchase invoice is posted, sustainability value entries are automatically created"
+        }
+      ]
     },
     "video/BofJJPqgrTI": {
       "kind": "video",
@@ -34350,47 +34367,47 @@
     "video/bvGdaxC3sq8": {
       "kind": "video",
       "key": "video/bvGdaxC3sq8",
-      "hash": "21f10df39ccf3e9f2afa490b7e188e40bd0dec44f254a7c0c63b4b7ad3a24819",
+      "hash": "bf736f767c29e21c9dae60bc3a6f71424b2787d17499bd6d87461a2274d524c2",
       "video_id": "bvGdaxC3sq8",
       "title": "Introducing: Contoso Demo Tool (2023 release wave 2)",
-      "at": "2026-10-25T12:37:11.051Z",
+      "at": "2026-11-30T11:11:00.129Z",
       "matches": []
     },
     "video/bVPFIhkvZEA": {
       "kind": "video",
       "key": "video/bVPFIhkvZEA",
-      "hash": "bb20dfaf8ebc4a0d457e08bc4b581dcb9d625fb17e69a2176dc17f0800011357",
+      "hash": "842f3879d19365924356e6a1db6099bb17e554a97d1af00bc7a19443b77fa016",
       "video_id": "bVPFIhkvZEA",
       "title": "Business Central: Turn SIFT Indexes on or Off",
-      "at": "2026-11-03T00:54:06.534Z",
+      "at": "2026-11-30T11:11:00.127Z",
       "matches": [
         {
           "feature": 0,
           "name": "Turn SIFT indexes on or off from Business Central client",
           "t": 11,
           "roadmap_id": "573316",
-          "quote": "Administrators can now manage SIFT indexes directly from the Business Central application"
+          "quote": "Turn SIFT indexes on or off from Business Central client"
         },
         {
           "feature": 1,
           "name": "Index Management page",
           "t": 487,
           "roadmap_id": "573316",
-          "quote": "A dedicated page where administrators can view all indexes for tables"
+          "quote": "dedicated page where administrators can view all indexes for tables"
         },
         {
           "feature": 2,
           "name": "Index type classification",
           "t": 639,
           "roadmap_id": "573316",
-          "quote": "shows the type of index - either a secondary key in SQL Server or a SIFT"
+          "quote": "index management experience now shows the type of index"
         },
         {
           "feature": 3,
           "name": "Company-level index control",
           "t": 727,
           "roadmap_id": "573316",
-          "quote": "Administrators can enable or disable indexes at the company level"
+          "quote": "enable or disable indexes at the company level"
         },
         {
           "feature": 5,
@@ -34516,10 +34533,10 @@
     "video/c3paEbmDNmM": {
       "kind": "video",
       "key": "video/c3paEbmDNmM",
-      "hash": "0aa9b2c1d0e5bff141f5c2930949d09fbd33d997ca6c2bac1045c873a575d821",
+      "hash": "c3c9c899fc2b52eb9a5d1ddcee78490800db0db407097ecb422b061ec99444df",
       "video_id": "c3paEbmDNmM",
       "title": "What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)",
-      "at": "2026-10-25T12:37:11.673Z",
+      "at": "2026-11-30T11:11:00.129Z",
       "matches": []
     },
     "video/C5cmG3sNjUg": {

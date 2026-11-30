@@ -5674,40 +5674,34 @@
       }
     },
     "topic/dev-itpro/administration/migrate-to-business-central-online": {
-      "video/01GoAUnpBnw@b3d6ea9d8c0c73f0": {
+      "post/demiliani-com/13676@cafd1cbcb1de1587": {
         "verdict": "keep",
-        "reason": "Shows a new option for moving record links and notes from on-premises to online on the Cloud Migration Management page.",
-        "at": "2026-11-21T00:55:22.442Z",
+        "reason": "Explains a pitfall with the self-hosted integration runtime used when migrating from on-premises to Business Central online.",
+        "at": "2026-11-30T11:12:43.037Z",
         "v": 2
       },
-      "video/6bX7Ab4KYMA@8db56e8a98a42519": {
+      "video/6bX7Ab4KYMA@238998b390e103aa": {
         "verdict": "keep",
-        "reason": "Covers new cloud migration tooling, including the BC14 re-implementation tool and table mappings, used to move data to Business Central online.",
-        "at": "2026-11-21T00:55:22.442Z",
+        "reason": "Covers new cloud migration tooling, including SQL-source migration and the BC14 re-implementation tool, for moving to Business Central online.",
+        "at": "2026-11-30T11:12:43.037Z",
         "v": 2
       },
-      "video/f_i4_BRz-oA@76c7d9a95749a812": {
+      "video/f_i4_BRz-oA@fc6ab92738e52c36": {
         "verdict": "keep",
-        "reason": "Walks through the cloud migration tools, migration paths from BC14 and from SQL, and the Cloud Migration Management page.",
-        "at": "2026-11-21T00:55:22.442Z",
+        "reason": "Walks through cloud migration from SQL and BC14 to SaaS, including the Cloud Migration Management page and how to extend the migration.",
+        "at": "2026-11-30T11:12:43.037Z",
         "v": 2
       },
-      "video/Gwgpj1U1wxI@d9dea946d4a8524f": {
+      "video/Gwgpj1U1wxI@be75444b8a23744d": {
         "verdict": "keep",
-        "reason": "A full introduction to moving from on-premises to online: setup, data replication, data upgrade and table mappings.",
-        "at": "2026-11-21T00:55:22.442Z",
+        "reason": "Gives a full introduction to cloud migration from on-premises to Business Central online: setup, replication, upgrade and troubleshooting.",
+        "at": "2026-11-30T11:12:43.037Z",
         "v": 2
       },
-      "video/lCXrKdxneKo@804cc941114e133b": {
+      "video/lCXrKdxneKo@2b9858217d8e2b18": {
         "verdict": "keep",
-        "reason": "Introduces the cloud migration tools, including the setup wizard, replication pipelines and table mapping for moving on-premises data online.",
-        "at": "2026-11-21T00:55:22.442Z",
-        "v": 2
-      },
-      "video/O921cRqXdiw@4b4cf0ee9d77a2ec": {
-        "verdict": "keep",
-        "reason": "Covers new cloud migration features: replication improvements, the new management page and table mappings.",
-        "at": "2026-11-21T00:55:22.442Z",
+        "reason": "Introduces the cloud migration tooling: the setup wizard, replication, table mapping and upgrade from on-premises to the cloud.",
+        "at": "2026-11-30T11:12:43.037Z",
         "v": 2
       }
     },
@@ -7725,130 +7719,130 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services": {
-      "post/aardvarklabs-blog/2640@7e1c3369c0eee8cf": {
-        "verdict": "drop",
-        "reason": "Mainly about the SecretText data type and isolated storage, which the sibling Handling security section documents more exactly.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2866@2093a0f35bad05a7": {
-        "verdict": "drop",
-        "reason": "Parses an imported XML file into tables; it does not call an external service.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2953@343afb449ebe17ac": {
-        "verdict": "keep",
-        "reason": "Shows how to call external APIs with HttpClient and parse the JSON responses, which is the core of this section.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3460@232e77e7a14fe830": {
-        "verdict": "keep",
-        "reason": "Covers the native SFTP Client codeunit for connecting to external SFTP servers from AL.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/bccaptain-com-au/https://bccaptain.com.au/2026/11/22/bc-word-layout-mcp-2-1-0/@5d01fcf680659c4c": {
-        "verdict": "drop",
-        "reason": "About an MCP tool for Word report layouts and themes, which this section does not cover.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/demiliani-com/13588@e684d78888952bae": {
-        "verdict": "keep",
-        "reason": "Explains the new strict URI validation in AL HttpClient for outgoing calls.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/demiliani-com/13640@5ad89e02f4f999d1": {
-        "verdict": "keep",
-        "reason": "Shows how to connect to external SFTP servers from AL with the native client.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/demiliani-com/14203@a01d8fdbbf8fc60c": {
-        "verdict": "keep",
-        "reason": "Discusses how to retry external API calls from AL safely and avoid duplicate actions.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14816@d18dad9b14fe94e8": {
-        "verdict": "drop",
-        "reason": "A sample gamification extension; importing JSON is only a side detail.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/kauffmann-nl/8332@254148790069e38e": {
-        "verdict": "keep",
-        "reason": "An OAuth library that extends the Rest Client module for authenticated external calls.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
-        "verdict": "drop",
-        "reason": "About replacing the in-product extension upload; the admin center API call is only the example.",
-        "at": "2026-11-25T01:04:18.566Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/04/trying-out-github-copilot-agent-for.html@e95612f0f1109cad": {
-        "verdict": "drop",
-        "reason": "It's about using GitHub Copilot agents to check CSV files, not about calling external services from AL.",
-        "at": "2026-11-25T01:04:25.461Z",
-        "v": 2
-      },
       "post/yzhums-com/56046@28fb1c19866ab3db": {
         "verdict": "keep",
-        "reason": "It shows AL code using HttpClient to call an external barcode API.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Uses HttpClient in AL to call the external QuickChart API and import the result.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
       "post/yzhums-com/61543@c4fdefff7bfc97e1": {
         "verdict": "drop",
-        "reason": "It covers local image helpers and HTML src attributes, and no external service is called.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Uses the built-in Image Helpers codeunit on stored images; no external service is called.",
+        "at": "2026-11-30T11:12:36.875Z",
+        "v": 2
+      },
+      "post/yzhums-com/63735@19d2e8d125383de2": {
+        "verdict": "keep",
+        "reason": "Covers calling the Graph API from AL to read and upload SharePoint files.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
       "post/yzhums-com/64775@c3c8ad61b772e0a7": {
         "verdict": "keep",
-        "reason": "It shows calling Dataverse REST APIs from AL with OAuth authentication and create, read, update and delete operations.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Shows calling the Dataverse REST APIs from AL with OAuth and CRUD requests.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
-      "post/yzhums-com/65391@fabeea6b3db01499": {
+      "post/yzhums-com/64982@397a0474753af657": {
+        "verdict": "drop",
+        "reason": "About setting up Azure Custom Translator to translate solutions, not about calling services from AL code.",
+        "at": "2026-11-30T11:12:36.875Z",
+        "v": 2
+      },
+      "post/yzhums-com/65391@0296a808c7a75ce0": {
         "verdict": "keep",
-        "reason": "It covers the Allow HttpClient Requests setting, which outbound HTTP calls need.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Covers the Allow HttpClient Requests setting that outbound HTTP calls from extensions depend on.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
       "post/yzhums-com/65525@f046b8afba3052fa": {
         "verdict": "keep",
-        "reason": "It shows how to check that a URL uses HTTPS before calling an external service from AL.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Covers checking that a URL uses HTTPS before calling an external service from AL.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
-      "post/yzhums-com/65533@84aeb0a255020c4e": {
-        "verdict": "keep",
-        "reason": "It turns on Allow HttpClient Requests automatically so the app can make outbound HTTP calls.",
-        "at": "2026-11-25T01:04:25.461Z",
+      "post/yzhums-com/66461@eecae171e79ba74f": {
+        "verdict": "drop",
+        "reason": "About cleaning up file names on export, not about calling external services.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
       "video/aXM5Kuo3DHM@33b2c9d8de23c462": {
         "verdict": "keep",
-        "reason": "It demonstrates the SFTP client codeunit for connecting to external file servers from AL.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Demonstrates the SFTP client codeunit in AL for connecting to external servers.",
+        "at": "2026-11-30T11:12:36.875Z",
         "v": 2
       },
-      "video/EurgqGU1jG0@edb14011eda297ee": {
-        "verdict": "drop",
-        "reason": "Its subject is test patterns and code coverage; the payment API is only the example.",
-        "at": "2026-11-25T01:04:25.461Z",
-        "v": 2
-      },
-      "video/qNHUj3ZEang@6c473b39d7b61ed4": {
+      "video/qNHUj3ZEang@1cbd71888d4cf219": {
         "verdict": "keep",
-        "reason": "It covers cookie support and error handling in the REST Client module used for HTTP calls.",
-        "at": "2026-11-25T01:04:25.461Z",
+        "reason": "Covers the REST Client module's cookie support and errors for HTTP requests from AL.",
+        "at": "2026-11-30T11:12:36.875Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2812@c39a2745266883aa": {
+        "verdict": "keep",
+        "reason": "JSON Management codeunit for reading/writing JSON is used when handling external API payloads.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2866@2093a0f35bad05a7": {
+        "verdict": "drop",
+        "reason": "Parses an imported XML file into tables; no external service call is involved.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2953@343afb449ebe17ac": {
+        "verdict": "keep",
+        "reason": "Directly shows calling external APIs with HttpClient and parsing responses.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3460@232e77e7a14fe830": {
+        "verdict": "keep",
+        "reason": "Native SFTP Client codeunit for calling external SFTP servers from AL.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/bccaptain-com-au/https://bccaptain.com.au/2026/11/22/bc-word-layout-mcp-2-1-0/@5d01fcf680659c4c": {
+        "verdict": "drop",
+        "reason": "About Word report layouts and themes, covered by Developing reports.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/demiliani-com/13588@c3c2fe516326bd9c": {
+        "verdict": "keep",
+        "reason": "Covers new URI validation behavior of AL HttpClient for outbound calls.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/demiliani-com/13640@5ad89e02f4f999d1": {
+        "verdict": "keep",
+        "reason": "Explains using the native SFTP client to connect to external servers from AL.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/demiliani-com/14203@77e4b51413905af1": {
+        "verdict": "keep",
+        "reason": "Practice for safely calling external APIs from AL, including idempotency and HttpClient.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/14816@d18dad9b14fe94e8": {
+        "verdict": "drop",
+        "reason": "A gamification sample extension; JSON import is incidental to its subject.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/kauffmann-nl/8332@254148790069e38e": {
+        "verdict": "keep",
+        "reason": "OAuth library extending the Rest Client module for authenticated external calls.",
+        "at": "2026-11-30T11:12:41.875Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
+        "verdict": "keep",
+        "reason": "Shows calling the admin center API from AL with Azure app registration authentication.",
+        "at": "2026-11-30T11:12:41.875Z",
         "v": 2
       }
     },
@@ -11695,82 +11689,58 @@
       }
     },
     "topic/dev-itpro/integration/integrating-with-azure-services": {
-      "post/demiliani-com/11817@8a143a847069d4a0": {
+      "post/demiliani-com/11817@23569dcbcdce4b11": {
         "verdict": "keep",
-        "reason": "Uses Azure Functions with SQL triggers to build event-driven integrations with Business Central.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "Shows an Azure Functions SQL trigger used for event-driven integration with Business Central.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/demiliani-com/11887@84d11ae88fab1c21": {
+      "post/demiliani-com/11887@3dd74eaefcf5dcf3": {
         "verdict": "keep",
-        "reason": "Uses an Azure Function with a NAT gateway as middleware so third-party calls to Business Central APIs come from a static IP.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "Uses an Azure Function with a NAT gateway to give third-party systems a static IP when they call Business Central APIs.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/demiliani-com/11932@906559ce335610ef": {
+      "post/demiliani-com/11932@d683f5fc53c2c64a": {
         "verdict": "drop",
-        "reason": "About storage performance in Logic Apps in general; nothing in the evidence ties it to Business Central integration.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "About Logic Apps storage-provider configuration in general, with no Business Central integration shown in the evidence.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/demiliani-com/12002@75de838a59ba2cd7": {
+      "post/demiliani-com/12002@4ee2abd3c5ac3076": {
         "verdict": "keep",
-        "reason": "Covers memory problems with large blobs in Logic Apps used for Business Central integration.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "Covers handling large files in Azure Logic Apps for Business Central integration, with work handed off to Azure Functions.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/demiliani-com/12292@6dd480b6c429f114": {
+      "post/demiliani-com/13020@f7dae5689730161f": {
+        "verdict": "keep",
+        "reason": "Secures an Azure Storage account so only Business Central can reach it, using the service tag.",
+        "at": "2026-11-30T11:12:41.239Z",
+        "v": 2
+      },
+      "post/demiliani-com/13840@fc2809e819637852": {
         "verdict": "drop",
-        "reason": "Compares the two Logic Apps blob storage connectors in general; the evidence never mentions Business Central.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "Connects Logic Apps to Azure OpenAI through a private endpoint, with no Business Central integration in the evidence.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/demiliani-com/12313@58f531fd56827f5d": {
-        "verdict": "keep",
-        "reason": "Shows deploying a Logic App with the Business Central connector, including how to set the connector's parameters.",
-        "at": "2026-11-18T00:56:25.637Z",
-        "v": 2
-      },
-      "post/demiliani-com/13020@b65fccecbe28dedd": {
-        "verdict": "keep",
-        "reason": "Shows how to secure an Azure Storage account so only Business Central can access it.",
-        "at": "2026-11-18T00:56:25.637Z",
-        "v": 2
-      },
-      "post/demiliani-com/13840@dfbc8ac0f3a638ec": {
+      "post/demiliani-com/17508@9452654ce2671c30": {
         "verdict": "drop",
-        "reason": "About reaching Azure OpenAI from Logic Apps through a private endpoint, with no link to Business Central in the evidence.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "A conference session announcement about fine-tuning LLMs and monitoring agents, not about integrating with Azure services.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/demiliani-com/17492@08f87c23334409de": {
+      "post/jpearson-blog/1601@4c55a177bc50c3c9": {
         "verdict": "keep",
-        "reason": "Limits Azure Storage access to Business Central traffic using the Dynamics365BusinessCentral service tag.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "Integrates Business Central with an app hosted on Azure Static Web Apps.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       },
-      "post/jpearson-blog/1485@8dea0139e96e8023": {
+      "video/2vUCR16b85o@e6de14b6b85d21a7": {
         "verdict": "keep",
-        "reason": "Shows Azure Functions or Static Web Apps calling Business Central APIs through a managed identity, without a client secret.",
-        "at": "2026-11-18T00:56:25.637Z",
-        "v": 2
-      },
-      "post/jpearson-blog/1535@165fcd6854fd68d4": {
-        "verdict": "keep",
-        "reason": "Shows Azure resources calling Business Central APIs directly with a managed identity.",
-        "at": "2026-11-18T00:56:25.637Z",
-        "v": 2
-      },
-      "post/jpearson-blog/1601@c352932240af9e0d": {
-        "verdict": "keep",
-        "reason": "Shows how to connect an Azure Static Web App to Business Central through the WebPageViewer add-in.",
-        "at": "2026-11-18T00:56:25.637Z",
-        "v": 2
-      },
-      "video/oN0XfuCe6Qg@207f33cb0a84b559": {
-        "verdict": "keep",
-        "reason": "Covers the External File Storage module, which connects Business Central to Azure Blob Storage.",
-        "at": "2026-11-18T00:56:25.637Z",
+        "reason": "Shows storing Business Central files in Azure Blob and Azure File storage through external file accounts.",
+        "at": "2026-11-30T11:12:41.239Z",
         "v": 2
       }
     },
@@ -12146,52 +12116,40 @@
       }
     },
     "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi": {
-      "post/aardvarklabs-blog/2017@9d60f0fea145d32d": {
+      "post/aardvarklabs-blog/2017@1c1895fb6ed1dd4c": {
         "verdict": "keep",
-        "reason": "Shows how to expose Business Central data through query APIs and connect it to Power BI with the Business Central connector to build reports, which is what report creators do.",
-        "at": "2026-10-26T06:36:43.828Z",
+        "reason": "Shows building an API query and connecting it to Power BI through the Business Central connector to make reports, which is a report-creator task.",
+        "at": "2026-11-30T11:12:37.451Z",
         "v": 2
       },
-      "post/bertverbeek-nl/1318@5fbd2bb16b9536fc": {
+      "post/thinkaboutit-be/7995@e9197ae431e75e59": {
+        "verdict": "keep",
+        "reason": "Gives a troubleshooting checklist for setting up Business Central Power BI apps: environment, company, permissions and refresh.",
+        "at": "2026-11-30T11:12:37.451Z",
+        "v": 2
+      },
+      "post/yzhums-com/74366@ba04e5fb6b7bf4e5": {
         "verdict": "drop",
-        "reason": "Covers native data sync to Microsoft Fabric through Open Mirroring, which this Power BI section does not document; Power BI is never discussed.",
-        "at": "2026-10-26T06:36:43.828Z",
+        "reason": "Its subject is new permission-analysis APIs; Power BI is mentioned only as one possible consumer.",
+        "at": "2026-11-30T11:12:37.451Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7995@d8b43123c514eb66": {
-        "verdict": "keep",
-        "reason": "A troubleshooting checklist for Business Central Power BI reports: connecting to the right environment and company, permissions and data refresh.",
-        "at": "2026-10-26T06:36:43.828Z",
-        "v": 2
-      },
-      "post/waldo-be/318707@075857747db2e4d8": {
-        "verdict": "keep",
-        "reason": "Besides Fabric mirroring, it covers the Business Central Power BI apps getting Fabric-based and multi-company versions, which ties it to this section.",
-        "at": "2026-10-26T06:36:43.828Z",
-        "v": 2
-      },
-      "post/yzhums-com/74366@71c737cfbbe4a4c4": {
+      "post/yzhums-com/74390@57f2b57808dda9cf": {
         "verdict": "drop",
-        "reason": "About new permission-analysis APIs; Power BI is mentioned only as one possible consumer of them.",
-        "at": "2026-10-26T06:36:43.828Z",
+        "reason": "Its subject is new approval-workflow APIs; Power BI is mentioned only as one possible consumer.",
+        "at": "2026-11-30T11:12:37.451Z",
         "v": 2
       },
-      "post/yzhums-com/74390@e891503f496bc459": {
-        "verdict": "drop",
-        "reason": "About new approval-workflow APIs; Power BI is mentioned only as one possible consumer of them.",
-        "at": "2026-10-26T06:36:43.828Z",
-        "v": 2
-      },
-      "video/6Zb7VAvLVm4@737803c295012082": {
+      "video/6Zb7VAvLVm4@bc4464bb059e30ef": {
         "verdict": "keep",
-        "reason": "Demonstrates many Business Central Power BI features: embedded reports, bookmarks, the new apps and connector refresh options.",
-        "at": "2026-10-26T06:36:43.828Z",
+        "reason": "Covers new Power BI features in Business Central: content apps, embedded reports, the connector and the add-in.",
+        "at": "2026-11-30T11:12:37.451Z",
         "v": 2
       },
-      "video/EVntnDFE1R4@8952f0274d79ad18": {
+      "video/EVntnDFE1R4@a244ccdbec2c504b": {
         "verdict": "keep",
-        "reason": "Includes improvements to embedding Power BI in Business Central and scorecard support, which fall under this section.",
-        "at": "2026-10-26T06:36:43.828Z",
+        "reason": "Includes Power BI embedding improvements and scorecard support in Business Central, alongside other Power Platform news.",
+        "at": "2026-11-30T11:12:37.451Z",
         "v": 2
       }
     },
@@ -12336,160 +12294,142 @@
       }
     },
     "topic/dev-itpro/integration/web-services/apis": {
-      "post/thinkaboutit-be/8272@71ec5916f286464e": {
+      "post/thinkaboutit-be/8272@dc891335971dc49b": {
         "verdict": "keep",
-        "reason": "Covers the new Report Inbox APIs, which let external apps work with scheduled reports, so it fits this APIs section.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Introduces new Report Inbox APIs for external apps and automation to use.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/48974@79dc415135a2d01f": {
         "verdict": "drop",
-        "reason": "About the OData IN filter operator, which the sibling OData section covers more exactly.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "About OData filtering syntax in web service queries, which the OData section beside it covers more exactly.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/63801@ca88bff645fa2893": {
         "verdict": "keep",
-        "reason": "A blog series on Business Central's REST APIs: standard, automation and custom APIs, plus authentication.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Blog series on Business Central's REST APIs: standard, automation and custom APIs, plus authentication.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/64775@c3c8ad61b772e0a7": {
-        "verdict": "drop",
-        "reason": "About calling Dataverse's web APIs from AL code, not about Business Central's own APIs.",
-        "at": "2026-11-25T01:04:18.378Z",
-        "v": 2
-      },
-      "post/yzhums-com/64898@36bb2a6c18a00da7": {
-        "verdict": "drop",
-        "reason": "About inserting records with a chosen SystemId in AL; the API link is only a passing mention.",
-        "at": "2026-11-25T01:04:18.378Z",
-        "v": 2
-      },
-      "post/yzhums-com/68873@d0cac12b6c6c4959": {
         "verdict": "keep",
-        "reason": "The MCP server exposes Business Central APIs to AI agents and sets per-API permissions, so it works directly with what this section documents.",
-        "at": "2026-11-25T01:04:18.378Z",
-        "v": 2
-      },
-      "post/yzhums-com/69639@2167eebadbc3c55a": {
-        "verdict": "drop",
-        "reason": "A series mainly about setting up dimensions; setting dimensions through the API is a minor side point.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Covers REST API work with OAuth 2.0 and create, read, update and delete operations; borderline because it calls Dataverse APIs rather than Business Central's own, but kept on doubt.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/70369@6fc4f4490198b62f": {
         "verdict": "keep",
-        "reason": "Shows multi-level $expand queries against the Business Central REST API.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Shows multi-level $expand in Business Central's REST API.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/74390@57f2b57808dda9cf": {
         "verdict": "keep",
-        "reason": "Introduces new read-only API v2.0 endpoints for approval workflows.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Covers new API v2.0 endpoints for approval workflow data.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/77505@3a630b098037e443": {
         "verdict": "drop",
-        "reason": "About removing the option to expose Microsoft pages as OData endpoints, which the sibling publishing section covers.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "About removing OData endpoints for Microsoft UI pages, which the section on publishing pages as OData endpoints covers more exactly.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
       "post/yzhums-com/77607@a52a1b85c9542624": {
         "verdict": "keep",
-        "reason": "Introduces the API Overview page for finding all available APIs.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "New API Overview page for finding the available APIs.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
-      "video/2N2NhNH7dsk@acb509797df6c172": {
+      "video/1ft4o9lQzsU@192ca45ee4d2d928": {
         "verdict": "keep",
-        "reason": "Video shows the Report Inbox APIs and the API overview page for them.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Part of the video covers Business Central API structure, authentication and custom APIs used by Excel reports.",
+        "at": "2026-11-30T11:12:38.112Z",
         "v": 2
       },
-      "video/S5Xw-b8YF-c@0fa697625f8cffc0": {
+      "video/2N2NhNH7dsk@387e3d27e9491244": {
         "verdict": "keep",
-        "reason": "Video shows the new E-Documents APIs for integrating with external tools.",
-        "at": "2026-11-25T01:04:18.378Z",
+        "reason": "Shows the Report Inbox APIs and the API Overview page.",
+        "at": "2026-11-30T11:12:38.112Z",
+        "v": 2
+      },
+      "video/S5Xw-b8YF-c@ef480f924e55e92b": {
+        "verdict": "keep",
+        "reason": "Covers new E-Document APIs for integration.",
+        "at": "2026-11-30T11:12:38.112Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1818@a1b6f60216005a1e": {
+        "verdict": "drop",
+        "reason": "About building Copilot Studio agents with the Find Records tool, not about Business Central APIs.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2017@1c1895fb6ed1dd4c": {
         "verdict": "keep",
-        "reason": "Shows how to build query-type APIs and use them from Power BI, which is API work this section covers.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "Shows how to build API queries that expose data to Power BI.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2565@4dccee774ca73e57": {
         "verdict": "keep",
-        "reason": "Its main advice is to move to API 2.0 or to custom page/query APIs, so it's relevant to API readers.",
-        "at": "2026-11-25T01:04:19.359Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2724@835aa5e152aa4b41": {
-        "verdict": "drop",
-        "reason": "It's about setting up an MCP server for AI agents; APIs only come up as a security tip.",
-        "at": "2026-11-25T01:04:19.359Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2812@32af66432231a840": {
-        "verdict": "drop",
-        "reason": "It's about the JSON Management codeunit in AL code, not Business Central APIs.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "Explains moving from OData pages to API 2.0 or custom Page/Query APIs.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3579@319ee661b85a5119": {
         "verdict": "drop",
-        "reason": "It's about building an RFID scanning system; the API page is just one part of the example.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "About the RFID hardware and Power Automate setup; the API page is only a small part of the build.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3631@5d2bbb79eee0bdf9": {
-        "verdict": "drop",
-        "reason": "It's about moving SFTP files with Power Automate; the API page is just a means to that.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "verdict": "keep",
+        "reason": "Shows how to build a custom API page with SystemId and ODataKeyFields for Power Automate integration.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4082@4a5294acd5978acb": {
         "verdict": "keep",
         "reason": "Covers the API Overview page for finding API pages and their versions.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
-      "post/demiliani-com/12036@9b1f99772b95d949": {
+      "post/demiliani-com/12036@ef60bd3e8479b976": {
         "verdict": "keep",
-        "reason": "Argues how Business Central API definitions and metadata should be improved so AI can use them.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "Discusses Business Central API definitions, their metadata and OpenAPI support.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1160169849126032090@c92da625543e1826": {
         "verdict": "keep",
         "reason": "Explains how API templates behave on standard and custom API pages.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "at": "2026-11-30T11:12:41.228Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7429326284625186983@3df82f19b24cac25": {
+        "verdict": "drop",
+        "reason": "About testing an MCP server with Claude; custom APIs are mentioned only briefly.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/d365-business-central-how-to-fix-missing-sales-invoices-in-the-api/@f0f73a5f4b49a49c": {
         "verdict": "keep",
-        "reason": "Fixes missing data in the standard Sales Invoices API.",
-        "at": "2026-11-25T01:04:19.359Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-66-api-v2-app/@dc4af68135e0873e": {
-        "verdict": "keep",
-        "reason": "Shows where to find Microsoft's standard API v2 objects to use as a reference.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "Fixes invoices missing from the standard Sales Invoices API with the API data upgrade.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
       "post/thinkaboutit-be/7683@beb9c49b774d87e9": {
         "verdict": "keep",
-        "reason": "Compares API pages and API queries, the two kinds of Business Central API.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "Compares API pages and API queries and when to use each.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7813@08df4ae6085ebe13": {
+      "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
         "verdict": "keep",
-        "reason": "Part of the post covers 36 new standard document API endpoints.",
-        "at": "2026-11-25T01:04:19.359Z",
+        "reason": "Covers the 36 new document APIs added in BC28 as part of the release notes.",
+        "at": "2026-11-30T11:12:41.228Z",
         "v": 2
       }
     },

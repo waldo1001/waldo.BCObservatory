@@ -80,7 +80,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT13File.Codeunit.al",
@@ -94,6 +94,17 @@
         "page": "codeunit/10692-no"
       },
       {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT14File.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10695",
+        "type": "codeunit",
+        "id": 10695,
+        "name": "Generate SAF-T 1.4 File",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10695-no"
+      },
+      {
         "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTMappingHelper.Codeunit.al",
         "status": "modified",
         "key": "codeunit/10672",
@@ -105,13 +116,7 @@
         "page": "codeunit/10672-no"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT14File.Codeunit.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "finance"

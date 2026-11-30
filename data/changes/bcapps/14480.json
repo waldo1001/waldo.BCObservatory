@@ -61,8 +61,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessFeatureDetails.Page.al",
+        "status": "added",
+        "key": "page/1999",
+        "type": "page",
+        "id": 1999,
+        "name": "Early Access Feature Details",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/1999"
+      },
       {
         "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessPreviewFeatures.Page.al",
         "status": "modified",
@@ -86,13 +97,7 @@
         "page": "codeunit/1965"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessFeatureDetails.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "administration"

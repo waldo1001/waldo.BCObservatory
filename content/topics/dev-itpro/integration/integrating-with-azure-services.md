@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,12 +67,10 @@ links:
   localizations: []
   videos:
     - video/2vUCR16b85o
-    - video/Qz-V7qvOY-8
   posts:
     - post/demiliani-com/11817
     - post/demiliani-com/11887
     - post/demiliani-com/12002
-    - post/demiliani-com/12313
     - post/jpearson-blog/1601
   guidelines: []
   changes:
@@ -88,8 +86,8 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 2
-  blog: 5
+  video: 1
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 5f81750627e96a1b61a6b2522a5843d9ff2fca65b2e2e1fb45389ef056851762
@@ -159,10 +157,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9430 Fix untrappable JSON error in E-Document ADI import (Bug 640122)](../../../changes/bcapps/9430.md) (code change): "E-Document matching assistance import now handles malformed Azure Document Intelligence responses gracefully"
 - [Azure Function SQL Trigger: how to use it (and why it can be useful in your Business Central projects)](../../../posts/demiliani-com/11817.md) (community post): "Azure SQL Triggers for Azure Functions enable real-time event-driven integrations"
 - [Dynamics 365 Business Central: using a static IP address to access APIs.](../../../posts/demiliani-com/11887.md) (community post): "Azure Function with a virtual network NAT gateway to route traffic through a fixed outbound IP"
-- [Azure Logic Apps: are you handling large blobs? Keep memory usage under control.](../../../posts/demiliani-com/12002.md) (community post): "Handling large blob files in Azure Logic Apps for Dynamics 365 Business Central integration"
-- [Can I use AI to create and deploy an Azure Logic Apps with Business Central connector?](../../../posts/demiliani-com/12313.md) (community post): "Azure Logic Apps with Business Central connector; ai-assisted development"
-- [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "integrate an Azure Static Web App with Business Central by using the WebPageViewer"
+- [Azure Logic Apps: are you handling large blobs? Keep memory usage under control.](../../../posts/demiliani-com/12002.md) (community post): "Azure Logic Apps: are you handling large blobs? Keep memory usage under control"
+- [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "Integration with Azure Static Web Apps from Business Central"
 - [Store Files Outside Business Central Using External File Accounts (BC 2025 Wave 1)](../../../videos/2vUCR16b85o.md) (video): "external file storage; azure blob storage; file shares; storage accounts"
-- [What's New: Enhancements in E-Documents (2025 release wave 1)](../../../videos/Qz-V7qvOY-8.md) (video): "Azure Document Intelligence for PDF processing; Embed PDF in e-document XML export"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -420,7 +420,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Business Central Cloud Migration: be careful on reusing the same self-hosted runtime.](../../../posts/demiliani-com/13676.md) (community post): "Cloud migration in Dynamics 365 Business Central uses integration runtime to replicate data"
 - [What's New: Cloud Migration Tooling (2026 release wave 1)](../../../videos/6bX7Ab4KYMA.md) (video): "Custom Migration Tooling Platform; Customer Migration Provider Interface"
-- [Microsoft presents: Cloud Migration from any SQL](../../../videos/f_i4_BRz-oA.md) (video): "Cloud Migration from any SQL; cloud migration; upgrade paths"
+- [Microsoft presents: Cloud Migration from any SQL](../../../videos/f_i4_BRz-oA.md) (video): "Cloud Migration Management Page; Replication Progress Tracking; Upgrade Progress Tracking"
 - [Introduction to Business Central Cloud Migration (2023)](../../../videos/Gwgpj1U1wxI.md) (video): "Cloud Migration Tooling; Azure Data Factory Pipeline; Integration Runtime"
 - [Introduction to Business Central Cloud Migration Tooling (2022)](../../../videos/lCXrKdxneKo.md) (video): "cloud migration; upgrade; data replication; table mapping"
 

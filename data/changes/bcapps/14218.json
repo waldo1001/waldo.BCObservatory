@@ -39,16 +39,26 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-    "objects": [],
-    "unjoined": [
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+    "objects": [
       {
         "path": "src/Apps/W1/CreateProductInformationWithCopilot/app/Utilities/ItemSubstDiscontNotif.Codeunit.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/7346",
+        "type": "codeunit",
+        "id": 7346,
+        "name": "Item Subst. Discont. Notif.",
+        "app": "CreateProductInformationWithCopilot",
+        "cc": "w1",
+        "page": "codeunit/7346"
       }
-    ]
+    ],
+    "unjoined": []
   },
-  "systems": [],
-  "apps": []
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "CreateProductInformationWithCopilot"
+  ]
 }

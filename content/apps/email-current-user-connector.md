@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ef302ef910685967ca4ef02d1003568dc76c312a0fe51f1dda092e1cb223a512
+  input_hash: accc86483fe40a216b9c831593669057f244a3ee5c6044ef07413ac3bcd5929f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Email%20-%20Current%20User%20Connector/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Email%20-%20Current%20User%20Connector/app
     title: src/Apps/W1/Email - Current User Connector/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -98,4 +98,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |---|---|---|
 | 4501 | [EmailCurUser-Objects](../objects/permissionset/4501.md) | Email Current User Connector - Objects |
 
-Source: [src/Apps/W1/Email - Current User Connector/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/Email%20-%20Current%20User%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Email - Current User Connector/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Email%20-%20Current%20User%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

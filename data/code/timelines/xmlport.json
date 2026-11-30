@@ -193,7 +193,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -394,6 +396,26 @@
         "30"
       ],
       "introduced": "23",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4160": {
+      "name": "Business Skill Export",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4161": {
+      "name": "Business Skill Import",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
       "changed": [],
       "obsoleted": [],
       "removed": null
@@ -870,7 +892,9 @@
         "30"
       ],
       "introduced": "27",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     }

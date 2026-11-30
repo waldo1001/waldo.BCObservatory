@@ -647,7 +647,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Layers/APAC/BaseApp/Local/FinancialMgt/WithholdingTax/SalesTaxInvoice.Report.al",
@@ -747,17 +747,6 @@
         "app": "Base Application",
         "cc": "fi",
         "page": "report/13411-fi"
-      },
-      {
-        "path": "src/Layers/GB/BaseApp/Local/Sales/History/SalesInvoiceGB.Report.al",
-        "status": "modified",
-        "key": "report/10572",
-        "type": "report",
-        "id": 10572,
-        "name": "Sales - Invoice GB",
-        "app": "Base Application",
-        "cc": "gb",
-        "page": "report/10572-gb"
       },
       {
         "path": "src/Layers/IT/BaseApp/Service/History/ServiceInvoice.Report.al",
@@ -1293,6 +1282,11 @@
         "reason": "not-in-snapshot"
       },
       {
+        "path": "src/Layers/GB/BaseApp/Local/Sales/History/SalesInvoiceGB.Report.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
         "path": "src/Layers/IT/BaseApp/Service/History/ServiceShipmentHeader.Table.al",
         "status": "modified",
         "reason": "not-in-snapshot"
@@ -1337,9 +1331,9 @@
   "systems": [
     "service",
     "finance",
-    "sales",
     "integration",
-    "inventory"
+    "inventory",
+    "sales"
   ],
   "apps": [
     "Base Application"

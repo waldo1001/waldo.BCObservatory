@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ba75987200d4ed17f1954489606f8f2571af5d2eabf709b7cb94b4896a929cbe
+  input_hash: 9f214b5811ade27a5edd7a0afd56cf228abe231cc76451d2d333cd72ad3d881a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/HybridBCLast/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridBCLast/app
     title: src/Apps/W1/HybridBCLast/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -129,4 +129,4 @@ First-party app · folder `src/Apps/W1/HybridBCLast/app` · namespace `Microsoft
 | 4020 | [D365 TEAM MEMBER - HBCL](../objects/permissionsetextension/4020.md) |  |
 | 4021 | [INTELLIGENT CLOUD - HBCL](../objects/permissionsetextension/4021.md) |  |
 
-Source: [src/Apps/W1/HybridBCLast/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/HybridBCLast/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/HybridBCLast/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridBCLast/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

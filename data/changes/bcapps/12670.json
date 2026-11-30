@@ -103,8 +103,63 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpAccPayableAdminRCExt.PageExt.al",
+        "status": "added",
+        "key": "pageextension/6905",
+        "type": "pageextension",
+        "id": 6905,
+        "name": "Exp. Acc. Payable Admin RC Ext",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "pageextension/6905"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpAccountantRCExt.PageExt.al",
+        "status": "added",
+        "key": "pageextension/6904",
+        "type": "pageextension",
+        "id": 6904,
+        "name": "Exp. Accountant RC Ext",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "pageextension/6904"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpBusinessManagerRCExt.PageExt.al",
+        "status": "added",
+        "key": "pageextension/6906",
+        "type": "pageextension",
+        "id": 6906,
+        "name": "Exp. Business Manager RC Ext",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "pageextension/6906"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Pages/ExpenseActivities.Page.al",
+        "status": "added",
+        "key": "page/7141",
+        "type": "page",
+        "id": 7141,
+        "name": "Expense Activities",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7141"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Tables/ExpenseActivitiesCue.Table.al",
+        "status": "added",
+        "key": "table/6941",
+        "type": "table",
+        "id": 6941,
+        "name": "Expense Activities Cue",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/6941"
+      },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Permissions/AgentUserPermissions/ExpenseAgentData.PermissionSet.al",
         "status": "modified",
@@ -161,33 +216,7 @@
         "page": "permissionset/6907"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpAccPayableAdminRCExt.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpAccountantRCExt.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpBusinessManagerRCExt.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Pages/ExpenseActivities.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Tables/ExpenseActivitiesCue.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

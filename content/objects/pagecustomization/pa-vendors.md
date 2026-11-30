@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ae28c4f99cb06ab30b4c948efa2ea436c5199ae3c26960caa88a3aa99827afba
+  input_hash: 5f5304f0128b7bb965542f6135b9fd2d185f92217729964deab911238e6fa728
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendors.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendors.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendors.PageCust.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/13361
 object_type: pagecustomization
 object_id: null
 name: PA Vendors
@@ -75,7 +77,11 @@ relations:
 
 > Page customization "PA Vendors" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendors.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendors.PageCust.al) · facts from BC29
+
+## Recent changes
+
+- 2026-11-14 [#13361 Foundation for Payables Agent V2.0](../../changes/bcapps/13361.md) (main, BC30, refactor, renamed)
 
 ## Across versions
 

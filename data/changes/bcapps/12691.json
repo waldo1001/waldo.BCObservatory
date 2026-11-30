@@ -96,7 +96,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
@@ -152,15 +152,20 @@
         "app": "EDocument",
         "cc": "w1",
         "page": "pageextension/6163"
-      }
-    ],
-    "unjoined": [
+      },
       {
         "path": "src/Apps/W1/EDocument/App/src/Extensions/EDocumentCustomer.TableExt.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "tableextension/6174",
+        "type": "tableextension",
+        "id": 6174,
+        "name": "E-Document Customer",
+        "app": "EDocument",
+        "cc": "w1",
+        "page": "tableextension/6174"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
     "integration"

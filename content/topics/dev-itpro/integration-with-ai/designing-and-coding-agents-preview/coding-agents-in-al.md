@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:03.754Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -93,6 +93,7 @@ links:
     - video/EwN3xb2q7vE
     - video/MNwTt06ZxwY
     - video/nbGw2g3KMXI
+    - video/xqwJTCPD9tA
   posts:
     - post/bertverbeek-nl/1272
     - post/demiliani-com/13814
@@ -192,7 +193,7 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 3
+  video: 4
   blog: 4
   guideline: 0
 bc_forms: []
@@ -335,5 +336,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../videos/EwN3xb2q7vE.md) (video): "Coding Business Central Agents with AI Development Toolkit"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent creation and configuration; Agent instructions configuration; Agent model selection"
 - [20260713 - From Zero to Agent Building agents in Business Central](../../../../videos/nbGw2g3KMXI.md) (video): "From Zero to Agent Building agents in Business Central; AL Agent Development"
+- [Designing Modern Integrations in Business Central](../../../../videos/xqwJTCPD9tA.md) (video): "AI agents for integration design; Agent skills documentation with architectural decisions"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

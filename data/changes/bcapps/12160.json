@@ -1791,7 +1791,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/CZ/FixedAssetLocalization/app/Src/Codeunits/FADisposalHandlerCZF.Codeunit.al",
@@ -2102,6 +2102,17 @@
         "page": "codeunit/5872-fr"
       },
       {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/Depreciation/FADateType.Table.al",
+        "status": "modified",
+        "key": "table/5645",
+        "type": "table",
+        "id": 5645,
+        "name": "FA Date Type",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "table/5645"
+      },
+      {
         "path": "src/Layers/FR/BaseApp/FixedAssets/Depreciation/FADepreciationBook.Table.al",
         "status": "modified",
         "key": "table/5612",
@@ -2245,6 +2256,17 @@
         "page": "page/5613"
       },
       {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAPostingType.Table.al",
+        "status": "modified",
+        "key": "table/5644",
+        "type": "table",
+        "id": 5644,
+        "name": "FA Posting Type",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "table/5644"
+      },
+      {
         "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAReclassJournalLine.Table.al",
         "status": "modified",
         "key": "table/5624",
@@ -2342,17 +2364,6 @@
         "app": "Base Application",
         "cc": "gb",
         "page": "table/5612"
-      },
-      {
-        "path": "src/Layers/GB/BaseApp/Local/FixedAsset/Depreciation/FAProjectedValue.Report.al",
-        "status": "modified",
-        "key": "report/10560",
-        "type": "report",
-        "id": 10560,
-        "name": "FA - Projected Value",
-        "app": "Base Application",
-        "cc": "gb",
-        "page": "report/10560-gb"
       },
       {
         "path": "src/Layers/IS/BaseApp/FixedAssets/Depreciation/DepreciationBook.Table.al",
@@ -3452,11 +3463,6 @@
         "reason": "not-in-snapshot"
       },
       {
-        "path": "src/Layers/FR/BaseApp/FixedAssets/Depreciation/FADateType.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
         "path": "src/Layers/FR/BaseApp/FixedAssets/Depreciation/UpgradeAcceleratedDepr.Codeunit.al",
         "status": "added",
         "reason": "not-in-snapshot"
@@ -3498,11 +3504,6 @@
       },
       {
         "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAMatrixPostingType.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAPostingType.Table.al",
         "status": "modified",
         "reason": "not-in-snapshot"
       },
@@ -3553,6 +3554,11 @@
       },
       {
         "path": "src/Layers/GB/BaseApp/FixedAssets/Reports/FixedAssetProjectedValue.Report.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Local/FixedAsset/Depreciation/FAProjectedValue.Report.al",
         "status": "modified",
         "reason": "not-in-snapshot"
       },

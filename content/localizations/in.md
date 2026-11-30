@@ -14,17 +14,17 @@ review:
   at: "2026-11-20T00:45:33.279Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: fd5570d2cd36ba0104407f8439c14e13a5f2a362de21df0a6a16676f94704ba8
+  input_hash: 6beea99900d3fc4d884ef14aa9fea5d7bc66774094ff97be84a56b3030ab2ea6
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-in
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -1514,6 +1514,6 @@ Objects: [permissionsetextension/18661 "D365 BASIC - India TDS"](../objects/perm
 
 ## Other versions
 
-- BC30: 1262 objects differ from W1 (0 fields, 0 events added)
+- BC30: 1260 objects differ from W1 (0 fields, 0 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

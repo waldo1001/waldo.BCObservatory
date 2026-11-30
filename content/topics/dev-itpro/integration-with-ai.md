@@ -12,7 +12,7 @@ review:
   at: "2026-11-29T00:47:16.359Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -313,9 +313,9 @@ links:
   localizations: []
   videos:
     - video/7SSNcUMFtCw
+    - video/QK-Qsh_6YL4
   posts:
     - post/demiliani-com/12705
-    - post/demiliani-com/13695
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d
     - post/thinkaboutit-be/7175
   guidelines: []
@@ -331,8 +331,8 @@ children:
 coverage:
   learn: 56
   code: 3
-  video: 1
-  blog: 4
+  video: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 8350
@@ -379,10 +379,10 @@ Start with the developer tools pages if you are building a Copilot feature. Star
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Understanding LLM performance degradation: a deep dive into Context Window limits](../../posts/demiliani-com/12705.md) (community post): "Understanding LLM performance degradation: a deep dive into Context Window limits"
-- [Why Customer’s AI project fail? The gap between hype and reality.](../../posts/demiliani-com/13695.md) (community post): "building reliable, integrated AI agents for Business Central requires proper architecture"
 - [BC Tech Days 2026](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d.md) (community post): "AI agents were the dominant topic across all sessions and conversations"
 - [Quick Tip: Companial Brings the Heat to Directions EMEA 2025 – Are You In?](../../posts/thinkaboutit-be/7175.md) (community post): "discussions on AI agents, business central suitability, and report objects"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "Business Central AI Resources; copilot; azure openai; content safety; data privacy"
+- [Copilot Completing Time Sheets by Pryme Global](../../videos/QK-Qsh_6YL4.md) (video): "Microsoft Graph integration for time sheet data"
 
 ## Business Central pages and reports
 

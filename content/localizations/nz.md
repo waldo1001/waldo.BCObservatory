@@ -2,29 +2,29 @@
 id: localization/nz
 type: localization
 title: NewZealand (NZ)
-summary: New Zealand localization of Business Central 29. It covers GST posting with prepayments, withholding tax (WHT), IRD numbers, adjustment notes, tax invoices and credit memos, EFT vendor payments, post-dated checks, cost-plus pricing, NZ address handling and local financial reports. Use it to find out what NZ adds to W1 tables, posting codeunits and reports.
+summary: New Zealand localization of Business Central 29. It covers GST posting and settlement, withholding tax (WHT), IRD numbers, adjustment notes, EFT vendor payments, tax invoices, post-dated checks, cost-plus pricing and DPID address bar codes. It answers what NZ adds to W1 in finance, sales, purchases and banking.
 tier: official
 language: en
 tags:
   - localization
   - nz
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-04T00:48:42.967Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 1356c60d2f87d2c3a971751d50051abe8f7aee75c42ae4623f7cef1a7065a75a
+  input_hash: 16424373dc44afdc4e2a4c017ef495a90720fddc702d32d11b75529c3c4ce69b
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-nz
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -159,28 +159,28 @@ learn_folder: LocalFunctionality/NewZealand
 
 # NewZealand (NZ)
 
-> New Zealand localization of Business Central 29. It covers GST posting with prepayments, withholding tax (WHT), IRD numbers, adjustment notes, tax invoices and credit memos, EFT vendor payments, post-dated checks, cost-plus pricing, NZ address handling and local financial reports. Use it to find out what NZ adds to W1 tables, posting codeunits and reports.
+> New Zealand localization of Business Central 29. It covers GST posting and settlement, withholding tax (WHT), IRD numbers, adjustment notes, EFT vendor payments, tax invoices, post-dated checks, cost-plus pricing and DPID address bar codes. It answers what NZ adds to W1 in finance, sales, purchases and banking.
 
-BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/new-zealand.md) · narrative reviewed (checked by Opus)
+BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/new-zealand.md) · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The NZ layer adds about 459 fields to W1 tables and 217 procedures. Many of its objects have Australian or APAC names, such as BAS, ABN, "Enable GST (Australia)", the APAC codeunits and the AU/NZ Statement report. Much of the logic sits in posting: Gen. Jnl.-Post Line, Purch.-Post, Sales-Post, the prepayment codeunits and the invoice posting codeunits. GST is handled through "Enable GST (Australia)" and related fields on General Ledger Setup, full GST on prepayments, and ACY (additional reporting currency) amounts on document lines. The country also adds BAS-named objects (codeunit 11601 "BAS Management", the BAS pages 11600-11614) and "Calculate GST Settlement" (report 11603), which Learn documents as GST settlement printing.
+The NZ layer is a shared APAC code base. Alongside NZ features it carries Australian and other regional objects such as ABN and BAS, Thai WHT reports and Philippine returns. Its main local capabilities are GST posting, WHT, IRD numbers and adjustment notes, EFT payments and tax invoices. The code adds about 459 fields to W1 tables. Typical additions are IRD No., WHT posting groups, Adjustment and Adjustment Applies-to, and ACY amounts. It also adds posting procedures in Gen. Jnl.-Post Line, Sales-Post and Purch.-Post, and 21 events.
 
-Withholding tax is the largest feature of its own. It has new setup (WHT business and product posting groups, revenue types, posting setup), codeunit 28040 "WHTManagement", WHT entries, settlement reports, and WHT fields on vendors, customers, documents and ledger entries. Learn documents WHT setup, vendors without IRD numbers, settlement and viewing WHT entries. IRD numbers are stored on Company Information, Customer, Vendor and Contact. Adjustment notes use the Adjustment and "Adjustment Applies-to" fields.
+WHT is handled by codeunit 28040 "WHTManagement", WHT setup pages and a WHT Entry page, settlement reports and certificates. GST is handled by Calculate GST Settlement, GST entry pages, full GST on prepayments and settlement exchange rates (Currency Exchange Rate fields). Banking adds EFT through codeunit 11603 "EFT Management" and table 11609 "EFT Register", plus check installments, deposit slips and bank reconciliation reports. Sales and purchase documents gain posted tax invoice and credit memo pages and posting codeunits.
 
-Other areas are tax invoice and credit memo pages and reports (codeunits 28070-28074), EFT payments (codeunit 11603, EFT Register), post-dated checks with check installments, cost-plus fields on price tables, postal code and DPID bar code support, and local balance sheet, income statement and bank reports. Learn also describes e-invoicing in Peppol PINT A-NZ format through the E-Documents framework.
+Microsoft Learn documents the NZ functionality for WHT, GST, IRD numbers, adjustment notes, EFT, addresses, cost-plus pricing, financial reports and Peppol PINT A-NZ e-invoicing through the E-Documents framework. The input shows no NZ e-invoicing objects.
 
 ## Key points
 
-- GST posting with full GST on prepayments, ACY amount fields on lines, and a Calculate GST Settlement report (report 11603).
-- Withholding tax: WHT posting groups, revenue types, posting setup, WHT entries, settlement posting and WHT certificate reports.
-- IRD numbers on company, customer, vendor and contact records, plus adjustment notes using Adjustment Applies-to and reason codes.
-- Posted tax invoice and tax credit memo pages, reports and numbering for sales and purchases.
-- EFT vendor payments with an EFT register, bank EFT fields and Create EFT File and Transfer EFT Register reports.
-- Post-dated checks, check installments, deposit slip, bank reconciliation and bank cash flow comparison reports.
-- Cost-plus percentage pricing fields on Price List Line, Price Worksheet Line and Sales Price.
-- Address support: post code lookup, AMAS address validation and DPID bar code generation; e-invoicing in Peppol PINT A-NZ is documented on Learn.
+- GST posting: ACY amount fields, full GST on prepayments, GST entry pages, Calculate GST Settlement report and settlement exchange rate adjustment.
+- Withholding tax: WHT posting groups, revenue types, posting setup, WHT Entry page, settlement report, certificates and WHT handling in posting codeunits.
+- IRD numbers on company, customer, vendor and contact records, with adjustment notes via Adjustment and Adjustment Applies-to fields.
+- EFT vendor payments through EFT Management, EFT Register and the Create EFT File and Transfer EFT Register reports.
+- Posted sales and purchase tax invoices and credit memos, with their own pages, numbering in setup and print codeunits.
+- Post-dated checks, check installments, deposit slip, bank reconciliation and cash flow comparison reports.
+- Cost-plus percentage pricing on price list, price worksheet and sales price lines.
+- Addresses: counties, post code check and DPID bar codes. Learn also covers Peppol PINT A-NZ e-invoicing.
 
 Narrative written by Sonnet from the code diff and 26 Learn page summaries. In numbers: NewZealand (NZ) localization of Business Central in BC29: 170 objects of its own, 109 W1 objects changed (459 fields and 21 events added). From the code; country apps outside the Base Application are not included yet.
 
@@ -209,49 +209,49 @@ Narrative written by Sonnet from the code diff and 26 Learn page summaries. In n
 
 ### Finance
 
-Adds GST and WHT handling to general ledger posting. Gen. Jnl.-Post Line, Post Batch and Post Reverse gain WHT and GST procedures and events. VAT Entry, G/L Entry, Gen. Journal Line and General Ledger Setup gain BAS, adjustment, settlement and WHT fields. New own objects cover BAS, WHT and tax invoice management.
+Adds GST and WHT posting to the general ledger. This includes new fields on Gen. Journal Line, VAT Entry and General Ledger Setup, plus procedures and events in Gen. Jnl.-Post Line, Post Batch and Post Reverse. New own objects cover WHT management, tax invoices, GST entries, settlement reports and financial statements.
 
-Why: Learn describes GST setup, GST settlement reports, VAT settlement exchange rate adjustment, and WHT calculation and settlement posting.
+Why: Learn documents GST posting setup, GST settlement, VAT settlement exchange rate adjustment, WHT setup and settlement, and the balance sheet and income statement reports.
 
-Objects: [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [table/98 "General Ledger Setup"](../objects/table/98.md), [table/254 "VAT Entry"](../objects/table/254.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [codeunit/28040 "WHTManagement"](../objects/codeunit/28040-nz.md) (own), [codeunit/11601 "BAS Management"](../objects/codeunit/11601-nz.md) (own), [codeunit/13 "Gen. Jnl.-Post Batch"](../objects/codeunit/13.md), [codeunit/28070 "TaxInvoiceManagement"](../objects/codeunit/28070-nz.md) (own).
+Objects: [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [table/98 "General Ledger Setup"](../objects/table/98.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [table/254 "VAT Entry"](../objects/table/254.md), [codeunit/28040 "WHTManagement"](../objects/codeunit/28040-nz.md) (own), [report/11603 "Calculate GST Settlement"](../objects/report/11603-nz.md) (own), [report/28041 "Calc. and Post WHT Settlement"](../objects/report/28041-nz.md) (own), [page/28044 "WHT Entry"](../objects/page/28044-nz.md) (own).
 
 [All 163 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Purchases
 
-Purchase documents and posting get WHT, GST, ABN and ACY amount fields. Setup holds tax invoice number series and WHT settings. Prepayment and invoice posting codeunits gain full GST and WHT procedures.
+Adds IRD number, WHT groups, adjustment fields and ACY amounts to vendors and purchase documents, posted documents and setup. Purch.-Post, prepayment and invoice posting codeunits gain WHT and GST procedures. A purchase receipts report and a credit memo edit page are added.
 
-Why: Learn covers GST on prepayments, WHT for vendors, and vendors without IRD numbers.
+Why: Learn covers setting up vendors without IRD numbers for WHT and the NZ IRD number and adjustment note rules.
 
-Objects: [table/38 "Purchase Header"](../objects/table/38.md), [table/39 "Purchase Line"](../objects/table/39.md), [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [codeunit/444 "Purchase-Post Prepayments"](../objects/codeunit/444.md), [codeunit/816 "Purch. Post Invoice"](../objects/codeunit/816.md), [table/312 "Purchases & Payables Setup"](../objects/table/312.md), [table/23 "Vendor"](../objects/table/23.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md).
+Objects: [table/38 "Purchase Header"](../objects/table/38.md), [table/39 "Purchase Line"](../objects/table/39.md), [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [codeunit/444 "Purchase-Post Prepayments"](../objects/codeunit/444.md), [codeunit/816 "Purch. Post Invoice"](../objects/codeunit/816.md), [table/312 "Purchases & Payables Setup"](../objects/table/312.md), [table/23 "Vendor"](../objects/table/23.md), [table/124 "Purch. Cr. Memo Hdr."](../objects/table/124.md).
 
 [All 30 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Sales
 
-Sales documents and posting get WHT, full GST, tax document and adjustment fields. Prepayment and invoice posting codeunits gain GST procedures, and the AU/NZ Statement report is added. Customers carry IRD and WHT fields.
+Adds IRD number, WHT groups, adjustment fields, tax document fields and ACY amounts to customers and sales documents. Sales-Post, prepayment and invoice posting codeunits gain WHT and full GST procedures. Also adds an AU/NZ Statement report.
 
-Why: Learn documents GST on prepayments, adjustment notes and posted tax invoices and credit memos.
+Why: Learn documents GST on prepayments and adjustment notes (credit memos) that correct taxable supply and GST amounts.
 
-Objects: [table/37 "Sales Line"](../objects/table/37.md), [table/36 "Sales Header"](../objects/table/36.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [codeunit/442 "Sales-Post Prepayments"](../objects/codeunit/442.md), [codeunit/815 "Sales Post Invoice"](../objects/codeunit/815.md), [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [table/18 "Customer"](../objects/table/18.md), [report/17110 "AU/NZ Statement"](../objects/report/17110-nz.md) (own).
+Objects: [table/36 "Sales Header"](../objects/table/36.md), [table/37 "Sales Line"](../objects/table/37.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [codeunit/442 "Sales-Post Prepayments"](../objects/codeunit/442.md), [codeunit/815 "Sales Post Invoice"](../objects/codeunit/815.md), [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [table/18 "Customer"](../objects/table/18.md), [report/17110 "AU/NZ Statement"](../objects/report/17110-nz.md) (own).
 
 [All 27 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Foundation
 
-Company Information gets IRD number, WHT registration and tax period fields. Adds county and address tables, address validation and bar code support in Format Address, and date filter helpers.
+Adds IRD No., ABN and WHT registration fields to Company Information. It adds address handling with counties, post code check and bar code creation in Format Address, plus address validation fields on Country/Region.
 
-Why: Learn describes postal code lookup, AMAS address validation and DPID bar codes, and entering the IRD number on Company Information.
+Why: Learn describes postal code lookups, region validation and DPID bar code generation for NZ addresses.
 
-Objects: [table/79 "Company Information"](../objects/table/79.md), [codeunit/365 "Format Address"](../objects/codeunit/365.md), [table/9 "Country/Region"](../objects/table/9.md), [codeunit/358 "DateFilter-Calc"](../objects/codeunit/358.md), [table/28004 "County"](../objects/table/28004-nz.md) (own), [codeunit/28020 "Report Management APAC"](../objects/codeunit/28020-nz.md) (own), [page/28003 "Counties"](../objects/page/28003-nz.md) (own).
+Objects: [table/79 "Company Information"](../objects/table/79.md), [codeunit/365 "Format Address"](../objects/codeunit/365.md), [table/9 "Country/Region"](../objects/table/9.md), [table/28004 "County"](../objects/table/28004-nz.md) (own), [page/28003 "Counties"](../objects/page/28003-nz.md) (own), [codeunit/358 "DateFilter-Calc"](../objects/codeunit/358.md), [table/242 "Source Code Setup"](../objects/table/242.md).
 
 [All 19 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### Bank
 
-Adds EFT payment support with an EFT register, EFT management and file creation reports, and EFT fields on Bank Account. Also adds reports for bank reconciliation, deposit slips, cash flow comparison and back-dated aging. Check and bank ledger entries gain WHT and post-dated check fields.
+Adds EFT fields to Bank Account, an EFT Register table and page, and EFT management with file creation reports. It also adds deposit slip, bank reconciliation and cash flow comparison reports, plus post-dated check fields on bank ledger entries.
 
-Why: Learn covers EFT vendor payments, bank cash flow comparison, deposit slips and reconciliation printing.
+Why: Learn documents EFT vendor payments, bank cash flow comparison, and the printed bank reconciliation and deposit slip reports.
 
 Objects: [codeunit/11603 "EFT Management"](../objects/codeunit/11603-nz.md) (own), [table/11609 "EFT Register"](../objects/table/11609-nz.md) (own), [page/11615 "EFT Register"](../objects/page/11615-nz.md) (own), [report/11608 "Create EFT File"](../objects/report/11608-nz.md) (own), [report/11607 "Transfer EFT Register"](../objects/report/11607-nz.md) (own), [table/270 "Bank Account"](../objects/table/270.md), [report/28021 "Bank Account Reconciliation"](../objects/report/28021-nz.md) (own), [report/28023 "Deposit Slip"](../objects/report/28023-nz.md) (own).
 
@@ -259,19 +259,19 @@ Objects: [codeunit/11603 "EFT Management"](../objects/codeunit/11603-nz.md) (own
 
 ### Inventory
 
-Adds WHT product posting group to Item, Item Template and Item Charge. Item cost management updates cost-plus prices. Adds Stock Card and Stock Movement reports.
+Adds a WHT Product Posting Group field to Item, Item Template and Item Charge. Item cost management updates cost-plus prices. Adds the Stock Card and Stock Movement reports.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/5804 "ItemCostManagement"](../objects/codeunit/5804.md), [table/27 "Item"](../objects/table/27.md), [table/5800 "Item Charge"](../objects/table/5800.md), [table/1382 "Item Templ."](../objects/table/1382.md), [report/14311 "Stock Card"](../objects/report/14311-nz.md) (own), [report/28022 "Stock Movement"](../objects/report/28022-nz.md) (own), [table/83 "Item Journal Line"](../objects/table/83.md).
+Objects: [codeunit/5804 "ItemCostManagement"](../objects/codeunit/5804.md), [table/27 "Item"](../objects/table/27.md), [table/5800 "Item Charge"](../objects/table/5800.md), [table/1382 "Item Templ."](../objects/table/1382.md), [report/14311 "Stock Card"](../objects/report/14311-nz.md) (own), [report/28022 "Stock Movement"](../objects/report/28022-nz.md) (own).
 
 [All 8 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### Text
 
-Adds bar code management, plus bar code checking and batch job reports, used for postal bar codes.
+Adds bar code management and the BarCode Checking and BarCode Batch Job reports.
 
-Why: Learn describes DPID bar code generation for postal efficiency.
+Why: Learn links bar code generation to NZ address DPID.
 
 Objects: [codeunit/28001 "BarCode Management"](../objects/codeunit/28001-nz.md) (own), [report/28000 "BarCode Checking"](../objects/report/28000-nz.md) (own), [report/28001 "BarCode Batch Job"](../objects/report/28001-nz.md) (own).
 
@@ -279,9 +279,9 @@ Objects: [codeunit/28001 "BarCode Management"](../objects/codeunit/28001-nz.md) 
 
 ### Pricing
 
-Price List Line and Price Worksheet Line gain published price, cost, cost-plus % and discount amount fields, with procedures that update the unit price from the cost-plus percentage.
+Adds Published Price, Cost, Cost-plus % and Discount Amount fields to price list lines and worksheet lines. Procedures update the unit price from the cost-plus percentage.
 
-Why: Learn covers setting sales prices by cost-plus percentage.
+Why: Learn documents setting sales prices by cost-plus percentage in NZ.
 
 Objects: [table/7001 "Price List Line"](../objects/table/7001.md), [table/7022 "Price Worksheet Line"](../objects/table/7022.md).
 
@@ -289,7 +289,7 @@ Objects: [table/7001 "Price List Line"](../objects/table/7001.md), [table/7022 "
 
 ### Security
 
-The LOCAL and LOCAL READ permission sets are changed to cover the NZ objects.
+Changes the LOCAL and LOCAL READ permission sets to cover the NZ objects.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -309,7 +309,7 @@ Objects: [codeunit/11612 "Serv. Document Mgt. APAC"](../objects/codeunit/11612-n
 
 ### (no namespace)
 
-A table extension adds APAC source code fields.
+Adds a source code table extension for APAC.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -319,9 +319,9 @@ Objects: [tableextension/28160 "SourcecodeAPAC"](../objects/tableextension/28160
 
 ### CRM
 
-Contact gains ABN and IRD number fields.
+Adds ABN, Registered, ABN Division Part No. and IRD No. fields to Contact.
 
-Why: Learn covers IRD numbers for tax reporting.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
 Objects: [table/5050 "Contact"](../objects/table/5050.md).
 
@@ -339,7 +339,7 @@ Objects: [codeunit/6977 "Expense Event Subscriber NZ"](../objects/codeunit/6977-
 
 ### FixedAssets
 
-Fixed Asset gains a WHT product posting group field.
+Adds a WHT Product Posting Group field to Fixed Asset.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -349,7 +349,7 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 
 ### Integration
 
-The data migration facade helper gains a procedure to create counties when needed.
+Data migration can create a county when needed.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -359,7 +359,7 @@ Objects: [codeunit/1797 "Data Migration Facade Helper"](../objects/codeunit/1797
 
 ### IO
 
-Incoming purchase document pre-mapping can find a vendor by ABN and adds an event after setting header data.
+Pre-mapping of incoming purchase documents can find a vendor by ABN, with a new event.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -369,7 +369,7 @@ Objects: [codeunit/1217 "Pre-map Incoming Purch. Doc"](../objects/codeunit/1217.
 
 ### Projects
 
-Resource gains a WHT product posting group field.
+Adds a WHT Product Posting Group field to Resource.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -379,7 +379,7 @@ Objects: [table/156 "Resource"](../objects/table/156.md).
 
 ### Utilities
 
-Adds a codeunit selection page.
+Adds a CodeUnit Selection page.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -431,7 +431,7 @@ Objects: [page/28001 "CodeUnit Selection"](../objects/page/28001-nz.md) (own).
 | [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md) | 3 properties |
 | [permissionset/1002 "LOCAL READ"](../objects/permissionset/1002.md) | 3 properties |
 | [report/8 "Budget"](../objects/report/8.md) | +1 procedures |
-| [report/113 "Customer/Item Sales"](../objects/report/113.md) | +1 procedures, 2 properties |
+| [report/113 "Customer/Item Sales"](../objects/report/113.md) | 1 procedures changed, 2 properties |
 | [report/114 "Salesperson - Sales Statistics"](../objects/report/114.md) | 1 properties |
 | [report/292 "Copy Sales Document"](../objects/report/292.md) | +1 events |
 | [report/310 "Vendor - Labels"](../objects/report/310.md) | 1 procedures changed |
@@ -678,6 +678,6 @@ Objects: [page/28001 "CodeUnit Selection"](../objects/page/28001-nz.md) (own).
 
 ## Other versions
 
-- BC30: 279 objects differ from W1 (459 fields, 21 events added)
+- BC30: 278 objects differ from W1 (459 fields, 21 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

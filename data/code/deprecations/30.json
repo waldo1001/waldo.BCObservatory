@@ -2,28 +2,93 @@
   "inputs": [
     7,
     [
-      "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-      "4",
-      9502
+      "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+      "5",
+      9508
     ]
   ],
   "major": "30",
-  "count": 723,
+  "count": 675,
   "by_tag": {
-    "untagged": 104,
+    "untagged": 110,
     "23.0": 1,
     "24.0": 8,
     "25.0": 162,
     "25.2": 2,
     "26.0": 46,
-    "27.0": 128,
+    "27.0": 38,
     "27.2": 1,
-    "28.0": 144,
-    "29.0": 71,
+    "28.0": 146,
+    "29.0": 81,
     "29.1": 2,
-    "30.0": 54
+    "30.0": 78
   },
   "items": [
+    {
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "RunOnAfterInsertConsumpEntry",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "RunOnAfterUpdateProdOrderLine",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "RunOnApplyCapNeedOnAfterSetFilters",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "RunOnBeforeProdOrderCompModify",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "RunOnBeforeProdOrderLineModify",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
     {
       "key": "codeunit/24",
       "object": "Inventory Setup",
@@ -51,43 +116,17 @@
       "clean_version": "29"
     },
     {
-      "key": "codeunit/90",
-      "object": "Purch.-Post",
-      "member": "RunOnAfterPostItemJnlLineCopyProdOrder",
-      "kind": "procedure",
-      "state": null,
-      "tag": null,
-      "reason": null,
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/90",
-      "object": "Purch.-Post",
-      "member": "RunOnBeforePostItemJnlLineCopyProdOrder",
-      "kind": "procedure",
-      "state": null,
-      "tag": null,
-      "reason": null,
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
       "key": "codeunit/265",
       "object": "Feature Key Management",
-      "member": "IsVATReverseChargeEnabled",
+      "member": "IsDepreciationDifferencesFIEnabled",
       "kind": "procedure",
       "state": null,
       "tag": null,
       "reason": null,
       "clean": [
-        "CLEAN27"
+        "CLEAN30"
       ],
-      "clean_version": "27"
+      "clean_version": "30"
     },
     {
       "key": "codeunit/305",
@@ -129,45 +168,6 @@
       "clean_version": "27"
     },
     {
-      "key": "codeunit/487",
-      "object": "Job Queue Start Report",
-      "member": "OnAfterRunReportInterface",
-      "kind": "procedure",
-      "state": null,
-      "tag": null,
-      "reason": null,
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/487",
-      "object": "Job Queue Start Report",
-      "member": "OnBeforeRunReportBase",
-      "kind": "procedure",
-      "state": null,
-      "tag": null,
-      "reason": null,
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/487",
-      "object": "Job Queue Start Report",
-      "member": "OnBeforeRunReportInterfaceBase",
-      "kind": "procedure",
-      "state": null,
-      "tag": null,
-      "reason": null,
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
       "key": "codeunit/1432",
       "object": "Satisfaction Survey Impl.",
       "member": null,
@@ -192,6 +192,19 @@
         "CLEAN28"
       ],
       "clean_version": "28"
+    },
+    {
+      "key": "codeunit/2503",
+      "object": "Extension Operation Impl",
+      "member": "OpenAdminCenterExtensionManagementDocumentation",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
     },
     {
       "key": "codeunit/6154",
@@ -677,6 +690,58 @@
     {
       "key": "codeunit/7769",
       "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oLatest",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oMiniLatest",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oMiniPreview",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
+      "member": "GetGPT4oPreview",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
+    },
+    {
+      "key": "codeunit/7769",
+      "object": "AOAI Deployments Impl",
       "member": "GetGPT55ChatLatest",
       "kind": "procedure",
       "state": null,
@@ -1130,6 +1195,32 @@
       "clean_version": "31"
     },
     {
+      "key": "page/2500",
+      "object": "Extension Management",
+      "member": "ShowExtensionManagementDeprecationNotification",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "page/2508",
+      "object": "Extension Deployment Status",
+      "member": "DetermineEnvironmentConfigurations",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "page/9652",
       "object": "Report Layout Selection",
       "member": "SelectReportLayout",
@@ -1167,19 +1258,6 @@
         "CLEAN28"
       ],
       "clean_version": "28"
-    },
-    {
-      "key": "reportextension/99001048",
-      "object": "Mfg. Planning Availability",
-      "member": null,
-      "kind": "object",
-      "state": null,
-      "tag": null,
-      "reason": null,
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
     },
     {
       "key": "table/61",
@@ -3994,260 +4072,65 @@
       "clean_version": "26"
     },
     {
-      "key": "codeunit/10",
-      "object": "Type Helper",
-      "member": "UrlEncodeSecret",
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "OnAfterInsertConsumpEntry",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "Use UrlEncode with secret text.",
+      "reason": "Moved to codeunit MfgItemJnlPostLine",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/80",
-      "object": "Sales-Post",
-      "member": "OnAfterGetAmountsForDeferral",
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "OnAfterUpdateProdOrderLine",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "This event is never raised.",
+      "reason": "Moved to codeunit MfgItemJnlPostLine",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/80",
-      "object": "Sales-Post",
-      "member": "OnGetPostingPreviewDocumentNos",
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "OnApplyCapNeedOnAfterSetFilters",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "This event is no longer used.",
+      "reason": "Moved to codeunit MfgItemJnlPostLine",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/80",
-      "object": "Sales-Post",
-      "member": "OnSetPostingPreviewDocumentNo",
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "OnBeforeProdOrderCompModify",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "This event is no longer used.",
+      "reason": "Moved to codeunit MfgItemJnlPostLine",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/90",
-      "object": "Purch.-Post",
-      "member": "OnAfterPostItemJnlLineCopyProdOrder",
+      "key": "codeunit/22",
+      "object": "Item Jnl.-Post Line",
+      "member": "OnBeforeProdOrderLineModify",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "Moved to codeunit MfgPurchPost",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/90",
-      "object": "Purch.-Post",
-      "member": "OnBeforePostItemJnlLineCopyProdOrder",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit MfgPurchPost",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/90",
-      "object": "Purch.-Post",
-      "member": "OnGetPostingPreviewDocumentNos",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is no longer used.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/90",
-      "object": "Purch.-Post",
-      "member": "OnSetPostingPreviewDocumentNo",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is no longer used.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/107",
-      "object": "Import and Consolidate",
-      "member": "OnImportAndConsolidateOnBeforeSetConsolidationProcessParameters",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Please use OnAfterGetBusinessUnitConsolidationImplementations instead. You can override the behavior by providing your own implementations of the interfaces \"Import Consolidation Data\" and \"Consolidation Method\"",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFile",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFile that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFile",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFile that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFile",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFile that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFile",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFile that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFile",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFile that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFile",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFile that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFileWithSubjectAndReportUsage",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFileWithSubjectAndReportUsage that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFileWithSubjectAndReportUsage",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFileWithSubjectAndReportUsage that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "EmailFileWithSubjectAndReportUsage",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use procedure EmailFileWithSubjectAndReportUsage that accepts a \"Temp Blob\" for the html body instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/260",
-      "object": "Document-Mailing",
-      "member": "OnBeforeEmailFileInternal",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use new Event OnBeforeEmailItemPreparation instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/265",
-      "object": "Feature Key Management",
-      "member": "IsConcurrentWarehousingPostingEnabled",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This function is deprecated. Concurrent warehouse posting is always on.",
+      "reason": "Moved to codeunit MfgItemJnlPostLine",
       "clean": [
         "CLEAN27"
       ],
@@ -4267,401 +4150,52 @@
       "clean_version": "27"
     },
     {
-      "key": "codeunit/312",
-      "object": "Cust-Check Cr. Limit",
-      "member": "OnServiceContractHeaderCheckOnBeforeShowWarning",
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oLatest",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "Moved to codeunit Serv. Check Credit Limit",
+      "reason": "GPT4o deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/312",
-      "object": "Cust-Check Cr. Limit",
-      "member": "OnServiceHeaderCheckOnBeforeShowWarning",
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oMiniLatest",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "Moved to codeunit Serv. Check Credit Limit",
+      "reason": "GPT4o mini deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/312",
-      "object": "Cust-Check Cr. Limit",
-      "member": "OnServiceLineCheckOnBeforeShowWarning",
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oMiniPreview",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "Moved to codeunit Serv. Check Credit Limit",
+      "reason": "GPT4o mini deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
       "clean": [
         "CLEAN27"
       ],
       "clean_version": "27"
     },
     {
-      "key": "codeunit/408",
-      "object": "DimensionManagement",
-      "member": "OnAfterTypeToTableID5",
+      "key": "codeunit/7768",
+      "object": "AOAI Deployments",
+      "member": "GetGPT4oPreview",
       "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/452",
-      "object": "Report Distribution Management",
-      "member": "SendXmlEmailAttachment",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced with SendXmlEmailAttachment that accepts a TempBlob as additional parameter.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/452",
-      "object": "Report Distribution Management",
-      "member": "SendXmlEmailAttachmentVendor",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced with SendXmlEmailAttachmentVendor that accepts a TempBlob as additional parameter.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/487",
-      "object": "Job Queue Start Report",
-      "member": "OnBeforeRunReport",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event has been moved to \"Job Queue Start Report Base\".",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/487",
-      "object": "Job Queue Start Report",
-      "member": "OnRunReportOnAfterAssignFields",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event will continue existing but only called for Job Queue Entries with output type <> None with this obsoletion. To handle Job Queue Entries of type None, hook into \"Job Queue Start Report Base\".OnBeforeRunReportInterface.",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/487",
-      "object": "Job Queue Start Report",
-      "member": "OnRunReportOnBeforeCommit",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event will continue existing but only called for Job Queue Entries with output type <> None with this obsoletion. To handle Job Queue Entries of type None, hook into \"Job Queue Start Report Runner\".OnAfterRunReport.",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/826",
-      "object": "Purch. Post Invoice Events",
-      "member": "RunOnBeforePrepareLineFADiscount",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use the procedure with AccountNo parameter instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/1032",
-      "object": "Job Planning Line-Reserve",
-      "member": "OnSetSourceForReservationOnBeforeUpdateReservation",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/1311",
-      "object": "Activities Mgt.",
-      "member": "CalcSalesThisMonthAmount",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "\"Sales This Month\" cue field is no longer calculated using cached value. Use CalcSalesThisMonthAmount(CalledFromWebService: Boolean) for live data.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/1357",
-      "object": "Privacy Notice Registrations",
-      "member": "GetPowerAutomatePrivacyNoticeId",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This procedure has moved to \"Flow Service Management\" instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/1802",
-      "object": "Data Migration Notifier",
-      "member": "ShowContactNotificationIfCustWithoutContExist",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This is very non-performant code. Existing callers should implement a query instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/1802",
-      "object": "Data Migration Notifier",
-      "member": "ShowContactNotificationIfVendWithoutContExist",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This is very non-performant code. Existing callers should implement a query instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/5052",
-      "object": "AttachmentManagement",
-      "member": "OnDeliverEmailWithAttachmentOnBeforeSendEmail",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Parameter AttachmentFileFullName and EmailBodyFilePath will be removed",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/5052",
-      "object": "AttachmentManagement",
-      "member": "OnDeliverHTMLEmailOnBeforeSendEmail",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Parameter EmailBodyFilePath will be removed",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/5334",
-      "object": "CRM Setup Defaults",
-      "member": "OnGetTableIDCRMEntityNameMappingOnAfterAddFSEntityTableMapping",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Procedures from thois codeunit moved to other codeunits",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "CheckReceiptOrderStatus",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit CheckProdOrderStatus",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "InitMfgSetup",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Not used",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "OnAfterResetReqLineFields",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit MfgRequisitionLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "OnAfterTransferFromReqLineToPurchLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit MfgRequisitionLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "OnBeforeCheckReceiptOrderStatus",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit CheckProdOrderStatus",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "OnBeforeTransferFromReqLineToPurchLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit MfgRequisitionLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "OnBeforeValidateProdOrderOnPurchLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to table extension MfgPurchaseLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "OnTransferFromReqLineToPurchLineOnBeforeBeforeAssignOverheadRate",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to cpodeunit MfgRequisitionLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "ResetReqLineFields",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced by subscriber in codeunit MfgRequisitionLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "TransferFromReqLineToPurchLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit ",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "ValidateProdOrderOnPurchLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to table extension MfgPurchaseLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/5403",
-      "object": "AddOnIntegrManagement",
-      "member": "ValidateProdOrderOnReqLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to table extension MfgRequisitionLine",
-      "clean": [],
-      "clean_version": null
-    },
-    {
-      "key": "codeunit/6301",
-      "object": "Power BI Service Mgt.",
-      "member": "GetFactboxRatio",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This function is now deprecated, and the client decides the addin ratio instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/6301",
-      "object": "Power BI Service Mgt.",
-      "member": "GetMainPageRatio",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This function is now deprecated, and the client decides the addin ratio instead.",
+      "reason": "GPT4o deployment name is no longer supported from 15 July 2025. Use GetGPT41Latest instead (or GetGPT41Preview for testing upcoming versions).",
       "clean": [
         "CLEAN27"
       ],
@@ -4707,19 +4241,6 @@
       "clean_version": "27"
     },
     {
-      "key": "codeunit/9025",
-      "object": "Small Business Report Catalog",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "The page that this codeunit is used in is no longer used. Therefore, this codeunit is no longer needed.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
       "key": "codeunit/9260",
       "object": "Customer Experience Survey",
       "member": null,
@@ -4727,123 +4248,6 @@
       "state": "Pending",
       "tag": "27.0",
       "reason": "This module is no longer used.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/9520",
-      "object": "Mail Management",
-      "member": "OnAfterDeleteTempAttachments",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/9520",
-      "object": "Mail Management",
-      "member": "OnBeforeSendMailOnWinClient",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000778",
-      "object": "OrderTrackingManagement",
-      "member": "OnSetSourceLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000832",
-      "object": "Sales Line-Reserve",
-      "member": "OnAfterSetSourceForReservation",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000832",
-      "object": "Sales Line-Reserve",
-      "member": "OnSetSourceForReservationOnBeforeUpdateReservation",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000834",
-      "object": "Purch. Line-Reserve",
-      "member": "OnSetSourceForReservationOnBeforeUpdateReservation",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000839",
-      "object": "Sales Get Demand To Reserve",
-      "member": "OnGetDemandOnBeforeSetTempSalesLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000844",
-      "object": "Job Jnl. Line-Reserve",
-      "member": "OnSetSourceForReservationOnBeforeUpdateReservation",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "codeunit/99000847",
-      "object": "Job Planning Line Get Demand",
-      "member": "OnGetDemandOnBeforeSetTempJobPlanningLine",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
       "clean": [
         "CLEAN27"
       ],
@@ -4863,45 +4267,6 @@
       "clean_version": "27"
     },
     {
-      "key": "page/4010",
-      "object": "Intelligent Cloud",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "The Intelligent Cloud Insights feature is deprecated. Go to the article Deprecated Features in the Base App in the Business Central documentation to learn more.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "page/6321",
-      "object": "Power BI Deployments",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This functionality is no longer supported.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "page/9025",
-      "object": "Small Business Report Catalog",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This page is no longer used.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
       "key": "page/9260",
       "object": "Customer Experience Survey",
       "member": null,
@@ -4909,201 +4274,6 @@
       "state": "Pending",
       "tag": "27.0",
       "reason": "This module is no longer used.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "query/9152",
-      "object": "My Items",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Not used, replaced by Costing Overview functionality",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99000758",
-      "object": "Compare List",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been replaced by the \"Compare Production Cost Shares\" report and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99000767",
-      "object": "Prod. Order - Calculation",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been replaced by the \"Production Order Statistics\" report and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99000783",
-      "object": "Work Center Load",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been replaced by the \"Work/Machine Center Load\" report and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99000784",
-      "object": "Machine Center Load",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been replaced by the \"Work/Machine Center Load\" report and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99000785",
-      "object": "Work Center Load/Bar",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been replaced by the \"Work/Machine Center Load\" report and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99000786",
-      "object": "Machine Center Load/Bar",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been replaced by the \"Work/Machine Center Load\" report and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99001048",
-      "object": "Planning Availability",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been deprecated and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "report/99003804",
-      "object": "Demand Forecast",
-      "member": null,
-      "kind": "object",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This report has been deprecated and will be removed in a future release.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/17",
-      "object": "G/L Entry",
-      "member": "GetCurrencyCode",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "use GetAdditionalReportingCurrencyCode instead",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/18",
-      "object": "Customer",
-      "member": "Invoice Copies",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This field is not used consequently and hence does not work as expected. It should be retired.",
-      "clean": [
-        "CLEANSCHEMA30"
-      ],
-      "clean_version": "30"
-    },
-    {
-      "key": "table/19",
-      "object": "Cust. Invoice Disc.",
-      "member": "GetRec",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced by W1 procedure GetRecord()",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/36",
-      "object": "Sales Header",
-      "member": "OnBeforeIsNotFullyCancelled",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Removed Not used anymore.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/36",
-      "object": "Sales Header",
-      "member": "OnBeforeValidateBillToName",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/36",
-      "object": "Sales Header",
-      "member": "OnCalcOutstandingQuantityBaseOnAfterSalesLineSetFilters",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Not used anymore due to new implementation that uses Query. Replaced by OnBeforeCalculateReservableOutstandingQuantityBase.",
       "clean": [
         "CLEAN27"
       ],
@@ -5121,136 +4291,6 @@
         "CLEANSCHEMA26"
       ],
       "clean_version": "26"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "GetEmailBodyForCust",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced with GetEmailBodyForCust that accepts a TempBlob as parameter.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "GetEmailBodyForVend",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced with GetEmailBodyForVend that accepts a TempBlob as parameter.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "GetEmailBodyTextForCust",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced with GetEmailBodyTextForCust that accepts a TempBlob as parameter.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "OnAfterGetEmailBodyCustomer",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use new Event OnAfterGetEmailBodyCustomerProcedure instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "OnAfterGetEmailBodyVendor",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use new Event OnAfterGetEmailBodyVendorProcedure instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "OnBeforeDoSaveReportAsHTML",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event will be removed. Please use Event OnBeforeDoSaveReportAsHTMLInTempBlob instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "OnBeforeSendEmailDirectly",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use new Event OnSendEmailDirectlyOnBeforeSend instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "OnReplaceHTMLText",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event will be removed. Please use Event OnBeforeDoSaveReportAsHTMLInTempBlob instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/77",
-      "object": "Report Selections",
-      "member": "OnSendEmailDirectlyOnBeforeSendFileLoop",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Use new Event OnSendEmailDirectlyOnBeforeSendSingleFile instead.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
-      "key": "table/79",
-      "object": "Company Information",
-      "member": "OnBeforeValidateShipToCity",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "This event is never raised.",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
     },
     {
       "key": "table/272",
@@ -5279,19 +4319,6 @@
       "clean_version": "27"
     },
     {
-      "key": "table/334",
-      "object": "Column Layout",
-      "member": "GetPeriodName",
-      "kind": "procedure",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Moved to codeunit Period Formula Parser",
-      "clean": [
-        "CLEAN27"
-      ],
-      "clean_version": "27"
-    },
-    {
       "key": "table/413",
       "object": "IC Partner",
       "member": "Authority Url Key",
@@ -5305,45 +4332,6 @@
       "clean_version": "27"
     },
     {
-      "key": "table/416",
-      "object": "Handled IC Outbox Trans.",
-      "member": "Source Type",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced by IC Source Type for Enum typing",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
-    },
-    {
-      "key": "table/418",
-      "object": "IC Inbox Transaction",
-      "member": "Source Type",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced by IC Source Type for Enum typing",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
-    },
-    {
-      "key": "table/420",
-      "object": "Handled IC Inbox Trans.",
-      "member": "Source Type",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced by IC Source Type for Enum typing",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
-    },
-    {
       "key": "table/500",
       "object": "Deposits Page Setup",
       "member": null,
@@ -5355,45 +4343,6 @@
         "CLEANSCHEMA27"
       ],
       "clean_version": "27"
-    },
-    {
-      "key": "table/502",
-      "object": "Reminder Attachment Text",
-      "member": "Beginning Line",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "To support the use of multiple lines, this field will be replaced by the Reminder Attachment Text Line table.",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
-    },
-    {
-      "key": "table/502",
-      "object": "Reminder Attachment Text",
-      "member": "Ending Line",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "To support the use of multiple lines, this field will be replaced by the Reminder Attachment Text Line table.",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
-    },
-    {
-      "key": "table/610",
-      "object": "Buffer IC Inbox Transaction",
-      "member": "Source Type",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced by IC Source Type for Enum typing",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
     },
     {
       "key": "table/2010",
@@ -5500,26 +4449,13 @@
       "clean_version": "27"
     },
     {
-      "key": "table/6752",
-      "object": "Reminder Action Log",
-      "member": "Total Errors",
-      "kind": "field",
+      "key": "table/7313",
+      "object": "Warehouse Register",
+      "member": "InsertRecord",
+      "kind": "procedure",
       "state": "Pending",
       "tag": "27.0",
-      "reason": "This field is obsolete and should not be used.",
-      "clean": [
-        "CLEANSCHEMA29"
-      ],
-      "clean_version": "29"
-    },
-    {
-      "key": "table/6753",
-      "object": "Reminder Action Group Log",
-      "member": "Number of Errors",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Field is removed do not use",
+      "reason": "This function is deprecated. Concurrent warehouse posting is always on.",
       "clean": [
         "CLEAN27"
       ],
@@ -5537,19 +4473,6 @@
         "CLEAN27"
       ],
       "clean_version": "27"
-    },
-    {
-      "key": "table/9500",
-      "object": "Email Item",
-      "member": "Body File Path",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "27.0",
-      "reason": "Replaced with field Body. You can use the new procedure SetBody to update the value of the html formatted body.",
-      "clean": [
-        "CLEANSCHEMA30"
-      ],
-      "clean_version": "30"
     },
     {
       "key": "table/12145",
@@ -5620,6 +4543,19 @@
       "reason": "The No. Series module cannot reference tax features.",
       "clean": [],
       "clean_version": null
+    },
+    {
+      "key": "xmlport/5801",
+      "object": "Export Item Data",
+      "member": "CollectProdOrder",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "27.0",
+      "reason": "Use xml port MfgExportItemData instead",
+      "clean": [
+        "CLEAN27"
+      ],
+      "clean_version": "27"
     },
     {
       "key": "codeunit/3110",
@@ -6528,6 +5464,19 @@
       "clean_version": "28"
     },
     {
+      "key": "report/108",
+      "object": "Customer - Order Detail",
+      "member": "InitializeRequest",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "28.0",
+      "reason": "The New Page per Customer option is only supported by the RDLC layout which has been deprecated.",
+      "clean": [
+        "CLEAN28"
+      ],
+      "clean_version": "28"
+    },
+    {
       "key": "report/111",
       "object": "Customer - Top 10 List",
       "member": null,
@@ -6548,6 +5497,19 @@
       "state": "Pending",
       "tag": "28.0",
       "reason": "This report is obsolete and will be removed in a future version.",
+      "clean": [
+        "CLEAN28"
+      ],
+      "clean_version": "28"
+    },
+    {
+      "key": "report/113",
+      "object": "Customer/Item Sales",
+      "member": "InitializeRequest",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "28.0",
+      "reason": "The New Page per Customer option is only supported by the RDLC layout which has been deprecated.",
       "clean": [
         "CLEAN28"
       ],
@@ -7750,6 +6712,45 @@
       "clean_version": "29"
     },
     {
+      "key": "codeunit/7102",
+      "object": "Contact Sync Processor",
+      "member": "ProcessBidirectionalSync",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "Removed due to Contact Sync redesign, will be deleted in future release.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "codeunit/7106",
+      "object": "O365 Bidirectional Sync",
+      "member": "GetContacts",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "Removed due to Contact Sync redesign, will be deleted in future release.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "codeunit/7106",
+      "object": "O365 Bidirectional Sync",
+      "member": "GetLastSyncStartDateTime",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "Removed due to Contact Sync redesign, will be deleted in future release.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
       "key": "codeunit/7324",
       "object": "Whse.-Activity-Post",
       "member": "OnAfterPostWhseActivHeader",
@@ -8265,6 +7266,84 @@
       "clean_version": "29"
     },
     {
+      "key": "table/416",
+      "object": "Handled IC Outbox Trans.",
+      "member": "Source Type",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "Replaced by IC Source Type for Enum typing",
+      "clean": [
+        "CLEANSCHEMA29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "table/418",
+      "object": "IC Inbox Transaction",
+      "member": "Source Type",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "Replaced by IC Source Type for Enum typing",
+      "clean": [
+        "CLEANSCHEMA29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "table/420",
+      "object": "Handled IC Inbox Trans.",
+      "member": "Source Type",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "Replaced by IC Source Type for Enum typing",
+      "clean": [
+        "CLEANSCHEMA29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "table/502",
+      "object": "Reminder Attachment Text",
+      "member": "Beginning Line",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "To support the use of multiple lines, this is replaced by Reminder Attachment Text Line table.",
+      "clean": [
+        "CLEANSCHEMA29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "table/502",
+      "object": "Reminder Attachment Text",
+      "member": "Ending Line",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "To support the use of multiple lines, this is replaced by Reminder Attachment Text Line table.",
+      "clean": [
+        "CLEANSCHEMA29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "table/610",
+      "object": "Buffer IC Inbox Transaction",
+      "member": "Source Type",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "Replaced by IC Source Type for Enum typing",
+      "clean": [
+        "CLEANSCHEMA29"
+      ],
+      "clean_version": "29"
+    },
+    {
       "key": "table/5310",
       "object": "Item Statistics Cache",
       "member": "InitAndInsert",
@@ -8274,6 +7353,19 @@
       "reason": "Use InitAndInsert with ItemNo and ItemDescription parameters instead.",
       "clean": [
         "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
+      "key": "table/6752",
+      "object": "Reminder Action Log",
+      "member": "Total Errors",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "29.0",
+      "reason": "This field is obsolete and should not be used.",
+      "clean": [
+        "CLEANSCHEMA29"
       ],
       "clean_version": "29"
     },
@@ -8447,6 +7539,58 @@
       "clean_version": "30"
     },
     {
+      "key": "codeunit/1299",
+      "object": "Web Request Helper",
+      "member": "IsHttpUrl",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the IsValidUri, Init and IsHttpUrl procedures in codeunit Uri (System.Utilities) instead.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/1299",
+      "object": "Web Request Helper",
+      "member": "IsSecureHttpUrl",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the IsValidUri, Init and IsSecureHttpUrl procedures in codeunit Uri (System.Utilities) instead.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/1299",
+      "object": "Web Request Helper",
+      "member": "IsValidUri",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the IsValidUri procedure in codeunit Uri (System.Utilities) instead.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/1299",
+      "object": "Web Request Helper",
+      "member": "IsValidUriWithoutProtocol",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the IsValidUri procedure in codeunit Uri (System.Utilities) instead, for example by also checking the URL prefixed with http://.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "codeunit/1550",
       "object": "Record Restriction Mgt.",
       "member": "ItemJournalBatchCheckItemJournalLinePostRestrictions",
@@ -8454,6 +7598,149 @@
       "state": "Pending",
       "tag": "30.0",
       "reason": "Replaced by ItemJournalLineCheckItemPostRestrictions, which now also checks the Item Journal Batch usage restrictions.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2503",
+      "object": "Extension Operation Impl",
+      "member": "DeployAndUploadExtension",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2503",
+      "object": "Extension Operation Impl",
+      "member": "GetAllExtensionDeploymentStatusEntries",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2503",
+      "object": "Extension Operation Impl",
+      "member": "UploadExtension",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "GetAllExtensionDeploymentStatusEntries",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "GetDeploymentDetailedStatusMessage",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "GetDeploymentDetailedStatusMessageAsStream",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "GetDeployOperationInfo",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "RefreshStatus",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "UploadExtension",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "UploadExtensionToVersion",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/2504",
+      "object": "Extension Management",
+      "member": "UploadExtensionToVersion",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
       "clean": [
         "CLEAN30"
       ],
@@ -8545,6 +7832,19 @@
       "state": "Pending",
       "tag": "30.0",
       "reason": "Replaced by procedure AddTableAttributes",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/8614",
+      "object": "Config. XML Exchange",
+      "member": "AddXMLComment",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by procedure AddXMLComment",
       "clean": [
         "CLEAN30"
       ],
@@ -8967,6 +8267,71 @@
       "clean_version": "30"
     },
     {
+      "key": "enum/2504",
+      "object": "Extension Deploy To",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the scheduling options in the Business Central admin center API.",
+      "clean": [
+        "CLEANSCHEMA30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "enum/2505",
+      "object": "Extension Sync Mode",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the schemaSyncMode option in the Business Central admin center API.",
+      "clean": [
+        "CLEANSCHEMA30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "page/2507",
+      "object": "Upload And Deploy Extension",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center or the admin center API to upload per-tenant extensions.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "page/5448",
+      "object": "Automation Extension Depl.",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "table/18",
+      "object": "Customer",
+      "member": "Invoice Copies",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "30.0",
+      "reason": "This field is not used consequently and hence does not work as expected. It should be retired.",
+      "clean": [
+        "CLEANSCHEMA30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "table/18",
       "object": "Customer",
       "member": "OnBeforeCheckBlockedCust",
@@ -9019,6 +8384,19 @@
       "clean_version": "30"
     },
     {
+      "key": "table/2508",
+      "object": "Extension Deployment Status",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to monitor per-tenant extension operations.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "table/5406",
       "object": "Prod. Order Line",
       "member": "Standard Task Code",
@@ -9026,6 +8404,32 @@
       "state": "Removed",
       "tag": "30.0",
       "reason": "This field is not required anymore. The standard task code is now defined on the routing line.",
+      "clean": [
+        "CLEANSCHEMA30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "table/5447",
+      "object": "API Extension Upload",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
+      "clean": [
+        "CLEANSCHEMA30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "table/9500",
+      "object": "Email Item",
+      "member": "Body File Path",
+      "kind": "field",
+      "state": "Removed",
+      "tag": "30.0",
+      "reason": "Replaced with field Body. You can use the new procedure SetBody to update the value of the html formatted body.",
       "clean": [
         "CLEANSCHEMA30"
       ],

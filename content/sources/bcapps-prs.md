@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:15:18.424Z"
+  at: "2026-11-30T10:37:49.603Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c6c7f0254f6a7624b988e3b67f8641be72e74138f23ea1e9c12e50e0266a9156
@@ -1524,11 +1524,11 @@ footprint:
     - id: development
       weight: 663
     - id: finance
-      weight: 583
+      weight: 578
     - id: integration
-      weight: 452
+      weight: 449
     - id: inventory
-      weight: 284
+      weight: 286
     - id: sales
       weight: 264
     - id: manufacturing
@@ -1595,9 +1595,9 @@ last_item: "2026-11-29"
 | Systems | Topics | AL objects named |
 |---|---|---|
 | development (663) | bc30 (1341) | codeunit Gen. Jnl.-Post Line (36) |
-| finance (583) | main (1341) | page Expense Agent Setup Wizard (27) |
-| integration (452) | fix (926) | table Expense Report Header (24) |
-| inventory (284) | feature (412) | table Expense Report Line (22) |
+| finance (578) | main (1341) | page Expense Agent Setup Wizard (27) |
+| integration (449) | fix (926) | table Expense Report Header (24) |
+| inventory (286) | feature (412) | table Expense Report Line (22) |
 | sales (264) | bc29 (136) | codeunit Expense Report-Post (20) |
 | manufacturing (212) | releases/29.x (136) | permissionset Expense Agent - Objects (20) |
 |  | refactor (58) | permissionset Expense Management - Objects (20) |

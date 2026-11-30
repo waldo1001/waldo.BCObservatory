@@ -75,7 +75,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/W1/EDocument/App/src/Processing/AI/EDocAIToolProcessor.Codeunit.al",
@@ -98,20 +98,27 @@
         "app": "EDocument",
         "cc": "w1",
         "page": "codeunit/6231"
-      }
-    ],
-    "unjoined": [
+      },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/Supporting/PADraftBasedCopilotCaller.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3329",
+        "type": "codeunit",
+        "id": 3329,
+        "name": "PA Draft Based Copilot Caller",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3329"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
-    "integration"
+    "integration",
+    "copilot"
   ],
   "apps": [
-    "EDocument"
+    "EDocument",
+    "PayablesAgent"
   ]
 }

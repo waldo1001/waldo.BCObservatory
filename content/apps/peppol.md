@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 08b0606f41970df1e6a9024f1ab4b23798763c33e6f12b387a24848d8649f422
+  input_hash: 35b9c26c8829588368097b5cef01ab21c54294014340aa9af388ae12db28855b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/PEPPOL/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/PEPPOL/app
     title: src/Apps/W1/PEPPOL/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -224,4 +224,4 @@ Videos and posts that name this app's objects by exact type and name.
 
 - [What's New: E-Documents (2026 release wave 1)](../videos/oL8OlbEoUnQ.md) (video, 2026-04-01): names Page 37202 "PEPPOL 3.0 Setup", Enum 37200 "PEPPOL 3.0 Format"
 
-Source: [src/Apps/W1/PEPPOL/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/PEPPOL/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/PEPPOL/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/PEPPOL/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

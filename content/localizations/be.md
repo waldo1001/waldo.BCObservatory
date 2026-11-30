@@ -2,7 +2,7 @@
 id: localization/be
 type: localization
 title: Belgium (BE)
-summary: Belgium (BE) localization of Business Central 29. It covers Belgian VAT declarations and non-deductible VAT, CODA bank statements, electronic banking with export protocols and SEPA, domiciliation direct debit, Intrastat, enterprise numbers and PEPPOL 3.0. Use it for questions on local setup, reports and the W1 objects it extends.
+summary: Belgium (BE) localization of Business Central 29. It covers Belgian VAT declarations and non-deductible VAT, Enterprise No. handling, CODA bank statements, electronic banking payments (domestic, international, SEPA), domiciliation direct debit, Intrastat with OneGate export, and PEPPOL 3.0 adjustments.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-10-16T01:06:54.189Z"
+  at: "2026-11-30T11:04:18.382Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 105363040dfb1e79f1b764bdc199df4564542c1d9b8989ba6458fb3882929429
+  input_hash: 384bb4dc3665ae0bb02344780a1c13ba6f5b83acf0b74b11512f23992b3c23f5
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-be
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -130,28 +130,28 @@ learn_folder: LocalFunctionality/Belgium
 
 # Belgium (BE)
 
-> Belgium (BE) localization of Business Central 29. It covers Belgian VAT declarations and non-deductible VAT, CODA bank statements, electronic banking with export protocols and SEPA, domiciliation direct debit, Intrastat, enterprise numbers and PEPPOL 3.0. Use it for questions on local setup, reports and the W1 objects it extends.
+> Belgium (BE) localization of Business Central 29. It covers Belgian VAT declarations and non-deductible VAT, Enterprise No. handling, CODA bank statements, electronic banking payments (domestic, international, SEPA), domiciliation direct debit, Intrastat with OneGate export, and PEPPOL 3.0 adjustments.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/belgium.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The Belgian layer adds a large block of own objects. Electronic banking (payment journals, export protocols, domestic, international and SEPA file reports, payment checks), domiciliation journals and CODA statement import and posting live in the 2000000-range tables, pages, codeunits and reports. VAT objects include the VAT Form, annual listing, VIES disk declaration, manual VAT corrections, representatives and the Accon link. Local ledger reports cover sales, purchase, general, centralization and financial ledgers and a debit/credit trial balance.
+The Belgian layer adds large own-object sets for banking and finance. Electronic banking uses its own payment journal templates, batches and lines, IBLC/BLWI transaction codes, export protocols and an export check error log (tables 2000000 to 2000003, 2000005 and 2000006). It also uses check codeunits and file reports for domestic, international, SEPA and non-euro SEPA payments. CODA statements are imported, applied and posted through tables 2000040 to 2000042 and the CODA pages. Domiciliation has its own journal, batches and file export. Learn documents these under Belgian Electronic Banking, Belgian CODA Bank Statements and Belgian Direct Debit Using Domiciliation.
 
-On W1 objects the country mostly adds fields: Enterprise No. on customers, vendors, contacts and many document headers; non-deductible VAT fields on VAT Entry, journal lines and purchase lines; Protocol No. and Version Code on bank accounts; Intrastat fields on tariff numbers and journal lines; open/apply fields on G/L Entry. It also adds events and procedures to VAT Statement, Calc. and Post VAT Settlement, PEPPOL Management, Document Totals and the cash flow suggestion report.
+For tax, the code adds non-deductible VAT: a % Non deductible VAT field on G/L accounts, Non Deductible VAT % on purchase lines and posted purchase lines, and non-deductible VAT amount fields on VAT entries and general journal lines. It also adds manual VAT corrections, VAT VIES corrections, representatives, and reports such as VAT - Form, VAT Annual Listing, VAT-VIES Declaration Disk BE and Link to Accon. Enterprise No. fields are added to customers, vendors, contacts and many sales and purchase documents, and Company Information gets Enterprise No. and Branch No. The Enterprise Numbers and Branch Numbers page describes how these are validated. Intrastat is handled with table extensions on the Intrastat Report, tariff number import reports and simplified or extended declaration setup.
 
-Learn documents this in the "Belgium local functionality" overview and in pages on Belgian VAT, electronic banking, CODA, domiciliation, Intrastat, enterprise numbers, non-deductible VAT, journal templates and posting period limits.
+Other changes include financial journals, G/L entry application and unapplication, journal template handling, Belgian service documents, PEPPOL 3.0 BE codeunits and payment discount compensation in PEPPOL Management, a Shopify Enterprise No. mapping, and upgrade codeunits.
 
 ## Key points
 
-- Belgian VAT: VAT Form and Intervat helper, annual listing (also on disk), VAT-VIES declaration disk, manual VAT corrections and representatives.
-- Non-deductible VAT: % Non deductible VAT on G/L Account, non-deductible amounts on VAT Entry, journal and purchase lines, and adjusted document totals and statistics.
-- Electronic banking: payment journals, export protocols and domestic, international, SEPA and non-euro SEPA file reports with payment checks and Suggest Vendor Payments EB.
-- CODA: import, application to ledger entries, transfer to a financial journal and posting, with Protocol No. and Version Code on bank accounts.
-- Domiciliation: Domiciliation No. on customers, domiciliation journals, suggestion, test and file export.
-- Intrastat: simplified or extended declarations, tariff number conversion factors, establishment number, checklist report and OneGate-oriented export, plus tariff import reports.
-- Enterprise No. and Branch No. on Company Information with modulo-97 validation. Enterprise No. is also added to customers, vendors, contacts and sales, purchase, reminder and finance charge headers, is printed on sales and purchase documents and financial statements, and PEPPOL Management gets a FormatEnterpriseNo procedure.
-- Local ledger reports: Sales, Purchase, General, Centralization and Financial Ledger, and Link to Accon export.
+- Electronic banking: payment journal, export protocols and check codeunits for domestic, international, SEPA and non-euro SEPA files, plus the Suggest Vendor Payments EB batch job.
+- CODA: import, apply, transfer and post bank statements via tables 2000040 to 2000042; bank accounts get Protocol No. and Version Code.
+- Domiciliation direct debit: journal templates, batches, suggestion report and file export; customers get a Domiciliation No.
+- Non-deductible VAT: % Non deductible VAT on G/L accounts, Non Deductible VAT % on purchase lines and posted lines, non-deductible amounts on VAT entries, and changes to document totals and statistics.
+- VAT reporting: VAT - Form (Intervat), annual listing, VAT-VIES disk, VAT statement changes and manual VAT corrections.
+- Enterprise No. on company, customer, vendor, contact and sales and purchase document headers, plus Branch No. on Company Information; Learn describes modulo-97 validation.
+- Intrastat: simplified or extended declarations, tariff number setup and import, third-party export and checklist report, OneGate export.
+- Local ledger reports (Sales, Purchase, General, Centralization, Financial Ledger, Trial Balance) and Link to Accon export.
 
 Narrative written by Sonnet from the code diff and 38 Learn page summaries. In numbers: Belgium (BE) localization of Business Central in BC29: 129 objects of its own, 80 W1 objects changed (101 fields and 18 events added). From the code; country apps outside the Base Application are not included yet.
 
@@ -179,87 +179,87 @@ Narrative written by Sonnet from the code diff and 38 Learn page summaries. In n
 
 ### Bank
 
-Adds the full Belgian electronic banking stack: payment journal templates, batches and lines, export protocols, check codeunits for domestic, international, SEPA and non-euro SEPA payments, and file export reports. Also adds domiciliation journals and CODA statement import, application and posting, and adds Protocol No., Version Code and Interbank Clearing Code to bank accounts.
+Adds the Belgian electronic banking stack: payment journal, export protocols, payment check codeunits and file reports for domestic, international, SEPA and non-euro SEPA payments. It also adds CODA statement import and posting, and the domiciliation journal and file export. Bank Account gets Protocol No., Version Code and Interbank Clearing Code.
 
-Why: Learn describes electronic banking as the exchange of payments, CODA statements and domiciliation direct debits with Belgian financial institutions.
+Why: Learn describes Belgian electronic banking as exchanging payment and bank statement data with Belgian banks, using CODA statements and domiciliation direct debits.
 
-Objects: [table/270 "Bank Account"](../objects/table/270.md), [page/11308 "Electronic Banking Setup"](../objects/page/11308-be.md) (own), [codeunit/2000000 "PmtJrnlManagement"](../objects/codeunit/2000000-be.md) (own), [report/2000005 "File SEPA Payments"](../objects/report/2000005-be.md) (own), [report/2000001 "File Domestic Payments"](../objects/report/2000001-be.md) (own), [codeunit/2000040 "Coda Import Management"](../objects/codeunit/2000040-be.md) (own), [report/2000030 "Import CODA Statement"](../objects/report/2000030-be.md) (own), [codeunit/2000020 "DomiciliationJnlManagement"](../objects/codeunit/2000020-be.md) (own).
+Objects: [table/2000001 "Payment Journal Line"](../objects/table/2000001-be.md) (own), [codeunit/2000000 "PmtJrnlManagement"](../objects/codeunit/2000000-be.md) (own), [report/2000005 "File SEPA Payments"](../objects/report/2000005-be.md) (own), [codeunit/2000040 "Coda Import Management"](../objects/codeunit/2000040-be.md) (own), [table/2000040 "CODA Statement"](../objects/table/2000040-be.md) (own), [report/2000030 "Import CODA Statement"](../objects/report/2000030-be.md) (own), [table/2000022 "Domiciliation Journal Line"](../objects/table/2000022-be.md) (own), [report/2000019 "Suggest Vendor Payments EB"](../objects/report/2000019-be.md) (own).
 
 [All 60 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### Finance
 
-Adds Belgian VAT reporting (VAT Form, annual listing, VIES disk, statement lines and summary), manual VAT corrections, representatives, and local ledger reports. W1 VAT Statement, VAT settlement and G/L tables get non-deductible VAT, Enterprise No. and apply/unapply fields and new events and procedures.
+Adds Belgian VAT reporting and ledgers: VAT - Form, annual listing, VAT-VIES disk, manual VAT corrections, representatives, and local ledger reports. W1 VAT Statement objects, G/L Entry (open and applied fields) and VAT Entry get Belgian fields and procedures. Non-deductible VAT amounts are added to journal and posting buffers.
 
-Why: Learn documents Belgian monthly/quarterly VAT declarations, annual listings, manual VAT corrections, non-deductible VAT and application of G/L entries.
+Why: Learn documents Belgian VAT declarations, manual VAT corrections, non-deductible VAT and applying G/L entries as local requirements.
 
-Objects: [report/12 "VAT Statement"](../objects/report/12.md), [report/11307 "VAT - Form"](../objects/report/11307-be.md) (own), [report/11308 "VAT Annual Listing"](../objects/report/11308-be.md) (own), [report/11315 "VAT-VIES Declaration Disk BE"](../objects/report/11315-be.md) (own), [table/11301 "Manual VAT Correction"](../objects/table/11301-be.md) (own), [table/254 "VAT Entry"](../objects/table/254.md), [table/256 "VAT Statement Line"](../objects/table/256.md), [table/17 "G/L Entry"](../objects/table/17.md).
+Objects: [report/11307 "VAT - Form"](../objects/report/11307-be.md) (own), [report/12 "VAT Statement"](../objects/report/12.md), [table/11301 "Manual VAT Correction"](../objects/table/11301-be.md) (own), [table/254 "VAT Entry"](../objects/table/254.md), [table/17 "G/L Entry"](../objects/table/17.md), [table/15 "G/L Account"](../objects/table/15.md), [report/11308 "VAT Annual Listing"](../objects/report/11308-be.md) (own), [report/11315 "VAT-VIES Declaration Disk BE"](../objects/report/11315-be.md) (own).
 
 [All 48 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Inventory
 
-Adds Belgian Intrastat support: report management codeunit, extensions of the Intrastat report pages and tables, tariff number import reports, and fields for conversion factor, unit of measure and supplementary units on tariff numbers and journal lines.
+Supports Belgian Intrastat through Intrastat Report extensions, tariff number fields (conversion factor, unit of measure, weight mandatory) and tariff import reports. Intrastat batch and line tables get Belgian fields.
 
-Why: Learn describes simplified and extended Intrastat declarations, tariff numbers with conversion factors and weight rules, and the checklist and export steps.
+Why: Learn describes simplified and extended declarations, third-party export and the checklist report.
 
-Objects: [codeunit/11346 "IntrastatReportManagementBE"](../objects/codeunit/11346-be.md) (own), [table/260 "Tariff Number"](../objects/table/260.md), [table/263 "Intrastat Jnl. Line"](../objects/table/263.md), [tableextension/11347 "Intrastat Report Line BE"](../objects/tableextension/11347-be.md) (own), [tableextension/11346 "Intrastat Report Header BE"](../objects/tableextension/11346-be.md) (own), [report/11333 "Import Tariff Numbers Part 1"](../objects/report/11333-be.md) (own), [report/11332 "Import Tariff Numbers Part 2"](../objects/report/11332-be.md) (own), [pageextension/11346 "Intrastat Report BE"](../objects/pageextension/11346-be.md) (own).
+Objects: [codeunit/11346 "IntrastatReportManagementBE"](../objects/codeunit/11346-be.md) (own), [pageextension/11346 "Intrastat Report BE"](../objects/pageextension/11346-be.md) (own), [table/260 "Tariff Number"](../objects/table/260.md), [table/263 "Intrastat Jnl. Line"](../objects/table/263.md), [report/11333 "Import Tariff Numbers Part 1"](../objects/report/11333-be.md) (own), [report/11332 "Import Tariff Numbers Part 2"](../objects/report/11332-be.md) (own), [tableextension/11346 "Intrastat Report Header BE"](../objects/tableextension/11346-be.md) (own), [table/262 "Intrastat Jnl. Batch"](../objects/table/262.md).
 
 [All 18 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### Purchases
 
-Adds Enterprise No. to vendors and purchase documents, Suggest Payments on vendors, Export Protocol Code on vendor bank accounts, and non-deductible VAT percent and amount logic on purchase lines, posted lines, statistics and posting events. Also adds the Purchase Ledger report.
+Adds Enterprise No. to vendors and purchase documents, and non-deductible VAT % with deductible and non-deductible amount procedures on purchase lines and posted lines. Vendors get Suggest Payments and bank accounts get an Export Protocol Code. Adds the Purchase Ledger report and events in Purch.-Post.
 
-Why: Learn covers vendor setup for payment suggestions and non-deductible VAT handling.
+Why: Learn covers setting up vendors for automatic payment suggestions and non-deductible VAT.
 
-Objects: [table/39 "Purchase Line"](../objects/table/39.md), [table/23 "Vendor"](../objects/table/23.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [codeunit/816 "Purch. Post Invoice"](../objects/codeunit/816.md), [page/161 "Purchase Statistics"](../objects/page/161.md), [page/400 "Purchase Invoice Statistics"](../objects/page/400.md), [report/11301 "Purchase Ledger"](../objects/report/11301-be.md) (own).
+Objects: [table/39 "Purchase Line"](../objects/table/39.md), [table/23 "Vendor"](../objects/table/23.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [report/11301 "Purchase Ledger"](../objects/report/11301-be.md) (own), [table/123 "Purch. Inv. Line"](../objects/table/123.md), [page/161 "Purchase Statistics"](../objects/page/161.md), [page/400 "Purchase Invoice Statistics"](../objects/page/400.md).
 
 [All 18 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Sales
 
-Adds Enterprise No., VAT Liable and Domiciliation No. to customers and templates, Enterprise No. on sales and reminder documents, and Export Protocol Code on customer bank accounts. Extends PEPPOL Management with payment discount compensation and adds the Sales Ledger report.
+Adds Enterprise No. to customers and sales, reminder and finance charge documents, plus VAT Liable and Domiciliation No. on customers. PEPPOL Management gains payment discount compensation and tax exemption procedures. Adds the Sales Ledger report.
 
-Why: Learn explains that enterprise numbers print on sales documents and that domiciliation numbers drive Belgian direct debit.
+Why: Learn covers Enterprise Numbers on documents and direct debit using domiciliation.
 
-Objects: [table/18 "Customer"](../objects/table/18.md), [codeunit/1605 "PEPPOL Management"](../objects/codeunit/1605.md), [table/1381 "Customer Templ."](../objects/table/1381.md), [table/36 "Sales Header"](../objects/table/36.md), [table/287 "Customer Bank Account"](../objects/table/287.md), [report/11300 "Sales Ledger"](../objects/report/11300-be.md) (own), [codeunit/854 "Sales Post Invoice Events BE"](../objects/codeunit/854-be.md) (own), [table/311 "Sales & Receivables Setup"](../objects/table/311.md).
+Objects: [table/18 "Customer"](../objects/table/18.md), [codeunit/1605 "PEPPOL Management"](../objects/codeunit/1605.md), [report/11300 "Sales Ledger"](../objects/report/11300-be.md) (own), [table/36 "Sales Header"](../objects/table/36.md), [table/287 "Customer Bank Account"](../objects/table/287.md), [codeunit/854 "Sales Post Invoice Events BE"](../objects/codeunit/854-be.md) (own), [table/1381 "Customer Templ."](../objects/table/1381.md), [table/112 "Sales Invoice Header"](../objects/table/112.md).
 
 [All 18 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Service
 
-Adds Belgian service document handling: management codeunits, Belgian service invoice, credit memo, shipment and test reports, and table extensions for Enterprise No. on service headers and archives.
+Adds Belgian service document handling: service line and document management codeunits, BE invoice, credit memo, shipment and test reports, and table extensions on service headers.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/11309 "Service Line Mgt. BE"](../objects/codeunit/11309-be.md) (own), [codeunit/11350 "Serv. Document Mgt. BE"](../objects/codeunit/11350-be.md) (own), [report/11321 "Service - Invoice (BE)"](../objects/report/11321-be.md) (own), [report/11322 "Service - Credit Memo (BE)"](../objects/report/11322-be.md) (own), [report/11323 "Service - Shipment (BE)"](../objects/report/11323-be.md) (own), [report/11325 "Service Document - Test (BE)"](../objects/report/11325-be.md) (own), [tableextension/11300 "Service Header BE"](../objects/tableextension/11300-be.md) (own), [tableextension/11303 "Service Invoice Header BE"](../objects/tableextension/11303-be.md) (own).
+Objects: [codeunit/11309 "Service Line Mgt. BE"](../objects/codeunit/11309-be.md) (own), [codeunit/11350 "Serv. Document Mgt. BE"](../objects/codeunit/11350-be.md) (own), [report/11321 "Service - Invoice (BE)"](../objects/report/11321-be.md) (own), [report/11322 "Service - Credit Memo (BE)"](../objects/report/11322-be.md) (own), [report/11323 "Service - Shipment (BE)"](../objects/report/11323-be.md) (own), [report/11325 "Service Document - Test (BE)"](../objects/report/11325-be.md) (own), [tableextension/11300 "Service Header BE"](../objects/tableextension/11300-be.md) (own).
 
 [All 11 objects of Service in the diff](?ns=Service#country-diff)
 
 ### Peppol
 
-Adds PEPPOL 3.0 Belgian format support with codeunits for sales and service validation, initialization, subscribers, tax, payment and monetary info, and a payment discount (escompte) codeunit. An enum extension registers the BE format.
+Adds PEPPOL 3.0 BE codeunits for sales and service validation, initialization, upgrade, subscribers, tax info, payment info, monetary info and the payment discount (escompte) handling. An enum extension registers the BE format.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [enumextension/37310 "PEPPOL 3.0 Format BE"](../objects/enumextension/37310-be.md) (own), [codeunit/37312 "PEPPOL30 BE Initialize"](../objects/codeunit/37312-be.md) (own), [codeunit/37314 "PEPPOL30 BE Subscribers"](../objects/codeunit/37314-be.md) (own), [codeunit/37311 "PEPPOL30 BE Sales Validation"](../objects/codeunit/37311-be.md) (own), [codeunit/37310 "PEPPOL30 BE Service Validation"](../objects/codeunit/37310-be.md) (own), [codeunit/37315 "PEPPOL30 BE Tax Info"](../objects/codeunit/37315-be.md) (own), [codeunit/37316 "PEPPOL30 BE Escompte"](../objects/codeunit/37316-be.md) (own), [codeunit/37318 "PEPPOL30 BE Monetary Info"](../objects/codeunit/37318-be.md) (own).
+Objects: [codeunit/37312 "PEPPOL30 BE Initialize"](../objects/codeunit/37312-be.md) (own), [codeunit/37314 "PEPPOL30 BE Subscribers"](../objects/codeunit/37314-be.md) (own), [codeunit/37311 "PEPPOL30 BE Sales Validation"](../objects/codeunit/37311-be.md) (own), [codeunit/37310 "PEPPOL30 BE Service Validation"](../objects/codeunit/37310-be.md) (own), [codeunit/37316 "PEPPOL30 BE Escompte"](../objects/codeunit/37316-be.md) (own), [codeunit/37318 "PEPPOL30 BE Monetary Info"](../objects/codeunit/37318-be.md) (own), [enumextension/37310 "PEPPOL 3.0 Format BE"](../objects/enumextension/37310-be.md) (own).
 
 [All 10 objects of Peppol in the diff](?ns=Peppol#country-diff)
 
 ### Foundation
 
-Extends Company Information with Enterprise No., Branch No., accountant enterprise number, Intrastat establishment number and XML sequence numbers. Adds ISO code, IBAN and SEPA flags to Country/Region, source codes for financial and domiciliation journals, and an Incoterm flag on shipment methods.
+Company Information gets Enterprise No., Branch No., Intrastat establishment number and XML sequence numbers. Country/Region gets ISO and SEPA fields, Source Code Setup gets Financial Journal and Domiciliation Journal codes, and Shipment Method gets an Incoterm flag.
 
-Why: Learn describes enterprise and branch numbers with modulo-97 validation and the Intrastat establishment number on Company Information.
+Why: Learn explains enterprise numbers, Intrastat establishment numbers and Incoterm setup for declarations.
 
-Objects: [table/79 "Company Information"](../objects/table/79.md), [table/9 "Country/Region"](../objects/table/9.md), [table/242 "Source Code Setup"](../objects/table/242.md), [table/10 "Shipment Method"](../objects/table/10.md), [tableextension/11307 "SourceCodeSetupBE"](../objects/tableextension/11307-be.md) (own), [pageextension/11307 "SourceCodeSetupBE"](../objects/pageextension/11307-be.md) (own), [codeunit/11311 "Serv. Report Selection Mgt. BE"](../objects/codeunit/11311-be.md) (own).
+Objects: [table/79 "Company Information"](../objects/table/79.md), [table/9 "Country/Region"](../objects/table/9.md), [table/242 "Source Code Setup"](../objects/table/242.md), [table/10 "Shipment Method"](../objects/table/10.md), [tableextension/11307 "SourceCodeSetupBE"](../objects/tableextension/11307-be.md) (own), [codeunit/11311 "Serv. Report Selection Mgt. BE"](../objects/codeunit/11311-be.md) (own).
 
 [All 7 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### (no namespace)
 
-Holds the Transaction Coding table and page used for CODA processing, plus upgrade helpers for ISO codes and copying invoice numbers to payment references.
+Contains the Transaction Coding table and page used for CODA matching, plus upgrade helpers for ISO codes and payment references.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -269,17 +269,17 @@ Objects: [table/2000043 "Transaction Coding"](../objects/table/2000043-be.md) (o
 
 ### CashFlow
 
-Adds VAT base amount calculation to the cash flow Suggest Worksheet Lines report and its service extension, and a VAT Base Amount field on Cash Flow Worksheet Line.
+Cash flow suggestion logic calculates VAT base amounts for purchase, sales, service and ledger entries. Cash Flow Worksheet Line gets a VAT Base Amount field.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [report/840 "Suggest Worksheet Lines"](../objects/report/840.md), [reportextension/6485 "Serv. Suggest Worksheet Lines"](../objects/reportextension/6485.md), [table/846 "Cash Flow Worksheet Line"](../objects/table/846.md).
+Objects: [report/840 "Suggest Worksheet Lines"](../objects/report/840.md), [table/846 "Cash Flow Worksheet Line"](../objects/table/846.md), [reportextension/6485 "Serv. Suggest Worksheet Lines"](../objects/reportextension/6485.md).
 
 [All 3 objects of CashFlow in the diff](?ns=CashFlow#country-diff)
 
 ### Integration
 
-Adds Shopify mapping of the Belgian Enterprise No. as company tax ID through a codeunit and an enum extension.
+Maps the Shopify company tax ID to the Belgian Enterprise No. through a codeunit and enum extension.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -289,7 +289,7 @@ Objects: [codeunit/30461 "Shpfy Enterprise No. BE"](../objects/codeunit/30461-be
 
 ### Security
 
-Changes the LOCAL and LOCAL READ permission sets to include the Belgian objects.
+The LOCAL and LOCAL READ permission sets are changed to cover the Belgian objects.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -299,9 +299,9 @@ Objects: [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md), [permis
 
 ### CRM
 
-Adds Enterprise No. to the Contact table.
+Contact gets an Enterprise No. field.
 
-Why: Learn describes enterprise numbers as identifiers for Belgian companies.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
 Objects: [table/5050 "Contact"](../objects/table/5050.md).
 
@@ -309,7 +309,7 @@ Objects: [table/5050 "Contact"](../objects/table/5050.md).
 
 ### Text
 
-Adds selection filter procedures for bank accounts and for the electronic banking payment journal.
+SelectionFilterManagement gets filter procedures for bank accounts and the EB payment journal.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -319,9 +319,9 @@ Objects: [codeunit/46 "SelectionFilterManagement"](../objects/codeunit/46.md).
 
 ### Utilities
 
-Extends Document Totals with non-deductible VAT calculation and a new event for purchase totals.
+Document Totals gets non-deductible VAT calculation procedures and an event for purchase totals.
 
-Why: Learn covers non-deductible VAT for Belgian purchases.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
 Objects: [codeunit/57 "Document Totals"](../objects/codeunit/57.md).
 
@@ -329,9 +329,9 @@ Objects: [codeunit/57 "Document Totals"](../objects/codeunit/57.md).
 
 ### Warehouse
 
-Adds a procedure to Whse.-Post Receipt to get the source journal template.
+Whse.-Post Receipt gets a procedure to get the source journal template.
 
-Why: Learn covers mandatory journal templates in the Belgian version.
+Why: Learn describes mandatory journal templates for Belgium.
 
 Objects: [codeunit/5760 "Whse.-Post Receipt"](../objects/codeunit/5760.md).
 
@@ -394,7 +394,7 @@ Objects: [codeunit/5760 "Whse.-Post Receipt"](../objects/codeunit/5760.md).
 | [table/213 "Alt. Cust. VAT Reg."](../objects/table/213.md) | +1 fields, +1 events |
 | [table/242 "Source Code Setup"](../objects/table/242.md) | +2 fields |
 | [table/254 "VAT Entry"](../objects/table/254.md) | +5 fields |
-| [table/256 "VAT Statement Line"](../objects/table/256.md) | +3 fields, 1 fields changed, +1 procedures |
+| [table/256 "VAT Statement Line"](../objects/table/256.md) | +3 fields, 1 fields changed, +2 procedures |
 | [table/258 "Transaction Type"](../objects/table/258.md) | 1 fields changed |
 | [table/259 "Transport Method"](../objects/table/259.md) | 1 fields changed |
 | [table/260 "Tariff Number"](../objects/table/260.md) | +3 fields |

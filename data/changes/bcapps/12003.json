@@ -103,7 +103,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Layers/APAC/BaseApp/Purchases/Posting/PurchPostInvoice.Codeunit.al",
@@ -139,17 +139,6 @@
         "page": "codeunit/816"
       },
       {
-        "path": "src/Layers/IT/BaseApp/Purchases/Posting/PurchPostInvoice.Codeunit.al",
-        "status": "modified",
-        "key": "codeunit/816",
-        "type": "codeunit",
-        "id": 816,
-        "name": "Purch. Post Invoice",
-        "app": "Base Application",
-        "cc": "it",
-        "page": "codeunit/816"
-      },
-      {
         "path": "src/Layers/NA/BaseApp/Purchases/Posting/PurchPostInvoice.Codeunit.al",
         "status": "modified",
         "key": "codeunit/816",
@@ -175,6 +164,11 @@
     "unjoined": [
       {
         "path": "src/Layers/CH/BaseApp/Purchases/Posting/PurchPostInvoice.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Purchases/Posting/PurchPostInvoice.Codeunit.al",
         "status": "modified",
         "reason": "not-in-snapshot"
       },

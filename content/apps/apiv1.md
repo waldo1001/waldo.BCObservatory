@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5a19cdcffac3e2063cddf2b6fa6a0fcb90680d33137ca10e2fa03e3ae63b0b59
+  input_hash: f60abe969d83a7a6ff8e5d4f9d3ae10035ad363c033cf26edb0489cb9c949e54
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/APIV1/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/APIV1/app
     title: src/Apps/W1/APIV1/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -273,4 +273,4 @@ First-party app · folder `src/Apps/W1/APIV1/app` · namespace `Microsoft.API` �
 |  | [Internal Administrator APIV1](../objects/entitlement/internal-administrator-apiv1.md) |  |
 |  | [Internal BC Administrator APIV1](../objects/entitlement/internal-bc-administrator-apiv1.md) |  |
 
-Source: [src/Apps/W1/APIV1/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/APIV1/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/APIV1/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/APIV1/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

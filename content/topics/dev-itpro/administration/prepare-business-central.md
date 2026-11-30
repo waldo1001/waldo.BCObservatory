@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -285,7 +285,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Understanding the Contoso Demo Data Tool in Business Central](../../../posts/miljan-rs/639.md) (community post): "creating demo-ready companies in Business Central, starting with 2024 Wave 2 Update 3"
 - [How Do I: Create a Business Central Trial From Scratch](../../../posts/thinkaboutit-be/7443.md) (community post): "Creating a Business Central trial requires starting with a clean Microsoft 365 trial"
-- [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../posts/yzhums-com/77109.md) (community post): "Packages support importing documents and bulk operations and sample data import are supported for environment setup"
+- [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../posts/yzhums-com/77109.md) (community post): "exporting and importing data, posting imported documents, showing all package errors"
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "Business Central can automatically populate the Company Information page by pulling organization details from Microsoft 365"
 - [Getting Started with Business Central (2025)](../../../videos/lRiED3AUfps.md) (video): "getting started; sample company; data migration; setup guide; company creation"
 

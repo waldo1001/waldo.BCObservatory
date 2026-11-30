@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: f8b32d28411a3feaeec6f37bf03f29d8e3f169bbe542c567f8b82665566f0ddc
+  input_hash: d2d62dc256c78e60ace9a27ddfa96e1da9d164c6458fe3a226f0641ff04aedf5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/RecommendedApps/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/RecommendedApps/app
     title: src/Apps/W1/RecommendedApps/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -116,4 +116,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4752 | [RecommApps - Objects](../objects/permissionset/4752.md) | RecommendedApps - Objects |
 | 4753 | [RecommApps - Read](../objects/permissionset/4753.md) | RecommendedApps - Read |
 
-Source: [src/Apps/W1/RecommendedApps/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/RecommendedApps/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/RecommendedApps/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/RecommendedApps/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

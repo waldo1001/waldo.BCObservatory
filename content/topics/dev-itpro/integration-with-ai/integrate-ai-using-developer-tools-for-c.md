@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -205,12 +205,13 @@ links:
   localizations: []
   videos:
     - video/9zQZHfXK-PQ
+    - video/D56EVy3JgHA
     - video/jdevJbGgB-k
     - video/juUBVPfIp8A
+    - video/jWJc_D67Vfw
     - video/NE7NIjpkX3c
     - video/QCo-uIfPs9g
     - video/RfHVHa_Qiqk
-    - video/sv1utmneaXA
   posts:
     - post/aardvarklabs-blog/1609
     - post/aardvarklabs-blog/1891
@@ -218,6 +219,7 @@ links:
     - post/aardvarklabs-blog/2663
     - post/aardvarklabs-blog/2759
     - post/demiliani-com/13611
+    - post/demiliani-com/17508
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
   guidelines: []
@@ -240,8 +242,8 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 7
-  blog: 8
+  video: 8
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: aeabb0e354c64dab6f26c0a75a3b42f75aacb52e074d17031f180db246dc234e
@@ -308,14 +310,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Azure OpenAI in Business Central AL: Managed vs Unmanaged](../../../posts/aardvarklabs-blog/2663.md) (community post): "SetAuthorization uses your own Azure OpenAI deployment, which gives you control"
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "use Copilot to automatically upgrade raw service technician notes into professional"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails"
+- [Me @ Directions EMEA 2026](../../../posts/demiliani-com/17508.md) (community post): "fine-tuning open-source language models locally with Business Central data"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "Built with the Copilot capability tools Microsoft provides for AL"
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
 - [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "Using GitHub Copilot to Automate Business Central Documentation"
+- [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching; LLM"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Content filtering policies; Prompt injection protection"
+- [20260518 - Learning AI the Way I Learned NAV](../../../videos/jWJc_D67Vfw.md) (video): "AI as development partner; Deep learning methodology for complex systems"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../videos/NE7NIjpkX3c.md) (video): "copilot extension; cloud deployment; large language models; prompt engineering"
 - [What's New: Extending Copilot in Business Central (2024 Release Wave 2)](../../../videos/QCo-uIfPs9g.md) (video): "Telemetry for Copilot Features; Managed AI Resources; Temperature and Max Tokens"
 - [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"
-- [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../videos/sv1utmneaXA.md) (video): "Extending Copilot Chat with Your App's Documentation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

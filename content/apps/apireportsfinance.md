@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7f0f8f688f5afb832225641573d58a0b4457618427f1afe203f77fb13193c46a
+  input_hash: 2e3a4dba6bf44b8aded4a97f74adb247ed3b3e61872ee69da8a2d51e03bbfeef
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/APIReportsFinance/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/APIReportsFinance/app
     title: src/Apps/W1/APIReportsFinance/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -127,4 +127,4 @@ First-party app · folder `src/Apps/W1/APIReportsFinance/app` · namespace `Micr
 | 30304 | [D365 FULL ACCESS - Reports Finance](../objects/permissionsetextension/30304.md) |  |
 | 30305 | [D365 TEAM MEMBER - Reports Finance](../objects/permissionsetextension/30305.md) |  |
 
-Source: [src/Apps/W1/APIReportsFinance/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/APIReportsFinance/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/APIReportsFinance/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/APIReportsFinance/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

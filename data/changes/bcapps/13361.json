@@ -1197,448 +1197,1327 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-    "objects": [],
-    "unjoined": [
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+    "objects": [
       {
         "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PayablesAgentOCV.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3317",
+        "type": "codeunit",
+        "id": 3317,
+        "name": "Payables Agent OCV",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3317",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/OCV/PayablesAgentOCV.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Capabilities/KPI/PayablesAgentKPI.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3306",
+        "type": "codeunit",
+        "id": 3306,
+        "name": "Payables Agent KPI",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3306"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Capabilities/KPI/PayablesAgentKPI.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3306",
+        "type": "page",
+        "id": 3306,
+        "name": "Payables Agent KPI",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3306",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/KPI/PayablesAgentKPI.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Capabilities/KnownSenders/PAKnownSenders.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3351",
+        "type": "codeunit",
+        "id": 3351,
+        "name": "PA Known Senders",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3351"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Capabilities/KnownSenders/PASetupChangeImpact.Enum.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enum/3306",
+        "type": "enum",
+        "id": 3306,
+        "name": "PA Setup Change Impact",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3306",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PASetupChangeImpact.Enum.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Trial/PATrialGuide.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3318",
+        "type": "page",
+        "id": 3318,
+        "name": "PA Trial Guide",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3318",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Trial/PATrialGuide.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Capabilities/Billing/PABilling.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3311",
+        "type": "codeunit",
+        "id": 3311,
+        "name": "PA Billing",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3311",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Billling/PABilling.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Capabilities/Billing/PABillingBinding.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3334",
+        "type": "codeunit",
+        "id": 3334,
+        "name": "PA Billing Binding",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3334",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PASessionEvents.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Capabilities/Billing/PABillingOperation.Enum.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enum/3304",
+        "type": "enum",
+        "id": 3304,
+        "name": "PA Billing Operation",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3304",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Billling/PABillingOperation.Enum.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Capabilities/Feedback/PADraftBasedFeedback.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3346",
+        "type": "codeunit",
+        "id": 3346,
+        "name": "PA Draft Based Feedback",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3346",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PAAnnotation.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Entities/Setup/PADraftBasedSetupStore.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3338",
+        "type": "codeunit",
+        "id": 3338,
+        "name": "PA Draft Based Setup Store",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3338"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Entities/WorkItem/PADraftBasedWorkItem.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3332",
+        "type": "codeunit",
+        "id": 3332,
+        "name": "PA Draft Based Work Item",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3332"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Configuration/DemoGuide/PADemoGuide.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3309",
+        "type": "codeunit",
+        "id": 3309,
+        "name": "PA Demo Guide",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3309",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PADemoGuide.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Configuration/DemoGuide/PAEDocSamplePurchInv.TableExt.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "tableextension/3308",
+        "type": "tableextension",
+        "id": 3308,
+        "name": "PA E-Doc Sample Purch. Inv.",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "tableextension/3308",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PAEDocSamplePurchInv.TableExt.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Configuration/PADraftBasedSetup.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3320",
+        "type": "codeunit",
+        "id": 3320,
+        "name": "PA Draft Based Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3320"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAChartOfAccounts.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa chart of accounts",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Chart of Accounts",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-chart-of-accounts",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAChartOfAccounts.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PADeferralTemplateList.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa deferral template list",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Deferral Template List",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-deferral-template-list",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PADeferralTemplateList.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAEDocErrorMessagesPart.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa e-doc. error messages part",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA E-Doc. Error Messages Part",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-e-doc-error-messages-part",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocErrorMessagesPart.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAEDocPurchaseDraft.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa e-doc. purchase draft",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA E-Doc. Purchase Draft",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-e-doc-purchase-draft",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraft.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAEDocPurchaseDraftSubform.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa edoc purchase draft subform",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA EDoc Purchase Draft Subform",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-edoc-purchase-draft-subform",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraftSubform.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAHistPurchaseLines.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa hist. purchase lines",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Hist. Purchase Lines",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-hist-purchase-lines",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAInboundEDocuments.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa inbound e-documents",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Inbound E-Documents",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-inbound-e-documents",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAItemReferenceEntries.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa item reference entries",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Item Reference Entries",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-item-reference-entries",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAItemReferenceEntries.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAItems.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa items",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Items",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-items",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAItems.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAOpenCurrentEDocument.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3308",
+        "type": "codeunit",
+        "id": 3308,
+        "name": "PA Open Current E-Document",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3308"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAPostedPurchDoc.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa posted purch. doc.",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Posted Purch. Doc.",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-posted-purch-doc",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAPostedPurchDoc.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAPurchaseCreditMemo.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa purchase credit memo",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Purchase Credit Memo",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-purchase-credit-memo",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Navigation/PAPurchaseCreditMemo.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAPurchaseInvoice.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa purchase invoice",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Purchase Invoice",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-purchase-invoice",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Navigation/PAPurchaseInvoice.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PATextToAccountMapping.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa text-to-account mapping",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Text-to-Account Mapping",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-text-to-account-mapping",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PATextToAccountMapping.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAVendorCard.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa vendor card",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Vendor Card",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-vendor-card",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendorCard.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PAVendors.PageCust.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pagecustomization/pa vendors",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Vendors",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-vendors",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAVendors.PageCust.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PayablesAgent.Profile.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "profile/payables agent",
+        "type": "profile",
+        "id": null,
+        "name": "Payables Agent",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "profile/payables-agent",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/PayablesAgent.Profile.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Execution/AgentWorkspace/PayablesAgentRC.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3303",
+        "type": "page",
+        "id": 3303,
+        "name": "Payables Agent RC",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3303",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Navigation/PayablesAgentRC.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Intake/PADraftBasedSubscribers.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3312",
+        "type": "codeunit",
+        "id": 3312,
+        "name": "PA Draft Based Subscribers",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3312"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Flows/Intake/PADraftWorkItemIntake.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3333",
+        "type": "codeunit",
+        "id": 3333,
+        "name": "PA Draft Work Item Intake",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3333"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Shared/Security/PayablesAgExcluded.Permissionset.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "permissionset/3306",
+        "type": "permissionset",
+        "id": 3306,
+        "name": "Payables Ag. - Excluded",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3306",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PermissionSets/PayablesAgExcluded.Permissionset.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Shared/Security/PayablesAgRun.Permissionset.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "permissionset/3303",
+        "type": "permissionset",
+        "id": 3303,
+        "name": "Payables Ag. - Run",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3303",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PermissionSets/PayablesAgRun.Permissionset.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/Shared/Telemetry/PADraftBasedTelemetry.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3348",
+        "type": "codeunit",
+        "id": 3348,
+        "name": "PA Draft Based Telemetry",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3348"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Compatibility/DraftBased/TestSupport/PADraftBasedTestFixtures.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3347",
+        "type": "codeunit",
+        "id": 3347,
+        "name": "PA Draft Based Test Fixtures",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3347"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/KPI/PAKPIScenario.Enum.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enum/3303",
+        "type": "enum",
+        "id": 3303,
+        "name": "PA KPI Scenario",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3303",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/KPI/PAKPIScenario.Enum.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/KPI/PayablesAgentKPI.Table.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "table/3304",
+        "type": "table",
+        "id": 3304,
+        "name": "Payables Agent KPI",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3304",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/KPI/PayablesAgentKPI.Table.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/KnownSender/PAKnownSender.Table.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "table/3308",
+        "type": "table",
+        "id": 3308,
+        "name": "PA Known Sender",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3308",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PAKnownSender.Table.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/KnownSender/PASenderPolicy.Enum.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enum/3307",
+        "type": "enum",
+        "id": 3307,
+        "name": "PA Sender Policy",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3307",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PASenderPolicy.Enum.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/Setup/PAEmailReviewPolicy.Enum.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enum/3305",
+        "type": "enum",
+        "id": 3305,
+        "name": "PA Email Review Policy",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3305",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PAEmailReviewPolicy.Enum.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/Setup/PASetup.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3343",
+        "type": "codeunit",
+        "id": 3343,
+        "name": "PA Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3343"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/Setup/PayablesAgentSetup.Table.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "table/3303",
+        "type": "table",
+        "id": 3303,
+        "name": "Payables Agent Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3303",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PayablesAgentSetup.Table.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/Trial/PATrial.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3318",
+        "type": "codeunit",
+        "id": 3318,
+        "name": "PA Trial",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3318",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Trial/PATrial.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PASourceType.Enum.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enum/3340",
+        "type": "enum",
+        "id": 3340,
+        "name": "PA Source Type",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3340",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PAAgentArchiving.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PAWorkItem.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3341",
+        "type": "codeunit",
+        "id": 3341,
+        "name": "PA Work Item",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3341"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PAWorkItemAdmissionStatus.Enum.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "enum/3342",
+        "type": "enum",
+        "id": 3342,
+        "name": "PA Work Item Admission Status",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3342"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PAWorkItemCollection.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3342",
+        "type": "codeunit",
+        "id": 3342,
+        "name": "PA Work Item Collection",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3342"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PAWorkItemState.Enum.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "enum/3345",
+        "type": "enum",
+        "id": 3345,
+        "name": "PA Work Item State",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enum/3345"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PayablesAgentWorkItem.Table.al",
         "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Extensions/PAPurchaseInvoiceList.PageExt.al",
-        "status": "removed",
-        "reason": "removed"
+        "key": "table/3327",
+        "type": "table",
+        "id": 3327,
+        "name": "Payables Agent Work Item",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3327"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PAAgentInstructions.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3349",
+        "type": "codeunit",
+        "id": 3349,
+        "name": "PA Agent Instructions",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3349"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PADemoGuide.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3307",
+        "type": "page",
+        "id": 3307,
+        "name": "PA Demo Guide",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3307",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PADemoGuide.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PAKnownSenders.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3313",
+        "type": "page",
+        "id": 3313,
+        "name": "PA Known Senders",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3313",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PAKnownSenders.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PASetupUpdate.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3344",
+        "type": "codeunit",
+        "id": 3344,
+        "name": "PA Setup Update",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3344"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PASetupUpdateParameters.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3321",
+        "type": "codeunit",
+        "id": 3321,
+        "name": "PA Setup Update Parameters",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3321",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PASetupConfiguration.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PAValidateSetup.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3310",
+        "type": "codeunit",
+        "id": 3310,
+        "name": "PA Validate Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3310",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PAValidateSetup.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PayablesAgentSetup.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3304",
+        "type": "page",
+        "id": 3304,
+        "name": "Payables Agent Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3304",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PayablesAgentSetup.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PAAgentExperience.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3335",
+        "type": "codeunit",
+        "id": 3335,
+        "name": "PA Agent Experience",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3335"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PARegisterOutcome.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/3334",
+        "type": "page",
+        "id": 3334,
+        "name": "PA Register Outcome",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3334"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "profile/payables agent profile",
+        "type": "profile",
+        "id": null,
+        "name": "Payables Agent Profile",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "profile/payables-agent-profile"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentRoleCenter.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/3337",
+        "type": "page",
+        "id": 3337,
+        "name": "Payables Agent Role Center",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3337"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAAgentTaskExecution.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3314",
+        "type": "codeunit",
+        "id": 3314,
+        "name": "PA Agent Task Execution",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3314",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Integration/PAAgentTaskExecution.Codeunit.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAPDFTextExtraction.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3336",
+        "type": "codeunit",
+        "id": 3336,
+        "name": "PA PDF Text Extraction",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3336"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAWorkItemOutcome.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3313",
+        "type": "codeunit",
+        "id": 3313,
+        "name": "PA Work Item Outcome",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3313"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAWorkItemPosting.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3331",
+        "type": "codeunit",
+        "id": 3331,
+        "name": "PA Work Item Posting",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3331"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PayablesAgExcl.Permissionset.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "permissionset/3347",
+        "type": "permissionset",
+        "id": 3347,
+        "name": "Payables Ag. - Excl.",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3347"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PayablesAgentRun.Permissionset.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "permissionset/3346",
+        "type": "permissionset",
+        "id": 3346,
+        "name": "Payables Agent - Run",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3346"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Intake/PAPurchaseInvoiceList.PageExt.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "pageextension/3309",
+        "type": "pageextension",
+        "id": 3309,
+        "name": "PA Purchase Invoice List",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pageextension/3309"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Intake/PAWorkItemIntake.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3345",
+        "type": "codeunit",
+        "id": 3345,
+        "name": "PA Work Item Intake",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3345"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Intake/PAWorkItemUpload.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3327",
+        "type": "codeunit",
+        "id": 3327,
+        "name": "PA Work Item Upload",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3327"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PAAgentMetadata.EnumExt.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enumextension/3304",
+        "type": "enumextension",
+        "id": 3304,
+        "name": "PA Agent Metadata",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enumextension/3304",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PAAgentMetadata.EnumExt.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PACopilotCapability.EnumExt.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "enumextension/3303",
+        "type": "enumextension",
+        "id": 3303,
+        "name": "PA Copilot Capability",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enumextension/3303",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PACopilotCapability.EnumExt.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PayablesAgentMetadata.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3352",
+        "type": "codeunit",
+        "id": 3352,
+        "name": "Payables Agent Metadata",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3352"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAAccPayablesAdministratorRC.PageExt.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pageextension/3311",
+        "type": "pageextension",
+        "id": 3311,
+        "name": "PAAccPayablesAdministratorRC",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pageextension/3311",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Navigation/PAAccPayablesAdministratorRC.PageExt.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAAgentEmailTask.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3305",
+        "type": "page",
+        "id": 3305,
+        "name": "PA Agent Email Task",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3305",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PAAgentEmailTask.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAAgentUploadTask.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3312",
+        "type": "page",
+        "id": 3312,
+        "name": "PA Agent Upload Task",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3312",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PAAgentUploadTask.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PABusinessManagerRC.PageExt.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "pageextension/3312",
+        "type": "pageextension",
+        "id": 3312,
+        "name": "PABusinessManagerRC",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pageextension/3312",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Navigation/PABusinessManagerRC.PageExt.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAEmailReview.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/3338",
+        "type": "page",
+        "id": 3338,
+        "name": "PA Email Review",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3338"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAWorkItemListRow.Table.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "table/3332",
+        "type": "table",
+        "id": 3332,
+        "name": "PA Work Item List Row",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3332"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAWorkItemPdfPreview.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/3316",
+        "type": "page",
+        "id": 3316,
+        "name": "PA Work Item Pdf Preview",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3316"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PAWorkItemPresentation.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3330",
+        "type": "codeunit",
+        "id": 3330,
+        "name": "PA Work Item Presentation",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3330"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PayablesAgentActivities.Page.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "page/3310",
+        "type": "page",
+        "id": 3310,
+        "name": "Payables Agent Activities",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3310",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Navigation/PayablesAgentActivities.Page.al"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PayablesAgentWorkItems.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/3333",
+        "type": "page",
+        "id": 3333,
+        "name": "Payables Agent Work Items",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3333"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Upgrade/PayablesAgentUpgrade.Codeunit.al",
         "status": "renamed",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/3305",
+        "type": "codeunit",
+        "id": 3305,
+        "name": "Payables Agent Upgrade",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3305",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PayablesAgentUpgrade.Codeunit.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanup.Codeunit.al",
+        "status": "renamed",
+        "key": "codeunit/3322",
+        "type": "codeunit",
+        "id": 3322,
+        "name": "PA Email Cleanup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3322",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailCleanup.Codeunit.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanupRunner.Codeunit.al",
+        "status": "renamed",
+        "key": "codeunit/3323",
+        "type": "codeunit",
+        "id": 3323,
+        "name": "PA Email Cleanup Runner",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3323",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailCleanupRunner.Codeunit.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanupScheduler.Codeunit.al",
+        "status": "renamed",
+        "key": "codeunit/3324",
+        "type": "codeunit",
+        "id": 3324,
+        "name": "PA Email Cleanup Scheduler",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3324",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailCleanupScheduler.Codeunit.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanupSetup.Table.al",
+        "status": "renamed",
+        "key": "table/3320",
+        "type": "table",
+        "id": 3320,
+        "name": "PA Email Cleanup Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3320",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailCleanupSetup.Table.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailDuplicateBuffer.Table.al",
+        "status": "renamed",
+        "key": "table/3321",
+        "type": "table",
+        "id": 3321,
+        "name": "PA Email Duplicate Buffer",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3321",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailDuplicateBuffer.Table.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailDuplicates.Page.al",
+        "status": "renamed",
+        "key": "page/3326",
+        "type": "page",
+        "id": 3326,
+        "name": "PA Email Duplicates",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3326",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailDuplicates.Page.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailInboxRowDelete.Codeunit.al",
+        "status": "renamed",
+        "key": "codeunit/3328",
+        "type": "codeunit",
+        "id": 3328,
+        "name": "PA Email Inbox Row Delete",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3328",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailInboxRowDelete.Codeunit.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailStorageCleanup.Page.al",
+        "status": "renamed",
+        "key": "page/3325",
+        "type": "page",
+        "id": 3325,
+        "name": "PA Email Storage Cleanup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3325",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/EmailStorageCleanup/PAEmailStorageCleanup.Page.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Outcomes/PAPurchaseOutcomeFacts.Table.al",
+        "status": "added",
+        "key": "table/3352",
+        "type": "table",
+        "id": 3352,
+        "name": "PA Purchase Outcome Facts",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3352"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Outcomes/PAPurchaseOutcomes.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/3340",
+        "type": "codeunit",
+        "id": 3340,
+        "name": "PA Purchase Outcomes",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3340"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PAAgentAccess.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/3350",
+        "type": "codeunit",
+        "id": 3350,
+        "name": "PA Agent Access",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3350"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PAPostedPurchInvUsers.Query.al",
+        "status": "renamed",
+        "key": "query/3303",
+        "type": "query",
+        "id": 3303,
+        "name": "PA Posted Purch. Inv. Users",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "query/3303",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PAPostedPurchInvUsers.Query.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PayablesAgAdm.Permissionset.al",
+        "status": "renamed",
+        "key": "permissionset/3304",
+        "type": "permissionset",
+        "id": 3304,
+        "name": "Payables Ag. - Adm.",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3304",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PermissionSets/PayablesAgAdm.Permissionset.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PayablesAgRead.Permissionset.al",
+        "status": "renamed",
+        "key": "permissionset/3305",
+        "type": "permissionset",
+        "id": 3305,
+        "name": "Payables Ag. - Read",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3305",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PermissionSets/PayablesAgRead.Permissionset.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PayablesAgent.Entitlement.al",
+        "status": "renamed",
+        "key": "entitlement/payables agent",
+        "type": "entitlement",
+        "id": null,
+        "name": "Payables Agent",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "entitlement/payables-agent",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/PermissionSets/PayablesAgent.Entitlement.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Telemetry/PATelemetry.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/3325",
+        "type": "codeunit",
+        "id": 3325,
+        "name": "PA Telemetry",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3325"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Versioning/PAV1V2Flag.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/3339",
+        "type": "codeunit",
+        "id": 3339,
+        "name": "PA V1V2 Flag",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3339"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/TestSupport/PATestFixtures.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/3326",
+        "type": "codeunit",
+        "id": 3326,
+        "name": "PA Test Fixtures",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3326"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/AgentTaskList.PageExt.al",
+        "status": "renamed",
+        "key": "pageextension/3305",
+        "type": "pageextension",
+        "id": 3305,
+        "name": "AgentTaskList",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pageextension/3305",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Profile/AgentTaskList.PageExt.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PABillingLog.Table.al",
+        "status": "renamed",
+        "key": "table/3306",
+        "type": "table",
+        "id": 3306,
+        "name": "PA Billing Log",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3306",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Billling/PABillingLog.Table.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PABillingOverview.Page.al",
+        "status": "renamed",
+        "key": "page/3309",
+        "type": "page",
+        "id": 3309,
+        "name": "PA Billing Overview",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3309",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Billling/PABillingOverview.Page.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PABillingTaskSetup.Table.al",
+        "status": "renamed",
+        "key": "table/3307",
+        "type": "table",
+        "id": 3307,
+        "name": "PA Billing Task Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3307",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Billling/PABillingTaskSetup.Table.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PADemoFile.Table.al",
+        "status": "renamed",
+        "key": "table/3305",
+        "type": "table",
+        "id": 3305,
+        "name": "PA Demo File",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "table/3305",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PADemoFile.Table.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PADemoFilesToDownload.Page.al",
+        "status": "renamed",
+        "key": "page/3308",
+        "type": "page",
+        "id": 3308,
+        "name": "PA Demo Files To Download",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3308",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PADemoFilesToDownload.Page.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PAMLLMSetup.Page.al",
+        "status": "renamed",
+        "key": "page/3311",
+        "type": "page",
+        "id": 3311,
+        "name": "PA MLLM Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3311",
+        "previous_filename": "src/Apps/W1/PayablesAgent/app/Setup/PAMLLMSetup.Page.al"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PAV2PreviewSetup.Page.al",
+        "status": "added",
+        "key": "page/3315",
+        "type": "page",
+        "id": 3315,
+        "name": "PA V2 Preview Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3315"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Extensions/PAPurchaseInvoiceList.PageExt.al",
+        "status": "removed",
+        "reason": "removed"
       },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Integration/PAEvents.Codeunit.al",
@@ -1656,46 +2535,6 @@
         "reason": "removed"
       },
       {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanup.Codeunit.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanupRunner.Codeunit.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanupScheduler.Codeunit.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailCleanupSetup.Table.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailDuplicateBuffer.Table.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailDuplicates.Page.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailInboxRowDelete.Codeunit.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Operations/EmailStorageCleanup/PAEmailStorageCleanup.Page.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
         "path": "src/Apps/W1/PayablesAgent/app/PayablesAgent.Codeunit.al",
         "status": "removed",
         "reason": "removed"
@@ -1704,99 +2543,13 @@
         "path": "src/Apps/W1/PayablesAgent/app/Setup/PayablesAgentSetup.Codeunit.al",
         "status": "removed",
         "reason": "removed"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Outcomes/PAPurchaseOutcomeFacts.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Outcomes/PAPurchaseOutcomes.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PAAgentAccess.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PAPostedPurchInvUsers.Query.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PayablesAgAdm.Permissionset.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PayablesAgRead.Permissionset.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PayablesAgent.Entitlement.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Telemetry/PATelemetry.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Shared/Versioning/PAV1V2Flag.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/TestSupport/PATestFixtures.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/AgentTaskList.PageExt.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PABillingLog.Table.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PABillingOverview.Page.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PABillingTaskSetup.Table.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PADemoFile.Table.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PADemoFilesToDownload.Page.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PAMLLMSetup.Page.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/_Obsolete/PAV2PreviewSetup.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
       }
     ]
   },
-  "systems": [],
-  "apps": []
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
 }

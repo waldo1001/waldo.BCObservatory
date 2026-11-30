@@ -1,6 +1,6 @@
 # BC Observatory: Codeunit objects
 
-4115 objects, by id.
+4159 objects, by id.
 
 - [Codeunit 2 "Company-Initialize"](2.md): Base Application
 - [Codeunit 3 "G/L Account-Indent"](3.md): Base Application
@@ -386,6 +386,7 @@
 - [Codeunit 705 "Stream Management"](705.md): Base Application
 - [Codeunit 707 "RegEx Split Wrapper"](707.md): Base Application
 - [Codeunit 708 "Dictionary Wrapper"](708.md): Base Application
+- [Codeunit 709 "Type Helper Evaluate"](709.md): Base Application
 - [Codeunit 710 "Math"](710.md): System Application
 - [Codeunit 730 "Copy Item"](730.md): Base Application
 - [Codeunit 737 "VAT Report Mgt."](737.md): Base Application
@@ -1100,6 +1101,7 @@
 - [Codeunit 3309 "PA Demo Guide"](3309.md): PayablesAgent
 - [Codeunit 3310 "PA Validate Setup"](3310.md): PayablesAgent
 - [Codeunit 3311 "PA Billing"](3311.md): PayablesAgent
+- [Codeunit 3312 "PA Draft Based Subscribers"](3312.md): PayablesAgent
 - [Codeunit 3313 "PA Annotation"](3313.md): PayablesAgent
 - [Codeunit 3314 "PA Agent Task Execution"](3314.md): PayablesAgent
 - [Codeunit 3315 "PA Session Events"](3315.md): PayablesAgent
@@ -1107,10 +1109,38 @@
 - [Codeunit 3317 "Payables Agent OCV"](3317.md): PayablesAgent
 - [Codeunit 3318 "PA Trial"](3318.md): PayablesAgent
 - [Codeunit 3319 "PA Agent Archiving"](3319.md): PayablesAgent
+- [Codeunit 3320 "PA Draft Based Setup"](3320.md): PayablesAgent
+- [Codeunit 3321 "PA Setup Update Parameters"](3321.md): PayablesAgent
 - [Codeunit 3322 "PA Email Cleanup"](3322.md): PayablesAgent
 - [Codeunit 3323 "PA Email Cleanup Runner"](3323.md): PayablesAgent
 - [Codeunit 3324 "PA Email Cleanup Scheduler"](3324.md): PayablesAgent
+- [Codeunit 3325 "PA Telemetry"](3325.md): PayablesAgent
+- [Codeunit 3326 "PA Test Fixtures"](3326.md): PayablesAgent
+- [Codeunit 3327 "PA Work Item Upload"](3327.md): PayablesAgent
 - [Codeunit 3328 "PA Email Inbox Row Delete"](3328.md): PayablesAgent
+- [Codeunit 3329 "PA Draft Based Copilot Caller"](3329.md): PayablesAgent
+- [Codeunit 3330 "PA Work Item Presentation"](3330.md): PayablesAgent
+- [Codeunit 3331 "PA Work Item Posting"](3331.md): PayablesAgent
+- [Codeunit 3332 "PA Draft Based Work Item"](3332.md): PayablesAgent
+- [Codeunit 3333 "PA Draft Work Item Intake"](3333.md): PayablesAgent
+- [Codeunit 3334 "PA Billing Binding"](3334.md): PayablesAgent
+- [Codeunit 3335 "PA Agent Experience"](3335.md): PayablesAgent
+- [Codeunit 3336 "PA PDF Text Extraction"](3336.md): PayablesAgent
+- [Codeunit 3338 "PA Draft Based Setup Store"](3338.md): PayablesAgent
+- [Codeunit 3339 "PA V1V2 Flag"](3339.md): PayablesAgent
+- [Codeunit 3340 "PA Purchase Outcomes"](3340.md): PayablesAgent
+- [Codeunit 3341 "PA Work Item"](3341.md): PayablesAgent
+- [Codeunit 3342 "PA Work Item Collection"](3342.md): PayablesAgent
+- [Codeunit 3343 "PA Setup"](3343.md): PayablesAgent
+- [Codeunit 3344 "PA Setup Update"](3344.md): PayablesAgent
+- [Codeunit 3345 "PA Work Item Intake"](3345.md): PayablesAgent
+- [Codeunit 3346 "PA Draft Based Feedback"](3346.md): PayablesAgent
+- [Codeunit 3347 "PA Draft Based Test Fixtures"](3347.md): PayablesAgent
+- [Codeunit 3348 "PA Draft Based Telemetry"](3348.md): PayablesAgent
+- [Codeunit 3349 "PA Agent Instructions"](3349.md): PayablesAgent
+- [Codeunit 3350 "PA Agent Access"](3350.md): PayablesAgent
+- [Codeunit 3351 "PA Known Senders"](3351.md): PayablesAgent
+- [Codeunit 3352 "Payables Agent Metadata"](3352.md): PayablesAgent
 - [Codeunit 3675 "BOM Tree Node Dictionary"](3675.md): Base Application
 - [Codeunit 3676 "BOM Tree Node Dictionary Impl."](3676.md): Base Application
 - [Codeunit 3677 "BOM Tree Nodes Bucket"](3677.md): Base Application
@@ -1226,6 +1256,13 @@
 - [Codeunit 4142 "Purchase Manual Release"](4142.md): Base Application
 - [Codeunit 4143 "No. Series Check"](4143.md): Base Application
 - [Codeunit 4144 "Purchase Manual Reopen"](4144.md): Base Application
+- [Codeunit 4160 "Business Skill"](4160.md): System Application
+- [Codeunit 4161 "Business Skill Builder"](4161.md): System Application
+- [Codeunit 4162 "Business Skill Builder Impl."](4162.md): System Application
+- [Codeunit 4163 "Business Skill Impl."](4163.md): System Application
+- [Codeunit 4165 "Business Skill Test Impl."](4165.md): System Application
+- [Codeunit 4166 "Business Skill Content History"](4166.md): System Application
+- [Codeunit 4167 "Business Skill Port"](4167.md): System Application
 - [Codeunit 4300 "Agent Task Impl."](4300.md): System Application
 - [Codeunit 4301 "Agent Impl."](4301.md): System Application
 - [Codeunit 4302 "SOA Validation Function"](4302.md): SalesOrderAgent
@@ -2542,7 +2579,6 @@
 - [Codeunit 6910 "Expense Report"](6910.md): ExpenseAgent
 - [Codeunit 6911 "Expense Per Diem Calculation"](6911.md): ExpenseAgent
 - [Codeunit 6912 "Expense Auto Population"](6912.md): ExpenseAgent
-- [Codeunit 6913 "Expense Agent Quota Impl."](6913.md): ExpenseAgent
 - [Codeunit 6922 "Expense Agent Entra App Mgt."](6922.md): ExpenseAgent
 - [Codeunit 6923 "Expense Agent Quota Impl."](6923.md): ExpenseAgent
 - [Codeunit 6924 "Travel Req. Linked Reports"](6924.md): ExpenseAgent
@@ -2784,6 +2820,7 @@
 - [Codeunit 7435 "EA Corp Card Validate Mgt"](7435.md): ExpenseAgent
 - [Codeunit 7436 "EA Corp Card Dedup Mgt"](7436.md): ExpenseAgent
 - [Codeunit 7437 "EA Corp Card Map Mgt"](7437.md): ExpenseAgent
+- [Codeunit 7438 "EA Receipt Expense Match"](7438.md): ExpenseAgent
 - [Codeunit 7439 "EA Corp Card DE Noop"](7439.md): ExpenseAgent
 - [Codeunit 7440 "EA Corp Card Post Mgt"](7440.md): ExpenseAgent
 - [Codeunit 7441 "EA Corp Card Statement Mgt"](7441.md): ExpenseAgent
@@ -2795,6 +2832,7 @@
 - [Codeunit 7447 "EA Corp Card Selection Mgt"](7447.md): ExpenseAgent
 - [Codeunit 7448 "EA Corp Card Expense Match"](7448.md): ExpenseAgent
 - [Codeunit 7449 "EA Corp Card Liability Mgt"](7449.md): ExpenseAgent
+- [Codeunit 7450 "EA Card Receipt Data Apply"](7450.md): ExpenseAgent
 - [Codeunit 7499 "Item From Picture"](7499.md): Base Application
 - [Codeunit 7500 "Item Attribute Management"](7500.md): Base Application
 - [Codeunit 7568 "Geolocation"](7568.md): System Application
@@ -2943,6 +2981,9 @@
 - [Codeunit 8140 "Report Filename Guided Exp."](8140.md): ReportFilenameManager
 - [Codeunit 8141 "Report Filename Period Plh."](8141.md): ReportFilenameManager
 - [Codeunit 8142 "Report Filename Excel Sub."](8142.md): ReportFilenameManager
+- [Codeunit 8143 "Report Filename Defaults"](8143.md): ReportFilenameManager
+- [Codeunit 8144 "Report Filename Install"](8144.md): ReportFilenameManager
+- [Codeunit 8145 "Report Filename Upgrade"](8145.md): ReportFilenameManager
 - [Codeunit 8333 "VS Code Integration Impl."](8333.md): System Application
 - [Codeunit 8334 "VS Code Integration"](8334.md): System Application
 - [Codeunit 8347 "Feature Configuration"](8347.md): System Application
@@ -3549,6 +3590,7 @@
 - [Codeunit 20575 "Subc. Invt. Put-away Ext"](20575.md): Subcontracting
 - [Codeunit 20578 "Subc. Attachment Details Ext."](20578.md): Subcontracting
 - [Codeunit 20579 "Subc. Feature Telemetry"](20579.md): Subcontracting
+- [Codeunit 20580 "Subc. Order Summary Mgmt."](20580.md): Subcontracting
 - [Codeunit 20599 "Qlty. Misc Helpers"](20599.md): Quality Management
 - [Codeunit 20600 "App Area Mgmt BF"](20600.md): BasicExperience
 - [Codeunit 20601 "Basic Mgmt BF"](20601.md): BasicExperience
@@ -4042,6 +4084,7 @@
 - [Codeunit 99000811 "Mfg. Delete Item Data"](99000811.md): Base Application
 - [Codeunit 99000812 "PlanningWkshManagement"](99000812.md): Base Application
 - [Codeunit 99000813 "Carry Out Action"](99000813.md): Base Application
+- [Codeunit 99000814 "Requisition Line Management"](99000814.md): Base Application
 - [Codeunit 99000815 "Reservation-Check Date Confl."](99000815.md): Base Application
 - [Codeunit 99000816 "Mfg. Carry Out Action Print"](99000816.md): Base Application
 - [Codeunit 99000817 "Manu. Print Report"](99000817.md): Base Application
@@ -4106,6 +4149,7 @@
 - [Codeunit 99000890 "Mfg. Purch.-Post"](99000890.md): Base Application
 - [Codeunit 99000891 "Mfg. Item Tracking Mgt."](99000891.md): Base Application
 - [Codeunit 99000893 "Mfg. Create Put-away"](99000893.md): Base Application
+- [Codeunit 99000894 "Qty. Ready to Start Mgt."](99000894.md): Base Application
 - [Codeunit 99000898 "Mfg. Item Substitution"](99000898.md): Base Application
 - [Codeunit 99000899 "Mfg. Create Invt.Pick/Movement"](99000899.md): Base Application
 - [Codeunit 99000973 "Purch. Availability Mgt."](99000973.md): Base Application

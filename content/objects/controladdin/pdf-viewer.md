@@ -2,7 +2,7 @@
 id: object/controladdin/pdf-viewer
 type: object
 title: Control add-in "PDF Viewer"
-summary: Control add-in "PDF Viewer" in EDocument. 4 public procedures. Introduced in BC29, still in BC30. Obsolete (Pending since 27.0).
+summary: Control add-in "PDF Viewer" in EDocument. 4 public procedures. Introduced in BC29, gone after BC29. Obsolete (Pending since 27.0).
 tier: official
 language: en
 tags:
@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b93503be395e8de63dd845f856292f2e00a4f4e4ca71292cbb38ecab2c868582
+  input_hash: a0f2ff8801d37086243a0fdb8192ab9d62b8cc693962d433a53c8366d4351212
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/EDocument/app/src/ControlAddIn/PDFViewer.ControlAddIn.al
+    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/EDocument/app/src/ControlAddIn/PDFViewer.ControlAddIn.al
     title: src/Apps/W1/EDocument/app/src/ControlAddIn/PDFViewer.ControlAddIn.al (releases/29.x)
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -39,8 +39,6 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes:
-    - change/bcapps/13759
 object_type: controladdin
 object_id: null
 name: PDF Viewer
@@ -48,10 +46,9 @@ namespace: null
 app: EDocument
 extends: null
 first_version: "29"
-last_version: "30"
+last_version: "29"
 present_in:
   - "29"
-  - "30"
 changed_in: []
 source_major: "29"
 obsolete:
@@ -78,9 +75,9 @@ relations:
 
 # Control add-in "PDF Viewer"
 
-> Control add-in "PDF Viewer" in EDocument. 4 public procedures. Introduced in BC29, still in BC30. Obsolete (Pending since 27.0).
+> Control add-in "PDF Viewer" in EDocument. 4 public procedures. Introduced in BC29, gone after BC29. Obsolete (Pending since 27.0).
 
-EDocument · BC29-30 · [source at baedf68d](https://github.com/microsoft/BCApps/blob/baedf68df311071024c0711fde8b1fbac33ec290/src/Apps/W1/EDocument/app/src/ControlAddIn/PDFViewer.ControlAddIn.al) · facts from BC29
+EDocument · BC29 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/EDocument/app/src/ControlAddIn/PDFViewer.ControlAddIn.al) · facts from BC29
 
 ## Properties
 
@@ -97,13 +94,9 @@ EDocument · BC29-30 · [source at baedf68d](https://github.com/microsoft/BCApps
 - `PreviousPage()`
 - `SetVisible(IsVisible: Boolean)`
 
-## Recent changes
-
-- 2026-11-10 [#13759 [Layers, Apps] Remove CLEAN27 obsolete code](../../changes/bcapps/13759.md) (main, BC30, obsoletion)
-
 ## Across versions
 
-- Present in: BC29-30
+- Present in: BC29
 - Changed (declaration) in: none
 - Obsolete: Pending since 27.0, "Replaced by platform support"
 

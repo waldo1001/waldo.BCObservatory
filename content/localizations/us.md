@@ -2,29 +2,29 @@
 id: localization/us
 type: localization
 title: UnitedStates (US)
-summary: United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, details), IRS 1099 and 1096 reporting with IRIS e-filing, EFT and ACH payment export, bank reconciliation and deposits, and US reports. The code also carries shared North America content such as Canadian provincial tax and Mexican CFDI e-invoicing.
+summary: United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, tax details, external tax engine), IRS 1099 and 1096 forms with IRIS submission, EFT payment export, bank reconciliation and deposits. It also carries North American reports and Mexican CFDI e-invoicing objects.
 tier: official
 language: en
 tags:
   - localization
   - us
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-28T00:54:22.236Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 48027ef940fa15dc13b5ed160ec4a6c632a606b358379a1a5212ed31c38e10a9
+  input_hash: 49283e9e1822a4743a482d68b1538633d781e7e2dee53da99f02c73681d7f199
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-us
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -62,6 +62,8 @@ links:
     - object/page/131
     - object/page/132
     - object/page/134
+    - object/page/143
+    - object/page/144
     - object/page/232
     - object/page/248
     - object/page/256
@@ -188,39 +190,39 @@ country: US
 version: "29"
 w1_version: "29"
 added_objects: 838
-replaced_objects: 147
+replaced_objects: 149
 removed_objects: 0
 added_fields: 526
-added_events: 103
+added_events: 105
 learn_folder: LocalFunctionality/UnitedStates
 ---
 
 # UnitedStates (US)
 
-> United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, details), IRS 1099 and 1096 reporting with IRIS e-filing, EFT and ACH payment export, bank reconciliation and deposits, and US reports. The code also carries shared North America content such as Canadian provincial tax and Mexican CFDI e-invoicing.
+> United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, tax details, external tax engine), IRS 1099 and 1096 forms with IRIS submission, EFT payment export, bank reconciliation and deposits. It also carries North American reports and Mexican CFDI e-invoicing objects.
 
-BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/united-states.md) · narrative reviewed (checked by Opus)
+BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/united-states.md) · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The US layer builds sales tax on the W1 Tax Area, Tax Jurisdiction and Tax Detail tables and extends them with fields such as Round Tax, Use External Tax Engine, Print Order and Expense/Capitalize. VAT objects are still extended as well, for example the VAT in Use field on General Ledger Setup. Codeunit 398 "Sales Tax Calculate" does the calculation. Sales-Post (80) and Purch.-Post (90) gain procedures and events to post sales tax to the G/L. Serv-Documents Mgt. (5988) and Serv-Posting Journals Mgt. (5987) gain matching sales tax events for service documents. Learn documents this under Basic Tax Setup, Sales tax in the US Version, Use Tax and Purchase Tax, and Unrealized sales tax and sales payment discounts. An external tax engine hook exists through the Tax Area field "Use External Tax Engine" and the ExternalTaxEngineDefault codeunit.
+The US layer replaces the W1 VAT model with sales tax. Tax Area, Tax Jurisdiction and Tax Detail tables, Sales Tax Calculate (codeunit 398), and the posting codeunits (Sales-Post, Purch.-Post, Serv-Documents Mgt.) add sales tax calculation, posting and many extension events. Learn documents basic tax setup, sales tax, use tax and purchase tax, and unrealized sales tax with payment discounts.
 
-IRS reporting is a large block of the country's own objects: IRS 1099 forms, form boxes, reporting periods, IRIS XML schemas, transmission, OAuth, vendor e-mail and printing, plus IRS 1096. The older 1099 fields (IRS 1099 Code, IRS 1099 Amount) remain on vendors, ledger entries and documents. Banking adds EFT export (ACH, RB, Cecoban, IAT), bank reconciliation worksheets, deposits and check printing. Learn covers deposits, bank reconciliation, 1099 setup and regulatory format changes.
+The IRS area is large. The 1099 forms use form documents, reporting periods, form boxes and IRIS transmission, and IRS 1096 has its own setup and printing. Learn covers the IRIS submission flow, the setup guide, the regulatory box changes and the legacy workflow before version 27.0. Banking adds EFT export (ACH, RB, Cecoban, IAT) driven by Data Exchange definitions, check printing fields, bank reconciliation worksheets and deposits.
 
-The code also contains Mexican CFDI e-invoicing and SAT catalogs, DIOT, Canadian provincial tax and GST/HST fields, Yodlee bank feeds, Ceridian payroll, Shopify tax matching, and GP and SL 1099 migration. The Learn pages in the input do not document these.
+The code also holds North American reports, Mexican CFDI and SAT objects, Canadian provincial tax fields, Yodlee and Ceridian payroll, Shopify tax matching, and GP and SL 1099 data migration.
 
 ## Key points
 
-- Sales and use tax: Tax Area, Tax Jurisdiction and Tax Detail tables, with calculation in codeunit 398 and posting events in Sales-Post, Purch.-Post and Serv-Documents Mgt.
-- IRS 1099 forms with IRIS electronic submission, form boxes, reporting periods, vendor e-mail copies and printing; Learn notes regulatory box changes from version 24.0, mandatory from 27.0.
-- IRS 1096 setup and reporting for transmitting paper 1099 forms.
-- EFT and ACH payment export through data exchange codeunits, with new fields on Bank Account, Gen. Journal Line and Check Ledger Entry.
-- Bank reconciliation worksheet and deposits, with new setup fields (Deposit Nos., Bank Rec. Adj. Doc. Nos.) and permission sets.
-- Unrealized sales tax, handled by added procedures in Gen. Jnl.-Post Line.
-- Many NA reports (aged AP, vendor, inventory, job, resource) are added as own objects.
-- Includes Mexican CFDI/SAT e-invoicing, DIOT, Canadian GST/HST fields, Shopify tax matching, Ceridian payroll and GP/SL 1099 migration.
+- Sales tax: Tax Area gains Round Tax and Use External Tax Engine; Sales Tax Calculate (codeunit 398) adds external tax engine procedures and events.
+- Sales, purchase and service posting add sales tax posting, prepayment tax handling and provincial tax (Canada) procedures.
+- IRS 1099 and 1096: IRIS XML schemas, OAuth client, transmission processing, vendor email, printing and reporting periods; Learn pages cover setup, submission and format changes.
+- EFT export for ACH, RB, Cecoban and IAT formats, with fields on Bank Account, Vendor Bank Account and Gen. Journal Line.
+- Bank reconciliation worksheet and deposits are US-specific; Source Code Setup and General Ledger Setup add number series for them.
+- Unrealized VAT and sales tax procedures in Gen. Jnl.-Post Line, and VAT Entry fields.
+- Mexican CFDI e-invoicing, SAT catalogs and DIOT objects are included, with e-document fields on sales headers.
+- Shopify tax matching, GP and SL 1099 migration, Ceridian payroll and Yodlee bank feeds extend integration.
 
-Narrative written by Sonnet from the code diff and 15 Learn page summaries. In numbers: UnitedStates (US) localization of Business Central in BC29: 838 objects of its own, 147 W1 objects changed (526 fields and 103 events added). From the code; country apps outside the Base Application are not included yet.
+Narrative written by Sonnet from the code diff and 15 Learn page summaries. In numbers: UnitedStates (US) localization of Business Central in BC29: 838 objects of its own, 149 W1 objects changed (526 fields and 105 events added). From the code; country apps outside the Base Application are not included yet.
 
 ## By area
 
@@ -229,7 +231,7 @@ Narrative written by Sonnet from the code diff and 15 Learn page summaries. In n
 | [Finance](#finance) | 28 | 286 | 84 |
 | [eServices](#eservices) | 0 | 124 | 0 |
 | [Bank](#bank) | 14 | 108 | 22 |
-| [Sales](#sales) | 35 | 74 | 237 |
+| [Sales](#sales) | 37 | 74 | 237 |
 | [Purchases](#purchases) | 24 | 44 | 66 |
 | [Inventory](#inventory) | 10 | 31 | 75 |
 | [Service](#service) | 8 | 31 | 0 |
@@ -250,137 +252,137 @@ Narrative written by Sonnet from the code diff and 15 Learn page summaries. In n
 
 ### Finance
 
-Adds the sales tax engine and IRS reporting. Sales Tax Calculate gains external tax engine procedures and events. Tax Area, Tax Jurisdiction and Tax Detail get new fields. Gen. Journal Line and VAT Entry gain tax, 1099 and EFT fields. Gen. Jnl.-Post Line gains unrealized VAT procedures. IRS 1099, 1096 and IRIS codeunits are own objects.
+Sales tax core (tax areas, jurisdictions, details, tax calculation with an external tax engine option) and the IRS 1099/1096 reporting stack with IRIS interfaces. Gen. Jnl. Line gets tax, IRS 1099 and EFT fields. Gen. Jnl.-Post Line adds unrealized VAT procedures and EFT checks.
 
-Why: Learn describes US tax areas, jurisdictions and details, unrealized sales tax, and IRS 1099 and 1096 reporting with IRIS.
+Why: Learn describes tax groups, jurisdictions, areas, unrealized sales tax, and IRS 1099 form reporting and submission through IRIS.
 
-Objects: [codeunit/398 "Sales Tax Calculate"](../objects/codeunit/398.md), [table/318 "Tax Area"](../objects/table/318.md), [table/320 "Tax Jurisdiction"](../objects/table/320.md), [table/322 "Tax Detail"](../objects/table/322.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [codeunit/10033 "Generate Xml File IRIS"](../objects/codeunit/10033-us.md) (own), [codeunit/10054 "IRS Forms Facade"](../objects/codeunit/10054-us.md) (own).
+Objects: [codeunit/398 "Sales Tax Calculate"](../objects/codeunit/398.md), [table/318 "Tax Area"](../objects/table/318.md), [table/320 "Tax Jurisdiction"](../objects/table/320.md), [table/322 "Tax Detail"](../objects/table/322.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [codeunit/10045 "IRS 1099 IRIS Impl."](../objects/codeunit/10045-us.md) (own), [codeunit/10036 "IRS 1099 Form Docs Impl."](../objects/codeunit/10036-us.md) (own).
 
 [All 314 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### eServices
 
-Own objects for Mexican CFDI e-invoicing: PAC communication, SAT catalogs, cancellation batches, CFDI wizard and setup pages, and electronic accounting export.
+Mexican electronic invoicing (CFDI) with PAC web services, SAT catalogs, cancellation and export accounts. Includes E-Invoice management and communication codeunits and setup pages.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/10145 "E-Invoice Mgt."](../objects/codeunit/10145-us.md) (own), [codeunit/10146 "EInvoice Communication"](../objects/codeunit/10146-us.md) (own), [codeunit/27030 "SAT Utilities"](../objects/codeunit/27030-us.md) (own), [page/10457 "MX Electronic Invoice Setup"](../objects/page/10457-us.md) (own), [page/27010 "Mexican CFDI Wizard"](../objects/page/27010-us.md) (own), [codeunit/10174 "EInvoice OnPrem Communication"](../objects/codeunit/10174-us.md) (own), [codeunit/10175 "EInvoice SaaS Communication"](../objects/codeunit/10175-us.md) (own), [codeunit/27000 "Export Accounts"](../objects/codeunit/27000-us.md) (own).
+Objects: [codeunit/10145 "E-Invoice Mgt."](../objects/codeunit/10145-us.md) (own), [codeunit/10146 "EInvoice Communication"](../objects/codeunit/10146-us.md) (own), [codeunit/27030 "SAT Utilities"](../objects/codeunit/27030-us.md) (own), [page/10457 "MX Electronic Invoice Setup"](../objects/page/10457-us.md) (own), [page/10455 "PAC Web Services"](../objects/page/10455-us.md) (own), [codeunit/10174 "EInvoice OnPrem Communication"](../objects/codeunit/10174-us.md) (own), [codeunit/10175 "EInvoice SaaS Communication"](../objects/codeunit/10175-us.md) (own), [interface/einvoice communication v2 "EInvoice Communication V2"](../objects/interface/einvoice-communication-v2-us.md) (own).
 
 [All 124 objects of eServices in the diff](?ns=eServices#country-diff)
 
 ### Bank
 
-Adds EFT and payment export (ACH, RB, Cecoban, IAT) through data exchange codeunits. Adds bank reconciliation worksheet, deposit and check printing objects. Bank Account, Check Ledger Entry and Bank Account Card get export and check-format fields and procedures.
+EFT payment export for ACH, RB, Cecoban and IAT through Data Exchange codeunits, plus bank reconciliation worksheet, deposits and check printing. Bank Account and Check Ledger Entry get export and check formatting fields.
 
-Why: Learn documents bank reconciliation and deposit creation for the US.
+Why: Learn covers creating deposits and reconciling bank accounts with the Bank Rec. Worksheet.
 
-Objects: [table/270 "Bank Account"](../objects/table/270.md), [codeunit/10098 "Generate EFT"](../objects/codeunit/10098-us.md) (own), [codeunit/10090 "Export Payments (ACH)"](../objects/codeunit/10090-us.md) (own), [codeunit/10331 "EFT Export Mgt"](../objects/codeunit/10331-us.md) (own), [codeunit/10130 "Bank Reconciliation Mgt."](../objects/codeunit/10130-us.md) (own), [table/272 "Check Ledger Entry"](../objects/table/272.md), [page/370 "Bank Account Card"](../objects/page/370.md), [report/10408 "Bank Reconciliation"](../objects/report/10408-us.md) (own).
+Objects: [table/270 "Bank Account"](../objects/table/270.md), [codeunit/10098 "Generate EFT"](../objects/codeunit/10098-us.md) (own), [codeunit/10090 "Export Payments (ACH)"](../objects/codeunit/10090-us.md) (own), [codeunit/10094 "Export EFT (ACH)"](../objects/codeunit/10094-us.md) (own), [codeunit/10130 "Bank Reconciliation Mgt."](../objects/codeunit/10130-us.md) (own), [codeunit/10331 "EFT Export Mgt"](../objects/codeunit/10331-us.md) (own), [table/272 "Check Ledger Entry"](../objects/table/272.md), [page/370 "Bank Account Card"](../objects/page/370.md).
 
 [All 122 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### Sales
 
-Sales documents get sales tax fields and procedures, UPS zone, tax exemption number, and prepayment tax handling. Mexican CFDI fields are also added. Sales-Post gains sales tax posting events. Standard sales reports gain US total lines and tax summaries. US order, shipment and statistics pages and reports are added.
+Sales tax on sales documents, with fields on headers and lines (tax exemption, UPS zone, CFDI e-document and retention fields), and tax calculation and posting events in Sales-Post. Standard sales reports add US total lines and tax summaries. Adds North American statistics pages and reports.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [table/36 "Sales Header"](../objects/table/36.md), [table/37 "Sales Line"](../objects/table/37.md), [table/112 "Sales Invoice Header"](../objects/table/112.md), [table/18 "Customer"](../objects/table/18.md), [report/1306 "Standard Sales - Invoice"](../objects/report/1306.md), [codeunit/442 "Sales-Post Prepayments"](../objects/codeunit/442.md), [table/44 "Sales Comment Line"](../objects/table/44.md).
+Objects: [table/36 "Sales Header"](../objects/table/36.md), [table/37 "Sales Line"](../objects/table/37.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [table/112 "Sales Invoice Header"](../objects/table/112.md), [table/18 "Customer"](../objects/table/18.md), [codeunit/442 "Sales-Post Prepayments"](../objects/codeunit/442.md), [report/1306 "Standard Sales - Invoice"](../objects/report/1306.md), [table/21 "Cust. Ledger Entry"](../objects/table/21.md).
 
-[All 109 objects of Sales in the diff](?ns=Sales#country-diff)
+[All 111 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Purchases
 
-Purch.-Post gains sales tax and Canadian provincial tax posting. Purchase and vendor tables get tax, IRS 1099 and bank fields. The own objects are US purchase statistics pages and vendor and AP reports.
+Purchase tax posting, provincial tax, use tax and IRS 1099 fields on purchase documents and vendors. Purch.-Post adds many sales tax procedures and events. Adds NA purchase reports and DIOT page extensions.
 
-Why: Learn covers use tax and purchase tax setup and IRS 1099 tracking on purchase documents.
+Why: Learn covers use tax and purchase tax setup and tracking vendor data for IRS 1099 forms.
 
-Objects: [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [table/39 "Purchase Line"](../objects/table/39.md), [table/38 "Purchase Header"](../objects/table/38.md), [table/23 "Vendor"](../objects/table/23.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [codeunit/444 "Purchase-Post Prepayments"](../objects/codeunit/444.md), [report/10085 "Aged Accounts Payable NA"](../objects/report/10085-us.md) (own), [page/10039 "Purchase Order Stats."](../objects/page/10039-us.md) (own).
+Objects: [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [table/39 "Purchase Line"](../objects/table/39.md), [table/38 "Purchase Header"](../objects/table/38.md), [table/23 "Vendor"](../objects/table/23.md), [codeunit/444 "Purchase-Post Prepayments"](../objects/codeunit/444.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [pageextension/10017 "IRS 1096 Purch. Setup"](../objects/pageextension/10017-us.md) (own), [report/10086 "Cash Application"](../objects/report/10086-us.md) (own).
 
 [All 68 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Inventory
 
-Item, Item Template, Transfer Header and Transfer Shipment tables get SAT and CFDI fields. Own objects are inventory reports (valuation, availability, turnover) and Vendor Location.
+Adds NA inventory reports, vendor locations and SAT and customs fields on Item, Transfer Header and shipment tables for Mexican transfer e-documents.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/27 "Item"](../objects/table/27.md), [table/5744 "Transfer Shipment Header"](../objects/table/5744.md), [table/5740 "Transfer Header"](../objects/table/5740.md), [report/10139 "Inventory Valuation"](../objects/report/10139-us.md) (own), [report/10130 "Availability Projection"](../objects/report/10130-us.md) (own), [table/10013 "Vendor Location"](../objects/table/10013-us.md) (own), [codeunit/333 "Req. Wksh.-Make Order"](../objects/codeunit/333.md), [table/1382 "Item Templ."](../objects/table/1382.md).
+Objects: [table/27 "Item"](../objects/table/27.md), [table/5740 "Transfer Header"](../objects/table/5740.md), [table/5744 "Transfer Shipment Header"](../objects/table/5744.md), [table/10013 "Vendor Location"](../objects/table/10013-us.md) (own), [report/10139 "Inventory Valuation"](../objects/report/10139-us.md) (own), [report/10138 "Inventory to G/L Reconcile"](../objects/report/10138-us.md) (own), [codeunit/333 "Req. Wksh.-Make Order"](../objects/codeunit/333.md), [codeunit/10461 "Transfer Shpt. Header - Edit"](../objects/codeunit/10461-us.md) (own).
 
 [All 41 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### Service
 
-Service posting and documents get sales tax events and procedures. NA page extensions and table extensions add tax fields to service documents. Sales-tax reports for service orders and quotes are added.
+Sales tax calculation and posting for service documents, with NA table and page extensions, statistics pages and sales tax reports for service orders and quotes.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/5988 "Serv-Documents Mgt."](../objects/codeunit/5988.md), [codeunit/5987 "Serv-Posting Journals Mgt."](../objects/codeunit/5987.md), [table/5902 "Service Line"](../objects/table/5902.md), [codeunit/10288 "Serv-Documents Mgt. NA"](../objects/codeunit/10288-us.md) (own), [report/10470 "Service Order-Sales Tax"](../objects/report/10470-us.md) (own), [report/10471 "Service Quote-Sales Tax"](../objects/report/10471-us.md) (own), [tableextension/10011 "Service Header NA"](../objects/tableextension/10011-us.md) (own), [report/5915 "Service Document - Test"](../objects/report/5915.md).
+Objects: [codeunit/5988 "Serv-Documents Mgt."](../objects/codeunit/5988.md), [codeunit/5987 "Serv-Posting Journals Mgt."](../objects/codeunit/5987.md), [table/5902 "Service Line"](../objects/table/5902.md), [codeunit/10288 "Serv-Documents Mgt. NA"](../objects/codeunit/10288-us.md) (own), [report/5915 "Service Document - Test"](../objects/report/5915.md), [report/10470 "Service Order-Sales Tax"](../objects/report/10470-us.md) (own), [report/10471 "Service Quote-Sales Tax"](../objects/report/10471-us.md) (own), [tableextension/10011 "Service Header NA"](../objects/tableextension/10011-us.md) (own).
 
 [All 39 objects of Service in the diff](?ns=Service#country-diff)
 
 ### DataMigration
 
-Adds GP and SL cloud migration support for US 1099 data: box mapping, supported tax years, migration logs and validators.
+Migration of 1099 vendor data from GP and SL into IRS form data, with box mapping tables, logs and permission sets.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/42003 "GP Populate Vendor 1099 Data"](../objects/codeunit/42003-us.md) (own), [codeunit/42005 "GP IRS Form Data"](../objects/codeunit/42005-us.md) (own), [codeunit/42006 "GP IRS1099 Migration Validator"](../objects/codeunit/42006-us.md) (own), [codeunit/47201 "SL Populate Vendor 1099 Data"](../objects/codeunit/47201-us.md) (own), [table/41101 "GP 1099 Box Mapping"](../objects/table/41101-us.md) (own), [table/47201 "SL 1099 Box Mapping"](../objects/table/47201-us.md) (own), [page/41000 "GP 1099 Migration Log"](../objects/page/41000-us.md) (own), [page/47200 "SL 1099 Migration Log List"](../objects/page/47200-us.md) (own).
+Objects: [codeunit/42003 "GP Populate Vendor 1099 Data"](../objects/codeunit/42003-us.md) (own), [codeunit/47201 "SL Populate Vendor 1099 Data"](../objects/codeunit/47201-us.md) (own), [table/41101 "GP 1099 Box Mapping"](../objects/table/41101-us.md) (own), [table/47201 "SL 1099 Box Mapping"](../objects/table/47201-us.md) (own), [codeunit/42004 "GP Cloud Migration US"](../objects/codeunit/42004-us.md) (own), [codeunit/47203 "SL Cloud Migration US"](../objects/codeunit/47203-us.md) (own), [page/41000 "GP 1099 Migration Log"](../objects/page/41000-us.md) (own), [page/47200 "SL 1099 Migration Log List"](../objects/page/47200-us.md) (own).
 
 [All 33 objects of DataMigration in the diff](?ns=DataMigration#country-diff)
 
 ### Integration
 
-Adds Shopify tax matching: a matcher, tax area builder and review page, with extensions on shop, order and tax line objects.
+Shopify tax match: a tax matching engine that builds tax areas and jurisdictions from Shopify order tax lines, with review pages and shop setup extensions.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/30471 "Shpfy TMA Matcher"](../objects/codeunit/30471-us.md) (own), [codeunit/30472 "Shpfy Tax Area Builder"](../objects/codeunit/30472-us.md) (own), [codeunit/30474 "Shpfy Tax Match Function"](../objects/codeunit/30474-us.md) (own), [page/30471 "Shpfy TMA Review"](../objects/page/30471-us.md) (own), [tableextension/30470 "Shpfy TMA Shop"](../objects/tableextension/30470-us.md) (own), [tableextension/30476 "Shpfy TMA Order Header"](../objects/tableextension/30476-us.md) (own), [tableextension/30481 "Shpfy TMA Tax Jurisdiction"](../objects/tableextension/30481-us.md) (own), [permissionset/30470 "Shpfy TMA"](../objects/permissionset/30470-us.md) (own).
+Objects: [codeunit/30471 "Shpfy TMA Matcher"](../objects/codeunit/30471-us.md) (own), [codeunit/30472 "Shpfy Tax Area Builder"](../objects/codeunit/30472-us.md) (own), [codeunit/30474 "Shpfy Tax Match Function"](../objects/codeunit/30474-us.md) (own), [page/30471 "Shpfy TMA Review"](../objects/page/30471-us.md) (own), [tableextension/30470 "Shpfy TMA Shop"](../objects/tableextension/30470-us.md) (own), [enum/30471 "Shpfy Tax Match Review Mode"](../objects/enum/30471-us.md) (own), [tableextension/30481 "Shpfy TMA Tax Jurisdiction"](../objects/tableextension/30481-us.md) (own), [permissionset/30470 "Shpfy TMA"](../objects/permissionset/30470-us.md) (own).
 
 [All 24 objects of Integration in the diff](?ns=Integration#country-diff)
 
 ### (no namespace)
 
-Holds upgrade codeunits for EFT, sales tax and CFDI, the bank reconciliation permission sets, three profiles, and the Bank Reconciliation report and CFDI subject-to-tax objects.
+Bank rec and deposit permission sets, CFDI subject to tax objects, role profiles, bank reconciliation report and upgrade codeunits.
 
-Why: Learn describes the US bank reconciliation process.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [report/10408 "Bank Reconciliation"](../objects/report/10408-us.md) (own), [codeunit/10124 "BankRec-Printed"](../objects/codeunit/10124-us.md) (own), [permissionset/27004 "BANKREC-POST"](../objects/permissionset/27004-us.md) (own), [permissionset/27001 "BANKDEPOSIT-EDIT"](../objects/permissionset/27001-us.md) (own), [profile/credit manager "CREDIT MANAGER"](../objects/profile/credit-manager-us.md) (own), [codeunit/104154 "Upgrade - Sales Tax"](../objects/codeunit/104154-us.md) (own), [codeunit/104153 "Upgrade - EFT"](../objects/codeunit/104153-us.md) (own), [table/27008 "CFDI Subject to Tax"](../objects/table/27008-us.md) (own).
+Objects: [report/10408 "Bank Reconciliation"](../objects/report/10408-us.md) (own), [codeunit/10124 "BankRec-Printed"](../objects/codeunit/10124-us.md) (own), [table/27008 "CFDI Subject to Tax"](../objects/table/27008-us.md) (own), [permissionset/27004 "BANKREC-POST"](../objects/permissionset/27004-us.md) (own), [permissionset/27002 "BANKDEPOSIT-POST"](../objects/permissionset/27002-us.md) (own), [profile/credit manager "CREDIT MANAGER"](../objects/profile/credit-manager-us.md) (own), [xmlport/27008 "CFDI Subject to Tax"](../objects/xmlport/27008-us.md) (own), [enum/27030 "DIOT Type of Operation"](../objects/enum/27030-us.md) (own).
 
 [All 22 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
 
 ### Foundation
 
-Company Information gets US and Canadian tax fields and SAT fields. No. Series Line, Unit of Measure, Payment Terms and Country/Region get SAT fields. Source Code Setup gets bank rec and deposit codes. Navigate can find deposits. IRS 1096 adds company information fields.
+Company Information gets tax, federal ID, Canadian and Mexican identification fields. Country/Region, Payment Terms, Unit of Measure and No. Series Line gain SAT fields. Source Code Setup adds bank rec and deposit codes.
 
-Why: Learn describes the IRS 1096 setup, which needs the company EIN and contact information.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/79 "Company Information"](../objects/table/79.md), [page/344 "Navigate"](../objects/page/344.md), [table/242 "Source Code Setup"](../objects/table/242.md), [table/309 "No. Series Line"](../objects/table/309.md), [tableextension/10018 "IRS 1096 Company Information"](../objects/tableextension/10018-us.md) (own), [pageextension/10018 "IRS 1096 Company Information"](../objects/pageextension/10018-us.md) (own), [table/204 "Unit of Measure"](../objects/table/204.md), [codeunit/229 "Document-Print"](../objects/codeunit/229.md).
+Objects: [table/79 "Company Information"](../objects/table/79.md), [table/242 "Source Code Setup"](../objects/table/242.md), [table/309 "No. Series Line"](../objects/table/309.md), [table/204 "Unit of Measure"](../objects/table/204.md), [table/9 "Country/Region"](../objects/table/9.md), [table/3 "Payment Terms"](../objects/table/3.md), [page/344 "Navigate"](../objects/page/344.md), [codeunit/229 "Document-Print"](../objects/codeunit/229.md).
 
 [All 18 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### Projects
 
-Adds US job and resource reports and extends Job Difference Buffer with budget fields.
+Adds NA job and resource reports and extends Job Difference Buffer with budget fields.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [report/10210 "Job Actual to Budget (Cost)"](../objects/report/10210-us.md) (own), [report/10211 "Job Actual to Budget (Price)"](../objects/report/10211-us.md) (own), [report/10216 "Job List"](../objects/report/10216-us.md) (own), [report/10195 "Cost Breakdown"](../objects/report/10195-us.md) (own), [report/10197 "Resource List"](../objects/report/10197-us.md) (own), [table/1019 "Job Difference Buffer"](../objects/table/1019.md), [report/10220 "Job Cost Transaction Detail"](../objects/report/10220-us.md) (own), [report/10219 "Job Cost Suggested Billing"](../objects/report/10219-us.md) (own).
+Objects: [table/1019 "Job Difference Buffer"](../objects/table/1019.md), [report/10210 "Job Actual to Budget (Cost)"](../objects/report/10210-us.md) (own), [report/10211 "Job Actual to Budget (Price)"](../objects/report/10211-us.md) (own), [report/10216 "Job List"](../objects/report/10216-us.md) (own), [report/10220 "Job Cost Transaction Detail"](../objects/report/10220-us.md) (own), [report/10219 "Job Cost Suggested Billing"](../objects/report/10219-us.md) (own), [report/10195 "Cost Breakdown"](../objects/report/10195-us.md) (own), [report/10197 "Resource List"](../objects/report/10197-us.md) (own).
 
 [All 17 objects of Projects in the diff](?ns=Projects#country-diff)
 
 ### Payroll
 
-Own objects for Ceridian payroll import: setup, import xmlport, management codeunits and permission set extensions.
+Ceridian payroll import with setup table, import xmlport, install codeunit and permission set extensions.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/1668 "MS Ceridian Payroll Mgt."](../objects/codeunit/1668-us.md) (own), [codeunit/1666 "MS Ceridian Payroll import"](../objects/codeunit/1666-us.md) (own), [xmlport/1661 "Import Ceridian Payroll"](../objects/xmlport/1661-us.md) (own), [page/1665 "MS - Ceridian Payroll Setup"](../objects/page/1665-us.md) (own), [table/1665 "MS Ceridian Payroll Setup"](../objects/table/1665-us.md) (own), [codeunit/1667 "Ceridian Install"](../objects/codeunit/1667-us.md) (own).
+Objects: [codeunit/1666 "MS Ceridian Payroll import"](../objects/codeunit/1666-us.md) (own), [codeunit/1668 "MS Ceridian Payroll Mgt."](../objects/codeunit/1668-us.md) (own), [page/1665 "MS - Ceridian Payroll Setup"](../objects/page/1665-us.md) (own), [table/1665 "MS Ceridian Payroll Setup"](../objects/table/1665-us.md) (own), [xmlport/1661 "Import Ceridian Payroll"](../objects/xmlport/1661-us.md) (own), [codeunit/1667 "Ceridian Install"](../objects/codeunit/1667-us.md) (own).
 
 [All 14 objects of Payroll in the diff](?ns=Payroll#country-diff)
 
 ### Security
 
-Adds HybridGPUS permission sets and extensions. Changes the LOCAL and LOCAL READ sets and the payables journal sets.
+Hybrid GP US permission sets and extensions, plus changes to LOCAL and payables journal permission sets.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -390,37 +392,37 @@ Objects: [permissionset/4713 "HybridGPUS - Objects"](../objects/permissionset/47
 
 ### Utilities
 
-Document Totals, Copy Document Mgt. and Assisted Setup get sales tax procedures. Own objects are Paragraph Handling, Entry Application Management and the Data Dictionary.
+Document Totals and Copy Document Mgt. get sales tax and retention procedures. Adds NA helpers, data dictionary report and DIOT data classification.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/57 "Document Totals"](../objects/codeunit/57.md), [codeunit/6620 "Copy Document Mgt."](../objects/codeunit/6620.md), [codeunit/1814 "Assisted Setup Subscribers"](../objects/codeunit/1814.md), [page/1803 "Assisted Company Setup Wizard"](../objects/page/1803.md), [codeunit/10025 "Paragraph Handling"](../objects/codeunit/10025-us.md) (own), [codeunit/10202 "Entry Application Management"](../objects/codeunit/10202-us.md) (own), [report/10315 "Data Dictionary"](../objects/report/10315-us.md) (own), [codeunit/1752 "Data Class. Eval. Data Country"](../objects/codeunit/1752.md).
+Objects: [codeunit/57 "Document Totals"](../objects/codeunit/57.md), [codeunit/6620 "Copy Document Mgt."](../objects/codeunit/6620.md), [codeunit/1814 "Assisted Setup Subscribers"](../objects/codeunit/1814.md), [page/1803 "Assisted Company Setup Wizard"](../objects/page/1803.md), [codeunit/1752 "Data Class. Eval. Data Country"](../objects/codeunit/1752.md), [codeunit/10202 "Entry Application Management"](../objects/codeunit/10202-us.md) (own), [table/10040 "Data Dictionary Info"](../objects/table/10040-us.md) (own), [report/10315 "Data Dictionary"](../objects/report/10315-us.md) (own).
 
 [All 11 objects of Utilities in the diff](?ns=Utilities#country-diff)
 
 ### Peppol
 
-Adds a North America PEPPOL 3.0 format with install, upgrade and subscriber codeunits.
+PEPPOL 3.0 format for North America with install, upgrade and subscriber codeunits.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/37350 "PEPPOL30 NA"](../objects/codeunit/37350-us.md) (own), [codeunit/37353 "PEPPOL30 NA Subscribers"](../objects/codeunit/37353-us.md) (own), [enumextension/37350 "PEPPOL 3.0 Format NA"](../objects/enumextension/37350-us.md) (own), [codeunit/37351 "PEPPOL30 NA Install"](../objects/codeunit/37351-us.md) (own), [codeunit/37352 "PEPPOL30 NA Upgrade"](../objects/codeunit/37352-us.md) (own).
+Objects: [codeunit/37350 "PEPPOL30 NA"](../objects/codeunit/37350-us.md) (own), [enumextension/37350 "PEPPOL 3.0 Format NA"](../objects/enumextension/37350-us.md) (own), [codeunit/37353 "PEPPOL30 NA Subscribers"](../objects/codeunit/37353-us.md) (own), [codeunit/37351 "PEPPOL30 NA Install"](../objects/codeunit/37351-us.md) (own), [codeunit/37352 "PEPPOL30 NA Upgrade"](../objects/codeunit/37352-us.md) (own).
 
 [All 5 objects of Peppol in the diff](?ns=Peppol#country-diff)
 
 ### IO
 
-Data Exch. Def gets EFT payment procedures and the definition type enum is extended. Config. Setup gets Tax Area Code.
+Data Exch. Def gets procedures to update EFT payment codeunits and check EFT export file type. Config. Setup gets Tax Area Code.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/1222 "Data Exch. Def"](../objects/table/1222.md), [enum/1222 "Data Exchange Definition Type"](../objects/enum/1222.md), [table/1224 "Data Exch. Mapping"](../objects/table/1224.md), [table/8627 "Config. Setup"](../objects/table/8627.md).
+Objects: [table/1222 "Data Exch. Def"](../objects/table/1222.md), [table/1224 "Data Exch. Mapping"](../objects/table/1224.md), [table/8627 "Config. Setup"](../objects/table/8627.md), [enum/1222 "Data Exchange Definition Type"](../objects/enum/1222.md).
 
 [All 4 objects of IO in the diff](?ns=IO#country-diff)
 
 ### Microsoft
 
-Holds B10 Adjustment objects and the Declaration 347 and 349 label reports.
+Adds B10 adjustments and Spanish declaration label reports.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -430,7 +432,7 @@ Objects: [table/10240 "B10 Adjustment"](../objects/table/10240-us.md) (own), [pa
 
 ### HumanResources
 
-Employee gets RFC No. and License No. Human Resources and Payroll role centers are added.
+Employee gets RFC No. and License No. fields. Adds HR and Payroll role centers.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -440,11 +442,11 @@ Objects: [table/5200 "Employee"](../objects/table/5200.md), [page/36600 "Human R
 
 ### ExpenseAgent
 
-Adds an Expense Event Subscriber for the US.
+Expense event subscriber for the US.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/6913 "Expense Event Subscriber US"](../objects/codeunit/6913.md) (own).
+Objects: [codeunit/6913 "Expense Event Subscriber US"](../objects/codeunit/6913-us.md) (own).
 
 [All 1 objects of ExpenseAgent in the diff](?ns=ExpenseAgent#country-diff)
 
@@ -494,6 +496,8 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 | [page/131 "Posted Sales Shpt. Subform"](../objects/page/131.md) | 2 properties |
 | [page/132 "Posted Sales Invoice"](../objects/page/132.md) | +1 events, +1 procedures |
 | [page/134 "Posted Sales Credit Memo"](../objects/page/134.md) | +1 events, +1 procedures |
+| [page/143 "Posted Sales Invoices"](../objects/page/143.md) | +1 events |
+| [page/144 "Posted Sales Credit Memos"](../objects/page/144.md) | +1 events |
 | [page/232 "Apply Customer Entries"](../objects/page/232.md) | +1 events |
 | [page/248 "VAT Registration Config"](../objects/page/248.md) | 2 properties |
 | [page/256 "Payment Journal"](../objects/page/256.md) | +1 events, +4 procedures |
@@ -626,7 +630,7 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 - [codeunit/1667 "Ceridian Install"](../objects/codeunit/1667-us.md)
 - [codeunit/1668 "MS Ceridian Payroll Mgt."](../objects/codeunit/1668-us.md)
 - [codeunit/5968 "Serv. Sales Tax Calculate"](../objects/codeunit/5968-us.md)
-- [codeunit/6913 "Expense Event Subscriber US"](../objects/codeunit/6913.md)
+- [codeunit/6913 "Expense Event Subscriber US"](../objects/codeunit/6913-us.md)
 - [codeunit/9997 "Upgrade Tag Def - Country"](../objects/codeunit/9997-us.md)
 - [codeunit/10001 "Shipment Line - Edit"](../objects/codeunit/10001-us.md)
 - [codeunit/10011 "Ship-Post (Yes/No)"](../objects/codeunit/10011-us.md)
@@ -1455,6 +1459,6 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 
 ## Other versions
 
-- BC30: 972 objects differ from W1 (526 fields, 104 events added)
+- BC30: 969 objects differ from W1 (526 fields, 102 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

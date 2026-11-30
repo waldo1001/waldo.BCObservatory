@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:16.249Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,7 +51,8 @@ links:
   localizations: []
   videos:
     - video/npkC4wyucyY
-  posts: []
+  posts:
+    - post/demiliani-com/12186
   guidelines: []
 learn_toc_path:
   - Integration with AI
@@ -63,7 +64,7 @@ coverage:
   learn: 3
   code: 0
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 526ef40bcb5e1ec3825b5eee62b5680bbfdb87b9d278df849362f73bb48cda45
@@ -104,6 +105,7 @@ The three pages fit together as two API overviews plus a transparency note. Star
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Using Azure AI Foundry Model Router in your AI projects.](../../../posts/demiliani-com/12186.md) (community post): "Azure AI Foundry Model Router intelligently routes LLM requests to the most suitable model based on query complexity"
 - [What's new in BC-Bench (2026 release wave 2)](../../../videos/npkC4wyucyY.md) (video): "AI coding agents; Bug fixing category; Pass@5 improvement with MCP"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

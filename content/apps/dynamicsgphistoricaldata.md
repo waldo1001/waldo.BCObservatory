@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 6b58af3741358ec867030004eebbda0c341738add361619157ebaa3bf5f6fcac
+  input_hash: 7c98fe81cb03b664cc998af17095b838401e1891e40f1157c54ad8696897eb01
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/DynamicsGPHistoricalData/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/DynamicsGPHistoricalData/app
     title: src/Apps/W1/DynamicsGPHistoricalData/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -231,4 +231,4 @@ First-party app · folder `src/Apps/W1/DynamicsGPHistoricalData/app` · namespac
 | 40900 | [D365 Basic Ext.](../objects/permissionsetextension/40900.md) |  |
 | 40901 | [D365 Full Access Ext.](../objects/permissionsetextension/40901.md) |  |
 
-Source: [src/Apps/W1/DynamicsGPHistoricalData/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/DynamicsGPHistoricalData/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/DynamicsGPHistoricalData/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/DynamicsGPHistoricalData/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

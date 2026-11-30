@@ -173,7 +173,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Apps/W1/CreateProductInformationWithCopilot/app/BaseAppExtensions/ItemCardExt.PageExt.al",
@@ -363,6 +363,17 @@
         "page": "codeunit/7345"
       },
       {
+        "path": "src/Apps/W1/CreateProductInformationWithCopilot/app/Utilities/ItemSubstDiscontNotif.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/7346",
+        "type": "codeunit",
+        "id": 7346,
+        "name": "Item Subst. Discont. Notif.",
+        "app": "CreateProductInformationWithCopilot",
+        "cc": "w1",
+        "page": "codeunit/7346"
+      },
+      {
         "path": "src/Apps/W1/CreateProductInformationWithCopilot/app/Utilities/NotificationManager.Codeunit.al",
         "status": "modified",
         "key": "codeunit/7343",
@@ -374,13 +385,7 @@
         "page": "codeunit/7343"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/CreateProductInformationWithCopilot/app/Utilities/ItemSubstDiscontNotif.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "inventory"

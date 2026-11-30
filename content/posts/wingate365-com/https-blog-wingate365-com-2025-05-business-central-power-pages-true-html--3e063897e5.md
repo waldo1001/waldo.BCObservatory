@@ -20,7 +20,7 @@ review:
   at: "2026-10-29T22:03:25.622Z"
   flags: []
 generated:
-  at: "2026-10-29T21:55:00.611Z"
+  at: "2026-11-30T10:37:49.603Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -75,7 +75,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-10-29T22:00:00.619Z"
+  probed_at: "2026-11-30T11:08:29.340Z"
 ---
 
 # Business Central + Power Pages = TRUE - ColorCloud 2025

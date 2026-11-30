@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c445db799f9e464cbc42fd364aa31ea1ff67c41e0f595a69c50b0310e85704a8
+  input_hash: 90afb8b114ee4aba0f151de0f6a438d5b301d28054171c1e36b7f1709cce60e5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SustainabilityCopilotSuggestion/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SustainabilityCopilotSuggestion/app
     title: src/Apps/W1/SustainabilityCopilotSuggestion/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -192,4 +192,4 @@ Videos and posts that name this app's objects by exact type and name.
 
 - [What's New: Sustainability Copilot (2025 release wave 2)](../videos/bHXEbtsx0JY.md) (video, 2025-10-01): names Page 6328 "Emission Source Setup"
 
-Source: [src/Apps/W1/SustainabilityCopilotSuggestion/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SustainabilityCopilotSuggestion/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SustainabilityCopilotSuggestion/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SustainabilityCopilotSuggestion/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:57.247Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -57,7 +57,8 @@ links:
   topics:
     - topic/dev-itpro/integration/integrating-with-microsoft-power-platfor
   localizations: []
-  videos: []
+  videos:
+    - video/HvgGcTnYo9g
   posts:
     - post/yzhums-com/67024
   guidelines: []
@@ -71,7 +72,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 0
+  video: 1
   blog: 1
   guideline: 0
 bc_forms: []
@@ -115,5 +116,6 @@ For delivery, the application lifecycle management page explains how to keep AL 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Regarding the recent problem I encountered when opening Power Apps with Zscaler](../../../../posts/yzhums-com/67024.md) (community post): "Regarding the recent problem I encountered when opening Power Apps with Zscaler."
+- [Bartek Ingredients Inc.](../../../../videos/HvgGcTnYo9g.md) (video): "Power Apps integration for data entry; Production reporting and analytics"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

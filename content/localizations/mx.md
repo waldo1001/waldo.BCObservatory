@@ -2,7 +2,7 @@
 id: localization/mx
 type: localization
 title: Mexico (MX)
-summary: Mexico (MX) localization of Business Central 29. It covers CFDI 4.0 electronic invoicing with PAC stamping and SAT certificates, Carta de Porte for transfers and shipments, DIOT reports, electronic accounting export, cash-basis VAT, tax identification (RFC, CURP) and electronic bank payments. It also carries NA-derived sales tax, bank reconciliation and report objects.
+summary: Mexico (MX) localization for Business Central 29. It covers CFDI 4.0 electronic invoicing through PAC providers, Carta de Porte transfer documents, DIOT reports, electronic accounting export, cash-basis VAT, RFC/CURP tax identification and electronic bank payments (EFT). It also carries North American sales tax and reporting objects.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-10-28T10:38:27.099Z"
+  at: "2026-11-30T11:04:18.457Z"
   flags: []
 generated:
-  at: "2026-11-28T00:55:56.881Z"
+  at: "2026-11-30T11:06:24.632Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: e106f5c4fdc6aa973a649b584ecab8cae524c56699ce26d59769219d6458c412
+  input_hash: 188aded950c2a8565dd26d9d22b69e6c956c88eeebff231aea74f4c605c42964
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-mx
     date: null
-    commit: baedf68df311071024c0711fde8b1fbac33ec290
+    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
     t: null
     quote: null
 links:
@@ -62,6 +62,8 @@ links:
     - object/page/131
     - object/page/132
     - object/page/134
+    - object/page/143
+    - object/page/144
     - object/page/232
     - object/page/248
     - object/page/256
@@ -188,39 +190,39 @@ country: MX
 version: "29"
 w1_version: "29"
 added_objects: 611
-replaced_objects: 147
+replaced_objects: 149
 removed_objects: 0
 added_fields: 526
-added_events: 103
+added_events: 105
 learn_folder: LocalFunctionality/Mexico
 ---
 
 # Mexico (MX)
 
-> Mexico (MX) localization of Business Central 29. It covers CFDI 4.0 electronic invoicing with PAC stamping and SAT certificates, Carta de Porte for transfers and shipments, DIOT reports, electronic accounting export, cash-basis VAT, tax identification (RFC, CURP) and electronic bank payments. It also carries NA-derived sales tax, bank reconciliation and report objects.
+> Mexico (MX) localization for Business Central 29. It covers CFDI 4.0 electronic invoicing through PAC providers, Carta de Porte transfer documents, DIOT reports, electronic accounting export, cash-basis VAT, RFC/CURP tax identification and electronic bank payments (EFT). It also carries North American sales tax and reporting objects.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/mexico.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The Mexican layer contains 758 objects: 147 W1 objects it changes and 611 objects of its own. Its core is electronic invoicing. Posted sales shipments, invoices and credit memos, customer ledger entries and transfer shipments get SAT/CFDI fields (digital stamps, signed XML, status, cancellation) and ExportEDocument, RequestStampEDocument and CancelEDocument procedures. Service documents are handled by Service E-Invoice Mgt. (27006). Codeunits such as E-Invoice Mgt. (10145), EInvoice Communication (10146) and SAT Utilities (27030) handle PAC communication, and General Ledger Setup, Company Information, Customer, Item and Unit of Measure carry the SAT mappings. Learn documents setup of PAC web services, SAT certificates, CFDI 4.0, Pagos 2.0, Comercio Exterior and Carta de Porte 3.1.
+The Mexican layer adds CFDI electronic documents. Sales invoices, credit memos, shipments and transfer shipments get fields for the original XML, original string, SAT and PAC digital stamps, document status and cancellation dates. They also get ExportEDocument, RequestStampEDocument and CancelEDocument procedures. Setup lives in General Ledger Setup (SAT certificate, PAC code and environment, CFDI Enabled) and Company Information. Own objects include E-Invoice Mgt. (codeunit 10145), the PAC web service pages, the SAT catalog pages and the Mexican CFDI wizard. Learn documents setup, PAC web services, stamping, cancellation, Pagos 2.0, Comercio Exterior and Carta de Porte 3.1.
 
-Tax and accounting features include DIOT reporting (codeunits 27020 to 27022), electronic accounting export (Export Accounts, SAT Account Code on G/L Account), tax identification types with RFC and CURP, and cash-basis VAT with unrealized VAT posting in Gen. Jnl.-Post Line.
+Tax and accounting features include the DIOT codeunits (27020 to 27022) and DIOT extensions on the vendor and purchase pages, plus Export Electr. Accounting with SAT account codes on G/L Account. Unrealized VAT procedures in Gen. Jnl.-Post Line support cash-basis VAT. Customers and vendors carry RFC No., CURP No. and Tax Identification Type, Company Information carries RFC No. and CURP No., and employees carry RFC No.
 
-The layer also contains a large body of North American (NA) objects: sales tax calculation with an external tax engine interface, EFT bank exports (ACH, Cecoban, RB, IAT), bank reconciliation and deposits, Yodlee and Ceridian connectors, many classic reports, and a Shopify tax matching extension.
+A large part of the code is shared with the North American layer. It adds sales tax calculation and posting events, an external tax engine interface, EFT export formats (ACH, RB, Cecoban, IAT), bank reconciliation and deposits, many NA reports, a Peppol NA codeunit set, Yodlee, Ceridian payroll and Shopify tax matching.
 
 ## Key points
 
-- CFDI 4.0 e-invoicing: stamp requests to a PAC, XML export, email, cancellation, QR code, multiple SAT certificates
-- Pagos 2.0 payment receipts and Comercio Exterior complement for export operations
-- Carta de Porte 3.1 on packing slips and transfer orders with vehicle, trailer, operator and hazardous material data
-- DIOT reports exported as TXT, set up through vendor, VAT posting group and concept configuration
-- Electronic accounting XML export of chart of accounts, trial balance, journals and auxiliary accounts using SAT account codes
-- Cash-basis VAT with unrealized VAT and exchange-rate adjustment, controlled in General Ledger Setup and VAT Posting Setup
-- Tax identification types with RFC No. and CURP No. on customers, vendors and company information; employees carry RFC No.
-- Electronic payment (EFT) exports and bank reconciliation and deposit objects from the NA layer
+- CFDI 4.0 e-invoicing: stamp, send and cancel through PAC web services, with SAT certificates and CFDI fields on sales, service and transfer documents.
+- Carta de Porte 3.1 on packing slips and transfer orders, with transport operator, vehicle, trailer, item classification and hazardous material setup.
+- DIOT report setup and TXT export, with vendor information and VAT posting group links.
+- Export Electr. Accounting (chart of accounts, trial balance, journal, auxiliary accounts) using SAT Account Code on G/L Account.
+- Cash-basis VAT and unrealized VAT handled by procedures in Gen. Jnl.-Post Line and fields on VAT Posting Setup and General Ledger Setup.
+- RFC No., CURP No. and Tax Identification Type on customers, vendors and company information.
+- EFT bank payment export (ACH, RB, Cecoban, IAT) and bank reconciliation and deposit objects.
+- Sales tax calculation events and an external tax engine interface for extensibility.
 
-Narrative written by Sonnet from the code diff and 12 Learn page summaries. In numbers: Mexico (MX) localization of Business Central in BC29: 611 objects of its own, 147 W1 objects changed (526 fields and 103 events added). From the code; country apps outside the Base Application are not included yet.
+Narrative written by Sonnet from the code diff and 12 Learn page summaries. In numbers: Mexico (MX) localization of Business Central in BC29: 611 objects of its own, 149 W1 objects changed (526 fields and 105 events added). From the code; country apps outside the Base Application are not included yet.
 
 ## By area
 
@@ -229,7 +231,7 @@ Narrative written by Sonnet from the code diff and 12 Learn page summaries. In n
 | [Finance](#finance) | 28 | 104 | 84 |
 | [eServices](#eservices) | 0 | 124 | 0 |
 | [Bank](#bank) | 14 | 108 | 22 |
-| [Sales](#sales) | 35 | 74 | 237 |
+| [Sales](#sales) | 37 | 74 | 237 |
 | [Purchases](#purchases) | 24 | 42 | 66 |
 | [Inventory](#inventory) | 10 | 31 | 75 |
 | [Service](#service) | 8 | 31 | 0 |
@@ -241,174 +243,164 @@ Narrative written by Sonnet from the code diff and 12 Learn page summaries. In n
 | [Utilities](#utilities) | 6 | 5 | 0 |
 | [Peppol](#peppol) | 0 | 5 | 0 |
 | [IO](#io) | 4 | 0 | 1 |
-| [Microsoft](#microsoft) | 0 | 4 | 0 |
+| Microsoft | 0 | 4 | 0 |
 | [Security](#security) | 4 | 0 | 0 |
 | [HumanResources](#humanresources) | 1 | 2 | 2 |
 | [FixedAssets](#fixedassets) | 1 | 0 | 9 |
 
 ### Finance
 
-Adds sales tax calculation with an external tax engine interface (codeunit 398 "Sales Tax Calculate"), DIOT objects, and unrealized VAT posting procedures in codeunit 12 "Gen. Jnl.-Post Line". General Ledger Setup, G/L Account, VAT Entry and VAT Posting Setup get fields for CFDI, SAT account codes and VAT handling.
+Adds sales tax calculation, journals and an external tax engine interface. It adds DIOT codeunits and unrealized VAT posting logic in Gen. Jnl.-Post Line. General Ledger Setup, G/L Account, VAT Posting Setup and VAT Entry get CFDI, SAT and tax fields.
 
-Why: Cash-basis VAT records VAT when invoices are paid, with exchange-rate adjustments. DIOT reports go to SAT as TXT files.
+Why: Learn explains DIOT reporting for SAT and cash-basis VAT, where VAT is recorded when invoices are paid, with exchange-rate adjustments.
 
-Objects: [table/98 "General Ledger Setup"](../objects/table/98.md), [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [codeunit/398 "Sales Tax Calculate"](../objects/codeunit/398.md), [table/15 "G/L Account"](../objects/table/15.md), [table/325 "VAT Posting Setup"](../objects/table/325.md), [table/254 "VAT Entry"](../objects/table/254.md), [codeunit/27020 "DIOT - Initialize"](../objects/codeunit/27020-mx.md) (own), [codeunit/27021 "DIOT Data Management"](../objects/codeunit/27021-mx.md) (own).
+Objects: [table/98 "General Ledger Setup"](../objects/table/98.md), [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [table/15 "G/L Account"](../objects/table/15.md), [table/325 "VAT Posting Setup"](../objects/table/325.md), [table/254 "VAT Entry"](../objects/table/254.md), [codeunit/398 "Sales Tax Calculate"](../objects/codeunit/398.md), [codeunit/27020 "DIOT - Initialize"](../objects/codeunit/27020-mx.md) (own), [codeunit/27021 "DIOT Data Management"](../objects/codeunit/27021-mx.md) (own).
 
 [All 132 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### eServices
 
-Provides the CFDI electronic invoicing engine: PAC web services, SAT catalogs, CFDI setup pages and wizard, on-prem and SaaS communication codeunits, cancel request batches and electronic accounting export.
+Own CFDI electronic invoicing objects: e-invoice management, SaaS and on-premises PAC communication, cancel request batches, SAT catalogs, the CFDI wizard, PAC web service pages and Export Accounts for electronic accounting.
 
-Why: Mexican invoices must be exported as digitally signed CFDI XML, stamped by a PAC and cancelled through defined procedures. Electronic accounting files are XML exports to the tax authority.
+Why: Mexican tax authorities require CFDI XML documents with digital stamps from an authorized PAC, and electronic accounting XML files.
 
-Objects: [codeunit/10145 "E-Invoice Mgt."](../objects/codeunit/10145-mx.md) (own), [codeunit/10146 "EInvoice Communication"](../objects/codeunit/10146-mx.md) (own), [codeunit/10174 "EInvoice OnPrem Communication"](../objects/codeunit/10174-mx.md) (own), [codeunit/10175 "EInvoice SaaS Communication"](../objects/codeunit/10175-mx.md) (own), [codeunit/27030 "SAT Utilities"](../objects/codeunit/27030-mx.md) (own), [page/10455 "PAC Web Services"](../objects/page/10455-mx.md) (own), [page/10457 "MX Electronic Invoice Setup"](../objects/page/10457-mx.md) (own), [codeunit/27000 "Export Accounts"](../objects/codeunit/27000-mx.md) (own).
+Objects: [codeunit/10145 "E-Invoice Mgt."](../objects/codeunit/10145-mx.md) (own), [codeunit/10146 "EInvoice Communication"](../objects/codeunit/10146-mx.md) (own), [codeunit/10174 "EInvoice OnPrem Communication"](../objects/codeunit/10174-mx.md) (own), [codeunit/10175 "EInvoice SaaS Communication"](../objects/codeunit/10175-mx.md) (own), [codeunit/27030 "SAT Utilities"](../objects/codeunit/27030-mx.md) (own), [codeunit/27000 "Export Accounts"](../objects/codeunit/27000-mx.md) (own), [page/10455 "PAC Web Services"](../objects/page/10455-mx.md) (own), [page/27010 "Mexican CFDI Wizard"](../objects/page/27010-mx.md) (own).
 
 [All 124 objects of eServices in the diff](?ns=eServices#country-diff)
 
 ### Bank
 
-Adds EFT export codeunits (ACH, Cecoban, RB, IAT), Data Exchange mapping codeunits, bank reconciliation, deposits and check printing. Bank Account and Check Ledger Entry gain fields for electronic payment export.
+Adds EFT export formats (ACH, RB, Cecoban, IAT) with data exchange mapping codeunits. It also adds bank reconciliation and deposit objects. Bank Account, Check Ledger Entry and the account cards get electronic payment fields.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/270 "Bank Account"](../objects/table/270.md), [codeunit/10092 "Export Payments (Cecoban)"](../objects/codeunit/10092-mx.md) (own), [codeunit/10098 "Generate EFT"](../objects/codeunit/10098-mx.md) (own), [codeunit/10331 "EFT Export Mgt"](../objects/codeunit/10331-mx.md) (own), [codeunit/10333 "Exp. Mapping Head EFT MX"](../objects/codeunit/10333-mx.md) (own), [codeunit/10130 "Bank Reconciliation Mgt."](../objects/codeunit/10130-mx.md) (own), [table/272 "Check Ledger Entry"](../objects/table/272.md), [page/370 "Bank Account Card"](../objects/page/370.md).
+Objects: [table/270 "Bank Account"](../objects/table/270.md), [codeunit/10092 "Export Payments (Cecoban)"](../objects/codeunit/10092-mx.md) (own), [codeunit/10098 "Generate EFT"](../objects/codeunit/10098-mx.md) (own), [codeunit/10331 "EFT Export Mgt"](../objects/codeunit/10331-mx.md) (own), [codeunit/10333 "Exp. Mapping Head EFT MX"](../objects/codeunit/10333-mx.md) (own), [codeunit/10335 "Exp. Mapping Det EFT MX"](../objects/codeunit/10335-mx.md) (own), [page/370 "Bank Account Card"](../objects/page/370.md), [table/272 "Check Ledger Entry"](../objects/table/272.md).
 
 [All 122 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### Sales
 
-Sales headers, lines and posted documents get CFDI stamp fields, export and cancel procedures, transport (Carta de Porte) fields and retention fields. Customer gets RFC, CURP and CFDI defaults. Sales-Post adds sales tax events and procedures.
+Adds CFDI stamp, status and cancellation fields and export procedures to sales headers, ledger entries and shipments. It adds Carta de Porte transport fields to Sales Header, and RFC, CURP and CFDI fields to Customer. Sales tax events appear in Sales-Post and the standard sales reports.
 
-Why: Posted invoices and credit memos must carry the SAT digital stamp and signed XML, and shipments can carry Carta de Porte data.
+Why: Learn describes CFDI 4.0 invoices, Pagos 2.0 payment receipts, Comercio Exterior and Carta de Porte packing slips.
 
 Objects: [table/112 "Sales Invoice Header"](../objects/table/112.md), [table/114 "Sales Cr.Memo Header"](../objects/table/114.md), [table/110 "Sales Shipment Header"](../objects/table/110.md), [table/36 "Sales Header"](../objects/table/36.md), [table/18 "Customer"](../objects/table/18.md), [table/21 "Cust. Ledger Entry"](../objects/table/21.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [table/37 "Sales Line"](../objects/table/37.md).
 
-[All 109 objects of Sales in the diff](?ns=Sales#country-diff)
+[All 111 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Purchases
 
-Vendor, purchase headers and lines gain RFC, CURP, tax identification type and provincial tax fields. Purch.-Post adds sales tax procedures and events. DIOT page extensions sit on setup, vendor card and invoice, with many NA vendor reports.
+Adds sales tax, provincial tax and DIOT-related fields and logic to purchase documents, Vendor, and vendor bank accounts. It adds sales tax events to Purch.-Post and own NA purchasing reports.
 
-Why: DIOT reporting needs vendor setup and VAT posting group linking.
+Why: Learn explains DIOT setup per vendor and Tax Identification Types with RFC and CURP numbers.
 
-Objects: [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [table/23 "Vendor"](../objects/table/23.md), [table/38 "Purchase Header"](../objects/table/38.md), [table/39 "Purchase Line"](../objects/table/39.md), [pageextension/27030 "DIOT Purch. & Payables Setup"](../objects/pageextension/27030-mx.md) (own), [pageextension/27031 "DIOT Vendor Card"](../objects/pageextension/27031-mx.md) (own), [pageextension/27033 "DIOT Purchase Invoice"](../objects/pageextension/27033-mx.md) (own), [table/288 "Vendor Bank Account"](../objects/table/288.md).
+Objects: [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md), [table/39 "Purchase Line"](../objects/table/39.md), [table/23 "Vendor"](../objects/table/23.md), [table/38 "Purchase Header"](../objects/table/38.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [pageextension/27030 "DIOT Purch. & Payables Setup"](../objects/pageextension/27030-mx.md) (own), [pageextension/27031 "DIOT Vendor Card"](../objects/pageextension/27031-mx.md) (own), [pageextension/27033 "DIOT Purchase Invoice"](../objects/pageextension/27033-mx.md) (own).
 
 [All 66 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Inventory
 
-Transfer orders and shipments carry transport, stamp and customs fields so transfers can be issued as Carta de Porte. Item, Item Templ. and Item Charge get SAT classification, hazardous material and packaging fields. Many NA inventory reports are included.
+Adds CFDI stamp fields and export procedures to Transfer Shipment Header, and Carta de Porte transport fields to Transfer Header. Item and Item Templ. get SAT classification, hazardous material and packaging type fields. It also adds NA inventory reports.
 
-Why: Carta de Porte 3.1 requires vehicle, trailer, item classification and hazardous material data for goods transport.
+Why: Carta de Porte waybills for goods transportation need vehicle, trailer, item classification and hazardous material data.
 
-Objects: [table/5744 "Transfer Shipment Header"](../objects/table/5744.md), [table/5740 "Transfer Header"](../objects/table/5740.md), [table/27 "Item"](../objects/table/27.md), [table/1382 "Item Templ."](../objects/table/1382.md), [table/5741 "Transfer Line"](../objects/table/5741.md), [table/5745 "Transfer Shipment Line"](../objects/table/5745.md), [codeunit/10461 "Transfer Shpt. Header - Edit"](../objects/codeunit/10461-mx.md) (own), [page/10461 "Posted Transfer Shpt. - Update"](../objects/page/10461-mx.md) (own).
+Objects: [table/5744 "Transfer Shipment Header"](../objects/table/5744.md), [table/5740 "Transfer Header"](../objects/table/5740.md), [table/27 "Item"](../objects/table/27.md), [table/1382 "Item Templ."](../objects/table/1382.md), [table/5741 "Transfer Line"](../objects/table/5741.md), [table/5745 "Transfer Shipment Line"](../objects/table/5745.md), [codeunit/10461 "Transfer Shpt. Header - Edit"](../objects/codeunit/10461-mx.md) (own), [table/5800 "Item Charge"](../objects/table/5800.md).
 
 [All 41 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### Service
 
-Service documents get sales tax calculation events, external tax engine support, NA page and table extensions, statistics pages and CFDI cancellation batch support through service codeunits.
+Adds sales tax calculation and posting events to service posting codeunits and reports, plus NA page and table extensions on service documents and statistics pages.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/5988 "Serv-Documents Mgt."](../objects/codeunit/5988.md), [codeunit/10288 "Serv-Documents Mgt. NA"](../objects/codeunit/10288-mx.md) (own), [report/5915 "Service Document - Test"](../objects/report/5915.md), [codeunit/5987 "Serv-Posting Journals Mgt."](../objects/codeunit/5987.md), [tableextension/10011 "Service Header NA"](../objects/tableextension/10011-mx.md) (own), [tableextension/10014 "Service Line NA"](../objects/tableextension/10014-mx.md) (own), [report/10470 "Service Order-Sales Tax"](../objects/report/10470-mx.md) (own), [page/10052 "Service Order Stats."](../objects/page/10052-mx.md) (own).
+Objects: [codeunit/5988 "Serv-Documents Mgt."](../objects/codeunit/5988.md), [codeunit/5987 "Serv-Posting Journals Mgt."](../objects/codeunit/5987.md), [report/5915 "Service Document - Test"](../objects/report/5915.md), [codeunit/10288 "Serv-Documents Mgt. NA"](../objects/codeunit/10288-mx.md) (own), [tableextension/10014 "Service Line NA"](../objects/tableextension/10014-mx.md) (own), [report/10470 "Service Order-Sales Tax"](../objects/report/10470-mx.md) (own), [page/10053 "Service Stats."](../objects/page/10053-mx.md) (own).
 
 [All 39 objects of Service in the diff](?ns=Service#country-diff)
 
 ### Integration
 
-Adds a Shopify tax matching extension that maps order tax lines to tax areas and jurisdictions, with review pages, install and upgrade codeunits and a permission set.
+Shopify tax match objects (TMA) that match order tax lines to tax areas and jurisdictions, with review pages, events and extensions on shop, order and sales header tables.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/30471 "Shpfy TMA Matcher"](../objects/codeunit/30471-mx.md) (own), [codeunit/30472 "Shpfy Tax Area Builder"](../objects/codeunit/30472-mx.md) (own), [page/30471 "Shpfy TMA Review"](../objects/page/30471-mx.md) (own), [tableextension/30470 "Shpfy TMA Shop"](../objects/tableextension/30470-mx.md) (own), [tableextension/30481 "Shpfy TMA Tax Jurisdiction"](../objects/tableextension/30481-mx.md) (own), [codeunit/30470 "Shpfy TMA Register"](../objects/codeunit/30470-mx.md) (own), [permissionset/30470 "Shpfy TMA"](../objects/permissionset/30470-mx.md) (own).
+Objects: [codeunit/30471 "Shpfy TMA Matcher"](../objects/codeunit/30471-mx.md) (own), [codeunit/30472 "Shpfy Tax Area Builder"](../objects/codeunit/30472-mx.md) (own), [codeunit/30474 "Shpfy Tax Match Function"](../objects/codeunit/30474-mx.md) (own), [page/30471 "Shpfy TMA Review"](../objects/page/30471-mx.md) (own), [tableextension/30470 "Shpfy TMA Shop"](../objects/tableextension/30470-mx.md) (own), [pageextension/30470 "Shpfy TMA Shop Card"](../objects/pageextension/30470-mx.md) (own).
 
 [All 24 objects of Integration in the diff](?ns=Integration#country-diff)
 
 ### (no namespace)
 
-Holds the CFDI Subject to Tax table, page and XML port, bank reconciliation printing and report, bank permission sets, role profiles, and upgrade codeunits for CFDI, EFT, sales tax and RFC numbers.
+Upgrade codeunits for CFDI, EFT, sales tax and RFC numbers, the CFDI Subject to Tax table, page and XMLport, DIOT operation type enum, bank rec and deposit permission sets and role profiles.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/27008 "CFDI Subject to Tax"](../objects/table/27008-mx.md) (own), [page/27008 "CFDI Subjects to Tax"](../objects/page/27008-mx.md) (own), [xmlport/27008 "CFDI Subject to Tax"](../objects/xmlport/27008-mx.md) (own), [report/10408 "Bank Reconciliation"](../objects/report/10408-mx.md) (own), [codeunit/10124 "BankRec-Printed"](../objects/codeunit/10124-mx.md) (own), [codeunit/104151 "UPG. MX CFDI"](../objects/codeunit/104151-mx.md) (own), [codeunit/104155 "Upgrade CFDI RFC Number"](../objects/codeunit/104155-mx.md) (own), [enum/27030 "DIOT Type of Operation"](../objects/enum/27030-mx.md) (own).
+Objects: [table/27008 "CFDI Subject to Tax"](../objects/table/27008-mx.md) (own), [page/27008 "CFDI Subjects to Tax"](../objects/page/27008-mx.md) (own), [enum/27030 "DIOT Type of Operation"](../objects/enum/27030-mx.md) (own), [codeunit/104151 "UPG. MX CFDI"](../objects/codeunit/104151-mx.md) (own), [codeunit/104155 "Upgrade CFDI RFC Number"](../objects/codeunit/104155-mx.md) (own), [report/10408 "Bank Reconciliation"](../objects/report/10408-mx.md) (own), [permissionset/27004 "BANKREC-POST"](../objects/permissionset/27004-mx.md) (own).
 
 [All 22 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
 
 ### Projects
 
-Adds NA-style job and resource reports and extends the Job Difference Buffer with budget quantity, cost and amount fields.
+Own NA job and resource reports. Job Difference Buffer gets budget quantity and cost fields.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/1019 "Job Difference Buffer"](../objects/table/1019.md), [report/10210 "Job Actual to Budget (Cost)"](../objects/report/10210-mx.md) (own), [report/10211 "Job Actual to Budget (Price)"](../objects/report/10211-mx.md) (own), [report/10215 "Job Cost Budget"](../objects/report/10215-mx.md) (own), [report/10219 "Job Cost Suggested Billing"](../objects/report/10219-mx.md) (own), [report/10054 "Open Sales Invoices by Job"](../objects/report/10054-mx.md) (own).
+Objects: [table/1019 "Job Difference Buffer"](../objects/table/1019.md), [report/10210 "Job Actual to Budget (Cost)"](../objects/report/10210-mx.md) (own), [report/10211 "Job Actual to Budget (Price)"](../objects/report/10211-mx.md) (own), [report/10215 "Job Cost Budget"](../objects/report/10215-mx.md) (own), [report/10216 "Job List"](../objects/report/10216-mx.md) (own).
 
 [All 17 objects of Projects in the diff](?ns=Projects#country-diff)
 
 ### Foundation
 
-Company Information gets RFC, CURP, tax scheme, SAT regime and postal code fields plus a check for missing e-invoice fields. Payment Terms, Country/Region and Unit of Measure get SAT mapping fields, and No. Series Line gets series and authorization fields.
+Company Information gets RFC, CURP, tax scheme, SAT tax regime and postal code fields, with a check for missing e-invoice fields. Payment Terms, Country/Region and Unit of Measure get SAT code fields. No. Series Line gets authorization fields.
 
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
+Why: CFDI documents need SAT catalog codes and company tax identification.
 
-Objects: [table/79 "Company Information"](../objects/table/79.md), [table/204 "Unit of Measure"](../objects/table/204.md), [table/3 "Payment Terms"](../objects/table/3.md), [table/9 "Country/Region"](../objects/table/9.md), [table/309 "No. Series Line"](../objects/table/309.md), [table/242 "Source Code Setup"](../objects/table/242.md), [page/344 "Navigate"](../objects/page/344.md).
+Objects: [table/79 "Company Information"](../objects/table/79.md), [table/204 "Unit of Measure"](../objects/table/204.md), [table/9 "Country/Region"](../objects/table/9.md), [table/3 "Payment Terms"](../objects/table/3.md), [table/309 "No. Series Line"](../objects/table/309.md), [table/242 "Source Code Setup"](../objects/table/242.md), [codeunit/229 "Document-Print"](../objects/codeunit/229.md).
 
 [All 16 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### Payroll
 
-Includes the Ceridian payroll import: setup table and page, import XML port, management codeunits and permission set extensions.
+Ceridian payroll import: setup table and page, import codeunits, an XMLport and permission set extensions.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/1668 "MS Ceridian Payroll Mgt."](../objects/codeunit/1668-mx.md) (own), [codeunit/1666 "MS Ceridian Payroll import"](../objects/codeunit/1666-mx.md) (own), [table/1665 "MS Ceridian Payroll Setup"](../objects/table/1665-mx.md) (own), [page/1665 "MS - Ceridian Payroll Setup"](../objects/page/1665-mx.md) (own), [xmlport/1661 "Import Ceridian Payroll"](../objects/xmlport/1661-mx.md) (own), [codeunit/1667 "Ceridian Install"](../objects/codeunit/1667-mx.md) (own).
+Objects: [codeunit/1668 "MS Ceridian Payroll Mgt."](../objects/codeunit/1668-mx.md) (own), [codeunit/1666 "MS Ceridian Payroll import"](../objects/codeunit/1666-mx.md) (own), [page/1665 "MS - Ceridian Payroll Setup"](../objects/page/1665-mx.md) (own), [table/1665 "MS Ceridian Payroll Setup"](../objects/table/1665-mx.md) (own), [xmlport/1661 "Import Ceridian Payroll"](../objects/xmlport/1661-mx.md) (own).
 
 [All 14 objects of Payroll in the diff](?ns=Payroll#country-diff)
 
 ### Utilities
 
-Adjusts Document Totals, Copy Document Mgt. (retention and sales tax lines), assisted setup for tax area, data classification for DIOT, and adds a data dictionary report and table.
+Changes Document Totals and Copy Document Mgt. for sales tax and retention lines, adds a DIOT data classification procedure and tax setup updates in the assisted setup.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/57 "Document Totals"](../objects/codeunit/57.md), [codeunit/6620 "Copy Document Mgt."](../objects/codeunit/6620.md), [codeunit/1814 "Assisted Setup Subscribers"](../objects/codeunit/1814.md), [page/1803 "Assisted Company Setup Wizard"](../objects/page/1803.md), [codeunit/1752 "Data Class. Eval. Data Country"](../objects/codeunit/1752.md), [table/10040 "Data Dictionary Info"](../objects/table/10040-mx.md) (own).
+Objects: [codeunit/6620 "Copy Document Mgt."](../objects/codeunit/6620.md), [codeunit/57 "Document Totals"](../objects/codeunit/57.md), [codeunit/1752 "Data Class. Eval. Data Country"](../objects/codeunit/1752.md), [codeunit/1814 "Assisted Setup Subscribers"](../objects/codeunit/1814.md), [page/1803 "Assisted Company Setup Wizard"](../objects/page/1803.md).
 
 [All 11 objects of Utilities in the diff](?ns=Utilities#country-diff)
 
 ### Peppol
 
-Adds PEPPOL 3.0 NA codeunits for install, upgrade and subscribers plus an enum extension for the format.
+North American PEPPOL 3.0 codeunits for format, install, upgrade and subscribers, and an enum extension for the format.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/37350 "PEPPOL30 NA"](../objects/codeunit/37350-mx.md) (own), [codeunit/37353 "PEPPOL30 NA Subscribers"](../objects/codeunit/37353-mx.md) (own), [enumextension/37350 "PEPPOL 3.0 Format NA"](../objects/enumextension/37350-mx.md) (own), [codeunit/37351 "PEPPOL30 NA Install"](../objects/codeunit/37351-mx.md) (own).
+Objects: [codeunit/37350 "PEPPOL30 NA"](../objects/codeunit/37350-mx.md) (own), [codeunit/37353 "PEPPOL30 NA Subscribers"](../objects/codeunit/37353-mx.md) (own), [enumextension/37350 "PEPPOL 3.0 Format NA"](../objects/enumextension/37350-mx.md) (own).
 
 [All 5 objects of Peppol in the diff](?ns=Peppol#country-diff)
 
 ### IO
 
-Data Exch. Def gains EFT export checks and codeunit updates, and Config. Setup gets a tax area code, supporting EFT payment file definitions.
+Data Exch. Def gets EFT payment procedures, with changes to the definition type enum and Config. Setup tax area field.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/1222 "Data Exch. Def"](../objects/table/1222.md), [table/1224 "Data Exch. Mapping"](../objects/table/1224.md), [table/8627 "Config. Setup"](../objects/table/8627.md), [enum/1222 "Data Exchange Definition Type"](../objects/enum/1222.md).
+Objects: [table/1222 "Data Exch. Def"](../objects/table/1222.md), [enum/1222 "Data Exchange Definition Type"](../objects/enum/1222.md), [table/8627 "Config. Setup"](../objects/table/8627.md), [table/1224 "Data Exch. Mapping"](../objects/table/1224.md).
 
 [All 4 objects of IO in the diff](?ns=IO#country-diff)
 
-### Microsoft
-
-Contains a B10 adjustment table and page and Declaration 347 and 349 label reports.
-
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
-
-Objects: [table/10240 "B10 Adjustment"](../objects/table/10240-mx.md) (own), [page/10240 "B10 Adjustments"](../objects/page/10240-mx.md) (own), [report/14022 "Declaration 347 Labels"](../objects/report/14022-mx.md) (own), [report/14023 "Declaration 349 Labels"](../objects/report/14023-mx.md) (own).
-
-[All 4 objects of Microsoft in the diff](?ns=Microsoft#country-diff)
-
 ### Security
 
-Changes the LOCAL and LOCAL READ permission sets and the payables journal edit and post sets.
+Changes to the LOCAL and LOCAL READ permission sets and the payables journal permission sets.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -418,9 +410,9 @@ Objects: [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md), [permis
 
 ### HumanResources
 
-Employee gets RFC No. and License No. fields, and Human Resources and Payroll role center pages are added.
+Employee gets RFC No. and License No. fields. Human Resources and Payroll role centers are added.
 
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
+Why: RFC numbers identify taxpayers under the Mexican tax identification rules.
 
 Objects: [table/5200 "Employee"](../objects/table/5200.md), [page/36600 "Human Resources Role Center"](../objects/page/36600-mx.md) (own), [page/36601 "Payroll Role Center"](../objects/page/36601-mx.md) (own).
 
@@ -428,9 +420,9 @@ Objects: [table/5200 "Employee"](../objects/table/5200.md), [page/36600 "Human R
 
 ### FixedAssets
 
-Fixed Asset gets vehicle fields (plate, year, weight) and SAT federal autotransport, trailer type and permission fields used for transport documents.
+Fixed Asset gets vehicle fields (plate, year, gross weight) and SAT federal autotransport, trailer type and SCT permission fields.
 
-Why: Carta de Porte needs vehicle and permission data.
+Why: Carta de Porte documents need vehicle and trailer configuration.
 
 Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 
@@ -472,6 +464,8 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 | [page/131 "Posted Sales Shpt. Subform"](../objects/page/131.md) | 2 properties |
 | [page/132 "Posted Sales Invoice"](../objects/page/132.md) | +1 events, +1 procedures |
 | [page/134 "Posted Sales Credit Memo"](../objects/page/134.md) | +1 events, +1 procedures |
+| [page/143 "Posted Sales Invoices"](../objects/page/143.md) | +1 events |
+| [page/144 "Posted Sales Credit Memos"](../objects/page/144.md) | +1 events |
 | [page/232 "Apply Customer Entries"](../objects/page/232.md) | +1 events |
 | [page/248 "VAT Registration Config"](../objects/page/248.md) | 2 properties |
 | [page/256 "Payment Journal"](../objects/page/256.md) | +1 events, +4 procedures |
@@ -1206,6 +1200,6 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 
 ## Other versions
 
-- BC30: 758 objects differ from W1 (526 fields, 104 events added)
+- BC30: 755 objects differ from W1 (526 fields, 102 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

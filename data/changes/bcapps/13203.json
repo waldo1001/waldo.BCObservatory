@@ -108,7 +108,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Posting/GenJnlPostLine.Codeunit.al",
@@ -133,6 +133,17 @@
         "page": "report/94"
       },
       {
+        "path": "src/Layers/W1/BaseApp/Finance/GeneralLedger/Setup/CloseIncStmtACYHandler.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/117",
+        "type": "codeunit",
+        "id": 117,
+        "name": "Close Inc. Stmt. ACY Handler",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/117"
+      },
+      {
         "path": "src/Layers/W1/BaseApp/Finance/GeneralLedger/Setup/CloseIncomeStatement.Report.al",
         "status": "modified",
         "key": "report/94",
@@ -148,11 +159,6 @@
       {
         "path": "src/Layers/IT/BaseApp/Finance/GeneralLedger/Setup/CloseIncomeStatement.Report.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Finance/GeneralLedger/Setup/CloseIncStmtACYHandler.Codeunit.al",
-        "status": "added",
         "reason": "not-in-snapshot"
       }
     ]

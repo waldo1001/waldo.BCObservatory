@@ -2,7 +2,7 @@
 id: app/reportfilenamemanager
 type: app
 title: ReportFilenameManager
-summary: "ReportFilenameManager (Microsoft.Foundation): 49 objects in BC30 (17 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet."
+summary: "ReportFilenameManager (Microsoft.Foundation): 52 objects in BC30 (20 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e5454582dbe6aa0c7c4191015f3fd1058ed2bb42b9a2ee5e40e2295b0e84fc52
+  input_hash: 2e6d842e353605dc1d0dc364c917c66c0b799a6eefb68a53e3939ef20cfce473
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ReportFilenameManager/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ReportFilenameManager/app
     title: src/Apps/W1/ReportFilenameManager/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -70,6 +70,9 @@ links:
     - object/codeunit/8140
     - object/codeunit/8141
     - object/codeunit/8142
+    - object/codeunit/8143
+    - object/codeunit/8144
+    - object/codeunit/8145
     - object/enum/8125
     - object/enum/8126
     - object/enum/8127
@@ -90,9 +93,9 @@ namespace_root: Microsoft.Foundation
 present_in:
   - "30"
 counts:
-  objects: 49
+  objects: 52
   by_type:
-    codeunit: 17
+    codeunit: 20
     page: 11
     enum: 7
     table: 6
@@ -108,13 +111,13 @@ counts:
 
 # ReportFilenameManager
 
-> ReportFilenameManager (Microsoft.Foundation): 49 objects in BC30 (17 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet.
+> ReportFilenameManager (Microsoft.Foundation): 52 objects in BC30 (20 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet.
 
 First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `Microsoft.Foundation` · BC30 · system platform · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
-49 objects, by type.
+52 objects, by type.
 
 ### Tables (6)
 
@@ -164,7 +167,7 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 | 8125 | [Report Filename Acc. Schedule](../objects/reportextension/8125.md) |  |
 | 8126 | [Report Filename Exp. Excel](../objects/reportextension/8126.md) |  |
 
-### Codeunits (17)
+### Codeunits (20)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -185,6 +188,9 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 | 8140 | [Report Filename Guided Exp.](../objects/codeunit/8140.md) |  |
 | 8141 | [Report Filename Period Plh.](../objects/codeunit/8141.md) |  |
 | 8142 | [Report Filename Excel Sub.](../objects/codeunit/8142.md) |  |
+| 8143 | [Report Filename Defaults](../objects/codeunit/8143.md) |  |
+| 8144 | [Report Filename Install](../objects/codeunit/8144.md) |  |
+| 8145 | [Report Filename Upgrade](../objects/codeunit/8145.md) |  |
 
 ### Enums (7)
 
@@ -210,4 +216,4 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 |---|---|---|
 | 8125 | [Report Filename Mgr.](../objects/permissionset/8125.md) | Report Filename Manager |
 
-Source: [src/Apps/W1/ReportFilenameManager/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/ReportFilenameManager/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ReportFilenameManager/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ReportFilenameManager/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,11 +91,10 @@ links:
   localizations: []
   videos:
     - video/6Zb7VAvLVm4
+    - video/EVntnDFE1R4
   posts:
     - post/aardvarklabs-blog/2017
     - post/thinkaboutit-be/7995
-    - post/yzhums-com/74366
-    - post/yzhums-com/74390
   guidelines: []
   changes:
     - change/bcapps/14212
@@ -112,8 +111,8 @@ children:
 coverage:
   learn: 8
   code: 2
-  video: 1
-  blog: 4
+  video: 2
+  blog: 2
   guideline: 0
 bc_forms:
   - 6316
@@ -168,9 +167,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14229 29.x: Power BI autodeployment UX fixes: clearing records should affect only the selected + reorganizing actions](../../../../changes/bcapps/14229.md) (code change): "Power BI Report Deployments page have been reorganized"
 - [Step-by-Step Guide to Business Central API Queries](../../../../posts/aardvarklabs-blog/2017.md) (community post): "Query APIs can be directly connected to Power BI using the Dynamics 365 Business Central connector"
 - [Quick Tip: Troubleshooting Business Central Power BI Reports: My 5-Minute Checklist](../../../../posts/thinkaboutit-be/7995.md) (community post): "troubleshooting checklist covering environment connectivity, data source verification"
-- [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing permissions for auditors and IT staff](../../../../posts/yzhums-com/74366.md) (community post): "Organizations can integrate APIs with Power BI and Copilot Studio to create advanced auditing reports"
-- [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing approval workflows for auditors and IT staff](../../../../posts/yzhums-com/74390.md) (community post): "build advanced compliance reports in Power BI and intelligent automation with Copilot Studio"
 - [What's New: Business Central Integration with Power Platform including Power BI(2024 release wave 2)](../../../../videos/6Zb7VAvLVm4.md) (video): "Power BI New Content Apps; Power BI Embedded Reports with Full Capabilities"
+- [What's New: Business Central Integration with Power Platform (2023 release wave 2)](../../../../videos/EVntnDFE1R4.md) (video): "Power BI embed experience improvements; Power BI scorecard support in Business Central"
 
 ## Business Central pages and reports
 

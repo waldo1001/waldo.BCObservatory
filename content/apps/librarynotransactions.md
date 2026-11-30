@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: eb6006a348be1b2502b5dddd4d8e42db69a5c4d7130d0765fe6c5c26e0d2ee34
+  input_hash: ac2c416a36fa33baf8a9e45eba884ada314d6d3dc90e6444e3e6a7c10d3c9a55
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/LibraryNoTransactions/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/LibraryNoTransactions/app
     title: src/Apps/W1/LibraryNoTransactions/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -67,4 +67,4 @@ First-party app · folder `src/Apps/W1/LibraryNoTransactions/app` · BC29-30 · 
 |---|---|---|
 | 130630 | [No Transactions Subscriber](../objects/codeunit/130630.md) |  |
 
-Source: [src/Apps/W1/LibraryNoTransactions/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/LibraryNoTransactions/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/LibraryNoTransactions/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/LibraryNoTransactions/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

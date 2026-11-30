@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:14.151Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,6 +58,7 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea
     - post/vjeko-com/https-vjeko-com-2025-12-15-ninja-v3-is-live-where-we-are-and-what-comes-next--072b649d73
     - post/vjeko-com/https-vjeko-com-2026-03-05-al-object-id-ninja-an-apology-a-decision-and-a-month-on-the-house--7ede474103
+    - post/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838
   guidelines: []
 learn_toc_path:
   - Development
@@ -70,7 +71,7 @@ coverage:
   learn: 3
   code: 0
   video: 2
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 65eebd9af81fd595dc18bdf793e4c9ef9821938e8715db9823a8cfbad8615fa7
@@ -117,6 +118,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Introducing BC Mission Control](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea.md) (community post): "web app on your own computer and manages both cloud environments and local Docker"
 - [Ninja v3 Is Live — Where We Are and What Comes Next](../../../../posts/vjeko-com/https-vjeko-com-2025-12-15-ninja-v3-is-live-where-we-are-and-what-comes-next--072b649d73.md) (community post): "AL Object ID Ninja v3 backend and VS Code extension are now in production"
 - [AL Object ID Ninja: An Apology, a Decision, and a Month on the House](../../../../posts/vjeko-com/https-vjeko-com-2026-03-05-al-object-id-ninja-an-apology-a-decision-and-a-month-on-the-house--7ede474103.md) (community post): "AL Object ID Ninja was free for four years but became unsustainable"
+- [Trying out GitHub Copilot Agent for a Functional Task?](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838.md) (community post): "GitHub Copilot Agent can validate large numbers of CSV schema files"
 - [What's New in AL: Easy Access to Source Code with Open In VS Code and GitHub Projects (2024)](../../../../videos/8t3WaWh7K9Y.md) (video): "AL-Go for GitHub automatic population of source control details"
 - [AL-Go for Github April Office Hour](../../../../videos/LDRziYUdlAg.md) (video): "AL-Go for Github April Office Hour"
 

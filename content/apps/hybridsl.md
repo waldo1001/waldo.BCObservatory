@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a5b0c1075350a216a600183360e9ae31729f9942a1bffc61281f8cb44779c9c0
+  input_hash: 514afac7a53bff3fb4bf46b8490143f0503c4a9e2d9c891aa96f0ca5b7722685
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/HybridSL/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridSL/app
     title: src/Apps/W1/HybridSL/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -387,4 +387,4 @@ First-party app · folder `src/Apps/W1/HybridSL/app` · namespace `Microsoft.Dat
 | 47002 | [SLD365 BASIC ISV - MSL](../objects/permissionsetextension/47002.md) |  |
 | 47003 | [SLD365 TEAM MEMBER - MSL](../objects/permissionsetextension/47003.md) |  |
 
-Source: [src/Apps/W1/HybridSL/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/HybridSL/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/HybridSL/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridSL/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

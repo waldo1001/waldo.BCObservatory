@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,7 +107,6 @@ links:
   localizations: []
   videos:
     - video/kbRTIWH-nio
-    - video/QGIr_XPp8lk
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579
   guidelines: []
@@ -129,7 +128,7 @@ children: []
 coverage:
   learn: 10
   code: 0
-  video: 2
+  video: 1
   blog: 1
   guideline: 0
 bc_forms: []
@@ -189,6 +188,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#156 18 AL/BC patterns: style, data-modeling, web-services, appsource, breaking-changes, performance, testing](../../../../changes/bcquality/156.md) (code change): "2 web-services articles: keep consumer-provided key fields editable on insert"
 - [BC Friday Tips #66 API v2 app](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579.md) (community post): "The app holds the standard API V2 objects used by Business Central"
 - [What's New: Introducing the Business Foundation and the No. Series Module (2024 release wave 1)](../../../../videos/kbRTIWH-nio.md) (video): "New Number Series API (Codeunit-based); Number Series Implementation"
-- [What's New: Extending E-Documents with New Interface (2025 release wave 1)](../../../../videos/QGIr_XPp8lk.md) (video): "I document sender interface; I document response handler interface"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

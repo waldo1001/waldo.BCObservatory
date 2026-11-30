@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T11:13:07.399Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -151,9 +151,9 @@ links:
   videos:
     - video/_OClSlushOU
   posts:
-    - post/yzhums-com/63735
+    - post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f
+    - post/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51
     - post/yzhums-com/69433
-    - post/yzhums-com/69818
   guidelines: []
   changes:
     - change/bcapps/8742
@@ -226,9 +226,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#8742 Enhance SharePoint error handling and add tests](../../../changes/bcapps/8742.md) (code change): "SharePoint error handling and add tests"
 - [#9454 Fix site scoped contextinfo](../../../changes/bcapps/9454.md) (code change): "SharePoint request-digest calls now correctly target site-scoped URLs"
-- [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../posts/yzhums-com/63735.md) (community post): "storing document attachments outside the database without customization. Files can be uploaded to and imported from SharePoint"
+- [Fixing Email for Guest Users in D365 Business Central](../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f.md) (community post): "Guest users in Dynamics 365 Business Central cannot use the built-in email connectors"
+- [Graph API Email account types for D365 BC](../../../posts/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51.md) (community post): "enables Business Central guest users to send email from their home domain addresses using Microsoft Graph API"
 - [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../posts/yzhums-com/69433.md) (community post): "Open in Excel action lets users view and edit Business Central records in Excel."
-- [Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments](../../../posts/yzhums-com/69818.md) (community post): "store attachments in SharePoint, Azure, or SFTP"
 - [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../videos/_OClSlushOU.md) (video): "Work Seamlessly with Microsoft Outlook, Excel, and Teams"
 
 ## Business Central pages and reports

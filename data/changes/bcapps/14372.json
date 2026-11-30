@@ -391,7 +391,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
     "objects": [
       {
         "path": "src/Layers/W1/BaseApp/Utilities/DataClassificationEvalData.Codeunit.al",
@@ -403,85 +403,170 @@
         "app": "Base Application",
         "cc": "w1",
         "page": "codeunit/1751"
-      }
-    ],
-    "unjoined": [
+      },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkill.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4160",
+        "type": "codeunit",
+        "id": 4160,
+        "name": "Business Skill",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4160"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkillBuilder.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4161",
+        "type": "codeunit",
+        "id": 4161,
+        "name": "Business Skill Builder",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4161"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkillBuilderImpl.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4162",
+        "type": "codeunit",
+        "id": 4162,
+        "name": "Business Skill Builder Impl.",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4162"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkillCard.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/4161",
+        "type": "page",
+        "id": 4161,
+        "name": "Business Skill Card",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4161"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkillContentPart.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/4163",
+        "type": "page",
+        "id": 4163,
+        "name": "Business Skill Content Part",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4163"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkillImpl.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4163",
+        "type": "codeunit",
+        "id": 4163,
+        "name": "Business Skill Impl.",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4163"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkillTestImpl.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4165",
+        "type": "codeunit",
+        "id": 4165,
+        "name": "Business Skill Test Impl.",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4165"
       },
       {
         "path": "src/System Application/App/Business Skills/src/BusinessSkills.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/4160",
+        "type": "page",
+        "id": 4160,
+        "name": "Business Skills",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4160"
       },
       {
         "path": "src/System Application/App/Business Skills/src/History/BusSkillContentVersion.Table.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "table/4160",
+        "type": "table",
+        "id": 4160,
+        "name": "Bus Skill Content Version",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "table/4160"
       },
       {
         "path": "src/System Application/App/Business Skills/src/History/BusSkillContentVersions.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/4162",
+        "type": "page",
+        "id": 4162,
+        "name": "Bus Skill Content Versions",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4162"
       },
       {
         "path": "src/System Application/App/Business Skills/src/History/BusinessSkillContentHistory.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4166",
+        "type": "codeunit",
+        "id": 4166,
+        "name": "Business Skill Content History",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4166"
       },
       {
         "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillExport.XmlPort.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "xmlport/4160",
+        "type": "xmlport",
+        "id": 4160,
+        "name": "Business Skill Export",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "xmlport/4160"
       },
       {
         "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillImport.XmlPort.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "xmlport/4161",
+        "type": "xmlport",
+        "id": 4161,
+        "name": "Business Skill Import",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "xmlport/4161"
       },
       {
         "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillPort.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/4167",
+        "type": "codeunit",
+        "id": 4167,
+        "name": "Business Skill Port",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4167"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
+    "copilot",
     "platform"
   ],
   "apps": [
-    "Base Application"
+    "Base Application",
+    "System Application"
   ]
 }

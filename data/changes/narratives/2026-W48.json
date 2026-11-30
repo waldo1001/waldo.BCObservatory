@@ -1,24 +1,9 @@
 {
   "week": "2026-W48",
-  "input_hash": "8f46d31caa960c6e33c8af94c4a665dda4526af1606d7b7b0241fdcbd2c7c8cf",
-  "text": "The clearest behaviour changes this week came from obsoletion and defaults. #10046 marks the legacy SaaS PTE upload pages, actions and Automation API upload and status pages as pending obsolete in 30.0, with removal behind CLEAN30, and #14284 makes legacy E-Document PO matching default to the Ceres deployment. The Expense Agent also moved on: #14492 registers its Copilot capability as generally available, #14598 lets corporate card transactions be added to reports before receipts are known, #13671 adds posting groups per subcategory, and #14528 adds a Lost Receipt option. Separately, #14405 renumbers three Expense Agent codeunits to avoid collisions with deprecated country apps, without a flagged behaviour change. Job Queue fixes in #14499 and #14485 cover retried finalization and Job Timeout. Many posting and inventory fixes landed, including #13885, #14490, #14413, #13112, #14506, #14240, #14450 and #12153. Localization fixes cover the German ELSTER 2026 export in #14448, ZUGFeRD in #14500 and #14501, Norwegian SAF-T in #14437, and Mexican cash basis VAT in #13015. #14372 moves Business Skills core into System Application. Extensibility work includes #14650, #13200 and #14346.",
+  "input_hash": "55bc4a81fd471f1587a7432c73ac3e9ae88cffa89f6b51abd945feed4a14388a",
+  "text": "The Expense Agent saw the most change in W48. Corporate card transactions can now be added to expense reports before receipts are known (#14598), and #14528 adds a Lost Receipt option. #14241 fixes five corporate card data integrity issues, and #14405 renumbers three codeunits that collided with deprecated country apps. Business Skills moved into the System Application (#14372), with authoring changes in #14578 and #14651. Pending obsolete notices for PTE upload and install arrive in #10046, with removal behind CLEAN30. In Job Queue, #14499 resumes interrupted finalization on retry and #14485 applies Job Timeout to tasks re-created by the dispatcher. Most fixes touched finance and supply chain. #14507 and #13854 stop Set G/L Account No. from updating every VAT entry. #13885 and #14490 correct sales posting. #13112 fixes item charges when a posted purchase invoice is cancelled. #14506 and #14240 fix partial inventory pick posting with Strict Expiration Posting. Country fixes include the ELSTER 2026 XML export (#14448), Norwegian SAF-T exchange rates (#14437) and ZUGFeRD Description 2 (#14500, #14501). For extension authors, #14650 makes the E-Document Purchase Draft page extensible, #13200 backports six SCM extensibility requests, and #14346 adds Expense Management events.",
   "changes": 79,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.08262800000000001,
-  "at": "2026-11-30T00:15:18.424Z",
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T00:46:55.933Z",
-    "verdict": "fix",
-    "issues": [
-      "#14405 (renumbering three Expense Agent codeunits) is not flagged as a behaviour change, but the paragraph lists it among the week's clearest behaviour changes. The fix moves it into its own sentence and leaves the other claims unchanged."
-    ],
-    "input_hash": "8f46d31caa960c6e33c8af94c4a665dda4526af1606d7b7b0241fdcbd2c7c8cf",
-    "cost_usd": 0.191828,
-    "applied": [
-      "text"
-    ],
-    "rejected_edits": []
-  }
+  "cost_usd": null,
+  "at": "2026-11-30T10:37:49.603Z"
 }

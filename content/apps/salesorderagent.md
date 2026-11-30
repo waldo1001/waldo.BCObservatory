@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-30T01:04:48.899Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 41c499f5f62789312254cabb28566b4471ce3816fa7cbf8424a7ac788cfac7c7
+  input_hash: e2306c663257d8226d3898a14061cda92f9e75dd1e2374fe1a499e92a84a6fc3
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SalesOrderAgent/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SalesOrderAgent/app
     title: src/Apps/W1/SalesOrderAgent/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -356,4 +356,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |  | [SOA Sales Quotes](../objects/pagecustomization/soa-sales-quotes.md) |  |
 |  | [SOA Ship-to Address List](../objects/pagecustomization/soa-ship-to-address-list.md) |  |
 
-Source: [src/Apps/W1/SalesOrderAgent/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SalesOrderAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SalesOrderAgent/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SalesOrderAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

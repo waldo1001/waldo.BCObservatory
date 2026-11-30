@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-28T10:46:30.808Z"
+  at: "2026-11-30T11:07:49.887Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 013938a26eaefc5bba736026b6f4235c3bc6339d6677ac5141cdaae67bb76d11
+  input_hash: da3e16f688bf297aad2a3f453a3200a294343832c4212720eacaf5b93e80e666
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SmartList/app
+    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SmartList/app
     title: src/Apps/W1/SmartList/app (main)
     date: null
-    commit: d2abc1d2ceae394331716c8183ef60e1534c2ce0
+    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
     t: null
     quote: null
 links:
@@ -165,4 +165,4 @@ First-party app · folder `src/Apps/W1/SmartList/app` · BC29-30 · system devel
 | 2557 | [Items Overdue For Count](../objects/query/2557.md) |  |
 | 2558 | [Items Due For Count](../objects/query/2558.md) |  |
 
-Source: [src/Apps/W1/SmartList/app](https://github.com/microsoft/BCApps/tree/d2abc1d2ceae394331716c8183ef60e1534c2ce0/src/Apps/W1/SmartList/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SmartList/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SmartList/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
