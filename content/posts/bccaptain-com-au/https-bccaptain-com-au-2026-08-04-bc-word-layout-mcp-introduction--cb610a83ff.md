@@ -19,7 +19,7 @@ review:
   at: "2026-10-30T08:07:46.172Z"
   flags: []
 generated:
-  at: "2026-10-30T07:47:07.587Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -90,12 +90,12 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-10-30T07:51:52.036Z"
+  probed_at: "2026-11-30T00:39:07.825Z"
 ---
 
 # BC Word Layout MCP (Part 1): Get started with AI-assisted Word layouts
 
-[Read the post](https://bccaptain.com.au/2026/08/04/bc-word-layout-mcp-introduction/) · BC Captain (Tom Kapitan) · 2026-08-04 · 810 words · tier community · reviewed (checked by Opus)
+[Read the post](https://bccaptain.com.au/2026/08/04/bc-word-layout-mcp-introduction/) · BC Captain (Tom Kapitan, MVP) · 2026-08-04 · 810 words · tier community · reviewed (checked by Opus)
 
 > BC Word Layout MCP is an AI-assisted tool for developers and functional consultants to modify Word report layouts in Business Central. It provides inspection, editing, validation, and preview capabilities without requiring knowledge of Word's internal document structure, and works with exported layouts using local file permissions.
 

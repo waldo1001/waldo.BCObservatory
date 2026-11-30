@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,6 +204,7 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
+    - video/9zQZHfXK-PQ
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
     - video/MNwTt06ZxwY
@@ -230,7 +231,11 @@ links:
   changes:
     - change/bcapps/10431
     - change/bcapps/13761
+    - change/bcapps/13811
+    - change/bcapps/13831
     - change/bcapps/14346
+    - change/bcapps/14623
+    - change/bcapps/14651
     - change/bcapps/8967
     - change/bcapps/9359
     - change/bcapps/9910
@@ -249,7 +254,7 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 10
+  video: 11
   blog: 12
   guideline: 0
 bc_forms: []
@@ -308,7 +313,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10431 [Agent Archiving] Fix broken reference links to archived agents and their tasks](../../../changes/bcapps/10431.md) (code change): "Links to an archived agent now open the Agent Card"
 - [#13761 SOA search selection adjustments](../../../changes/bcapps/13761.md) (code change): "Sales Order Agent's broader item search was adjusted"
+- [#13811 Enable custom agent task creation from the timeline](../../../changes/bcapps/13811.md) (code change): "Custom agents now support creating tasks directly from the timeline"
+- [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field instead of a WebPageViewer"
 - [#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public](../../../changes/bcapps/14346.md) (code change): "Expense management adds integration events for partners to customize expense report"
+- [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
+- [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4"
@@ -330,6 +339,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "users build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
+- [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "AI agents with specification context; Agent framework"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "AI Development Toolkit; agent development and design"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "agents; agent configuration; permissions; profiles; instructions"

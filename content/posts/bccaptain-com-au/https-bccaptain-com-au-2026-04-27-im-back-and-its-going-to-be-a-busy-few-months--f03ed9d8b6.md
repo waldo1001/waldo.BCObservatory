@@ -20,7 +20,7 @@ review:
   at: "2026-10-30T08:07:46.172Z"
   flags: []
 generated:
-  at: "2026-10-30T07:47:07.587Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -84,12 +84,12 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-10-30T07:51:53.097Z"
+  probed_at: "2026-11-30T00:39:08.901Z"
 ---
 
 # I’m back – and it’s going to be a busy few months!
 
-[Read the post](https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/) · BC Captain (Tom Kapitan) · 2026-04-27 · 788 words · tier community · reviewed (checked by Opus)
+[Read the post](https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/) · BC Captain (Tom Kapitan, MVP) · 2026-04-27 · 788 words · tier community · reviewed (checked by Opus)
 
 > A Business Central community blogger announces their return to writing after a two-year hiatus, sharing upcoming speaking engagements at three major conferences (Directions ASIA, DynamicsMinds, and Days of Knowledge ANZ) focused on agent automation, AI in development workflows, and licensing compliance.
 

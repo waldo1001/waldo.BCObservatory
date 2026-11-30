@@ -276,76 +276,142 @@
       }
     },
     "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts": {
+      "post/yzhums-com/76231@1b4cbf7d4625abc9": {
+        "verdict": "keep",
+        "reason": "Covers reusable header/footer Word layouts for document reports, which is part of layout development.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "post/yzhums-com/76763@364a862f2a91ff4e": {
+        "verdict": "keep",
+        "reason": "Shows copying and then customizing report layouts, which is directly about layouts.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/-vdhfNMNZQk@bbe7afb04c2ac108": {
+        "verdict": "keep",
+        "reason": "Shows composite document layouts: body, theme and header-footer layouts.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/1ft4o9lQzsU@192ca45ee4d2d928": {
+        "verdict": "keep",
+        "reason": "A detailed walkthrough of building Excel report layouts.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/BofJJPqgrTI@4894d7fc955b1107": {
+        "verdict": "keep",
+        "reason": "Covers developer features for Excel layouts, such as translation and metadata worksheets.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/fy96_jdL1PQ@1467539de0fc2f62": {
+        "verdict": "keep",
+        "reason": "Discusses Word, Excel and RDLC layouts and reports with multiple layouts, alongside Power BI.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/hn92Al_x-s8@0b8efc57607d6620": {
+        "verdict": "keep",
+        "reason": "Covers developer features for report layouts: schema export, blank layouts and layout properties.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
+        "verdict": "drop",
+        "reason": "Mainly about customer onboarding; Excel layouts get only a passing mention.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/vLcb31rfZ48@dc7434b09f901ead": {
+        "verdict": "keep",
+        "reason": "Shows the Word add-in data picker used to design Word layouts.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/XLUAuUWtJDw@58e19e4f16f34241": {
+        "verdict": "keep",
+        "reason": "Shows design controls and themes in the Word add-in for document layouts.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
+      "video/z7UTBiCNOo8@4dd7107140d29097": {
+        "verdict": "keep",
+        "reason": "Covers Excel layouts for built-in reports and customizing them in Excel.",
+        "at": "2026-11-30T00:45:52.767Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/2271@de7854386541a124": {
         "verdict": "keep",
         "reason": "Explains RDLC layout fundamentals and editing layouts with Report Builder.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/miljan-rs/698@bec4356f9f787950": {
         "verdict": "keep",
         "reason": "Covers page break design in Word report layouts.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@9e099687770af155": {
         "verdict": "keep",
-        "reason": "Walks through building composite Word layouts in AL and the UI.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "Walks through building composite Word layouts in UI and AL.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
         "verdict": "keep",
-        "reason": "Covers the Word add-in data picker and table builder used to build layouts.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "Covers Word add-in data picker and table builder for authoring layouts.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/thinkaboutit-be/7920@5794d3d99a4f73cf": {
         "verdict": "drop",
-        "reason": "Release roundup mostly about Expense Agent; only mentions admin layout statuses, not layout development.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "General release roundup; its only layout point is admin approval status, not layout development.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/thinkaboutit-be/8096@af9a75e67b746936": {
         "verdict": "keep",
-        "reason": "Advises on Word layout field mapping using the add-in data picker versus the XML Mapping pane.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "Advises on using the Word add-in data picker to build Word layouts.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/thinkaboutit-be/8250@4d0d426b1ccd0819": {
         "verdict": "keep",
-        "reason": "Introduces composite Word document layouts, a layout design capability.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "Introduces composite Word document layouts.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/yzhums-com/69019@2093bd6814c10a11": {
-        "verdict": "keep",
-        "reason": "OnPreRendering trigger affects how report output is rendered; related to layout rendering development.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "verdict": "drop",
+        "reason": "About the OnPreRendering trigger for PDF password protection, not layout design.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/yzhums-com/69812@42a528337b3e1020": {
         "verdict": "drop",
-        "reason": "About viewing Excel report output via OneDrive setup, not developing layouts.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "About viewing Excel output via OneDrive setup rather than developing layouts.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/yzhums-com/69896@8073357e89ccd37f": {
         "verdict": "drop",
-        "reason": "About adding Record Link data through report extension datasets, better fit for the dataset section.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "About adding notes data via report extension dataset, which the dataset sibling covers better.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/yzhums-com/76147@b9cb3ba829ead137": {
         "verdict": "keep",
-        "reason": "Covers report themes as composable Word layout parts.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "Covers report themes as part of composite Word layouts.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       },
       "post/yzhums-com/76205@ee3ec203d4776f87": {
         "verdict": "keep",
-        "reason": "Explains the new Word layout Subtype property for composite layouts.",
-        "at": "2026-11-29T00:46:13.761Z",
+        "reason": "Explains the Subtype property on Word layouts.",
+        "at": "2026-11-30T00:45:55.431Z",
         "v": 2
       }
     },
@@ -372,62 +438,62 @@
     "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central": {
       "post/thinkaboutit-be/7226@3c369c913420f437": {
         "verdict": "keep",
-        "reason": "Extension that manages and monitors Power BI resources from within Business Central, extending the integration.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "reason": "An extension for managing and monitoring Power BI resources from inside Business Central works with the Power BI integration.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       },
       "post/thinkaboutit-be/7753@57b11a7be3700d7b": {
         "verdict": "keep",
-        "reason": "Explains Power BI license requirements for using Power BI with Business Central, part of the integration overview.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "reason": "Covers the licensing requirements for using Power BI with Business Central, a core part of the integration overview.",
+        "at": "2026-11-30T00:45:54.671Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7943@8b33f018863c9bbb": {
+        "verdict": "drop",
+        "reason": "About installing the Power BI template apps and downloading their reports, which the sibling Power BI apps section documents more exactly.",
+        "at": "2026-11-30T00:45:54.671Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7995@e9197ae431e75e59": {
+        "verdict": "keep",
+        "reason": "A troubleshooting checklist for Business Central Power BI reports, covering security, environment connections and refresh.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       },
       "post/yzhums-com/73030@727c456195521108": {
         "verdict": "drop",
-        "reason": "About specific new reports in the Power BI Sales app plus Excel subtotals; the Power BI apps section fits better.",
-        "at": "2026-11-18T00:56:23.308Z",
-        "v": 2
-      },
-      "post/yzhums-com/74390@a4b03aeae99a6145": {
-        "verdict": "drop",
-        "reason": "Subject is approval workflow APIs; Power BI is only mentioned as a possible consumer.",
-        "at": "2026-11-18T00:56:23.308Z",
-        "v": 2
-      },
-      "video/7lxkboRGw28@e7468c3cef5b5a25": {
-        "verdict": "keep",
-        "reason": "Covers connecting, embedding, licensing and setting up Power BI with Business Central, beyond just the apps.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "reason": "New reports in the Power BI Sales app plus Excel layout changes; the sibling apps section covers this more exactly.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       },
       "video/DVgclv3alZU@d09f2d38b9bbe715": {
         "verdict": "keep",
-        "reason": "Release overview of Power BI integration in Business Central, including embedded demo and semantic models.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "reason": "Broad release overview of Power BI with Business Central, including embedding and semantic models.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       },
-      "video/F_pssS0FtUc@5a2b94b55b112835": {
+      "video/F_pssS0FtUc@48c190036c64d434": {
         "verdict": "drop",
-        "reason": "About telemetry and the usage analytics app for admins, not the Power BI integration this section documents.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "reason": "Its subject is telemetry and usage analytics, not the Power BI integration this section documents.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       },
-      "video/fy96_jdL1PQ@3c254f17091a943f": {
+      "video/fy96_jdL1PQ@1467539de0fc2f62": {
         "verdict": "keep",
-        "reason": "Discusses Power BI integration, embedding in Business Central, query APIs and dashboards.",
-        "at": "2026-11-18T00:56:23.308Z",
-        "v": 2
-      },
-      "video/gMyp9JkXf9g@3ce244a37ebcf746": {
-        "verdict": "drop",
-        "reason": "Covers Excel reports for finance and sales, not Power BI.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "reason": "Discusses Power BI integration, embedding, dashboards and query APIs for Business Central reporting.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       },
       "video/hSJW3LiOBxg@f09aed84ce5a6177": {
         "verdict": "keep",
         "reason": "Covers embedding Power BI reports, visuals and scorecards in Business Central.",
-        "at": "2026-11-18T00:56:23.308Z",
+        "at": "2026-11-30T00:45:54.671Z",
+        "v": 2
+      },
+      "video/kOCiyVql0go@cc0c754dba7a7566": {
+        "verdict": "drop",
+        "reason": "Its subject is Microsoft Fabric mirroring integration, a capability this section does not document.",
+        "at": "2026-11-30T00:45:54.671Z",
         "v": 2
       }
     },
@@ -4348,82 +4414,82 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/payables-agent": {
-      "post/demiliani-com/12076@4bd1e5994266d7fb": {
+      "post/demiliani-com/12076@9c9452439d52067b": {
         "verdict": "keep",
-        "reason": "Introduces the Payables Agent and covers its setup, email monitoring and review of draft invoices.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Introduces the Payables Agent, its setup and how it processes invoices.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "post/thinkaboutit-be/7496@3f7e5cd09e4014c6": {
         "verdict": "keep",
-        "reason": "Covers Payables Agent improvements in 27.3, including matching invoices to orders, confidence scores and more regions.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Covers Payables Agent improvements in 27.3: invoice-to-order matching, confidence scores and more regions.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
-      "post/yzhums-com/65721@2d71c4335b88bc40": {
+      "post/yzhums-com/65721@d05b7912b7d17eda": {
         "verdict": "keep",
-        "reason": "Walks through turning on the Payables Agent, setting up its mailbox and choosing which fields it fills in.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Walks through activating and configuring the Payables Agent.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "post/yzhums-com/68482@75dc3fca129f91e9": {
         "verdict": "keep",
-        "reason": "Shows how to turn off the Payables Agent and hide its icon, which affects how the agent is set up and shown.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Explains deactivating the Payables Agent and hiding its icon, which relates to how the agent is turned on and off.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
-      "post/yzhums-com/72842@0e6785013389f717": {
+      "post/yzhums-com/72842@29dac7310bc3c530": {
         "verdict": "keep",
-        "reason": "Shows the Payables Agent creating purchase invoices from uploaded PDFs.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Covers the Payables Agent creating purchase invoices from uploaded PDFs.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "post/yzhums-com/75245@676559edfab6ddab": {
         "verdict": "keep",
-        "reason": "Covers the Known Senders setting, which controls which senders the Payables Agent processes without review.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Covers the Known Senders and email review settings of the Payables Agent.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "video/FBrZwXpOhmM@506c6e81cbf95c03": {
         "verdict": "keep",
-        "reason": "Demonstrates how the Payables Agent explains its field suggestions, such as G/L account and deferral code.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Demonstrates how the Payables Agent shows its reasoning for field suggestions.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
-      "video/H5EuObmeF4o@65e5d25e65e102e1": {
+      "video/H5EuObmeF4o@e94a48d9dfb55854": {
         "verdict": "keep",
-        "reason": "A 2025 wave 2 overview that includes several Payables Agent features, such as order matching and confidence levels.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Wave overview with several Payables Agent features: invoice drafts, order matching and confidence levels.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "video/OvI9jaA1mJY@68d5b1c58de62331": {
         "verdict": "keep",
-        "reason": "Dedicated video on what's new for the Payables Agent in 2026 wave 1.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Dedicated video on what's new in the Payables Agent for 2026 wave 1.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "video/uh5S1i7uDlo@2f0351db3089fe37": {
         "verdict": "keep",
-        "reason": "Demonstrates vendor invoice processing and manual review with the Payables Agent.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Demonstrates vendor invoice processing with the Payables Agent.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "video/Xc3ISQ7NAaQ@dd1708aa3d981673": {
         "verdict": "keep",
-        "reason": "Dedicated video on Payables Agent updates in 2025 wave 2.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Dedicated video on Payables Agent updates for 2025 wave 2.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
       "video/xJ8gYzvWnTI@c35c64bfa5d8707f": {
         "verdict": "keep",
-        "reason": "A user experience overview that shows the Payables Agent within the agent task pane and its review features.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Shows agent task pane and review experiences that include the Payables Agent.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       },
-      "video/YsmwHqxL1Zc@64c4bc6ef6da42f3": {
+      "video/YsmwHqxL1Zc@18176f8f99f6621d": {
         "verdict": "keep",
-        "reason": "Dedicated video introducing the Payables Agent and how it uses E-Documents.",
-        "at": "2026-11-22T00:56:38.695Z",
+        "reason": "Introduces the Payables Agent and its E-Documents-based workflow.",
+        "at": "2026-11-30T00:45:51.933Z",
         "v": 2
       }
     },
@@ -4789,76 +4855,82 @@
       }
     },
     "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions": {
-      "post/demiliani-com/13563@1f254779ff0397b6": {
-        "verdict": "drop",
-        "reason": "Subject is Copilot credit billing for agents; permissions are only a side note.",
-        "at": "2026-11-05T00:52:10.138Z",
+      "post/demiliani-com/17568@f39bc8ad3f250302": {
+        "verdict": "keep",
+        "reason": "Discusses least-privilege permission design for agent identities, which relates to granting permissions.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
-      "post/demiliani-com/17568@db697811c661d347": {
+      "post/demiliani-com/17653@541782dcc363072d": {
         "verdict": "drop",
-        "reason": "General AI agent security guidance rather than granting user permissions in Business Central.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "About MCP server configuration and tool exposure, not user permission sets.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/37042@47166e5609dd093b": {
         "verdict": "keep",
-        "reason": "Explains default permissions from licence configuration and how to customize them, part of granting permissions.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Explains default permissions from licenses and security groups and how to customize them in License Configuration.",
+        "at": "2026-11-30T00:45:54.792Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/04/fixing-email-for-guest-users-in-d365.html@fc19d0dad1d1fc24": {
+        "verdict": "drop",
+        "reason": "About an email connector extension for guest users, not granting permissions.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/yzhums-com/22035@d19d5b5881b707b6": {
         "verdict": "keep",
-        "reason": "Explains permission types (table data, table, page) needed by users, relevant to permission set content.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Explains permission types (table data, table, page) users need, relevant to permission set design.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/yzhums-com/64474@3b0d1184ff8e1fd4": {
-        "verdict": "keep",
-        "reason": "Shows how to detect license plan per user, related to user access, kept under doubt.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "verdict": "drop",
+        "reason": "AL detection of Microsoft 365 plan users fits the sibling Microsoft 365 licenses section better.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/yzhums-com/65999@d5ff6e0becea7ca8": {
         "verdict": "keep",
-        "reason": "Covers the Remove Obsolete Permissions action on the Permission Sets page.",
-        "at": "2026-11-05T00:52:10.138Z",
-        "v": 2
-      },
-      "post/yzhums-com/70836@a33ee3daaba19922": {
-        "verdict": "drop",
-        "reason": "Covers Microsoft 365 license access setup, documented by the sibling section.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Covers managing permission sets via the Remove Obsolete Permissions action.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/yzhums-com/71200@2453aad7daeb9e53": {
         "verdict": "keep",
-        "reason": "Covers the Permissions Overview page for auditing user and group permissions.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "New Permissions Overview page for auditing which sets, users and groups grant access.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/yzhums-com/72087@e5668e22e1d48fb2": {
         "verdict": "keep",
-        "reason": "Demonstrates excluding permissions in permission sets to make Links and Notes read-only.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Demonstrates excluding permissions in permission sets to restrict user actions.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "post/yzhums-com/73365@eb1b5ff43d9ab723": {
         "verdict": "keep",
-        "reason": "Explains company-scoped permission set assignment affecting SUPER users.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Explains company-scoped permission set assignment and its effects.",
+        "at": "2026-11-30T00:45:54.792Z",
+        "v": 2
+      },
+      "post/yzhums-com/77046@ee0d6996f8017657": {
+        "verdict": "drop",
+        "reason": "About viewing users' license assignments, not granting permissions.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
       "video/asSSBl8Cj34@64c9c37acf9c9732": {
         "verdict": "keep",
-        "reason": "Demonstrates importing and replacing permission sets.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Demonstrates importing permission sets with the replace option.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       },
-      "video/YbuO1n_Lqj0@cf2ca9df9ccfa6a4": {
+      "video/YbuO1n_Lqj0@7098df066ba5ad35": {
         "verdict": "keep",
-        "reason": "Shows Permission Overview page, users list and permission/security group APIs for managing user permissions.",
-        "at": "2026-11-05T00:52:10.138Z",
+        "reason": "Covers Permission Overview page, permission set and user permission APIs and security groups.",
+        "at": "2026-11-30T00:45:54.792Z",
         "v": 2
       }
     },
@@ -5452,28 +5524,34 @@
       }
     },
     "topic/dev-itpro/administration/admin-center/admin-center-api": {
-      "post/aardvarklabs-blog/3950@bfc6e5421ee5fc2f": {
+      "post/aardvarklabs-blog/3950@84085d988bd68ae9": {
         "verdict": "keep",
-        "reason": "A full guide to authenticating with and calling the Admin Center API to manage environments, apps and updates.",
-        "at": "2026-10-28T10:54:32.344Z",
+        "reason": "It walks through authenticating to the Administration API and calling it to manage environments, which is the subject of this section.",
+        "at": "2026-11-30T00:45:58.313Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/4023@f0006a98cceaf4ac": {
+      "post/aardvarklabs-blog/3998@3aa022c0182ce356": {
         "verdict": "keep",
-        "reason": "A PowerShell script that automates extension deployment through the Admin Center API and tracks install status with it.",
-        "at": "2026-10-28T10:54:32.344Z",
+        "reason": "It shows how to install, monitor and uninstall extensions through Admin Center API endpoints.",
+        "at": "2026-11-30T00:45:58.313Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8313@e54345293faf48ea": {
+      "post/demiliani-com/17696@2de48aff72904bf3": {
         "verdict": "keep",
-        "reason": "Covers PTE deployment operations that the Admin Center API now exposes for automation, including the S2S upload changes.",
-        "at": "2026-10-28T10:54:32.344Z",
+        "reason": "YAMPI is an open-source tool that automates admin tasks through the Admin Center API, including deploying per-tenant extensions.",
+        "at": "2026-11-30T00:45:58.313Z",
         "v": 2
       },
-      "video/669rJN75L2g@a1e290e078051c6a": {
+      "post/thinkaboutit-be/8313@77b7b0c3d19ae3a3": {
         "verdict": "keep",
-        "reason": "Demonstrates the tenant discovery and manageable tenants endpoints, plus S2S authentication for the Admin Center API.",
-        "at": "2026-10-28T10:54:32.344Z",
+        "reason": "It covers per-tenant extension deployment through the Admin Center, including the Admin Center API operations for automating it, so it is related enough to keep.",
+        "at": "2026-11-30T00:45:58.313Z",
+        "v": 2
+      },
+      "video/669rJN75L2g@43fdd1d3ced0ecc1": {
+        "verdict": "keep",
+        "reason": "It presents the Admin Center API's Tenant Discovery and Manageable Tenants endpoints and server-to-server sign-in for the API.",
+        "at": "2026-11-30T00:45:58.313Z",
         "v": 2
       }
     },
@@ -10413,34 +10491,52 @@
       }
     },
     "topic/dev-itpro/integration": {
-      "post/demiliani-com/13215@b33389a4c90d9af4": {
+      "post/demiliani-com/13215@5b88d2b04e82099c": {
         "verdict": "keep",
-        "reason": "Part of the post covers integration architecture, recommending APIs and events instead of database connections or polling, which matches the section's web services and events topics.",
-        "at": "2026-11-24T01:03:07.920Z",
+        "reason": "Discusses integration architecture in Business Central SaaS, recommending APIs and events over database connections.",
+        "at": "2026-11-30T00:45:55.401Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/11401@dcbeaf0ba3bf5dbf": {
+        "verdict": "drop",
+        "reason": "About an Azure DevOps MCP server for project management, not about integrating Business Central.",
+        "at": "2026-11-30T00:45:55.401Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3190647871313162275@6c07339aaa089f20": {
         "verdict": "drop",
-        "reason": "A conference announcement that does not explain or discuss any Business Central integration capability.",
-        "at": "2026-11-24T01:03:07.920Z",
+        "reason": "A conference announcement with no integration content.",
+        "at": "2026-11-30T00:45:55.401Z",
         "v": 2
       },
-      "post/yzhums-com/75614@709f19672ab74996": {
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-41-line-separator-in-data-exchange-definition/@db3f1d96a5b6bc0c": {
         "verdict": "drop",
-        "reason": "About Microsoft's release roadmap process, not about integrating Business Central with other systems.",
-        "at": "2026-11-24T01:03:07.920Z",
+        "reason": "A data exchange definition setup tip for file imports, which is application setup and not one of this section's integration topics.",
+        "at": "2026-11-30T00:45:55.401Z",
         "v": 2
       },
-      "video/gAzmWJg9Z5g@13b9a6c2d94bb58a": {
+      "video/aXM5Kuo3DHM@33b2c9d8de23c462": {
         "verdict": "keep",
-        "reason": "Walks through the integration overview documentation and its subtopics: Microsoft 365, Power Platform, Dataverse, Azure and web services.",
-        "at": "2026-11-24T01:03:07.920Z",
+        "reason": "Shows the SFTP client in AL for exchanging files with external systems, a form of integrating with external services.",
+        "at": "2026-11-30T00:45:55.401Z",
+        "v": 2
+      },
+      "video/oN0XfuCe6Qg@686a11cf41320fd0": {
+        "verdict": "keep",
+        "reason": "Covers the External File Storage module connecting Business Central to Azure Blob Storage and other external stores.",
+        "at": "2026-11-30T00:45:55.401Z",
+        "v": 2
+      },
+      "video/qqWj_2uM0ek@6ccf2d6124c71eff": {
+        "verdict": "drop",
+        "reason": "General GitOps and Kubernetes infrastructure content with nothing on Business Central integration.",
+        "at": "2026-11-30T00:45:55.401Z",
         "v": 2
       },
       "video/xqwJTCPD9tA@238bec66ecccec25": {
         "verdict": "keep",
-        "reason": "Covers integration design patterns in Business Central, including webhooks, business events, polling, idempotency and integration message tables.",
-        "at": "2026-11-24T01:03:07.920Z",
+        "reason": "Directly covers designing Business Central integrations with webhooks, business events, polling and message patterns.",
+        "at": "2026-11-30T00:45:55.401Z",
         "v": 2
       }
     },

@@ -1,0 +1,67 @@
+{
+  "id": "change/bcapps-prs/14598",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Corporate card transactions as expense report lines",
+  "url": "https://github.com/microsoft/BCApps/pull/14598",
+  "published_at": "2026-11-29T17:54:45Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T00:15:18.424Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T00:15:59.982Z",
+      "change_class": "code",
+      "files": 45,
+      "al": 34,
+      "objects": 20,
+      "unjoined": 14
+    },
+    "extracted": {
+      "at": "2026-11-30T00:16:12.667Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.011785
+    },
+    "linked": {
+      "at": "2026-11-30T00:16:12.873Z",
+      "objects": 20,
+      "unjoined": 14,
+      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0"
+    },
+    "published": {
+      "at": "2026-11-30T00:16:12.926Z",
+      "path": "content/changes/bcapps/14598.md"
+    }
+  },
+  "input_hash": "4d60d10920084a35a6231e5a0ffbd0577b0c399e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14598,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+    "author": "claudiuciumedean",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "ExpenseManagement",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent corporate card transactions as expense report lines"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "48de10407ff0d65e444434b522438812ed19006ed45ec06f21cfbb3f73ade3bf",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T00:46:36.165Z"
+  }
+}

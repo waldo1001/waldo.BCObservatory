@@ -7722,7 +7722,7 @@
 {"s":"change/bcapps/10046","t":"object/table/5447","type":"changes","w":2}
 {"s":"change/bcapps/10046","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/10046","t":"source/bcapps-prs","type":"relates","w":1}
-{"s":"change/bcapps/10046","t":"topic/dev-itpro/administration/automation-api/extension","type":"relates","w":1}
+{"s":"change/bcapps/10046","t":"topic/dev-itpro/administration/admin-center/admin-center-api","type":"relates","w":1}
 {"s":"change/bcapps/10046","t":"topic/dev-itpro/development/extension-lifecycle/deploying-and-installing","type":"relates","w":1}
 {"s":"change/bcapps/10046","t":"topic/dev-itpro/development/extension-lifecycle/deprecating-code","type":"relates","w":1}
 {"s":"change/bcapps/10047","t":"object/table/31075-cz","type":"changes","w":2}
@@ -13125,6 +13125,7 @@
 {"s":"change/bcapps/13015","t":"object/table/21","type":"changes","w":2}
 {"s":"change/bcapps/13015","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13015","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13015","t":"topic/business-central/business-functionality/finance/working-with-value-added-tax-vat","type":"relates","w":1}
 {"s":"change/bcapps/13052","t":"object/codeunit/30471-ca","type":"changes","w":2}
 {"s":"change/bcapps/13052","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13052","t":"source/bcapps-prs","type":"relates","w":1}
@@ -13326,6 +13327,7 @@
 {"s":"change/bcapps/13200","t":"object/table/39","type":"changes","w":2}
 {"s":"change/bcapps/13200","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13200","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13200","t":"topic/business-central/business-functionality/purchasing","type":"relates","w":1}
 {"s":"change/bcapps/13200","t":"topic/business-central/business-functionality/quality-management","type":"relates","w":1}
 {"s":"change/bcapps/13201","t":"object/codeunit/3999","type":"changes","w":2}
 {"s":"change/bcapps/13201","t":"object/table/7340","type":"changes","w":2}
@@ -13959,6 +13961,7 @@
 {"s":"change/bcapps/13671","t":"object/table/6929","type":"changes","w":2}
 {"s":"change/bcapps/13671","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13671","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13671","t":"topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview","type":"relates","w":1}
 {"s":"change/bcapps/13672","t":"object/page/6991","type":"changes","w":2}
 {"s":"change/bcapps/13672","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13672","t":"source/bcapps-prs","type":"relates","w":1}
@@ -13989,6 +13992,7 @@
 {"s":"change/bcapps/13674","t":"object/table/6930","type":"changes","w":2}
 {"s":"change/bcapps/13674","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13674","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13674","t":"topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview","type":"relates","w":1}
 {"s":"change/bcapps/13676","t":"object/table/21","type":"changes","w":2}
 {"s":"change/bcapps/13676","t":"object/table/25","type":"changes","w":2}
 {"s":"change/bcapps/13676","t":"source/bcapps-prs","type":"authored","w":1}
@@ -14436,12 +14440,14 @@
 {"s":"change/bcapps/13811","t":"object/page/4359","type":"changes","w":2}
 {"s":"change/bcapps/13811","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13811","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13811","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"relates","w":1}
 {"s":"change/bcapps/13813","t":"object/codeunit/31247-cz","type":"changes","w":2}
 {"s":"change/bcapps/13813","t":"object/codeunit/5611","type":"changes","w":2}
 {"s":"change/bcapps/13813","t":"object/pageextension/31249-cz","type":"changes","w":2}
 {"s":"change/bcapps/13813","t":"object/tableextension/31249-cz","type":"changes","w":2}
 {"s":"change/bcapps/13813","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13813","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13813","t":"topic/business-central/business-functionality/fixed-assets","type":"relates","w":1}
 {"s":"change/bcapps/13820","t":"object/codeunit/10671-no","type":"changes","w":2}
 {"s":"change/bcapps/13820","t":"object/codeunit/10692-no","type":"changes","w":2}
 {"s":"change/bcapps/13820","t":"object/page/10677-no","type":"changes","w":2}
@@ -14471,6 +14477,7 @@
 {"s":"change/bcapps/13831","t":"object/table/4353","type":"changes","w":2}
 {"s":"change/bcapps/13831","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13831","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13831","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"relates","w":1}
 {"s":"change/bcapps/13854","t":"object/page/315","type":"changes","w":2}
 {"s":"change/bcapps/13854","t":"object/report/11","type":"changes","w":2}
 {"s":"change/bcapps/13854","t":"source/bcapps-prs","type":"authored","w":1}
@@ -14503,6 +14510,7 @@
 {"s":"change/bcapps/13885","t":"object/codeunit/80","type":"changes","w":2}
 {"s":"change/bcapps/13885","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/13885","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/13885","t":"topic/business-central/business-functionality/sales","type":"relates","w":1}
 {"s":"change/bcapps/13893","t":"object/page/8704","type":"changes","w":2}
 {"s":"change/bcapps/13893","t":"object/page/8705","type":"changes","w":2}
 {"s":"change/bcapps/13893","t":"source/bcapps-prs","type":"authored","w":1}
@@ -14731,6 +14739,8 @@
 {"s":"change/bcapps/14105","t":"object/codeunit/90","type":"changes","w":2}
 {"s":"change/bcapps/14105","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14105","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14105","t":"topic/business-central/business-functionality/project-management","type":"relates","w":1}
+{"s":"change/bcapps/14105","t":"topic/business-central/business-functionality/purchasing","type":"relates","w":1}
 {"s":"change/bcapps/14111","t":"object/pageextension/20504","type":"changes","w":2}
 {"s":"change/bcapps/14111","t":"object/permissionset/20501","type":"changes","w":2}
 {"s":"change/bcapps/14111","t":"source/bcapps-prs","type":"authored","w":1}
@@ -14869,6 +14879,7 @@
 {"s":"change/bcapps/14241","t":"object/table/6900","type":"changes","w":2}
 {"s":"change/bcapps/14241","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14241","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14241","t":"topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview","type":"relates","w":1}
 {"s":"change/bcapps/14243","t":"object/codeunit/99000854","type":"changes","w":2}
 {"s":"change/bcapps/14243","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14243","t":"source/bcapps-prs","type":"relates","w":1}
@@ -15101,6 +15112,7 @@
 {"s":"change/bcapps/14420","t":"object/codeunit/10250-ca","type":"changes","w":2}
 {"s":"change/bcapps/14420","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14420","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14420","t":"topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci","type":"relates","w":1}
 {"s":"change/bcapps/14423","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14423","t":"source/bcapps-prs","type":"relates","w":1}
 {"s":"change/bcapps/14423","t":"topic/business-central/business-functionality/finance/accounting-for-costs","type":"relates","w":1}
@@ -15116,6 +15128,7 @@
 {"s":"change/bcapps/14437","t":"object/codeunit/10692-no","type":"changes","w":2}
 {"s":"change/bcapps/14437","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14437","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14437","t":"topic/business-central/business-functionality/finance/working-with-currencies","type":"relates","w":1}
 {"s":"change/bcapps/14442","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14442","t":"source/bcapps-prs","type":"relates","w":1}
 {"s":"change/bcapps/14442","t":"topic/business-central/copilot-and-agent-capabilities/payables-agent","type":"relates","w":1}
@@ -15143,6 +15156,7 @@
 {"s":"change/bcapps/14481","t":"object/codeunit/2679","type":"changes","w":2}
 {"s":"change/bcapps/14481","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14481","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14481","t":"topic/business-central/business-functionality/finance/working-with-value-added-tax-vat","type":"relates","w":1}
 {"s":"change/bcapps/14485","t":"object/codeunit/448","type":"changes","w":2}
 {"s":"change/bcapps/14485","t":"object/table/472","type":"changes","w":2}
 {"s":"change/bcapps/14485","t":"source/bcapps-prs","type":"authored","w":1}
@@ -15188,8 +15202,10 @@
 {"s":"change/bcapps/14507","t":"object/report/11","type":"changes","w":2}
 {"s":"change/bcapps/14507","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14507","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14507","t":"topic/business-central/business-functionality/finance/working-with-value-added-tax-vat","type":"relates","w":1}
 {"s":"change/bcapps/14527","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14527","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14527","t":"topic/business-central/business-functionality/expense-management-preview/understand-expense-agent","type":"relates","w":1}
 {"s":"change/bcapps/14528","t":"object/codeunit/6902","type":"changes","w":2}
 {"s":"change/bcapps/14528","t":"object/codeunit/6906","type":"changes","w":2}
 {"s":"change/bcapps/14528","t":"object/codeunit/6925","type":"changes","w":2}
@@ -15226,17 +15242,46 @@
 {"s":"change/bcapps/14528","t":"object/tableextension/6902","type":"changes","w":2}
 {"s":"change/bcapps/14528","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14528","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14528","t":"topic/business-central/copilot-and-agent-capabilities/expense-agent-preview","type":"relates","w":1}
 {"s":"change/bcapps/14534","t":"object/codeunit/10807-fr","type":"changes","w":2}
 {"s":"change/bcapps/14534","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14534","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14534","t":"topic/business-central/business-functionality/sales","type":"relates","w":1}
 {"s":"change/bcapps/14541","t":"object/codeunit/6941","type":"changes","w":2}
 {"s":"change/bcapps/14541","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14541","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14541","t":"topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview","type":"relates","w":1}
 {"s":"change/bcapps/14578","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14578","t":"source/bcapps-prs","type":"relates","w":1}
 {"s":"change/bcapps/14579","t":"object/codeunit/2679","type":"changes","w":2}
 {"s":"change/bcapps/14579","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14579","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14579","t":"topic/business-central/business-functionality/finance/accounting-for-costs","type":"relates","w":1}
+{"s":"change/bcapps/14579","t":"topic/business-central/business-functionality/finance/working-with-value-added-tax-vat/set-up-vat","type":"relates","w":1}
+{"s":"change/bcapps/14579","t":"topic/business-central/business-functionality/finance/working-with-value-added-tax-vat","type":"relates","w":1}
+{"s":"change/bcapps/14598","t":"object/codeunit/6902","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/codeunit/6950","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/codeunit/6980","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/codeunit/6983","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/codeunit/6989","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/page/6918","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/page/6927","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/page/6928","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/page/6961","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/page/6988","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/page/6999","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/permissionset/6904","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/permissionset/6906","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/permissionset/6907","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/permissionset/6952","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/permissionset/6953","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/table/6900","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/table/6907","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/table/6918","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"object/table/6922","type":"changes","w":2}
+{"s":"change/bcapps/14598","t":"source/bcapps-prs","type":"authored","w":1}
+{"s":"change/bcapps/14598","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14598","t":"topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview","type":"relates","w":1}
 {"s":"change/bcapps/14619","t":"object/codeunit/48528","type":"changes","w":2}
 {"s":"change/bcapps/14619","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14619","t":"source/bcapps-prs","type":"relates","w":1}
@@ -15245,12 +15290,14 @@
 {"s":"change/bcapps/14623","t":"object/codeunit/4315","type":"changes","w":2}
 {"s":"change/bcapps/14623","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14623","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14623","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"relates","w":1}
 {"s":"change/bcapps/14650","t":"object/page/6181","type":"changes","w":2}
 {"s":"change/bcapps/14650","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14650","t":"source/bcapps-prs","type":"relates","w":1}
 {"s":"change/bcapps/14650","t":"topic/dev-itpro/integration/web-services","type":"relates","w":1}
 {"s":"change/bcapps/14651","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/14651","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/14651","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"relates","w":1}
 {"s":"change/bcapps/5833","t":"object/codeunit/4580","type":"changes","w":2}
 {"s":"change/bcapps/5833","t":"object/codeunit/4608","type":"changes","w":2}
 {"s":"change/bcapps/5833","t":"object/codeunit/4609","type":"changes","w":2}
@@ -17859,7 +17906,7 @@
 {"s":"change/bcapps/9784","t":"object/codeunit/11039-de","type":"changes","w":2}
 {"s":"change/bcapps/9784","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9784","t":"source/bcapps-prs","type":"relates","w":1}
-{"s":"change/bcapps/9784","t":"topic/dev-itpro/integration/web-services","type":"relates","w":1}
+{"s":"change/bcapps/9784","t":"topic/dev-itpro/integration","type":"relates","w":1}
 {"s":"change/bcapps/9787","t":"object/codeunit/20506","type":"changes","w":2}
 {"s":"change/bcapps/9787","t":"object/pageextension/20506","type":"changes","w":2}
 {"s":"change/bcapps/9787","t":"source/bcapps-prs","type":"authored","w":1}
@@ -17886,10 +17933,13 @@
 {"s":"change/bcapps/9792","t":"object/tableextension/11042-de","type":"changes","w":2}
 {"s":"change/bcapps/9792","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9792","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/9792","t":"topic/business-central/business-functionality/local-functionality/france","type":"relates","w":1}
+{"s":"change/bcapps/9792","t":"topic/business-central/business-functionality/local-functionality/germany","type":"relates","w":1}
+{"s":"change/bcapps/9792","t":"topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview","type":"relates","w":1}
 {"s":"change/bcapps/9796","t":"object/codeunit/6140","type":"changes","w":2}
 {"s":"change/bcapps/9796","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9796","t":"source/bcapps-prs","type":"relates","w":1}
-{"s":"change/bcapps/9796","t":"topic/dev-itpro/integration/web-services","type":"relates","w":1}
+{"s":"change/bcapps/9796","t":"topic/dev-itpro/integration","type":"relates","w":1}
 {"s":"change/bcapps/9797","t":"object/report/20501","type":"changes","w":2}
 {"s":"change/bcapps/9797","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9797","t":"source/bcapps-prs","type":"relates","w":1}
@@ -18347,6 +18397,7 @@
 {"s":"change/bcapps/9860","t":"object/tableextension/6536","type":"changes","w":2}
 {"s":"change/bcapps/9860","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9860","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/9860","t":"topic/business-central/business-functionality/finance/manage-inventory-costs","type":"relates","w":1}
 {"s":"change/bcapps/9863","t":"object/codeunit/90","type":"changes","w":2}
 {"s":"change/bcapps/9863","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9863","t":"source/bcapps-prs","type":"relates","w":1}
@@ -18371,7 +18422,7 @@
 {"s":"change/bcapps/9872","t":"object/codeunit/6173","type":"changes","w":2}
 {"s":"change/bcapps/9872","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9872","t":"source/bcapps-prs","type":"relates","w":1}
-{"s":"change/bcapps/9872","t":"topic/dev-itpro/integration/web-services","type":"relates","w":1}
+{"s":"change/bcapps/9872","t":"topic/dev-itpro/integration","type":"relates","w":1}
 {"s":"change/bcapps/9876","t":"object/codeunit/8026","type":"changes","w":2}
 {"s":"change/bcapps/9876","t":"object/codeunit/8033","type":"changes","w":2}
 {"s":"change/bcapps/9876","t":"object/codeunit/8035","type":"changes","w":2}
@@ -18805,6 +18856,7 @@
 {"s":"change/bcapps/9952","t":"object/page/9402-gb","type":"changes","w":2}
 {"s":"change/bcapps/9952","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9952","t":"source/bcapps-prs","type":"relates","w":1}
+{"s":"change/bcapps/9952","t":"topic/dev-itpro/integration/integrating-with-shopify","type":"relates","w":1}
 {"s":"change/bcapps/9953","t":"object/codeunit/20353","type":"changes","w":2}
 {"s":"change/bcapps/9953","t":"object/codeunit/20422","type":"changes","w":2}
 {"s":"change/bcapps/9953","t":"object/codeunit/2515","type":"changes","w":2}
@@ -18842,7 +18894,7 @@
 {"s":"change/bcapps/9955","t":"object/codeunit/13916-de","type":"changes","w":2}
 {"s":"change/bcapps/9955","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9955","t":"source/bcapps-prs","type":"relates","w":1}
-{"s":"change/bcapps/9955","t":"topic/business-central/business-functionality/local-functionality/germany/general","type":"relates","w":1}
+{"s":"change/bcapps/9955","t":"topic/business-central/business-functionality/local-functionality/germany","type":"relates","w":1}
 {"s":"change/bcapps/9958","t":"object/report/4","type":"changes","w":2}
 {"s":"change/bcapps/9958","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9958","t":"source/bcapps-prs","type":"relates","w":1}
@@ -18851,7 +18903,7 @@
 {"s":"change/bcapps/9959","t":"object/report/30116","type":"changes","w":2}
 {"s":"change/bcapps/9959","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9959","t":"source/bcapps-prs","type":"relates","w":1}
-{"s":"change/bcapps/9959","t":"topic/dev-itpro/integration/integrating-with-shopify","type":"relates","w":1}
+{"s":"change/bcapps/9959","t":"topic/business-central/business-functionality/online-store-with-shopify","type":"relates","w":1}
 {"s":"change/bcapps/9960","t":"object/report/292","type":"changes","w":2}
 {"s":"change/bcapps/9960","t":"source/bcapps-prs","type":"authored","w":1}
 {"s":"change/bcapps/9960","t":"source/bcapps-prs","type":"relates","w":1}
@@ -18978,7 +19030,6 @@
 {"s":"change/bcquality/100","t":"guideline/microsoft/skills/review/al-web-services-review","type":"relates","w":1}
 {"s":"change/bcquality/100","t":"source/bcquality-prs","type":"authored","w":1}
 {"s":"change/bcquality/100","t":"source/bcquality-prs","type":"relates","w":1}
-{"s":"change/bcquality/100","t":"topic/dev-itpro/development/extensibility/developing-client-add-ins","type":"relates","w":1}
 {"s":"change/bcquality/100","t":"topic/dev-itpro/integration/web-services/apis","type":"relates","w":1}
 {"s":"change/bcquality/101","t":"guideline/microsoft/skills/review/al-style-review","type":"relates","w":1}
 {"s":"change/bcquality/101","t":"source/bcquality-prs","type":"authored","w":1}
@@ -20325,6 +20376,7 @@
 {"s":"feature/573318","t":"video/2N2NhNH7dsk","type":"demonstrates","w":2}
 {"s":"feature/573318","t":"video/qj0VHB2Pmvc","type":"demonstrates","w":2}
 {"s":"feature/573319","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/573319","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"feature/573319","t":"video/ZpzZ6El8GXY","type":"demonstrates","w":2}
 {"s":"feature/573320","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573320","t":"video/-vdhfNMNZQk","type":"demonstrates","w":2}
@@ -20336,6 +20388,7 @@
 {"s":"feature/573322","t":"source/yt-saurav","type":"demonstrates","w":1}
 {"s":"feature/573322","t":"video/H7R_m8Ue38g","type":"demonstrates","w":2}
 {"s":"feature/573322","t":"video/Sh3ySQSTw-o","type":"demonstrates","w":2}
+{"s":"feature/573322","t":"video/YbuO1n_Lqj0","type":"demonstrates","w":2}
 {"s":"feature/573322","t":"video/ZpzZ6El8GXY","type":"demonstrates","w":2}
 {"s":"feature/573323","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573323","t":"video/qj0VHB2Pmvc","type":"demonstrates","w":2}
@@ -20395,12 +20448,8 @@
 {"s":"feature/573341","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573341","t":"video/B-pxLlb-UN0","type":"demonstrates","w":2}
 {"s":"feature/573342","t":"source/yt-microsoft","type":"demonstrates","w":1}
-{"s":"feature/573342","t":"video/BwBR8JwwQa4","type":"demonstrates","w":2}
-{"s":"feature/573342","t":"video/gy_6QnFpiEw","type":"demonstrates","w":2}
-{"s":"feature/573342","t":"video/VjYMhjjc3uw","type":"demonstrates","w":2}
 {"s":"feature/573342","t":"video/YSDfDjrMUb0","type":"demonstrates","w":2}
 {"s":"feature/573343","t":"source/yt-microsoft","type":"demonstrates","w":1}
-{"s":"feature/573343","t":"video/B-pxLlb-UN0","type":"demonstrates","w":2}
 {"s":"feature/573343","t":"video/YSDfDjrMUb0","type":"demonstrates","w":2}
 {"s":"feature/573344","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573344","t":"video/YSDfDjrMUb0","type":"demonstrates","w":2}
@@ -20464,6 +20513,7 @@
 {"s":"feature/573371","t":"source/yt-saurav","type":"demonstrates","w":1}
 {"s":"feature/573371","t":"video/wS1wVBhNafk","type":"demonstrates","w":2}
 {"s":"feature/573374","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/573374","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"feature/573374","t":"video/t_UXxbvgnHY","type":"demonstrates","w":2}
 {"s":"feature/573375","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573375","t":"video/Sc8eGyMkBTA","type":"demonstrates","w":2}
@@ -20477,6 +20527,8 @@
 {"s":"feature/573379","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573379","t":"video/lqVWc-Yuots","type":"demonstrates","w":2}
 {"s":"feature/573379","t":"video/t_UXxbvgnHY","type":"demonstrates","w":2}
+{"s":"feature/573384","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/573384","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"feature/573605","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/573605","t":"video/M0IzeLSn7qU","type":"demonstrates","w":2}
 {"s":"feature/573605","t":"video/P1V4jy08YM8","type":"demonstrates","w":2}
@@ -20500,8 +20552,12 @@
 {"s":"feature/574126","t":"video/kOCiyVql0go","type":"demonstrates","w":2}
 {"s":"feature/574128","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/574128","t":"video/5OZ0g5IgC8Q","type":"demonstrates","w":2}
+{"s":"feature/574128","t":"video/YSDfDjrMUb0","type":"demonstrates","w":2}
 {"s":"feature/576776","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/576776","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"feature/576776","t":"video/OvI9jaA1mJY","type":"demonstrates","w":2}
+{"s":"feature/576777","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/576777","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"feature/576789","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/576789","t":"video/4HE3BBCcV84","type":"demonstrates","w":2}
 {"s":"feature/576789","t":"video/UIL8ej7mSKQ","type":"demonstrates","w":2}
@@ -20514,10 +20570,7 @@
 {"s":"feature/576832","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/576832","t":"video/07G7aC14Y_w","type":"demonstrates","w":2}
 {"s":"feature/576832","t":"video/N_J1HB_fUCM","type":"demonstrates","w":2}
-{"s":"feature/576836","t":"source/yt-microsoft","type":"demonstrates","w":1}
-{"s":"feature/576836","t":"video/YSDfDjrMUb0","type":"demonstrates","w":2}
 {"s":"feature/576841","t":"source/yt-microsoft","type":"demonstrates","w":1}
-{"s":"feature/576841","t":"video/2u5_F9Ztt7U","type":"demonstrates","w":2}
 {"s":"feature/576841","t":"video/YbuO1n_Lqj0","type":"demonstrates","w":2}
 {"s":"feature/576844","t":"source/yt-microsoft","type":"demonstrates","w":1}
 {"s":"feature/576844","t":"video/Cj_n5x3gN_Y","type":"demonstrates","w":2}
@@ -20547,9 +20600,12 @@
 {"s":"feature/578068","t":"source/yt-areopa","type":"demonstrates","w":1}
 {"s":"feature/578068","t":"source/yt-mibuso","type":"demonstrates","w":1}
 {"s":"feature/578068","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/578068","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"feature/578068","t":"video/MNwTt06ZxwY","type":"demonstrates","w":2}
 {"s":"feature/578068","t":"video/nbGw2g3KMXI","type":"demonstrates","w":2}
 {"s":"feature/578068","t":"video/Vq9Nk6_uxmQ","type":"demonstrates","w":2}
+{"s":"feature/579980","t":"source/yt-microsoft","type":"demonstrates","w":1}
+{"s":"feature/579980","t":"video/_JkZCp64jNw","type":"demonstrates","w":2}
 {"s":"guideline/microsoft/knowledge/breaking-changes/prefer-email-module","t":"object/codeunit/8904","type":"mentions","w":1}
 {"s":"guideline/microsoft/knowledge/breaking-changes/prefer-email-module","t":"object/enum/8890","type":"mentions","w":1}
 {"s":"guideline/microsoft/knowledge/data-modeling/activate-new-price-calculation-handler-via-onfindsupportedsetup","t":"object/codeunit/7001","type":"mentions","w":1}
@@ -31784,7 +31840,6 @@
 {"s":"object/codeunit/4100","t":"post/yzhums-com/64042","type":"mentions","w":1}
 {"s":"object/codeunit/4100","t":"post/yzhums-com/65522","type":"mentions","w":1}
 {"s":"object/codeunit/4100","t":"post/yzhums-com/68624","type":"mentions","w":1}
-{"s":"object/codeunit/4100","t":"post/yzhums-com/68656","type":"mentions","w":1}
 {"s":"object/codeunit/4110","t":"post/duiliotacconi-com/2117","type":"discusses","w":1}
 {"s":"object/codeunit/4110","t":"post/duiliotacconi-com/2117","type":"mentions","w":1}
 {"s":"object/codeunit/4111","t":"post/duiliotacconi-com/2117","type":"discusses","w":1}
@@ -60580,8 +60635,6 @@
 {"s":"post/aardvarklabs-blog/1816","t":"video/UgagVZVKCso","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1816","t":"video/ytYKvn2MiGs","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1818","t":"post/gerardorenteria-blog/12682","type":"relates","w":0.5}
-{"s":"post/aardvarklabs-blog/1818","t":"post/thinkaboutit-be/7797","type":"relates","w":0.5}
-{"s":"post/aardvarklabs-blog/1818","t":"post/thinkaboutit-be/7977","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1818","t":"post/yzhums-com/72611","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1818","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/1818","t":"source/aardvarklabs-blog","type":"discusses","w":1}
@@ -60608,6 +60661,7 @@
 {"s":"post/aardvarklabs-blog/1824","t":"post/bccaptain-com-au/https-bccaptain-com-au-2026-10-24-bc-word-layout-mcp-formatting-and-templates--6e7f748c9c","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1824","t":"post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-67-reset-page-number-in-rdlc--4fc41d0f62","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1824","t":"post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/1824","t":"post/yzhums-com/69812","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1824","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/1824","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/1824","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"discusses","w":1}
@@ -60616,7 +60670,7 @@
 {"s":"post/aardvarklabs-blog/1824","t":"video/6zj34hjbpGU","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1826","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/1826","t":"source/aardvarklabs-blog","type":"discusses","w":1}
-{"s":"post/aardvarklabs-blog/1826","t":"topic/dev-itpro/integration/web-services","type":"discusses","w":1}
+{"s":"post/aardvarklabs-blog/1826","t":"topic/dev-itpro/development/programming-in-the-al-language/tables-and-data","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/1826","t":"video/sk5CaXnvvng","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1826","t":"video/VpNQ-CYNrkM","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/1891","t":"post/aardvarklabs-blog/2467","type":"relates","w":0.5}
@@ -60712,7 +60766,6 @@
 {"s":"post/aardvarklabs-blog/2202","t":"post/yzhums-com/74458","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/2202","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/2202","t":"source/aardvarklabs-blog","type":"discusses","w":1}
-{"s":"post/aardvarklabs-blog/2202","t":"topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/importing-and-exporting-data","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/2204","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/2204","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/2253","t":"source/aardvarklabs-blog","type":"authored","w":1}
@@ -60856,6 +60909,7 @@
 {"s":"post/aardvarklabs-blog/2759","t":"video/ytYKvn2MiGs","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/2812","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/2812","t":"source/aardvarklabs-blog","type":"discusses","w":1}
+{"s":"post/aardvarklabs-blog/2812","t":"topic/dev-itpro/development/programming-in-the-al-language/calling-external-services","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/2816","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/2816","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/2816","t":"video/7SSNcUMFtCw","type":"relates","w":0.5}
@@ -60972,6 +61026,7 @@
 {"s":"post/aardvarklabs-blog/3060","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/3081","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/3081","t":"source/aardvarklabs-blog","type":"discusses","w":1}
+{"s":"post/aardvarklabs-blog/3097","t":"post/aardvarklabs-blog/4198","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3097","t":"post/bertverbeek-nl/1219","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3097","t":"post/bertverbeek-nl/1237","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3097","t":"post/bertverbeek-nl/1272","type":"relates","w":0.5}
@@ -60982,7 +61037,6 @@
 {"s":"post/aardvarklabs-blog/3097","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/3097","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/3097","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"post/aardvarklabs-blog/3097","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3099","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/3099","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/3118","t":"post/aardvarklabs-blog/3267","type":"relates","w":0.5}
@@ -61056,6 +61110,7 @@
 {"s":"post/aardvarklabs-blog/3315","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/3315","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/3315","t":"topic/dev-itpro/development/troubleshooting","type":"discusses","w":1}
+{"s":"post/aardvarklabs-blog/3348","t":"post/aardvarklabs-blog/4198","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3348","t":"post/bertverbeek-nl/1219","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3348","t":"post/bertverbeek-nl/1237","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/3348","t":"post/bertverbeek-nl/1272","type":"relates","w":0.5}
@@ -61321,9 +61376,27 @@
 {"s":"post/aardvarklabs-blog/4177","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/4177","t":"topic/dev-itpro/development","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/4177","t":"video/mnxOSl1Y9PI","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/bertverbeek-nl/1219","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/bertverbeek-nl/1237","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/bertverbeek-nl/1272","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/bertverbeek-nl/1290","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/demiliani-com/12644","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/kauffmann-nl/8436","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/yzhums-com/70502","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"post/yzhums-com/74431","type":"relates","w":0.5}
 {"s":"post/aardvarklabs-blog/4198","t":"source/aardvarklabs-blog","type":"authored","w":1}
 {"s":"post/aardvarklabs-blog/4198","t":"source/aardvarklabs-blog","type":"discusses","w":1}
 {"s":"post/aardvarklabs-blog/4198","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"discusses","w":1}
+{"s":"post/aardvarklabs-blog/4198","t":"video/1IIlArcHpOY","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/jWqjDTbqjeE","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/MNwTt06ZxwY","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/moPzf04Mwlc","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/V4zCPAsYi_Y","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/Vq9Nk6_uxmQ","type":"relates","w":0.5}
+{"s":"post/aardvarklabs-blog/4198","t":"video/WFAZLsUTk20","type":"relates","w":0.5}
 {"s":"post/bccaptain-com-au/https-bccaptain-com-au-2026-04-27-im-back-and-its-going-to-be-a-busy-few-months--f03ed9d8b6","t":"source/bccaptain-com-au","type":"authored","w":1}
 {"s":"post/bccaptain-com-au/https-bccaptain-com-au-2026-04-27-im-back-and-its-going-to-be-a-busy-few-months--f03ed9d8b6","t":"source/bccaptain-com-au","type":"discusses","w":1}
 {"s":"post/bccaptain-com-au/https-bccaptain-com-au-2026-08-04-bc-word-layout-mcp-introduction--cb610a83ff","t":"post/bccaptain-com-au/https-bccaptain-com-au-2026-08-06-bc-word-layout-mcp-first-layout--f9e5ef983f","type":"relates","w":0.5}
@@ -61916,7 +61989,6 @@
 {"s":"post/demiliani-com/12644","t":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-al","type":"discusses","w":1}
 {"s":"post/demiliani-com/12644","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"discusses","w":1}
 {"s":"post/demiliani-com/12644","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"post/demiliani-com/12644","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"post/demiliani-com/12659","t":"source/demiliani-com","type":"authored","w":1}
 {"s":"post/demiliani-com/12659","t":"source/demiliani-com","type":"discusses","w":1}
 {"s":"post/demiliani-com/12682","t":"source/demiliani-com","type":"authored","w":1}
@@ -62010,7 +62082,6 @@
 {"s":"post/demiliani-com/13215","t":"post/yzhums-com/75960","type":"relates","w":0.5}
 {"s":"post/demiliani-com/13215","t":"source/demiliani-com","type":"authored","w":1}
 {"s":"post/demiliani-com/13215","t":"source/demiliani-com","type":"discusses","w":1}
-{"s":"post/demiliani-com/13215","t":"topic/business-central/development-and-administration/customize-business-central","type":"discusses","w":1}
 {"s":"post/demiliani-com/13215","t":"topic/dev-itpro/integration","type":"discusses","w":1}
 {"s":"post/demiliani-com/13215","t":"video/cwCZUHgDb9Q","type":"relates","w":0.5}
 {"s":"post/demiliani-com/13215","t":"video/iHgaNJucyvI","type":"relates","w":0.5}
@@ -62370,7 +62441,6 @@
 {"s":"post/demiliani-com/17653","t":"post/yzhums-com/76419","type":"relates","w":0.5}
 {"s":"post/demiliani-com/17653","t":"source/demiliani-com","type":"authored","w":1}
 {"s":"post/demiliani-com/17653","t":"source/demiliani-com","type":"discusses","w":1}
-{"s":"post/demiliani-com/17653","t":"topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions","type":"discusses","w":1}
 {"s":"post/demiliani-com/17653","t":"topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol","type":"discusses","w":1}
 {"s":"post/demiliani-com/17653","t":"video/rm-FstU_I80","type":"relates","w":0.5}
 {"s":"post/demiliani-com/17696","t":"post/thinkaboutit-be/8313","type":"relates","w":0.5}
@@ -62874,7 +62944,6 @@
 {"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"post/jeremyvyska-com/1289","type":"relates","w":0.5}
 {"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"post/thinkaboutit-be/7877","type":"relates","w":0.5}
 {"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"post/vjeko-com/https-vjeko-com-2026-07-02-real-programmers-dont-use-pascal--7ddfc51873","type":"relates","w":0.5}
-{"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"post/yzhums-com/70502","type":"relates","w":0.5}
 {"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"source/freddysblog","type":"authored","w":1}
 {"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"source/freddysblog","type":"discusses","w":1}
 {"s":"post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"discusses","w":1}
@@ -62903,7 +62972,6 @@
 {"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/64042","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/66463","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/67489","type":"relates","w":0.5}
-{"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/68624","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/69476","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/70986","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11203","t":"post/yzhums-com/71463","type":"relates","w":0.5}
@@ -62922,7 +62990,6 @@
 {"s":"post/gerardorenteria-blog/11401","t":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11401","t":"source/gerardorenteria-blog","type":"authored","w":1}
 {"s":"post/gerardorenteria-blog/11401","t":"source/gerardorenteria-blog","type":"discusses","w":1}
-{"s":"post/gerardorenteria-blog/11401","t":"topic/dev-itpro/integration","type":"discusses","w":1}
 {"s":"post/gerardorenteria-blog/11401","t":"video/aXM5Kuo3DHM","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11401","t":"video/qqWj_2uM0ek","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/11401","t":"video/xqwJTCPD9tA","type":"relates","w":0.5}
@@ -63018,8 +63085,6 @@
 {"s":"post/gerardorenteria-blog/12557","t":"source/gerardorenteria-blog","type":"discusses","w":1}
 {"s":"post/gerardorenteria-blog/12682","t":"post/katson-com/4678","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/12682","t":"post/katson-com/5026","type":"relates","w":0.5}
-{"s":"post/gerardorenteria-blog/12682","t":"post/thinkaboutit-be/7797","type":"relates","w":0.5}
-{"s":"post/gerardorenteria-blog/12682","t":"post/thinkaboutit-be/7977","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/12682","t":"post/thinkaboutit-be/8400","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/12682","t":"post/wingate365-com/https-blog-wingate365-com-2026-02-ai-context-is-king-bc-mcp-for-mcs-html--94f99e5d2a","type":"relates","w":0.5}
 {"s":"post/gerardorenteria-blog/12682","t":"post/yzhums-com/68873","type":"relates","w":0.5}
@@ -63406,7 +63471,6 @@
 {"s":"post/kauffmann-nl/8436","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"discusses","w":1}
 {"s":"post/kauffmann-nl/8436","t":"video/DRUr4byy8xQ","type":"relates","w":0.5}
 {"s":"post/kauffmann-nl/8436","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"post/kauffmann-nl/8436","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"post/kauffmann-nl/8436","t":"video/XhO4oFmoh1M","type":"relates","w":0.5}
 {"s":"post/kauffmann-nl/8459","t":"post/stefanmaron-com/https-stefanmaron-com-posts-bcdb-restore-write-a-cloud-export-into-a-container--0d94b20d91","type":"relates","w":0.5}
 {"s":"post/kauffmann-nl/8459","t":"post/thinkaboutit-be/8379","type":"relates","w":0.5}
@@ -63445,7 +63509,6 @@
 {"s":"post/miljan-rs/698","t":"post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"post/thinkaboutit-be/8096","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"post/thinkaboutit-be/8250","type":"relates","w":0.5}
-{"s":"post/miljan-rs/698","t":"post/yzhums-com/69812","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"post/yzhums-com/76147","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"post/yzhums-com/76205","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"post/yzhums-com/76231","type":"relates","w":0.5}
@@ -63456,6 +63519,7 @@
 {"s":"post/miljan-rs/698","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"discusses","w":1}
 {"s":"post/miljan-rs/698","t":"video/-vdhfNMNZQk","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"video/1ft4o9lQzsU","type":"relates","w":0.5}
+{"s":"post/miljan-rs/698","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
 {"s":"post/miljan-rs/698","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
@@ -63640,7 +63704,6 @@
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/63559","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/65570","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/69019","type":"relates","w":0.5}
-{"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/69812","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/69896","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/70354","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"post/yzhums-com/70415","type":"relates","w":0.5}
@@ -63656,6 +63719,7 @@
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"discusses","w":1}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports","type":"discusses","w":1}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"video/-vdhfNMNZQk","type":"relates","w":0.5}
+{"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
 {"s":"post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5","t":"video/M1S2_bgLd3Q","type":"relates","w":0.5}
@@ -64084,7 +64148,6 @@
 {"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/iHgaNJucyvI","type":"relates","w":0.5}
 {"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/ijaOx9sSfkw","type":"relates","w":0.5}
 {"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/N7RE_UVeH1c","type":"relates","w":0.5}
-{"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/qmLVKyHRhNc","type":"relates","w":0.5}
 {"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/Rh1AFX9A1x4","type":"relates","w":0.5}
 {"s":"post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72","t":"video/ZpzZ6El8GXY","type":"relates","w":0.5}
@@ -64626,7 +64689,6 @@
 {"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-39-troubleshoot-connectivity--d8ef6b6dba","t":"source/thatnavguy-com","type":"discusses","w":1}
 {"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","t":"source/thatnavguy-com","type":"authored","w":1}
 {"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","t":"source/thatnavguy-com","type":"discusses","w":1}
-{"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","t":"topic/dev-itpro/integration","type":"discusses","w":1}
 {"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","t":"video/aXM5Kuo3DHM","type":"relates","w":0.5}
 {"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","t":"video/qqWj_2uM0ek","type":"relates","w":0.5}
 {"s":"post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-41-line-separator-in-data-exchange-definition--3a4ec8c135","t":"video/xqwJTCPD9tA","type":"relates","w":0.5}
@@ -65461,6 +65523,7 @@
 {"s":"post/thinkaboutit-be/7181","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/7197","t":"source/thinkaboutit-be","type":"authored","w":1}
 {"s":"post/thinkaboutit-be/7197","t":"source/thinkaboutit-be","type":"discusses","w":1}
+{"s":"post/thinkaboutit-be/7197","t":"topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi/report-creator","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/7226","t":"post/thinkaboutit-be/7753","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7226","t":"post/thinkaboutit-be/7943","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7226","t":"post/thinkaboutit-be/7995","type":"relates","w":0.5}
@@ -65474,6 +65537,7 @@
 {"s":"post/thinkaboutit-be/7226","t":"video/kOCiyVql0go","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7233","t":"source/thinkaboutit-be","type":"authored","w":1}
 {"s":"post/thinkaboutit-be/7233","t":"source/thinkaboutit-be","type":"discusses","w":1}
+{"s":"post/thinkaboutit-be/7233","t":"topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi/report-creator","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/7266","t":"source/thinkaboutit-be","type":"authored","w":1}
 {"s":"post/thinkaboutit-be/7266","t":"source/thinkaboutit-be","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/7266","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"discusses","w":1}
@@ -65561,7 +65625,6 @@
 {"s":"post/thinkaboutit-be/7635","t":"video/H7R_m8Ue38g","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7635","t":"video/ijaOx9sSfkw","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7635","t":"video/N7RE_UVeH1c","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/7635","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7635","t":"video/qmLVKyHRhNc","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7635","t":"video/Rh1AFX9A1x4","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7635","t":"video/ZpzZ6El8GXY","type":"relates","w":0.5}
@@ -65605,7 +65668,6 @@
 {"s":"post/thinkaboutit-be/7753","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7753","t":"video/hSJW3LiOBxg","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7753","t":"video/kOCiyVql0go","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/7797","t":"post/thinkaboutit-be/7977","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"post/wingate365-com/https-blog-wingate365-com-2025-12-bc-community-2025-wrapped-blogs-videos-html--2d9bff194b","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"post/yzhums-com/68975","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"post/yzhums-com/69476","type":"relates","w":0.5}
@@ -65617,10 +65679,8 @@
 {"s":"post/thinkaboutit-be/7797","t":"video/1QuV_vkbNVU","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"video/6dEZQlmBlyI","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"video/eDi32pS8eMo","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/7797","t":"video/GK6hM-nBYZk","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"video/q0TxpWfm9rc","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"video/q9Q1fOA0818","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/7797","t":"video/uMKLsKfKPc0","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7797","t":"video/VuULbBjzPcs","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7813","t":"post/thinkaboutit-be/8250","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7813","t":"post/thinkaboutit-be/8272","type":"relates","w":0.5}
@@ -65685,7 +65745,6 @@
 {"s":"post/thinkaboutit-be/7943","t":"post/yzhums-com/68178","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7943","t":"source/thinkaboutit-be","type":"authored","w":1}
 {"s":"post/thinkaboutit-be/7943","t":"source/thinkaboutit-be","type":"discusses","w":1}
-{"s":"post/thinkaboutit-be/7943","t":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/7943","t":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/7943","t":"video/7lxkboRGw28","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7943","t":"video/cnIJZ2Ozcxs","type":"relates","w":0.5}
@@ -65698,9 +65757,6 @@
 {"s":"post/thinkaboutit-be/7943","t":"video/VEVo5LgCGfw","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7977","t":"source/thinkaboutit-be","type":"authored","w":1}
 {"s":"post/thinkaboutit-be/7977","t":"source/thinkaboutit-be","type":"discusses","w":1}
-{"s":"post/thinkaboutit-be/7977","t":"video/6Zb7VAvLVm4","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/7977","t":"video/GK6hM-nBYZk","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/7977","t":"video/uMKLsKfKPc0","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7995","t":"post/yzhums-com/63803","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7995","t":"post/yzhums-com/74366","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/7995","t":"post/yzhums-com/74390","type":"relates","w":0.5}
@@ -65790,7 +65846,7 @@
 {"s":"post/thinkaboutit-be/8229","t":"source/thinkaboutit-be","type":"authored","w":1}
 {"s":"post/thinkaboutit-be/8229","t":"source/thinkaboutit-be","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/8229","t":"topic/dev-itpro/integration/integrating-with-microsoft-fabric","type":"discusses","w":1}
-{"s":"post/thinkaboutit-be/8250","t":"post/yzhums-com/69812","type":"relates","w":0.5}
+{"s":"post/thinkaboutit-be/8250","t":"post/yzhums-com/69019","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"post/yzhums-com/76147","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"post/yzhums-com/76205","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"post/yzhums-com/76231","type":"relates","w":0.5}
@@ -65803,6 +65859,7 @@
 {"s":"post/thinkaboutit-be/8250","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
+{"s":"post/thinkaboutit-be/8250","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"video/XLUAuUWtJDw","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8250","t":"video/z7UTBiCNOo8","type":"relates","w":0.5}
@@ -65854,7 +65911,6 @@
 {"s":"post/thinkaboutit-be/8342","t":"topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr","type":"discusses","w":1}
 {"s":"post/thinkaboutit-be/8342","t":"video/06vgkq2EXmA","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8342","t":"video/2isrH3RcSK8","type":"relates","w":0.5}
-{"s":"post/thinkaboutit-be/8342","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8342","t":"video/mhfjycxWTyY","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8342","t":"video/TSLXzbeyE7Y","type":"relates","w":0.5}
 {"s":"post/thinkaboutit-be/8342","t":"video/V7NgFOIcGgM","type":"relates","w":0.5}
@@ -66290,7 +66346,6 @@
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f","t":"post/yzhums-com/77046","type":"relates","w":0.5}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f","t":"source/wingate365-com","type":"authored","w":1}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f","t":"source/wingate365-com","type":"discusses","w":1}
-{"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f","t":"topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions","type":"discusses","w":1}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-mission-implementation-post-go-live-html--48e2b84ac2","t":"source/wingate365-com","type":"authored","w":1}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-mission-implementation-post-go-live-html--48e2b84ac2","t":"source/wingate365-com","type":"discusses","w":1}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838","t":"post/yzhums-com/57334","type":"relates","w":0.5}
@@ -66309,6 +66364,9 @@
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-07-how-ai-rebuilt-this-blog-blogger-to-hugo-in-one-sitting-html--c38ffc269c","t":"source/wingate365-com","type":"discusses","w":1}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d","t":"source/wingate365-com","type":"authored","w":1}
 {"s":"post/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d","t":"source/wingate365-com","type":"discusses","w":1}
+{"s":"post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2","t":"source/wingate365-com","type":"authored","w":1}
+{"s":"post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2","t":"source/wingate365-com","type":"discusses","w":1}
+{"s":"post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2","t":"topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol","type":"discusses","w":1}
 {"s":"post/yzhums-com/16503","t":"post/yzhums-com/77046","type":"relates","w":0.5}
 {"s":"post/yzhums-com/16503","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/16503","t":"source/yzhums-com","type":"discusses","w":1}
@@ -66864,7 +66922,6 @@
 {"s":"post/yzhums-com/64474","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/64474","t":"source/yzhums-com","type":"discusses","w":1}
 {"s":"post/yzhums-com/64474","t":"topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/access-with-microsoft-365-licenses","type":"discusses","w":1}
-{"s":"post/yzhums-com/64474","t":"topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions","type":"discusses","w":1}
 {"s":"post/yzhums-com/64474","t":"video/asSSBl8Cj34","type":"relates","w":0.5}
 {"s":"post/yzhums-com/64474","t":"video/YbuO1n_Lqj0","type":"relates","w":0.5}
 {"s":"post/yzhums-com/64478","t":"post/yzhums-com/66212","type":"relates","w":0.5}
@@ -67030,7 +67087,6 @@
 {"s":"post/yzhums-com/65533","t":"source/yzhums-com","type":"discusses","w":1}
 {"s":"post/yzhums-com/65533","t":"topic/dev-itpro/development/extension-lifecycle/deploying-and-installing","type":"discusses","w":1}
 {"s":"post/yzhums-com/65533","t":"video/JKsLjwSh0SQ","type":"relates","w":0.5}
-{"s":"post/yzhums-com/65570","t":"post/yzhums-com/69019","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65570","t":"post/yzhums-com/69896","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65570","t":"post/yzhums-com/70137","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65570","t":"post/yzhums-com/70354","type":"relates","w":0.5}
@@ -67117,7 +67173,6 @@
 {"s":"post/yzhums-com/65781","t":"topic/business-central/development-and-administration/customize-business-central/customize-with-extensions","type":"discusses","w":1}
 {"s":"post/yzhums-com/65781","t":"video/06vgkq2EXmA","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65781","t":"video/2isrH3RcSK8","type":"relates","w":0.5}
-{"s":"post/yzhums-com/65781","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65781","t":"video/mhfjycxWTyY","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65781","t":"video/TSLXzbeyE7Y","type":"relates","w":0.5}
 {"s":"post/yzhums-com/65781","t":"video/V7NgFOIcGgM","type":"relates","w":0.5}
@@ -67405,7 +67460,6 @@
 {"s":"post/yzhums-com/67542","t":"video/06vgkq2EXmA","type":"relates","w":0.5}
 {"s":"post/yzhums-com/67542","t":"video/2isrH3RcSK8","type":"relates","w":0.5}
 {"s":"post/yzhums-com/67542","t":"video/58yOwN3GY2Q","type":"relates","w":0.5}
-{"s":"post/yzhums-com/67542","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/67542","t":"video/GbMjcJurkFE","type":"relates","w":0.5}
 {"s":"post/yzhums-com/67542","t":"video/IDYhxt-8ImI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/67542","t":"video/mhfjycxWTyY","type":"relates","w":0.5}
@@ -67662,9 +67716,6 @@
 {"s":"post/yzhums-com/68492","t":"video/OvI9jaA1mJY","type":"relates","w":0.5}
 {"s":"post/yzhums-com/68624","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/68624","t":"source/yzhums-com","type":"discusses","w":1}
-{"s":"post/yzhums-com/68656","t":"source/yzhums-com","type":"authored","w":1}
-{"s":"post/yzhums-com/68656","t":"source/yzhums-com","type":"discusses","w":1}
-{"s":"post/yzhums-com/68656","t":"topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/streaming-data","type":"discusses","w":1}
 {"s":"post/yzhums-com/68658","t":"post/yzhums-com/75896","type":"relates","w":0.5}
 {"s":"post/yzhums-com/68658","t":"post/yzhums-com/76388","type":"relates","w":0.5}
 {"s":"post/yzhums-com/68658","t":"source/yzhums-com","type":"authored","w":1}
@@ -67780,13 +67831,14 @@
 {"s":"post/yzhums-com/68975","t":"video/eDi32pS8eMo","type":"relates","w":0.5}
 {"s":"post/yzhums-com/68975","t":"video/VuULbBjzPcs","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69019","t":"post/yzhums-com/70137","type":"relates","w":0.5}
-{"s":"post/yzhums-com/69019","t":"post/yzhums-com/70354","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69019","t":"post/yzhums-com/70415","type":"relates","w":0.5}
-{"s":"post/yzhums-com/69019","t":"post/yzhums-com/76319","type":"relates","w":0.5}
+{"s":"post/yzhums-com/69019","t":"post/yzhums-com/76147","type":"relates","w":0.5}
+{"s":"post/yzhums-com/69019","t":"post/yzhums-com/76205","type":"relates","w":0.5}
+{"s":"post/yzhums-com/69019","t":"post/yzhums-com/76231","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69019","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/69019","t":"source/yzhums-com","type":"discusses","w":1}
-{"s":"post/yzhums-com/69019","t":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","type":"discusses","w":1}
 {"s":"post/yzhums-com/69019","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports","type":"discusses","w":1}
+{"s":"post/yzhums-com/69019","t":"video/1ft4o9lQzsU","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69023","t":"post/yzhums-com/72539","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69023","t":"post/yzhums-com/75960","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69023","t":"post/yzhums-com/77475","type":"relates","w":0.5}
@@ -67958,10 +68010,6 @@
 {"s":"post/yzhums-com/69809","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/69809","t":"source/yzhums-com","type":"discusses","w":1}
 {"s":"post/yzhums-com/69809","t":"topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie","type":"discusses","w":1}
-{"s":"post/yzhums-com/69812","t":"post/yzhums-com/76147","type":"relates","w":0.5}
-{"s":"post/yzhums-com/69812","t":"post/yzhums-com/76205","type":"relates","w":0.5}
-{"s":"post/yzhums-com/69812","t":"post/yzhums-com/76231","type":"relates","w":0.5}
-{"s":"post/yzhums-com/69812","t":"post/yzhums-com/76763","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69812","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/69812","t":"source/yzhums-com","type":"discusses","w":1}
 {"s":"post/yzhums-com/69812","t":"topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-excel","type":"discusses","w":1}
@@ -68026,7 +68074,6 @@
 {"s":"post/yzhums-com/69961","t":"video/H7R_m8Ue38g","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69961","t":"video/ijaOx9sSfkw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69961","t":"video/N7RE_UVeH1c","type":"relates","w":0.5}
-{"s":"post/yzhums-com/69961","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69961","t":"video/qmLVKyHRhNc","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69961","t":"video/Rh1AFX9A1x4","type":"relates","w":0.5}
 {"s":"post/yzhums-com/69961","t":"video/ZpzZ6El8GXY","type":"relates","w":0.5}
@@ -68910,7 +68957,6 @@
 {"s":"post/yzhums-com/74431","t":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","type":"discusses","w":1}
 {"s":"post/yzhums-com/74431","t":"video/1IIlArcHpOY","type":"relates","w":0.5}
 {"s":"post/yzhums-com/74431","t":"video/jWqjDTbqjeE","type":"relates","w":0.5}
-{"s":"post/yzhums-com/74431","t":"video/MNwTt06ZxwY","type":"relates","w":0.5}
 {"s":"post/yzhums-com/74431","t":"video/moPzf04Mwlc","type":"relates","w":0.5}
 {"s":"post/yzhums-com/74431","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/74431","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
@@ -69172,7 +69218,6 @@
 {"s":"post/yzhums-com/75811","t":"topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr","type":"discusses","w":1}
 {"s":"post/yzhums-com/75811","t":"video/06vgkq2EXmA","type":"relates","w":0.5}
 {"s":"post/yzhums-com/75811","t":"video/2isrH3RcSK8","type":"relates","w":0.5}
-{"s":"post/yzhums-com/75811","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/75811","t":"video/mhfjycxWTyY","type":"relates","w":0.5}
 {"s":"post/yzhums-com/75811","t":"video/TSLXzbeyE7Y","type":"relates","w":0.5}
 {"s":"post/yzhums-com/75811","t":"video/V7NgFOIcGgM","type":"relates","w":0.5}
@@ -69257,6 +69302,7 @@
 {"s":"post/yzhums-com/76147","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76147","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76147","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
+{"s":"post/yzhums-com/76147","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76147","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76147","t":"video/XLUAuUWtJDw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76147","t":"video/z7UTBiCNOo8","type":"relates","w":0.5}
@@ -69270,6 +69316,7 @@
 {"s":"post/yzhums-com/76205","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76205","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76205","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
+{"s":"post/yzhums-com/76205","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76205","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76205","t":"video/XLUAuUWtJDw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76205","t":"video/z7UTBiCNOo8","type":"relates","w":0.5}
@@ -69279,8 +69326,10 @@
 {"s":"post/yzhums-com/76231","t":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","type":"discusses","w":1}
 {"s":"post/yzhums-com/76231","t":"video/-vdhfNMNZQk","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76231","t":"video/1ft4o9lQzsU","type":"relates","w":0.5}
+{"s":"post/yzhums-com/76231","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76231","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76231","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
+{"s":"post/yzhums-com/76231","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76231","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76231","t":"video/XLUAuUWtJDw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76231","t":"video/z7UTBiCNOo8","type":"relates","w":0.5}
@@ -69406,6 +69455,7 @@
 {"s":"post/yzhums-com/76763","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"discusses","w":1}
 {"s":"post/yzhums-com/76763","t":"video/-vdhfNMNZQk","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76763","t":"video/1ft4o9lQzsU","type":"relates","w":0.5}
+{"s":"post/yzhums-com/76763","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76763","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76763","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
 {"s":"post/yzhums-com/76763","t":"video/XLUAuUWtJDw","type":"relates","w":0.5}
@@ -69437,7 +69487,6 @@
 {"s":"post/yzhums-com/77038","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"discusses","w":1}
 {"s":"post/yzhums-com/77046","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/77046","t":"source/yzhums-com","type":"discusses","w":1}
-{"s":"post/yzhums-com/77046","t":"topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions","type":"discusses","w":1}
 {"s":"post/yzhums-com/77046","t":"topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings","type":"discusses","w":1}
 {"s":"post/yzhums-com/77046","t":"topic/dev-itpro/administration/entitlements-and-permissions","type":"discusses","w":1}
 {"s":"post/yzhums-com/77046","t":"video/asSSBl8Cj34","type":"relates","w":0.5}
@@ -69453,6 +69502,11 @@
 {"s":"post/yzhums-com/77070","t":"video/LW2JNV01sJo","type":"relates","w":0.5}
 {"s":"post/yzhums-com/77070","t":"video/snVsG69X-kw","type":"relates","w":0.5}
 {"s":"post/yzhums-com/77070","t":"video/XcQFvNnKpxk","type":"relates","w":0.5}
+{"s":"post/yzhums-com/77109","t":"source/yzhums-com","type":"authored","w":1}
+{"s":"post/yzhums-com/77109","t":"source/yzhums-com","type":"discusses","w":1}
+{"s":"post/yzhums-com/77109","t":"topic/dev-itpro/administration/automation-api/configuration-package","type":"discusses","w":1}
+{"s":"post/yzhums-com/77109","t":"topic/dev-itpro/administration/onboard-your-customers","type":"discusses","w":1}
+{"s":"post/yzhums-com/77109","t":"topic/dev-itpro/administration/prepare-business-central","type":"discusses","w":1}
 {"s":"post/yzhums-com/77124","t":"source/yzhums-com","type":"authored","w":1}
 {"s":"post/yzhums-com/77124","t":"source/yzhums-com","type":"discusses","w":1}
 {"s":"post/yzhums-com/77124","t":"topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29","type":"discusses","w":1}
@@ -70897,7 +70951,6 @@
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-datasets","t":"topic/dev-itpro/integration-with-ai/develop-ai-with-machine-learning-apis","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work","type":"relates","w":0.5}
-{"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"topic/business-central/get-started/get-productive-in-business-central/change-the-look-of-externally-facing-doc/use-obsolete-features","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"topic/business-central/get-started/get-productive-in-business-central/change-the-look-of-externally-facing-doc","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"topic/business-central/integrate-with-other-applications/microsoft-office-apps-and-microsoft-365/microsoft-excel","type":"relates","w":0.5}
@@ -70914,7 +70967,6 @@
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/BofJJPqgrTI","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/fy96_jdL1PQ","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/hn92Al_x-s8","type":"demonstrates","w":1}
-{"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/PrGBqzTDsLw","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/vLcb31rfZ48","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/XLUAuUWtJDw","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts","t":"video/z7UTBiCNOo8","type":"demonstrates","w":1}
@@ -70933,10 +70985,8 @@
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"topic/dev-itpro/development/extensibility/embedding-power-bi","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"video/DVgclv3alZU","type":"demonstrates","w":1}
-{"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"video/F_pssS0FtUc","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"video/fy96_jdL1PQ","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"video/hSJW3LiOBxg","type":"demonstrates","w":1}
-{"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central","t":"video/kOCiyVql0go","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central","t":"topic/business-central/business-functionality/inventory/inventory-analytics/power-bi-inventory-app","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central","t":"topic/business-central/business-functionality/manufacturing/manufacturing-analytics/power-bi-manufacturing-app","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central","t":"topic/business-central/business-functionality/project-management/project-management-analytics/power-bi-projects-app","type":"relates","w":0.5}
@@ -70981,6 +71031,7 @@
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work","t":"topic/business-central/get-started/get-productive-in-business-central/run-and-print-reports","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/how-users-work-with-reports","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"relates","w":0.5}
+{"s":"topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work","t":"video/1QuV_vkbNVU","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work","t":"video/z7UTBiCNOo8","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis","type":"relates","w":2}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to","type":"relates","w":2}
@@ -71005,9 +71056,7 @@
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"topic/business-central/business-functionality/sales/sales-analytics","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"topic/business-central/copilot-and-agent-capabilities","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"topic/dev-itpro/development/data-analytics-and-reporting","type":"relates","w":0.5}
-{"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"topic/dev-itpro/integration/integrating-with-microsoft-fabric/integrating-with-microsoft-copilot-studi","type":"relates","w":0.5}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"video/_1onqwZz4rA","type":"demonstrates","w":1}
-{"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"video/1QuV_vkbNVU","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"video/6dEZQlmBlyI","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"video/eDi32pS8eMo","type":"demonstrates","w":1}
 {"s":"topic/business-central/analytics-business-intelligence-and-repo","t":"video/VuULbBjzPcs","type":"demonstrates","w":1}
@@ -72837,6 +72886,7 @@
 {"s":"topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview","t":"topic/business-central/responsible-ai","type":"relates","w":0.5}
 {"s":"topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview","t":"video/bCIcq1zESKk","type":"demonstrates","w":1}
 {"s":"topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview","t":"video/IDYhxt-8ImI","type":"demonstrates","w":1}
+{"s":"topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview","t":"video/kbRTIWH-nio","type":"demonstrates","w":1}
 {"s":"topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview","t":"video/MpDKjl7zzdk","type":"demonstrates","w":1}
 {"s":"topic/business-central/copilot-and-agent-capabilities/summarize-preview","t":"topic/dev-itpro/responsible-ai","type":"relates","w":0.5}
 {"s":"topic/business-central/copilot-and-agent-capabilities/summarize-preview","t":"video/fgWFOMPJd6U","type":"demonstrates","w":1}
@@ -72858,7 +72908,6 @@
 {"s":"topic/business-central/copilot-and-agent-capabilities","t":"topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview","type":"relates","w":2}
 {"s":"topic/business-central/copilot-and-agent-capabilities","t":"topic/business-central/copilot-and-agent-capabilities/summarize-preview","type":"relates","w":2}
 {"s":"topic/business-central/copilot-and-agent-capabilities","t":"topic/dev-itpro/development/programming-in-the-al-language/accessing-device-capabilities","type":"relates","w":0.5}
-{"s":"topic/business-central/copilot-and-agent-capabilities","t":"topic/dev-itpro/integration/integrating-with-microsoft-fabric/integrating-with-microsoft-copilot-studi","type":"relates","w":0.5}
 {"s":"topic/business-central/copilot-and-agent-capabilities","t":"video/q0TxpWfm9rc","type":"demonstrates","w":1}
 {"s":"topic/business-central/copilot-and-agent-capabilities","t":"video/q9Q1fOA0818","type":"demonstrates","w":1}
 {"s":"topic/business-central/copilot-and-agent-capabilities","t":"video/xJ8gYzvWnTI","type":"demonstrates","w":1}
@@ -72931,6 +72980,7 @@
 {"s":"topic/business-central/development-and-administration/customize-business-central","t":"topic/business-central/get-started/quick-starts","type":"relates","w":0.5}
 {"s":"topic/business-central/development-and-administration/customize-business-central","t":"topic/dev-itpro/integration/integrating-with-infrastructure-services","type":"relates","w":0.5}
 {"s":"topic/business-central/development-and-administration/customize-business-central","t":"topic/dev-itpro/integration","type":"relates","w":0.5}
+{"s":"topic/business-central/development-and-administration/customize-business-central","t":"video/6SyNNeHQDUo","type":"demonstrates","w":1}
 {"s":"topic/business-central/development-and-administration/customize-business-central","t":"video/cwCZUHgDb9Q","type":"demonstrates","w":1}
 {"s":"topic/business-central/development-and-administration/customize-business-central","t":"video/iHgaNJucyvI","type":"demonstrates","w":1}
 {"s":"topic/business-central/development-and-administration/migrate-to-business-central-online","t":"topic/business-central/development-and-administration/synchronize-master-data-across-companies","type":"relates","w":0.5}
@@ -73426,7 +73476,6 @@
 {"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"topic/dev-itpro/development/troubleshooting/troubleshooting-with-telemetry","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"topic/dev-itpro/performance","type":"relates","w":0.5}
-{"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"video/2u5_F9Ztt7U","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"video/BOY2442wHSc","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"video/F_pssS0FtUc","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/administration/monitor-and-analyze-telemetry","t":"video/hS8yWS3bxWE","type":"demonstrates","w":1}
@@ -73773,7 +73822,6 @@
 {"s":"topic/dev-itpro/development/extensibility/extending-the-base-application","t":"topic/dev-itpro/development/extensibility/extensibility-requests","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/extensibility/extending-the-base-application","t":"topic/dev-itpro/development/extensibility/using-events","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/extensibility/extending-the-base-application","t":"topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages","type":"relates","w":0.5}
-{"s":"topic/dev-itpro/development/extensibility/extending-the-base-application","t":"video/tzeO0mc8RJo","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/extensibility/extensibility-requests","t":"topic/dev-itpro/development/extensibility/using-events","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/extensibility/using-events","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-triggers-and-events","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/extensibility/using-events","t":"topic/dev-itpro/development/programming-in-the-al-language/events","type":"relates","w":0.5}
@@ -73835,7 +73883,6 @@
 {"s":"topic/dev-itpro/development/extension-lifecycle/testing","t":"video/hNom9ZZuca0","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/extension-lifecycle/testing","t":"video/JI9OpaBx0nk","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/extension-lifecycle/testing","t":"video/qlFEdXPjX6A","type":"demonstrates","w":1}
-{"s":"topic/dev-itpro/development/extension-lifecycle/testing","t":"video/Rvgt_VXFr1I","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/extension-lifecycle/testing","t":"video/xB9kszf93hE","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/extension-lifecycle/testing","t":"video/xr8C3c6WhOI","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/extension-lifecycle/translation","t":"topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing","type":"relates","w":0.5}
@@ -73862,7 +73909,10 @@
 {"s":"topic/dev-itpro/development/extension-lifecycle","t":"video/WU2fLjIQSuU","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/get-started/altool","t":"topic/dev-itpro/development/get-started/marketplace-validation","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/get-started/altool","t":"topic/dev-itpro/development/get-started/ready-to-go","type":"relates","w":0.5}
+{"s":"topic/dev-itpro/development/get-started/altool","t":"video/KN-X4gBu8nE","type":"demonstrates","w":1}
+{"s":"topic/dev-itpro/development/get-started/altool","t":"video/QT3RKx9rGJA","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/get-started/altool","t":"video/urLsKPqOSbc","type":"demonstrates","w":1}
+{"s":"topic/dev-itpro/development/get-started/altool","t":"video/vcKHOR4p1MQ","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/get-started/marketplace-validation","t":"topic/dev-itpro/development/get-started/ready-to-go","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/get-started/marketplace-validation","t":"topic/dev-itpro/get-started/develop/marketplace-validation/marketplace-technical-validation-faq","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/get-started/marketplace-validation","t":"topic/dev-itpro/get-started/develop/marketplace-validation","type":"relates","w":0.5}
@@ -73925,6 +73975,7 @@
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-apis","t":"topic/dev-itpro/development/programming-in-the-al-language/running-things-in-the-background","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-apis","t":"topic/dev-itpro/development/programming-in-the-al-language/tables-and-data","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-apis","t":"topic/dev-itpro/development/programming-in-the-al-language/using-net-on-premises-only","type":"relates","w":0.5}
+{"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-apis","t":"video/kbRTIWH-nio","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-apis","t":"video/QGIr_XPp8lk","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-printer-extensions","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-printer-extensions","t":"topic/dev-itpro/development/programming-in-the-al-language/error-handling","type":"relates","w":0.5}
@@ -73955,6 +74006,7 @@
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-discoverability","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-discoverability","t":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-triggers-and-events","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","t":"topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces","type":"relates","w":0.5}
+{"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","t":"video/2u5_F9Ztt7U","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","t":"video/9ZmmQEpPyB4","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","t":"video/V8CSor5qBRE","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts","t":"video/W003w36Isto","type":"demonstrates","w":1}
@@ -74218,7 +74270,6 @@
 {"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler","t":"topic/dev-itpro/performance","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler","t":"video/0qt0Zy9ZsRo","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler","t":"video/B8PLDeZ73Y4","type":"demonstrates","w":1}
-{"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler","t":"video/Rvgt_VXFr1I","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler","t":"video/ZKq0hc04f-s","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client","t":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler","type":"relates","w":2}
 {"s":"topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client","t":"topic/dev-itpro/development/troubleshooting/troubleshooting-with-telemetry","type":"relates","w":0.5}
@@ -74282,6 +74333,7 @@
 {"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"topic/dev-itpro/responsible-ai","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"video/1IIlArcHpOY","type":"demonstrates","w":1}
+{"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"video/9zQZHfXK-PQ","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"video/juUBVPfIp8A","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"video/jWqjDTbqjeE","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview","t":"video/MNwTt06ZxwY","type":"demonstrates","w":1}
@@ -74312,6 +74364,7 @@
 {"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central","type":"relates","w":2}
 {"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"topic/dev-itpro/responsible-ai","type":"relates","w":0.5}
+{"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"video/9zQZHfXK-PQ","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"video/jdevJbGgB-k","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"video/juUBVPfIp8A","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c","t":"video/NE7NIjpkX3c","type":"demonstrates","w":1}
@@ -74382,7 +74435,6 @@
 {"s":"topic/dev-itpro/integration/integrating-with-azure-services","t":"topic/dev-itpro/integration/integrating-with-shopify","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/integration/integrating-with-azure-services","t":"topic/dev-itpro/integration/web-services","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/integration/integrating-with-azure-services","t":"video/2vUCR16b85o","type":"demonstrates","w":1}
-{"s":"topic/dev-itpro/integration/integrating-with-azure-services","t":"video/oN0XfuCe6Qg","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration/integrating-with-azure-services","t":"video/Qz-V7qvOY-8","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration/integrating-with-external-systems-using","t":"topic/dev-itpro/integration/integrating-with-microsoft-dataverse","type":"relates","w":0.5}
 {"s":"topic/dev-itpro/integration/integrating-with-external-systems-using","t":"topic/dev-itpro/integration/integrating-with-microsoft-fabric","type":"relates","w":0.5}
@@ -74483,7 +74535,7 @@
 {"s":"topic/dev-itpro/integration","t":"topic/dev-itpro/integration/integrating-with-shopify","type":"relates","w":2}
 {"s":"topic/dev-itpro/integration","t":"topic/dev-itpro/integration/web-services","type":"relates","w":2}
 {"s":"topic/dev-itpro/integration","t":"video/aXM5Kuo3DHM","type":"demonstrates","w":1}
-{"s":"topic/dev-itpro/integration","t":"video/qqWj_2uM0ek","type":"demonstrates","w":1}
+{"s":"topic/dev-itpro/integration","t":"video/oN0XfuCe6Qg","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/integration","t":"video/xqwJTCPD9tA","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/performance","t":"video/1x3QyBX3swg","type":"demonstrates","w":1}
 {"s":"topic/dev-itpro/performance","t":"video/D7GxnNiGQ14","type":"demonstrates","w":1}
@@ -74547,6 +74599,7 @@
 {"s":"video/1ft4o9lQzsU","t":"video/BofJJPqgrTI","type":"relates","w":0.5}
 {"s":"video/1ft4o9lQzsU","t":"video/fy96_jdL1PQ","type":"relates","w":0.5}
 {"s":"video/1ft4o9lQzsU","t":"video/hn92Al_x-s8","type":"relates","w":0.5}
+{"s":"video/1ft4o9lQzsU","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"video/1ft4o9lQzsU","t":"video/S5Xw-b8YF-c","type":"relates","w":0.5}
 {"s":"video/1ft4o9lQzsU","t":"video/vLcb31rfZ48","type":"relates","w":0.5}
 {"s":"video/1ft4o9lQzsU","t":"video/XLUAuUWtJDw","type":"relates","w":0.5}
@@ -74557,7 +74610,6 @@
 {"s":"video/1ht5nxubZ9c","t":"video/kwGEoxN46hk","type":"relates","w":0.5}
 {"s":"video/1ht5nxubZ9c","t":"video/UIL8ej7mSKQ","type":"relates","w":0.5}
 {"s":"video/1IIlArcHpOY","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/1IIlArcHpOY","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"video/1QuV_vkbNVU","t":"video/_1onqwZz4rA","type":"relates","w":0.5}
 {"s":"video/1QuV_vkbNVU","t":"video/6dEZQlmBlyI","type":"relates","w":0.5}
 {"s":"video/1QuV_vkbNVU","t":"video/eDi32pS8eMo","type":"relates","w":0.5}
@@ -75031,7 +75083,6 @@
 {"s":"video/Fk6kWTe3f2Y","t":"video/ijaOx9sSfkw","type":"relates","w":0.5}
 {"s":"video/Fk6kWTe3f2Y","t":"video/N7RE_UVeH1c","type":"relates","w":0.5}
 {"s":"video/Fk6kWTe3f2Y","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/Fk6kWTe3f2Y","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"video/Fk6kWTe3f2Y","t":"video/qABlX4AL3GM","type":"relates","w":0.5}
 {"s":"video/Fk6kWTe3f2Y","t":"video/QdWPlIV3Avk","type":"relates","w":0.5}
 {"s":"video/Fk6kWTe3f2Y","t":"video/qmLVKyHRhNc","type":"relates","w":0.5}
@@ -75117,7 +75168,6 @@
 {"s":"video/H7R_m8Ue38g","t":"video/KmuTVkodRXM","type":"relates","w":0.5}
 {"s":"video/H7R_m8Ue38g","t":"video/mZNfMPpxovE","type":"relates","w":0.5}
 {"s":"video/H7R_m8Ue38g","t":"video/N7RE_UVeH1c","type":"relates","w":0.5}
-{"s":"video/H7R_m8Ue38g","t":"video/PrGBqzTDsLw","type":"relates","w":0.5}
 {"s":"video/H7R_m8Ue38g","t":"video/qmLVKyHRhNc","type":"relates","w":0.5}
 {"s":"video/H7R_m8Ue38g","t":"video/Rh1AFX9A1x4","type":"relates","w":0.5}
 {"s":"video/H7R_m8Ue38g","t":"video/TY82NR2hGEg","type":"relates","w":0.5}
@@ -75196,7 +75246,6 @@
 {"s":"video/JoGW2xlIq0I","t":"video/WZUQ9X26MLo","type":"relates","w":0.5}
 {"s":"video/juUBVPfIp8A","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
 {"s":"video/jWqjDTbqjeE","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/jWqjDTbqjeE","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"video/kD8kX14VVZE","t":"video/qPInVj03wkY","type":"relates","w":0.5}
 {"s":"video/kD8kX14VVZE","t":"video/t_UXxbvgnHY","type":"relates","w":0.5}
 {"s":"video/kD8kX14VVZE","t":"video/uan4dV9eVCA","type":"relates","w":0.5}
@@ -75259,7 +75308,6 @@
 {"s":"video/MNwTt06ZxwY","t":"video/Vq9Nk6_uxmQ","type":"relates","w":0.5}
 {"s":"video/MNwTt06ZxwY","t":"video/ytYKvn2MiGs","type":"relates","w":0.5}
 {"s":"video/moPzf04Mwlc","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/moPzf04Mwlc","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"video/MsMGsYqHeI8","t":"video/fgWFOMPJd6U","type":"relates","w":0.5}
 {"s":"video/MsMGsYqHeI8","t":"video/juUBVPfIp8A","type":"relates","w":0.5}
 {"s":"video/MsMGsYqHeI8","t":"video/lNASlydCidI","type":"relates","w":0.5}
@@ -75462,7 +75510,6 @@
 {"s":"video/V2mfuDh8Kfk","t":"video/XN8a2zZe2a8","type":"relates","w":0.5}
 {"s":"video/V2mfuDh8Kfk","t":"video/yLKISB83KW8","type":"relates","w":0.5}
 {"s":"video/V4zCPAsYi_Y","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/V4zCPAsYi_Y","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"video/V7NgFOIcGgM","t":"video/mhfjycxWTyY","type":"relates","w":0.5}
 {"s":"video/vDGrVHQHLA0","t":"video/weDf53bJOL4","type":"relates","w":0.5}
 {"s":"video/VEVo5LgCGfw","t":"video/cnIJZ2Ozcxs","type":"relates","w":0.5}
@@ -75487,7 +75534,6 @@
 {"s":"video/Vq9Nk6_uxmQ","t":"video/crDXSPsoIQ8","type":"relates","w":0.5}
 {"s":"video/Vq9Nk6_uxmQ","t":"video/cwCZUHgDb9Q","type":"relates","w":0.5}
 {"s":"video/Vq9Nk6_uxmQ","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/Vq9Nk6_uxmQ","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"video/Vq9Nk6_uxmQ","t":"video/qP0id91bIlA","type":"relates","w":0.5}
 {"s":"video/Vq9Nk6_uxmQ","t":"video/tpAh4q3h8T8","type":"relates","w":0.5}
 {"s":"video/Vq9Nk6_uxmQ","t":"video/XhO4oFmoh1M","type":"relates","w":0.5}
@@ -75501,7 +75547,6 @@
 {"s":"video/W3xWt6j4-Ms","t":"video/uxQRfChp96c","type":"relates","w":0.5}
 {"s":"video/W3xWt6j4-Ms","t":"video/v4LXW8BO4GQ","type":"relates","w":0.5}
 {"s":"video/WFAZLsUTk20","t":"video/nbGw2g3KMXI","type":"relates","w":0.5}
-{"s":"video/WFAZLsUTk20","t":"video/nPF84Ufkn4k","type":"relates","w":0.5}
 {"s":"video/WI_3mjpQ2JU","t":"video/fpc_XlVEnWw","type":"relates","w":0.5}
 {"s":"video/WL3m2dffwU8","t":"video/mhfjycxWTyY","type":"relates","w":0.5}
 {"s":"video/WU2fLjIQSuU","t":"video/dSPRY1_f1S0","type":"relates","w":0.5}

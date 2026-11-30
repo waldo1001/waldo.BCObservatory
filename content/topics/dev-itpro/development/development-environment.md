@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T00:47:18.437Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -362,7 +362,7 @@ narrative: generated
 
 > The Development environment section covers setting up and using the AL development environment for Business Central in Visual Studio Code. It answers questions on configuration, projects and workspaces, code analysis, compiling, publishing, debugging, testing, sandboxes, app.json and apps, and supporting tools.
 
-Path: [Development](../development.md) > Development environment · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Development environment · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

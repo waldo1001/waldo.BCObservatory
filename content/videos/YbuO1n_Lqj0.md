@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:50:53.502Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-11-30T00:43:51.238Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -204,6 +204,7 @@ links:
   learn: []
   objects: []
   features:
+    - feature/573322
     - feature/576841
     - feature/576864
   topics: []
@@ -287,10 +288,12 @@ features:
     verified: false
     status_source: video
   - name: Analysis tabs on Change Log Entries
-    status: unclear
+    status: ga
     t: 374
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573322"
   - name: Analysis tabs on Users list
     status: unclear
     t: 472
@@ -462,7 +465,7 @@ It also shows analysis tabs on Change Log Entries and the Users list, new last l
 | Approval User Overview page | status not stated, demoed | [3:44](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=224s) |  |
 | Approval Entry Overview page | status not stated | [4:34](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=274s) |  |
 | Approval pages help improvements | status not stated, demoed | [5:08](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=308s) |  |
-| Analysis tabs on Change Log Entries | status not stated, demoed | [6:14](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=374s) |  |
+| Analysis tabs on Change Log Entries | generally available (roadmap [Use system audit fields in analysis mode and in profiles](../features/573322.md)), demoed | [6:14](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=374s) |  |
 | Analysis tabs on Users list | status not stated, demoed | [7:52](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=472s) |  |
 | Users list last login date and inactive days | announced, demoed | [8:54](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=534s) | "This is also coming in 28.x. So you just wait to to have to wait uh one or two months to get this." ([8:43](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=523s)) |
 | Users list fact box enhancements | announced, demoed | [9:33](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=573s) | "This is also coming in 28.x. So you just wait to to have to wait uh one or two months to get this." ([8:43](https://www.youtube.com/watch?v=YbuO1n_Lqj0&t=523s)) |

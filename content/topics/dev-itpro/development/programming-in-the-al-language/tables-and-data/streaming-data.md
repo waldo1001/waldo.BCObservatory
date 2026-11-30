@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 513f0bca39532a99a376d3fb037c6fc87fc8e0d20e384e7122c05713be3e9a6f
@@ -65,8 +65,7 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
   localizations: []
   videos: []
-  posts:
-    - post/yzhums-com/68656
+  posts: []
   guidelines: []
 learn_toc_path:
   - Development
@@ -80,7 +79,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 513f0bca39532a99a376d3fb037c6fc87fc8e0d20e384e7122c05713be3e9a6f
@@ -101,11 +100,5 @@ Path: [Development](../../../development.md) > [Programming in the AL language](
 - [Using streams in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-streams-overview): Introducing how to work with streams in Business Central AL code.
   - In the observatory: [Codeunit 4100 "Temp Blob"](../../../../../objects/codeunit/4100.md), [Codeunit 4110 "Base64 Convert"](../../../../../objects/codeunit/4110.md)
 - [Write, WriteText, Read, and ReadText Method Behavior](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-write-read-methods-line-break-behavior): Write, WriteText, Read, and ReadText Method Behavior for Line Endings and Zero Terminators.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Dynamics 365 Business Central: How to copy values (Blob) ​​from one Codeunit “Temp Blob” to another Codeunit “Temp Blob”](../../../../../posts/yzhums-com/68656.md) (community post): "Use CopyStream function to transfer data between InStream and OutStream objects"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

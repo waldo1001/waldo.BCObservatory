@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T00:47:23.059Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -442,7 +442,7 @@ narrative: generated
 
 > Copilot and agent capabilities in Business Central: an overview of AI features (chat, analysis assist, autofill, summarize, agents), admin controls, country/region and language availability, and per-feature setup, use and responsible AI details. It answers what each feature does, where it is available and how to manage it.
 
-Path: Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Copilot and agent capabilities · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -458,7 +458,7 @@ Start with the overview and the availability page to see what applies to your ma
 - Copilot is included with Business Central licenses, is available only online, and respects user data permissions.
 - Availability differs by country/region version, data location and language. Check the availability page before rollout.
 - Agents: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders), Expense Agent (preview; receipts, expense reports, travel requests, mobile app).
-- Copilot features: analysis assist, autofill (preview), summarize (preview), marketing text suggestions, bank account reconciliation assist, sales line suggestion (preview), number series suggestion (preview) and Shopify tax matching (preview).
+- Copilot features: analysis assist (preview), autofill (preview), summarize (preview), marketing text suggestions, bank account reconciliation assist (preview), sales line suggestion (preview), number series suggestion (preview) and Shopify tax matching (preview).
 - Microsoft Copilot in Business Central (preview) is the read-only chat experience for natural-language questions about company data.
 - Map E-Documents (preview) is deprecated and replaced by the Payables Agent. Suggest item substitutions (preview) is retired.
 - Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane.

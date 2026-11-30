@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-19T01:01:35.036Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a9460406e795a84eabda657a992f88787903db8ccb42613287315cedca8bb897
@@ -67,6 +67,7 @@ links:
   videos: []
   posts:
     - post/yzhums-com/64265
+    - post/yzhums-com/77109
   guidelines: []
 learn_toc_path:
   - Administration
@@ -79,7 +80,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: a9460406e795a84eabda657a992f88787903db8ccb42613287315cedca8bb897
@@ -105,5 +106,6 @@ Path: [Administration](../../administration.md) > [Automation API](../automation
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: How to restrict certain tables from importing data through Configuration Package](../../../../posts/yzhums-com/64265.md) (community post): "Configuration Packages can import data into Business Central, but posted tables, entry tables, and system tables are blocked by default"
+- [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../../posts/yzhums-com/77109.md) (community post): "Configuration Packages in Dynamics 365 Business Central enable data export, import, and bulk operations"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

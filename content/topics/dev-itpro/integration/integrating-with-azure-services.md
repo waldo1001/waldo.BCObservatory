@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,7 +67,6 @@ links:
   localizations: []
   videos:
     - video/2vUCR16b85o
-    - video/oN0XfuCe6Qg
     - video/Qz-V7qvOY-8
   posts:
     - post/demiliani-com/11817
@@ -89,7 +88,7 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 3
+  video: 2
   blog: 5
   guideline: 0
 bc_forms: []
@@ -164,7 +163,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Can I use AI to create and deploy an Azure Logic Apps with Business Central connector?](../../../posts/demiliani-com/12313.md) (community post): "Azure Logic Apps with Business Central connector; ai-assisted development"
 - [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "integrate an Azure Static Web App with Business Central by using the WebPageViewer"
 - [Store Files Outside Business Central Using External File Accounts (BC 2025 Wave 1)](../../../videos/2vUCR16b85o.md) (video): "external file storage; azure blob storage; file shares; storage accounts"
-- [What's Cooking in Business Central: External File Storage Module](../../../videos/oN0XfuCe6Qg.md) (video): "external file storage; api; azure blob storage; file accounts; file scenarios; al development"
 - [What's New: Enhancements in E-Documents (2025 release wave 1)](../../../videos/Qz-V7qvOY-8.md) (video): "Azure Document Intelligence for PDF processing; Embed PDF in e-document XML export"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

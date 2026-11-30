@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:31.746Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,6 +70,7 @@ links:
     - change/bcapps/13272
     - change/bcapps/13458
     - change/bcapps/13488
+    - change/bcapps/14437
     - change/bcapps/9254
     - change/bcapps/9349
     - change/bcapps/9686
@@ -147,6 +148,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13272 Keep historical FX balances when unapplying payments](../../../../changes/bcapps/13272.md) (code change): "Keep historical FX balances when unapplying payments. The exchange rate revaluation"
 - [#13458 [Master]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13458.md) (code change): "posting logic now handles ACY for these entries when applying across posting groups"
 - [#13488 [29.X]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13488.md) (code change): "Fixed handling of additional currency (ACY) calculations when posting across multiple"
+- [#14437 Bugs/659500 NO SAF-T: ExchangeRate is inverted and calculated CurrencyAmount is wrong for customer/vendor transactions](../../../../changes/bcapps/14437.md) (code change): "inverted exchange rate and incorrect currency amount calculations for customer and vendor transactions"
 - [#9254 [Master] Exchange Rate Adjustment filter not working](../../../../changes/bcapps/9254.md) (code change): "Exchange Rate Adjustment filter not working. Codeunit 699"
 - [#9349 [master]-[ES][Cartera Bills] Applying a foreign-currency payment to a bill that leads to gain-loss entry cannot be reversed](../../../../changes/bcapps/9349.md) (code change): "Reversal of foreign-currency payments with gain-loss entries now works correctly"
 - [#9686 [Master] Incorrect Payables Account Selected for Unrealized Gain/Loss in Multi-Posting Group FCY Applications.](../../../../changes/bcapps/9686.md) (code change): "Foreign currency unrealized gain/loss posting now selects the correct payables account"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:27.085Z"
   flags: []
 generated:
-  at: "2026-11-16T01:00:02.006Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,6 +43,7 @@ links:
   localizations: []
   videos:
     - video/IDYhxt-8ImI
+    - video/kbRTIWH-nio
     - video/MpDKjl7zzdk
   posts: []
   guidelines: []
@@ -55,7 +56,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 2
+  video: 3
   blog: 0
   guideline: 0
 bc_forms: []
@@ -98,6 +99,7 @@ Start with the how-to page to learn the workflow, then read the FAQ to understan
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [20260629 - AI Enabled Delivery for Consultants](../../../videos/IDYhxt-8ImI.md) (video): "Number series suggestions; Autofill field suggestions"
+- [What's New: Introducing the Business Foundation and the No. Series Module (2024 release wave 1)](../../../videos/kbRTIWH-nio.md) (video): "Copilot Support for Number Series Module"
 - [What's New: Suggest Number Series with Copilot (2024 release wave 2)](../../../videos/MpDKjl7zzdk.md) (video): "Suggest Number Series with Copilot; number series; ai-generated content"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

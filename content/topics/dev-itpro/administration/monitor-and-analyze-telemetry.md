@@ -12,7 +12,7 @@ review:
   at: "2026-11-26T01:05:28.792Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -316,7 +316,6 @@ links:
     - topic/dev-itpro/administration/monitor-and-analyze-telemetry/telemetry-by-area
   localizations: []
   videos:
-    - video/2u5_F9Ztt7U
     - video/BOY2442wHSc
     - video/F_pssS0FtUc
     - video/hS8yWS3bxWE
@@ -347,7 +346,7 @@ children:
 coverage:
   learn: 70
   code: 0
-  video: 9
+  video: 8
   blog: 8
   guideline: 0
 bc_forms: []
@@ -469,7 +468,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../posts/waldo-be/317845.md) (community post): "Dashboard visualization consolidates custom telemetry and daily telemetry data"
 - [BC Telemetry Buddy – 84 commits later..](../../../posts/waldo-be/318423.md) (community post): "production-ready tool for analyzing Business Central telemetry"
 - [I built the tool .. but forgot the skill..](../../../posts/waldo-be/318571.md) (community post): "BC Telemetry Buddy amplifies the quality of the input, so vague questions get vague but confident answers"
-- [What's New: Server and Database (2026 release wave 1)](../../../videos/2u5_F9Ztt7U.md) (video): "Telemetry for MCP Configuration and Usage; Client Hardware and Network Telemetry"
 - [Connect Power BI Telemetry Apps to Read your Business Central Telemetry Data (2023)](../../../videos/BOY2442wHSc.md) (video): "power bi; telemetry; application insights; data connection"
 - [Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data](../../../videos/F_pssS0FtUc.md) (video): "telemetry data; usage analytics; power bi reporting; go-live optimization"
 - [What's New: Telemetry (2025 release wave 1)](../../../videos/hS8yWS3bxWE.md) (video): "telemetry; financial reporting; client add-ins; certificate validation"

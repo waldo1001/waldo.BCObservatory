@@ -20,7 +20,7 @@ review:
   at: "2026-10-30T08:07:45.919Z"
   flags: []
 generated:
-  at: "2026-10-30T07:47:07.587Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -91,12 +91,12 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-10-30T07:51:48.853Z"
+  probed_at: "2026-11-30T00:39:04.466Z"
 ---
 
 # BC Word Layout MCP (Part 4): Customer statements and work-description lines
 
-[Read the post](https://bccaptain.com.au/2026/10/18/bc-word-layout-mcp-body-repeaters/) · BC Captain (Tom Kapitan) · 2026-10-18 · 814 words · tier community · reviewed (checked by Opus)
+[Read the post](https://bccaptain.com.au/2026/10/18/bc-word-layout-mcp-body-repeaters/) · BC Captain (Tom Kapitan, MVP) · 2026-10-18 · 814 words · tier community · reviewed (checked by Opus)
 
 > Word Layout MCP's body repeaters create flexible document structures beyond line tables, such as separate pages per customer in statements or paragraphs per work-description record. The post explains when to use repeaters versus tables and provides step-by-step instructions for implementing each pattern, with version 2.0.0 fixes for preview-to-print discrepancies.
 

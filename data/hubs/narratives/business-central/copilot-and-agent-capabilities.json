@@ -8,7 +8,7 @@
     "Copilot is included with Business Central licenses, is available only online, and respects user data permissions.",
     "Availability differs by country/region version, data location and language. Check the availability page before rollout.",
     "Agents: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders), Expense Agent (preview; receipts, expense reports, travel requests, mobile app).",
-    "Copilot features: analysis assist, autofill (preview), summarize (preview), marketing text suggestions, bank account reconciliation assist, sales line suggestion (preview), number series suggestion (preview) and Shopify tax matching (preview).",
+    "Copilot features: analysis assist (preview), autofill (preview), summarize (preview), marketing text suggestions, bank account reconciliation assist (preview), sales line suggestion (preview), number series suggestion (preview) and Shopify tax matching (preview).",
     "Microsoft Copilot in Business Central (preview) is the read-only chat experience for natural-language questions about company data.",
     "Map E-Documents (preview) is deprecated and replaced by the Payables Agent. Suggest item substitutions (preview) is retired.",
     "Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane."
@@ -21,5 +21,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.022231
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T00:47:23.059Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point on Copilot features leaves out the preview label for analysis assist and bank account reconciliation assist. Because other items are labeled, these two read as if they were not previews, but their subtopic summaries describe both as preview features."
+    ],
+    "input_hash": "b27347a0c1fb0efc800a9ad69824c01189e2499e20494e3ef7d70f5375a8cbf0",
+    "cost_usd": 0.06522
   }
 }

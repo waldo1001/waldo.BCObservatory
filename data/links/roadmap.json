@@ -31485,105 +31485,154 @@
     "video/_1LhwG2ZgFw": {
       "kind": "video",
       "key": "video/_1LhwG2ZgFw",
-      "hash": "5738ea5c464f50bb730c86dac67e1239793c7d308527b41df5937c3643f38b21",
+      "hash": "30c04855e3585a11922834dcd0c0f056874169795193d7fe8e348a71a99bfe0b",
       "video_id": "_1LhwG2ZgFw",
       "title": "What's New: Sales Lines Suggestions with Copilot (2024 release wave 1)",
-      "at": "2026-10-30T07:55:01.382Z",
+      "at": "2026-11-30T00:43:13.528Z",
       "matches": []
     },
     "video/_1onqwZz4rA": {
       "kind": "video",
       "key": "video/_1onqwZz4rA",
-      "hash": "4cbb0127520c308944706164883677ac7ef6dffb9215e2ddf9e887ac85174506",
+      "hash": "c2f241a8c95ea21df744ca25c95ead1de1054b030f42c3b60d290711df80bc79",
       "video_id": "_1onqwZz4rA",
       "title": "What's New: Demo Data for Analytics (2025 release wave 2)",
-      "at": "2026-10-25T12:36:51.696Z",
+      "at": "2026-11-30T00:43:12.726Z",
       "matches": []
     },
     "video/_6bYqpKzL8s": {
       "kind": "video",
       "key": "video/_6bYqpKzL8s",
-      "hash": "6d21c33b5f0bd22f0a89afbd70eaa58a3c064b9bf7b9f2367ace37afd5e7e2fc",
+      "hash": "5e81df6c5fa8764a857029b9a17399351303c63c96ccab8cde5f24d662d5e86e",
       "video_id": "_6bYqpKzL8s",
       "title": "Upgrade Business Central Sandbox to Preview Version",
-      "at": "2026-10-25T12:36:50.430Z",
+      "at": "2026-11-30T00:43:13.254Z",
       "matches": []
     },
     "video/_Bv3VX-kkpo": {
       "kind": "video",
       "key": "video/_Bv3VX-kkpo",
-      "hash": "28013e094aea167d84d509a6be902d6ab934339215164cf76ff81bb4890cc4a6",
+      "hash": "828518c7f9bfee7e8069862083b17cb9e142f0c1dfccc56a528434a7a0589fec",
       "video_id": "_Bv3VX-kkpo",
       "title": "What's New: User Experience Enhancements (2025 release wave 2)",
-      "at": "2026-10-30T07:55:00.401Z",
+      "at": "2026-11-30T00:43:14.936Z",
       "matches": []
     },
     "video/_JkZCp64jNw": {
       "kind": "video",
       "key": "video/_JkZCp64jNw",
-      "hash": "82c883e9340b4ac6b6b37195f87345d54aa1c995bf80ff675aeab1efcf5b907e",
+      "hash": "c0755ded5fa23f3c323c4e72e501643685dab528c23465d05ef822f9ad2a2fb8",
       "video_id": "_JkZCp64jNw",
       "title": "Business Central Launch Event 2025 Release Wave 1 - Recording of Live Opening",
-      "at": "2026-11-03T00:54:05.161Z",
+      "at": "2026-11-30T00:43:18.397Z",
       "matches": [
+        {
+          "feature": 0,
+          "name": "Sales Order Agent",
+          "t": 443,
+          "roadmap_id": "578068",
+          "quote": "AI-powered agent that reads emails, understands customer requests"
+        },
+        {
+          "feature": 0,
+          "name": "Sales Order Agent",
+          "t": 443,
+          "roadmap_id": "578065",
+          "quote": "AI-powered agent that reads emails, understands customer requests for sales quotes"
+        },
         {
           "feature": 1,
           "name": "Sales Order Agent Item Availability Feature",
           "t": 555,
           "roadmap_id": "578065",
-          "quote": "item availability based on location, requested delivery date"
+          "quote": "dedicated capability allowing the sales order agent and end users to check and assess item availability"
+        },
+        {
+          "feature": 2,
+          "name": "Sales Order Agent Email Insights",
+          "t": 599,
+          "roadmap_id": "578065",
+          "quote": "agent-generated emails to include availability information, discounts, and pricing details"
         },
         {
           "feature": 4,
           "name": "Sales Order Agent PDF Preview",
           "t": 652,
           "roadmap_id": "573367",
-          "quote": "preview PDFs within Business Central"
+          "quote": "ability to preview PDFs within Business Central"
         },
         {
           "feature": 6,
           "name": "Payables Agent",
           "t": 745,
           "roadmap_id": "573380",
-          "quote": "agent that reads incoming invoices using Azure intelligence"
+          "quote": "AI-powered agent that reads incoming invoices using Azure intelligence, captures invoice information"
+        },
+        {
+          "feature": 6,
+          "name": "Payables Agent",
+          "t": 745,
+          "roadmap_id": "576776",
+          "quote": "AI-powered agent that reads incoming invoices using Azure intelligence"
+        },
+        {
+          "feature": 6,
+          "name": "Payables Agent",
+          "t": 745,
+          "roadmap_id": "576777",
+          "quote": "AI-powered agent that reads incoming invoices using Azure intelligence"
+        },
+        {
+          "feature": 8,
+          "name": "Purchase Document Draft Page",
+          "t": 918,
+          "roadmap_id": "573380",
+          "quote": "displays captured invoice data in a full readable overview in Business Central"
+        },
+        {
+          "feature": 10,
+          "name": "Copilot Autofill",
+          "t": 970,
+          "roadmap_id": "579980",
+          "quote": "Copilot feature that auto-fills fields on card pages based on frequent choices"
+        },
+        {
+          "feature": 13,
+          "name": "Copilot Suggest Emissions",
+          "t": 1137,
+          "roadmap_id": "573374",
+          "quote": "suggests emissions values for sustainability tracking by analyzing contextual information"
         },
         {
           "feature": 25,
           "name": "PDF Viewing of Attachments",
           "t": 1677,
           "roadmap_id": "573367",
-          "quote": "view PDF attachments directly in the Business Central client"
+          "quote": "Users can now view PDF attachments directly in the Business Central client"
         },
         {
-          "feature": 34,
-          "name": "Unified Extensions Management in Admin Center",
-          "t": 2050,
-          "roadmap_id": "576815",
-          "quote": "extensions - global extensions, per-tenant extensions - available in single view"
-        },
-        {
-          "feature": 37,
-          "name": "Word-Based Report Customization Add-on",
-          "t": 2251,
-          "roadmap_id": "573328",
-          "quote": "report customization using Microsoft Word for layout design"
+          "feature": 44,
+          "name": "PowerBI Immersive Page Type",
+          "t": 2616,
+          "roadmap_id": "573319",
+          "quote": "new page type that embeds PowerBI with minimal UI chrome"
         },
         {
           "feature": 54,
           "name": "Page Scripting Tests in AL-Go",
           "t": 3070,
           "roadmap_id": "573384",
-          "quote": "page scripting tests and import automated tests"
+          "quote": "Developers can use page scripting tests and import automated tests into online environments"
         }
       ]
     },
     "video/_nmA6xJXKiY": {
       "kind": "video",
       "key": "video/_nmA6xJXKiY",
-      "hash": "c66990f1df1f21a4b889c4c302acb87cac68447f93c3a89f2298c7f78d6d76b2",
+      "hash": "0680efe64da6a600aee9bb2bfc41b2834173105e8e438c4a7d03871baf2c4572",
       "video_id": "_nmA6xJXKiY",
       "title": "Introducing: PTEs in Admin Center (2025 release wave 1)",
-      "at": "2026-10-25T12:36:55.247Z",
+      "at": "2026-11-30T00:43:16.893Z",
       "matches": [
         {
           "feature": 0,
@@ -31597,17 +31646,24 @@
           "name": "Admin Center API for PTEs",
           "t": 6,
           "roadmap_id": "576815",
-          "quote": "The admin center API now enables automation across PTEs and allows querying"
+          "quote": "The admin center API now enables automation across PTEs"
+        },
+        {
+          "feature": 2,
+          "name": "App Filter Dropdown",
+          "t": 22,
+          "roadmap_id": "576815",
+          "quote": "A new dropdown filter in the admin center allows filtering to view global apps, PTEs"
         }
       ]
     },
     "video/_OClSlushOU": {
       "kind": "video",
       "key": "video/_OClSlushOU",
-      "hash": "0b86d8244b8241459d63acf8fc1de8f347f672190b25c1d7c8541ec4f221cfbe",
+      "hash": "f06bbeff1bad5fc688a225f9834093e6021c13c96ceee474f89f1addb3d3098a",
       "video_id": "_OClSlushOU",
       "title": "Work Seamlessly with Microsoft Outlook, Excel, and Teams",
-      "at": "2026-10-25T12:36:53.718Z",
+      "at": "2026-11-30T00:43:13.569Z",
       "matches": []
     },
     "video/_ynMUzh956w": {
@@ -44086,94 +44142,101 @@
     "video/YbuO1n_Lqj0": {
       "kind": "video",
       "key": "video/YbuO1n_Lqj0",
-      "hash": "dd38f4bea38643582ca8a1c5a5d15bb5c4fb2f8d718dd9017d122bc8f27af50a",
+      "hash": "0f2b86290524deccefbe07c3212bb5ea82660f0b7ec0a1a0cd1fbe8491fc8f91",
       "video_id": "YbuO1n_Lqj0",
       "title": "What's New: Enhanced IT Audit Reporting (2026 release wave 1)",
-      "at": "2026-10-25T12:36:45.795Z",
+      "at": "2026-11-30T00:43:08.634Z",
       "matches": [
         {
           "feature": 0,
           "name": "Permission Overview page",
           "t": 92,
           "roadmap_id": "576841",
-          "quote": "Permission Overview page. A new page that allows filtering and analyzing permissions"
-        },
-        {
-          "feature": 1,
-          "name": "Approval User Overview page",
-          "t": 224,
-          "roadmap_id": "576864",
-          "quote": "Approval User Overview page. A new page in 28.x that shows who is allowed to approve"
-        },
-        {
-          "feature": 2,
-          "name": "Approval Entry Overview page",
-          "t": 274,
-          "roadmap_id": "576864",
-          "quote": "Approval Entry Overview page. A new page in 28.x showing approval statuses across different workflow types"
+          "quote": "filtering and analyzing permissions across objects by type, ID, permission set scope"
         },
         {
           "feature": 9,
           "name": "Permission Sets API",
           "t": 796,
           "roadmap_id": "576841",
-          "quote": "Permission Sets API. Read-only API allowing querying all permission sets"
+          "quote": "Read-only API allowing querying all permission sets"
         },
         {
           "feature": 10,
           "name": "Expanded Permission Sets API",
           "t": 832,
           "roadmap_id": "576841",
-          "quote": "Expanded Permission Sets API. API providing expanded permissions data including app name"
+          "quote": "Expanded Permission Sets API providing expanded permissions data"
         },
         {
           "feature": 11,
           "name": "Security Groups API",
           "t": 832,
           "roadmap_id": "576841",
-          "quote": "Security Groups API. API showing security group information with navigation"
+          "quote": "Security Groups API showing security group information"
         },
         {
           "feature": 12,
           "name": "User Permission API",
           "t": 853,
           "roadmap_id": "576841",
-          "quote": "User Permission API. API showing users with navigation to user permission sets"
+          "quote": "User Permission API showing users with navigation to user permission sets"
         },
         {
           "feature": 13,
           "name": "Access Control API",
           "t": 853,
           "roadmap_id": "576841",
-          "quote": "Access Control API. Read-only API providing access control records"
+          "quote": "Access Control API providing access control records"
+        },
+        {
+          "feature": 1,
+          "name": "Approval User Overview page",
+          "t": 224,
+          "roadmap_id": "576864",
+          "quote": "shows who is allowed to approve what and to which limits"
+        },
+        {
+          "feature": 2,
+          "name": "Approval Entry Overview page",
+          "t": 274,
+          "roadmap_id": "576864",
+          "quote": "showing approval statuses across different workflow types"
         },
         {
           "feature": 14,
           "name": "Workflows API",
           "t": 883,
           "roadmap_id": "576864",
-          "quote": "Workflows API. API allowing navigation through all workflows and workflow steps"
+          "quote": "Workflows API allowing navigation through all workflows"
         },
         {
           "feature": 15,
           "name": "Workflow Steps API",
           "t": 897,
           "roadmap_id": "576864",
-          "quote": "Workflow Steps API. API showing all the steps for a specific workflow"
+          "quote": "Workflow Steps API showing all the steps for a specific workflow"
         },
         {
           "feature": 16,
           "name": "Workflow Response Option API",
           "t": 915,
           "roadmap_id": "576864",
-          "quote": "Workflow Response Option API. API showing all step argument records including approver type"
+          "quote": "Workflow Response Option API showing all step argument records"
         },
         {
           "feature": 17,
           "name": "Approval Entries API",
           "t": 977,
           "roadmap_id": "576864",
-          "quote": "Approval Entries API. API listing all approval entry records showing who approved what and when"
+          "quote": "Approval Entries API listing all approval entry records"
+        },
+        {
+          "feature": 4,
+          "name": "Analysis tabs on Change Log Entries",
+          "t": 374,
+          "roadmap_id": "573322",
+          "quote": "Analysis tabs on Change Log Entries showing data changes"
         }
       ]
     },
@@ -44207,10 +44270,10 @@
     "video/YIeE63Kn8sI": {
       "kind": "video",
       "key": "video/YIeE63Kn8sI",
-      "hash": "d65311fda7272297204bc91512a6c7f3b6ee5c66ef5e018ee0f8f28d8a5088a8",
+      "hash": "1331dbb5d6e69e295860e61e4582bc2f2ceacb8a1088f1e2f54fa46a5a43e27d",
       "video_id": "YIeE63Kn8sI",
       "title": "Episode 517: Flip the Script: Start with Your Business Problem, Not the AI Tool",
-      "at": "2026-10-30T07:54:53.816Z",
+      "at": "2026-11-30T00:43:01.822Z",
       "matches": []
     },
     "video/yIYUCSK0Bh4": {
@@ -44225,10 +44288,10 @@
     "video/YL50nOTAPIY": {
       "kind": "video",
       "key": "video/YL50nOTAPIY",
-      "hash": "a0e66340c2f91ce11a7361f63c7abff8855916ee6f1c23f79e52a38b0116e8b9",
+      "hash": "15b9a886c065593a90cf7e50992995d6b5a750f102b5e75d91fdaf9eb1d8a78a",
       "video_id": "YL50nOTAPIY",
       "title": "Introducing: Copilot for Finance: Why Is This a Game Changer (2024 release wave 2)",
-      "at": "2026-10-30T07:54:54.170Z",
+      "at": "2026-11-30T00:43:00.116Z",
       "matches": []
     },
     "video/yLKISB83KW8": {
@@ -44243,100 +44306,121 @@
     "video/YSDfDjrMUb0": {
       "kind": "video",
       "key": "video/YSDfDjrMUb0",
-      "hash": "383757c6496e1047a3bb17e84e1bf4df88471acd2fd5087ce8f12054a7f1dc14",
+      "hash": "edf9401ef5096ab091e7438214bfee2ef6cdb91f21f8c8af0f687e55af2eb043",
       "video_id": "YSDfDjrMUb0",
       "title": "What's new in Shopify Connector: Overview (2026 release wave 2)",
-      "at": "2026-11-03T00:54:02.203Z",
+      "at": "2026-11-30T00:43:01.813Z",
       "matches": [
         {
           "feature": 0,
           "name": "Tariff code synchronization",
           "t": 66,
           "roadmap_id": "573344",
-          "quote": "Tariff code synchronization. Import and export tariff codes"
+          "quote": "Import and export tariff codes (harmonized system codes) from items"
         },
         {
           "feature": 5,
           "name": "B2B company synchronization",
           "t": 399,
           "roadmap_id": "573342",
-          "quote": "B2B company synchronization. Company synchronization now visible by default"
-        },
-        {
-          "feature": 5,
-          "name": "B2B company synchronization",
-          "t": 399,
-          "roadmap_id": "576836",
-          "quote": "B2B company synchronization. Company synchronization now visible by default"
+          "quote": "Company synchronization now visible by default for all Shopify plans"
         },
         {
           "feature": 6,
           "name": "Market-based catalogs",
           "t": 467,
           "roadmap_id": "573342",
-          "quote": "Market-based catalogs. Use Shopify markets linked to Business Central catalogs"
+          "quote": "Use Shopify markets (by region, B2B, or POS) linked to Business Central catalogs"
         },
         {
           "feature": 7,
           "name": "Company location tax registration import",
           "t": 751,
           "roadmap_id": "573342",
-          "quote": "Company location tax registration import. Tax registration IDs for company locations"
+          "quote": "Tax registration IDs for company locations are imported from Shopify"
         },
         {
           "feature": 9,
           "name": "Shopify order number in sales documents",
           "t": 880,
           "roadmap_id": "573340",
-          "quote": "Shopify order number in sales documents. Ability to populate Shopify order number"
+          "quote": "Shopify order number as a separate field in sales documents"
         },
         {
           "feature": 11,
           "name": "Multi-line order handling and returns",
           "t": 1028,
           "roadmap_id": "573343",
-          "quote": "Multi-line order handling and returns. Support for Shopify orders with exchanges and returns"
+          "quote": "Support for Shopify orders with exchanges and returns that result in multiple lines"
         },
         {
           "feature": 12,
           "name": "Return order processing from Shopify refunds",
           "t": 1091,
           "roadmap_id": "573343",
-          "quote": "Return order processing from Shopify refunds. Process Shopify refunds as Business Central return orders"
+          "quote": "Process Shopify refunds as Business Central return orders instead of credit memos"
+        },
+        {
+          "feature": 14,
+          "name": "Tax details on Shopify refunds and orders",
+          "t": 1218,
+          "roadmap_id": "574128",
+          "quote": "Display of tax fact box and tax lines on Shopify refunds and related orders"
         },
         {
           "feature": 15,
           "name": "Tax area code and tax liable mapping override",
           "t": 1278,
           "roadmap_id": "574128",
-          "quote": "Tax area code and tax liable mapping override. New fields on Shopify order details"
+          "quote": "New fields on Shopify order details (tax area code and tax liable) that can be manually overridden"
         }
       ]
     },
     "video/YsmwHqxL1Zc": {
       "kind": "video",
       "key": "video/YsmwHqxL1Zc",
-      "hash": "2c1d48cfd5a987c7fdb0cfae20e105642c980b5007231615fc4f17ec447ab00e",
+      "hash": "8ae2e7da4cd171940a9702afa4bfccdfe95bc77c6e59fd50b020d07480526a4d",
       "video_id": "YsmwHqxL1Zc",
       "title": "Introducing: Payables Agent (2025 release wave 1)",
-      "at": "2026-10-30T07:54:57.134Z",
+      "at": "2026-11-30T00:43:05.942Z",
       "matches": [
         {
           "feature": 0,
           "name": "Payables Agent",
           "t": 66,
           "roadmap_id": "573380",
-          "quote": "Payables Agent streamlines the accounts payable process from receiving invoices"
+          "quote": "Payables Agent. An AI agent that streamlines the accounts payable process"
+        },
+        {
+          "feature": 3,
+          "name": "Purchase document draft page",
+          "t": 223,
+          "roadmap_id": "573380",
+          "quote": "Purchase document draft page. A page where the agent suggests how to register invoices"
+        },
+        {
+          "feature": 4,
+          "name": "Intelligent accounting for invoice processing",
+          "t": 276,
+          "roadmap_id": "573380",
+          "quote": "Intelligent accounting for invoice processing. Built into the agent to capture accounting knowledge"
+        },
+        {
+          "feature": 5,
+          "name": "Three-way matching and purchase order mapping",
+          "t": 296,
+          "roadmap_id": "573380",
+          "quote": "Three-way matching and purchase order mapping. A roadmap capability that will enable invoices to be matched"
         }
       ]
     },
     "video/YTA8c2XyTX4": {
       "kind": "video",
       "key": "video/YTA8c2XyTX4",
-      "hash": "c7f7d378aac5c79ffd72befa48ed0ab2182dfa93a4e0e77964e1ca837bfbb7ec",
+      "hash": "e0e989e0f75b0146c28aa64a2db83afab5a6874124a8a913bcc0337dcbd8fa83",
       "video_id": "YTA8c2XyTX4",
       "title": "What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2",
-      "at": "2026-10-25T12:36:38.868Z",
+      "at": "2026-11-30T00:43:01.374Z",
       "matches": []
     },
     "video/ytYKvn2MiGs": {
@@ -44380,19 +44464,19 @@
     "video/YUgTqJsNLW0": {
       "kind": "video",
       "key": "video/YUgTqJsNLW0",
-      "hash": "40998c0d289c7be90330bf3f994cd038ab253a481a6e3e68baf2f86a0cc706b8",
+      "hash": "668e76510aac9b60c29703eb92981576511027e69095342984f1daa375d39119",
       "video_id": "YUgTqJsNLW0",
       "title": "Agents on the rise and with voice, do you think BC will have an agent you can speak to?",
-      "at": "2026-10-30T07:54:53.890Z",
+      "at": "2026-11-30T00:43:01.297Z",
       "matches": []
     },
     "video/YVViIBPui-A": {
       "kind": "video",
       "key": "video/YVViIBPui-A",
-      "hash": "5f462e3d3128c4e508ae740ddee4ce6a37869a9e86bba9f5c8daf55b9ed2bd04",
+      "hash": "b6517127e4d8ad094b7d47320b8cc5e24f1ab7456e3068327e71cf6d1b2fa8af",
       "video_id": "YVViIBPui-A",
       "title": "What's New: Financial Management (2024 release wave 2)",
-      "at": "2026-10-30T07:54:52.477Z",
+      "at": "2026-11-30T00:42:59.878Z",
       "matches": []
     },
     "video/ywyaIenKix8": {
@@ -44407,17 +44491,38 @@
     "video/YX9UfUF0EsA": {
       "kind": "video",
       "key": "video/YX9UfUF0EsA",
-      "hash": "afcf77ac4a6c5c58d81c6b6f010b440bfc436443f3a71b440893f5b4b02635b2",
+      "hash": "b6ef07d5636dda1f8ed6e1739adafcca4ede3310df668ce39d7f63ad5a3922d5",
       "video_id": "YX9UfUF0EsA",
       "title": "Microsoft presents: Introducing M365 Copilot Chat in Business Central",
-      "at": "2026-10-30T07:54:58.864Z",
+      "at": "2026-11-30T00:43:08.480Z",
       "matches": [
         {
           "feature": 0,
           "name": "M365 Copilot chat in Business Central",
           "t": 425,
           "roadmap_id": "573362",
-          "quote": "Integration of M365 Copilot chat as the home for all copilot experiences in Business Central"
+          "quote": "M365 Copilot chat in Business Central. Integration of M365 Copilot chat as the home for all copilot experiences"
+        },
+        {
+          "feature": 9,
+          "name": "Page and record context in Copilot chat",
+          "t": 1069,
+          "roadmap_id": "573362",
+          "quote": "The new Copilot chat now understands the page you are viewing and the specific record you are looking at"
+        },
+        {
+          "feature": 12,
+          "name": "Business Central tools suite for Copilot",
+          "t": 1159,
+          "roadmap_id": "573362",
+          "quote": "A new suite of Business Central tools is provided for M365 Copilot"
+        },
+        {
+          "feature": 13,
+          "name": "Rich content delivery in Copilot responses",
+          "t": 1192,
+          "roadmap_id": "573362",
+          "quote": "M365 Copilot can now deliver rich content back to users including documents, Excel attachments, and videos"
         },
         {
           "feature": 14,
@@ -44440,33 +44545,33 @@
     "video/Yy5km7Ml0_0": {
       "kind": "video",
       "key": "video/Yy5km7Ml0_0",
-      "hash": "ee8cde89f476d301b7c7f54d13d7c4597e10bac8723d16640f934604e09b4a77",
+      "hash": "4ddc031e2ff5e91de8d4f50a7d2caeb124eb7a30fc629da16cbbb067c1eb7fdf",
       "video_id": "Yy5km7Ml0_0",
       "title": "Business Central Under the Hood 9: The Engineering Systems Powering Business Central Development",
-      "at": "2026-10-25T12:36:45.869Z",
+      "at": "2026-11-30T00:43:07.898Z",
       "matches": []
     },
     "video/Z0K38pXvjWk": {
       "kind": "video",
       "key": "video/Z0K38pXvjWk",
-      "hash": "b7524f859e6e9141ee6a013ceaf89734a389395aa772a7e5bc9b4de14321d336",
+      "hash": "dfc97e4e7cb85b9a60d7c0ad4841a60c5b81198d8f530a4edeee3df2624b17d8",
       "video_id": "Z0K38pXvjWk",
       "title": "Business Central: ToolTip Property Now Available on Pages",
-      "at": "2026-10-30T07:54:59.251Z",
+      "at": "2026-11-30T00:43:07.348Z",
       "matches": [
         {
           "feature": 0,
           "name": "ToolTip property on page objects",
           "t": 20,
           "roadmap_id": "573313",
-          "quote": "ToolTip and ToolTipML properties are now available directly on the page object level"
+          "quote": "ToolTip property on page objects. ToolTip and ToolTipML properties"
         },
         {
           "feature": 1,
           "name": "Action tooltip inheritance",
           "t": 33,
           "roadmap_id": "573313",
-          "quote": "Navigation actions can inherit tooltips from the page object when the action does not define"
+          "quote": "Action tooltip inheritance. Navigation actions can inherit tooltips from the page object"
         },
         {
           "feature": 2,
@@ -44557,19 +44662,19 @@
     "video/ZKq0hc04f-s": {
       "kind": "video",
       "key": "video/ZKq0hc04f-s",
-      "hash": "2a4603ca664bcd677234a02dec6e3654348a1bbf5322d40c26c286929c56792c",
+      "hash": "a2a5a27642eac10202dd0c1b44c1a57f9d6fe7f7607382c4d015fa1a7b512191",
       "video_id": "ZKq0hc04f-s",
       "title": "What's New: Capturing SQL Calls in Performance Profiles (2025 release wave 2)",
-      "at": "2026-10-25T12:36:47.315Z",
+      "at": "2026-11-30T00:43:07.567Z",
       "matches": []
     },
     "video/Zm_qlPtUhNM": {
       "kind": "video",
       "key": "video/Zm_qlPtUhNM",
-      "hash": "0f48e1776f8a7215b7283965f1429700182c99dbe562d194ed16467a9c7f17e7",
+      "hash": "5bafc0399279fd388a4b91506a42670d5cb9ec7cb04b3b61fa03cdc347816d28",
       "video_id": "Zm_qlPtUhNM",
       "title": "BCTalent Stories: Sabre Limited",
-      "at": "2026-10-23T23:50:16.838Z",
+      "at": "2026-11-30T00:43:10.489Z",
       "matches": []
     },
     "video/ZpzZ6El8GXY": {

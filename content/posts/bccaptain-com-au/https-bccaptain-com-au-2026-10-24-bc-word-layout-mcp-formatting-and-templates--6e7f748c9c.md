@@ -20,7 +20,7 @@ review:
   at: "2026-10-30T08:07:45.919Z"
   flags: []
 generated:
-  at: "2026-10-30T07:47:07.587Z"
+  at: "2026-11-30T00:15:18.424Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -115,12 +115,12 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-10-30T07:51:47.614Z"
+  probed_at: "2026-11-30T00:39:02.543Z"
 ---
 
 # BC Word Layout MCP (Part 5): Format layouts and reuse a Word design
 
-[Read the post](https://bccaptain.com.au/2026/10/24/bc-word-layout-mcp-formatting-and-templates/) · BC Captain (Tom Kapitan) · 2026-10-24 · 1192 words · tier community · reviewed (checked by Opus)
+[Read the post](https://bccaptain.com.au/2026/10/24/bc-word-layout-mcp-formatting-and-templates/) · BC Captain (Tom Kapitan, MVP) · 2026-10-24 · 1192 words · tier community · reviewed (checked by Opus)
 
 > Word layout formatting tools allow changing text and cell styles in Business Central reports while preserving data bindings and field connections. Version 2.0.0 adds font validation warnings and improved table formatting APIs, enabling designers to modify appearance or convert existing Word documents to BC layouts without rebuilding fields.
 

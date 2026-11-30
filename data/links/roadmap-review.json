@@ -1549,43 +1549,43 @@
     "573313": {
       "video/D_Lur52IrIg#9@1d309b6a70eb87de": {
         "verdict": "keep",
-        "reason": "Directly says actions now inherit their tooltip from the page's ToolTip property.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "Says actions can now inherit their tooltip from the page's ToolTip property, which is this feature.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
       "video/eUkx_VCcyoU#6@c5d076a80d53f7d7": {
         "verdict": "keep",
-        "reason": "Covers report tooltips being inherited by page actions, which is the report half of the feature.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "Says report tooltips can be inherited by page actions, which is the report half of this feature.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
       "video/M1S2_bgLd3Q#9@b48a0d1bb3ed1101": {
         "verdict": "drop",
-        "reason": "Covers report columns inheriting tooltips from table fields, which is a different capability.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "About report columns inheriting tooltips from table fields, a different capability.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
       "video/OLN-2Ec2GMM#6@f695e7366814b10c": {
         "verdict": "drop",
-        "reason": "Covers table-field tooltips inherited by pages, not page or report tooltips inherited by actions.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "About page fields inheriting tooltips from table fields, an older and different capability.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
       "video/tzeO0mc8RJo#2@065597581ae2ee24": {
         "verdict": "drop",
-        "reason": "Covers table-level tooltips reused on pages, which is a different, older capability.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "About tooltips on tables reused across pages, not actions inheriting from page or report objects.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
-      "video/Z0K38pXvjWk#0@b7524f859e6e9141": {
+      "video/Z0K38pXvjWk#0@dfc97e4e7cb85b9a": {
         "verdict": "keep",
-        "reason": "Explains the page-level ToolTip property that lets tooltips be defined once instead of on each action.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "Covers the page-level ToolTip property, set once instead of on each action; that property is what actions inherit from.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
-      "video/Z0K38pXvjWk#1@b7524f859e6e9141": {
+      "video/Z0K38pXvjWk#1@dfc97e4e7cb85b9a": {
         "verdict": "keep",
-        "reason": "Shows actions inheriting the tooltip from the page object when they don't define their own.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "Shows navigation actions inheriting the page object's tooltip when they don't define their own.",
+        "at": "2026-11-30T00:43:27.917Z"
       },
-      "video/Z0K38pXvjWk#2@b7524f859e6e9141": {
+      "video/Z0K38pXvjWk#2@dfc97e4e7cb85b9a": {
         "verdict": "keep",
-        "reason": "Explains the benefit: a tooltip defined on the page carries over to every place that references the page.",
-        "at": "2026-11-24T01:01:00.329Z"
+        "reason": "Explains the benefit of this feature: one page-level tooltip gives consistency wherever the page is referenced.",
+        "at": "2026-11-30T00:43:27.917Z"
       }
     },
     "573314": {
@@ -3049,271 +3049,271 @@
     },
     "573342": {
       "docs/learn-smb-docs/business-central/shopify/synchronize-customers.md@bbac73fbedfbbd61": {
-        "verdict": "keep",
-        "reason": "Documents company import and company mapping to customers, which is the company synchronization capability.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "General Learn page on customer/company sync; does not describe the all-plans availability or new tax ID/catalog improvements.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "docs/learn-smb-docs/business-central/shopify/synchronize-prices.md@5c00c6153b5cf36f": {
-        "verdict": "keep",
-        "reason": "Documents price sync with market-specific and B2B catalog pricing, which the feature covers.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "General price sync Learn page without this feature's specific changes.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#10@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Default contact permissions are an older B2B setting not described in this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Default contact permissions is an older 2024 capability not part of this feature.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#11@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Older automatic catalog creation; the feature only renames its caption.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 automatic catalog creation capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#12@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "General older B2B catalog management, not the market catalog or duplicate price sync improvements.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 B2B catalog management capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#15@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Introduces the older Get Catalogs action; the feature only updates its tooltip.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Introduces the Get Catalogs action in 2024, not the new tooltip change.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#16@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Older catalog price sync with discounts, not the specific improvements described.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 catalog price sync capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#17@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "B2B checkout experience in Shopify is not part of this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Describes Shopify B2B checkout experience, not this feature.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#18@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Older, general B2B vs D2C order assignment, not location-based customer resolution.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 B2B order handling capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#7@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Too general an overview of B2B integration.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Too general overview of B2B integration.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/3tmaVpPTQLw#9@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Older company export settings (permissions, auto catalog) not described here.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 company export settings.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/AR2FiD64wbw#2@230b01b006163f06": {
         "verdict": "drop",
-        "reason": "Older company catalog pricing sync, not the described improvements.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 company catalog pricing capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#0@7bd4205992410d84": {
-        "verdict": "keep",
-        "reason": "Shows importing Shopify company locations, which is part of company synchronization.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older 2025 wave 1 company location import capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#1@7bd4205992410d84": {
-        "verdict": "keep",
-        "reason": "Tax IDs used to map Shopify companies to customers matches the tax registration ID mapping.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older 2025 wave 1 tax ID mapping capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#2@7bd4205992410d84": {
         "verdict": "drop",
-        "reason": "Including tax ID on customer export differs from the described Tax Area ISO code selection.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older customer export with tax ID capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#3@7bd4205992410d84": {
         "verdict": "drop",
         "reason": "Payment terms mapping is not part of this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#4@7bd4205992410d84": {
         "verdict": "drop",
-        "reason": "Customer-specific auto catalog pricing is an older, different capability.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older automatic catalog creation with customer pricing.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#5@7bd4205992410d84": {
-        "verdict": "keep",
-        "reason": "Configuring registration vs VAT registration number as the tax ID matches the tax ID mapping described.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older 2025 wave 1 shop card tax ID field.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/BwBR8JwwQa4#6@7bd4205992410d84": {
         "verdict": "drop",
-        "reason": "Company/attention field filling is not described in this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Company attention field is not part of this feature.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/gy_6QnFpiEw#0@cb57ed66a7b05277": {
-        "verdict": "keep",
-        "reason": "Shows the market catalog page, which is the market catalogs capability.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older 2025 wave 2 market catalog introduction.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/gy_6QnFpiEw#1@cb57ed66a7b05277": {
-        "verdict": "keep",
-        "reason": "Shows price sync for market catalogs, which the feature covers.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older 2025 wave 2 market price sync.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/gy_6QnFpiEw#2@cb57ed66a7b05277": {
         "verdict": "drop",
-        "reason": "Multi-currency per market is not described in this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Multi-currency market support is a different, older capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/gy_6QnFpiEw#3@cb57ed66a7b05277": {
         "verdict": "drop",
         "reason": "POS market definition is not part of this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/gy_6QnFpiEw#4@cb57ed66a7b05277": {
-        "verdict": "keep",
-        "reason": "Defining B2B markets with company locations for catalogs relates to assigning catalogs to B2B markets.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older capability for company-location markets.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/gy_6QnFpiEw#5@cb57ed66a7b05277": {
-        "verdict": "keep",
-        "reason": "Shows the B2B Catalogs renaming, matching the B2B Catalog terminology change.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older renaming and currency code on B2B catalogs, not this feature's terminology changes.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/p-pwG6f5srY#3@fa5e45737e3ae6af": {
         "verdict": "drop",
-        "reason": "Older customer-specific catalog pricing, not the described improvements.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older 2024 customer-specific catalog pricing.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/VjYMhjjc3uw#0@11c2ba66ad06d518": {
-        "verdict": "keep",
-        "reason": "Shows importing B2B companies with multiple locations, which is part of company synchronization.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older 2025 wave 2 multi-location company import.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/VjYMhjjc3uw#2@11c2ba66ad06d518": {
         "verdict": "drop",
-        "reason": "Introduces the companies list, not opening Companies from the Shopify navigation group.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Older Shopify Companies list introduction, not role center navigation.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/VjYMhjjc3uw#3@11c2ba66ad06d518": {
-        "verdict": "keep",
-        "reason": "Shows the company locations list with customer mapping fields, used for company sync and order processing.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older Shopify Locations list capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/VjYMhjjc3uw#4@11c2ba66ad06d518": {
-        "verdict": "keep",
-        "reason": "Mapping locations to sell-to/bill-to customers matches the location-based customer resolution.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older location-to-customer mapping capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/VjYMhjjc3uw#5@11c2ba66ad06d518": {
-        "verdict": "keep",
-        "reason": "Shows B2B orders resolving customers from company location mappings.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "verdict": "drop",
+        "reason": "Older order location mapping capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
       "video/VjYMhjjc3uw#6@11c2ba66ad06d518": {
         "verdict": "drop",
-        "reason": "Pushing BC customers to Shopify as companies is not described in this feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Pushing customers to Shopify companies is an older, different capability.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
-      "video/YSDfDjrMUb0#5@383757c6496e1047": {
+      "video/YSDfDjrMUb0#5@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Announces company synchronization visible by default for all Shopify plans.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Shows company synchronization now available by default on all Shopify plans.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
-      "video/YSDfDjrMUb0#6@383757c6496e1047": {
+      "video/YSDfDjrMUb0#6@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows market-based catalogs preventing duplicate price sync, matching the feature.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Shows market-based catalogs that prevent duplicate price synchronization.",
+        "at": "2026-11-30T00:43:41.904Z"
       },
-      "video/YSDfDjrMUb0#7@383757c6496e1047": {
+      "video/YSDfDjrMUb0#7@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows tax registration IDs imported for company locations and used in mapping.",
-        "at": "2026-11-28T01:04:10.991Z"
+        "reason": "Shows tax registration IDs imported and used for company mapping.",
+        "at": "2026-11-30T00:43:41.904Z"
       }
     },
     "573343": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-22-2.md@31ac973f029315a6": {
         "verdict": "drop",
-        "reason": "Announces the original 2023 Shopify returns synchronization, an older capability, not exchange handling.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older 22.2 release notes mentioning generic returns/refunds sync, not exchange handling.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "docs/learn-smb-docs/business-central/shopify/synchronize-orders.md@ad50a3dbcfa31249": {
         "verdict": "drop",
-        "reason": "General order sync page that only names returns and refunds processing without describing exchanges or the negative-line handling.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "General order sync page listing returns processing without describing exchanges or moving negative lines.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#19@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Order cancellation action is a different capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Cancel order action is a different capability.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#20@a58bd9d899d7b028": {
         "verdict": "drop",
         "reason": "Order status sync back to Shopify is a different capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#21@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "Describes the 2024 order-editing and refund support, an older capability than this exchange-processing feature.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Describes older 2024 order-edit refund handling, not the exchange processing this feature adds.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#22@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 filtering of zero-value refunds is an older, different behavior.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older filtering of zero-value refunds, not exchange handling.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#23@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 error detection for edited orders is an older capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older edit detection capability from 2024 wave 1.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#24@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 Synchronize Order action is an older capability, not exchange processing.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older sync-order action, not exchange/return document handling.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#25@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 Unlink Processed Documents action is a different, older capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Unlink processed documents is a different, older action.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#26@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 automatic credit memo creation for refunds predates the exchange-line handling.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older automatic credit memo creation for edit refunds, not exchange lines.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#27@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 edit and refund handling for paid orders is an older capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older 2024 edit and refund processing for paid orders.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#28@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 edit support for unpaid orders is an older capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Edits for unpaid orders is an older, different capability.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/3tmaVpPTQLw#29@a58bd9d899d7b028": {
         "verdict": "drop",
-        "reason": "2024 conflict notifications for edited orders are a different, older capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Older conflict notification capability.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
-      "video/B-pxLlb-UN0#10@cc24d2defe813a6e": {
+      "video/B-pxLlb-UN0#10@ecfad6b8abdf04a3": {
         "verdict": "drop",
-        "reason": "Shopify API field change for return information isn't the exchange processing described.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "API field change for return information, not exchange processing.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/p-pwG6f5srY#7@fa5e45737e3ae6af": {
         "verdict": "drop",
-        "reason": "Return location priority setting is a different 2024 capability.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Return location priority setting is a different capability.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
       "video/p-pwG6f5srY#8@fa5e45737e3ae6af": {
         "verdict": "drop",
-        "reason": "Item charge mapping for shipping charges is unrelated to exchanges.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Shipping charge item charge mapping is unrelated.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
-      "video/YSDfDjrMUb0#11@383757c6496e1047": {
+      "video/YSDfDjrMUb0#11@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Demonstrates support for Shopify exchanges and returns producing multiple lines on Business Central sales documents.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Shows Shopify exchanges and returns producing multiple lines on sales documents, which is the core of this feature.",
+        "at": "2026-11-30T00:43:39.209Z"
       },
-      "video/YSDfDjrMUb0#12@383757c6496e1047": {
+      "video/YSDfDjrMUb0#12@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows processing refunds as return orders with two lines of positive and negative quantities, as this feature describes.",
-        "at": "2026-11-16T00:54:38.859Z"
+        "reason": "Shows refunds processed as return orders with positive and negative quantity lines, as the feature describes.",
+        "at": "2026-11-30T00:43:39.209Z"
       }
     },
     "573344": {
@@ -4175,193 +4175,208 @@
     "573362": {
       "docs/learn-smb-docs/business-central/ai-in-bc.md@b12ae04da7a9bc20": {
         "verdict": "drop",
-        "reason": "General overview of Business Central AI features, not specific to the new Microsoft Copilot chat experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "General Business Central AI overview listing the legacy Chat with Copilot among many features.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "docs/learn-smb-docs/business-central/autofill-fields-with-copilot.md@2f02530b7a62fcdb": {
         "verdict": "drop",
-        "reason": "Autofill is a different Copilot capability.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Covers autofill, a different Copilot capability.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "docs/learn-smb-docs/business-central/chat-with-copilot-faq.md@851b9e704df0cf23": {
         "verdict": "keep",
-        "reason": "FAQ documents the new Microsoft Copilot experience that replaces Chat with Copilot.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "FAQ for the new Microsoft Copilot experience that replaces Chat with Copilot in version 29.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "docs/learn-smb-docs/business-central/chat-with-copilot.md@a23be745388d7cd6": {
         "verdict": "keep",
-        "reason": "Documents using the new Microsoft Copilot in Business Central.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Documents using the new Microsoft Copilot in Business Central, starting in version 29.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "docs/learn-smb-docs/business-central/faqs-chat-with-copilot.md@7ad8c858db14dc17": {
         "verdict": "drop",
         "reason": "Covers the legacy Chat with Copilot, not the new experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "docs/learn-smb-docs/business-central/microsoft-copilot-in-business-central-application-card.md@175faa5adad9eef4": {
         "verdict": "keep",
-        "reason": "Application card describes the new Microsoft Copilot in Business Central integration.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Application card describing Microsoft Copilot integration in Business Central.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/06vgkq2EXmA#0@2fc13d2016352ab8": {
         "verdict": "drop",
-        "reason": "Describes the original Copilot Chat, an older capability.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Describes the older Copilot Chat built into Business Central.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/2uXVammbab0#0@10681f557720691d": {
         "verdict": "drop",
-        "reason": "2025 wave 1 legacy Chat with Copilot.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows the 2025 wave 1 Chat with Copilot, the older capability.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/gvIGhtqADS0#0@4622ba51ffb2179e": {
         "verdict": "drop",
-        "reason": "2024 wave 1 legacy conversational chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows the 2024 conversational chat, the older capability.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/gvIGhtqADS0#1@4622ba51ffb2179e": {
         "verdict": "drop",
-        "reason": "Follow-up questions in the legacy 2024 chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows follow-up questions in the 2024 legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/gvIGhtqADS0#2@4622ba51ffb2179e": {
         "verdict": "drop",
-        "reason": "Legacy 2024 chat assistant capability.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows the legacy 2024 chat acting as a virtual assistant.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/H5EuObmeF4o#13@81bcc46a2071446e": {
         "verdict": "drop",
-        "reason": "Language enhancements to the legacy chat in 2025 wave 2.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Covers 2025 wave 2 language support in the legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/j5ULVClJaKU#0@a45c4d537eac2421": {
         "verdict": "drop",
-        "reason": "Introduction of the legacy Chat with Copilot in version 24.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Introduces the original Chat with Copilot from update 24.0.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/j5ULVClJaKU#1@a45c4d537eac2421": {
         "verdict": "drop",
-        "reason": "Record finding in the legacy chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows record finding in the legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/j5ULVClJaKU#13@a45c4d537eac2421": {
         "verdict": "drop",
-        "reason": "Field-level help in the legacy chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows field-level help in the legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/j5ULVClJaKU#2@a45c4d537eac2421": {
         "verdict": "drop",
-        "reason": "Query refinement in the legacy chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows query refinement in the legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/j5ULVClJaKU#3@a45c4d537eac2421": {
         "verdict": "drop",
-        "reason": "Documentation search in the legacy chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows documentation search in the legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/j5ULVClJaKU#4@a45c4d537eac2421": {
         "verdict": "drop",
-        "reason": "Custom object support in the legacy chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows custom object support in the legacy chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/jdevJbGgB-k#1@bb7fbfc12bea0394": {
         "verdict": "drop",
-        "reason": "Describes the original chat in general terms.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Describes the older chat Copilot in Business Central.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/lNASlydCidI#27@d217c57d0ea3a871": {
         "verdict": "drop",
-        "reason": "2023 Copilot default enablement, unrelated older capability.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Covers the 2023 change that turned Copilot on by default, unrelated to the new chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/mhfjycxWTyY#0@5ef6cdae76f76745": {
         "verdict": "keep",
-        "reason": "Shows the new modern unified Copilot chat interface.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows the new modern, unified Copilot chat interface.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/mhfjycxWTyY#1@5ef6cdae76f76745": {
         "verdict": "keep",
         "reason": "Shows Business Central data access in the new chat experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/mhfjycxWTyY#5@5ef6cdae76f76745": {
         "verdict": "keep",
-        "reason": "Explains the new conversational interaction model of the new chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows the new conversational interaction model of the new chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/mhfjycxWTyY#8@5ef6cdae76f76745": {
         "verdict": "keep",
         "reason": "Demonstrates multi-step reasoning in the new chat experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/qP0id91bIlA#16@34178426c0fe2c60": {
         "verdict": "drop",
-        "reason": "Copilot menu on list pages is a different capability.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Covers the Copilot action menu on list pages, a different feature.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/qP0id91bIlA#17@34178426c0fe2c60": {
         "verdict": "drop",
-        "reason": "Floating Copilot action overlay is a different capability.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Covers the floating Copilot action overlay, a different feature.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/qP0id91bIlA#7@34178426c0fe2c60": {
         "verdict": "drop",
-        "reason": "Prompt dialog page type is a developer feature, not the chat experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Covers the prompt dialog page type, a different feature.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/TSLXzbeyE7Y#0@5adf71e51cbacc4f": {
         "verdict": "keep",
-        "reason": "Presents the new Microsoft Copilot Chat in Business Central.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows Microsoft Copilot Chat built into Business Central (2026 wave 2).",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/uMKLsKfKPc0#26@9325e23695d00c9a": {
         "verdict": "keep",
         "reason": "Announces M365 Copilot chat coming to Business Central.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/V7NgFOIcGgM#0@b3bb1623a2426321": {
         "verdict": "keep",
-        "reason": "Explains the new Microsoft Copilot Chat capability for all Business Central users.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Explains the new Microsoft Copilot Chat coming to all Business Central users.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/V7NgFOIcGgM#7@b3bb1623a2426321": {
         "verdict": "drop",
-        "reason": "Describes the general Copilot capabilities admin page, not specific to the new chat experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Describes the general Copilot and Agent Capabilities admin page, not this chat experience.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/WL3m2dffwU8#0@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Introduces the unified Microsoft Copilot Chat across Microsoft products.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows the unified Microsoft Copilot Chat across Microsoft products.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/WL3m2dffwU8#2@7c5d71a65cba4c32": {
         "verdict": "keep",
         "reason": "Shows the new Copilot button that opens the updated experience.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/WL3m2dffwU8#3@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Demonstrates question answering in the new Copilot chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows question answering in the new Copilot chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/WL3m2dffwU8#4@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Shows side-by-side viewing in the new Copilot chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Shows side-by-side data viewing in the new Copilot chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
       "video/WL3m2dffwU8#5@7c5d71a65cba4c32": {
         "verdict": "keep",
         "reason": "Shows multi-turn conversation in the new Copilot chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "at": "2026-11-30T00:43:40.233Z"
       },
-      "video/YX9UfUF0EsA#0@afcf77ac4a6c5c58": {
+      "video/YX9UfUF0EsA#0@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Explains M365 Copilot chat as the new home for Copilot experiences in Business Central.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Describes M365 Copilot chat replacing the isolated Business Central chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       },
-      "video/YX9UfUF0EsA#14@afcf77ac4a6c5c58": {
+      "video/YX9UfUF0EsA#12@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Explains that M365 Copilot replaces the existing Business Central chat.",
-        "at": "2026-11-29T00:44:19.602Z"
+        "reason": "Describes the Business Central tools that power the new M365 Copilot chat.",
+        "at": "2026-11-30T00:43:40.233Z"
+      },
+      "video/YX9UfUF0EsA#13@b6ef07d5636dda1f": {
+        "verdict": "keep",
+        "reason": "Shows rich content and citations in the new Copilot chat.",
+        "at": "2026-11-30T00:43:40.233Z"
+      },
+      "video/YX9UfUF0EsA#14@b6ef07d5636dda1f": {
+        "verdict": "keep",
+        "reason": "States that M365 Copilot replaces the existing Business Central chat.",
+        "at": "2026-11-30T00:43:40.233Z"
+      },
+      "video/YX9UfUF0EsA#9@b6ef07d5636dda1f": {
+        "verdict": "keep",
+        "reason": "Shows page and record context awareness in the new Copilot chat.",
+        "at": "2026-11-30T00:43:40.233Z"
       }
     },
     "573363": {
@@ -4513,15 +4528,15 @@
       }
     },
     "573367": {
-      "video/_JkZCp64jNw#25@82c883e9340b4ac6": {
+      "video/_JkZCp64jNw#25@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Describes the earlier PDF attachment viewing capability, not previewing image files.",
-        "at": "2026-11-03T00:54:38.200Z"
+        "reason": "Describes viewing PDF attachments in the client, which is the earlier PDF preview capability rather than the new image preview.",
+        "at": "2026-11-30T00:43:45.362Z"
       },
-      "video/_JkZCp64jNw#4@82c883e9340b4ac6": {
+      "video/_JkZCp64jNw#4@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Covers PDF preview for the Sales Order Agent, an older, different capability from image preview.",
-        "at": "2026-11-03T00:54:38.200Z"
+        "reason": "Covers PDF preview for the Sales Order Agent, a different and older capability than previewing image files.",
+        "at": "2026-11-30T00:43:45.362Z"
       }
     },
     "573368": {
@@ -4844,113 +4859,133 @@
     "573380": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-3.md@499747af890302ac": {
         "verdict": "drop",
-        "reason": "Announces the original Payables Agent PO matching in 27.3, not the enriched matching fields or Receipt on Invoice changes.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Release overview listing the original PO matching feature, not these matching improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "docs/learn-smb-docs/business-central/faqs-payables-agent.md@5d258c1846c6689a": {
         "verdict": "drop",
-        "reason": "General Payables Agent FAQ without describing this feature's matching improvements.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "General Payables Agent FAQ without the enriched matching or Receipt on Invoice changes.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "docs/learn-smb-docs/business-central/map-edocuments-with-copilot.md@5f68b1d688b6d243": {
         "verdict": "drop",
-        "reason": "Deprecated Copilot e-document matching, a different, older capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Deprecated Copilot e-document matching, a different capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "docs/learn-smb-docs/business-central/match-purchase-invoice-drafts-to-orders.md@22466b6330cb0b91": {
         "verdict": "keep",
-        "reason": "Documents draft-to-PO matching including Receipt on Invoice and price difference detection, which this feature extends.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Documents PO matching validations including the Receipt on Invoice setting and price/quantity difference checks this feature extends.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "docs/learn-smb-docs/business-central/payables-agent.md@b1c3032de36eeb81": {
         "verdict": "drop",
-        "reason": "General Payables Agent overview, too broad to cover this feature.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "General Payables Agent overview, not specific to these improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
-      "video/_JkZCp64jNw#6@82c883e9340b4ac6": {
+      "video/_JkZCp64jNw#6@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "General introduction of Payables Agent invoice reading.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "General Payables Agent introduction.",
+        "at": "2026-11-30T00:43:37.117Z"
+      },
+      "video/_JkZCp64jNw#8@c0755ded5fa23f3c": {
+        "verdict": "drop",
+        "reason": "Describes the draft page generally, not the matching improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/0h8QBNmeORQ#1@ac15fa6f45037e40": {
         "verdict": "drop",
-        "reason": "Generic Payables Agent sizzle, no PO matching detail.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "General agent description.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/CoQH7Z-leVE#0@3b62f068385523dc": {
         "verdict": "drop",
-        "reason": "Older Copilot e-invoice matching, a different capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Older Copilot e-invoice matching capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/CoQH7Z-leVE#1@3b62f068385523dc": {
         "verdict": "drop",
-        "reason": "Copilot e-invoice discrepancy tolerances, not Payables Agent draft warnings.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Copilot e-invoice tolerance feature, a different capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/D56EVy3JgHA#0@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Copilot e-invoice matching entry types, a different capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Copilot e-invoice matching enhancement, not Payables Agent improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/D56EVy3JgHA#1@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Copilot e-invoice extra line addition, unrelated to this feature.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Different Copilot matching capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/D56EVy3JgHA#2@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Item reference auto-matching in Copilot e-invoice matching, different capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Item reference auto-matching in Copilot, different capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/D56EVy3JgHA#3@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Learn matching rule in Copilot e-invoice matching, different capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Learn matching rule in Copilot, different capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/D56EVy3JgHA#4@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Creating PO lines from invoice lines, not this feature.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Creating PO lines from invoice lines, different capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/D56EVy3JgHA#6@c571da5c02799d32": {
         "verdict": "drop",
         "reason": "Existing Copilot LLM matching, older capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/H5EuObmeF4o#6@81bcc46a2071446e": {
         "verdict": "drop",
-        "reason": "Announces the initial Payables Agent PO matching, not these improvements.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Announces the base PO matching feature, not these improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/OvI9jaA1mJY#0@2489f2140ad603c5": {
         "verdict": "drop",
-        "reason": "Basic one-to-one line matching, not the enriched fields or Receipt on Invoice behavior.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Base one-to-one PO line matching, not the enriched fields or settings.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/OvI9jaA1mJY#1@2489f2140ad603c5": {
         "verdict": "drop",
-        "reason": "Describes the existing quantity-based receipt warning rather than the new amount warnings or non-blocking behavior.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Describes the existing quantity-based receipt warning, not amount warnings or the Receipt on Invoice changes.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/UIL8ej7mSKQ#5@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "General Payables Agent description without PO matching improvements.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "General Payables Agent description.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/Xc3ISQ7NAaQ#6@35440f33b79640a0": {
         "verdict": "drop",
-        "reason": "Announces initial two/three-way PO matching, an older capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Announces base two/three-way PO matching, not these improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
-      "video/YsmwHqxL1Zc#0@2c1d48cfd5a987c7": {
+      "video/YsmwHqxL1Zc#0@8ae2e7da4cd17194": {
         "verdict": "drop",
-        "reason": "General Payables Agent introduction.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "General agent introduction.",
+        "at": "2026-11-30T00:43:37.117Z"
+      },
+      "video/YsmwHqxL1Zc#3@8ae2e7da4cd17194": {
+        "verdict": "drop",
+        "reason": "General draft page description.",
+        "at": "2026-11-30T00:43:37.117Z"
+      },
+      "video/YsmwHqxL1Zc#4@8ae2e7da4cd17194": {
+        "verdict": "drop",
+        "reason": "General accounting knowledge description.",
+        "at": "2026-11-30T00:43:37.117Z"
+      },
+      "video/YsmwHqxL1Zc#5@8ae2e7da4cd17194": {
+        "verdict": "drop",
+        "reason": "Early roadmap mention of PO matching, not these improvements.",
+        "at": "2026-11-30T00:43:37.117Z"
       },
       "video/z1H6nQCEIeY#0@47f5be0dc153cf9d": {
         "verdict": "drop",
-        "reason": "Copilot e-invoice matching from 2024, a different capability.",
-        "at": "2026-11-29T00:44:16.808Z"
+        "reason": "Older Copilot e-invoice matching capability.",
+        "at": "2026-11-30T00:43:37.117Z"
       }
     },
     "573384": {
@@ -5750,72 +5785,72 @@
       "docs/learn-devitpro/dev-itpro/administration/administration-center-api_app_management.md@db658dc59758023c": {
         "verdict": "keep",
         "reason": "The admin center API reference documents PTE upload, install and scheduled installs.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "docs/learn-devitpro/dev-itpro/administration/tenant-admin-center-manage-apps.md@75546bc136f046e1": {
         "verdict": "keep",
-        "reason": "The Manage Apps page documents PTE uploads, installing and update scheduling in the admin center.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "The Manage Apps page documents PTE uploads, installation and update scheduling in the admin center.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md@9e7e056227ccaf94": {
         "verdict": "keep",
-        "reason": "It describes uploading and scheduling PTE installs through the admin center.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It describes uploading and scheduling PTE installation through the Admin Center.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-how-publish-and-install-an-extension-v2.md@3c0fde2185205d56": {
         "verdict": "drop",
-        "reason": "It covers on-premises PowerShell cmdlets for publishing, not admin center PTE management.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It covers on-premises publishing with PowerShell cmdlets, not the admin center or its API.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "docs/learn-smb-docs/business-central/ui-extensions-install-uninstall.md@2101149408ff35ab": {
         "verdict": "drop",
-        "reason": "It is general app install/uninstall guidance and does not describe PTE upload or scheduling in the admin center.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It is a general install/uninstall page that does not describe PTE upload or scheduling in the admin center.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
-      "video/_JkZCp64jNw#34@82c883e9340b4ac6": {
+      "video/_nmA6xJXKiY#0@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "It covers the earlier unified view, listing and uninstalling, not upload or install.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "Viewing PTEs in the admin center is the earlier 2025 wave 1 capability this feature builds on.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
-      "video/_nmA6xJXKiY#0@c66990f1df1f21a4": {
+      "video/_nmA6xJXKiY#1@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "It covers the earlier ability to view PTEs, not upload, install or scheduling.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "Querying installed PTEs through the API is the earlier capability, not upload or install.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
-      "video/_nmA6xJXKiY#1@c66990f1df1f21a4": {
+      "video/_nmA6xJXKiY#2@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "It covers the earlier API for querying installed PTEs, an older capability.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "The app filter dropdown belongs to the earlier PTE viewing capability.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "video/22duXC6j_No#5@89ce2017e289590b": {
         "verdict": "drop",
-        "reason": "Uninstalling from the admin center is the existing capability, not the new upload/install feature.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "Uninstalling PTEs is the previously existing capability, not the new upload or install.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "video/3Xus5tm2xKI#0@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "It directly announces PTE upload, install and update in the admin center.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It directly demonstrates PTE upload, install and update in the admin center.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "video/3Xus5tm2xKI#3@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "It demonstrates scheduling PTE installations, a part of this feature.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It shows scheduling installations of PTE versions, which is part of this feature.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "video/3Xus5tm2xKI#4@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "It shows managing scheduled PTE installations by cancelling them, part of the scheduling capability.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "Cancelling a scheduled PTE installation is one behavior of the scheduling capability.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "video/3Xus5tm2xKI#5@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "It shows tracking of PTE install and scheduling operations that come with the new management capability.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It shows the audit view of PTE install and scheduling operations, part of managing PTEs in this feature.",
+        "at": "2026-11-30T00:43:40.059Z"
       },
       "video/3Xus5tm2xKI#6@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "It explains using the admin center APIs to orchestrate PTE installation, part of the API automation.",
-        "at": "2026-11-16T00:54:40.498Z"
+        "reason": "It explains how server-to-server apps can use the admin center API to orchestrate PTE installation, part of the API side of this feature.",
+        "at": "2026-11-30T00:43:40.059Z"
       }
     },
     "576832": {
@@ -5940,40 +5975,40 @@
       }
     },
     "576841": {
-      "video/2u5_F9Ztt7U#10@bffa2df9567446a7": {
+      "video/2u5_F9Ztt7U#10@2ee38684e0681185": {
         "verdict": "drop",
-        "reason": "Describes a new in-product permission analysis page, not the read-only permission APIs.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Describes a new in-product Permission Analysis page, not the read-only permission APIs.",
+        "at": "2026-11-30T00:43:26.735Z"
       },
-      "video/YbuO1n_Lqj0#0@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#0@0f2b86290524decc": {
         "verdict": "drop",
-        "reason": "Describes the Permission Overview page inside Business Central, which is a different capability from the external APIs.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Describes the Permission Overview page in the client, a separate capability from the external read-only APIs.",
+        "at": "2026-11-30T00:43:26.735Z"
       },
-      "video/YbuO1n_Lqj0#10@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#10@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the expanded permission sets API with object and app (extension) information, which is part of the new permission APIs.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Shows the Expanded Permission Sets API exposing permission object data, which is part of the new permission APIs.",
+        "at": "2026-11-30T00:43:26.735Z"
       },
-      "video/YbuO1n_Lqj0#11@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#11@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the Security Groups API linking security groups to permission sets, one of the mappings the feature lists.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Shows the Security Groups API with links to permission sets, covering the mapping between security groups and permission sets.",
+        "at": "2026-11-30T00:43:26.735Z"
       },
-      "video/YbuO1n_Lqj0#12@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#12@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the User Permission API linking users to permission sets, one of the mappings the feature lists.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Shows the User Permission API covering the mapping between permission sets and users.",
+        "at": "2026-11-30T00:43:26.735Z"
       },
-      "video/YbuO1n_Lqj0#13@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#13@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the read-only Access Control API, which is part of the new set of permission APIs.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Shows the read-only Access Control API, part of the new permission API set.",
+        "at": "2026-11-30T00:43:26.735Z"
       },
-      "video/YbuO1n_Lqj0#9@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#9@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the read-only Permission Sets API with links to users and security groups, which is a core part of the feature.",
-        "at": "2026-11-14T00:58:54.803Z"
+        "reason": "Shows the read-only Permission Sets API linked to users and security groups, a core part of this feature.",
+        "at": "2026-11-30T00:43:26.735Z"
       }
     },
     "576844": {
@@ -6006,38 +6041,38 @@
     "576864": {
       "docs/learn-smb-docs/business-central/across-how-to-create-workflows.md@5798f86c10d948e5": {
         "verdict": "drop",
-        "reason": "General Learn page on creating workflows; it doesn't mention the read-only approval APIs.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "General Learn page about creating approval workflows; doesn't describe the new read-only approval APIs.",
+        "at": "2026-11-30T00:43:26.121Z"
       },
-      "video/YbuO1n_Lqj0#1@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#1@0f2b86290524decc": {
         "verdict": "drop",
-        "reason": "Describes a new in-product overview page, not the read-only APIs.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "Describes a new Approval User Overview page in Business Central, not the read-only APIs.",
+        "at": "2026-11-30T00:43:26.121Z"
       },
-      "video/YbuO1n_Lqj0#14@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#14@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Demonstrates the Workflows API for querying workflows, which is part of this feature.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "Shows the Workflows API, one of the new read-only APIs for querying workflows.",
+        "at": "2026-11-30T00:43:26.121Z"
       },
-      "video/YbuO1n_Lqj0#15@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#15@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Demonstrates the Workflow Steps API, which is part of the new read-only workflow APIs.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "Shows the Workflow Steps API, part of the new read-only workflow API set.",
+        "at": "2026-11-30T00:43:26.121Z"
       },
-      "video/YbuO1n_Lqj0#16@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#16@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the API that exposes approver type and ID, which covers the workflow and user mappings.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "Shows the Workflow Response Option API exposing approver type and ID, which covers the workflow-to-user mappings.",
+        "at": "2026-11-30T00:43:26.121Z"
       },
-      "video/YbuO1n_Lqj0#17@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#17@0f2b86290524decc": {
         "verdict": "keep",
-        "reason": "Shows the Approval Entries API listing who approved what and when, which covers the action history query.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "Shows the Approval Entries API listing who approved what and when, which covers the user and action history.",
+        "at": "2026-11-30T00:43:26.121Z"
       },
-      "video/YbuO1n_Lqj0#2@dd38f4bea3864358": {
+      "video/YbuO1n_Lqj0#2@0f2b86290524decc": {
         "verdict": "drop",
-        "reason": "Describes a new overview page with analysis mode, not the APIs.",
-        "at": "2026-10-28T10:49:22.882Z"
+        "reason": "Describes a new Approval Entry Overview page with analysis mode, not the APIs.",
+        "at": "2026-11-30T00:43:26.121Z"
       }
     },
     "576872": {
@@ -6233,193 +6268,178 @@
     "578065": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-4.md@f1bee3b256af7bc7": {
         "verdict": "drop",
-        "reason": "Update 26.4 notes cover earlier Sales Order Agent enhancements, not multi-instance or the new matching/relevance features.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Update 26.4 notes cover older Sales Order Agent enhancements, not this feature.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-5.md@4c3e67577586b86a": {
         "verdict": "drop",
-        "reason": "Generic update notes only mention the Sales Order Agent by name.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Generic update notes mentioning the agent without describing these capabilities.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-item-availability.md@f0ac0beea4bf8923": {
         "verdict": "drop",
-        "reason": "Item availability is a different, older capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Item availability is a different capability.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-process.md@3c09b02bcfb9a770": {
         "verdict": "drop",
         "reason": "General description of the agent's processing, not this feature.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-setup.md@a8e31ee3a0a5cb4e": {
         "verdict": "drop",
-        "reason": "General setup page with no mention of multiple instances, Try it out, or the new options.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "General setup page with no multi-instance or new setup details.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent.md@4ce08d422b3f9979": {
         "verdict": "drop",
         "reason": "General agent overview.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
-      "video/_JkZCp64jNw#1@82c883e9340b4ac6": {
+      "video/_JkZCp64jNw#0@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Item availability feature from 2025 wave 1, a different capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "2025 wave 1 introduction of the agent, an older capability.",
+        "at": "2026-11-30T00:43:51.213Z"
+      },
+      "video/_JkZCp64jNw#1@c0755ded5fa23f3c": {
+        "verdict": "drop",
+        "reason": "Item availability is a different capability.",
+        "at": "2026-11-30T00:43:51.213Z"
+      },
+      "video/_JkZCp64jNw#2@c0755ded5fa23f3c": {
+        "verdict": "drop",
+        "reason": "Email insights is a different, older enhancement.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/2ujWYYecA2c#1@dd3087755f6b49ef": {
         "verdict": "keep",
-        "reason": "Demonstrates the new Try it out experience for creating test tasks without a real email.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Demonstrates the new Try it out experience for creating test tasks without an email.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/2ujWYYecA2c#5@dd3087755f6b49ef": {
         "verdict": "drop",
-        "reason": "Describes the existing inbox connection with an optional folder, not the new mandatory folder selection or other new behavior.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "General inbox connection setup that doesn't describe the mandatory folder or multi-instance changes.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/2ujWYYecA2c#7@dd3087755f6b49ef": {
         "verdict": "drop",
-        "reason": "Availability and capable-to-promise options are unrelated to this feature.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Availability and capable-to-promise options aren't part of this feature.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/4nFViDASGhg#2@f64bf532be3480c7": {
         "verdict": "drop",
         "reason": "Custom signature from 2025 wave 2 is an older capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/4nFViDASGhg#3@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Older attachment analysis setting with no mention of the new page limits or skip diagnostics.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Older attachment analysis setting that doesn't cover the new page limits or diagnostics.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/4nFViDASGhg#4@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Autonomous processing levels are an older, different capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Autonomous processing levels are a different, older capability.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/4nFViDASGhg#8@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Review configuration is an older, different capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Review configuration is an older capability.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/7QJeTXzZaEk#0@b1011fca40768c6d": {
         "verdict": "drop",
-        "reason": "General agent description.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "General agent introduction.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/9cOdjHU15rE#1@5dcd5b11aad8e24d": {
         "verdict": "drop",
         "reason": "Too general.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/H5EuObmeF4o#0@81bcc46a2071446e": {
         "verdict": "drop",
         "reason": "Generic mention of 2025 wave 2 enhancements.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/j6gadQyB4gM#0@486e3ec62416ec0d": {
         "verdict": "drop",
         "reason": "Older custom signature feature.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/j6gadQyB4gM#1@486e3ec62416ec0d": {
         "verdict": "drop",
         "reason": "Signature validation is an older, different capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/kwGEoxN46hk#0@78d207d4c407c15f": {
         "verdict": "keep",
-        "reason": "Demonstrates running multiple Sales Order Agents in parallel with different inboxes or folders.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Demonstrates running multiple Sales Order Agents in parallel.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/kwGEoxN46hk#1@78d207d4c407c15f": {
         "verdict": "keep",
-        "reason": "Shows each agent instance set to monitor its own specific folder, which is part of the multi-instance setup.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Shows per-agent folder configuration for each instance.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/kwGEoxN46hk#2@78d207d4c407c15f": {
         "verdict": "drop",
-        "reason": "Review settings are not a new part of this feature.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Describes existing review settings without the new per-instance aspect.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/kwGEoxN46hk#3@78d207d4c407c15f": {
         "verdict": "drop",
-        "reason": "Describes a custom signature generally, without saying it is per instance.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Describes the existing signature setting without a per-instance specific.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/kwGEoxN46hk#4@78d207d4c407c15f": {
         "verdict": "keep",
-        "reason": "Demonstrates the three new options for handling unknown senders.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Shows the new three options for handling unknown senders.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/kwGEoxN46hk#5@78d207d4c407c15f": {
         "verdict": "keep",
-        "reason": "Shows separate statistics for each agent instance and switching between agents.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Shows per-agent statistics and switching between multiple agents.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/nbGw2g3KMXI#0@243db13b53ccaf67": {
         "verdict": "drop",
         "reason": "General agent description.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#1@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Describes the 2025 item search, not the new multi-layer matching.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "2025 item search capability, older than the new multi-layer matching.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#2@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Older 2025 attribute search, not the new AI semantic ranking.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "2025 attribute search predates the new semantic attribute matching.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#3@6e64dcbbd8acced9": {
         "verdict": "drop",
         "reason": "Older variant matching capability.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#4@6e64dcbbd8acced9": {
         "verdict": "drop",
         "reason": "Older 2025 identifier search.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#5@6e64dcbbd8acced9": {
         "verdict": "drop",
         "reason": "Older 2025 item reference search.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#6@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Older extended text search.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "reason": "Older extended text and translation search.",
+        "at": "2026-11-30T00:43:51.213Z"
       },
       "video/Qmd6_5vYKDg#7@6e64dcbbd8acced9": {
         "verdict": "drop",
         "reason": "Older 2025 natural language item recognition.",
-        "at": "2026-11-26T01:01:10.748Z"
-      },
-      "video/XhO4oFmoh1M#0@3d7ec63ef426adeb": {
-        "verdict": "drop",
-        "reason": "General introduction of the agent.",
-        "at": "2026-11-26T01:01:10.748Z"
-      },
-      "video/XhO4oFmoh1M#1@3d7ec63ef426adeb": {
-        "verdict": "drop",
-        "reason": "Original 2025 activation dialog, not the restructured per-instance setup.",
-        "at": "2026-11-26T01:01:10.748Z"
-      },
-      "video/XhO4oFmoh1M#10@3d7ec63ef426adeb": {
-        "verdict": "drop",
-        "reason": "Original 2025 relevance filtering, not the new detailed relevance model or attachment relevance check.",
-        "at": "2026-11-26T01:01:10.748Z"
-      },
-      "video/XhO4oFmoh1M#4@3d7ec63ef426adeb": {
-        "verdict": "drop",
-        "reason": "Original 2025 item search.",
-        "at": "2026-11-26T01:01:10.748Z"
-      },
-      "video/XhO4oFmoh1M#6@3d7ec63ef426adeb": {
-        "verdict": "drop",
-        "reason": "Original KPI dashboard, not per-instance KPI tracking.",
-        "at": "2026-11-26T01:01:10.748Z"
+        "at": "2026-11-30T00:43:51.213Z"
       }
     },
     "578068": {

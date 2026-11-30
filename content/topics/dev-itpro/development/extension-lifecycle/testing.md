@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T00:47:23.060Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -97,7 +97,6 @@ links:
     - video/hNom9ZZuca0
     - video/JI9OpaBx0nk
     - video/qlFEdXPjX6A
-    - video/Rvgt_VXFr1I
     - video/xB9kszf93hE
     - video/xr8C3c6WhOI
   posts:
@@ -137,7 +136,7 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 10
+  video: 9
   blog: 6
   guideline: 0
 bc_forms:
@@ -226,7 +225,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's new: Testability Enhancements (2026 release wave 2)](../../../../videos/hNom9ZZuca0.md) (video): "Data-driven Testing in AL"
 - [Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)](../../../../videos/JI9OpaBx0nk.md) (video): "outbound http testing; mocking; HTTP client handler; test isolation; request interception"
 - [What's New: AL Language (2025 release wave 2)](../../../../videos/qlFEdXPjX6A.md) (video): "AI Test Type; Required Test Isolation Property; Cancellation Token Propagation in VS Code"
-- [What's New: Running Tests from Visual Studio Code (2026 release wave 1)](../../../../videos/Rvgt_VXFr1I.md) (video): "Run tests in Visual Studio Code; Run profiles for tests; Code lens for test execution"
 - [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../../../videos/xB9kszf93hE.md) (video): "Getting Started With Agent Testing: Why Are Evaluations Important"
 - [What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)](../../../../videos/xr8C3c6WhOI.md) (video): "Page Scripting Tests in AL-Go Workflow"
 
