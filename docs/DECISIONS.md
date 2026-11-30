@@ -1499,3 +1499,17 @@ Numbered, append-only. Each entry: decision, why, consequence. See `docs/PLAN.md
   in place (npm hashes the spec as typed). Also fixed: `tests/unit/mcp-telemetry.test.ts` set
   `BC_OBSERVATORY_LOCAL` after its first import of the server, so `npm test` loaded the live index into the
   developer's real cache folder.
+- **D132 A cross-linked page's title is no repeat; a published post without a page is rendered again (2026-11-30).**
+  Extends D120 and D121 to the cross-links of D106. The nightly of 2026-11-30 (`60f7d34c467`) deleted
+  `content/posts/yzhums-com/68656.md`: new "possibly related" rows (both name Codeunit 4100 "Temp Blob") put the titles
+  of other yzhums.com posts on its page, the post lists those earlier posts by title, one title alone is over 25
+  words, and `policyCheckedPage` exempted only the post's own title. Nothing was left to scrub, so the re-render
+  removed the page; `rerenderPostPages` dropped the result, the manifest still said `published`, and six pages kept
+  their link to it. `validate:content` failed with 6 broken links, which made every pull request red and quarantined
+  the League's build of issue #64. Now `repeatChecker` gets the cross-link titles as `own` next to the post's title
+  (the commit-time gate already lets every item title through, D120); derived text that repeats the post still
+  counts. `missingPostPages` lists published posts with an extraction, no `skip` and no page, and the nightly renders
+  them with the other pending post pages; a re-render that removes a page logs a warning. The deleted page is put
+  back in this change exactly as the nightly of 2026-11-29 wrote it (the vault is on the Mini, so the cause was read
+  from the code, D120's own note on yzhums titles and the cross-link diff, and reproduced in a test, not on the real
+  post); the next nightly re-renders it with its cross-links. Tests in `tests/unit/blog-posts.test.ts`.

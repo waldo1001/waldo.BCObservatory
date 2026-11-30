@@ -10,7 +10,7 @@ import type { StageFn } from "../../pipeline/orchestrator/execute.js";
 import type { Llm } from "../../pipeline/extract/video.js";
 import { htmlToText, mainContent, postFetched, postRawPath } from "../../pipeline/fetch/post.js";
 import { extractPosts, verbatimQuote } from "../../pipeline/extract/post.js";
-import { pendingMentionPages, policyCheckedPage, renderPostIndex, renderPostPage } from "../../pipeline/render/post.js";
+import { missingPostPages, pendingMentionPages, policyCheckedPage, renderPostIndex, renderPostPage, rerenderPostPages } from "../../pipeline/render/post.js";
 import { objectIndexFromRows } from "../../pipeline/link/mentions.js";
 import { writeJson } from "../../pipeline/lib/fsx.js";
 import { repeatChecker } from "../../pipeline/validate/leak.js";
@@ -191,4 +191,37 @@ test("published: objects the post names link to their pages and fill links.objec
   assert.deepEqual(pendingMentionPages([it], join(root, "data"), join(root, "content")).map((i) => i.id), [it.id]);
   writeFileSync(join(root, "content/posts/kauffmann-nl/1234.md"), page);
   assert.deepEqual(pendingMentionPages([it], join(root, "data"), join(root, "content")), []);
+});
+
+// --- a cross-linked page's title is that page's name, not copied text (D132) ----------------------------------
+
+/** yzhums.com 68656, 2026-11-30: new "possibly related" rows put other posts' 25-word titles on a page whose post lists them. */
+test("a cross-link whose long title the post quotes is no repeat; a published post without a page is rendered again (D132)", async () => {
+  const v = vault();
+  const OTHER = "Dynamics 365 Business Central: How to get the page number of a PDF or Word file in AL (Display the page count on Attached Documents and Doc. Attachment List Factbox)";
+  const COPIED = "the stream is created from the source blob and then copied into the target blob with one call to the copy stream function which is all that this technique really needs";
+  const it = item({ id: "blog/yzhums-com/68656", source: "yzhums-com", title: "How to copy a Temp Blob", url: "https://yzhums.com/68656/", stages: { fetched: { at: "x", output_hash: "h" }, published: { at: "x" } } as any });
+  mkdirSync(join(postRawPath(it, v), ".."), { recursive: true });
+  writeFileSync(postRawPath(it, v), `Earlier posts: ${OTHER}. Today, ${COPIED}.`);
+  const x = { item_id: it.id, url: it.url, title: it.title, source: it.source, published_at: null, words: 60, summary: "Copy a blob with streams.", key_points: [], systems: [], topics: [],
+    objects: [], features: [], versions: [], language: "en", quotes: [], trimmed_for_policy: 0, prompt_version: 1, llm: {} } as any;
+  const src = { name: "Dynamics 365 Lab" };
+  const xlinks = [{ to: "post/yzhums-com/68624", title: OTHER, label: "possibly related", why: 'both name Codeunit 4100 "Temp Blob"', by: "code" }] as any;
+  const page = policyCheckedPage(it, x, src, new Date(), undefined, null, xlinks);
+  assert.ok(page, "the page is published with the link");
+  assert.ok(page!.includes("How to get the page number of a PDF or Word file in AL"), "and the link carries the other post's title");
+  // derived text that repeats the post is still a repeat, with or without cross-links: scrubbed, never published as is
+  const leaky = policyCheckedPage(it, { ...x, summary: COPIED }, src, new Date(), undefined, null, xlinks);
+  assert.ok(!leaky || !leaky.includes(COPIED), "a copied summary does not reach the page");
+
+  // the 2026-11-30 state: published in the manifest, extraction there, no page. The nightly renders it again.
+  const root = mkdtempSync(join(tmpdir(), "bcobs-posts-"));
+  const dataDir = join(root, "data"), contentDir = join(root, "content");
+  writeJson(join(dataDir, "extract/blog/yzhums-com/68656.json"), x);
+  assert.deepEqual(missingPostPages([it], dataDir, contentDir).map((i) => i.id), [it.id]);
+  assert.deepEqual(missingPostPages([{ ...it, skip: "leak" }], dataDir, contentDir), [], "a post skipped for a reason has no page on purpose");
+  assert.deepEqual(missingPostPages([item({ id: "blog/yzhums-com/1", source: "yzhums-com", stages: { published: { at: "x" } } as any })], dataDir, contentDir), [], "no extraction, nothing to render");
+  assert.equal(await rerenderPostPages(missingPostPages([it], dataDir, contentDir), new Map([["yzhums-com", src]]), { dataDir, contentDir, now: () => new Date() }), 1);
+  assert.ok(existsSync(join(contentDir, "posts/yzhums-com/68656.md")), "the page is back");
+  assert.deepEqual(missingPostPages([it], dataDir, contentDir), []);
 });
