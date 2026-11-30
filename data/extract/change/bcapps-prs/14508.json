@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14508",
+  "number": 14508,
+  "title": "[29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "warehouse"
+  ],
+  "summary": "Fixed warehouse pick creation when FEFO and no breakbulk are configured by ensuring lot availability is calculated only from bins with the requested unit of measure, preventing incorrect line splitting and shipment shortages.",
+  "key_points": [
+    "Added CalcQtyAvailToPickInUnitOfMeasure procedure to restrict lot availability to the requested unit of measure when breakbulk is disabled",
+    "CreateTempItemTrkgLines now caps each lot's available quantity to prevent overallocation from lots with mixed unit quantities",
+    "Fixes issue where first-expiring lots were assigned more quantity than available in the requested unit, causing later lots to be underfilled",
+    "Added regression tests covering single and multiple shipments picked from the pick worksheet"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "warehouse"
+  ],
+  "quote": "Create Pick can assign the first-expiring lot more quantity than is stored in the requested unit of measure.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003785,
+    "changes_in_call": 1
+  }
+}

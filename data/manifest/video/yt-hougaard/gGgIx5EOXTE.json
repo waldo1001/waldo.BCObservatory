@@ -7,7 +7,7 @@
   "url": "https://www.youtube.com/watch?v=gGgIx5EOXTE",
   "published_at": "2026-11-30T11:00:20.000Z",
   "language": "en",
-  "state": "linked",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-30T13:33:07.232Z"
@@ -56,6 +56,19 @@
       ],
       "topics": 10,
       "objects_as_heard": 1
+    },
+    "reviewed": {
+      "at": "2026-11-30T13:35:03.750Z",
+      "path": "data/review/video/gGgIx5EOXTE.json",
+      "verdict": "fix",
+      "applied": 7,
+      "rejected_edits": 0,
+      "model": "claude-opus-5-5",
+      "cost_usd": 0.12639599999999998
+    },
+    "published": {
+      "at": "2026-11-30T13:35:03.831Z",
+      "path": "content/videos/gGgIx5EOXTE.md"
     }
   },
   "input_hash": null,
@@ -71,5 +84,10 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f845844aca370bcd9be072dc148c9d058076345e3b2fbae8e6c86b3276f2c36b"
+  "output_hash": "f49ba52dc1b84aef75de2397f61fbcae1ed3d78f9bfa069f6d08ab9362e00a90",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T13:35:03.741Z"
+  }
 }

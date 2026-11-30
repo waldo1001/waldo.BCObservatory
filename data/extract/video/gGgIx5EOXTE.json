@@ -129,29 +129,6 @@
         "bandwidth"
       ],
       "system": "platform"
-    },
-    {
-      "name": "Emit version patterning across releases",
-      "description": "Analysis revealing that emit versions remain constant across minor updates within a major version, with new emit versions appearing at point one releases for most versions, allowing consolidation of runtime app builds.",
-      "status": "unclear",
-      "status_evidence_t": null,
-      "status_evidence_quote": null,
-      "status_evidence_verified": false,
-      "t_start": 523.3,
-      "t_end": 738.1,
-      "is_demoed": true,
-      "caveats": [
-        "pattern analysis based on versions 22 through 29",
-        "some exceptions exist such as version 27.1 and 29.1"
-      ],
-      "tags": [
-        "emit version",
-        "patterning",
-        "build consolidation",
-        "cumulative updates",
-        "major releases"
-      ],
-      "system": "platform"
     }
   ],
   "objects": [
@@ -178,8 +155,8 @@
   "quotes": [
     {
       "t": 20.9,
-      "text": "in hogart.com we have a lot of our apps that also support on-prem and the on-prem landscape is vast when ...",
-      "why_it_matters": "Explains the core problem: supporting multiple on-prem versions creates complexity for app providers.",
+      "text": "we have a lot of our apps that also support on-prem and the on-prem landscape is vast when it comes to versions.",
+      "why_it_matters": "Explains why many on-prem versions must be supported.",
       "check": "exact"
     },
     {
@@ -201,10 +178,22 @@
       "check": "fuzzy"
     },
     {
+      "t": 473.6,
+      "text": "because 21 reports there's an emit version in the DLL, but it's zero in every single build.",
+      "why_it_matters": "Sets the lower bound (version 22) for using emit versions to group builds.",
+      "check": "exact"
+    },
+    {
       "t": 738.1,
       "text": "138 unique versions so far which was depending on how far back each app would would go",
       "why_it_matters": "Quantifies the solution: reducing build pipeline from 138 to 17 builds represents the core achievement.",
       "check": "fuzzy"
+    },
+    {
+      "t": 749.2,
+      "text": "the crazy build pipeline before. Now it's 17 builds instead, which is much more reasonable.",
+      "why_it_matters": "States the outcome of the optimization.",
+      "check": "exact"
     },
     {
       "t": 762.1,

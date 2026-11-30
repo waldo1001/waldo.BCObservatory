@@ -6,10 +6,35 @@
   "title": "[29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.",
   "url": "https://github.com/microsoft/BCApps/pull/14508",
   "published_at": "2026-11-30T08:22:29Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:35:02.750Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-11-30T13:35:08.740Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003785
+    },
+    "linked": {
+      "at": "2026-11-30T13:35:08.925Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3"
+    },
+    "published": {
+      "at": "2026-11-30T13:35:08.934Z",
+      "path": "content/changes/bcapps/14508.md"
     }
   },
   "input_hash": "68c3d5a3047b28f35c68f04cb97d40812003a227:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": true,
     "title_key": "warehouse picks creating incorrect line splitting final pick"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1ba074b20652ea9d471cc2cedf7d1b5b41ae4e27ef47cbf118c9bde2a94d66a6"
 }

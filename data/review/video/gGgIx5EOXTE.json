@@ -1,0 +1,34 @@
+{
+  "video_id": "gGgIx5EOXTE",
+  "item_id": "video/yt-hougaard/gGgIx5EOXTE",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "Quote t=20.9 ends with an added ellipsis and is not verbatim; replaced with a full verbatim span.",
+    "Key point claiming emit version stays constant across minor updates and changes at .1 is inaccurate: 25 and 26 had no change at .1 (changes at .2/.3), 27 changed at CU13, 28 at .7.",
+    "Key point naming 27.1 and 29.1 as exceptions is wrong; 27.1 followed the .1 pattern, while 25, 26 and 29.1 deviated.",
+    "Feature 'Emit version patterning across releases' repeats the inaccurate constant-across-minors claim and is analysis rather than a product feature; dropped.",
+    "Summary used surname 'Hougaard' not in captions (captions say 'Eric'); rephrased.",
+    "Feature 'Emit version detection' description says 'semantic version', which the transcript does not state; minor, left as is.",
+    "All feature statuses unclear is appropriate; these are presenter-built techniques, not product releases."
+  ],
+  "input_hash": "53cbf78a31d009bece772a63506ee52bf50ff468684590fc337c5fabadbcd639",
+  "by": "opus",
+  "at": "2026-11-30T13:35:03.741Z",
+  "applied": [
+    "dropped 1 feature(s)",
+    "dropped 1 quote(s)",
+    "quote at 21s",
+    "quote at 474s",
+    "quote at 749s",
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.12639599999999998
+  }
+}
