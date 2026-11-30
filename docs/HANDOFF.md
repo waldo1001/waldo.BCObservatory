@@ -14,12 +14,6 @@ the owner applies `spec-approved` to that issue: branch `league/<issue>-<topic>`
 whose issue carries that label, or that has such a branch or PR, is the League's: do not build it by hand (take it over
 with `CLAUDE.md` "Taking over from the League"), and do not approve a spec you are building. `/sdd-build <spec>` builds
 one in either mode.
-- **Procedures in a #if region after the global variables, D131** (`docs/specs/extract-procedures-after-var.md`, M64,
-  issue #64). Status: proposed 2026-11-29, nothing implemented. tree-sitter-al 4.4.1 parses such a region as part of
-  the var block, so the extractor skips its procedures: 59 in BC29 (30 objects, 41 obsolete, 9 events). Start at task
-  1: the fixture `tests/fixtures/al/var-region.al` and tests 1-7, then `members()` in `pipeline/code/extract.ts`.
-  Phase 2 is the owner's: one catch-up run of the code pillar after merge. Until it lands, object pages, the symbol
-  search, the diffs and the deprecation radar miss those procedures (codeunit 7106 lacks `GetLastSyncStartDateTime`).
 - **Layered answers, D106** (`docs/specs/layered-answers.md`, M44, issue #26). Status: built 2026-10-23 on stacked
   branches `build/layered-answers` and `-p1` to `-p6`, one PR per phase (#27 docs, #28 cross-links, #29 key facts, #30
   cautions, then hotfix lists, brief and search, never-less); merge in order. Not done until the first nightly ran:
@@ -36,6 +30,16 @@ edges and 1,350 unresolved, because a manual control run shared the BC30 checkou
 questions in its section 12).
 
 ## Where things stand
+
+**Built 2026-11-29 (League build of issue #64; nothing generated yet):**
+- **Procedures in a #if region after the global variables (D131, M64).** The extractor now reads procedures and
+  triggers out of a `#if` region that follows an object's global variables (`members()` in
+  `pipeline/code/extract.ts`), `EXTRACTOR_VERSION` 5, and the timelines stamp takes each W1 manifest's extractor.
+  Readers see nothing yet: object pages, the symbol search, the diffs and the deprecation radar miss those 59 BC29
+  procedures until the rollout runs. **Rollout open, the owner's:**
+  `gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true` (`docs/RUNBOOK.md`, "Re-extraction after
+  an extractor bump"); check with section 7 of the spec. The spec's own edits (section 12, status lines) wait in
+  `docs/built/extract-procedures-after-var.md` for the review.
 
 **Shipped 2026-10-30 (MCP 0.15.0 published, release mcp-v0.15.0; plugin 0.11.0):**
 - **The observatory in Claude Desktop without Node (D105, M43, issue #24).** A Claude Desktop extension
