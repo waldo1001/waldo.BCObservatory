@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016618
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.767Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview closing advice to use telemetry or the TSGs for 'recurring or production problems' is a reasonable inference, but no source summary states it directly.",
+      "The client key point leaves out the Performance Profiler, which the client subtopic summary lists. It does appear in the overview key point, so nothing is wrong, only incomplete."
+    ],
+    "input_hash": "d46a12efdd150ff027cf46d68ee84e8782c34381394cce2554abb0e969ce4555",
+    "cost_usd": null
   }
 }

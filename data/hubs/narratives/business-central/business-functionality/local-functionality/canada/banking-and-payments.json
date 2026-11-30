@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011976
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.239Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point linking bank data conversion specifically to the AMC Banking 365 Fundamentals extension is a mild inference; the source lists bank data conversion as a page feature, not explicitly as an AMC capability.",
+      "Key point 'The section has no subtopics, only two pages' is accurate but adds little value for agents."
+    ],
+    "input_hash": "02b748e42cb8e2ee8ff091b4cf97add6c924dd4427d53808877ca4e9197dc5d1",
+    "cost_usd": null
   }
 }

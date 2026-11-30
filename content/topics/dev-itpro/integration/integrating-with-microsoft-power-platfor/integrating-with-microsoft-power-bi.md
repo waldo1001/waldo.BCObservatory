@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.046Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -125,7 +125,7 @@ narrative: generated
 
 > Power BI integration with Business Central: how to enable it, build reports in Power BI Desktop, embed reports in Business Central pages, extract data, and tune dataset load performance. It answers setup, report authoring, embedding, and data movement questions.
 
-Path: [Integration](../../integration.md) > [Integrating with Microsoft Power Platform](../integrating-with-microsoft-power-platfor.md) > Integrating with Microsoft Power BI · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../../integration.md) > [Integrating with Microsoft Power Platform](../integrating-with-microsoft-power-platfor.md) > Integrating with Microsoft Power BI · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 

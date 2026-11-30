@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:06:24.632Z"
+  at: "2026-11-30T14:51:23.155Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7655a28f620d72859a3b7defe0d3e50795d3030aed4667e1da1f6fc8cbe72daf
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al
     title: src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al (releases/29.x)
     date: null
-    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
+    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "BC14 Migrator" in HybridBC14 (Microsoft.DataMigration.BC14Reimplementation). 5 public procedures. Introduced in BC29, still in BC30.
 
-HybridBC14 · Microsoft.DataMigration.BC14Reimplementation · BC29-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al) · facts from BC29
+HybridBC14 · Microsoft.DataMigration.BC14Reimplementation · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al) · facts from BC29
 
 ## Procedures
 

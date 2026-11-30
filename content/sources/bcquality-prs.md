@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 123 code changes in the knowledge base, 2026-07-09 to 2026-11-19, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 126 code changes in the knowledge base, 2026-07-09 to 2026-11-30, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-23T00:15:10.597Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: cf46b89b7701c7e4d37d4275070129dde12b8660099c4debc212ae998135e92f
+  input_hash: 9ee94f52f4b5cced132b93887c6e6abb4df7fdf644a89093e8e63aa1796e8483
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -158,17 +158,20 @@ links:
     - change/bcquality/280
     - change/bcquality/276
     - change/bcquality/277
+    - change/bcquality/289
+    - change/bcquality/290
+    - change/bcquality/279
 source_id: bcquality-prs
 kind: github-pr
 url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 123
+item_count: 126
 footprint:
   systems:
     - id: development
-      weight: 220
+      weight: 226
     - id: platform
       weight: 30
     - id: copilot
@@ -181,9 +184,9 @@ footprint:
       weight: 7
   topics:
     - id: main
-      weight: 123
+      weight: 126
     - id: feature
-      weight: 71
+      weight: 74
     - id: fix
       weight: 30
     - id: other
@@ -193,12 +196,12 @@ footprint:
   objects: []
   features: []
 first_item: "2026-07-09"
-last_item: "2026-11-19"
+last_item: "2026-11-30"
 ---
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 123 code changes in the knowledge base, 2026-07-09 to 2026-11-19, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 126 code changes in the knowledge base, 2026-07-09 to 2026-11-30, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -206,8 +209,8 @@ last_item: "2026-11-19"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (220) | main (123) |  |
-| platform (30) | feature (71) |  |
+| development (226) | main (126) |  |
+| platform (30) | feature (74) |  |
 | copilot (17) | fix (30) |  |
 | integration (9) | other (16) |  |
 | administration (8) | refactor (6) |  |
@@ -218,10 +221,13 @@ last_item: "2026-11-19"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 46
+- 2026-Q4: **************************************** 49
 
 ## Most recent
 
+- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../changes/bcquality/279.md) (2026-11-30)
+- [#290 Attachment cleanup by document type](../changes/bcquality/290.md) (2026-11-30)
+- [#289 workflow-library-registration](../changes/bcquality/289.md) (2026-11-30)
 - [#277 knowledge: translations, assisted setup, API queries, and a new xmlport domain](../changes/bcquality/277.md) (2026-11-19)
 - [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../changes/bcquality/276.md) (2026-11-19)
 - [#280 knowledge(testing): ExpectedError must identify the intended error](../changes/bcquality/280.md) (2026-11-19)
@@ -239,8 +245,5 @@ Items per quarter, oldest first:
 - [#260 Fix al-knowledge follow-ups and document the skill](../changes/bcquality/260.md) (2026-11-04)
 - [#255 Correct CurrReport.Skip guidance and retire false fixture expectations](../changes/bcquality/255.md) (2026-11-04)
 - [#233 knowledge(web-services): describe API objects intended for MCP tools](../changes/bcquality/233.md) (2026-11-04)
-- [#227 Evaluation: keep sample comments for the two articles whose rule is about comments](../changes/bcquality/227.md) (2026-11-03)
-- [#253 knowledge(performance): add trigger-only fields to API pages with AddLoadFields](../changes/bcquality/253.md) (2026-11-02)
-- [#222 Add cited knowledge consultation skill for Business Central](../changes/bcquality/222.md) (2026-10-30)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

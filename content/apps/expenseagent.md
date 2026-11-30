@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c610edcf0c115426d0d0be0115d78290ed8d3f56d3eacff1f13738274182198b
+  input_hash: 08e61bd1b42e2fe20b040ecf437887437f7c1975f2cf74347101ca401378f7f1
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ExpenseAgent/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app
     title: src/Apps/W1/ExpenseAgent/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -876,4 +876,4 @@ Videos and posts that name this app's objects by exact type and name.
 - [Introducing: Expense Management (2026 release wave 1)](../videos/pjML7lXSsd0.md) (video, 2026-04-27): names Page 6996 "Expense Agent Setup"
 - [Introducing: Approvals for the Expense Agent (2026 release wave 1)](../videos/qZALauRY_So.md) (video, 2026-04-27): names Page 6951 "Expense Users"
 
-Source: [src/Apps/W1/ExpenseAgent/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ExpenseAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ExpenseAgent/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

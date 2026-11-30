@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.123Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -105,7 +105,7 @@ narrative: generated
 
 > Setting up quality management in Business Central covers the Quality Management extension: initial setup and permission sets, inspection results, inspection templates, generation rules, and workflows. It answers questions about configuring automatic inspections and the actions taken on nonconforming items.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up quality management · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up quality management · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 

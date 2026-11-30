@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.020Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -113,15 +113,12 @@ links:
     - video/DnZJ2iOgIjI
     - video/lk1YJKOmHyI
   posts:
-    - post/demiliani-com/17492
     - post/olofsimren-com/3564
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-33-restore-environment--42bac06f08
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf
     - post/yzhums-com/63913
     - post/yzhums-com/69818
     - post/yzhums-com/71047
     - post/yzhums-com/76760
-    - post/yzhums-com/77109
   guidelines: []
   changes:
     - change/bcapps/12152
@@ -138,7 +135,7 @@ coverage:
   learn: 8
   code: 18
   video: 4
-  blog: 9
+  blog: 6
   guideline: 0
 bc_forms:
   - 107
@@ -167,7 +164,7 @@ narrative: generated
 
 > Control your data covers how administrators audit, classify, protect, retain, archive and delete data in Business Central. It answers questions about change logs, data sensitivity, encryption, retention policies, privacy requests, storage cleanup, and database locks.
 
-Path: [Development and administration](../../development-and-administration.md) > [Administration tasks in Business Central](../administration-tasks-in-business-central.md) > Control your data · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../../development-and-administration.md) > [Administration tasks in Business Central](../administration-tasks-in-business-central.md) > Control your data · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -212,15 +209,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12152 [MCP] Clear environment description after environment copy](../../../../changes/bcapps/12152.md) (code change): "Clear environment description after environment copy"
 - [#12429 Skip enabling incomplete existing retention policies on install/upgrade](../../../../changes/bcapps/12429.md) (code change): "Skip enabling incomplete retention policies during install and upgrade"
 - [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../../changes/bcapps/13201.md) (code change): "retention policy deletion. Prevents CheckLocation validation error"
-- [Securing your Azure Storage Account: a guide to enabling Business Central-only access using Network Security Perimeter (part2) – now with Service Tags.](../../../../posts/demiliani-com/17492.md) (community post): "Administrators can restrict an Azure Storage Account to Business Central traffic"
 - [Record Deletion Tool for Business Central in AppSource](../../../../posts/olofsimren-com/3564.md) (community post): "Allows cleanup of test transactions in a company."
-- [BC Friday Tips #34 Restore Environment](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-33-restore-environment--42bac06f08.md) (community post): "recovering accidentally deleted production data when no other backup exists"
 - [BC Friday Tips #79 Change Log Deletion on One Field](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf.md) (community post): "Enable deletion logging on only one field in the primary key"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../../posts/yzhums-com/63913.md) (community post): "Every table has four system audit fields created and modified, at and by"
 - [Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments](../../../../posts/yzhums-com/69818.md) (community post): "storing attachments in SharePoint, Azure, or SFTP instead of the database"
 - [Business Central 2026 release wave 1 (BC28): Show avatars for record creators and modifiers in lists (Created / Updated by) – Display data audit fields without customization](../../../../posts/yzhums-com/71047.md) (community post): "visual avatars in list pages to display which user or agent created or modified records"
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "The change log records direct user changes to data in the tables and fields"
-- [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../../posts/yzhums-com/77109.md) (community post): "bulk updates and deletes, viewing primary key fields"
 - [Use Retention Policies to Avoid Unnecessary Database Growth](../../../../videos/564XMP2IyLM.md) (video): "Use Retention Policies to Avoid Unnecessary Database Growth; automated deletion; data governance"
 - [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../../videos/b-ixzwDS41c.md) (video): "Customer-Managed Encryption Key; data governance; privacy; security"
 - [What's New: Customer-Managed Encryption Key & Lockbox (2024 release wave 2)](../../../../videos/DnZJ2iOgIjI.md) (video): "customer-managed encryption key; lockbox; security; data encryption; enterprise policy"

@@ -2,7 +2,7 @@
   "hub_id": "topic/business-central/business-functionality/set-up-business-central/import-data",
   "input_hash": "f4d631f3e403cd292888650dbed40cc6107a6fd54a1446568200110b8ac5a46f",
   "summary": "Importing business data into Business Central: using Excel, assisted setup guides, data migration wizards and configuration packages, and migrating from QuickBooks Desktop and QuickBooks Online. It answers questions about how to bring in customers, vendors, inventory and accounts.",
-  "overview": "This section covers the ways to load existing business data into Business Central when setting it up. The general page describes importing from Excel files and from other finance systems, using assisted setup guides, data migration wizards and configuration packages. It names QuickBooks, Dynamics GP and Dynamics NAV as migration sources.\n\nThe second page is specific to QuickBooks. It explains how built-in data migration extensions move data from QuickBooks Desktop and QuickBooks Online, including customers, vendors and inventory, through assisted setup.\n\nStart with the Excel and general import page to choose a method based on your source system. Then go to the QuickBooks page if you are coming from QuickBooks.",
+  "overview": "This section covers the ways to load existing business data into Business Central when setting it up. The general page describes importing from Excel files and from other finance systems, using assisted setup guides, data migration wizards and configuration packages. It names QuickBooks, Dynamics GP and Dynamics NAV as migration sources.\n\nThe second page is specific to QuickBooks. It explains how built-in data migration extensions move data from QuickBooks Desktop and QuickBooks Online, including customers, vendors and inventory, and it involves assisted setup.\n\nStart with the Excel and general import page to choose a method based on your source system. Then go to the QuickBooks page if you are coming from QuickBooks.",
   "key_points": [
     "Data can be imported from Excel files and from other finance systems.",
     "Tools include assisted setup guides, data migration wizards and configuration packages.",
@@ -10,7 +10,7 @@
     "The Excel add-in is listed as one import route.",
     "Migration is described for QuickBooks, Dynamics GP and Dynamics NAV.",
     "QuickBooks Desktop and QuickBooks Online are both supported through built-in data migration extensions.",
-    "QuickBooks migration is started from assisted setup and covers customers, vendors and inventory."
+    "QuickBooks migration involves assisted setup and covers customers, vendors and inventory."
   ],
   "members_used": 2,
   "subtopics_used": 0,
@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.008778999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.239Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 'QuickBooks migration is started from assisted setup' goes beyond the source: the QuickBooks page only lists assisted setup as a feature and does not say migration starts there. Softened to 'involves assisted setup'.",
+      "The overview's 'through assisted setup' has the same problem. Softened to match the source."
+    ],
+    "input_hash": "f4d631f3e403cd292888650dbed40cc6107a6fd54a1446568200110b8ac5a46f",
+    "cost_usd": null
   }
 }

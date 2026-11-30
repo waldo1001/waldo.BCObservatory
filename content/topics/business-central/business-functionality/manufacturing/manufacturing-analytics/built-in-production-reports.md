@@ -7,12 +7,12 @@ tier: official
 language: en
 system: manufacturing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.867Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -225,7 +225,7 @@ narrative: generated
 
 > Built-in production reports in Business Central manufacturing: what each standard report shows, its filters and report number where given. Covers costing, BOM structure, capacity, shortages, WIP, subcontracting, shop floor documents and labels.
 
-Path: [Business functionality](../../../business-functionality.md) > [Manufacturing](../../manufacturing.md) > [Manufacturing analytics](../manufacturing-analytics.md) > Built-in production reports · tier official · system manufacturing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Manufacturing](../../manufacturing.md) > [Manufacturing analytics](../manufacturing-analytics.md) > Built-in production reports · tier official · system manufacturing · narrative reviewed (checked by Opus)
 
 ## Overview
 

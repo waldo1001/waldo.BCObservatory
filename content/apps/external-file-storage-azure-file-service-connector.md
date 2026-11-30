@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fe7a668a34286cb50a023a595dca73c41c386acbac122678a96a034d0a233d52
+  input_hash: 8268a28162f3f3bf0830d0b126cc615ed34837d68e2d3330e3bd7a5bb42339e2
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/External%20File%20Storage%20-%20Azure%20File%20Service%20Connector/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/External%20File%20Storage%20-%20Azure%20File%20Service%20Connector/app
     title: src/Apps/W1/External File Storage - Azure File Service Connector/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -131,4 +131,4 @@ First-party app · folder `src/Apps/W1/External File Storage - Azure File Servic
 |---|---|---|
 |  | [Ext. File Share Connector](../objects/entitlement/ext-file-share-connector.md) |  |
 
-Source: [src/Apps/W1/External File Storage - Azure File Service Connector/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/External%20File%20Storage%20-%20Azure%20File%20Service%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/External File Storage - Azure File Service Connector/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/External%20File%20Storage%20-%20Azure%20File%20Service%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

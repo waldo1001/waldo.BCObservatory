@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -190,7 +190,6 @@ links:
     - video/NkYNL_5Zfoc
     - video/r8HWIk5E0c0
     - video/VIda0Ok1SSQ
-    - video/WYd8Qn3wVQQ
     - video/xh63GaWwZqA
     - video/zQhtuFbxJm4
   posts:
@@ -238,7 +237,7 @@ children: []
 coverage:
   learn: 12
   code: 59
-  video: 12
+  video: 11
   blog: 11
   guideline: 0
 bc_forms:
@@ -307,7 +306,7 @@ narrative: generated
 
 > Chart of accounts and general ledger (G/L) work in Business Central: account structure, journal posting, allocations, deferrals, budgets, revaluation, review, reversal, and audit export. It answers how-to questions about setting up and maintaining the G/L and correcting or analyzing its entries.
 
-Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Work with the chart of accounts and general ledger (G/L) · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Work with the chart of accounts and general ledger (G/L) · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -323,7 +322,7 @@ There are no subtopics, so all guidance is on these pages. Pick the page matchin
 - G/L budgets: any period, multiple versions and dimensions, with Excel export and import and budgeted versus actual analysis.
 - Revaluation: adjust foreign-currency G/L balances with source currency tracking, posting realized and unrealized gains and losses, with additional reporting currency support.
 - Review and analysis: review policies and reviewed identifiers speed up month-end reconciliation; the G/L Registers page and analysis mode help trace entries.
-- Corrections: use the Reverse Transaction action for G/L entries, or Undo Receipt and Undo Return Shipment for unposted receipts and shipments.
+- Corrections: use the Reverse Transaction action for G/L entries, and the Undo Receipt and Undo Return Shipment actions for receipts and return shipments.
 - Audit export: the Audit File Export extension produces SIE, FEC and SAF-T files with G/L account mapping, data quality checks and zip output.
 
 ## Learn pages
@@ -392,7 +391,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Comparing General Journal Entries between Dynamics SL and Dynamics 365 Business Central](../../../../videos/NkYNL_5Zfoc.md) (video): "General journal; Journal entry; offset accounts"
 - [Comparing Correcting and Reversing Entries between Dynamics SL and Dynamics 365 Business Central](../../../../videos/r8HWIk5E0c0.md) (video): "Reverse journal entry in Business Central; Correct dimension in Business Central"
 - [Control Deferral Posting](../../../../videos/VIda0Ok1SSQ.md) (video): "deferral templates; deferral posting; general ledger setup; user permissions"
-- [Edit G/L Budgets in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../../../../videos/WYd8Qn3wVQQ.md) (video): "Edit G/L Budgets in a Spreadsheet inside Business Central"
 - [Adjust Cost Allocations Before Posting](../../../../videos/xh63GaWwZqA.md) (video): "Generate lines from allocation account"
 - [Comparing General Journal Entries Between Dynamics GP and Dynamics Business Central (2024)](../../../../videos/zQhtuFbxJm4.md) (video): "General Journal batches; Account name auto-filter in journal entry"
 

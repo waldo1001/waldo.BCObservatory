@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.024908000000000003
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.865Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on Bin Contents by Item Tracking says the tracking version 'adds ... zones and bins'. The base Bin Contents report is already bin-level, so only the lot and serial numbers are clearly new. Zone and bin organization is a listed feature of the tracking report, so the claim is close to the source. Minor wording only.",
+      "The overview puts Purchase and Sales Quantity in the 'overview and availability' group. That grouping is the narrative's own, not the source's, but it does no harm."
+    ],
+    "input_hash": "f7471e813add7ae735a8fb538fd596f877665ace8a33da76c38091b727109566",
+    "cost_usd": null
   }
 }

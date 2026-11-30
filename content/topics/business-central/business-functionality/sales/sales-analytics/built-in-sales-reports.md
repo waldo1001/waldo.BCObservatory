@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sales
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.769Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -348,7 +348,7 @@ narrative: generated
 
 > Built-in sales reports in Business Central: analysis reports (receivables aging, customer balances, orders, top customers, salesperson commission) and printable sales documents (quotes, order confirmations, invoices, credit memos, shipments, return receipts). Answers questions about what each report shows, its filters and options, and its layouts.
 
-Path: [Business functionality](../../../business-functionality.md) > [Sales](../../sales.md) > [Sales analytics](../sales-analytics.md) > Built-in sales reports · tier official · system sales · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Sales](../../sales.md) > [Sales analytics](../sales-analytics.md) > Built-in sales reports · tier official · system sales · narrative reviewed (checked by Opus)
 
 ## Overview
 

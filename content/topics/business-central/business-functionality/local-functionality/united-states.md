@@ -7,12 +7,12 @@ tier: official
 language: en
 system: localization
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.866Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -245,7 +245,7 @@ narrative: generated
 
 > United States local functionality in Business Central: tax (sales tax, use and purchase tax, unrealized sales tax, IRS 1099 and 1096 forms), banking and payments (deposits, bank reconciliation, vendor payments), and printing troubleshooting reports. It answers setup and compliance questions for US companies.
 
-Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > United States · tier official · system localization · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > United States · tier official · system localization · narrative reviewed (checked by Opus)
 
 ## Overview
 

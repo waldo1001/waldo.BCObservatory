@@ -6,12 +6,12 @@ summary: Business Central on-premises updates lists the cumulative updates, hotf
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.879Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -166,7 +166,7 @@ narrative: generated
 
 > Business Central on-premises updates lists the cumulative updates, hotfixes and regulatory features released per release wave, from 2025 release wave 1 to 2026 release wave 1, plus an archive of versions that no longer get updates. It answers which build or update applies to a given version and what the latest update is.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central on-premises updates · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central on-premises updates · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

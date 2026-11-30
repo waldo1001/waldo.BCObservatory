@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0b91690b1a69167a820a8fd5993157ba3cea2fd51d81df4a4f1c93d4ecc0aeb1
+  input_hash: 7f7f4ba205dbf95aedf4469286cc7d300e3cf2ac46405f180e12f4b1f112e8ab
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/UKSendRemittanceAdvice/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/UKSendRemittanceAdvice/app
     title: src/Apps/W1/UKSendRemittanceAdvice/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -85,4 +85,4 @@ First-party app · folder `src/Apps/W1/UKSendRemittanceAdvice/app` · namespace 
 |---|---|---|
 | 4022 | [UKSRA - Objects](../objects/permissionset/4022.md) | UK Send Remittance Advice - Objects |
 
-Source: [src/Apps/W1/UKSendRemittanceAdvice/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/UKSendRemittanceAdvice/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/UKSendRemittanceAdvice/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/UKSendRemittanceAdvice/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

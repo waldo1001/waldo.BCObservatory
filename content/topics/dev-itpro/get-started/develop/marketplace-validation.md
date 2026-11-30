@@ -6,12 +6,12 @@ summary: Marketplace validation covers what Business Central apps must meet befo
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.908Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,15 +161,11 @@ narrative: generated
 
 > Marketplace validation covers what Business Central apps must meet before and during Microsoft marketplace submission. It answers questions on the technical validation checklist, marketing validation rules, and landing page and video guidance, plus a technical validation FAQ.
 
-Path: [Get started](../../get-started.md) > [Develop](../develop.md) > Marketplace validation · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Develop](../develop.md) > Marketplace validation · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section helps partners get a Business Central app through marketplace validation. It has two sides: technical validation of the extension, and marketing validation of the offer listing. A third group of pages gives practical advice on selling the app once it is listed.
-
-Start with the Technical validation checklist. It lists the mandatory requirements for extensions before submission and explains how validation is done, including self-validation with BcContainerHelper and AppSourceCop analysis. The Marketing validation FAQ covers the listing side: what to state about editions, countries, languages, branding, and help pages. The Marketplace technical validation FAQ subtopic (10 pages) answers detailed questions on submission, app identity, code-signing, affixes, and more.
-
-The landing page and video pages are guidance for marketing. They are not validation requirements. Use them after the listing basics are settled.
+This section helps partners get a Business Central app through marketplace validation. It has two sides: technical validation of the extension, and marketing validation of the offer listing. Two more pages give best practices for marketing the app with landing pages and videos.\n\nStart with the Technical validation checklist. It lists the mandatory requirements for extensions before submission and explains how validation is done, including self-validation with BcContainerHelper and AppSourceCop analysis. The Marketing validation FAQ covers the listing side: what to state about editions, countries, languages, branding, and help pages. It also describes the manual validation process. The Marketplace technical validation FAQ subtopic (10 pages) answers detailed questions on submission, app identity, code-signing, affixes, and more.\n\nThe landing page and video pages are marketing guidance, not validation requirements. They cover building landing pages that turn visitors into customers and making videos aimed at different personas.
 
 ## Key points
 

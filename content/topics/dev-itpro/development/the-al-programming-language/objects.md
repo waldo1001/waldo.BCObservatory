@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.880Z"
   flags: []
 generated:
-  at: "2026-11-03T01:02:13.361Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -178,11 +178,11 @@ narrative: generated
 
 > AL object types in Business Central: codeunits, tables, table extensions, keys, pages and page extensions, page customizations, profiles, queries, reports, XMLports, enums, control add-ins, entitlements and permission sets. Use it for questions on what each object does, its key properties, and how to extend it.
 
-Path: [Development](../../development.md) > [The AL programming language](../the-al-programming-language.md) > Objects · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [The AL programming language](../the-al-programming-language.md) > Objects · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section is the reference for the object types you declare in AL. Each page covers one object type: its purpose, main properties and triggers, and extensibility rules. Data objects include tables, table extensions, table keys, extensible enums, queries and XMLports. Logic and output objects include codeunits and reports.
+Reference pages for the object types you declare in AL. Each page covers one object type: its purpose, main properties and triggers, and extensibility rules. Data objects include tables, table extensions, table keys, extensible enums, queries and XMLports. Logic and output objects include codeunits and reports. UI objects include pages, page extensions, page customizations, profiles and control add-ins. Security and licensing objects include permission sets, permission set extensions and entitlements.
 
 ## Key points
 

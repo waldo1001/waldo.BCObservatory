@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:49:54.978Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -107,6 +107,7 @@ links:
     - object/enum/37200
   features:
     - feature/576813
+    - feature/576832
   topics: []
   localizations: []
   videos: []
@@ -187,10 +188,12 @@ features:
     verified: false
     status_source: video
   - name: French electronic invoicing
-    status: announced
+    status: ga
     t: 219
     verified: true
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "576832"
   - name: PEPPOL 3.0 format enum and extensibility
     status: unclear
     t: 302
@@ -286,7 +289,7 @@ It also shows linking an inbound e-document to a purchase invoice that already e
 | Payment with e-documents | generally available (roadmap [Use payments with the E-Document framework](../features/576813.md)) | [2:48](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=168s) |  |
 | Verify tool in Spain | preview | [3:01](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=181s) | "Now this is a public preview but this is completed. This is a public preview only because this is not enforced to be used" ([3:01](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=181s)) |
 | E-invoicing in Denmark with carbon footprint | status not stated | [3:18](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=198s) |  |
-| French electronic invoicing | announced | [3:39](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=219s) | "And work in progress French electronic invoicing. This is something what we are working on." ([3:39](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=219s)) |
+| French electronic invoicing | generally available (roadmap [Enable electronic invoicing in France](../features/576832.md)) | [3:39](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=219s) | "And work in progress French electronic invoicing. This is something what we are working on." ([3:39](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=219s)) |
 | PEPPOL 3.0 format enum and extensibility | status not stated, demoed | [5:02](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=302s) |  |
 | PEPPOL validation interface | status not stated, demoed | [6:06](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=366s) |  |
 | PEPPOL 3.0 setup page | status not stated, demoed | [7:17](https://www.youtube.com/watch?v=oL8OlbEoUnQ&t=437s) |  |

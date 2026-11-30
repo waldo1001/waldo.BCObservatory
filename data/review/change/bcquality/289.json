@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcquality-prs/289",
+  "input_hash": "1edc0d8e0d4eaa39ac0aee94068bc8eebd826ef280ff792982cc1ef3417feae9",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-30T15:07:38.273Z",
+  "issues": [
+    "The summary says the change prevents 'data loss'. The source only says registered entries can disappear when the libraries are rebuilt during an upgrade.",
+    "The summary says 'register workflow libraries'. The guidance is about registering custom events, responses and table relations through the library extension points, and it is a knowledge article, not quality rules.",
+    "The key points, flags and change kind are supported."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024426,
+    "changes_in_call": 2
+  }
+}

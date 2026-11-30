@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013877
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.074Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'Rates are selected automatically by date and vehicle' is thin and could be merged into the mileage rates key point.",
+      "Overview phrase 'per diem and mileage allowances with their calculation methods' is slightly loose: the source describes calculation methods for per diem, plus vehicle-specific rates for mileage.",
+      "Location-based per diem rates, mentioned in the per diem page summary, are not reflected in the key points."
+    ],
+    "input_hash": "9479a08dfc96c383aa6739ce37506af392399d6356174fb9a4c7aa5978a16a8e",
+    "cost_usd": null
   }
 }

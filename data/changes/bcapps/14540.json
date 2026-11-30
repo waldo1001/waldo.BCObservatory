@@ -74,26 +74,48 @@
   },
   "join": {
     "major": "30",
-    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
-    "objects": [],
-    "unjoined": [
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
       {
         "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionCard.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/7786",
+        "type": "page",
+        "id": 7786,
+        "name": "Troubleshooting Session Card",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7786"
       },
       {
         "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionLookup.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/7756",
+        "type": "codeunit",
+        "id": 7756,
+        "name": "Troubleshooting Session Lookup",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/7756"
       },
       {
         "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessions.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/7785",
+        "type": "page",
+        "id": 7785,
+        "name": "Troubleshooting Sessions",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7785"
       }
-    ]
+    ],
+    "unjoined": []
   },
-  "systems": [],
-  "apps": []
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
 }

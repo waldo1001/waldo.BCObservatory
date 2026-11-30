@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.179Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,24 +92,22 @@ narrative: generated
 
 > Obsolete procedures for custom report layouts in legacy Business Central versions: creating, importing, exporting, selecting and updating RDLC and Word layouts. It answers questions about the old Report Layout Selection workflow and points to the current replacement pages.
 
-Path: [Get started](../../../get-started.md) > [Get productive in Business Central](../../get-productive-in-business-central.md) > [Change the look of externally facing documents](../change-the-look-of-externally-facing-doc.md) > Use obsolete features · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../../get-started.md) > [Get productive in Business Central](../../get-productive-in-business-central.md) > [Change the look of externally facing documents](../change-the-look-of-externally-facing-doc.md) > Use obsolete features · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section holds four pages describing the legacy way of working with custom report layouts. They cover RDLC and Word layouts and the Report Layout Selection page. Each page is marked obsolete and refers readers to the current workflow, mainly "Get started creating report layouts" and "Set the layout used by a report".
-
-The pages follow the life of a layout. You create or copy a layout, export or import it as a file, set which layout a report uses, and update layouts after dataset changes. Start here only if you work with an older version or need to understand legacy behavior. For new work, use the current pages named in each article.
+This section holds four pages describing the legacy way of working with custom report layouts. They cover RDLC and Word layouts and the Report Layout Selection page. Each page is marked obsolete, and most refer readers to the current workflow, mainly \"Get started creating report layouts\" and \"Set the layout used by a report\".\n\nThe pages follow the life of a layout. You create or copy a layout, export or import it as a file, set which layout a report uses, and update layouts after dataset changes. Start here only if you work with an older version or need to understand legacy behavior. For new work, use the current layout pages.
 
 ## Key points
 
-- All four pages are marked obsolete and point to current layout documentation.
-- Custom layouts can be created by copying an existing layout, in RDLC or Word format.
+- All four pages are marked obsolete; most point to current layout documentation such as Get started creating report layouts and Set the layout used by a report.
+- Custom layouts can be created, including by copying an existing layout, in RDLC or Word format.
 - Layouts are exported and imported as files from the Report Layout Selection page: Word as .docx, RDLC as .rdlc or .rdl.
 - Setting a report's layout means changing the layout type (RDLC, Word or custom) on the Report Layout Selection page.
 - Relevant fields on that page include Layout Type, Company Name and Layout Description.
 - After dataset changes, layouts can be updated automatically from error messages.
 - Layout updates can be tested first, and applied to one layout or to all layouts.
-- Manual layout editing is the fallback when automatic updates fail.
+- The update page also covers error handling for layout updates and manual layout editing.
 
 ## Learn pages
 

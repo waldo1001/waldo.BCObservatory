@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -298,8 +298,7 @@ links:
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
-    - post/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f
-    - post/yzhums-com/65781
+    - post/thinkaboutit-be/8428
   guidelines: []
   changes:
     - change/bcapps/9326
@@ -315,7 +314,7 @@ coverage:
   learn: 26
   code: 61
   video: 0
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms:
   - 30
@@ -444,15 +443,11 @@ narrative: generated
 
 > Extensions for Business Central: how to install, uninstall and manage apps, plus reference pages for individual extensions covering migration, payments, banking, payroll import, forecasting, and country-specific reporting. It answers what an extension does, where it applies, and how to set it up.
 
-Path: [Development and administration](../../development-and-administration.md) > [Customize Business Central](../customize-business-central.md) > Customize with extensions · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../../development-and-administration.md) > [Customize Business Central](../customize-business-central.md) > Customize with extensions · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section explains how to customize Business Central by adding extensions. General pages cover customizing Business Central online with apps, installing and uninstalling apps from Marketplace or the Admin Center, and the risks of third-party extensions from other providers.
-
-The other pages each describe one extension. They fall into groups: migration (cloud migration base extension, cloud migration extensions, QuickBooks, QuickBooks Online, C5), payments (PayPal, WorldPay, Microsoft Pay, Send Remittance Advice), banking (AMC Banking 365 Fundamentals, Envestnet Yodlee, Payments and Reconciliations DK), payroll import (Ceridian, QuickBooks Payroll), AI and insights (Late Payment Prediction, Sales and Inventory Forecast, Image Analyzer, Essential Business Insights), and regional or compliance extensions (Service Declaration, VAT Group Management UK, tax file formats DK, Ideal Postcodes, Company Hub).
-
-Start with the install and uninstall page and the page on customizing with apps for the general process and permissions. Then open the page for the specific extension and check its country, version and deprecation notes first.
+This section explains how to customize Business Central by adding extensions. General pages cover customizing Business Central online with apps, installing and uninstalling apps from Marketplace or the Admin Center, and the risks of third-party extensions from other providers.\n\nThe other pages each describe one extension. They fall into groups: migration (cloud migration base extension, cloud migration extensions, QuickBooks, QuickBooks Online, C5), payments (PayPal, WorldPay, Microsoft Pay, Send Remittance Advice), banking (AMC Banking 365 Fundamentals, Envestnet Yodlee, Payments and Reconciliations DK), payroll import (Ceridian, QuickBooks Payroll), AI and insights (Late Payment Prediction, Sales and Inventory Forecast, Image Analyzer, Essential Business Insights), and regional or compliance extensions (Service Declaration, VAT Group Management UK, tax file formats DK, Ideal Postcodes UK). Company Hub is also covered: a dashboard with financial KPIs and links for managing multiple companies.\n\nStart with the install and uninstall page and the page on customizing with apps for the general process and permissions. Then open the page for the specific extension and check its country, version and deprecation notes first.
 
 ## Key points
 
@@ -460,10 +455,10 @@ Start with the install and uninstall page and the page on customizing with apps 
 - Third-party extensions on Marketplace.microsoft.com carry risks that the 'Extensions by Other Providers' page explains.
 - Cloud migration: the base extension sets up the connection from on-premises to Business Central online, with product-specific extensions for Business Central on-premises and Dynamics GP.
 - Data migration extensions exist for QuickBooks Desktop (2017 and 2018, needs the Microsoft Data Exporter Tool), QuickBooks Online, and Dynamics C5 2012.
-- Payment link extensions: PayPal Payments Standard is active; Microsoft Pay was deprecated February 8, 2020; WorldPay was marked obsolete in 2023 release wave 2 and will be removed after three major releases.
+- Payment link extensions: PayPal Payments Standard adds pay links to sales documents and is where Microsoft Pay customers should move, since Microsoft Pay was deprecated February 8, 2020; WorldPay was marked obsolete in 2023 release wave 2 and will be removed after three major releases.
 - Banking extensions: AMC Banking 365 Fundamentals (over 600 banks), Envestnet Yodlee Bank Feeds (US and Canada), and Payments and Reconciliations (DK).
-- AI-based extensions: Late Payment Prediction, Sales and Inventory Forecast, Image Analyzer, and Essential Business Insights headlines in Role Centers.
-- Regional compliance extensions: Service Declaration (EU), VAT Group Management (UK, HMRC), tax file formats (DK), and Ideal Postcodes address lookup.
+- Prediction and insight extensions: Late Payment Prediction (machine learning), Sales and Inventory Forecast (AI-based), Image Analyzer (Computer Vision API), and Essential Business Insights headlines in Role Centers.
+- Regional compliance extensions: Service Declaration (EU), VAT Group Management (UK, HMRC), tax file formats (DK), and Ideal Postcodes address lookup (UK).
 
 ## Learn pages
 
@@ -510,8 +505,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace"
 - [Managing Apps in the Business Central Admin Center](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "per-tenant extensions, all reviewed on the admin center Manage Apps page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
-- [Fixing Email for Guest Users in D365 Business Central](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-fixing-email-for-guest-users-in-d365-html--c090dc4f1f.md) (community post): "Current User Email API extension that uses Microsoft Graph to enable guest users to send email"
-- [Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps](../../../../posts/yzhums-com/65781.md) (community post): "Copilot can now answer questions about ISV add-on apps installed"
+- [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../../posts/thinkaboutit-be/8428.md) (community post): "Delete Orphaned Extension Data to remove data from unpublished extensions"
 
 ## Business Central pages and reports
 

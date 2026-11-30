@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013403
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.110Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'The financial reports page is tied to 2025 release wave 1' matches the page's version tag, but it doesn't help an agent much. It could be shortened or folded into the financial reports key point.",
+      "Key point 'Report Explorer and custom report design are mentioned for receivables reporting' is accurate but thin. It could be merged into the accounts receivable key point.",
+      "In the overview, 'points to the report explorer for finding them' is a small inference: the page lists report explorer only as a feature. It is reasonable."
+    ],
+    "input_hash": "a6805a673b0e61e458305ad371dcd4269aa8143e0374d8d32bcffb749081c08d",
+    "cost_usd": null
   }
 }

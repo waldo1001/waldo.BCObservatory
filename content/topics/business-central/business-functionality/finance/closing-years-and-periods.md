@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.911Z"
   flags: []
 generated:
-  at: "2026-11-12T00:57:40.556Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -221,7 +221,7 @@ narrative: generated
 
 > Closing years and periods in Business Central covers fiscal year and accounting period setup, posting date controls, pre-closing checks, year-end closing steps, and related period-end tasks. It answers how-to questions on closing the books, VAT reporting, currency rate updates and recurring allocations.
 
-Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Closing years and periods · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Closing years and periods · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012227
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.879Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the key point starting 'The summaries of the 2025 release wave 2 and 2026 release wave 1 pages...' refers to the source summaries instead of the pages; it could be phrased as 'Version numbers on these pages look inconsistent (version 24 appears on both); confirm on the page.' The caveat itself is accurate and useful.",
+      "Minor: 'for all regions' for version 27 rests only on the feature label 'hotfixes for all regions'; acceptable."
+    ],
+    "input_hash": "9c1fd32b000dc100ee69b97b2cb5d1cae35d0a0b86d12f418a877feaa45880ee",
+    "cost_usd": null
   }
 }

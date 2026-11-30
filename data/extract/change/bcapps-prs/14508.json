@@ -8,10 +8,10 @@
   ],
   "summary": "Fixed warehouse pick creation when FEFO and no breakbulk are configured by ensuring lot availability is calculated only from bins with the requested unit of measure, preventing incorrect line splitting and shipment shortages.",
   "key_points": [
-    "Added CalcQtyAvailToPickInUnitOfMeasure procedure to restrict lot availability to the requested unit of measure when breakbulk is disabled",
-    "CreateTempItemTrkgLines now caps each lot's available quantity to prevent overallocation from lots with mixed unit quantities",
-    "Fixes issue where first-expiring lots were assigned more quantity than available in the requested unit, causing later lots to be underfilled",
-    "Added regression tests covering single and multiple shipments picked from the pick worksheet"
+    "New CalcQtyAvailToPickInUnitOfMeasure procedure returns how much of a lot can be picked from bins in the requested unit of measure, minus Take lines already created",
+    "CreateTempItemTrkgLines caps each lot's available quantity at that value when picking by exact requested unit of measure (FEFO, no breakbulk)",
+    "Fixes first-expiring lots being assigned more than their stock in the requested unit, which left later lots underfilled and picks short",
+    "Two regression tests added: one for a single shipment and one for two shipments picked from the pick worksheet"
   ],
   "change_kind": "fix",
   "behavior_change": true,

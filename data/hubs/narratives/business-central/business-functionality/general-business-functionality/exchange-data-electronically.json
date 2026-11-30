@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013451000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.834Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview says the 'Exchange data' subtopic covers its topics 'in more depth', which the sources don't state. The subtopic summary only lists those topics. This is a minor inference and acceptable.",
+      "The reading order ('Start with the two overview pages...') is the writer's own advice, not a sourced claim. It fits the section's structure, so it is fine to keep."
+    ],
+    "input_hash": "59d43ec46c3727cc9720ea4d61657555546ef683c45d88d3d296a46bc5f217bb",
+    "cost_usd": null
   }
 }

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021669
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.754Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on deletion says environments are hard-deleted after the 14-day retention. The source supports that ('Hard delete after retention'), but its page summary also says an environment can be hard-deleted directly ('or hard-deleted permanently'), so the key point slightly simplifies the lifecycle.",
+      "The narrative leaves out delegated administrator access and GDAP relationships, which the overview page covers. This is an omission, not an error."
+    ],
+    "input_hash": "9d5d7a2e5c14eeba31b49bd4d0729ecbb437d9276a97e92027eed50a58d19dfa",
+    "cost_usd": null
   }
 }

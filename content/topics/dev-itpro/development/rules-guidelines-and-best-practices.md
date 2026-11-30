@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.848Z"
   flags: []
 generated:
-  at: "2026-11-24T01:05:28.728Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -195,7 +195,7 @@ narrative: generated
 
 > Rules, guidelines, and best practices for Business Central extension development: how to obsolete AL objects, methods, and symbols, how to deprecate external business events, and a best practices subtopic on coding, testing, security, performance, and Marketplace validation.
 
-Path: [Development](../development.md) > Rules, guidelines, and best practices · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Rules, guidelines, and best practices · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -213,7 +213,7 @@ Start with Best practices for general guidance on writing and shipping an extens
 - Deprecating an external business event involves the Obsolete and ExternalBusinessEvent attributes, a DisplayName prefix, and event versioning (listed for version 27.0).
 - The goal of deprecation is that external integrations are informed and can move to replacement events.
 - The Best practices subtopic covers AL code conventions, restrictions, testing, performance, and security.
-- It also covers telemetry, connectivity app requirements, and user scenario documentation for Marketplace validation.
+- Best practices also covers telemetry, connectivity app requirements, and user scenario documentation, and explains how to prepare extensions for Marketplace validation.
 
 ## Subtopics
 

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: crm
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.169Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,7 +89,7 @@ narrative: generated
 
 > The Business Central add-in for Outlook: how to get it, how to prepare Outlook for it, how to use it, and how to set up email without Outlook. It answers questions about deployment, supported Outlook and browser requirements, contact insights, and creating documents from email.
 
-Path: [Business functionality](../../../business-functionality.md) > [Set up Business Central](../../set-up-business-central.md) > [Set up email](../set-up-email.md) > Set up your business inbox in Microsoft Outlook · tier official · system crm · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Set up Business Central](../../set-up-business-central.md) > [Set up email](../set-up-email.md) > Set up your business inbox in Microsoft Outlook · tier official · system crm · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -106,8 +106,8 @@ If your organization does not use Outlook, a separate page explains how to set u
 - Individual users can install the add-in with an XML manifest.
 - Users can create business documents such as sales quotes and handle purchase invoices from an email.
 - Incoming documents can be tracked and files attached to records from Outlook.
-- On Windows, Outlook needs a supported version and the Microsoft Edge WebView2 Runtime installed.
-- Outlook for the web and a supported browser are part of the recommended setup.
+- For the best experience, update Outlook to a supported version and, on Windows, install the Microsoft Edge WebView2 Runtime.
+- Use a supported browser when working with the add-in, including in Outlook for the web.
 - Without Outlook, use the Set Up Email assisted setup guide with an email connector, such as SMTP.
 
 ## Learn pages

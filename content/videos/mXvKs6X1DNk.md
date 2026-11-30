@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:44:40.311Z"
   flags: []
 generated:
-  at: "2026-10-29T22:01:08.388Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -85,7 +85,8 @@ links:
     - object/table/23
     - object/table/5053
     - object/table/348
-  features: []
+  features:
+    - feature/573613
   topics: []
   localizations: []
   videos: []
@@ -172,55 +173,75 @@ cautions:
     t: 163
 features:
   - name: Cross-environment Master Data Synchronization
-    status: unclear
+    status: preview
     t: 55
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Entra ID-based Authorization
-    status: unclear
+    status: preview
     t: 105
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Read-only HQ Data Source
-    status: unclear
+    status: preview
     t: 92
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Delta Synchronization with Web Services
-    status: unclear
+    status: preview
     t: 120
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Secure Credential Storage
-    status: unclear
+    status: preview
     t: 187
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Flexible App Registration Strategy
-    status: unclear
+    status: preview
     t: 215
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Cross-environment Setup Wizard
-    status: unclear
+    status: preview
     t: 287
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Picture and Attachment Propagation
-    status: unclear
+    status: preview
     t: 163
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Default Tables and Custom Permission Sets
-    status: unclear
+    status: preview
     t: 391
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
   - name: Automatic Synchronization Status Monitoring
-    status: unclear
+    status: preview
     t: 530
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573613"
 objects_mentioned:
   - table Customer
   - table Vendor
@@ -287,16 +308,18 @@ It walks through the architecture, security and data flow, and the setup. The de
 
 | Feature | Status | At |
 |---|---|---|
-| Cross-environment Master Data Synchronization | status not stated, demoed | [0:55](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=55s) |
-| Entra ID-based Authorization | status not stated, demoed | [1:45](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=105s) |
-| Read-only HQ Data Source | status not stated, demoed | [1:32](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=92s) |
-| Delta Synchronization with Web Services | status not stated | [2:00](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=120s) |
-| Secure Credential Storage | status not stated, demoed | [3:07](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=187s) |
-| Flexible App Registration Strategy | status not stated | [3:35](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=215s) |
-| Cross-environment Setup Wizard | status not stated, demoed | [4:47](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=287s) |
-| Picture and Attachment Propagation | status not stated | [2:43](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=163s) |
-| Default Tables and Custom Permission Sets | status not stated, demoed | [6:31](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=391s) |
-| Automatic Synchronization Status Monitoring | status not stated, demoed | [8:50](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=530s) |
+| Cross-environment Master Data Synchronization | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [0:55](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=55s) |
+| Entra ID-based Authorization | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [1:45](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=105s) |
+| Read-only HQ Data Source | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [1:32](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=92s) |
+| Delta Synchronization with Web Services | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)) | [2:00](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=120s) |
+| Secure Credential Storage | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [3:07](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=187s) |
+| Flexible App Registration Strategy | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)) | [3:35](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=215s) |
+| Cross-environment Setup Wizard | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [4:47](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=287s) |
+| Picture and Attachment Propagation | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)) | [2:43](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=163s) |
+| Default Tables and Custom Permission Sets | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [6:31](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=391s) |
+| Automatic Synchronization Status Monitoring | preview (roadmap [Cross-environment Master Data Management](../features/573613.md)), demoed | [8:50](https://www.youtube.com/watch?v=mXvKs6X1DNk&t=530s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

@@ -2,17 +2,17 @@
 id: topic/business-central/integrate-with-other-applications/microsoft-dataverse
 type: topic
 title: Microsoft Dataverse
-summary: "Microsoft Dataverse integration for Business Central: connecting, user accounts, ownership models, table and field mappings, manual and scheduled synchronization, Power Automate change notifications, and troubleshooting. It answers setup, sync configuration and error questions for linking with Dynamics 365 apps such as Sales and Field Service."
+summary: "Microsoft Dataverse integration for Business Central: connecting, user accounts, ownership models, table and field mappings, manual and scheduled synchronization, virtual tables, Power Automate change notifications, and troubleshooting sync errors. Use it for setup, sync configuration and error questions when linking Business Central with Dynamics 365 apps such as Sales and Field Service or with custom Dataverse apps."
 tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.976Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -138,27 +138,27 @@ narrative: generated
 
 # Microsoft Dataverse
 
-> Microsoft Dataverse integration for Business Central: connecting, user accounts, ownership models, table and field mappings, manual and scheduled synchronization, Power Automate change notifications, and troubleshooting. It answers setup, sync configuration and error questions for linking with Dynamics 365 apps such as Sales and Field Service.
+> Microsoft Dataverse integration for Business Central: connecting, user accounts, ownership models, table and field mappings, manual and scheduled synchronization, virtual tables, Power Automate change notifications, and troubleshooting sync errors. Use it for setup, sync configuration and error questions when linking Business Central with Dynamics 365 apps such as Sales and Field Service or with custom Dataverse apps.
 
-Path: [Integrate with other applications](../integrate-with-other-applications.md) > Microsoft Dataverse · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../integrate-with-other-applications.md) > Microsoft Dataverse · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section explains how Business Central connects to Microsoft Dataverse so data can be shared with Dynamics 365 apps like Sales and Field Service and with custom apps built on Dataverse. The overview pages describe the options: data synchronization, virtual tables, data change events, webhooks and business events. They also cover the Base Integration Solution and how currency differences are handled.
+This section explains how Business Central connects to Microsoft Dataverse so data can be shared with Dynamics 365 apps like Sales and Field Service and with custom apps built on Dataverse. The overview pages describe the options: data synchronization, virtual tables, data change events, webhooks and business events. They also cover one-way and two-way synchronization, the Base Integration Solution, how currency differences are handled, and multi-company support.
 
-Setup follows a clear order. Start with the user accounts page (administrator and integration users, licenses, security roles). Then use the connection page to set up the Dataverse connection, and the ownership models page to choose Team or Person ownership for synchronized records.
+For setup, the user accounts page covers the administrator and integration users, licenses and security roles. The connection page covers setting up the Dataverse connection, including authentication, currencies and data encryption. The ownership models page explains how to choose Team or Person ownership for synchronized records.
 
-After connecting, define what to synchronize with the mapping page (integration table mappings, field mappings, transformation rules, coupling, filtering). Run synchronization manually (full, modified records, or per table mapping) or schedule it with job queue entries. A Power Automate flow can notify Business Central of Dataverse changes. The troubleshooting page covers permission, coupling, timeout and administration mode errors.
+The mapping page explains how to define what to synchronize: integration table mappings, field mappings, transformation rules, coupling, filtering and conflict resolution. You can run synchronization manually (full, modified records, or per table mapping) or schedule it with job queue entries. A Power Automate flow can notify Business Central of Dataverse changes. The troubleshooting page covers permission, coupling, timeout and administration mode errors.
 
 ## Key points
 
-- The connection setup covers match-based coupling, certificate-based authentication, currency synchronization, ownership model selection and data encryption (introduced in 2020 release wave 1 version 16.5).
+- The connection setup covers match-based coupling, certificate-based authentication, currency synchronization, ownership model selection and data encryption.
 - User setup needs an administrator user with the System Administrator role and an integration user with the Business Central Dataverse Integration role, plus the required licenses.
-- Ownership model is Team or Person. It controls who owns new synchronized records and works with security roles and the business unit hierarchy.
-- Integration table mappings and field mappings define what syncs, with transformation rules, record coupling, filtering and conflict resolution.
+- The ownership model is Team or Person. It controls who owns new synchronized records and works with security roles and the business unit hierarchy.
+- Integration table mappings and field mappings define what syncs and in which direction, with transformation rules, record coupling, filtering and conflict resolution.
 - Manual synchronization has three methods: full synchronization, synchronize all modified records, and synchronize individual table mappings.
 - Scheduled synchronization uses job queue entries for customers, vendors, contacts, currencies and salespeople, with configurable frequency and an inactivity timeout.
-- A Power Automate flow template notifies Business Central when Dataverse records are added, modified or deleted.
+- Besides synchronization, Business Central can share data with Dataverse through virtual tables, data change events, webhooks and business events. A Power Automate flow template notifies Business Central when Dataverse records are added, modified or deleted.
 - Troubleshooting covers permission problems, coupled record issues, connection timeouts and administration mode restrictions.
 
 ## Learn pages

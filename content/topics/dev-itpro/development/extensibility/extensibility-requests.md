@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.146Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -94,7 +94,7 @@ narrative: generated
 
 > Extensibility requests in Business Central cover how to ask for or contribute missing extensibility points through the BCApps repository. They answer questions about creating requests for events, public APIs and enums, event types, and when and how to use or request IsHandled events.
 
-Path: [Development](../../development.md) > [Extensibility](../extensibility.md) > Extensibility requests · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Extensibility](../extensibility.md) > Extensibility requests · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -102,7 +102,7 @@ This section is for developers who find that Business Central lacks an extensibi
 
 The pages fit together in a practical order. Start with "Contribute a change yourself" for the overall picture, then "Create an extensibility request" for how to file a request. "Types of events for extensibility" describes the event patterns (business, OnBefore/OnAfter, verify, isolated, switch, skip, handled, discovery) and their quality, which helps you pick the right kind of event to ask for.
 
-Three pages deal with the IsHandled pattern. "Using the IsHandled pattern" explains its drawbacks and recommends it only when better alternatives are not available. "Minimum requirements for new IsHandled events" lists what a request must include, such as the publisher signature, multi-extension interaction, performance, data sensitivity, and alternatives considered.
+Two pages deal with the IsHandled pattern. "Using the IsHandled pattern" explains its drawbacks and recommends it only when better alternatives are not available. "Minimum requirements for new IsHandled events" lists what a request must include, such as the publisher signature, multi-extension interaction, performance, data sensitivity, and alternatives considered.
 
 ## Key points
 

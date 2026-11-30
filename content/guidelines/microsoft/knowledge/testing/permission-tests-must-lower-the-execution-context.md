@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:41.294Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ccbfbd3403c84f0c67e067cc3e6cdd59af28589c
@@ -43,6 +43,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/279
     - change/bcquality/174
     - change/bcquality/146
     - change/bcquality/108
@@ -98,6 +99,7 @@ See sample: [`permission-tests-must-lower-the-execution-context.bad.al`](https:/
 
 ## Changed by
 
+- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../../../../changes/bcquality/279.md), 2026-11-30
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md), 2026-09-09
 - [#146 knowledge: three false-positive guards from BCApps PR 10277, 10278 and 10346](../../../../changes/bcquality/146.md), 2026-09-02
 - [#108 Complete AL review knowledge readiness](../../../../changes/bcquality/108.md), 2026-07-15

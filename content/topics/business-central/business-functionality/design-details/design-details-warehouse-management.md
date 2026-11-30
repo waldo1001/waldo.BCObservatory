@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:35.729Z"
   flags: []
 generated:
-  at: "2026-11-15T00:50:59.995Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -48,6 +48,7 @@ links:
   changes:
     - change/bcapps/12541
     - change/bcapps/13724
+    - change/bcapps/14508
 learn_toc_path:
   - Business functionality
   - Design details
@@ -101,6 +102,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12541 Preserve transfer line UOM when toggling Direct Transfer](../../../../changes/bcapps/12541.md) (code change): "Warehouse protection is made explicit: mode changes are rejected only when matching warehouse lines exist"
 - [#13724 Bug 651757: Allow warehouse pick for MTO subassembly after registered put-away](../../../../changes/bcapps/13724.md) (code change): "warehouse pick for MTO subassembly after registered put-away"
+- [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../../changes/bcapps/14508.md) (code change): "preventing incorrect line splitting and shipment shortages"
 - [What's New: Concurrency in Warehousing (2024 release wave 1)](../../../../videos/QfOgUCXg94o.md) (video): "Concurrent warehouse entry posting"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fa3bbcac90e3c4fcead10876ad723ca1f1ec5ac660ea07df26fad56f36287fb2
+  input_hash: 93de631f5d5d0f4adf58f436fcea499077948e4a34074e0b4e0df66e1c17238a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/PayPalPaymentsStandard/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayPalPaymentsStandard/app
     title: src/Apps/W1/PayPalPaymentsStandard/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -140,4 +140,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 45614 | [INTELLIGENT CLOUD - PayPal Payments Standard](../objects/permissionsetextension/45614.md) |  |
 | 48840 | [D365 FULL ACCESS - PayPal Payments Standard](../objects/permissionsetextension/48840.md) |  |
 
-Source: [src/Apps/W1/PayPalPaymentsStandard/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/PayPalPaymentsStandard/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/PayPalPaymentsStandard/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayPalPaymentsStandard/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

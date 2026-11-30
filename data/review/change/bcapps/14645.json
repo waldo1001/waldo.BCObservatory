@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14645",
+  "input_hash": "8d4e7096fcfd72ff3a1420a78e1bc4e7bb67defda468d961ae79402ddc27c4b9",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-11-30T15:07:53.891Z",
+  "issues": [
+    "Matches the description: existing return headers are now filtered by Subcontr. Purch. Order No., and regression coverage was updated."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020622,
+    "changes_in_call": 6
+  }
+}

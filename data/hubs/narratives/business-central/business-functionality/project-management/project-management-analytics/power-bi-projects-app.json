@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021602
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.960Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the app page lists only five of the eight reports (Performance to Budget, Profitability, Overview, Invoiced Sales by Type, Invoiced Sales by Customer). The overview's advice to start there for an overview of the reports is still reasonable, but the page does not cover Realization, Tasks or Timeline.",
+      "Minor: no key point covers the Projects KPIs and measures reference (for example Project Count, Tasks Count, Completed, Invoiced and Realization percentages, Budget variance). The overview does mention it."
+    ],
+    "input_hash": "145a7e3184862a55885afcda94c7ec0d841d76006ea2bd4b443a46feb48849d6",
+    "cost_usd": null
   }
 }

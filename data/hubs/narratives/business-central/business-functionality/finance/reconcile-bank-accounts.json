@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.015705
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.049Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 1 says the test report is used 'before posting'. The source lists 'test report' only as a feature, so the timing is a small inference.",
+      "The 'Manage bank accounts' features 'statement history analysis' and 'payment processing' are not mentioned. This is a minor omission, not an error."
+    ],
+    "input_hash": "9f628d9ab83e60aafd976efd3d71813deaf134f987a2a66056908f6f064f24b9",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.072Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -86,8 +86,6 @@ links:
     - post/duiliotacconi-com/1501
     - post/duiliotacconi-com/1925
     - post/duiliotacconi-com/2074
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d
-    - post/waldo-be/318212
     - post/waldo-be/318461
   guidelines: []
 learn_toc_path:
@@ -101,7 +99,7 @@ coverage:
   learn: 7
   code: 0
   video: 0
-  blog: 6
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 2f3b3934ac033023f927292453c1e85b5a805202dba3ad71eb731b2a269851ea
@@ -112,7 +110,7 @@ narrative: generated
 
 > Troubleshooting with telemetry covers how Business Central sends telemetry to Azure Application Insights and how to turn it on, analyze it with KQL or Power BI, set up alerts, and use it for performance problems. It answers setup, event lookup, query and reporting questions.
 
-Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting with telemetry · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting with telemetry · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -125,7 +123,7 @@ For analysis, use the Power BI apps (Usage, Errors, Performance, Administration 
 ## Key points
 
 - Telemetry can be enabled at environment level and at app/extension level, sending data to Azure Application Insights.
-- Environment telemetry setup uses a connection string (or instrumentation key) and applies to online and on-premises deployments; on-premises also covers single-tenant mode setup and user telemetry ID assignment.
+- Environment telemetry setup uses a connection string (or instrumentation key) for online and on-premises deployments; the setup page also covers user telemetry ID assignment and single-tenant mode setup.
 - Available Business Central Telemetry lists events by area and event ID, including lifecycle, runtime, and client events.
 - KQL pages show syntax and examples for the traces and pageViews tables, session and user tracking, and report usage analysis.
 - The free open-source Power BI apps provide four reports: Usage, Errors, Performance, and Administration.
@@ -189,8 +187,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Client Crash? Check Error Dialog signal](../../../../posts/duiliotacconi-com/1501.md) (community post): "telemetry is the way to investigate client crashes. Start from the operation id shown at the crash"
 - [Dynamics 365 Business Central Online Wait Statistics in Telemetry: the AI boost](../../../../posts/duiliotacconi-com/1925.md) (community post): "AI can analyze exported wait statistics telemetry to provide performance insights"
 - [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../../../posts/duiliotacconi-com/2074.md) (community post): "Investigation workflow involves isolating lock timeouts, filtering lock snapshots"
-- [BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d.md) (community post): "OpenTelemetry.Instrumentation.Http type initialization exception during BC upgrades"
-- [Troubleshooting Series – Ep3 – Missing Indexes](../../../../posts/waldo-be/318212.md) (community post): "Sending daily snapshots of missing indexes to telemetry allows trend analysis"
 - [BC Telemetry Buddy – When Your 12-Year-Old Accidentally Helps You Find a Problem](../../../../posts/waldo-be/318461.md) (community post): "lets you question Business Central telemetry in natural language instead of writing KQL"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

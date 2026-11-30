@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:55.242Z"
   flags: []
 generated:
-  at: "2026-11-19T01:01:35.036Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,7 +67,7 @@ narrative: generated
 
 > Replicating Dynamics SL data to Business Central online during cloud migration. It covers how the replication pipeline works (large and small table flows, company initialization, change tracking) and how to run, monitor, pause, abandon and rerun replication.
 
-Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Dynamics SL](../migrate-from-dynamics-sl.md) > Replicate data · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Dynamics SL](../migrate-from-dynamics-sl.md) > Replicate data · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -75,7 +75,7 @@ This section describes the replication step of a Dynamics SL migration to Busine
 
 Start with the overview page. It describes the replication pipeline and the table-based copying flows, which are split into a large table flow and a small table flow. It also mentions Azure Blob Storage, the self-hosted integration runtime, company initialization, and the change tracking used for later runs.
 
-Then use the run and manage page for the practical work. It covers running a diagnostics run, running data replication, watching progress in the migration log, pausing or abandoning a migration, and rerunning replication when you need to troubleshoot.
+Then use the run and manage page for the practical work. It covers diagnostics runs, running data replication, watching progress in the migration log, pausing or abandoning a migration, rerunning data replication, and troubleshooting.
 
 ## Key points
 
@@ -84,9 +84,9 @@ Then use the run and manage page for the practical work. It covers running a dia
 - Azure Blob Storage and a self-hosted integration runtime are part of the replication pipeline.
 - Company initialization is part of the process.
 - Change tracking is used for subsequent replication runs.
-- A diagnostics run is available before or alongside a full data replication run.
+- Besides full data replication, you can do a diagnostics run.
 - Progress is monitored in the migration log.
-- You can pause a migration, abandon it, or rerun data replication when troubleshooting.
+- You can pause a migration, abandon it, or rerun data replication, and the run and manage page also covers troubleshooting.
 
 ## Learn pages
 

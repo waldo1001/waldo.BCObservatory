@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:09:02.896Z"
   flags: []
 generated:
-  at: "2026-11-05T00:55:36.087Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,7 +73,7 @@ narrative: generated
 
 > Embedding Power BI covers how Business Central works with Power BI: getting Business Central data into dashboards and reports, and embedding Power BI reports, scorecards, and dashboards in Business Central pages. It answers questions about the embed framework, the pages involved, and the data connection options.
 
-Path: [Development](../../development.md) > [Extensibility](../extensibility.md) > Embedding Power BI · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Extensibility](../extensibility.md) > Embedding Power BI · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 

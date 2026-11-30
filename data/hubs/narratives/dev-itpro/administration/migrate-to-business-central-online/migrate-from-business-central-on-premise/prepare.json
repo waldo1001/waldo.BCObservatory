@@ -10,7 +10,7 @@
     "All online tables use page compression, so on-premises database size can differ after migration. Use SQL Server compression estimates.",
     "Performance for large databases can improve by deploying to Azure SQL, upscaling the database, reducing companies per batch, reorganizing indexes, updating statistics, and managing API data upgrades.",
     "Migrating on-premises companies into live tenants after go-live is not officially supported and risks data loss, permission replacement (INTELLIGENT CLOUD permission set), per-database table issues, and duplicate upgrades.",
-    "Upgrade planning from Dynamics NAV covers extension V1 to V2 conversion, upgrade codeunits, per-tenant extensions, and deprecated features such as MenuSuite and CRM integration upgrade."
+    "Upgrade planning from Dynamics NAV covers extension V1 to V2 conversion, upgrade codeunits, per-tenant extensions, MenuSuite page and report search, CRM integration upgrade, and deprecated features to address before upgrading."
   ],
   "members_used": 7,
   "subtopics_used": 0,
@@ -20,5 +20,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.0272354
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.061Z",
+    "verdict": "fix",
+    "issues": [
+      "The last key point calls MenuSuite and CRM integration upgrade 'deprecated features'. The upgrade planning page lists 'MenuSuite page and report search' and 'CRM integration upgrade' as features. Its summary mentions deprecated features in general but does not call these two items deprecated. I reworded the point so it no longer does."
+    ],
+    "input_hash": "acfed2c1f641b3e604fa95f2901afe7e353b34b307d73213cdec407eaf1a0c42",
+    "cost_usd": null
   }
 }

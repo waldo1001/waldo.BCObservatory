@@ -21,5 +21,20 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017417000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.976Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 3 says a routing 'must be certified'; the source only lists routing certification as a feature, so 'must' is slightly stronger than the source.",
+      "Key point 2 presents certification and the starting date as a sequence ('then'); the source lists both steps but gives no order.",
+      "Key point 1 describes the products as coming 'with item tracking'; the intro page presents item tracking as a capability the demo data teaches, not strictly a product attribute.",
+      "The overview and key point 1 say the demo data has machine centers; this comes from the intro page's feature list, not its summary, but it is still supported.",
+      "Key point 8 leaves out work-in-progress tracking and return processing from the subcontracting operation page; acceptable for brevity."
+    ],
+    "input_hash": "8c3250e6bfd6eb3f3050fbaeccc28128c0a5e3bb287cd7ab879f6eb2ff1b72e7",
+    "cost_usd": null
   }
 }

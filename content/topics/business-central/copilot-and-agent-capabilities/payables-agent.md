@@ -7,12 +7,12 @@ tier: official
 language: en
 system: purchasing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.132Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -115,7 +115,7 @@ narrative: generated
 
 > Payables Agent is an autonomous AI agent in Business Central that processes vendor invoices and credit notes received by email. This section covers what it does, how to set it up, how to manage known senders, how supervisors review its work, and common questions.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Payables Agent · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Payables Agent · tier official · system purchasing · narrative reviewed (checked by Opus)
 
 ## Overview
 

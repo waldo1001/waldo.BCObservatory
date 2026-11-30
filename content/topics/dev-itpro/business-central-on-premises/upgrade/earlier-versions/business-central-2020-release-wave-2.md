@@ -2,17 +2,17 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2020-release-wave-2
 type: topic
 title: Business Central 2020 release wave 2
-summary: Business Central 2020 release wave 2 (version 17) upgrade documentation for on-premises deployments. It answers which upgrade path to use from version 14, 15 or 16, how to install version 17 updates, how to convert C/AL to AL, and how to move tables and fields between extensions.
+summary: Business Central 2020 release wave 2 (version 17) upgrade documentation for on-premises deployments. It answers which upgrade path to use from version 14, 15 or 16, how to install version 17 cumulative updates, how to convert C/AL to AL, and how to move tables and fields between extensions.
 tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.925Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,26 +161,26 @@ narrative: generated
 
 # Business Central 2020 release wave 2
 
-> Business Central 2020 release wave 2 (version 17) upgrade documentation for on-premises deployments. It answers which upgrade path to use from version 14, 15 or 16, how to install version 17 updates, how to convert C/AL to AL, and how to move tables and fields between extensions.
+> Business Central 2020 release wave 2 (version 17) upgrade documentation for on-premises deployments. It answers which upgrade path to use from version 14, 15 or 16, how to install version 17 cumulative updates, how to convert C/AL to AL, and how to move tables and fields between extensions.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2020 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2020 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers upgrading to Business Central 2020 release wave 2 (version 17). It starts with an overview page that describes the two options, technical upgrade and application refactoring, and then splits into source-version guides for version 14, 15 and 16. Each guide walks through database conversion, extension publishing, data synchronization and data upgrade.
+This section covers upgrading to Business Central 2020 release wave 2 (version 17). It starts with an overview page that describes the two options, technical upgrade and application refactoring. It then splits into guides by source version: 14, 15 and 16. The guides typically cover database conversion, extension publishing and data synchronization, and several also cover data upgrade.
 
-For version 14 there are separate procedures depending on whether the application is unmodified or has customized C/AL code. Customized solutions use the Txt2Al conversion tool, empty extensions and migration.json. Version 15 and 16 guides cover the base application upgrade. The version 16 route does not convert application code. Version 15 needs application code changes for deprecated tables.
+For version 14 there are separate procedures depending on whether the application is unmodified or has customized C/AL code. Customized solutions use the Txt2Al conversion tool, empty extensions and migration.json, and upgrade data in two phases. Versions 15 and 16 each have a base application upgrade guide and a technical upgrade guide. The technical upgrade from version 16 updates the platform without converting application code. The technical upgrade from version 15 includes rewriting application code that uses deprecated tables.
 
 Supporting pages cover installing a version 17 cumulative update, the upgrade compatibility matrix, C/AL to AL code conversion, and moving tables and fields between extensions up or down the dependency graph. Start with the "Upgrade to Business Central 2020 Wave 2" page, then pick the guide that matches your source version.
 
 ## Key points
 
-- The overview page offers two options: technical upgrade or application refactoring, with the System Application and database conversion involved.
+- The overview page offers two options, technical upgrade or application refactoring, and covers the System Application and database conversion.
 - Version 14 has two paths: unmodified C/AL (replace the base application with System and Base Application extensions) and customized C/AL (convert with Txt2Al, use DestinationAppsForMigration and migration.json, upgrade data in two phases).
-- Version 16 to 17 updates the platform without converting application code. It involves database conversion, license import, extension recompilation, and reinstalling extensions.
-- Version 15 to 17 requires rewriting application code that uses deprecated tables, followed by database conversion, extension publishing and tenant synchronization.
-- Upgrade steps repeat across guides: publish system symbols, publish and sync extensions, run data upgrade, upgrade control add-ins, and handle encryption and the task scheduler.
-- Moving table and field data between extensions uses migration.json. Moving down the dependency graph is direct, and moving up needs a two-stage process with a transition extension.
+- Version 16 to 17 updates the platform without converting application code. The guides cover database conversion, license import, extension recompilation, and uninstalling and reinstalling extensions.
+- The version 15 technical upgrade includes rewriting application code that uses deprecated tables, then database conversion, extension publishing and tenant synchronization. A separate guide covers upgrading unmodified version 15 System and Base applications.
+- Common steps across the guides include converting the database, publishing system symbols, and publishing and syncing extensions. Some guides also cover data upgrade, control add-in upgrade, encryption and task scheduler configuration.
+- Moving table and field data between extensions uses migration.json. Moving down the dependency graph transfers ownership directly, and moving up needs a two-stage process with a transition extension.
 - The C/AL to AL conversion page covers Txt2Al, object export, AL project setup, .NET interoperability and test library conversion.
 - The compatibility matrix lists minimum compatible update versions for upgrade paths from version 14 onward. A separate page covers installing version 17 cumulative updates.
 

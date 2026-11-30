@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.193Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -57,13 +57,14 @@ links:
   topics:
     - topic/dev-itpro/business-central-on-premises/upgrade
   localizations: []
-  videos: []
+  videos:
+    - video/Sh3ySQSTw-o
   posts:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f
     - post/yzhums-com/76495
     - post/yzhums-com/77038
-    - post/yzhums-com/77124
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -75,7 +76,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 0
+  video: 1
   blog: 5
   guideline: 0
 bc_forms: []
@@ -87,7 +88,7 @@ narrative: generated
 
 > Upgrading Business Central on-premises to 2026 release wave 2 (version 29): upgrade overview, pre-upgrade considerations for v26 and later, the step-by-step upgrade from versions 25-28, and installing a cumulative update. It answers questions about upgrade paths, steps, and risks.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Business Central 2026 release wave 2 (v29) · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Business Central 2026 release wave 2 (v29) · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -118,9 +119,10 @@ Start with the overview to confirm your source version has a supported path. The
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "Business Central 2026 Wave 2 release with version 29.0 for online customers"
+- [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "In version 29, with runtime 18.0 or later, an existing Integer table field can be changed to BigInteger"
 - [How to Install Microsoft Dynamics 365 Business Central 29 On-Premises](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f.md) (community post): "Business Central 29 (2026 release wave 2) on-premises in a test or demonstration"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2026)](../../../../posts/yzhums-com/76495.md) (community post): "Cumulative Update October 2026 for Dynamics 365 Business Central release wave 2 version 29.0 is now available"
 - [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../posts/yzhums-com/77038.md) (community post): "Custom Report Layouts are now deprecated and have been removed"
-- [Business Central 2026 release wave 2 (BC29): New notification bar](../../../../posts/yzhums-com/77124.md) (community post): "BC29 (2026 release wave 2) has an undocumented New notification bar feature"
+- [What's new: Server and Database (2026 release wave 2)](../../../../videos/Sh3ySQSTw-o.md) (video): "What's new: Server and Database (2026 release wave 2)"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:14.345Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,7 @@ links:
   posts:
     - post/gerardorenteria-blog/14381
     - post/nataliekarolak-com/4242
+    - post/yzhums-com/64982
     - post/yzhums-com/76334
     - post/yzhums-com/76355
   guidelines: []
@@ -65,7 +66,7 @@ coverage:
   learn: 2
   code: 0
   video: 1
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 58c2c81625df87190e9293aa2b56260d3bd28e99ed7146537c11d48f685008eb
@@ -107,6 +108,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9193 Lock Code labels on default Transformation Rule records](../../../../changes/bcapps/9193.md) (code change): "Transformation Rule record codes are now locked to prevent translation"
 - [🚫 Never Publish an AL Extension with Missing Translations Again](../../../../posts/gerardorenteria-blog/14381.md) (community post): "A VS Code extension that validates translation files are present before publishing AL extensions"
 - [Still locking strings on table (field) removal?](../../../../posts/nataliekarolak-com/4242.md) (community post): "removed fields and tables are automatically excluded from translation files"
+- [Dynamics 365 Business Central: How to use Custom Translator (D365 Translation Service support ends)](../../../../posts/yzhums-com/64982.md) (community post): "Custom Translator is an Azure AI service that builds customized neural machine translation systems"
 - [Business Central 2026 release wave 2 (BC29): Translate objects with the same name in different namespaces (Translations with namespaces)](../../../../posts/yzhums-com/76334.md) (community post): "Translate objects with the same name in different namespaces"
 - [Dynamics 365 Business Central Blog Series: Working with Translations and Languages](../../../../posts/yzhums-com/76355.md) (community post): "Blog series covering translations, multilingual development, and language features"
 - [Translate your app with an LLM in Business Central](../../../../videos/fWBehdiuDpE.md) (video): "app translation; llm integration; xliff files; localization; developer comments"

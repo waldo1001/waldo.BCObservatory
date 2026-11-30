@@ -20,5 +20,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016537000000000003
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.879Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: describing Show-it actions as navigating to relevant information is inferred from the 'navigation actions' feature rather than stated outright, but it is a fair reading."
+    ],
+    "input_hash": "4dd32dc85cb0aa58e805985cae72047c7f17679b4a7e8819d1d5e25698b3b930",
+    "cost_usd": null
   }
 }

@@ -6,12 +6,12 @@ summary: Expense management (preview) in Business Central covers how employees s
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.782Z"
   flags: []
 generated:
-  at: "2026-11-10T00:57:46.434Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -331,7 +331,7 @@ narrative: generated
 
 > Expense management (preview) in Business Central covers how employees submit work-related expenses, manually or with the AI-powered Expense Agent, and how they are approved, posted and reimbursed. It answers questions on setup, daily use, how the agent works, and troubleshooting.
 
-Path: [Business functionality](../business-functionality.md) > Expense management (preview) · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Expense management (preview) · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -346,7 +346,7 @@ Start with the overview, then read the Understand Expense Agent pages if you pla
 - The feature is in preview, and employees can submit expenses manually or through Expense Agent.
 - Expense Agent scans receipts, extracts data, categorizes expenses and drafts expense reports for review.
 - Setup covers agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates and per diem allowances.
-- Expense reports and travel requests go through approval, then are posted to the general ledger and reimbursed.
+- Expense reports go through approval, then are posted to the general ledger and employees are reimbursed. Travel requests can also be created and approved.
 - VAT calculation and reclaim, per diem and mileage allowances are supported.
 - Expense Agent has a mobile app (preview) for employees and approvers.
 - The Understand section covers email handling, policy compliance and responsible AI considerations.

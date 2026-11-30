@@ -7,12 +7,12 @@ tier: official
 language: en
 system: warehouse
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.894Z"
   flags: []
 generated:
-  at: "2026-11-03T01:02:13.361Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -259,13 +259,13 @@ narrative: generated
 
 > Warehouse management setup in Business Central: locations with bins, bin types, bin contents, put-away templates, warehouse employees, directed put-away and pick, FEFO picking, breaking bulk, and converting or restructuring warehouses. It answers how-to-configure questions for basic and advanced warehouse setups.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up warehouse management · tier official · system warehouse · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up warehouse management · tier official · system warehouse · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers configuring warehouses, from basic setups to advanced directed put-away and pick. For basic setups, you turn on Bin Mandatory on a location, define default bins for receipts, shipments and adjustments, then create bins and bin contents. A separate page covers basic warehouses with operations areas for production and assembly.
+This section covers configuring warehouses, from basic setups to advanced directed put-away and pick. For basic setups, you turn on Bin Mandatory on a location, define default bins for receipts, shipments and adjustments, then create bins and bin contents. A separate page covers basic warehouses with operations areas for production and assembly. In both setups, you assign warehouse employees to the locations where they work.
 
-For advanced setups, you also define bin types (RECEIVE, SHIP, PUT AWAY, PICK, PUTPICK, QC), put-away templates, zones, warehouse class codes and item dimensions, and assign warehouse employees to locations. Extra pages cover breaking bulk, FEFO picking, default bins on items, converting existing locations to warehouse locations, and restructuring a warehouse.
+For advanced setups, you also define bin types (RECEIVE, SHIP, PUT AWAY, PICK, PUTPICK, QC), put-away templates, zones, warehouse class codes and item dimensions. Extra pages cover breaking bulk, FEFO picking, default bins on items, converting existing locations to warehouse locations, and restructuring a warehouse.
 
 Start with "Manage warehouse activities" for the overview and "Configure warehouse processes" for the setup sequence. Then use "How to Set Up Locations to Use Bins" and "Create bins" for the basics, or "Set Up Directed Put-away and Pick" for the advanced path.
 

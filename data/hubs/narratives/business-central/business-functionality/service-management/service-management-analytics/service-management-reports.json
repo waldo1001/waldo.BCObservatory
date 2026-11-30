@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.031907000000000005
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.731Z",
+    "verdict": "approve",
+    "issues": [
+      "The key point that covers Service Items and Service Items Out of Warranty reads as if both filter by warranty ending date. Only Service Items Out of Warranty does. Service Items lists items grouped by customer.",
+      "The overview's sentence on document reports leaves out Service Contract Quote, though the key points list it correctly as a document report."
+    ],
+    "input_hash": "04cad2361a8a5635516c915abf099622339b52887336e9d30fb8293cb120170c",
+    "cost_usd": null
   }
 }

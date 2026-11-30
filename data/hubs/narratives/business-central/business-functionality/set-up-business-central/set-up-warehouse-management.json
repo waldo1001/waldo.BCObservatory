@@ -2,7 +2,7 @@
   "hub_id": "topic/business-central/business-functionality/set-up-business-central/set-up-warehouse-management",
   "input_hash": "0a041f8e3a1e561228afb68668bce378bfa99f32b307a70501778b88562b9dc4",
   "summary": "Warehouse management setup in Business Central: locations with bins, bin types, bin contents, put-away templates, warehouse employees, directed put-away and pick, FEFO picking, breaking bulk, and converting or restructuring warehouses. It answers how-to-configure questions for basic and advanced warehouse setups.",
-  "overview": "This section covers configuring warehouses, from basic setups to advanced directed put-away and pick. For basic setups, you turn on Bin Mandatory on a location, define default bins for receipts, shipments and adjustments, then create bins and bin contents. A separate page covers basic warehouses with operations areas for production and assembly.\n\nFor advanced setups, you also define bin types (RECEIVE, SHIP, PUT AWAY, PICK, PUTPICK, QC), put-away templates, zones, warehouse class codes and item dimensions, and assign warehouse employees to locations. Extra pages cover breaking bulk, FEFO picking, default bins on items, converting existing locations to warehouse locations, and restructuring a warehouse.\n\nStart with \"Manage warehouse activities\" for the overview and \"Configure warehouse processes\" for the setup sequence. Then use \"How to Set Up Locations to Use Bins\" and \"Create bins\" for the basics, or \"Set Up Directed Put-away and Pick\" for the advanced path.",
+  "overview": "This section covers configuring warehouses, from basic setups to advanced directed put-away and pick. For basic setups, you turn on Bin Mandatory on a location, define default bins for receipts, shipments and adjustments, then create bins and bin contents. A separate page covers basic warehouses with operations areas for production and assembly. In both setups, you assign warehouse employees to the locations where they work.\n\nFor advanced setups, you also define bin types (RECEIVE, SHIP, PUT AWAY, PICK, PUTPICK, QC), put-away templates, zones, warehouse class codes and item dimensions. Extra pages cover breaking bulk, FEFO picking, default bins on items, converting existing locations to warehouse locations, and restructuring a warehouse.\n\nStart with \"Manage warehouse activities\" for the overview and \"Configure warehouse processes\" for the setup sequence. Then use \"How to Set Up Locations to Use Bins\" and \"Create bins\" for the basics, or \"Set Up Directed Put-away and Pick\" for the advanced path.",
   "key_points": [
     "Enable bins on a location with Bin Mandatory, and set default bins for receipts, shipments and Adjustment Bin Code.",
     "Bins can be created one by one from the location card, or in bulk with the Bin Creation Worksheet and its Calculate Bins function using rack, section and level templates.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.020860999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.894Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview lists assigning warehouse employees under advanced setups only. The source page ('Set Up Warehouse Employees', also in 'Configure warehouse processes') presents it as general setup for locations, not something limited to directed put-away and pick. I reworded the overview so warehouse employees are a step for both setups.",
+      "Minor: the FEFO key point says it needs Bin Mandatory. The only support is that Bin Mandatory appears in the FEFO page's feature list. That is acceptable, but the summary gives no detail about the dependency."
+    ],
+    "input_hash": "0a041f8e3a1e561228afb68668bce378bfa99f32b307a70501778b88562b9dc4",
+    "cost_usd": null
   }
 }

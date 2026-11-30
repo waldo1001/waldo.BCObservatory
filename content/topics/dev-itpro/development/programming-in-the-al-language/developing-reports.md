@@ -2,17 +2,17 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/developing-reports
 type: topic
 title: Developing reports
-summary: "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, publish, and diagnose reports."
+summary: "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, discoverability, report extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, run and diagnose reports."
 tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.699Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -344,11 +344,11 @@ links:
   posts:
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5
+    - post/nataliekarolak-com/3995
     - post/thinkaboutit-be/7181
     - post/thinkaboutit-be/8291
     - post/yzhums-com/62513
     - post/yzhums-com/63559
-    - post/yzhums-com/63735
     - post/yzhums-com/65570
     - post/yzhums-com/69019
     - post/yzhums-com/69896
@@ -409,9 +409,9 @@ narrative: generated
 
 # Developing reports
 
-> Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, publish, and diagnose reports.
+> Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, discoverability, report extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, run and diagnose reports.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -424,7 +424,7 @@ For operations, Report Generation Telemetry, Report performance and Troubleshoot
 ## Key points
 
 - A report is built from a dataset (data items and columns), layouts (Excel, Word, RDL), a request page and triggers.
-- Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports (2022 release wave 1).
+- Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports.
 - Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement. Since 2021 release wave 1, report extensions are the alternative.
 - Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState. Layout-level obsolescence is available from 2025 release wave 1.
 - Request pages use properties such as RequestFilterFields and SaveValues to let users set options and filters before a run.
@@ -488,11 +488,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#230 Knowledge: report layouts and dataset contract, query join and grouping defaults](../../../../changes/bcquality/230.md) (code change): "report layouts and dataset contract, query join and grouping defaults"
 - [BC Word Layout MCP 2.1.0: What changes when you print with a report theme?](../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81.md) (community post): "Theme colours like accent1 are slots that follow the selected report theme"
 - [Composite Layouts in Business Central 29.0: Brand One Report End to End](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5.md) (community post): "In AL, the Subtype, HeaderFooterPart and ThemePart properties configure this"
+- [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "new tooling covers index usage management, a Word Add-in (preview) for report layouts"
 - [Quick Tip: Deep Dive into Report Objects and Layouts @BC TechDays 2025](../../../../posts/thinkaboutit-be/7181.md) (community post): "Reports combine three layers: data dataset, presentation layout, and user input"
 - [Business Central 29: What’s New in the Word Add-in?](../../../../posts/thinkaboutit-be/8291.md) (community post): "reusable design components provide predefined formatting for addresses, field groups, amounts, signatures"
 - [Business Central 2025 wave 1 (BC26): Running objects in actions defaults to UI descriptors on target object](../../../../posts/yzhums-com/62513.md) (community post): "Reports now have a ToolTip property"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "demonstrates two approaches to save Business Central documents as Word attachments instead of PDF files"
-- [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../../posts/yzhums-com/63735.md) (community post): "Reports can be saved directly to SharePoint both manually and automatically via AL integration"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../../posts/yzhums-com/65570.md) (community post): "barcode generation in reports, barcode scanning through AL code, printing barcodes from production orders"
 - [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../posts/yzhums-com/69019.md) (community post): "OnPreRendering trigger enables developers to add PDF password protection"
 - [Dynamics 365 Business Central: How to add Notes (System Parts) from FactBox to a report](../../../../posts/yzhums-com/69896.md) (community post): "retrieve Notes stored in the Record Link system table and display them in Business Central reports"

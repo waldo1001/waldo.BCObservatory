@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.146Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -66,8 +66,7 @@ links:
     - topic/dev-itpro/development/development-environment
   localizations: []
   videos: []
-  posts:
-    - post/duiliotacconi-com/1748
+  posts: []
   guidelines: []
 learn_toc_path:
   - Development
@@ -80,7 +79,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 80a2552c73aca59778fdb9e568092650f5d14f09ce0e7c5bb5b34b4b7e198dca
@@ -91,7 +90,7 @@ narrative: generated
 
 > Working with apps covers how AL extensions are identified, configured, and packaged in Business Central. It answers questions about app.json settings (app ID, version, runtime version), bundling resources and data, and library and dependency apps.
 
-Path: [Development](../../development.md) > [Development environment](../development-environment.md) > Working with apps · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Development environment](../development-environment.md) > Working with apps · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -103,12 +102,12 @@ Start with the app identity page to understand what app.json fields mean and whe
 
 ## Key points
 
-- App identity is managed in app.json: app ID, version numbering, name, publisher, and scope, with guidance on when each may be changed.
+- App identity is managed in app.json: guidance covers when and how to change the app ID, version, name, and publisher, plus scope management.
 - The AL runtime version is set in app.json and determines AL capabilities. Pick one supported by all target environments, including Business Central online.
 - The runtime version page lists history across release waves (2024 wave 2 through 2026 wave 2) and notes AL compiler defaults and IntelliSense support.
-- Resources are packaged with resourceFolders and shared with other extensions through publicResourceFolders (runtime version 18.0).
+- Resources are packaged with resourceFolders and shared with other extensions through publicResourceFolders; the resources page references runtime version 18.0.
 - Resource limits: 16 MB per file, 128 MB per folder, and 256 files.
-- Extensions can add permission sets, web services, table data, and custom report layouts to import at install time, using the NavApp.LoadPackageData procedure for table data.
+- Extensions can add permission sets, web services, table data, and custom report layouts to be imported at install time; the page also covers the NavApp.LoadPackageData procedure.
 - Library and dependency apps let multiple marketplace apps share code. Installation is automatic, based on manifest dependencies and dependency chain resolution.
 - Library apps have versioning and technical validation considerations covered in the FAQ.
 
@@ -119,11 +118,5 @@ Start with the app identity page to understand what app.json fields mean and whe
 - [Choose an AL Runtime Version for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-choosing-runtime): Choose an AL runtime version for Business Central extensions. Check compiler defaults, server compatibility, and runtime-to-product version mappings.
 - [FAQ about Library & Dependency Apps in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries): Get answers to some of your questions about library apps and dependency apps in Dynamics 365 Business Central
 - [Understand App Identity for AL Apps](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-app-identity): Learn how app IDs, versions, names, publishers, and tenant scopes identify AL apps and affect upgrades, dependencies, and data continuity.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Cloud Customer Management System (CCMS): to avoid reinventing the wheel](../../../../posts/duiliotacconi-com/1748.md) (community post): "CCMS is a free, open-source Business Central app written in AL for managing partners' cloud customer tenants"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

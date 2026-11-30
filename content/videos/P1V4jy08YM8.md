@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:46:47.102Z"
   flags: []
 generated:
-  at: "2026-11-26T01:01:19.782Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -83,7 +83,6 @@ links:
   objects: []
   features:
     - feature/573259
-    - feature/573605
   topics: []
   localizations: []
   videos: []
@@ -133,12 +132,10 @@ features:
     verified: false
     status_source: video
   - name: Default approver configuration
-    status: announced
+    status: unclear
     t: 93
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573605"
+    status_source: video
   - name: Number series configuration
     status: unclear
     t: 118
@@ -266,7 +263,7 @@ Setup covers access and submission by web app or email, expense users and a defa
 | Expense Agent | status not stated, demoed | [0:00](https://www.youtube.com/watch?v=P1V4jy08YM8&t=0s) |
 | Access and submission configuration | status not stated, demoed | [0:38](https://www.youtube.com/watch?v=P1V4jy08YM8&t=38s) |
 | Expense user registration | status not stated, demoed | [1:15](https://www.youtube.com/watch?v=P1V4jy08YM8&t=75s) |
-| Default approver configuration | announced (roadmap [Enable approving limits and alternate approvers when primary is not available](../features/573605.md)), demoed | [1:33](https://www.youtube.com/watch?v=P1V4jy08YM8&t=93s) |
+| Default approver configuration | status not stated, demoed | [1:33](https://www.youtube.com/watch?v=P1V4jy08YM8&t=93s) |
 | Number series configuration | status not stated, demoed | [1:58](https://www.youtube.com/watch?v=P1V4jy08YM8&t=118s) |
 | Payment method defaults | status not stated, demoed | [2:22](https://www.youtube.com/watch?v=P1V4jy08YM8&t=142s) |
 | Posting group defaults | status not stated, demoed | [2:35](https://www.youtube.com/watch?v=P1V4jy08YM8&t=155s) |

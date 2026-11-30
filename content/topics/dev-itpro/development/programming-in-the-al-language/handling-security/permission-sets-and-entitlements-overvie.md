@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.928Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -171,7 +171,7 @@ narrative: generated
 
 > Permission sets and entitlements in Business Central AL development: how to define, compose, extend, export and upgrade permission sets, how entitlements tie licenses to objects, and how to use inherent permissions. It also covers permission-related telemetry. Use it for questions on AL permission objects and on diagnosing permission errors.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Handling security](../handling-security.md) > Permission sets and entitlements overview · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Handling security](../handling-security.md) > Permission sets and entitlements overview · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -186,11 +186,11 @@ Three telemetry pages cover monitoring: permission changes, permission errors an
 - Entitlements are license-based access, permissions are assigned by administrators, and permission sets are logical groups of permissions.
 - The permission set object has Assignable, Permissions, IncludedPermissionSets and ExcludedPermissionSets properties. Nonassignable sets can be used as building blocks.
 - Permission set extension objects add permissions to existing sets and apply automatically when the extension is installed.
-- Entitlement objects (2023 release wave 2) support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and Marketplace app transactability.
+- Entitlement objects (documented for 2023 release wave 2) support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and support transactability for Marketplace apps.
 - Permissions on objects can be direct or indirect, and the page lists permission abbreviations and wildcards.
-- The inherentpermissions attribute grants temporary read, write or execute rights to specific AL methods or events.
-- Upgrading from legacy data-based permissions to AL object-based permissions applies to versions 18 and 19 and involves identifying customizations and creating new AL objects.
-- Telemetry covers permission changes (version 17.2), permission errors (RT0031) and permission dependency cycles (RT0032), with KQL samples for analysis.
+- The inherentpermissions attribute grants temporary read, write or execute rights to specific AL methods or events without changing user permission sets.
+- Upgrading from legacy data-based permissions to AL object-based permissions relates to versions 18 and 19 and to upgrades from versions before 18.0. It involves identifying customizations and creating new AL objects.
+- Telemetry covers permission changes (version 17.2), permission errors (RT0031) and permission dependency cycles (RT0032). The changes and errors pages include KQL samples for analysis.
 
 ## Learn pages
 

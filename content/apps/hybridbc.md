@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e820619168e7d8f76ce961bdc59c1c7f17ba75a84a8652b7918145a2b73302a0
+  input_hash: dd6644ad9fc7fede9ad16093533ac597d950562feca177d008bb2816a96c3f77
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridBC/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBC/app
     title: src/Apps/W1/HybridBC/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -69,4 +69,4 @@ First-party app · folder `src/Apps/W1/HybridBC/app` · namespace `Microsoft.Dat
 | 4005 | [Hybrid BC Wizard](../objects/codeunit/4005.md) |  |
 | 4008 | [Hybrid BC Management](../objects/codeunit/4008.md) |  |
 
-Source: [src/Apps/W1/HybridBC/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/HybridBC/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/HybridBC/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBC/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

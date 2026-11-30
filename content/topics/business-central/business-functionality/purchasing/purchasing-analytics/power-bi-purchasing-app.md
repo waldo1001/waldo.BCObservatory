@@ -7,12 +7,12 @@ tier: official
 language: en
 system: purchasing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.818Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -251,7 +251,7 @@ narrative: generated
 
 > The Power BI Purchases app for Business Central purchasing analytics: its reports, semantic model and KPI/measure reference. It answers questions about spend by vendor, item, location and purchaser, budget comparison, trends, forecasting, returns and vendor quality.
 
-Path: [Business functionality](../../../business-functionality.md) > [Purchasing](../../purchasing.md) > [Purchasing analytics](../purchasing-analytics.md) > Power BI purchasing app · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Purchasing](../../purchasing.md) > [Purchasing analytics](../purchasing-analytics.md) > Power BI purchasing app · tier official · system purchasing · narrative reviewed (checked by Opus)
 
 ## Overview
 

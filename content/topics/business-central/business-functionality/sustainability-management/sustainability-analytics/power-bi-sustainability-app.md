@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sustainability
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.942Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -132,7 +132,6 @@ links:
   localizations: []
   videos:
     - video/hX2zkeUvvdY
-    - video/qPInVj03wkY
   posts: []
   guidelines: []
   changes:
@@ -148,7 +147,7 @@ children: []
 coverage:
   learn: 13
   code: 1
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -161,7 +160,7 @@ narrative: generated
 
 > The Power BI sustainability app section covers the reports, semantic model, and KPI measures for Business Central sustainability data. It answers questions about emissions (CO2, CH4, N2O, CO2e), carbon credits, baselines and targets, water and waste, and social ESG metrics.
 
-Path: [Business functionality](../../../business-functionality.md) > [Sustainability management](../../sustainability-management.md) > [Sustainability analytics](../sustainability-analytics.md) > Power BI sustainability app · tier official · system sustainability · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Sustainability management](../../sustainability-management.md) > [Sustainability analytics](../sustainability-analytics.md) > Power BI sustainability app · tier official · system sustainability · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -214,7 +213,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9039 Adding all Power BI reports to Business Manager's Role Center](../../../../../changes/bcapps/9039.md) (code change): "Power BI reports are now added to the Business Manager's Role Center"
 - [What's New: Power BI Reports for Sustainability (2025 release wave 1)](../../../../../videos/hX2zkeUvvdY.md) (video): "Power BI Reports for Sustainability greenhouse gas emissions carbon equivalent water and waste"
-- [What's New in Sustainability: Reporting CSRD (2025 release wave 2)](../../../../../videos/qPInVj03wkY.md) (video): "External ESG Reporting Power App; Dataverse Connection Setup"
 
 ## Business Central pages and reports
 

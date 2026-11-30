@@ -7,12 +7,12 @@ tier: official
 language: en
 system: fixed-assets
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.716Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -490,7 +490,7 @@ narrative: generated
 
 > Fixed assets in Business Central: setup, acquisition, depreciation and amortization, depreciation methods, revaluation, and lifecycle management, plus a subtopic on analytics. It answers how to set up, post, and analyze capital assets.
 
-Path: [Business functionality](../business-functionality.md) > Fixed assets · tier official · system fixed-assets · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Fixed assets · tier official · system fixed-assets · narrative reviewed (checked by Opus)
 
 ## Overview
 

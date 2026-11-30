@@ -6,12 +6,12 @@ summary: "Learn section of Business Central: resources for users, a video librar
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.734Z"
   flags: []
 generated:
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -395,7 +395,7 @@ narrative: generated
 
 > Learn section of Business Central: resources for users, a video library, and hands-on practice material using demo data. It answers where to find onboarding, documentation, community and video content, and how to practice business scenarios in CRONUS or Contoso Coffee.
 
-Path: [Get started](../get-started.md) > Learn · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Learn · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.0283048
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.749Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the trial key point is a slight paraphrase of the source (the user can extend the first 30-day trial by another 30 days once). The meaning is preserved.",
+      "Minor: two topics on the 'Administrative tasks' page summary are not mentioned: document management, and integration with Dynamics 365 Sales and Dataverse. Adding them is optional.",
+      "Minor: the index key point leaves out the option to turn an index off for all companies. This is not required."
+    ],
+    "input_hash": "8da07920b5bcb00141c48844b2f8ade8f57fe0d3aaa009525ad041fca1fd33f2",
+    "cost_usd": null
   }
 }

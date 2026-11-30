@@ -7,12 +7,12 @@ tier: official
 language: en
 system: crm
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.083Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,8 +75,7 @@ links:
   topics:
     - topic/business-central/business-functionality/relationship-management
   localizations: []
-  videos:
-    - video/88s0QjsaCUQ
+  videos: []
   posts:
     - post/yzhums-com/67058
     - post/yzhums-com/67162
@@ -99,7 +98,7 @@ children: []
 coverage:
   learn: 6
   code: 2
-  video: 1
+  video: 0
   blog: 3
   guideline: 0
 bc_forms:
@@ -113,7 +112,7 @@ narrative: generated
 
 > Managing business contacts in Business Central: creating and linking contacts to customers, vendors, employees and bank accounts, setting up contact reference data, classifying contacts with profile questionnaires, merging duplicates, and syncing contacts to Outlook. It answers how-to questions about the Contacts list and its related setup.
 
-Path: [Business functionality](../../business-functionality.md) > [Relationship management](../relationship-management.md) > Manage contacts · tier official · system crm · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Relationship management](../relationship-management.md) > Manage contacts · tier official · system crm · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -160,7 +159,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Merge duplicate records (customers, vendors, or contacts)](../../../../posts/yzhums-com/67058.md) (community post): "Merge duplicate records (customers, vendors, or contacts)"
 - [Dynamics 365 Business Central: Search for duplicate contacts (automatic and manual)](../../../../posts/yzhums-com/67162.md) (community post): "Search for duplicate contacts (automatic and manual)"
 - [Business Central 2026 release wave 1 (BC28): Copy contacts from BC to Microsoft 365 (Outlook & Teams)](../../../../posts/yzhums-com/72611.md) (community post): "copy contacts from BC to Microsoft 365 Outlook and Teams"
-- [Understanding the Sign Up Context and Using it for Profiling Customers](../../../../videos/88s0QjsaCUQ.md) (video): "customer profiling; onboarding experience; Sign Up Context Parameter; Profiler Form on Website"
 
 ## Business Central pages and reports
 

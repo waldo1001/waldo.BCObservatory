@@ -4,7 +4,7 @@
   "summary": "Microsoft Word integration in Business Central: designing Word report layouts with the Business Central Word add-in, mapping data fields to content controls through the XML Mapping pane, and using Word templates for mail merge communication with contacts, customers, and vendors.",
   "overview": "This section covers two uses of Word with Business Central: report layouts and Word templates for communication. The report layout pages explain how to build a Word layout for a report, either with the Business Central Word add-in or by mapping fields manually.\n\nThe add-in page describes adding report data, inserting tables, adding repeaters, and controlling visibility with hide-if-empty controls, without editing XML directly. The mapping page covers the alternative: using the XML Mapping pane to bind report fields, labels, images, and repeating rows to content controls in the document.\n\nThe Word templates page is separate and focuses on bulk communication. It explains using entities as data sources, adding merge fields, and applying a template to generate documents or send emails. Start with the add-in page for layout design, or with the Word templates page for mail merge.",
   "key_points": [
-    "The Business Central Word add-in lets you design report layouts through an Add Data task pane, without editing XML directly (version 29).",
+    "The Business Central Word add-in lets you design report layouts through an Add Data task pane, without editing XML directly.",
     "The add-in supports inserting tables, adding repeaters, hide-if-empty controls, and layout comments.",
     "The XML Mapping pane is an alternative way to map report data fields to Word content controls.",
     "Mapping covers repeating rows, image fields, and label mapping, and uses a custom XML part.",
@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.010346999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.213Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 1 tacks \"(version 29)\" onto the add-in claim. The summaries tag both the add-in page and the mapping page with version 29, but they never say the add-in arrived in or requires version 29. As written, it reads like a release claim that isn't supported, so I removed it.",
+      "Everything else checks out against the page summaries: the add-in features, the XML Mapping pane details, and the Word templates content (mail merge, related and unrelated entities, field prefix, field selection, generating documents or sending emails)."
+    ],
+    "input_hash": "4784d1648283602d597ebdf8e9517b603ab0c5eb70b09ab4f41beee45ca314c1",
+    "cost_usd": null
   }
 }

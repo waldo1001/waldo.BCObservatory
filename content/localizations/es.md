@@ -14,17 +14,17 @@ review:
   at: "2026-11-05T00:43:05.545Z"
   flags: []
 generated:
-  at: "2026-11-30T11:06:24.632Z"
+  at: "2026-11-30T14:51:23.155Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 07d51bdb50696fa869618c5ccc5eb1f92f8efd3cdb6a0243ccc3ab3bd9f2d2bf
+  input_hash: c0981838109640665da4f74f8f49b677fb480d2493b8e55310f8c0a149696a20
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-es
     date: null
-    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
+    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
     t: null
     quote: null
 links:
@@ -991,6 +991,6 @@ Objects: [table/169 "Job Ledger Entry"](../objects/table/169.md).
 
 ## Other versions
 
-- BC30: 541 objects differ from W1 (313 fields, 63 events added)
+- BC30: 541 objects differ from W1 (313 fields, 65 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

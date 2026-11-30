@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.024537
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.700Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on external file storage says the page lists Business Central 28.0, 28.1 and 29 without saying what those versions mean. This is accurate to the source but gives agents little to act on.",
+      "Online maps, document statuses and Find Related Entries appear only in the overview, not in the key points. This is acceptable given the limit of 8 key points."
+    ],
+    "input_hash": "880b76e90802bcda9cc8385916f17aa98ec6bf4a893129b3e597841d8740bcb9",
+    "cost_usd": null
   }
 }

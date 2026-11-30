@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.957Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,7 +123,6 @@ links:
     - video/2N2NhNH7dsk
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-58-spotting-report-with-savevalues--5715116553
-    - post/yzhums-com/72933
   guidelines: []
 learn_toc_path:
   - Analytics, business intelligence, and reporting
@@ -137,7 +136,7 @@ coverage:
   learn: 12
   code: 7
   video: 1
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 9650
@@ -155,7 +154,7 @@ narrative: generated
 
 > Developing Business Central reports: how report objects combine datasets and layouts (Word, Excel, RDLC, external), plus layout setup, themes, fonts, and performance guidance for AL developers. It answers questions about report structure, layout choice, and customization.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Develop reports · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Develop reports · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -189,7 +188,6 @@ Start with the overview page to understand the layout types. Then use the datase
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [BC Friday Tips #58 Spotting Report with SaveValues](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-58-spotting-report-with-savevalues--5715116553.md) (community post): "The SaveValues property in Business Central reports remembers user-selected options on the request page"
-- [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../posts/yzhums-com/72933.md) (community post): "Layout statuses control approval stages: Draft, Pending Approval, Approved, and Retired"
 - [What's new in reporting: Layout Management and Report Inbox API's (2026 release wave 2)](../../../videos/2N2NhNH7dsk.md) (video): "Layout management; layout status; report layouts; report inbox"
 
 ## Business Central pages and reports

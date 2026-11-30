@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:27.474Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -138,12 +138,9 @@ links:
     - video/7SSNcUMFtCw
     - video/jdevJbGgB-k
     - video/lNASlydCidI
-    - video/MNwTt06ZxwY
     - video/NE7NIjpkX3c
     - video/qP0id91bIlA
-    - video/sv1utmneaXA
     - video/UgagVZVKCso
-    - video/V7NgFOIcGgM
     - video/ytYKvn2MiGs
   posts:
     - post/aardvarklabs-blog/1816
@@ -165,7 +162,7 @@ children:
 coverage:
   learn: 15
   code: 0
-  video: 10
+  video: 7
   blog: 4
   guideline: 0
 bc_forms: []
@@ -219,12 +216,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../../videos/7SSNcUMFtCw.md) (video): "System prompts for AI safety; Model deprecation notifications via telemetry; Azure OpenAI Deployments"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../../videos/jdevJbGgB-k.md) (video): "Few-shot learning prompting technique; Chain of Thought prompting; Function calling"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../../videos/lNASlydCidI.md) (video): "Prompt Dialogue Page Type; Azure OpenAI Text Completion"
-- [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent deployment; Production agent deployment via extensions"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../../videos/NE7NIjpkX3c.md) (video): "Copilot Extension Cloud Deployment; Function Calling for Copilot"
 - [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../../videos/qP0id91bIlA.md) (video): "Designing Generative AI Experiences copilot; prompt dialogue; unstructured input"
-- [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../../videos/sv1utmneaXA.md) (video): "Extending Copilot Chat with Your App's Documentation"
 - [Business Central Partner Learnings from the Red Carpet Copilot Program](../../../../videos/UgagVZVKCso.md) (video): "copilot development; prompt engineering; testing and validation"
-- [What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../../videos/V7NgFOIcGgM.md) (video): "Microsoft Copilot Chat in Business Central; Intent Detection; Permission Enforcement"
 - [What's New: Extending Copilot Using AL Code (2024 Release Wave 1)](../../../../videos/ytYKvn2MiGs.md) (video): "Extending Copilot Using AL Code (2024 Release Wave 1)"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

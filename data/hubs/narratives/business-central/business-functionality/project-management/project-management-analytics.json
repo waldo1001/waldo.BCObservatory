@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012159
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.751Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'Built-in reports (19 pages)' mentions the subtopic page count; accurate but of little value to an agent.",
+      "The overview's closing advice to start with the overview page is guidance, not a sourced claim; harmless."
+    ],
+    "input_hash": "889bd28aa106698e13004914957b04fa8ebed2bd06cf473caec0044d773b0b1a",
+    "cost_usd": null
   }
 }

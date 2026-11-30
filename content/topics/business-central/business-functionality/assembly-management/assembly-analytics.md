@@ -7,12 +7,12 @@ tier: official
 language: en
 system: assembly
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.003Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -179,7 +179,7 @@ narrative: generated
 
 > Assembly analytics covers the reports in Business Central that analyze assembly activity and assembly BOMs. It answers questions about BOM structure, where components are used, cost distribution, component availability over time, and assemble-to-order sales.
 
-Path: [Business functionality](../../business-functionality.md) > [Assembly management](../assembly-management.md) > Assembly analytics · tier official · system assembly · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Assembly management](../assembly-management.md) > Assembly analytics · tier official · system assembly · narrative reviewed (checked by Opus)
 
 ## Overview
 

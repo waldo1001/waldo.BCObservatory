@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021974999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.896Z",
+    "verdict": "approve",
+    "issues": [
+      "The India Data Migration Toolkit key point is accurate, but its target is Business Central 2021 release wave 2 (version 19), not version 20. Readers may assume it is a path into version 20.",
+      "The reports key point says Word and custom layouts, report events and RDLC 'need review before upgrading'. This is a reasonable inference from the source (new rendering model, event changes, migration path for Word and custom layouts), but the source does not say it outright.",
+      "The overview is thin. It could mention the separate 'Technical Upgrade to Version 20' page for versions 17 to 19, which covers platform rendering of reports and data encryption management. It is accurate as written."
+    ],
+    "input_hash": "720d72f756ad10d807027c168758165813ef4018cc44e120d22c320909e4f9cb",
+    "cost_usd": null
   }
 }

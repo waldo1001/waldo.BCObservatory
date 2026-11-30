@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011711
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.785Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'without using real data' and 'which apps and modules to install' are reasonable inferences but not stated explicitly in the source summaries.",
+      "Minor: the introduction page says the modules span manufacturing, warehousing, service and project. The narrative names the Job module, which matches the feature list, but never says that Job covers projects."
+    ],
+    "input_hash": "a60a35a21c6d03d6bc2e55e1d616e44735557a177b6590c37ad5d9f71a72df2d",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.989Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,7 +123,7 @@ narrative: generated
 
 > Monitoring Business Central server on-premises covers performance counters for server instance health and server events (admin, operational, debug, trace). It answers questions about what to measure, where to view events, and how to collect trace data.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Monitoring Business Central server · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Monitoring Business Central server · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

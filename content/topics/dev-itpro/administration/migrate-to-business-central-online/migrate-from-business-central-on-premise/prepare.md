@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.061Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,7 +107,7 @@ narrative: generated
 
 > Preparation steps for migrating Business Central on-premises to Business Central online. It covers planning, data cleaning, SQL table alignment, compressed size estimation, performance tuning, upgrade considerations and the risks of migrating into live tenants.
 
-Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Business Central on-premises](../migrate-from-business-central-on-premise.md) > Prepare · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Business Central on-premises](../migrate-from-business-central-on-premise.md) > Prepare · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -125,7 +125,7 @@ Start with "Plan and Prepare for Business Central Cloud Migration", then use the
 - All online tables use page compression, so on-premises database size can differ after migration. Use SQL Server compression estimates.
 - Performance for large databases can improve by deploying to Azure SQL, upscaling the database, reducing companies per batch, reorganizing indexes, updating statistics, and managing API data upgrades.
 - Migrating on-premises companies into live tenants after go-live is not officially supported and risks data loss, permission replacement (INTELLIGENT CLOUD permission set), per-database table issues, and duplicate upgrades.
-- Upgrade planning from Dynamics NAV covers extension V1 to V2 conversion, upgrade codeunits, per-tenant extensions, and deprecated features such as MenuSuite and CRM integration upgrade.
+- Upgrade planning from Dynamics NAV covers extension V1 to V2 conversion, upgrade codeunits, per-tenant extensions, MenuSuite page and report search, CRM integration upgrade, and deprecated features to address before upgrading.
 
 ## Learn pages
 

@@ -6,12 +6,12 @@ summary: "Running and printing reports in Business Central: finding, previewing,
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.134Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,7 +107,7 @@ narrative: generated
 
 > Running and printing reports in Business Central: finding, previewing, printing, scheduling and saving reports, running batch jobs, setting default printers, managing saved report settings, and using test reports before posting. It answers how-to questions about output, printers and report options.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Run and print reports · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Run and print reports · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

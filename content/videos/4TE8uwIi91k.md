@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:43:07.495Z"
   flags: []
 generated:
-  at: "2026-11-17T00:54:59.443Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -158,7 +158,6 @@ links:
   learn: []
   objects: []
   features:
-    - feature/573254
     - feature/573265
   topics: []
   localizations: []
@@ -227,9 +226,7 @@ features:
     status: preview
     t: 133
     verified: true
-    status_source: roadmap
-    roadmap_ids:
-      - "573254"
+    status_source: video
   - name: Offline mode for receipt handling
     status: ga
     t: 233
@@ -328,7 +325,7 @@ It then shows offline mode, where receipts and expenses are added without a conn
 | Receipt scanning with auto capture | generally available (roadmap [Expense Agent mobile app](../features/573265.md)), demoed | [0:51](https://www.youtube.com/watch?v=4TE8uwIi91k&t=51s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
 | Bulk receipt upload | generally available (roadmap [Expense Agent mobile app](../features/573265.md)), demoed | [1:06](https://www.youtube.com/watch?v=4TE8uwIi91k&t=66s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
 | Gallery share functionality for receipts | generally available (roadmap [Expense Agent mobile app](../features/573265.md)), demoed | [1:44](https://www.youtube.com/watch?v=4TE8uwIi91k&t=104s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
-| Mileage expense creation on mobile | preview (roadmap [Add date ranges and vehicle types in your mileage calculation](../features/573254.md)), demoed | [2:13](https://www.youtube.com/watch?v=4TE8uwIi91k&t=133s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
+| Mileage expense creation on mobile | preview, demoed | [2:13](https://www.youtube.com/watch?v=4TE8uwIi91k&t=133s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
 | Offline mode for receipt handling | generally available (roadmap [Expense Agent mobile app](../features/573265.md)), demoed | [3:53](https://www.youtube.com/watch?v=4TE8uwIi91k&t=233s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
 | Expense submission on mobile | generally available (roadmap [Expense Agent mobile app](../features/573265.md)), demoed | [4:30](https://www.youtube.com/watch?v=4TE8uwIi91k&t=270s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |
 | Expense approval on mobile | preview, demoed | [4:58](https://www.youtube.com/watch?v=4TE8uwIi91k&t=298s) | "you can try it out right now. But be mindful because it's still in preview." ([5:59](https://www.youtube.com/watch?v=4TE8uwIi91k&t=359s)) |

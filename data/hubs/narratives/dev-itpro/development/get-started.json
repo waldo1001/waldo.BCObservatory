@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.024479
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.770Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on XLIFF ties TranslationsWithNamespaces specifically to runtime 18; the page lists runtime 18 as a version but the summary does not explicitly state which feature it applies to. Minor inference.",
+      "Overview's suggested reading order (Get started with AL, then the first sample extension) is editorial guidance rather than sourced, but reasonable for an entry-point topic."
+    ],
+    "input_hash": "fe476070b09d8922d25e36ae1f2a6e2bb8c9bdc9d80e40e50ee8e1099af8511d",
+    "cost_usd": null
   }
 }

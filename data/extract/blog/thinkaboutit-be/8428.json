@@ -5,12 +5,13 @@
   "source": "thinkaboutit-be",
   "published_at": "2026-11-30T10:43:25.000Z",
   "words": 491,
-  "summary": "When a Business Central 29.1 update fails with a KeyAddDelta error indicating a duplicate key, check the Operations log for error details, test the update in a sandbox copy, and use Delete Orphaned Extension Data to remove data from unpublished extensions before retrying the update.",
+  "summary": "A Business Central update from 29.0 to 29.1 failed with a KeyAddDelta duplicate-key error while applying a Microsoft table extension (7244) to the Customer table. The author's cause is still unknown, but a similar community case was fixed in a sandbox with Delete Orphaned Extension Data. Suggested steps: capture the failure details from the Operations log, reproduce the error in a sandbox copy, and consult your partner before deleting data in Production.",
   "key_points": [
-    "KeyAddDelta errors during updates typically indicate orphaned extension data left behind by unpublished apps",
-    "Test failed updates in a sandbox environment first before attempting fixes in production",
-    "Delete Orphaned Extension Data feature can resolve schema synchronization failures related to duplicate keys",
-    "Collect operation ID, error details, and schema versions from the admin center Operations log for Microsoft Support escalation"
+    "KeyAddDelta means the update stopped while adding a table key. The number in the error comes from the duplicate-entry exception and is not an AL object ID.",
+    "In one community case, uninstalling custom extensions did not help, but removing data left by unpublished extensions with Delete Orphaned Extension Data let the update finish in a sandbox.",
+    "Because a standard uninstall keeps app data, check which apps used to be in the environment as well as the ones installed now.",
+    "From the admin center Operations log, save the full error, the operation ID, the source and target builds, and the schema version.",
+    "Test data deletion in a sandbox copy first, then send the details and results to your partner, who can escalate to Microsoft Support. On-premises installations are pointed to Sync-NavApp."
   ],
   "systems": [
     "administration",
@@ -41,8 +42,7 @@
   "features": [
     "Delete Orphaned Extension Data",
     "Operations log",
-    "schema synchronization",
-    "table key management"
+    "schema synchronization"
   ],
   "versions": [
     "29.0",

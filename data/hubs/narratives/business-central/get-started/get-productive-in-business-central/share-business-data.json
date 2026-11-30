@@ -20,5 +20,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.010673
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.180Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 1: 'without leaving their workflow' goes beyond the sources. The Teams page only says people can work together 'without leaving Teams', and the overview page says nothing similar about Copy Link.",
+      "Key point 5: the sources list the Excel Add-in pane and publishing changes back separately. Saying changes are published 'through' the pane is a reasonable guess, but no summary says so.",
+      "Key point 7: 'filtered views can be shared' is a guess from a feature that is only labeled 'Filtered views'. The sources don't say what you can do with filtered views.",
+      "Summary: 'and when to use it' goes slightly beyond the sources. The overview page lists the methods but doesn't explicitly say when to pick each one."
+    ],
+    "input_hash": "867d654064ac1528f57123ec4bc33ca852f39fb41ce03059005559d34b074798",
+    "cost_usd": null
   }
 }

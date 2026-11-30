@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.171Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -117,7 +117,7 @@ narrative: generated
 
 > Expense Agent (preview) is an AI-powered agent in Business Central that captures receipts, creates and categorizes expenses, builds expense reports, and checks policy compliance. These pages answer questions about what it does, how it handles emailed receipts, and how compliance rules are evaluated.
 
-Path: [Copilot and agent capabilities](../../copilot-and-agent-capabilities.md) > [Expense Agent (preview)](../expense-agent-preview.md) > Expense Agent overview · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Copilot and agent capabilities](../../copilot-and-agent-capabilities.md) > [Expense Agent (preview)](../expense-agent-preview.md) > Expense Agent overview · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -6,12 +6,12 @@ summary: "General business functionality in Business Central covers cross-area f
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.700Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -628,7 +628,7 @@ narrative: generated
 
 > General business functionality in Business Central covers cross-area features: posting and previewing, batch posting and job queues, comments, extended text, archiving, tasks, email, Excel export, general journals, digital vouchers and external attachment storage. It also covers incoming documents, workflows and electronic data exchange. It answers how-to and setup questions.
 
-Path: [Business functionality](../business-functionality.md) > General business functionality · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > General business functionality · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

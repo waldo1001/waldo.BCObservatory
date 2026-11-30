@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.991Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -105,8 +105,7 @@ links:
   topics:
     - topic/dev-itpro/development/programming-in-the-al-language
   localizations: []
-  videos:
-    - video/kbRTIWH-nio
+  videos: []
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579
   guidelines: []
@@ -128,7 +127,7 @@ children: []
 coverage:
   learn: 10
   code: 0
-  video: 1
+  video: 0
   blog: 1
   guideline: 0
 bc_forms: []
@@ -140,7 +139,7 @@ narrative: generated
 
 > Developing APIs in AL for Business Central: API page and API query types, building custom REST/OData v4 endpoints, Connect app basics, filters, request tips, troubleshooting, performance and web service telemetry. It answers how to build, call, tune and diagnose web service APIs.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing APIs · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing APIs · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -155,8 +154,8 @@ The remaining pages support day-to-day work with the APIs: tips on GET requests,
 - API page type creates versioned, OData v4 enabled REST endpoints with webhook support and CRUD; InsertAllowed and ModifyAllowed properties control writes.
 - API query type joins data from different sources and exposes it read-only, using APIPublisher, APIGroup and version properties.
 - The custom API walkthrough covers API v2.0 pages, ODataKeyFields, SystemId, EntityName, EntityCaption and EntitySetCaption, and parts and navigation properties for relationships.
-- Connect apps (2022 release wave 1) make point-to-point connections to partner solutions; authentication uses Microsoft Entra ID with OAuth 2.0 or basic authentication with a web service access key.
-- API tips cover Accept-Language for localization, transactional OData $batch with Isolation: snapshot, and Data-Access-Intent set to ReadOnly (2020 release wave 2, version 17.1).
+- Connect apps make point-to-point connections to partner solutions over REST APIs; authentication uses Microsoft Entra ID with OAuth 2.0 or basic authentication with a web service access key. The getting started guide refers to 2022 release wave 1.
+- API tips cover GET requests, Accept-Language for localization, transactional OData $batch with Isolation: snapshot, and the Data-Access-Intent header with ReadOnly. The tips page refers to 2020 release wave 2 (version 17.1).
 - Filtering follows Microsoft REST API guidelines, with property-based and range-based filter expressions.
 - Troubleshooting maps AL runtime exceptions to OData error codes and HTTP status codes, using the AL debugger and telemetry.
 - Performance depends on both the server endpoint and the consumer; guidance lists patterns, anti-patterns and Power BI considerations.
@@ -187,6 +186,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9725 [Master] - Slice 626127: [Excise Tax][VENDOR] Multiple Excise Taxes per Item](../../../../changes/bcapps/9725.md) (code change): "Item Excise Tax API page (7417)"
 - [#156 18 AL/BC patterns: style, data-modeling, web-services, appsource, breaking-changes, performance, testing](../../../../changes/bcquality/156.md) (code change): "2 web-services articles: keep consumer-provided key fields editable on insert"
 - [BC Friday Tips #66 API v2 app](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579.md) (community post): "The app holds the standard API V2 objects used by Business Central"
-- [What's New: Introducing the Business Foundation and the No. Series Module (2024 release wave 1)](../../../../videos/kbRTIWH-nio.md) (video): "New Number Series API (Codeunit-based); Number Series Implementation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

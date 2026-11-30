@@ -6,12 +6,12 @@ summary: "Integration of Business Central with Microsoft 365 apps: Excel, OneDri
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.796Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -243,7 +243,7 @@ narrative: generated
 
 > Integration of Business Central with Microsoft 365 apps: Excel, OneDrive, Outlook, Teams and Word. It answers setup, administration and usage questions, such as editing data in Excel, saving files to OneDrive, syncing contacts with Outlook, sharing records in Teams, and designing Word layouts.
 
-Path: [Integrate with other applications](../integrate-with-other-applications.md) > Microsoft Office apps and Microsoft 365 · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../integrate-with-other-applications.md) > Microsoft Office apps and Microsoft 365 · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

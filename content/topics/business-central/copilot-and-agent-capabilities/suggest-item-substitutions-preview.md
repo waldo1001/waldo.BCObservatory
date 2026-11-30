@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,7 +75,7 @@ narrative: generated
 
 > Suggest item substitutions (preview) covers the Copilot feature in Business Central that suggested substitute items, and its FAQ stating the feature is retired. It answers questions about how suggestions worked, which data they used, and what to do now.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Suggest item substitutions (preview) · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Suggest item substitutions (preview) · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 

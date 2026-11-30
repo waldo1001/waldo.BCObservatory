@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fe1aef2d20e39cd0e87ed925c2b6023a803aceb76d96a3ca8048d8c1c3e13867
+  input_hash: 42b38ed248825ec93a64d0e1490483c778d954033374a417f674003d69af1dc8
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/DynamicsSLHistoricalData/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/DynamicsSLHistoricalData/app
     title: src/Apps/W1/DynamicsSLHistoricalData/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -245,4 +245,4 @@ First-party app · folder `src/Apps/W1/DynamicsSLHistoricalData/app` · namespac
 | 42800 | [SL D365 Basic Ext.](../objects/permissionsetextension/42800.md) |  |
 | 42801 | [SL D365 Full Access Ext.](../objects/permissionsetextension/42801.md) |  |
 
-Source: [src/Apps/W1/DynamicsSLHistoricalData/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/DynamicsSLHistoricalData/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/DynamicsSLHistoricalData/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/DynamicsSLHistoricalData/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

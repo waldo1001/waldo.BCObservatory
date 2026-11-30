@@ -3,7 +3,7 @@
   "version": "29",
   "input_hash": "bf7f1f50537dea4cfe15b4d3351f7ad3fd38751773c58df261f963cfb282cae4",
   "summary": "New Zealand localization of Business Central 29. It covers GST posting and settlement, withholding tax (WHT), IRD numbers, adjustment notes, EFT vendor payments, tax invoices, post-dated checks, cost-plus pricing and DPID address bar codes. It answers what NZ adds to W1 in finance, sales, purchases and banking.",
-  "overview": "The NZ layer is a shared APAC code base. Alongside NZ features it carries Australian and other regional objects such as ABN and BAS, Thai WHT reports and Philippine returns. Its main local capabilities are GST posting, WHT, IRD numbers and adjustment notes, EFT payments and tax invoices. The code adds about 459 fields to W1 tables. Typical additions are IRD No., WHT posting groups, Adjustment and Adjustment Applies-to, and ACY amounts. It also adds posting procedures in Gen. Jnl.-Post Line, Sales-Post and Purch.-Post, and 21 events.\n\nWHT is handled by codeunit 28040 \"WHTManagement\", WHT setup pages and a WHT Entry page, settlement reports and certificates. GST is handled by Calculate GST Settlement, GST entry pages, full GST on prepayments and settlement exchange rates (Currency Exchange Rate fields). Banking adds EFT through codeunit 11603 \"EFT Management\" and table 11609 \"EFT Register\", plus check installments, deposit slips and bank reconciliation reports. Sales and purchase documents gain posted tax invoice and credit memo pages and posting codeunits.\n\nMicrosoft Learn documents the NZ functionality for WHT, GST, IRD numbers, adjustment notes, EFT, addresses, cost-plus pricing, financial reports and Peppol PINT A-NZ e-invoicing through the E-Documents framework. The input shows no NZ e-invoicing objects.",
+  "overview": "The NZ layer is a shared APAC code base. Alongside NZ features it carries Australian and other regional objects, such as ABN and BAS, Thai (TH) WHT reports and other regional WHT and VAT return reports. Its main local capabilities are GST posting, WHT, IRD numbers and adjustment notes, EFT payments and tax invoices. The code adds about 459 fields to W1 tables. Typical additions are IRD No., WHT posting groups, Adjustment and Adjustment Applies-to, and ACY amounts. It also adds procedures to Gen. Jnl.-Post Line, Sales-Post and Purch.-Post, and adds 21 events.\n\nWHT is handled by codeunit 28040 \"WHTManagement\", WHT setup pages, a WHT Entry page, settlement reports and certificates. GST is handled by the Calculate GST Settlement report, GST entry pages, full GST on prepayments and settlement exchange rates (Currency Exchange Rate fields). Banking adds EFT through codeunit 11603 \"EFT Management\" and table 11609 \"EFT Register\", plus check installments, deposit slips and bank reconciliation reports. Sales and purchase documents gain posted tax invoice and credit memo pages, TaxInvoiceManagement and print codeunits for tax documents.\n\nMicrosoft Learn documents the NZ functionality for WHT, GST, IRD numbers, adjustment notes, EFT, addresses, cost-plus pricing, financial reports and Peppol PINT A-NZ e-invoicing through the E-Documents framework. The listed objects include no NZ e-invoicing objects.",
   "key_points": [
     "GST posting: ACY amount fields, full GST on prepayments, GST entry pages, Calculate GST Settlement report and settlement exchange rate adjustment.",
     "Withholding tax: WHT posting groups, revenue types, posting setup, WHT Entry page, settlement report, certificates and WHT handling in posting codeunits.",
@@ -211,5 +211,22 @@
     "model": "claude-sonnet-5-5",
     "cached": true,
     "cost_usd": null
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T14:48:44.529Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview says sales and purchase documents gain tax invoice 'posting codeunits'. The input shows print codeunits (Sales Tax Inv.-Printed, Purch. Tax Inv.-Printed, Sales Tax Cr.Memo-Printed, Purch. Tax Cr.Memo-Printed) plus TaxInvoiceManagement, not posting codeunits. Key point 5 already says print codeunits correctly.",
+      "Overview calls some objects 'Philippine returns'. The input does not say which country these reports (Certificate of Creditable tax, Monthly Remittance Return WHT, Quarterly VAT Return, E-Filing) are for, so the label comes from outside knowledge. Thai is supported by the TH suffixes (WHT Certificate TH - Copy, InitTextVariableTH) and the PND report names.",
+      "The input lists only 120 of the 170 own objects, so the statement that there are no NZ e-invoicing objects should refer to the listed objects."
+    ],
+    "input_hash": "bf7f1f50537dea4cfe15b4d3351f7ad3fd38751773c58df261f963cfb282cae4",
+    "cost_usd": null,
+    "applied": [
+      "overview"
+    ],
+    "rejected_edits": []
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.119Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -87,9 +87,7 @@ links:
   localizations: []
   videos:
     - video/MWXwtRr6-Wk
-    - video/TSLXzbeyE7Y
-  posts:
-    - post/gerardorenteria-blog/15390
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/11657
@@ -111,8 +109,8 @@ children: []
 coverage:
   learn: 5
   code: 20
-  video: 2
-  blog: 1
+  video: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 10
@@ -143,7 +141,7 @@ narrative: generated
 
 > Setting up VAT in Business Central: VAT rates, posting groups, registration numbers, clauses, nondeductible VAT, unrealized VAT for cash-based accounting, and VAT statement templates and names. It answers configuration questions about how VAT is calculated, posted and reported.
 
-Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Working with Value Added Tax (VAT)](../working-with-value-added-tax-vat.md) > Set up VAT · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Working with Value Added Tax (VAT)](../working-with-value-added-tax-vat.md) > Set up VAT · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -185,9 +183,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13805 [29.x][all-e]Purchase Invoice Statistics Non-Deductible VAT Amount does not match VAT Entries and G/L Entries when Non-Deductible VAT is enabled. - CopyInitial commit](../../../../../changes/bcapps/13805.md) (code change): "Non-Deductible VAT Amount in Purchase Invoice Statistics and the VAT"
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../../changes/bcapps/14579.md) (code change): "non-deductible VAT calculation in purchase allocation account line generation"
 - [#9352 [FI] Obsolete unused 'Print on Invoice' VAT setting](../../../../../changes/bcapps/9352.md) (code change): "Obsolete unused 'Print on Invoice' VAT setting. The unused 'Print on Invoice' VAT field"
-- [New Application Ideas of Dynamics 365 Business Central (2026 AUG)](../../../../../posts/gerardorenteria-blog/15390.md) (community post): "Financial management improvements include fixed payment tolerance, bonus depreciation, and VAT validation"
 - [What's New: VAT Date in Business Central (2023 release wave 2)](../../../../../videos/MWXwtRr6-Wk.md) (video): "VAT Date Usage field options; Default VAT Date setting; Control VAT Period setup"
-- [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../../../videos/TSLXzbeyE7Y.md) (video): "Sales tax setup; Sales tax configuration assistance; Sales data analysis"
 
 ## Business Central pages and reports
 

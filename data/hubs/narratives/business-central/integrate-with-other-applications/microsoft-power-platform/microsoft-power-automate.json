@@ -19,5 +19,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.009295
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.214Z",
+    "verdict": "approve",
+    "issues": [
+      "The usage page summary says 'three flow types' but lists four (automated, approval, scheduled, instant); the narrative correctly lists four without stating a count.",
+      "'Using flows in the client' and 'a required web service is not published' are mild paraphrases of 'Use Power Automate flows in Business Central' and 'missing web service configurations' / 'web service publishing'; acceptable."
+    ],
+    "input_hash": "cb6e1d18920e25486d0872e126162d2272cf0759a05ec74e87ec54003aa96e06",
+    "cost_usd": null
   }
 }

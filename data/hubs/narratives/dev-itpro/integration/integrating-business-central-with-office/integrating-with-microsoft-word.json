@@ -19,5 +19,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.008555
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:09:04.441Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 1 says '(version 29 noted)', which is vague. The source only tags the page with version 29 and gives no context. It could be dropped or phrased as 'page references version 29'.",
+      "Key point 5 says the field prefix and field selection are used 'to choose which data to use'. That is a mild inference from feature names alone, but it is a reasonable reading."
+    ],
+    "input_hash": "75ebccd89bd2168f510a332a50af23e753582f8fb9784754605e12cd33552e9b",
+    "cost_usd": 0.0294792
   }
 }

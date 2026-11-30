@@ -7,12 +7,12 @@ tier: official
 language: en
 system: purchasing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.168Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,15 +91,11 @@ narrative: generated
 
 > Legacy purchasing reports in Business Central that are obsolete and planned for removal: Aged Accounts Payable, Payments on Hold, Vendor - Top 10 List, and Vendor - List. It answers questions about what each report shows, its options, and what replaces it.
 
-Path: [Business functionality](../../../business-functionality.md) > [Purchasing](../../purchasing.md) > [Purchasing analytics](../purchasing-analytics.md) > Legacy reports (will be removed) · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Purchasing](../../purchasing.md) > [Purchasing analytics](../purchasing-analytics.md) > Legacy reports (will be removed) · tier official · system purchasing · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section lists four older purchasing analytics reports that Microsoft Learn marks as obsolete or to be removed. They cover vendor payables aging, held vendor payments, top vendors by purchases or balance, and a general vendor details list. The pages are standalone, so there is no required reading order.
-
-Each page describes what the report displays and its options, which helps when you maintain existing setups that still use them. Some pages also name the replacement. Payments on Hold is replaced by filtering the Vendor Ledger Entries page, and Vendor - Top 10 List is replaced by the Vendor - Top 10 List Excel report. Aged Accounts Payable and Vendor - List are marked with version 28.0.
-
-Start with the report you currently use. Check its page for the obsolete status and plan a move to the alternative before removal.
+This section lists four older purchasing analytics reports in the Legacy reports (will be removed) section of Microsoft Learn. They cover vendor payables aging, held vendor payments, top vendors by purchases or balance, and a general vendor details list. The pages are standalone, so there is no required reading order.\n\nEach page describes what the report displays and its options, which helps when you maintain existing setups that still use them. Some pages also name the replacement. Payments on Hold is replaced by filtering the Vendor Ledger Entries page, and Vendor - Top 10 List is replaced by the Vendor - Top 10 List Excel report. Vendor - List is marked obsolete from version 28.0 and planned for removal. The Aged Accounts Payable page also mentions version 28.0. No replacement is named for Vendor - List or Aged Accounts Payable.\n\nStart with the report you currently use. Check its page for the obsolete status and plan a move to an alternative before removal.
 
 ## Key points
 
@@ -108,7 +104,7 @@ Start with the report you currently use. Check its page for the obsolete status 
 - Payments on Hold lists open vendor ledger entries with an On Hold value. It is obsolete, and the replacement is to filter the Vendor Ledger Entries page.
 - Vendor - Top 10 List ranks vendors by Purchases (LCY) or Balance (LCY). You can adjust how many vendors appear. It is obsolete, and the Vendor - Top 10 List Excel report is the recommended alternative.
 - Vendor - List (Report 301) shows posting groups, payment terms, discounts, priority, default currency, and current balance.
-- Vendor - List and Aged Accounts Payable are marked for version 28.0, and Vendor - List is obsolete from that version and planned for removal.
+- Vendor - List is obsolete from version 28.0 and planned for removal. The Aged Accounts Payable page also references version 28.0.
 
 ## Learn pages
 

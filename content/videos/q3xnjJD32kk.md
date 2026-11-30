@@ -22,7 +22,7 @@ review:
   at: "2026-10-15T00:21:33.506Z"
   flags: []
 generated:
-  at: "2026-10-30T08:03:27.657Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -113,25 +113,33 @@ cautions:
     t: 229
 features:
   - name: Find tables tool
-    status: unclear
+    status: ga
     t: 74
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573312"
   - name: Table relations tool
-    status: unclear
+    status: ga
     t: 74
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573312"
   - name: Table schema tool
-    status: unclear
+    status: ga
     t: 74
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573312"
   - name: Data query tool
-    status: unclear
+    status: ga
     t: 74
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573312"
   - name: MCP query data access without APIs
     status: ga
     t: 50
@@ -210,10 +218,10 @@ The video also explains limits of the query approach and shows the new MCP confi
 
 | Feature | Status | At |
 |---|---|---|
-| Find tables tool | status not stated, demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
-| Table relations tool | status not stated, demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
-| Table schema tool | status not stated, demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
-| Data query tool | status not stated, demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
+| Find tables tool | generally available (roadmap [Run data queries with MCP Server](../features/573312.md)), demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
+| Table relations tool | generally available (roadmap [Run data queries with MCP Server](../features/573312.md)), demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
+| Table schema tool | generally available (roadmap [Run data queries with MCP Server](../features/573312.md)), demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
+| Data query tool | generally available (roadmap [Run data queries with MCP Server](../features/573312.md)), demoed | [1:14](https://www.youtube.com/watch?v=q3xnjJD32kk&t=74s) |
 | MCP query data access without APIs | generally available (roadmap [Run data queries with MCP Server](../features/573312.md)), demoed | [0:50](https://www.youtube.com/watch?v=q3xnjJD32kk&t=50s) |
 | MCP configuration UX improvements | status not stated | [6:16](https://www.youtube.com/watch?v=q3xnjJD32kk&t=376s) |
 | MCP server security toggle | status not stated | [7:15](https://www.youtube.com/watch?v=q3xnjJD32kk&t=435s) |

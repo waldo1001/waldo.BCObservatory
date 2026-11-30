@@ -2,16 +2,16 @@
   "hub_id": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
   "input_hash": "c8be5df9a21a370981162ee0397d60d5ef69a0682fb7e65f5bf1edacb2880e94",
   "summary": "E-Documents in Business Central: how to set up the E-Document Core app and services, connect to external access points and Microsoft 365, send e-documents from sales, receive them in purchasing, and extend the framework. It answers setup, connector, workflow and process questions.",
-  "overview": "E-Documents covers electronic document handling in Business Central. The E-Document Core app is the foundation. It supports sales and purchase documents, local compliance, document status messaging, and PDF analysis for vendor credit notes with Copilot.\n\nStart with the overview, then Set Up E-documents. That page covers the E-Documents Service, document sending profiles, workflows, data exchange definitions, Peppol format and the clearance model for countries such as Spain, Italy, Mexico and India. Next, choose a connection. You can use connectors for external access points (Pagero, Avalara, Logiq, ExFlow, B2BRouter), which are installed from Microsoft Marketplace. Or you can use Outlook, SharePoint and OneDrive to import vendor documents.\n\nFor daily work, one page covers sending e-invoices and credit memos from sales and checking status and logs. Another covers receiving vendor documents in purchasing and turning them into invoices, orders, credit memos or journal entries. Developers of localizations and ISV extensions can use the extending page for formats, service integration, async sending, batch processing and receiving.",
+  "overview": "E-Documents covers electronic document handling in Business Central. The E-Document Core app is the foundation. It supports sales and purchase documents, local compliance, document status messaging, PDF analysis for vendor credit notes, and Copilot integration.\n\nStart with the overview, then Set Up E-documents. That page covers the E-Documents Service, document sending profiles, workflows, data exchange definitions, Peppol format and the clearance model for countries such as Spain, Italy, Mexico and India. Next, choose a connection. You can use connectors for external access points (Pagero, Avalara, Logiq, ExFlow, B2BRouter), which are installed from Microsoft Marketplace. Or you can use Outlook, SharePoint and OneDrive to import vendor documents.\n\nFor daily work, one page covers sending e-invoices and credit memos from sales and checking status and logs. Another covers receiving vendor documents in purchasing and turning them into invoices, orders, credit memos or journal entries. Developers of localizations and ISV extensions can use the extending page for formats, service integration, async sending, batch processing and receiving.",
   "key_points": [
     "The E-Document Core app is the foundation and supports multiple localizations.",
     "Set up involves the E-Documents Service, sending profiles, workflows and data exchange definitions; the clearance model applies to countries such as Spain, Italy, Mexico and India.",
-    "External access point connectors include Pagero, Avalara, Logiq, ExFlow and B2BRouter, and use OAuth 2.0 authentication.",
+    "External access point connectors include Pagero, Avalara, Logiq, ExFlow and B2BRouter, and the connector setup covers OAuth 2.0 authentication.",
     "Connector setup needs the E-Document Core app plus connector apps from Microsoft Marketplace, and includes connection setup, GLN configuration, customer e-document setup and workflow configuration.",
     "Outlook, SharePoint and OneDrive connectors import vendor invoices and receipts for accounts payable in online environments.",
     "Sales supports creating and sending e-invoices and credit memos in Peppol formats, with status and log views and email attachment sending.",
     "Purchasing receives e-documents automatically or by manual import, with vendor matching, error and warning handling, and optional AI-assisted matching with purchase orders.",
-    "The extensibility framework (2025 release wave 1) provides interfaces for document formats, service integration, async sending, batch processing, response handling and receiving."
+    "The extensibility framework provides interfaces for document formats, service integration, async sending, batch processing, response handling and receiving, aimed at localization apps and ISV extensions."
   ],
   "members_used": 8,
   "subtopics_used": 0,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016689
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.018Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview says the PDF analysis for vendor credit notes is done 'with Copilot'. The source lists PDF analysis and Copilot integration as separate capabilities and does not say Copilot does the analysis.",
+      "Key point says all the external access point connectors 'use OAuth 2.0 authentication'. The source lists OAuth 2.0 as one feature of the connector page, not as something every connector uses.",
+      "Key point calls the extensibility framework '(2025 release wave 1)'. That is a version tag on the page and may not be when the framework was released. The setup page is tagged version 24.0, so the date is misleading and was removed."
+    ],
+    "input_hash": "c8be5df9a21a370981162ee0397d60d5ef69a0682fb7e65f5bf1edacb2880e94",
+    "cost_usd": null
   }
 }

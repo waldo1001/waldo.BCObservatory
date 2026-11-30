@@ -6,12 +6,12 @@ summary: "Microsoft Word integration in Business Central: designing Word report 
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.213Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,7 +77,7 @@ narrative: generated
 
 > Microsoft Word integration in Business Central: designing Word report layouts with the Business Central Word add-in, mapping data fields to content controls through the XML Mapping pane, and using Word templates for mail merge communication with contacts, customers, and vendors.
 
-Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft Word · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft Word · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -89,7 +89,7 @@ The Word templates page is separate and focuses on bulk communication. It explai
 
 ## Key points
 
-- The Business Central Word add-in lets you design report layouts through an Add Data task pane, without editing XML directly (version 29).
+- The Business Central Word add-in lets you design report layouts through an Add Data task pane, without editing XML directly.
 - The add-in supports inserting tables, adding repeaters, hide-if-empty controls, and layout comments.
 - The XML Mapping pane is an alternative way to map report data fields to Word content controls.
 - Mapping covers repeating rows, image fields, and label mapping, and uses a custom XML part.

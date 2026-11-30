@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.946Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,7 +155,7 @@ narrative: generated
 
 > Business Central 2021 release wave 1 (version 18) on-premises upgrade documentation. It answers questions about upgrade paths from versions 14, 15, 16 and 17, C/AL to AL conversion, moving tables between extensions, permission set upgrades and installing a version 18 update.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2021 release wave 1 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2021 release wave 1 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

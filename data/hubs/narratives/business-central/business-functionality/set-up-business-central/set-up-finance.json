@@ -2,16 +2,16 @@
   "hub_id": "topic/business-central/business-functionality/set-up-business-central/set-up-finance",
   "input_hash": "7070595ae90129f3786db47a399d67b5b0fd7831b041a490d35d02b1354ba73e",
   "summary": "Finance setup in Business Central: chart of accounts, posting groups, payment terms and methods, VAT and other taxes, currencies, fiscal periods, collections (reminders, finance charges), Intrastat, cash flow and financial reports. It answers how to configure each area and which settings control posting and calculation.",
-  "overview": "This section covers the accounting configuration that Business Central needs before and during financial operations. It has no subtopics. All pages are peers, and each explains one setup task, such as the chart of accounts, posting groups, payment terms, VAT, currencies or accounting periods.\n\nThe page \"Set up financial processes\" works as the entry point. It lists the core finance setup tasks with links to the related articles. A sensible order is the chart of accounts, posting groups, accounting periods and fiscal years, then payment terms and methods. After that come VAT and other taxes, currencies, and the collections and reporting features.\n\nOther pages cover narrower needs. These include cash customers, invoice rounding, payment tolerances, allocation keys in recurring general journals, source and reason codes for audit trails, Intrastat, excise tax, withholding tax, cash flow analysis, and financial reports built from row and column definitions with account categories.",
+  "overview": "This section covers the accounting configuration in Business Central. It has no subtopics. All pages are peers, and each explains one setup task, such as the chart of accounts, posting groups, payment terms and methods, VAT, currencies or accounting periods and fiscal years.\\n\\nThe page \\\"Set up financial processes\\\" works as the entry point. It gives a table of the core finance setup tasks with links to the related articles, covering areas such as the chart of accounts, posting groups, payment terms, VAT, currencies, fiscal periods and financial reporting.\\n\\nOther pages cover narrower needs. These include cash customers, invoice rounding, payment tolerances, allocation keys in recurring general journals, source and reason codes for audit trails, reminders and finance charges, Intrastat, excise tax, withholding tax, cash flow analysis, and financial reports built from row and column definitions with account categories.",
   "key_points": [
     "Start with 'Set up financial processes', a table of finance setup tasks linking to the detailed articles.",
     "Chart of accounts and posting groups (general, customer, vendor, inventory, VAT) map transactions to G/L accounts for automatic posting.",
     "Payment terms use date formulas for due dates and discounts. Payment methods can be set as defaults per customer or vendor and overridden per document.",
     "Payment tolerance and payment discount tolerance can be set by amount and percentage, with a warning notification and blocking per customer or vendor.",
     "Currency topics: additional reporting currency (ACY), exchange rate updates (manual or by rate service), and applying entries across currencies with rounding accounts.",
-    "Collections setup: reminder terms and levels, fees and interest, finance charge terms, multiple interest rates, and automated create/issue/send reminders through job queue entries.",
-    "Tax setup: VAT (posting groups, registration numbers, clauses, version 23.1), unrealized VAT for cash-based accounting, VAT number validation through VIES, withholding tax, excise tax (version 29) and Intrastat (2022 release wave 2).",
-    "Reporting and analysis: financial reports from row and column definitions and account categories (2025 release wave 1), cash flow analysis, and fiscal year and period controls."
+    "Collections setup: reminder terms and levels, fees and interest, finance charge terms, multiple interest rates, and automation that creates, issues and sends reminders through job queue entries.",
+    "Tax setup: VAT (posting groups, registration numbers, clauses), unrealized VAT for cash-based accounting, VAT number validation through VIES, withholding tax, excise tax and Intrastat. Version tags on these pages: VAT 23.1, excise tax 29, Intrastat 2022 release wave 2.",
+    "Reporting and analysis: financial reports from row and column definitions and account categories (page tagged 2025 release wave 1), cash flow analysis, and fiscal year and period controls."
   ],
   "members_used": 26,
   "subtopics_used": 0,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.028459
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.770Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview recommends a setup order (chart of accounts, then posting groups, then accounting periods, then payment terms and so on). No page summary gives this order. The entry page only gives a table of setup tasks with links.",
+      "Key point 7 attaches version labels (23.1, 29, 2022 release wave 2) inline in a way that could read as feature introduction versions. Reworded so they read as page version tags.",
+      "Small style fix: 'create/issue/send' in key point 6 replaced with plain words."
+    ],
+    "input_hash": "7070595ae90129f3786db47a399d67b5b0fd7831b041a490d35d02b1354ba73e",
+    "cost_usd": null
   }
 }

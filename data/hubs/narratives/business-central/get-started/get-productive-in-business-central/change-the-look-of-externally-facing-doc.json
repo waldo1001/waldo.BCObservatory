@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017061
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.912Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the overview's example 'such as sales and purchase documents' comes from the customer/vendor document layouts page, not the overview page. It is accurate in context.",
+      "Minor: available fonts (including barcode, MICR and OCR fonts) and the obsolete legacy procedures appear only in the summary, not in the key points. A key point on fonts could help agents but is optional.",
+      "Minor: the themes page frames themes and header/footer layouts as branding for Word-based reports. The key point leaves out that they apply to Word-based reports."
+    ],
+    "input_hash": "ba7bef1dcf535ab2e89b079cbf8d01faf1019a3eb0696f3e47f68e4748a445f1",
+    "cost_usd": null
   }
 }

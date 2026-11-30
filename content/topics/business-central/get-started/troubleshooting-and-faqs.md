@@ -6,12 +6,12 @@ summary: Troubleshooting and FAQs for Business Central covers common questions o
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.181Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -80,7 +80,7 @@ narrative: generated
 
 > Troubleshooting and FAQs for Business Central covers common questions on Microsoft Teams integration, the Tell Me search, Microsoft Copilot, and minimum system requirements. It answers questions about supported browsers, devices and clients, search behavior and permissions, and Copilot licensing and data access.
 
-Path: [Get started](../get-started.md) > Troubleshooting and FAQs · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Troubleshooting and FAQs · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -93,7 +93,7 @@ The fourth page lists minimum requirements for Business Central online, includin
 ## Key points
 
 - Teams FAQ covers app installation and sign-in, Business Central tabs in Teams, contact search, card expansion for links, the details window, and the Share to Teams action.
-- Tell Me searches for actions, pages, and reports, and can also search company data through the Advanced tab.
+- Tell Me searches for actions, pages, and reports, and can also search records and company data. The FAQ also covers the Advanced tab.
 - Tell Me results are filtered by user permissions, work on mobile, and can include custom extensions.
 - The Copilot FAQ describes the new Copilot experience that replaces Chat with Copilot starting in version 29.
 - Copilot has read-only access to Business Central data, uses Work IQ for Microsoft 365 data, and has chat capability control, region and language support, and admin access controls.

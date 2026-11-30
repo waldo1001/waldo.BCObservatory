@@ -6,12 +6,12 @@ summary: "Deprecated features in the Business Central application (W1): removals
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.145Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -87,7 +87,7 @@ narrative: generated
 
 > Deprecated features in the Business Central application (W1): removals and replacements by release wave from 2019 to 2027, objects deleted from the Base App in 2025 release wave 1 (v26), and examples of moving off deprecated features. Use it to check whether a feature, report, API or table is deprecated or removed.
 
-Path: [Deprecated features](../deprecated-features.md) > Application · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Deprecated features](../deprecated-features.md) > Application · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -100,7 +100,7 @@ The subtopic "Examples of how to uptake deprecations" gives worked examples of m
 ## Key points
 
 - The main deprecation page is organized by release wave, from 2019 to 2027 release wave 1 (version 30.0).
-- It lists replacements such as the AMC Fundamentals app, a Peppol BIS 3.0 migration, Excel reports and replacements for legacy Power BI apps.
+- It covers replacement of the AMC Fundamentals app and of legacy Power BI apps, a migration to Peppol BIS 3.0, and Excel reports replacement.
 - It notes removal of the Finance reports API and the migration from API v1.0 to v2.0.
 - 2025 release wave 1 (v26) permanently deletes over 150 obsolete tables and fields from the Base App and first-party apps.
 - The deletions aim to improve database performance, unify the codebase across regions and reduce technical debt.

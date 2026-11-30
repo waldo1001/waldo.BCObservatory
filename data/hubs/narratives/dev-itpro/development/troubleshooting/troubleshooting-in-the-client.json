@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.0264408
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.946Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on Missing indexes attaches '(2025 release wave 1)' as a bare parenthetical; the source only lists it as a version tag, so it should not be read as a release or availability claim.",
+      "Key point stating the Copy Details section includes the AL call stack and Application Insights session ID is a mild inference from the feature list (Copy Details, AL call stack, Application Insights session ID listed separately); plausible but not stated verbatim.",
+      "Key points omit permissions, profile customization and personalization; they are covered in the overview, so this is acceptable."
+    ],
+    "input_hash": "a2f2fa1ed074e959fa3793bcc3adf3ea2190231494a29cd99eff0c92c30cb021",
+    "cost_usd": null
   }
 }

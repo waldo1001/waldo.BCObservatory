@@ -7,12 +7,12 @@ tier: official
 language: en
 system: crm
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.213Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -79,7 +79,7 @@ narrative: generated
 
 > Microsoft Outlook integration with Business Central: getting the Outlook add-in, saving Business Central contacts to Outlook and Microsoft 365 with synchronization, and setting up email when Outlook is not used. It answers questions about deployment, contact sync options, and email setup.
 
-Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft Outlook · tier official · system crm · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft Outlook · tier official · system crm · narrative reviewed (checked by Opus)
 
 ## Overview
 

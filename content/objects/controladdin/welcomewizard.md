@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:06:24.632Z"
+  at: "2026-11-30T14:51:23.155Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ae2062d9e4231fea4d9e5349737f1e487b5141fb54ba34ac0b5ab0ddcbb9647a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/System%20Application/App/ControlAddIns/src/WelcomeWizard.ControlAddin.al
+    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/ControlAddIns/src/WelcomeWizard.ControlAddin.al
     title: src/System Application/App/ControlAddIns/src/WelcomeWizard.ControlAddin.al (releases/29.x)
     date: null
-    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
+    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Control add-in "WelcomeWizard" in System Application (System.Environment). 4 public procedures. Introduced in BC24, still in BC30, changed in BC26.
 
-System Application · System.Environment · BC24-30 · [source at 0dc52b8d](https://github.com/microsoft/BCApps/blob/0dc52b8d714a7f2d847ee8414cac3108b663d9aa/src/System%20Application/App/ControlAddIns/src/WelcomeWizard.ControlAddin.al) · facts from BC29
+System Application · System.Environment · BC24-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/ControlAddIns/src/WelcomeWizard.ControlAddin.al) · facts from BC29
 
 ## Procedures
 

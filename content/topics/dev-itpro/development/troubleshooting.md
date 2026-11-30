@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.767Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -281,7 +281,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/aardvarklabs-blog/3315
     - post/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244
   guidelines: []
   changes:
@@ -300,7 +299,7 @@ coverage:
   learn: 31
   code: 32
   video: 0
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 119
@@ -345,7 +344,7 @@ narrative: generated
 
 > Troubleshooting for Business Central development covers the tools used to find and fix problems: in-client diagnostics, AL debugging and profiling, telemetry in Azure Application Insights, and troubleshooting guides (TSGs). It answers questions about slow code, runtime errors, locks, missing indexes, report and web service failures, and cloud migration issues.
 
-Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -381,7 +380,6 @@ Start with the overview page to pick a tool. Use the client tools for quick chec
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#260 Fix al-knowledge follow-ups and document the skill](../../../changes/bcquality/260.md) (code change): "Updated documentation to include al-knowledge skill in capability lists and troubleshooting guidance"
-- [Effective Steps for Troubleshooting Business Central Agents](../../../posts/aardvarklabs-blog/3315.md) (community post): "troubleshoot Business Central agents by examining task logs, step-by-step operations"
 - [Fixing AL Language Extension Debugger on Linux with Wayland/Hyprland](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244.md) (community post): "The AL Language Extension debugger fails on Linux with Wayland/Hyprland"
 
 ## Business Central pages and reports

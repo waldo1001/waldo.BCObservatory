@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.797Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,11 +204,8 @@ links:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central
   localizations: []
   videos:
-    - video/9zQZHfXK-PQ
-    - video/D56EVy3JgHA
     - video/jdevJbGgB-k
     - video/juUBVPfIp8A
-    - video/jWJc_D67Vfw
     - video/NE7NIjpkX3c
     - video/QCo-uIfPs9g
     - video/RfHVHa_Qiqk
@@ -219,7 +216,6 @@ links:
     - post/aardvarklabs-blog/2663
     - post/aardvarklabs-blog/2759
     - post/demiliani-com/13611
-    - post/demiliani-com/17508
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
   guidelines: []
@@ -242,8 +238,8 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 8
-  blog: 9
+  video: 5
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: aeabb0e354c64dab6f26c0a75a3b42f75aacb52e074d17031f180db246dc234e
@@ -254,13 +250,13 @@ narrative: generated
 
 > Developer tools for Copilot in Business Central: what counts as a Copilot extension, the System.AI module and PromptDialog page type, Azure OpenAI setup and Microsoft-managed resources, preparing app Help, and the transparency note. It answers questions for AL developers and partners building AI features.
 
-Path: [Integration with AI](../integration-with-ai.md) > Integrate AI using developer tools for Copilot · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Integration with AI](../integration-with-ai.md) > Integrate AI using developer tools for Copilot · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section is for partners and AL developers who want to add generative AI to Business Central extensions. It starts with concepts: what the developer tools are (the System.AI namespace, the PromptDialog page type, partner key management, Power BI monitoring and responsible AI), and what qualifies as an extension to Copilot (LLM-based, natural language, with human-in-the-loop patterns such as previews and feedback).
 
-The resource pages cover the backend. By default, partners use Microsoft-managed Azure OpenAI resources, with consumption-based customer billing. A bring-your-own Azure OpenAI subscription is an option for specific needs, and the setup page lists the prerequisites for it. Other pages cover making app Help usable by Copilot and influencing Copilot and agents without extending them. The transparency note covers intended use of the tools.
+The resource pages cover the backend. By default, partners use Microsoft-managed Azure OpenAI resources, with consumption-based customer billing. A bring-your-own Azure OpenAI subscription is an option for specific needs. A setup page lists the prerequisites for integrating Azure OpenAI Service into extensions. Other pages cover making app Help usable by Copilot and influencing Copilot and agents without extending them. The transparency note describes the tools, including text and chat completion APIs, the prompt dialog UI, feature governance, the feedback loop, embeddings and the admin screen for managing AI features.
 
 Start with "What are the developer tools for Copilot?" and "What is considered an extension to Copilot?". Then read the AI resources page to choose a resource approach. For hands-on work, move to the subtopic "Extend Copilot in Business Central", which has 15 pages on building capabilities, designing the PromptDialog experience, and testing capabilities and agents.
 
@@ -268,10 +264,10 @@ Start with "What are the developer tools for Copilot?" and "What is considered a
 
 - The developer tools include the System.AI namespace, the PromptDialog page type, partner key management, Power BI monitoring and responsible AI guidance.
 - A Copilot extension must be LLM-based, respond to natural language, and manage AI risk with human-in-the-loop patterns such as previews, confidence indication, and undo or discard.
-- The default and recommended approach uses Microsoft-managed Azure OpenAI resources with GPT-4.1 and GPT-4.1-mini models and consumption-based customer billing.
-- Partners can use their own Azure OpenAI subscription (BYO) for specific needs. The SetManagedResourceAuthorization method and error handling for overconsumption are covered.
+- The default and recommended approach uses Microsoft-managed Azure OpenAI resources with GPT-4.1 and GPT-4.1-mini models and consumption-based customer billing. Partners can use their own Azure OpenAI subscription (BYO) for specific needs.
+- The AI resources page also covers the SetManagedResourceAuthorization method and error handling for overconsumption.
 - Azure OpenAI setup needs an Azure subscription, verified service access, role-based permissions, a created resource, a model deployment and API key management.
-- Copilot and agents can use custom code and content from AL extensions without direct extensibility. Examples are Analyze list, Autofill, Chat, Summarize and Sales Order Agent (2025 wave 1).
+- Copilot and agents can use custom code and content from AL extensions without direct extensibility. Examples are Analyze list, Autofill, Chat, Summarize, Sales Order Agent and bank reconciliation. The page references 2025 wave 1.
 - App Help for Copilot (preview) needs public HTTPS English documentation, indexed by Bing and set in the app.json Help property. A favicon adds brand visibility.
 - The subtopic Extend Copilot in Business Central has 15 pages on building capabilities, PromptDialog design, and testing capabilities and agents.
 
@@ -310,14 +306,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Azure OpenAI in Business Central AL: Managed vs Unmanaged](../../../posts/aardvarklabs-blog/2663.md) (community post): "SetAuthorization uses your own Azure OpenAI deployment, which gives you control"
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "use Copilot to automatically upgrade raw service technician notes into professional"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails"
-- [Me @ Directions EMEA 2026](../../../posts/demiliani-com/17508.md) (community post): "fine-tuning open-source language models locally with Business Central data"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "Built with the Copilot capability tools Microsoft provides for AL"
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
-- [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "Using GitHub Copilot to Automate Business Central Documentation"
-- [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching; LLM"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Content filtering policies; Prompt injection protection"
-- [20260518 - Learning AI the Way I Learned NAV](../../../videos/jWJc_D67Vfw.md) (video): "AI as development partner; Deep learning methodology for complex systems"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../videos/NE7NIjpkX3c.md) (video): "copilot extension; cloud deployment; large language models; prompt engineering"
 - [What's New: Extending Copilot in Business Central (2024 Release Wave 2)](../../../videos/QCo-uIfPs9g.md) (video): "Telemetry for Copilot Features; Managed AI Resources; Temperature and Max Tokens"
 - [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"

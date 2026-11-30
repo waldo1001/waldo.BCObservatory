@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 060d09ad9082d88ee8dd21552d2708fba0f75974f7dd937d56d25cb1d7142071
+  input_hash: bdae5ad7a5ba7aae1b48707302f9aad04f5f17ff3e255681543baa79cee0ef27
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/TransactionStorage/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/TransactionStorage/app
     title: src/Apps/W1/TransactionStorage/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -131,4 +131,4 @@ First-party app · folder `src/Apps/W1/TransactionStorage/app` · namespace `Sys
 |---|---|---|
 | 6203 | [D365 BASIC - Transact. Storage](../objects/permissionsetextension/6203.md) |  |
 
-Source: [src/Apps/W1/TransactionStorage/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/TransactionStorage/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/TransactionStorage/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/TransactionStorage/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

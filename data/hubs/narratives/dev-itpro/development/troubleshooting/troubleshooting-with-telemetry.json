@@ -5,7 +5,7 @@
   "overview": "Business Central can emit operational data to Azure Application Insights, at the environment level and at the app/extension level. This section explains how to enable that telemetry for online and on-premises deployments, what events are emitted, and how to analyze and act on the data.\n\nThe pages follow a practical order. Start with \"Monitoring and Analyzing Telemetry\" for the overall picture, then \"Turn Business Central Environment Telemetry On or Off\" to connect an environment to Application Insights. \"Available Business Central Telemetry\" lists the events by area and event ID, so you can find what to query.\n\nFor analysis, use the Power BI apps (Usage, Errors, Performance, Administration reports) or write KQL queries against tables such as traces and pageViews. \"Set Up Business Central Telemetry Alerts\" covers automated notifications, and \"How to work with a performance problem\" places telemetry next to profilers and database analysis tools in a measure, locate, eliminate process.",
   "key_points": [
     "Telemetry can be enabled at environment level and at app/extension level, sending data to Azure Application Insights.",
-    "Environment telemetry setup uses a connection string (or instrumentation key) and applies to online and on-premises deployments; on-premises also covers single-tenant mode setup and user telemetry ID assignment.",
+    "Environment telemetry setup uses a connection string (or instrumentation key) for online and on-premises deployments; the setup page also covers user telemetry ID assignment and single-tenant mode setup.",
     "Available Business Central Telemetry lists events by area and event ID, including lifecycle, runtime, and client events.",
     "KQL pages show syntax and examples for the traces and pageViews tables, session and user tracking, and report usage analysis.",
     "The free open-source Power BI apps provide four reports: Usage, Errors, Performance, and Administration.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016707
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.072Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 2 says single-tenant mode setup and user telemetry ID assignment are part of on-premises setup. The source lists both as features of the environment telemetry page but doesn't tie them to on-premises. Reworded without that link.",
+      "Minor: the narrative omits telemetry cost control (Monitoring page) and Power BI goals (Alerts page). Optional additions, not errors."
+    ],
+    "input_hash": "958049d60ec5650223fd2d135d4e24dd486865533ce4db57870fb9c5e15e0aea",
+    "cost_usd": null
   }
 }

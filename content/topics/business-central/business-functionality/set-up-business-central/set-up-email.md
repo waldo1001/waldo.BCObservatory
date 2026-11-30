@@ -6,12 +6,12 @@ summary: "Email setup in Business Central: configuring email accounts and connec
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.085Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -114,7 +114,7 @@ narrative: generated
 
 > Email setup in Business Central: configuring email accounts and connectors (Microsoft 365, Current User, SMTP) to send documents, reports and notifications, plus SMTP with OAuth 2.0 in multitenant setups and the Outlook add-in. It answers questions about connectors, sender addresses, scenarios, and Outlook integration.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up email · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up email · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

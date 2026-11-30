@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:54.160Z"
   flags: []
 generated:
-  at: "2026-11-19T01:01:35.036Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,7 +67,7 @@ narrative: generated
 
 > Preparation for migrating Dynamics GP on-premises data to Business Central online. It covers prerequisites (tenant, permissions, apps, source and SQL Server requirements, integration runtime) and planning (readiness assessment, choosing companies and data, minimizing downtime).
 
-Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Dynamics GP](../migrate-from-dynamics-gp.md) > Prepare · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Dynamics GP](../migrate-from-dynamics-gp.md) > Prepare · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -79,9 +79,9 @@ Read the planning page first to decide scope and approach. Then use the prerequi
 
 ## Key points
 
-- The destination tenant needs the SUPER permission set and the Intelligent Cloud permission set for the migration.
+- The prerequisites cover destination tenant requirements and the permission sets involved, including SUPER and Intelligent Cloud.
 - The Intelligent Cloud Base app and Cloud Migration Setup are part of the migration tooling.
-- A self-hosted integration runtime must be set up for the migration.
+- Setting up a self-hosted integration runtime is one of the prerequisites.
 - The source SQL Server databases must meet requirements, and SQL Server authentication is part of the setup.
 - A migration assessment tool helps check readiness before you migrate.
 - Planning means choosing which companies and data to migrate, through company migration configuration.

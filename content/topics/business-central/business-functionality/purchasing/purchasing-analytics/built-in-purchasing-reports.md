@@ -7,12 +7,12 @@ tier: official
 language: en
 system: purchasing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.849Z"
   flags: []
 generated:
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -230,7 +230,7 @@ narrative: generated
 
 > Built-in purchasing reports in Business Central cover vendor balances, aging, purchase orders, vendor purchases, item and vendor catalogs, and purchase document layouts. It answers questions about what each report shows, its key parameters, and who uses it.
 
-Path: [Business functionality](../../../business-functionality.md) > [Purchasing](../../purchasing.md) > [Purchasing analytics](../purchasing-analytics.md) > Built-in purchasing reports · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Purchasing](../../purchasing.md) > [Purchasing analytics](../purchasing-analytics.md) > Built-in purchasing reports · tier official · system purchasing · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -242,14 +242,14 @@ Start with the introductory page to see what is available, then open the page fo
 
 ## Key points
 
-- Aged Accounts Payable (Excel) ages vendor ledger entries by due, posting, or document date, with configurable period length and count, in LCY or FCY views, and can skip vendors with zero balance.
-- Vendor - Trial Balance shows beginning balance, net change, and fiscal-year-to-date amounts by vendor posting group; Vendor - Detail Trial Balance adds transaction details with opening and closing balances.
-- Inventory Purchase Orders and Vendor - Order Detail show outstanding order lines with expected receipt dates, discounts, and help identify overdue back orders.
-- Vendor - Order Summary shows outstanding order amounts per vendor over three one-month periods from a chosen starting date, with an option to show local currency and exclude VAT.
-- Inventory Vendor Purchases and Vendor/Item Purchases report invoiced quantity, cost amount, discounts, and added costs, based on posted value entries.
-- Vendor - Top List (Excel) ranks vendors by purchases or balance (LCY) using Quantity, Date Filter, and Show parameters, with Print and Analysis worksheets.
-- Item/Vendor Catalog and Vendor Item Catalog list vendors per item or items per vendor with direct unit cost, lead time, and vendor item number.
-- Standard Purchase Order generates the formal order for print or email, with archiving and interaction logging; the E-Doc Sample Purchase Invoice produces a preview PDF to validate layout.
+- Aged Accounts Payable (Excel) ages vendor ledger entries by due, posting, or document date. You can set the period length and number of periods, view amounts in LCY or FCY, and skip vendors with a zero balance.
+- Vendor - Trial Balance shows beginning balance, net change, and fiscal-year-to-date amounts by vendor posting group. Vendor - Detail Trial Balance adds transaction details with opening and closing balances.
+- Inventory Purchase Orders and Vendor - Order Detail show purchase order lines with expected receipt dates and discounts, and help identify overdue back orders.
+- Vendor - Order Summary shows outstanding purchase order amounts per vendor across three one-month periods from a chosen starting date. It can display amounts in local currency, and the amounts exclude VAT.
+- Inventory Vendor Purchases (grouped by item) and Vendor/Item Purchases (grouped by vendor) report invoiced quantity, cost amount, discounts, and added costs. Vendor/Item Purchases is based on posted value entries.
+- Vendor - Top List (Excel) ranks vendors by purchases or balance (LCY) using the Quantity, Date Filter, and Show parameters, and has Print and Analysis worksheets.
+- Item/Vendor Catalog and Vendor Item Catalog list the vendors for selected items or the items for selected vendors, with direct unit cost, lead time, and vendor item number.
+- Standard Purchase Order generates the formal order for printing or email, with order archiving and vendor interaction logging. E-Doc Sample Purchase Invoice produces a preview PDF so you can check the layout.
 
 ## Learn pages
 

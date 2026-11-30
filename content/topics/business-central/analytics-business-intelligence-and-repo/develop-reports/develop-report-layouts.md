@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -154,11 +154,11 @@ narrative: generated
 
 > Report layout development in Business Central: choosing Word, Excel, RDLC or external layouts, designing and mapping them, setting which layout a report uses, configuring themes and header/footer layouts, and checking available fonts. It answers how-to and setup questions about report appearance.
 
-Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Develop reports](../develop-reports.md) > Develop report layouts · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Develop reports](../develop-reports.md) > Develop report layouts · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Report layouts control the content and format of reports and documents. Business Central supports Word, Excel, RDLC and external layouts, plus composite layouts that combine reusable themes with header/footer parts. The section has no subtopics, so all guidance sits in nine pages.
+Report layouts control the content and format of reports and documents. Business Central supports Word, Excel, RDLC and external layouts, plus composite layouts that combine reusable themes with header/footer layouts. The section has no subtopics, so all guidance sits in nine pages.
 
 Start with "Report and document layouts overview" and "Get started creating report layouts". They explain the layout types, how to export an existing layout or begin from a blank template, and how to manage status, validation and retirement on the Report Layouts page. Then pick the page for your layout type: Excel layouts, Word layouts (the Word add-in or the XML Mapping pane), or RDLC layouts.
 
@@ -166,13 +166,13 @@ Once a layout exists, "Set the Layout Used by a Report" covers choosing defaults
 
 ## Key points
 
-- Layout types are Word, Excel, RDLC and external. Composite layouts combine reusable themes and header/footer parts.
+- Layout types are Word, Excel, RDLC and external. Composite layouts combine reusable themes and header/footer layouts.
 - You can create a layout by exporting an existing one to customize, or by starting from a blank template. The Report Layouts page manages status, validation and retirement.
-- Excel layouts use formulas, PivotTables, PivotCharts and multiple worksheets. The page also covers data sheet requirements, worksheet protection and sensitivity labels (version 29).
-- Word layouts can be designed with the Business Central Word add-in (Add Data task pane, insert table, add repeater, hide-if-empty controls). The XML Mapping pane is the alternative way to map fields (version 29).
+- Excel layouts use formulas, PivotTables, PivotCharts and multiple worksheets. The page also covers data sheet requirements, worksheet protection and sensitivity labels, and it is tagged version 29.
+- Word layouts can be designed with the Business Central Word add-in (Add Data task pane, insert table, add repeater, hide-if-empty controls). The XML Mapping pane is the alternative way to map fields. Both Word pages are tagged version 29.
 - The XML Mapping pane maps fields to content controls, including repeating rows, image fields and labels, using a custom XML part.
 - RDLC layouts are designed in SQL Server Report Builder or the Visual Studio RDLC Report Designer extension. They support RDL and RDLC files and layout export and import.
-- You can set the default layout per company, or choose a layout temporarily from the report request page. The Report Layout Selection page also manages this.
+- You can set the default layout per company, or choose a layout temporarily from the report request page. The Report Layouts and Report Layout Selection pages also manage this.
 - Themes and header/footer layouts resolve independently, with priority from layout-specific to company and global defaults. Parts follow a status workflow.
 
 ## Learn pages

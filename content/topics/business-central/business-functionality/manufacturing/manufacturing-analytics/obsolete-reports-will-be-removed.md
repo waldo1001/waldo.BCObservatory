@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.959Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -163,7 +163,7 @@ narrative: generated
 
 > Obsolete manufacturing analytics reports in Business Central that are marked for removal. It covers cost reports (Detailed Calculation, cost shares, BOM compare, Prod. Order - Calculation) and capacity reports (machine and work center lists and load reports), and answers what each shows and what replaced it.
 
-Path: [Business functionality](../../../business-functionality.md) > [Manufacturing](../../manufacturing.md) > [Manufacturing analytics](../manufacturing-analytics.md) > Obsolete reports (will be removed) · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Manufacturing](../../manufacturing.md) > [Manufacturing analytics](../manufacturing-analytics.md) > Obsolete reports (will be removed) · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -2,7 +2,7 @@
   "hub_id": "topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics/fixed-assets-reports",
   "input_hash": "82e8b9c2bc9c49bc6bceac52cf93540ff338c093f34a733782d43d1bdc4411f5",
   "summary": "Fixed assets reports in Business Central: reference pages for the standard reports on asset values, depreciation, acquisitions, G/L reconciliation, insurance, maintenance and journal checks. Answers which report to use, what it shows, and which filters or setup it needs.",
-  "overview": "This section documents each fixed asset report on its own page. The reports fall into a few groups: core asset and value reports (book value, analysis, details, projected value, acquisition list, list and setup), reconciliation and audit reports (G/L Analysis, FA Posting Group - Net Change, Register Entries, Document Nos.), insurance reports, maintenance reports, and test reports that check journal lines before posting.\n\nSome reports are Excel reports (Fixed Asset Analysis, Fixed Asset Details, Fixed Asset Projected Value) and the rest are standard reports. Most can be filtered by depreciation book, date range or dimensions. The insurance reports that show coverage depend on the Insurance Depr. Book setting.\n\nStart with the overview page \"Fixed assets reports\" for the list of report types and their purposes. Then open the page for the specific report you need, for example Book Value 01 or 02 for valuation, G/L Analysis for reconciliation, or the Test reports before posting a journal.",
+  "overview": "This section documents each fixed asset report on its own page. The reports fall into a few groups: core asset and value reports (book value, analysis, details, projected value, acquisition list, list and setup), reconciliation and audit reports (G/L Analysis, FA Posting Group - Net Change, Register Entries, Document Nos.), insurance reports, maintenance reports, and test reports that check journal lines before posting.\n\nSome reports are Excel reports (Fixed Asset Analysis, Fixed Asset Details, Fixed Asset Projected Value) and the rest are standard reports. Most can be filtered by depreciation book, date range or dimensions. The Insurance - Tot. Value Insured and Insurance - Uninsured FAs reports require the Insurance Depr. Book setting and leave out inactive and disposed assets.\n\nStart with the overview page \"Fixed assets reports\" for the list of report types and their purposes. Then open the page for the specific report you need, for example Book Value 01 or 02 for valuation, G/L Analysis for reconciliation, or the Test reports before posting a journal.",
   "key_points": [
     "Book value: Fixed Asset Book Value 01 shows acquisition cost, depreciation and book value for assets and groups; Book Value 02 breaks changes down by acquisition, depreciation, appreciation, disposal and reclassification. Both have a budget report option.",
     "Excel reports: Fixed Asset Analysis, Fixed Asset Details and Fixed Asset Projected Value filter by depreciation book, dates and dimensions; Projected Value adds depreciation projections and running book value.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.030112
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.798Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview says the insurance reports that show coverage depend on the Insurance Depr. Book setting. Only Insurance - Tot. Value Insured and Insurance - Uninsured FAs are documented as needing it. Insurance - Coverage Details and Insurance Analysis are not, so the overview now names the two reports.",
+      "Minor: the test reports key point merges the checks of both test reports. Only Fixed Asset Journal - Test lists blocked assets, and only Insurance Journal - Test lists posting date checks. Acceptable as a combined statement.",
+      "Minor: Fixed Asset Projected Value's page lists only dimension filtering, not depreciation book or date filters, so the Excel reports key point overgeneralizes slightly."
+    ],
+    "input_hash": "82e8b9c2bc9c49bc6bceac52cf93540ff338c093f34a733782d43d1bdc4411f5",
+    "cost_usd": null
   }
 }

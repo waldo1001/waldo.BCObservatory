@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.203Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,13 +61,9 @@ links:
     - video/fgWFOMPJd6U
     - video/juUBVPfIp8A
     - video/lNASlydCidI
-    - video/MsMGsYqHeI8
     - video/qP0id91bIlA
   posts:
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
-    - post/jeremyvyska-com/1289
-    - post/thinkaboutit-be/7877
-    - post/vjeko-com/https-vjeko-com-2026-07-02-real-programmers-dont-use-pascal--7ddfc51873
   guidelines: []
 learn_toc_path:
   - Responsible AI
@@ -77,8 +73,8 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 6
-  blog: 4
+  video: 5
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: f00a53dec064a6cf7d94c56f8e42b2ead38b97d66a09f079b7acc323527b9ceb
@@ -89,15 +85,15 @@ narrative: generated
 
 > Responsible AI in Business Central is a set of transparency notes for AI features and developer tools. They cover the AI development toolkit (preview), developer tools for Copilot, Machine Learning APIs and Semantic Metadata Search. They answer questions about capabilities, limitations, intended uses and responsible AI practices.
 
-Path: Responsible AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Responsible AI · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section holds four transparency notes. Each one describes how an AI capability in Business Central works, what it is meant for, where its limits are, and what responsible AI practices apply. Two notes are aimed at partners who build AI features, one covers machine learning APIs, and one covers a search capability used by end users.
+This section holds four transparency notes. Each one describes how an AI capability in Business Central works, what it is meant for, where its limits are, and what responsible AI practices apply. Three notes are aimed at partners who build AI or machine learning features. The fourth covers Semantic Metadata Search, an AI-powered search capability that works with tell me and report explorer.
 
-The AI development toolkit (preview) note covers a sandbox for prototyping and testing autonomous agents that use Azure OpenAI models. The developer tools for Copilot note covers the APIs and UI components used to add generative AI to extensions. The Machine Learning APIs note covers forecasting and prediction models. The Semantic Metadata Search note covers how queries are matched to application objects.
+The AI development toolkit (preview) note covers a sandbox for prototyping and testing autonomous agents that use Azure OpenAI models. The developer tools for Copilot note covers the Azure OpenAI Service APIs and in-app UI components used to add generative AI to extensions. The Machine Learning APIs note covers the Forecasting Model and Prediction Model. The Semantic Metadata Search note covers how queries are matched to application objects.
 
-Start with the note that matches the feature you build or use. Partners building generative AI features should read the Copilot developer tools note first, then the toolkit note if they work with agents.
+Start with the note that matches the feature you build or use.
 
 ## Key points
 
@@ -121,14 +117,10 @@ Start with the note that matches the feature you build or use. Partners building
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "Protecting against AI-based fraud requires traditional internal controls"
-- [Before I begin… Ethics Moment](../../posts/jeremyvyska-com/1289.md) (community post): "ai ethics; responsible ai; data consent; environmental impact"
-- [Quick Tip: GitHub Copilot Billing: Setting the Record Straight](../../posts/thinkaboutit-be/7877.md) (community post): "GitHub Copilot Billing: Setting the Record Straight"
-- [Real Programmers Don’t Use Pascal](../../posts/vjeko-com/https-vjeko-com-2026-07-02-real-programmers-dont-use-pascal--7ddfc51873.md) (community post): "Real Programmers Don't Use Pascal"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "content safety; data privacy; billing; responsible ai"
 - [Business Central Under the Hood 11: New Data-Driven Copilot Experiences – Summarize with Copilot](../../videos/fgWFOMPJd6U.md) (video): "Harm testing for AI responses; Accuracy and grounding testing"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../videos/juUBVPfIp8A.md) (video): "Prompt injection protection; Copilot credit insights in evaluations"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../videos/lNASlydCidI.md) (video): "Responsible AI Principles and Guidelines; AI-generated Content Disclaimer"
-- [Episode 514: Do We Need AI to Fight AI? The Content Overload Nobody's Talking About](../../videos/MsMGsYqHeI8.md) (video): "ai-generated content; content overload; trust and verification"
 - [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../videos/qP0id91bIlA.md) (video): "responsible ai; risk management; preview and undo"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

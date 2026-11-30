@@ -2,7 +2,7 @@
   "hub_id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
   "input_hash": "b50e0cdd92096f37a645781246189d9ab3cc21725b05a6a8208f52e8970d0c1f",
   "summary": "Migration of Business Central on-premises data to Business Central online: process and roadmap, preparation, cloud migration setup, data replication, data upgrade and completion steps. It answers how to plan, run, monitor and finish a cloud migration.",
-  "overview": "This section covers moving data from Business Central on-premises to Business Central online. It follows a five-phase roadmap, and the pages are grouped by phase: overview, prepare, set up cloud migration, replicate data, upgrade data, and complete the migration.\n\nStart with the Overview to understand the migration process, its components and how to manage a run from the Cloud Migration Management page. Then work through Prepare (planning, data cleaning, SQL table alignment, size estimation, performance tuning, upgrade considerations and the risks of migrating into live tenants) before you run the Cloud Migration Setup guide.\n\nAfter setup, replication copies the data and the data upgrade runs from the same management page. The final page in this hub, Complete Cloud Migration to Business Central Online, covers the closing tasks: migrating record links and notes, disabling cloud migration, running API data upgrade, setting up users and permissions, defining user mappings, reconfiguring integrations such as Dynamics 365 Sales, and validating the result.",
+  "overview": "This section covers moving data from Business Central on-premises to Business Central online. The pages are grouped into an overview, preparation, cloud migration setup, data replication, data upgrade, and a page on completing the migration. The Overview also describes the five-phase migration roadmap.\\n\\nStart with the Overview to understand the migration process, its components and how to manage a run from the Cloud Migration Management page. Then work through Prepare (planning, data cleaning, SQL table alignment, size estimation, performance tuning, upgrade considerations and the risks of migrating into live tenants) before you run the Cloud Migration Setup guide.\\n\\nAfter setup, replication copies the data, and the data upgrade is run from the Cloud Migration Management page. The page Complete Cloud Migration to Business Central Online covers the closing tasks: migrating record links and notes, disabling cloud migration, running API data upgrade, setting up users and permissions, defining user mappings, reconfiguring integrations such as Dynamics 365 Sales, and validating the result.",
   "key_points": [
     "The Overview describes the migration process and components, the five-phase roadmap, and managing a run from the Cloud Migration Management page. It also covers the version 14 reimplementation tool.",
     "Prepare covers planning, data cleaning, SQL table alignment, compressed size estimation, performance tuning, upgrade considerations and the risks of migrating into live tenants.",
@@ -20,5 +20,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013483
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.831Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview says the content follows a five-phase roadmap and that pages are grouped by phase, then lists six groups. The sources only say the Overview describes a five-phase roadmap. They do not map its phases to the page groups.",
+      "Overview calls Complete Cloud Migration to Business Central Online 'the final page in this hub'. The sources give no page order; it is only the hub's own page. The sentence also uses the banned 'this hub' wording.",
+      "Minor: 'separate flows for large and small tables' slightly rewords the source ('flows for large and small tables'). It is acceptable."
+    ],
+    "input_hash": "b50e0cdd92096f37a645781246189d9ab3cc21725b05a6a8208f52e8970d0c1f",
+    "cost_usd": null
   }
 }

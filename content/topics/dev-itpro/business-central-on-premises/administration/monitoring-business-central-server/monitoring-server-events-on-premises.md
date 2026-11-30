@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.006Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,7 +123,7 @@ narrative: generated
 
 > Monitoring Business Central server events on-premises covers admin, operational, debug and trace events, and how to view them in Event Viewer or PowerShell. It also covers collecting .etl trace data with Logman, Performance Monitor or PerfView, and limiting telemetry trace events.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Administration](../../administration.md) > [Monitoring Business Central server](../monitoring-business-central-server.md) > Monitoring server events on-premises · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Administration](../../administration.md) > [Monitoring Business Central server](../monitoring-business-central-server.md) > Monitoring server events on-premises · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -131,7 +131,7 @@ Business Central Server uses Event Tracing for Windows to record events that hel
 
 Start with the overview page and the server events reference to learn the channels and event categories. Then choose a viewing method: Event Viewer, where you can filter by tenant, instance, severity and time, or the Get-WinEvent cmdlet in PowerShell.
 
-For deeper analysis, trace events from the Microsoft-DynamicsNAV-Server and Microsoft-DynamicsNAV-Common providers can be collected into .etl files. Three tools are described: Logman, Performance Monitor (Data Collector Sets) and PerfView. Each one uses keyword filters to select event types. A separate page explains how to turn off or limit telemetry trace events.
+For deeper analysis, trace events from the Microsoft-DynamicsNAV-Server and Microsoft-DynamicsNAV-Common providers can be collected into .etl files. Three tools are described: Logman, Performance Monitor (Data Collector Sets) and PerfView. Performance Monitor and PerfView use keyword filters to select event types. A separate page explains how to turn off or limit telemetry trace events.
 
 ## Key points
 
@@ -142,7 +142,6 @@ For deeper analysis, trace events from the Microsoft-DynamicsNAV-Server and Micr
 - PowerShell's Get-WinEvent cmdlet reads server instance events and trace events from event logs and trace files.
 - Logman, Performance Monitor (Data Collector Sets with trace buffer and keyword settings) and PerfView each collect trace data into .etl files.
 - The Diagnostic Trace Level setting turns off or limits telemetry trace events. You set it in CustomSettings.config or with Set-NAVServerConfiguration.
-- The Event Viewer monitoring page references version 29.
 
 ## Learn pages
 

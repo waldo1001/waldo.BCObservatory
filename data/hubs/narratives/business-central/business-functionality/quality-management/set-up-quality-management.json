@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011323
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.121Z",
+    "verdict": "approve",
+    "issues": [
+      "Summary says 'installing' the extension; the source says the setup page 'guides initial deployment'. This is close enough but slightly goes beyond the source.",
+      "The overview only describes the setup and configuration page and doesn't mention templates, results, generation rules or workflows. The key points cover them.",
+      "The generation rules key point leaves out the document type and location filters and the schedule group assignment named in the source. This is an omission, not an error."
+    ],
+    "input_hash": "9da10e19f26b23664c55f669e4c6fcc61622443e2b6b3e883e690c163fdf0c86",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: projects
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.712Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -475,11 +475,11 @@ narrative: generated
 
 > Project management in Business Central covers creating projects and tasks, budgeting, recording resource and item usage, time sheets, supplies, invoicing, WIP methods, and assemble-to-project. It answers how-to questions across the project lifecycle, with a subtopic on project analytics.
 
-Path: [Business functionality](../business-functionality.md) > Project management · tier official · system projects · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Project management · tier official · system projects · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Project management in Business Central lets you set up a project card with tasks and planning lines, budget the work, record what is used, and invoice the customer. The pages follow that lifecycle. Start with the Project management overview, then the page on creating a project card and tasks, which describes the two-layer structure of projects and tasks.
+Project management in Business Central lets you set up a project card with tasks and planning lines, budget the work, record what is used, and invoice the customer. The pages follow that lifecycle. Start with the Project management overview, then the page on creating a project card and tasks, which describes the two-layer structure of project tasks and planning lines.
 
 Once the project exists, the budget page explains how line types (Budget, Billable, or both) drive estimates and comparisons with actuals. Usage pages cover resources and items through project journals, resource journals, and time sheets. Supplies, purchase orders, and assemble-to-project cover how items reach the project. Invoicing pages cover sales invoices and credit memos built from planning lines.
 

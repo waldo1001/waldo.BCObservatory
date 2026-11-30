@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:52.619Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,7 +70,7 @@ narrative: generated
 
 > Data replication in cloud migration from Business Central on-premises to Business Central online. It covers how the replication pipeline works, and how to run, monitor, pause, abandon and rerun replication. It answers questions about flows for large and small tables, company initialization and troubleshooting.
 
-Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Business Central on-premises](../migrate-from-business-central-on-premise.md) > Replicate data · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../../administration.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Business Central on-premises](../migrate-from-business-central-on-premise.md) > Replicate data · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -86,7 +86,7 @@ Start with the overview to understand what happens during a run. Then use the ru
 - The pipeline copies data table by table, with separate flows for large tables and small tables.
 - Azure Blob Storage and a self-hosted integration runtime are part of the replication flow.
 - Company initialization is part of the process, and change tracking is used for subsequent runs.
-- A diagnostics run is available to check the migration before or alongside full replication.
+- You can do a diagnostics run as well as a full data replication run.
 - Progress is monitored through the migration log.
 - You can pause a migration, abandon it, or rerun data replication.
 - The section has two pages and no subtopics.

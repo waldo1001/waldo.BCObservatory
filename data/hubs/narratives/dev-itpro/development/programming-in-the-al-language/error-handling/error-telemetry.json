@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012747000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.193Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the overview says all signals go to Application Insights. The feature telemetry page summary does not say this directly, though it is implied by the telemetry context.",
+      "Minor: in the vote telemetry key point, the 2022 release wave 1 version appears next to stack trace recording. The source lists the version for the page, not for that specific feature."
+    ],
+    "input_hash": "74d75774f46cd19ed6eca421a0dfec1115766df452ebfe7ab987c6a19d1d0a20",
+    "cost_usd": null
   }
 }

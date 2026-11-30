@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/thinkaboutit-be/8428",
+  "page_id": "post/thinkaboutit-be/8428",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "The update completed after the poster used Delete Orphaned Extension Data to remove data left behind by unpublished extensions.",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "29.1"
+      ]
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007032,
+    "posts_in_call": 1
+  }
+}

@@ -2,16 +2,16 @@
   "hub_id": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
   "input_hash": "348494f4cf76c56f0753a1dea9de801e8f92dc74d183421b335b8bcb19846f28",
   "summary": "Extensions for Business Central: how to install, uninstall and manage apps, plus reference pages for individual extensions covering migration, payments, banking, payroll import, forecasting, and country-specific reporting. It answers what an extension does, where it applies, and how to set it up.",
-  "overview": "This section explains how to customize Business Central by adding extensions. General pages cover customizing Business Central online with apps, installing and uninstalling apps from Marketplace or the Admin Center, and the risks of third-party extensions from other providers.\n\nThe other pages each describe one extension. They fall into groups: migration (cloud migration base extension, cloud migration extensions, QuickBooks, QuickBooks Online, C5), payments (PayPal, WorldPay, Microsoft Pay, Send Remittance Advice), banking (AMC Banking 365 Fundamentals, Envestnet Yodlee, Payments and Reconciliations DK), payroll import (Ceridian, QuickBooks Payroll), AI and insights (Late Payment Prediction, Sales and Inventory Forecast, Image Analyzer, Essential Business Insights), and regional or compliance extensions (Service Declaration, VAT Group Management UK, tax file formats DK, Ideal Postcodes, Company Hub).\n\nStart with the install and uninstall page and the page on customizing with apps for the general process and permissions. Then open the page for the specific extension and check its country, version and deprecation notes first.",
+  "overview": "This section explains how to customize Business Central by adding extensions. General pages cover customizing Business Central online with apps, installing and uninstalling apps from Marketplace or the Admin Center, and the risks of third-party extensions from other providers.\\n\\nThe other pages each describe one extension. They fall into groups: migration (cloud migration base extension, cloud migration extensions, QuickBooks, QuickBooks Online, C5), payments (PayPal, WorldPay, Microsoft Pay, Send Remittance Advice), banking (AMC Banking 365 Fundamentals, Envestnet Yodlee, Payments and Reconciliations DK), payroll import (Ceridian, QuickBooks Payroll), AI and insights (Late Payment Prediction, Sales and Inventory Forecast, Image Analyzer, Essential Business Insights), and regional or compliance extensions (Service Declaration, VAT Group Management UK, tax file formats DK, Ideal Postcodes UK). Company Hub is also covered: a dashboard with financial KPIs and links for managing multiple companies.\\n\\nStart with the install and uninstall page and the page on customizing with apps for the general process and permissions. Then open the page for the specific extension and check its country, version and deprecation notes first.",
   "key_points": [
     "Apps are installed and managed through the Extension Management page, Marketplace or the Admin Center, with per-tenant extensions also supported; uninstall can include deleting extension data.",
     "Third-party extensions on Marketplace.microsoft.com carry risks that the 'Extensions by Other Providers' page explains.",
     "Cloud migration: the base extension sets up the connection from on-premises to Business Central online, with product-specific extensions for Business Central on-premises and Dynamics GP.",
     "Data migration extensions exist for QuickBooks Desktop (2017 and 2018, needs the Microsoft Data Exporter Tool), QuickBooks Online, and Dynamics C5 2012.",
-    "Payment link extensions: PayPal Payments Standard is active; Microsoft Pay was deprecated February 8, 2020; WorldPay was marked obsolete in 2023 release wave 2 and will be removed after three major releases.",
+    "Payment link extensions: PayPal Payments Standard adds pay links to sales documents and is where Microsoft Pay customers should move, since Microsoft Pay was deprecated February 8, 2020; WorldPay was marked obsolete in 2023 release wave 2 and will be removed after three major releases.",
     "Banking extensions: AMC Banking 365 Fundamentals (over 600 banks), Envestnet Yodlee Bank Feeds (US and Canada), and Payments and Reconciliations (DK).",
-    "AI-based extensions: Late Payment Prediction, Sales and Inventory Forecast, Image Analyzer, and Essential Business Insights headlines in Role Centers.",
-    "Regional compliance extensions: Service Declaration (EU), VAT Group Management (UK, HMRC), tax file formats (DK), and Ideal Postcodes address lookup."
+    "Prediction and insight extensions: Late Payment Prediction (machine learning), Sales and Inventory Forecast (AI-based), Image Analyzer (Computer Vision API), and Essential Business Insights headlines in Role Centers.",
+    "Regional compliance extensions: Service Declaration (EU), VAT Group Management (UK, HMRC), tax file formats (DK), and Ideal Postcodes address lookup (UK)."
   ],
   "members_used": 26,
   "subtopics_used": 0,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.0404826
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.781Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview put Company Hub under regional or compliance extensions. Its page describes a dashboard with financial KPIs for accountants and multi-company users, not a regional or compliance extension.",
+      "Key point 7 called Essential Business Insights an AI-based extension. Its page only describes headline-style insights in Role Centers and does not mention AI.",
+      "Key point 5 said PayPal Payments Standard 'is active', which no page states. The Microsoft Pay page only says customers should move to the PayPal extension."
+    ],
+    "input_hash": "348494f4cf76c56f0753a1dea9de801e8f92dc74d183421b335b8bcb19846f28",
+    "cost_usd": null
   }
 }

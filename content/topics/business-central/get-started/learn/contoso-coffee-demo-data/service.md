@@ -7,12 +7,12 @@ tier: official
 language: en
 system: service
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.212Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,7 +75,7 @@ narrative: generated
 
 > Contoso Coffee demo data for Service Management in Business Central. It covers the demo setup (resources, skills, service items, loaner items) and two walkthroughs: service contracts for service items and service orders for service items. Use it to answer how to learn or try Service Management with sample data.
 
-Path: [Get started](../../../get-started.md) > [Learn](../../learn.md) > [Contoso Coffee demo data](../contoso-coffee-demo-data.md) > Service · tier official · system service · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../../get-started.md) > [Learn](../../learn.md) > [Contoso Coffee demo data](../contoso-coffee-demo-data.md) > Service · tier official · system service · narrative reviewed (checked by Opus)
 
 ## Overview
 

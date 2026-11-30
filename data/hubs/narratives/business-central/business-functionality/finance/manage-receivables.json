@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021049
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.833Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the 'Send Reminders of Outstanding Balances' page is covered only indirectly through the collections key point. That is acceptable.",
+      "Minor: the cash receipt journal page's details (Apply to Oldest, Set Applies-to ID, cross-currency application, unapply) are summarized only briefly in the overview. Nothing there is wrong."
+    ],
+    "input_hash": "92f83455ffada628675d6bd312edeb6040c8f61501539dbdc1a6fbf47bea256b",
+    "cost_usd": null
   }
 }

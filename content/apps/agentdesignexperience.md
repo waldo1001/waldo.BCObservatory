@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 78a3139db5ec9519ee8f144c66f9c05edff63b02ee82bc397d28a41801eaf874
+  input_hash: 6759bd08ef1148c648843a7b9821c032c9ba8c91efd65fe081a13de626b7a524
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AgentDesignExperience/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/AgentDesignExperience/app
     title: src/Apps/W1/AgentDesignExperience/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -237,4 +237,4 @@ First-party app · folder `src/Apps/W1/AgentDesignExperience/app` · namespace `
 |---|---|---|
 |  | [Agent Designer](../objects/entitlement/agent-designer.md) |  |
 
-Source: [src/Apps/W1/AgentDesignExperience/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AgentDesignExperience/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/AgentDesignExperience/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/AgentDesignExperience/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

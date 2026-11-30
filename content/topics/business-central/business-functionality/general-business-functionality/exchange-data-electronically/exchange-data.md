@@ -6,12 +6,12 @@ summary: "Exchange data covers how Business Central exchanges data with external
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.978Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -178,7 +178,7 @@ narrative: generated
 
 > Exchange data covers how Business Central exchanges data with external files and services: data exchange definitions, electronic documents (PEPPOL), OCR, bank file import and export, SEPA credit transfer and direct debit, AMC Banking 365 Fundamentals, and Yodlee bank feeds. It answers setup and field-mapping questions.
 
-Path: [Business functionality](../../../business-functionality.md) > [General business functionality](../../general-business-functionality.md) > [Exchange data electronically](../exchange-data-electronically.md) > Exchange data · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [General business functionality](../../general-business-functionality.md) > [Exchange data electronically](../exchange-data-electronically.md) > Exchange data · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

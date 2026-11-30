@@ -7,12 +7,12 @@ tier: official
 language: en
 system: manufacturing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.835Z"
   flags: []
 generated:
-  at: "2026-11-13T01:01:22.016Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -242,7 +242,7 @@ narrative: generated
 
 > The Power BI Manufacturing app section covers the app, its semantic model, its KPIs and measures, and each report for production orders, capacity, work centers, machine centers, scrap, WIP and variances. It answers what each report shows and which metrics it uses.
 
-Path: [Business functionality](../../../business-functionality.md) > [Manufacturing](../../manufacturing.md) > [Manufacturing analytics](../manufacturing-analytics.md) > Power BI manufacturing app · tier official · system manufacturing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Manufacturing](../../manufacturing.md) > [Manufacturing analytics](../manufacturing-analytics.md) > Power BI manufacturing app · tier official · system manufacturing · narrative reviewed (checked by Opus)
 
 ## Overview
 

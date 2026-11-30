@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.909Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -140,7 +140,6 @@ links:
     - video/-q8Gm7u7R2A
   posts:
     - post/yzhums-com/63916
-    - post/yzhums-com/77263
   guidelines: []
 learn_toc_path:
   - Integration
@@ -154,7 +153,7 @@ coverage:
   learn: 15
   code: 1
   video: 1
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 7214
@@ -166,7 +165,7 @@ narrative: generated
 
 > Data synchronization between Business Central and Microsoft Dataverse: setup, the Base Integration Solution, customizing integration tables, field and option mappings, coupling records, and generating AL proxy tables. It answers how to set up, extend and customize Dataverse sync. A Dataverse API subtopic (11 pages) goes deeper.
 
-Path: [Integration](../../integration.md) > [Integrating with Microsoft Dataverse](../integrating-with-microsoft-dataverse.md) > Data synchronization · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../../integration.md) > [Integrating with Microsoft Dataverse](../integrating-with-microsoft-dataverse.md) > Data synchronization · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -224,7 +223,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Integration table mappings can be customized and extended for both standard and custom Dataverse tables."
-- [Business Central 2026 release wave 2 (BC29.1): Cross-environment Master Data Management](../../../../posts/yzhums-com/77263.md) (community post): "data synchronization; oauth authentication; multi-environment; data governance"
 - [What's New: Business Central Integration with Dataverse (2024 release wave 1)](../../../../videos/-q8Gm7u7R2A.md) (video): "Data Sync Overview; Virtual Tables; Data Change Events"
 
 ## Business Central pages and reports

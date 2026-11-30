@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013975000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.119Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview advice to start with the general VAT setup and posting groups pages 'since the other setups build on them' is an inference not stated in the page summaries. It is plausible because unrealized VAT setup relies on VAT Posting Setup, so it is acceptable.",
+      "Key point '(version 23.1 noted)' is vague. The source lists version 23.1 without context. It makes no status claim, so it is harmless but adds little."
+    ],
+    "input_hash": "9bd25d10313ea578a988957b4877a7a6d7232e34fe4b95fdd92b7a7ef20c148a",
+    "cost_usd": null
   }
 }

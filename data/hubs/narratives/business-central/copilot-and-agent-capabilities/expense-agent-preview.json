@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.015491000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.975Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the mobile app page also lists mileage expense calculation and submitting reports for approval, which the mobile key point leaves out. This is optional to add.",
+      "Minor: the overview says approvers use 'a separate page', which describes how the docs are organised rather than the product. It is harmless."
+    ],
+    "input_hash": "f617c0707a7e84bcbc15400d53ebecdaac0b8283a62c53c450c2f7e6e379649c",
+    "cost_usd": null
   }
 }

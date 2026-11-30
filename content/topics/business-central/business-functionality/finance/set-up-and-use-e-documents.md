@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -162,11 +162,11 @@ narrative: generated
 
 > E-Documents in Business Central: how to set up the E-Document Core app and services, connect to external access points and Microsoft 365, send e-documents from sales, receive them in purchasing, and extend the framework. It answers setup, connector, workflow and process questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Set up and use E-Documents · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Set up and use E-Documents · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 
-E-Documents covers electronic document handling in Business Central. The E-Document Core app is the foundation. It supports sales and purchase documents, local compliance, document status messaging, and PDF analysis for vendor credit notes with Copilot.
+E-Documents covers electronic document handling in Business Central. The E-Document Core app is the foundation. It supports sales and purchase documents, local compliance, document status messaging, PDF analysis for vendor credit notes, and Copilot integration.
 
 Start with the overview, then Set Up E-documents. That page covers the E-Documents Service, document sending profiles, workflows, data exchange definitions, Peppol format and the clearance model for countries such as Spain, Italy, Mexico and India. Next, choose a connection. You can use connectors for external access points (Pagero, Avalara, Logiq, ExFlow, B2BRouter), which are installed from Microsoft Marketplace. Or you can use Outlook, SharePoint and OneDrive to import vendor documents.
 
@@ -176,12 +176,12 @@ For daily work, one page covers sending e-invoices and credit memos from sales a
 
 - The E-Document Core app is the foundation and supports multiple localizations.
 - Set up involves the E-Documents Service, sending profiles, workflows and data exchange definitions; the clearance model applies to countries such as Spain, Italy, Mexico and India.
-- External access point connectors include Pagero, Avalara, Logiq, ExFlow and B2BRouter, and use OAuth 2.0 authentication.
+- External access point connectors include Pagero, Avalara, Logiq, ExFlow and B2BRouter, and the connector setup covers OAuth 2.0 authentication.
 - Connector setup needs the E-Document Core app plus connector apps from Microsoft Marketplace, and includes connection setup, GLN configuration, customer e-document setup and workflow configuration.
 - Outlook, SharePoint and OneDrive connectors import vendor invoices and receipts for accounts payable in online environments.
 - Sales supports creating and sending e-invoices and credit memos in Peppol formats, with status and log views and email attachment sending.
 - Purchasing receives e-documents automatically or by manual import, with vendor matching, error and warning handling, and optional AI-assisted matching with purchase orders.
-- The extensibility framework (2025 release wave 1) provides interfaces for document formats, service integration, async sending, batch processing, response handling and receiving.
+- The extensibility framework provides interfaces for document formats, service integration, async sending, batch processing, response handling and receiving, aimed at localization apps and ISV extensions.
 
 ## Learn pages
 

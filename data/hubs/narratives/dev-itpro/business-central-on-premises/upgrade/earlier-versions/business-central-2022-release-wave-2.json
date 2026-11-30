@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.025397
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.851Z",
+    "verdict": "approve",
+    "issues": [
+      "The India Data Migration Toolkit page (Dynamics NAV 2016 India to 2021 release wave 2, customizations not covered) is not mentioned; a brief mention would help agents answering India localization questions.",
+      "The overview mentions only the up and down dependency-graph pages; the general 'Migrating Tables and Fields Between Extensions' page (constraints, synchronization ordering) could be named explicitly."
+    ],
+    "input_hash": "1984ba42aa3c6b7c310b3e2f05397b4e3a9ba613e8b763eaae51ef0bae3f04a6",
+    "cost_usd": null
   }
 }

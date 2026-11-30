@@ -7,8 +7,8 @@
     "API page type creates versioned, OData v4 enabled REST endpoints with webhook support and CRUD; InsertAllowed and ModifyAllowed properties control writes.",
     "API query type joins data from different sources and exposes it read-only, using APIPublisher, APIGroup and version properties.",
     "The custom API walkthrough covers API v2.0 pages, ODataKeyFields, SystemId, EntityName, EntityCaption and EntitySetCaption, and parts and navigation properties for relationships.",
-    "Connect apps (2022 release wave 1) make point-to-point connections to partner solutions; authentication uses Microsoft Entra ID with OAuth 2.0 or basic authentication with a web service access key.",
-    "API tips cover Accept-Language for localization, transactional OData $batch with Isolation: snapshot, and Data-Access-Intent set to ReadOnly (2020 release wave 2, version 17.1).",
+    "Connect apps make point-to-point connections to partner solutions over REST APIs; authentication uses Microsoft Entra ID with OAuth 2.0 or basic authentication with a web service access key. The getting started guide refers to 2022 release wave 1.",
+    "API tips cover GET requests, Accept-Language for localization, transactional OData $batch with Isolation: snapshot, and the Data-Access-Intent header with ReadOnly. The tips page refers to 2020 release wave 2 (version 17.1).",
     "Filtering follows Microsoft REST API guidelines, with property-based and range-based filter expressions.",
     "Troubleshooting maps AL runtime exceptions to OData error codes and HTTP status codes, using the AL debugger and telemetry.",
     "Performance depends on both the server endpoint and the consumer; guidance lists patterns, anti-patterns and Power BI considerations."
@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.022302000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.991Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 5 ties '2020 release wave 2, version 17.1' to the ReadOnly Data-Access-Intent header. The page summary lists that version for the tips page as a whole and doesn't say which feature it belongs to. I reworded the point so the version refers to the page, not to one header.",
+      "Key point 4 puts '(2022 release wave 1)' straight after 'Connect apps', which suggests that's when Connect apps were introduced. The source only lists that version for the page. I reworded it to say the guide refers to that release.",
+      "Key point 1 says InsertAllowed and ModifyAllowed 'control writes'. That's a reasonable reading of the listed features, so I kept it.",
+      "The summary and overview are supported by the page summaries and need no changes."
+    ],
+    "input_hash": "61f6e59b51ebed8eb69ce1f11ddfd1d8bb53fcf74b483d876c08b7b0cfc3cedb",
+    "cost_usd": null
   }
 }

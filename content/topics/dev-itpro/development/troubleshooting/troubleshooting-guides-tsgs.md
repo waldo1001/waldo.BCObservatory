@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.201Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,22 +82,16 @@ narrative: generated
 
 > Troubleshooting guides (TSGs) for Business Central development and administration. They cover cloud migration to Business Central online, report errors and performance, and web service (OData, API, SOAP) failures. Use them to diagnose problems and find the right telemetry or debugging approach.
 
-Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting guides (TSGs) · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting guides (TSGs) · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The TSGs are task-focused guides for diagnosing specific problems. Two guides sit directly in this section: one for cloud migration to Business Central online and one for reports. A subtopic covers web services.
-
-The cloud migration guide walks through checks on the source and the migration setup: SQL Server compatibility level, change tracking, migration user permissions, integration runtime configuration and diagnostics, company name validation, and monitoring of the Tenant Media table. It references version 25.0.
-
-The reports guide describes how to analyze report telemetry, find the root cause of report errors or slow performance, and resolve common reporting exceptions. It touches report limits, RDL layouts, Excel and Word layouts, and debugging. The web services subtopic (2 pages) covers failed calls, HTTP status codes, OData error codes, and how AL runtime exceptions map to OData errors.
-
-Start with the guide that matches your symptom. For migration, begin with the compatibility and change tracking checks. For reports or web services, begin with telemetry.
+The TSGs are task-focused guides for diagnosing specific problems. Two guides sit directly in this section: one for cloud migration to Business Central online and one for reports. A subtopic covers web services.\n\nThe cloud migration guide walks through checks on the source and the migration setup: SQL Server compatibility level, change tracking, migration user permissions, integration runtime configuration and diagnostics, company name validation, data integrity requirements, and monitoring of the Tenant Media table. The page references version 25.0.\n\nThe reports guide describes how to analyze report telemetry, find the root cause of report errors or slow performance, and resolve common reporting exceptions. It touches report limits, RDL layouts, Excel and Word layouts, and debugging. The web services subtopic (2 pages) covers failed calls, HTTP status codes, OData error codes, how AL runtime exceptions map to OData errors, and which telemetry and debugging tools help find the cause.\n\nPick the guide that matches your symptom: migration, reports, or web service calls.
 
 ## Key points
 
 - Cloud migration TSG checks SQL Server compatibility level, change tracking, and migration user permissions.
-- Cloud migration TSG also covers integration runtime setup and diagnostics, company name validation, and Tenant Media table monitoring (version 25.0).
+- Cloud migration TSG also covers integration runtime setup and diagnostics, company name validation, data integrity, and Tenant Media table monitoring. The page references version 25.0.
 - Reports TSG shows how to use report telemetry to find the cause of errors and slow performance.
 - Reports TSG covers report limits, RDL layouts, Excel/Word layouts, and debugging.
 - Web services subtopic (2 pages) covers OData, API and SOAP failures.

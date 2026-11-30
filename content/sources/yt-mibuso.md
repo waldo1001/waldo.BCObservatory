@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-23T00:15:10.597Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: efac43569ff2ebea3592edcd4be549e5e64a65c2b00a0455580eec71f4ba783d
@@ -125,8 +125,6 @@ footprint:
     - id: codeunit entry
       weight: 1
   features:
-    - id: feature/573362
-      weight: 2
     - id: feature/573255
       weight: 1
     - id: feature/573265
@@ -142,6 +140,8 @@ footprint:
     - id: feature/573338
       weight: 1
     - id: feature/573352
+      weight: 1
+    - id: feature/573362
       weight: 1
     - id: feature/578068
       weight: 1
@@ -180,11 +180,11 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, generally available, GA 2026-10, 2 videos
 - [AI-Driven Approvals](../features/573255.md): Expense Agent, in preview, GA 2026-12, 1 video
 - [AL developers can turn indexes on/off in AL code.](../features/573314.md): Development, generally available, GA 2026-10, 1 video
 - [Build extensible and data-driven AL test suites](../features/573333.md): Development, generally available, GA 2026-10, 1 video
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 1 video
+- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2026-10, 1 video
 - [Evolve AL interfaces with default implementations](../features/573352.md): Development, generally available, GA 2026-10, 1 video
 - [Expense Agent mobile app](../features/573265.md): generally available, GA 2026-10, 1 video

@@ -6,12 +6,12 @@ summary: Accessibility, keyboard shortcuts, and touch and pen gestures in Busine
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.178Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -111,7 +111,7 @@ narrative: generated
 
 > Accessibility, keyboard shortcuts, and touch and pen gestures in Business Central. It answers questions about navigating the product without a mouse, assistive technology support, shortcut keys on PC and macOS, and swipe and tap gestures on tablets and phones.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Accessibility, keyboard shortcuts, and touch gestures · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Accessibility, keyboard shortcuts, and touch gestures · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

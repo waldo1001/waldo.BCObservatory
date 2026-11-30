@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:45:10.502Z"
   flags: []
 generated:
-  at: "2026-10-25T12:48:45.251Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -82,6 +82,7 @@ links:
   learn: []
   objects: []
   features:
+    - feature/573251
     - feature/573374
     - feature/573376
     - feature/573377
@@ -172,10 +173,12 @@ features:
     roadmap_ids:
       - "573377"
   - name: UDR certificate capture
-    status: unclear
+    status: announced
     t: 122
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573251"
 objects_mentioned:
   - other sustainability account
   - other sustainability value entries
@@ -251,7 +254,7 @@ It then covers reversing sustainability ledger entries and the fixed asset chang
 | Sustainability ledger entry reversal | generally available (roadmap [Reverse Sustainability Ledger entries transaction](../features/573376.md)), demoed | [1:24](https://www.youtube.com/watch?v=t_UXxbvgnHY&t=84s) |
 | Collect from GL with posting memory | status not stated, demoed | [1:48](https://www.youtube.com/watch?v=t_UXxbvgnHY&t=108s) |
 | Fixed asset emissions in journals | generally available (roadmap [Track your carbon footprint for fixed assets](../features/573377.md)), demoed | [4:28](https://www.youtube.com/watch?v=t_UXxbvgnHY&t=268s) |
-| UDR certificate capture | status not stated | [2:02](https://www.youtube.com/watch?v=t_UXxbvgnHY&t=122s) |
+| UDR certificate capture | announced (roadmap [Add EUDR certification information](../features/573251.md)) | [2:02](https://www.youtube.com/watch?v=t_UXxbvgnHY&t=122s) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 

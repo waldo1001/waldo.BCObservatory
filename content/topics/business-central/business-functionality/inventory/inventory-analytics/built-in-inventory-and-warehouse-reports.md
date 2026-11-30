@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.753Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -375,7 +375,7 @@ narrative: generated
 
 > Built-in inventory and warehouse reports in Business Central: availability, valuation, cost and price, sales and purchase order, dimension, expiration, aging, warehouse bin and shipment reports, plus barcode and QR label reports. Answers which report shows what, and which are obsolete.
 
-Path: [Business functionality](../../../business-functionality.md) > [Inventory](../../inventory.md) > [Inventory analytics](../inventory-analytics.md) > Built-in inventory and warehouse reports · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Inventory](../../inventory.md) > [Inventory analytics](../inventory-analytics.md) > Built-in inventory and warehouse reports · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -383,17 +383,17 @@ This section is a catalog of standard reports for inventory and warehouse work. 
 
 The reports fall into a few groups. Stock position and planning: Inventory Availability, Availability Plan Excel, Item Age Composition, Item Expiration - Quantity and Item - ABC Analysis. Valuation and cost: Inventory Valuation, Status report for inventory valuation, Inventory Cost and Price List, Item Charges - Specification, Transaction Detail and the Item Dimensions reports. Orders and trading partners: Order Details, Sales Back Orders, Purchase Orders, Picking List, Customer Sales, Vendor Purchases, Top 10 List, Item Substitutions and Item/Vendor Catalog. Warehouse: Adjustment Bin, Bin List and Shipment Status. Label reports (Item GTIN, Lot No, Reference No., SN) print barcodes and QR codes using Word layouts.
 
-Start with the overview page, then go to the report that matches your question. Check the obsolete reports first: Demand Forecast and Planning Availability should not be used in new work.
+Start with the overview page, then go to the report that matches your question. Note that Demand Forecast and Planning Availability are obsolete and planned for removal.
 
 ## Key points
 
 - Demand Forecast (Obsolete) was marked obsolete in version 27.0 and is planned for removal; Planning Availability is also obsolete and will be removed in a future release.
 - Inventory Valuation shows beginning and closing balances and helps reconcile the inventory subledger to general ledger accounts; the Status report shows valuation as of a given date by entry type.
-- Inventory Availability and Availability Plan Excel combine on-hand stock with supply and demand from sales orders, purchase orders and transfers.
+- Inventory Availability combines on-hand stock with supply and demand from sales orders, purchase orders and transfers; Availability Plan Excel shows item and SKU availability with accumulated gross requirements, scheduled receipts, planned receipts and inventory levels.
 - Order reports: Order Details and Sales Back Orders track shipment dates and overdue lines; Purchase Orders tracks expected receipt dates and overdue back orders; Picking List shows quantities to ship with location and bin.
 - Analysis reports: ABC Analysis classifies items A, B, C by sales contribution; Top 10 List ranks by sales or inventory; Age Composition and Item Expiration find slow-moving or expiring stock.
-- Item Dimensions - Detail and Total break down value entries by dimension levels using analysis view configuration, and Total supports customizable analysis columns.
-- Item GTIN, Lot No, Reference No. and SN label reports print 1D barcodes and QR codes using Word layouts, for receiving, picking and put-away.
+- Item Dimensions - Detail breaks down value entries by dimension levels, and Item Dimensions - Total shows item entry totals by dimension levels with customizable analysis columns; both use analysis view configuration.
+- Item GTIN, Lot No, Reference No. and SN label reports print barcodes and QR codes using Word layouts, used in receiving, picking, put-away, shipping and lot traceability.
 - Warehouse reports: Adjustment Bin (advanced warehouses), Bin List (locations with mandatory bins) and Shipment Status (open source documents by location and bin).
 
 ## Learn pages

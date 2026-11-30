@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011581
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.122Z",
+    "verdict": "approve",
+    "issues": [
+      "Small point: the summary's second sentence starts with 'It', which is a bit vague for an agent reader, but it is accurate.",
+      "Sales Statistics is covered by two key points that could be merged. This is optional."
+    ],
+    "input_hash": "496e1eebf98391ba92d34c4184e3c9cdbf54c7ec1e7474aaf3d13943a4b671cb",
+    "cost_usd": null
   }
 }

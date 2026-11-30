@@ -2,17 +2,17 @@
 id: topic/business-central/business-functionality/inventory/inventory-analytics/legacy-reports-will-be-removed
 type: topic
 title: Legacy reports (will be removed)
-summary: "Legacy inventory analytics reports in Business Central that are marked for removal: Inventory Availability Plan and Item Age Composition - Quantity. It answers what each report shows and how it is configured or filtered."
+summary: "Legacy inventory analytics reports in Business Central that are marked for removal: Inventory Availability Plan and Item Age Composition - Quantity. Use them to learn what each report shows. Item Age Composition - Quantity also covers its aging periods and its location and item filters. Inventory Availability Plan points to an Excel replacement."
 tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.238Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -69,17 +69,17 @@ narrative: generated
 
 # Legacy reports (will be removed)
 
-> Legacy inventory analytics reports in Business Central that are marked for removal: Inventory Availability Plan and Item Age Composition - Quantity. It answers what each report shows and how it is configured or filtered.
+> Legacy inventory analytics reports in Business Central that are marked for removal: Inventory Availability Plan and Item Age Composition - Quantity. Use them to learn what each report shows. Item Age Composition - Quantity also covers its aging periods and its location and item filters. Inventory Availability Plan points to an Excel replacement.
 
-Path: [Business functionality](../../../business-functionality.md) > [Inventory](../../inventory.md) > [Inventory analytics](../inventory-analytics.md) > Legacy reports (will be removed) · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Inventory](../../inventory.md) > [Inventory analytics](../inventory-analytics.md) > Legacy reports (will be removed) · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section holds two older inventory reports that are listed as going to be removed. Both sit under Inventory analytics and describe how inventory data was presented before replacements were offered.
+This section holds two older inventory reports that are listed as going to be removed. Both sit under Inventory analytics.
 
 The Inventory Availability Plan report shows accumulated values such as gross requirements, scheduled receipts and planned receipts, by item and by stockkeeping unit (SKU). The page notes that an Excel replacement is available. The Item Age Composition - Quantity report shows current inventory quantities aged by posting date. You can set the aging periods and filter by location and item. It is described as obsolete.
 
-Start with the page for the report you are working with. If you plan new analysis, check the replacement noted for the availability plan rather than relying on these reports.
+Start with the page for the report you are working with. If you plan new availability analysis, check the Excel replacement noted for the availability plan rather than relying on the legacy report.
 
 ## Key points
 

@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:48:09.176Z"
   flags: []
 generated:
-  at: "2026-11-10T00:51:48.195Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -158,6 +158,7 @@ links:
   features:
     - feature/573255
     - feature/573256
+    - feature/573607
   topics: []
   localizations: []
   videos: []
@@ -243,10 +244,12 @@ features:
     roadmap_ids:
       - "573256"
   - name: Expense management rules
-    status: unclear
+    status: announced
     t: 304
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573607"
   - name: Per diem configuration by location
     status: unclear
     t: 341
@@ -323,10 +326,12 @@ features:
     verified: false
     status_source: video
   - name: Expense management rules
-    status: unclear
+    status: announced
     t: 1227
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573607"
   - name: Expense refundability toggle
     status: unclear
     t: 1365
@@ -498,7 +503,7 @@ The demo covers the non-agent path: setup of expense users, categories, subcateg
 | Expense collection and itemization | status not stated, demoed | [1:38](https://www.youtube.com/watch?v=pjML7lXSsd0&t=98s) |
 | Expense approval workflow | preview (roadmap [AI-Driven Approvals](../features/573255.md)), demoed | [3:54](https://www.youtube.com/watch?v=pjML7lXSsd0&t=234s) |
 | Credit card provider integration | announced (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [3:41](https://www.youtube.com/watch?v=pjML7lXSsd0&t=221s) |
-| Expense management rules | status not stated, demoed | [5:04](https://www.youtube.com/watch?v=pjML7lXSsd0&t=304s) |
+| Expense management rules | announced (roadmap [Set expense spend limits in Expense Management](../features/573607.md)), demoed | [5:04](https://www.youtube.com/watch?v=pjML7lXSsd0&t=304s) |
 | Per diem configuration by location | status not stated, demoed | [5:41](https://www.youtube.com/watch?v=pjML7lXSsd0&t=341s) |
 | Expense payment methods | status not stated, demoed | [7:59](https://www.youtube.com/watch?v=pjML7lXSsd0&t=479s) |
 | Expense categories with itemization controls | status not stated, demoed | [8:30](https://www.youtube.com/watch?v=pjML7lXSsd0&t=510s) |
@@ -514,7 +519,7 @@ The demo covers the non-agent path: setup of expense users, categories, subcateg
 | Expense groups | status not stated | [17:59](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1079s) |
 | Expense subcategories | status not stated, demoed | [18:21](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1101s) |
 | Expense locations | status not stated, demoed | [19:50](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1190s) |
-| Expense management rules | status not stated, demoed | [20:27](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1227s) |
+| Expense management rules | announced (roadmap [Set expense spend limits in Expense Management](../features/573607.md)), demoed | [20:27](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1227s) |
 | Expense refundability toggle | status not stated, demoed | [22:45](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1365s) |
 | Project expense linking | status not stated, demoed | [23:21](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1401s) |
 | Customer billing of expenses | status not stated, demoed | [23:41](https://www.youtube.com/watch?v=pjML7lXSsd0&t=1421s) |

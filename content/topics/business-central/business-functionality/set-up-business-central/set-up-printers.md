@@ -6,12 +6,12 @@ summary: "Printer setup in Business Central: cloud-based printing options (Unive
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.170Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -95,7 +95,7 @@ narrative: generated
 
 > Printer setup in Business Central: cloud-based printing options (Universal Print, email printing, browser printing), how to set up email and Universal Print printers, and how to specify default printers for users and reports. It answers questions about registering printers and choosing which printer is used.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up printers · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up printers · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -109,7 +109,7 @@ Once printers exist, the default printer page explains how to choose which one i
 
 - Cloud printing options are Universal Print, email printing, and browser printing.
 - Email printers need the Send to Email Printer extension. The setup covers paper size selection and print job privacy.
-- Universal Print integration works for Business Central online and on-premises. It needs Azure app registration and printer sharing.
+- Universal Print setup covers Business Central online and on-premises, including Azure configuration, app registration, and printer sharing.
 - Universal Print gives centralized printer management, document conversion, and print job creation.
 - The Universal Print page includes troubleshooting for common access issues.
 - Default printers can be set for all users, a specific user, or a specific report.

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.073Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,7 +136,7 @@ narrative: generated
 
 > Integrating Business Central with Microsoft Fabric covers mirroring Business Central online data into OneLake, administrator setup and monitoring, and other data extraction methods. It also covers Copilot Studio integration through the MCP server. It answers questions about choosing an extraction approach, configuring mirroring, and connecting agents.
 
-Path: [Integration](../integration.md) > Integrating with Microsoft Fabric · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../integration.md) > Integrating with Microsoft Fabric · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 

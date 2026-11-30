@@ -7,12 +7,12 @@ tier: official
 language: en
 system: projects
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.751Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -350,7 +350,7 @@ narrative: generated
 
 > Project management analytics in Business Central covers Power BI project reports, built-in project reports, ad-hoc analysis of project ledger entries, and WIP monitoring. It answers which tool to use for budget, profitability, billing, resource, and progress questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Project management](../project-management.md) > Project management analytics · tier official · system projects · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Project management](../project-management.md) > Project management analytics · tier official · system projects · narrative reviewed (checked by Opus)
 
 ## Overview
 

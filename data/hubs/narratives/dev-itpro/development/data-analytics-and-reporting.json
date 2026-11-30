@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.015097
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.062Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: key point 5 says SetCurrentListSelection and SetPageContext tie embedded Power BI content to page context. The embed page lists these methods only as features next to 'context keywords', so the purpose is inferred. It is a reasonable reading and needs no change.",
+      "Minor: the query overview also lists data analysis mode as a query feature. The narrative already covers data analysis on queries elsewhere, so nothing is lost."
+    ],
+    "input_hash": "9c72886cdfe9dcd5a6ccd9eef9fe3b32043eefc32ba79209c872960d4c3d7e2f",
+    "cost_usd": null
   }
 }

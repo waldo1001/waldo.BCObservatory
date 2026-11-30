@@ -6,12 +6,12 @@ summary: "Deprecated features in Business Central: what has been removed or repl
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.769Z"
   flags: []
 generated:
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -260,7 +260,7 @@ narrative: generated
 
 > Deprecated features in Business Central: what has been removed or replaced in the platform (client, server, database), the application, local versions and tables, plus how code is marked obsolete and the timeline for removal. It answers whether a feature, API, table or tool is deprecated, what replaces it, and when.
 
-Path: Deprecated features · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Deprecated features · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

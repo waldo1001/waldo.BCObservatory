@@ -6,12 +6,12 @@ summary: "Purchase setup in Business Central: Purchases & Payables Setup options
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.979Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -195,7 +195,7 @@ narrative: generated
 
 > Purchase setup in Business Central: Purchases & Payables Setup options, vendor registration, vendor bank accounts, purchasers, priorities, prices and discounts, invoice posting policies, and purchase amount validation. It answers questions about configuring how purchasing and vendor data behave.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up purchase · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up purchase · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -208,12 +208,12 @@ Policy and pricing pages cover invoice posting policies per user, validation of 
 ## Key points
 
 - The overview page lists Purchases & Payables Setup options such as Calc. Inv. Disc. per VAT/Tax ID, Appln. between Currencies, Check Prepmt. when Posting, Prepmt. Auto Update, Ext. Doc. No. Mandatory and Exact Cost Reversing Mandatory.
-- Registering a vendor involves a vendor card, templates, remit-to addresses, order addresses, vendor bank account and an optional self-billing agreement.
+- Registering a vendor involves a vendor card, templates, remit-to addresses, order addresses, a vendor bank account and a self-billing agreement.
 - Vendor priority numbers control the order of vendors in payment suggestions. A blank priority means no prioritization.
 - Invoice posting policy per user can be allowed, mandatory or prohibited for posting sales and purchase invoices together with shipments or receipts.
 - Total amount validation on purchase invoices and credit memos checks that document totals match line totals before posting (2025 release wave 1).
 - Special purchase prices, line discounts and invoice discounts are set per vendor. The pages cover the new pricing experience from 2020 release wave 2 and best price calculation.
-- Vendor bank accounts support a preferred account, an approval workflow, payment journal use, and export of payments to a bank file with AMC Banking 365 Fundamentals Extension.
+- Vendor bank accounts support a preferred account, an approval workflow and payment journal use. They simplify payments when combined with AMC Banking 365 Fundamentals Extension or with export of payments to a bank file.
 - Multiple purchasers can be set up with codes, assigned to vendors, and used as filters in statistics and reports.
 
 ## Learn pages

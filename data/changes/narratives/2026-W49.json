@@ -1,0 +1,22 @@
+{
+  "week": "2026-W49",
+  "input_hash": "f4620e62d5af49239cc5a30177d67de508c871e64770bfc931b468f439ebee41",
+  "text": "Most of the week's changes in BCApps are behaviour-changing fixes, and none are marked as breaking. In subcontracting, #14645 makes the Create Return report filter by purchase order number, so return transfer orders no longer pick up components and WIP from unrelated orders. In warehouse, #14508 changes the Create Pick codeunit so that, with FEFO and no breakbulk, lot availability is counted only from bins with the requested unit of measure. This prevents wrong line splitting and shipment shortages. For inventory, #14427 changes Item Jnl.-Check Line so direct transfers with Shipment and Receipt posting can post when an In-Transit Code is set. The shipment leg now posts to a real in-transit location. For pricing, #14358 fixes Edit in Excel inserts on Price List Lines that failed when a Unit of Measure Code was supplied. The CopyRecTo procedures now use the current record instead of xRec for new lines or OData clients, and the web client is unchanged. #14540 adds read-only troubleshooting session pages to System Application, where users can review saved AI troubleshooting sessions by status. BCQuality gained three guidance articles: #290 on scoping attachment cleanup by document type, #289 on registering workflow events through library extension points, and #279 on testing allowed operations under a changed permission set.",
+  "changes": 8,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.015794000000000002,
+  "at": "2026-11-30T13:33:07.232Z",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:19.231Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: #290's summary says its guidance is for Business Central 29, and the paragraph leaves that out. This is optional context, not an error."
+    ],
+    "input_hash": "f4620e62d5af49239cc5a30177d67de508c871e64770bfc931b468f439ebee41",
+    "cost_usd": 0.064588,
+    "applied": [],
+    "rejected_edits": []
+  }
+}

@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.009311
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.204Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'The three pages follow the usual order of use' and 'when a company does not appear' are mild editorial inferences; the troubleshooting summary speaks of connection and refresh issues (invalid URLs, offline environments, access restrictions, refresh lag), which is close enough.",
+      "Minor: 'The Check Errors action helps find connection problems' infers the purpose of the action from its listing on the troubleshooting page; reasonable but not stated explicitly."
+    ],
+    "input_hash": "10e0599949319eba7bed46c4eb8e9b3e295db143e8fdb95486714009f09b35a2",
+    "cost_usd": null
   }
 }

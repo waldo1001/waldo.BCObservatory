@@ -5,12 +5,12 @@
   "overview": "This section covers the setup tasks needed before you buy from vendors. It starts with an overview of purchasing setup tasks, centered on the Purchases & Payables Setup page and the vendor registration process. Other pages go deeper on single areas.\n\nVendor-related pages cover registering a vendor (vendor card, templates, remit-to addresses, order addresses, self-billing agreement), setting up vendor bank accounts, assigning purchasers to vendors, and giving vendors a priority for payment suggestions.\n\nPolicy and pricing pages cover invoice posting policies per user, validation of purchase amounts on invoices and credit memos, special purchase prices and discounts, and the general prices and discounts setup. Start with the overview page, then move to the page for the specific task. One page, on updating document dates with posting dates, is described only in terms of sales transactions.",
   "key_points": [
     "The overview page lists Purchases & Payables Setup options such as Calc. Inv. Disc. per VAT/Tax ID, Appln. between Currencies, Check Prepmt. when Posting, Prepmt. Auto Update, Ext. Doc. No. Mandatory and Exact Cost Reversing Mandatory.",
-    "Registering a vendor involves a vendor card, templates, remit-to addresses, order addresses, vendor bank account and an optional self-billing agreement.",
+    "Registering a vendor involves a vendor card, templates, remit-to addresses, order addresses, a vendor bank account and a self-billing agreement.",
     "Vendor priority numbers control the order of vendors in payment suggestions. A blank priority means no prioritization.",
     "Invoice posting policy per user can be allowed, mandatory or prohibited for posting sales and purchase invoices together with shipments or receipts.",
     "Total amount validation on purchase invoices and credit memos checks that document totals match line totals before posting (2025 release wave 1).",
     "Special purchase prices, line discounts and invoice discounts are set per vendor. The pages cover the new pricing experience from 2020 release wave 2 and best price calculation.",
-    "Vendor bank accounts support a preferred account, an approval workflow, payment journal use, and export of payments to a bank file with AMC Banking 365 Fundamentals Extension.",
+    "Vendor bank accounts support a preferred account, an approval workflow and payment journal use. They simplify payments when combined with AMC Banking 365 Fundamentals Extension or with export of payments to a bank file.",
     "Multiple purchasers can be set up with codes, assigned to vendors, and used as filters in statistics and reports."
   ],
   "members_used": 10,
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017043
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.979Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 2 calls the self-billing agreement 'optional'. The vendor registration page summary does not say this. Removed.",
+      "Key point 7 says bank file export happens 'with AMC Banking 365 Fundamentals Extension'. The source lists AMC Banking and exporting payments to a bank file as alternatives ('AMC Banking or export payment features'). Split them back into separate items."
+    ],
+    "input_hash": "166a0525c2ca1f472e1eb69d93f12de605c7334d0677d007e93fc48ef0343a47",
+    "cost_usd": null
   }
 }

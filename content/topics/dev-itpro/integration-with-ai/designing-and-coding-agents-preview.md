@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.799Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,7 +204,6 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
-    - video/9zQZHfXK-PQ
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
     - video/MNwTt06ZxwY
@@ -214,17 +213,14 @@ links:
     - video/V4zCPAsYi_Y
     - video/Vq9Nk6_uxmQ
     - video/WFAZLsUTk20
-    - video/WjF_sESaIPo
   posts:
     - post/aardvarklabs-blog/3097
     - post/aardvarklabs-blog/3348
-    - post/aardvarklabs-blog/4198
     - post/bertverbeek-nl/1219
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
     - post/demiliani-com/12644
-    - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
     - post/kauffmann-nl/8436
     - post/yzhums-com/70502
     - post/yzhums-com/74431
@@ -256,8 +252,8 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 12
-  blog: 12
+  video: 10
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -268,7 +264,7 @@ narrative: generated
 
 > Designing and coding agents (preview) covers the Business Central AI development toolkit for designing, prototyping, running and managing custom agents, plus a subtopic on coding agents in AL. It answers questions on instructions, permissions, profiles, tasks, attachments, visibility, export/import and troubleshooting.
 
-Path: [Integration with AI](../integration-with-ai.md) > Designing and coding agents (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Integration with AI](../integration-with-ai.md) > Designing and coding agents (preview) · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -279,7 +275,7 @@ This section is for developers, product owners and consultants who want to build
 - The AI development toolkit is a sandbox for prototyping agents. The Create and activate page covers the design wizard, custom profiles, permissions, the instruction editor and the task playground (version 27.2).
 - Instruction pages cover writing effective instructions (responsibilities, guidelines, instructions), a keyword reference (ask for assistance, request review, reply, write email, memorize, set field, use lookup, invoke action) and best practices.
 - Permissions: an agent's effective permissions are the intersection of the user's and the agent's permissions, so it never exceeds the scheduling user's privileges. Profiles use page customization properties such as ClearActions and ClearLayout.
-- Tasks can be triggered manually from the Agent Tasks page or in code through the Tasks AL API. The API offers GetCustomAgents and IsAgentSession for detecting agent sessions.
+- Tasks can be triggered manually from the Agent Tasks page or in code through the Tasks AL API. In the API, GetCustomAgents (Custom Agent codeunit) returns agent details, and IsAgentSession (Agent Session) detects when code runs in an agent context.
 - Attachments: PDF, PNG and JPG are supported, with file size limits and a 10-page PDF limit. Custom document processing can use Azure AI Document Intelligence with the Agent Task Builder and Agent Task Message Builder codeunits.
 - Iteration uses the Agent Task Log, the page accessibility view of what the agent sees, and instruction version history with comparison and rollback.
 - Agent configurations can be exported and imported as XML between sandbox environments. This covers identity, instructions, permissions and profile.
@@ -331,18 +327,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#231 al-agents-review: derive the target BC version from app.json](../../../changes/bcquality/231.md) (code change): "al-agents-review skill now derives the target Business Central version from app.json"
 - [Step-by-Step Guide: Create Agents in AL Code](../../../posts/aardvarklabs-blog/3097.md) (community post): "Building agents in Business Central AL involves creating setup tables"
 - [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../../../posts/aardvarklabs-blog/3348.md) (community post): "secure AI agents in Business Central by implementing restrictive profiles"
-- [Boosting Software Development with AI: Manage Your Agents](../../../posts/aardvarklabs-blog/4198.md) (community post): "Boosting Software Development with AI: Manage Your Agents"
 - [Agents in Business Central – part 1 – the architecture](../../../posts/bertverbeek-nl/1219.md) (community post): "create custom agents that process tasks asynchronously using an orchestrator architecture"
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "create, configure, and register agents programmatically in Business Central using AL"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "compares agents built directly in Business Central with those created in Copilot Studio"
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../posts/demiliani-com/12644.md) (community post): "debug agent sessions directly from Visual Studio Code"
-- [Can an AI model be brainwashed?](../../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "A compromised agent in Business Central could change vendor bank accounts"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "users build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
-- [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "AI agents with specification context; Agent framework"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "AI Development Toolkit; agent development and design"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "agents; agent configuration; permissions; profiles; instructions"
@@ -352,6 +345,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; yaml configuration"
 - [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Custom agents; agent instructions; agent profiles; permissions; prompt engineering"
 - [What's New: Business Central Agent Instruction History](../../../videos/WFAZLsUTk20.md) (video): "agent instruction history; autosave; version control; instruction playground; download instructions"
-- [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "agent automation; purchase order creation; mailbox monitoring"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

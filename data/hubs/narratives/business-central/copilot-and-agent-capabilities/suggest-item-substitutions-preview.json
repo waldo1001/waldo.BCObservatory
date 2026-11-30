@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.01213
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.256Z",
+    "verdict": "approve",
+    "issues": [
+      "The key point saying the feature 'was linked to the Create product information capability' is vague. The source only lists that capability as a feature of the 'Suggest substitute items with Copilot' page and doesn't say how the two relate. This is acceptable but loosely worded.",
+      "The narrative describes the 'Suggest substitute items with Copilot' page in the past tense. That page's summary is in the present tense, but the FAQ says the feature is retired, so the past tense is a reasonable choice."
+    ],
+    "input_hash": "ee2ad9542905a7c9860b0ae2cd28ea2bd738150fa59b5cab7f1a5d8d33e9d441",
+    "cost_usd": null
   }
 }

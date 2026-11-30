@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.025197
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.835Z",
+    "verdict": "approve",
+    "issues": [
+      "The four report groups (load and capacity, performance, orders and cost, variance) are the writer's own way of organising the reports, not taken from the pages. They are accurate and cover all 16 reports exactly once.",
+      "'Documents every measure in the model' slightly paraphrases the KPIs page summary ('all KPIs and measures'). The meaning is close enough."
+    ],
+    "input_hash": "24c718371d58f7419b80eb64d0ae1c373b2682d12700acd9f830c72eed152443",
+    "cost_usd": null
   }
 }

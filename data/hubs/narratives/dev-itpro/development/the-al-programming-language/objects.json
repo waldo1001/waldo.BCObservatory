@@ -2,7 +2,7 @@
   "hub_id": "topic/dev-itpro/development/the-al-programming-language/objects",
   "input_hash": "5e3576406eaee14a6fbb75b9b6e4720ed763cab88e3c52779d064ec7f574c348",
   "summary": "AL object types in Business Central: codeunits, tables, table extensions, keys, pages and page extensions, page customizations, profiles, queries, reports, XMLports, enums, control add-ins, entitlements and permission sets. Use it for questions on what each object does, its key properties, and how to extend it.",
-  "overview": "This section is the reference for the object types you declare in AL. Each page covers one object type: its purpose, main properties and triggers, and extensibility rules. Data objects include tables, table extensions, table keys, extensible enums, queries and XMLports. Logic and output objects include codeunits and reports.",
+  "overview": "Reference pages for the object types you declare in AL. Each page covers one object type: its purpose, main properties and triggers, and extensibility rules. Data objects include tables, table extensions, table keys, extensible enums, queries and XMLports. Logic and output objects include codeunits and reports. UI objects include pages, page extensions, page customizations, profiles and control add-ins. Security and licensing objects include permission sets, permission set extensions and entitlements.",
   "key_points": [
     "Codeunits hold reusable business logic as procedures and can use an OnRun trigger.",
     "Tables define fields, keys and triggers. Table extensions add fields, keys and trigger code without changing the base table.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.018819
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.880Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview opens with 'This section is the reference...', which is close to the banned 'This hub' wording.",
+      "Overview groups only data objects and logic/output objects and leaves out the UI objects (pages, page extensions, page customizations, profiles, control add-ins) and the security objects (permission sets, permission set extensions, entitlements). This is a gap, not an error.",
+      "Minor framing: table keys are described as part of tables rather than a standalone object type, but the summary and overview list them alongside object types. Acceptable as is."
+    ],
+    "input_hash": "5e3576406eaee14a6fbb75b9b6e4720ed763cab88e3c52779d064ec7f574c348",
+    "cost_usd": null
   }
 }

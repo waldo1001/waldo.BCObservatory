@@ -6,12 +6,12 @@ summary: Compliance in Business Central covers how the application and the onlin
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.094Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -96,7 +96,7 @@ narrative: generated
 
 > Compliance in Business Central covers how the application and the online service meet regulatory and industry requirements. It answers questions about accounting standards, audit trails, certifications, ISO standards, SLA terms, business continuity, and trial features that connect to other Microsoft services.
 
-Path: [Security, privacy, and compliance](../security-privacy-and-compliance.md) > Compliance · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Security, privacy, and compliance](../security-privacy-and-compliance.md) > Compliance · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

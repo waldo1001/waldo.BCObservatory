@@ -6,12 +6,12 @@ summary: "Personalizing Business Central covers how users change the UI to fit t
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.085Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -129,7 +129,7 @@ narrative: generated
 
 > Personalizing Business Central covers how users change the UI to fit their work: moving and hiding fields, changing list layouts, saving list views, bookmarking pages on the Role Center, and where those settings are stored. It also explains why a page may be locked from personalization.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Personalize Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Personalize Business Central · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

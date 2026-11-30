@@ -2,7 +2,7 @@
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2020-release-wave-1",
   "input_hash": "f77eaa60a884c6fa54a3887f7ffe9894d900c66694581cb0dcfd2f4e28f83376",
   "summary": "Business Central 2020 release wave 1 (version 16) on-premises upgrade documentation. It covers upgrade paths from versions 13, 14 and 15, C/AL to AL conversion, table and field migration between extensions, installing version 16 updates, and the upgrade compatibility matrix.",
-  "overview": "This section is for practitioners upgrading on-premises Business Central to 2020 release wave 1 (version 16). The entry page, \"Upgrade to Business Central 2020 Wave 1\", describes the two options: a technical upgrade, or refactoring the application to use the system application. The compatibility matrix helps check valid upgrade paths across versions.\n\nSource-version pages split the work. From version 15 there is a technical upgrade page and a base application upgrade page. From version 14 there are a technical upgrade page, a page for unmodified C/AL applications, and a page for customized C/AL applications moving to the Microsoft base application. Each walks through database conversion, server configuration, extension publishing, tenant synchronization, data upgrade and control add-in upgrade.\n\nCustomized version 14 solutions need extra pages: Txt2Al code conversion from C/AL to AL, the DestinationAppsForMigration setting, and the migration.json pages for moving tables and fields up or down the extension dependency graph. A separate page covers installing version 16 cumulative updates. Start with the entry page, then pick the page that matches your source version and customization level.",
+  "overview": "This section is for practitioners upgrading on-premises Business Central to 2020 release wave 1 (version 16). The entry page, \"Upgrade to Business Central 2020 Wave 1\", describes the two options: a technical upgrade, or refactoring the application to use the system application. The compatibility matrix helps check valid upgrade paths across versions.\n\nSource-version pages split the work. From version 15 there is a technical upgrade page and a base application upgrade page. From version 14 there are a technical upgrade page, a page for unmodified C/AL applications, and a page for customized C/AL applications moving to the Microsoft base application. Common tasks across these pages include database conversion, server configuration, extension publishing or recompilation, tenant synchronization, data upgrade, control add-in upgrade, and task scheduler and encryption management.\n\nCustomized version 14 solutions need extra pages: Txt2Al code conversion from C/AL to AL, the DestinationAppsForMigration setting, and the migration.json pages for moving tables and fields up or down the extension dependency graph. A separate page covers installing version 16 cumulative updates. Start with the entry page, then pick the page that matches your source version and customization level.",
   "key_points": [
     "Upgrade to version 16 is possible from version 13, 14 (Spring 2019) and 15 (2019 release wave 2), by technical upgrade or by refactoring to the system application.",
     "The compatibility matrix lists minimum compatible update versions for upgrade paths, from version 14 onward.",
@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.022097000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.945Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview says each source-version page walks through database conversion, server configuration, extension publishing, tenant synchronization, data upgrade and control add-in upgrade. The summaries don't support that for every page. The version 14 technical upgrade page lists code conversion, extension migration, task scheduler and encryption rather than server configuration or tenant synchronization. The version 15 technical upgrade page doesn't mention control add-ins. I changed the sentence to a softer 'common tasks include' wording.",
+      "Small point: the key point calling a move down the dependency graph 'direct' is only implied by the contrast with the two-stage move up. I kept it because it is reasonable."
+    ],
+    "input_hash": "f77eaa60a884c6fa54a3887f7ffe9894d900c66694581cb0dcfd2f4e28f83376",
+    "cost_usd": null
   }
 }

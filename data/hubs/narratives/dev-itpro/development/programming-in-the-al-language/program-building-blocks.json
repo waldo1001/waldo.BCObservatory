@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012215
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.098Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on internalsVisibleTo is thin: it only says the setting belongs to the access modifier topic. Acceptable, since the source summaries don't describe what the setting does.",
+      "The overview's advice to use System-defined variables 'when working in table, page or report triggers' is a mild inference. The source only says these variables give access to the current record, page or report during code execution. Harmless."
+    ],
+    "input_hash": "34c2830833bc9de8d85af1a157a6e3604c38882abdb2de7ef2ff2d60cddc3e94",
+    "cost_usd": null
   }
 }

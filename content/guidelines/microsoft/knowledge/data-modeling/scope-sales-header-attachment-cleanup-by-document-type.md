@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:58.876Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c6e97223e1933a606dd51d36fd6d797652cd796d
@@ -40,7 +40,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/290
   related:
     - to: object/table/1173
       title: table 1173 "Document Attachment"
@@ -109,6 +110,10 @@ See sample: [`scope-sales-header-attachment-cleanup-by-document-type.bad.al`](ht
 
 - [table 1173 "Document Attachment"](../../../../objects/table/1173.md) (possibly related: a code span names it)
 - [codeunit 1173 "Document Attachment Mgmt"](../../../../objects/codeunit/1173.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#290 Attachment cleanup by document type](../../../../changes/bcquality/290.md), 2026-11-30
 
 ---
 

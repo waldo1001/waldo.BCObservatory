@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:52.650Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -852,17 +852,12 @@ links:
   localizations: []
   videos:
     - video/d4mYltz4Zwg
-    - video/e5Dr3jzCLM8
     - video/HI7VcPzR2OE
     - video/kDixaZFPYE8
     - video/lcpk-gPfGQU
     - video/N_J1HB_fUCM
     - video/pE19K17wpgI
   posts:
-    - post/gerardorenteria-blog/14099
-    - post/gerardorenteria-blog/14103
-    - post/gerardorenteria-blog/14595
-    - post/gerardorenteria-blog/15508
     - post/miljan-rs/908
     - post/thedynamicsexplorer-com/10122
     - post/yzhums-com/73165
@@ -901,8 +896,8 @@ children:
 coverage:
   learn: 258
   code: 523
-  video: 7
-  blog: 7
+  video: 6
+  blog: 3
   guideline: 0
 bc_forms:
   - 1
@@ -1507,15 +1502,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9341 [main][Change Request] Page 8901 - Add empty "layout" to the RoleCenter](../../../changes/bcapps/9341.md) (code change): "Empty layout section added to the Finance Manager Role Center"
 - [#9391 [Master] - Slice 616928: [Expense Management] [App part] Expense Managements Travel Requisitions 💸](../../../changes/bcapps/9391.md) (code change): "Expense Management adds travel requisition support: new API pages"
 - [#9587 Concurrent posting for General Ledger entries](../../../changes/bcapps/9587.md) (code change): "Concurrent posting support for General Ledger entries"
-- [New Application Ideas of Dynamics 365 Business Central (2026 JAN)](../../../posts/gerardorenteria-blog/14099.md) (community post): "Financial management ideas focus on reporting, deferrals, SEPA compliance"
-- [New Application Ideas of Dynamics 365 Business Central (2026 FEB)](../../../posts/gerardorenteria-blog/14103.md) (community post): "Finance ideas cover the German VAT ID validation interface, pausing subscription"
-- [New Application Ideas of Dynamics 365 Business Central (2026 APR)](../../../posts/gerardorenteria-blog/14595.md) (community post): "Ideas address both core functionality improvements and localization needs"
-- [New Application Ideas of Dynamics 365 Business Central (2026 OCT)](../../../posts/gerardorenteria-blog/15508.md) (community post): "Finance and localization ideas focus on e-invoicing and on SEPA and ISO 20022 exports"
 - [Oops, I Did It Again: Reversing G/L Transactions in Business Central](../../../posts/miljan-rs/908.md) (community post): "Reverse Register on the G/L Registers page undoes a whole posted journal batch"
 - [Dynamics 365 Business Central – Month End Accruals for GRNI Purchase Orders and Unposted Purchase Invoices](../../../posts/thedynamicsexplorer-com/10122.md) (community post): "This post explains how to identify and accrue for unposted purchase invoices"
 - [Business Central 2026 release wave 1 (BC28.1): Expense Management module (Manage employee expenses)](../../../posts/yzhums-com/73165.md) (community post): "new native Expense Management module that enables employees to create, submit, and track expense reports"
 - [Introducing: Withholding Taxes (2026 release wave 1)](../../../videos/d4mYltz4Zwg.md) (video): "Withholding Tax Posting Groups Configuration; Vendor Withholding Tax Enablement"
-- [Introducing: Shopify and Dynamics 365 Business Central (2023)](../../../videos/e5Dr3jzCLM8.md) (video): "Financial visibility and reporting; microsoft office integration"
 - [What's New: Financial Management - Overview (2024 release wave 1)](../../../videos/HI7VcPzR2OE.md) (video): "Topics: gl revaluation; currency posting; excel reports; consolidation; collection management"
 - [Expense Agent: Countries and Languages (2026 release wave 1)](../../../videos/kDixaZFPYE8.md) (video): "Multilingual receipt processing; Automatic receipt categorization in local languages"
 - [What's New: Excise Taxes Framework (2025 release wave 2)](../../../videos/lcpk-gPfGQU.md) (video): "Excise Tax Framework; Excise Journal; Excise Tax Registration Transaction Logs"

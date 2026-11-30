@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.848Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -200,7 +200,7 @@ narrative: generated
 
 > Integration of Business Central with Microsoft Power Platform: Power Apps, Power Automate, Power BI, Power Pages on virtual tables, and Copilot Studio. It answers questions on connectors, building apps and flows, embedding and loading Power BI reports, and giving external users access to data.
 
-Path: [Integration](../integration.md) > Integrating with Microsoft Power Platform · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../integration.md) > Integrating with Microsoft Power Platform · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

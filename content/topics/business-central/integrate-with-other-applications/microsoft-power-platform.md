@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.895Z"
   flags: []
 generated:
-  at: "2026-11-15T00:50:59.995Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -170,7 +170,7 @@ narrative: generated
 
 > Microsoft Power Platform integration with Business Central: the connector, Power Apps, Power Automate, Power BI, and Power Pages on Dataverse virtual tables. It answers questions about building apps, flows and reports on Business Central data, and about giving external users access through portals.
 
-Path: [Integrate with other applications](../integrate-with-other-applications.md) > Microsoft Power Platform · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../integrate-with-other-applications.md) > Microsoft Power Platform · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -182,14 +182,14 @@ A separate page covers Power Pages on virtual tables (preview), which lets unlic
 
 ## Key points
 
-- The Business Central connector is the common entry point for Power Apps and Power Automate.
+- Power Apps and Power Automate both work with Business Central data through the Business Central connector.
 - Power Apps: a canvas app can be built on Business Central data through the connector.
 - Power Automate: supports automated and instant flows, and flows can be used in the Business Central client.
 - Power Automate troubleshooting covers failed runs, response size limits and missing web services.
 - Power BI data is exposed through API pages and OData web services; reports are built in Power BI Desktop and can be embedded in Business Central pages.
 - Power BI pages also cover prebuilt apps, licensing, architecture, on-premises connection and report management.
 - Power Pages on virtual tables (preview) gives unlicensed external users access to Business Central online data via Dataverse virtual tables.
-- Power Pages supports anonymous and authenticated access, synthetic relations, lookup columns, basic forms and list/subgrid editing, from 2023 release wave 2 (version 23.1).
+- Power Pages supports anonymous and authenticated access, synthetic relations, lookup columns and basic forms; list and subgrid editing is available from 2023 release wave 2.
 
 ## Subtopics
 

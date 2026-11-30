@@ -4,7 +4,7 @@
   "title": "workflow-library-registration",
   "repo": "microsoft/BCQuality",
   "systems_joined": [],
-  "summary": "Quality rules now guide developers to register workflow libraries through extension points instead of only during installation, preventing data loss during upgrades.",
+  "summary": "Adds a knowledge article with good and bad AL examples explaining that custom workflow events, responses and table relations should be registered through the workflow library extension points. Entries registered only during installation can disappear when Business Central rebuilds the libraries during an upgrade.",
   "key_points": [
     "New guidance explains how to register custom workflow events, responses, and table relations through library extension points",
     "Clarifies that registrations done only at installation time can disappear when Business Central rebuilds libraries during upgrades",

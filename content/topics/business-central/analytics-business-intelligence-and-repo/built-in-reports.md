@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.799Z"
   flags: []
 generated:
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -616,7 +616,7 @@ narrative: generated
 
 > Built-in reports in Business Central: the Report Explorer and report overviews, plus reports for finance, fixed assets, sales, purchasing, projects, assembly, manufacturing and service. It also covers the Notification Email report and report generation telemetry. It answers which reports exist for an area and how to analyze activity with them.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Built-in reports · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Built-in reports · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 

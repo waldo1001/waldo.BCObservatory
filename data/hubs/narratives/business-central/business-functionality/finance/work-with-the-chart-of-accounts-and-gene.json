@@ -10,7 +10,7 @@
     "G/L budgets: any period, multiple versions and dimensions, with Excel export and import and budgeted versus actual analysis.",
     "Revaluation: adjust foreign-currency G/L balances with source currency tracking, posting realized and unrealized gains and losses, with additional reporting currency support.",
     "Review and analysis: review policies and reviewed identifiers speed up month-end reconciliation; the G/L Registers page and analysis mode help trace entries.",
-    "Corrections: use the Reverse Transaction action for G/L entries, or Undo Receipt and Undo Return Shipment for unposted receipts and shipments.",
+    "Corrections: use the Reverse Transaction action for G/L entries, and the Undo Receipt and Undo Return Shipment actions for receipts and return shipments.",
     "Audit export: the Audit File Export extension produces SIE, FEC and SAF-T files with G/L account mapping, data quality checks and zip output."
   ],
   "members_used": 12,
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017897
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.958Z",
+    "verdict": "fix",
+    "issues": [
+      "Corrections key point repeats the source summary's wording that Undo Receipt and Undo Return Shipment apply to 'unposted' receipts and shipments. These actions work on posted documents, so the qualifier could mislead agents. I removed it rather than add a claim the source summaries don't support.",
+      "All other claims in the summary, overview and key points match the page summaries and features. That includes the allocation methods, deferral templates, budget versions with Excel import and export, source currency revaluation with ACY, review policies, G/L Registers and analysis mode, and the SIE, FEC and SAF-T audit export."
+    ],
+    "input_hash": "2d2c0b991cef2bce9175406c0bf8044c3afb828e2dbf15469b8f170c0742ca3c",
+    "cost_usd": null
   }
 }

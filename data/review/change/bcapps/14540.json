@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/14540",
+  "input_hash": "7540a5d5b0f26bda21f1755e3eece215a73cb2ec9ce0fed7c7e79e3f9a9959ad",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-11-30T15:07:53.891Z",
+  "issues": [
+    "Summary and key points match the description: a read-only list and card, the default InProgress/AwaitingUser filter, the Show All and Show Active actions, and Concluded sessions hidden by default.",
+    "Minor: the PR says the owner name is shown only when readable. Acceptable as written."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020622,
+    "changes_in_call": 6
+  }
+}

@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1477 code changes in the knowledge base, 2026-07-07 to 2026-11-29, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1482 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T10:37:49.603Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c6c7f0254f6a7624b988e3b67f8641be72e74138f23ea1e9c12e50e0266a9156
+  input_hash: 4ad7613800650c1ecbba677396ab618b41f4194b7839be4ffa552d06fc9c4eb4
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1512,40 +1512,45 @@ links:
     - change/bcapps/14650
     - change/bcapps/13200
     - change/bcapps/14598
+    - change/bcapps/14508
+    - change/bcapps/14645
+    - change/bcapps/14427
+    - change/bcapps/14358
+    - change/bcapps/14540
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1477
+item_count: 1482
 footprint:
   systems:
     - id: development
-      weight: 663
+      weight: 665
     - id: finance
       weight: 578
     - id: integration
       weight: 449
     - id: inventory
-      weight: 286
+      weight: 288
     - id: sales
       weight: 264
     - id: manufacturing
-      weight: 212
+      weight: 214
   topics:
     - id: bc30
-      weight: 1341
+      weight: 1343
     - id: main
-      weight: 1341
+      weight: 1343
     - id: fix
-      weight: 926
+      weight: 930
     - id: feature
-      weight: 412
+      weight: 413
     - id: bc29
-      weight: 136
+      weight: 139
     - id: releases/29.x
-      weight: 136
+      weight: 139
     - id: refactor
       weight: 58
     - id: performance
@@ -1581,12 +1586,12 @@ footprint:
       weight: 18
   features: []
 first_item: "2026-07-07"
-last_item: "2026-11-29"
+last_item: "2026-11-30"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1477 code changes in the knowledge base, 2026-07-07 to 2026-11-29, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1482 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1594,12 +1599,12 @@ last_item: "2026-11-29"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (663) | bc30 (1341) | codeunit Gen. Jnl.-Post Line (36) |
-| finance (578) | main (1341) | page Expense Agent Setup Wizard (27) |
-| integration (449) | fix (926) | table Expense Report Header (24) |
-| inventory (286) | feature (412) | table Expense Report Line (22) |
-| sales (264) | bc29 (136) | codeunit Expense Report-Post (20) |
-| manufacturing (212) | releases/29.x (136) | permissionset Expense Agent - Objects (20) |
+| development (665) | bc30 (1343) | codeunit Gen. Jnl.-Post Line (36) |
+| finance (578) | main (1343) | page Expense Agent Setup Wizard (27) |
+| integration (449) | fix (930) | table Expense Report Header (24) |
+| inventory (288) | feature (413) | table Expense Report Line (22) |
+| sales (264) | bc29 (139) | codeunit Expense Report-Post (20) |
+| manufacturing (214) | releases/29.x (139) | permissionset Expense Agent - Objects (20) |
 |  | refactor (58) | permissionset Expense Management - Objects (20) |
 |  | performance (39) | table Expense Agent Setup (20) |
 |  | codeunit gen. jnl.-post line (30) | table Expense (19) |
@@ -1612,10 +1617,15 @@ last_item: "2026-11-29"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 595
+- 2026-Q4: **************************************** 600
 
 ## Most recent
 
+- [#14540 Add read-only troubleshooting session pages](../changes/bcapps/14540.md) (2026-11-30)
+- [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](../changes/bcapps/14358.md) (2026-11-30)
+- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../changes/bcapps/14427.md) (2026-11-30)
+- [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../changes/bcapps/14645.md) (2026-11-30)
+- [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../changes/bcapps/14508.md) (2026-11-30)
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../changes/bcapps/14598.md) (2026-11-29)
 - [#13200 [Backport 29.x] Batch SCM extensibility requests](../changes/bcapps/13200.md) (2026-11-27)
 - [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../changes/bcapps/14650.md) (2026-11-27)
@@ -1631,10 +1641,5 @@ Items per quarter, oldest first:
 - [#14448 [main] Fix ELSTER UStVA 2026 XML export](../changes/bcapps/14448.md) (2026-11-27)
 - [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../changes/bcapps/14284.md) (2026-11-27)
 - [#14623 Allow agent eval suites to run on a selected model from UI](../changes/bcapps/14623.md) (2026-11-27)
-- [#14241 [Expense Agent] Fix corporate card data integrity](../changes/bcapps/14241.md) (2026-11-27)
-- [#14499 Job Queue: resume interrupted finalization on task retry](../changes/bcapps/14499.md) (2026-11-27)
-- [#14485 [Job Queue] Apply Job Timeout to tasks re-created by the dispatcher](../changes/bcapps/14485.md) (2026-11-27)
-- [#14578 Improve Business Skills list actions and content authoring](../changes/bcapps/14578.md) (2026-11-27)
-- [#14420 [Main]-Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../changes/bcapps/14420.md) (2026-11-27)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

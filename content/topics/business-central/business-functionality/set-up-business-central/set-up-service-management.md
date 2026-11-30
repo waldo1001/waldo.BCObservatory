@@ -7,12 +7,12 @@ tier: official
 language: en
 system: service
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.911Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -163,7 +163,7 @@ narrative: generated
 
 > Service management setup in Business Central covers service items, fault reporting, pricing, contracts, resource allocation, work hours, statuses, loaners, standard service codes and troubleshooting guidelines. It answers how to configure each part before processing service orders. The overview page notes the Premium experience is required.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up service management · tier official · system service · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up service management · tier official · system service · narrative reviewed (checked by Opus)
 
 ## Overview
 

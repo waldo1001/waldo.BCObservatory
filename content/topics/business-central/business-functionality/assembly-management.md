@@ -7,12 +7,12 @@ tier: official
 language: en
 system: assembly
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.816Z"
   flags: []
 generated:
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -271,7 +271,7 @@ narrative: generated
 
 > Assembly management in Business Central covers assembly orders, assembly BOMs, assemble-to-order and assemble-to-stock processes, posting and undo, cost flow, and related sales scenarios. It answers how-to and design questions about building items from components and resources, and selling them.
 
-Path: [Business functionality](../business-functionality.md) > Assembly management · tier official · system assembly · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Assembly management · tier official · system assembly · narrative reviewed (checked by Opus)
 
 ## Overview
 

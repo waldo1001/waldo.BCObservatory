@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.770Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -325,9 +325,7 @@ links:
     - video/4IumfDNN8GU
     - video/5E6ikveL6N0
     - video/5zXQ_aIT03s
-    - video/8VRtBLNAOiI
     - video/NPhOSQTheXw
-    - video/P1V4jy08YM8
     - video/XJ0JHHQ7GzA
   posts:
     - post/yzhums-com/67740
@@ -345,7 +343,7 @@ children: []
 coverage:
   learn: 26
   code: 88
-  video: 7
+  video: 5
   blog: 1
   guideline: 0
 bc_forms:
@@ -452,15 +450,11 @@ narrative: generated
 
 > Finance setup in Business Central: chart of accounts, posting groups, payment terms and methods, VAT and other taxes, currencies, fiscal periods, collections (reminders, finance charges), Intrastat, cash flow and financial reports. It answers how to configure each area and which settings control posting and calculation.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up finance · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up finance · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers the accounting configuration that Business Central needs before and during financial operations. It has no subtopics. All pages are peers, and each explains one setup task, such as the chart of accounts, posting groups, payment terms, VAT, currencies or accounting periods.
-
-The page "Set up financial processes" works as the entry point. It lists the core finance setup tasks with links to the related articles. A sensible order is the chart of accounts, posting groups, accounting periods and fiscal years, then payment terms and methods. After that come VAT and other taxes, currencies, and the collections and reporting features.
-
-Other pages cover narrower needs. These include cash customers, invoice rounding, payment tolerances, allocation keys in recurring general journals, source and reason codes for audit trails, Intrastat, excise tax, withholding tax, cash flow analysis, and financial reports built from row and column definitions with account categories.
+This section covers the accounting configuration in Business Central. It has no subtopics. All pages are peers, and each explains one setup task, such as the chart of accounts, posting groups, payment terms and methods, VAT, currencies or accounting periods and fiscal years.\n\nThe page \"Set up financial processes\" works as the entry point. It gives a table of the core finance setup tasks with links to the related articles, covering areas such as the chart of accounts, posting groups, payment terms, VAT, currencies, fiscal periods and financial reporting.\n\nOther pages cover narrower needs. These include cash customers, invoice rounding, payment tolerances, allocation keys in recurring general journals, source and reason codes for audit trails, reminders and finance charges, Intrastat, excise tax, withholding tax, cash flow analysis, and financial reports built from row and column definitions with account categories.
 
 ## Key points
 
@@ -469,9 +463,9 @@ Other pages cover narrower needs. These include cash customers, invoice rounding
 - Payment terms use date formulas for due dates and discounts. Payment methods can be set as defaults per customer or vendor and overridden per document.
 - Payment tolerance and payment discount tolerance can be set by amount and percentage, with a warning notification and blocking per customer or vendor.
 - Currency topics: additional reporting currency (ACY), exchange rate updates (manual or by rate service), and applying entries across currencies with rounding accounts.
-- Collections setup: reminder terms and levels, fees and interest, finance charge terms, multiple interest rates, and automated create/issue/send reminders through job queue entries.
-- Tax setup: VAT (posting groups, registration numbers, clauses, version 23.1), unrealized VAT for cash-based accounting, VAT number validation through VIES, withholding tax, excise tax (version 29) and Intrastat (2022 release wave 2).
-- Reporting and analysis: financial reports from row and column definitions and account categories (2025 release wave 1), cash flow analysis, and fiscal year and period controls.
+- Collections setup: reminder terms and levels, fees and interest, finance charge terms, multiple interest rates, and automation that creates, issues and sends reminders through job queue entries.
+- Tax setup: VAT (posting groups, registration numbers, clauses), unrealized VAT for cash-based accounting, VAT number validation through VIES, withholding tax, excise tax and Intrastat. Version tags on these pages: VAT 23.1, excise tax 29, Intrastat 2022 release wave 2.
+- Reporting and analysis: financial reports from row and column definitions and account categories (page tagged 2025 release wave 1), cash flow analysis, and fiscal year and period controls.
 
 ## Learn pages
 
@@ -530,9 +524,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How to Use Posting Groups in Business Central (2025)](../../../../videos/4IumfDNN8GU.md) (video): "How to Use Posting Groups in Business Central"
 - [Comparing Posting Accounts and Posting Groups Between Dynamics GP and Dynamics Business Central](../../../../videos/5E6ikveL6N0.md) (video): "Posting groups; posting accounts; default posting accounts; business posting groups"
 - [Control When People Can Post to the General Ledger](../../../../videos/5zXQ_aIT03s.md) (video): "Control When People Can Post to the General Ledger. Topics: posting control; general ledger setup"
-- [Introducing: Self-Billing Invoices (2026 release wave 1)](../../../../videos/8VRtBLNAOiI.md) (video): "vendor setup; invoicing process; number series; report selection"
 - [How to Set Up Sales Tax in Business Central (2025)](../../../../videos/NPhOSQTheXw.md) (video): "Sales tax setup; tax groups; tax area codes; tax calculation"
-- [Expense Agent: Configuration (2026 release wave 1)](../../../../videos/P1V4jy08YM8.md) (video): "configuration wizard; approval workflow; posting groups; mileage expenses"
 - [Comparing Posting Accounts and posting groups between Dynamics SL and Dynamics 365 Business Cent](../../../../videos/XJ0JHHQ7GzA.md) (video): "posting groups; posting setup; general posting setup; business posting groups; product posting groups"
 
 ## Business Central pages and reports

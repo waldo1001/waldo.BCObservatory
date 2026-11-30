@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.910Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -214,8 +214,7 @@ links:
   videos:
     - video/9g1vwaXmy2s
     - video/fy96_jdL1PQ
-  posts:
-    - post/yzhums-com/71758
+  posts: []
   guidelines: []
 learn_toc_path:
   - Analytics, business intelligence, and reporting
@@ -229,7 +228,7 @@ coverage:
   learn: 14
   code: 84
   video: 2
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 25
@@ -324,7 +323,7 @@ narrative: generated
 
 > KPIs, dashboards, and financial reports in Business Central: how to build financial reports from row and column definitions and account categories, how to use KPIs to track business goals, and how to use Power BI with Business Central data. It answers setup, reporting, and Power BI app questions.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > KPIs, dashboards, and financial reports · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > KPIs, dashboards, and financial reports · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -341,7 +340,7 @@ Two subtopics cover Power BI. One covers getting Business Central data into Powe
 - Financial reports analyze general ledger accounts and compare them against budgets.
 - Financial reports are built from row definitions and column definitions that use G/L account categories.
 - Prerequisites for financial reports include a chart of accounts structure, dimensions, and G/L budgets.
-- A financial report can be created from scratch or by copying an existing one (2025 release wave 1 page).
+- A financial report can be created from scratch or by copying an existing one.
 - Power BI content can be embedded in Business Central pages, and Power BI Goals can track KPIs.
 - Power BI template apps support a fiscal, standard, or week-based calendar, and cover installation, back links to source data, licensing, and refresh.
 
@@ -360,7 +359,6 @@ Two subtopics cover Power BI. One covers getting Business Central data into Powe
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)](../../../posts/yzhums-com/71758.md) (community post): "Item Statistics page that provides financial and performance metrics for items"
 - [What's Cooking in Business Central: Financial Report Scheduling](../../../videos/9g1vwaXmy2s.md) (video): "financial report scheduling; recurring schedules; export to excel"
 - [Episode 520: Reports, Dashboards, and Scorecards: A Complete Guide to Reporting in Business Central](../../../videos/fy96_jdL1PQ.md) (video): "reporting capabilities; training strategy; user adoption; learning management"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-23T00:57:36.324Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -480,7 +480,6 @@ links:
   localizations: []
   videos:
     - video/bvGdaxC3sq8
-    - video/n4qog_IpKqw
   posts: []
   guidelines: []
   changes:
@@ -498,7 +497,7 @@ children:
 coverage:
   learn: 77
   code: 164
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -790,7 +789,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9281 Add read isolation support to Isolated Storage Management](../../changes/bcapps/9281.md) (code change): "Isolated Storage Management codeunit now provides Get method overloads"
 - [#9291 Add [NonDebuggable] to Cryptography Management encrypt/decrypt procedures](../../changes/bcapps/9291.md) (code change): "Cryptography Management system application now marks all encryption and decryption procedures"
 - [Introducing: Contoso Demo Tool (2023 release wave 2)](../../videos/bvGdaxC3sq8.md) (video): "demo data; contoso; demo modules; rapid start package"
-- [BCTalent Stories: Navitrans](../../videos/n4qog_IpKqw.md) (video): "Microsoft Reskilling Program"
 
 ## Business Central pages and reports
 

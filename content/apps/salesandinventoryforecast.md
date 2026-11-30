@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 86106481041936a141f9ac51522f37f9b7dcefd67c4925440fc8f05061df6ad6
+  input_hash: af49d7f28adbbeef8b83180c6f8d8a0a036c532a705da1172dcaded2bb3834df
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SalesAndInventoryForecast/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SalesAndInventoryForecast/app
     title: src/Apps/W1/SalesAndInventoryForecast/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -172,4 +172,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 46656 | [D365 BASIC ISV - Sales and Inventory Forecast](../objects/permissionsetextension/46656.md) |  |
 | 48056 | [INTELLIGENT CLOUD - Sales and Inventory Forecast](../objects/permissionsetextension/48056.md) |  |
 
-Source: [src/Apps/W1/SalesAndInventoryForecast/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/SalesAndInventoryForecast/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SalesAndInventoryForecast/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SalesAndInventoryForecast/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

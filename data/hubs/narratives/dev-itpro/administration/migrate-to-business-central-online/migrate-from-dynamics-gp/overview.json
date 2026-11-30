@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.023799999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.190Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'The GP Company Migration Configuration page controls what is migrated' slightly stretches the source, which only says that the migrated data is configured through that page. It is acceptable as written.",
+      "Minor: 'Azure Data Factory is part of the migration integration' reads awkwardly. The source only lists 'Azure Data Factory integration' as a feature, so the claim is supported but tells the reader little.",
+      "Minor: the closing reading-order advice ('Start with the migration overview...') is editorial guidance, not a sourced fact. It is harmless."
+    ],
+    "input_hash": "a87e3aef819767889c506f2bab5b627c4e6b76f2f3de0a7b67262d07384eb676",
+    "cost_usd": null
   }
 }

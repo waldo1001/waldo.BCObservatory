@@ -6,12 +6,12 @@ summary: "The Try section covers starting and managing a Business Central free t
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.060Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -108,7 +108,7 @@ narrative: generated
 
 > The Try section covers starting and managing a Business Central free trial: signing up, extending the trial, the trial FAQ, moving to a paid subscription, first setup tasks, and fixing self-service sign-up problems. It answers questions about trial length, sample data, and sign-up errors.
 
-Path: [Get started](../get-started.md) > Try · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Try · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

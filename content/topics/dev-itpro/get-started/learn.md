@@ -6,12 +6,12 @@ summary: "Learn material for getting started with Business Central: a business f
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.107Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -128,7 +128,7 @@ narrative: generated
 
 > Learn material for getting started with Business Central: a business functionality overview, application design details, process walkthroughs, Contoso Coffee demo data, and partner resources. It answers questions about what the product covers, how to practice tasks, and where partners find resources and communities.
 
-Path: [Get started](../get-started.md) > Learn · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Learn · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: manufacturing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.701Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -365,8 +365,7 @@ links:
   videos:
     - video/6NuJOL8DEqA
     - video/HvgGcTnYo9g
-  posts:
-    - post/olofsimren-com/3865
+  posts: []
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -382,7 +381,7 @@ coverage:
   learn: 48
   code: 52
   video: 2
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 5802
@@ -445,7 +444,7 @@ narrative: generated
 
 > Manufacturing analytics in Business Central: the Power BI Manufacturing app, built-in production reports, obsolete reports and how to view load against capacity on work and machine centers. It answers what each report or KPI shows and how to analyze utilization, capacity and production time.
 
-Path: [Business functionality](../../business-functionality.md) > [Manufacturing](../manufacturing.md) > Manufacturing analytics · tier official · system manufacturing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Manufacturing](../manufacturing.md) > Manufacturing analytics · tier official · system manufacturing · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -458,9 +457,9 @@ The page on viewing load on work and machine centers explains load versus capaci
 ## Key points
 
 - Entry page names the analysis options: Power BI app, manufacturing KPIs, list page data analysis, Open in Excel, built-in reports and barcode printing for finished goods.
-- The Power BI Manufacturing app has 19 pages covering its semantic model, KPIs, measures and reports for production orders, capacity, work centers, machine centers, scrap, WIP and variances.
-- Built-in production reports (16 pages) cover costing, BOM structure, capacity, shortages, WIP, subcontracting, shop floor documents and labels.
-- Obsolete reports (11 pages) include Detailed Calculation, cost share, BOM compare, Prod. Order - Calculation, and machine and work center list and load reports; pages say what replaced them.
+- The Power BI Manufacturing app subtopic (19 documentation pages) covers the app, its semantic model, KPIs and measures, and reports for production orders, capacity, work centers, machine centers, scrap, WIP and variances.
+- The built-in production reports subtopic (16 pages) covers costing, BOM structure, capacity, shortages, WIP, subcontracting, shop floor documents and labels, with filters and report numbers where given.
+- The obsolete reports subtopic (11 pages) covers reports marked for removal, including Detailed Calculation, cost shares, BOM compare, Prod. Order - Calculation, and machine and work center list and load reports. Each page says what replaced the report.
 - Load is work assigned from production orders; capacity is what resources can perform. You can compare the two to find bottlenecks.
 - Load can be viewed by period, as net change or as balance at date, and from the work center task list.
 - The load page also covers scheduling conflicts, capacity constrained resources and finite capacity scheduling.
@@ -481,7 +480,6 @@ The page on viewing load on work and machine centers explains load versus capaci
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central Case Study: How World Emblem Automated High-Volume Manufacturing Processes](../../../../posts/olofsimren-com/3865.md) (community post): "Automated warehouse routing and order decisions that previously required manual tribal knowledge"
 - [What's New: Manufacturing Analytics (Updated Power BI App) Electronic Documents(2025 release wave 1)](../../../../videos/6NuJOL8DEqA.md) (video): "manufacturing analytics; updated reports; work center load; expected capacity"
 - [Bartek Ingredients Inc.](../../../../videos/HvgGcTnYo9g.md) (video): "Production reporting and analytics; Workflow automation for order processing; AI-assisted demand planning"
 

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014361
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.961Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the troubleshooting page is for when inspections are not created or lots are not blocked as expected. The source lists topics such as generation rules and lot blocking, not these specific symptoms, so this is slightly inferred but reasonable.",
+      "The overview's statement that the pages follow the life of an inspection is the writer's own framing. It is harmless."
+    ],
+    "input_hash": "225f6c18c315b92bbabe00790441cf9e9c1c984e59b319d98ea04305e7456882",
+    "cost_usd": null
   }
 }

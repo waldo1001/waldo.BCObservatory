@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sales
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.784Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -290,7 +290,7 @@ narrative: generated
 
 > Power BI Sales app in Business Central: the app's report catalog, the semantic model behind it, and the sales KPIs and measures. It answers questions about what each sales report shows, which metrics it uses, and who it is for.
 
-Path: [Business functionality](../../../business-functionality.md) > [Sales](../../sales.md) > [Sales analytics](../sales-analytics.md) > Power BI Sales app · tier official · system sales · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Sales](../../sales.md) > [Sales analytics](../sales-analytics.md) > Power BI Sales app · tier official · system sales · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -306,8 +306,8 @@ Start with the Power BI Sales app page and the Sales Overview report. Then use t
 - The semantic model uses a Star Schema. Fact tables hold opportunities, sales orders, invoices and credit memos. Dimension tables hold customers, items, projects and resources.
 - Trend reports: Moving Annual Total gives a rolling 12-month total compared with the previous period. Moving Average uses a 30-day window. Period-Over-Period compares fiscal periods.
 - Sales Forecasting predicts the next three months from historical data. It can be split by customer, item, salesperson or document type, and it shows a confidence interval.
-- Breakdown reports (customer, item, location, salesperson) share metrics such as Sales (LCY), Adjusted Cost (LCY), Adjusted Profit (LCY) and Adjusted Profit Margin.
-- Customer Retention Overview and History track New, Lost, Returning and Recovered customers over time.
+- The Sales by Customer, Item and Location reports share Sales (LCY), Adjusted Cost (LCY), Cost Amount Non-Inv, Adjusted Profit (LCY) and Adjusted Profit Margin. Sales by Salesperson adds Estimated Value.
+- Customer Retention History compares New, Lost, Returning, Recovered and Temporarily Lost customers over time. Customer Retention Overview shows retention over time, new and returning customers, loyalty sales and sales by location.
 - Sales Overview shows outstanding orders, shipped-not-invoiced orders, unposted invoices and top customers. Opportunity, Quote and Return Order reports cover the pipeline and returns.
 - The Sales KPIs and measures page documents how KPIs are calculated and which data they come from, including Pareto analysis, return rates and opportunity tracking.
 

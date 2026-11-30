@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.023488000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.867Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the reports draw on 'ledger entries'; the sources mention posted consumption, capacity entries and output (Production Order - WIP), so this is a loose but acceptable generalization.",
+      "Key points leave out Prod. Order - Detailed Calc., Prod. Order - Precalc. Time and Item - Able to Make (Timeline). The overview covers them, so this is acceptable."
+    ],
+    "input_hash": "fb6b8701b83d7b4e993c914abecb153328a96254d8aa54fd9c237480be1b2bcb",
+    "cost_usd": null
   }
 }

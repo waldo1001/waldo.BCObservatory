@@ -7,12 +7,12 @@ tier: official
 language: en
 system: service
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.731Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -420,7 +420,7 @@ narrative: generated
 
 > Service management reports in Business Central: reference pages for each report on service contracts, service orders, service items, profitability, resource load and printable service documents. Use it to find what a given report shows, which fields it lists, and what it is for.
 
-Path: [Business functionality](../../../business-functionality.md) > [Service management](../../service-management.md) > [Service management analytics](../service-management-analytics.md) > Service management reports · tier official · system service · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Service management](../../service-management.md) > [Service management analytics](../service-management-analytics.md) > Service management reports · tier official · system service · narrative reviewed (checked by Opus)
 
 ## Overview
 

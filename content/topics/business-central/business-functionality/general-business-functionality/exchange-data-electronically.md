@@ -6,12 +6,12 @@ summary: "Electronic data exchange in Business Central: the Data Exchange Framew
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.834Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -266,7 +266,7 @@ narrative: generated
 
 > Electronic data exchange in Business Central: the Data Exchange Framework, data exchange definitions, electronic documents (PEPPOL), OCR, bank file import and export, SEPA credit transfer and direct debit, and bank feeds. It answers setup and field-mapping questions for exchanging data with partners, banks and services.
 
-Path: [Business functionality](../../business-functionality.md) > [General business functionality](../general-business-functionality.md) > Exchange data electronically · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [General business functionality](../general-business-functionality.md) > Exchange data electronically · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:47.678Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -369,6 +369,7 @@ links:
     - post/nataliekarolak-com/3653
     - post/nataliekarolak-com/4184
     - post/yzhums-com/65768
+    - post/yzhums-com/70129
     - post/yzhums-com/70325
     - post/yzhums-com/77663
   guidelines: []
@@ -402,7 +403,7 @@ coverage:
   learn: 340
   code: 37
   video: 4
-  blog: 6
+  blog: 7
   guideline: 0
 bc_forms:
   - 16
@@ -505,6 +506,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Docs: What’s new in BC 27 for developers](../../../posts/nataliekarolak-com/3653.md) (community post): "introduces new AL methods, properties, and features for developers"
 - [Using Substring to replace CopyStr](../../../posts/nataliekarolak-com/4184.md) (community post): "Using Substring to replace CopyStr for improved code readability"
 - [Dynamics 365 Business Central: A simple Date Formula testing tool](../../../posts/yzhums-com/65768.md) (community post): "Date Formula testing tool for Dynamics 365 Business Central helps developers"
+- [Dynamics 365 Business Central: How to check if the time zone supports daylight saving time (DST) via AL](../../../posts/yzhums-com/70129.md) (community post): "how to check whether a time zone supports daylight saving time (DST) in Business Central using AL code"
 - [Dynamics 365 Business Central: How to split a string on a fixed character (delimiter or separator) via AL](../../../posts/yzhums-com/70325.md) (community post): "String splitting in AL using the Text.Split method to parse delimited data"
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../../../posts/yzhums-com/77663.md) (community post): "GetPaddedString pads strings by adding a character to reach a target length"
 - [... but can it play DOOM? (In Business Central)](../../../videos/a8W1x0xwkv4.md) (video): "AL development; user control host; typescript; webgl rendering; javascript interop"

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 74b69bfae0e04191ae998c3ffe372c1b7b736602a6c5e3e95bce6674a881c24e
+  input_hash: 1628ab738b8b0b4c4f58121de70b801e51127359ff532e223ae4c77a1905c0f6
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Email%20-%20Microsoft%20365%20Connector/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/Email%20-%20Microsoft%20365%20Connector/app
     title: src/Apps/W1/Email - Microsoft 365 Connector/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -100,4 +100,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |---|---|---|
 | 4503 | [Email Conn. - Objects](../objects/permissionset/4503.md) | Email Microsoft 365 Connector - Objects |
 
-Source: [src/Apps/W1/Email - Microsoft 365 Connector/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/Email%20-%20Microsoft%20365%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Email - Microsoft 365 Connector/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/Email%20-%20Microsoft%20365%20Connector/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

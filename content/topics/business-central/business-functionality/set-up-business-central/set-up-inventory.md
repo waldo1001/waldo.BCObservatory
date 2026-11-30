@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -146,6 +146,7 @@ links:
     - change/bcapps/11155
     - change/bcapps/12124
     - change/bcapps/14147
+    - change/bcapps/14427
     - change/bcapps/14432
     - change/bcapps/9933
 learn_toc_path:
@@ -192,15 +193,15 @@ narrative: generated
 
 > Inventory setup in Business Central: general inventory parameters, item cards and item types, copying items, units of measure, SKUs, locations, categories, item pictures and responsibility centers. It answers how to configure inventory and register items before trading.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up inventory · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up inventory · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers the setup work needed before you manage inventory. It starts with company-wide policies on the Inventory Setup page, such as automatic cost posting, cost adjustment, the default costing method and concurrent posting. The "Setting up inventory" page gives the overview and links the other tasks.
+This section covers the setup work needed before you manage inventory. It starts with company-wide policies on the Inventory Setup page, such as automatic cost posting, cost adjustment, the default costing method and concurrent posting. The "Setting up inventory" page gives the overview and links the other tasks. It also mentions report selections for warehouse activities and costing.
 
 Most pages deal with items. You can learn the three item types (Inventory, Non-Inventory, Service), create item cards, and copy existing items to save time. You can also set up units of measure, organize items in categories with attributes, and bulk import pictures from a ZIP file. Item cards also cover templates, substitutions, pricing, replenishment and vendors.
 
-The remaining pages cover where and how inventory is held. Locations define warehouses and distribution centers with bins, zones and transfer routes. Stockkeeping units hold variant and location-specific data. Responsibility centers split administration across users and locations. A sensible order is: general inventory setup, locations, item types and item cards, then the optional pages.
+The remaining pages cover where and how inventory is held. Locations define warehouses and distribution centers with bins, zones and transfer routes. Stockkeeping units hold variant and location-specific data. Responsibility centers split administration across users and locations.
 
 ## Key points
 
@@ -239,6 +240,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11155 Fix missing default item journal batch in Contoso Inventory setup](../../../../changes/bcapps/11155.md) (code change): "Inventory's default item journal batch is now created with its template"
 - [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../../changes/bcapps/12124.md) (code change): "Prevent default-bin assignment for drop shipments during validation"
 - [#14147 Fix reactivated direct transfer and BEANS issues](../../../../changes/bcapps/14147.md) (code change): "direct transfer orders now use the posting mode from their transfer route"
+- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14427.md) (code change): "allowing the shipment leg to post to a real in-transit location instead of requiring a blank location"
 - [#14432 [Main]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14432.md) (code change): "Item Journal approval link fails after approver switches batches"
 - [#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion](../../../../changes/bcapps/9933.md) (code change): "Item Template validation no longer fails with warehouse entry errors"
 - [How to Use the Copy Location Feature in Business Central 2026 Wave 1 (BC28)](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2394393585068521549--ec106bbef3.md) (community post): "warehouse setup; location management; configuration; business central 2026"

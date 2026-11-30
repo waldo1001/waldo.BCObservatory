@@ -10,7 +10,7 @@
     "Page customizations apply only to the role centers specified, and the page notes runtime 16.",
     "Profile extension objects are part of profile design alongside profile and page customization objects.",
     "Profiles and page customizations can be created in the web client without AL code.",
-    "Profile packages can be exported and imported to move profiles between environments, as described for 2024 release wave 2 (version 25.0).",
+    "Profile packages can be exported and imported to move profiles between environments. The client page is tagged with 2024 release wave 2 (version 25.0).",
     "Profile design also covers translating profiles."
   ],
   "members_used": 4,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014172
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.200Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 7 ties exporting and importing profile packages to 2024 release wave 2 (version 25.0). The source only tags the client page as a whole with those versions. It does not say the export and import feature belongs to that release or was introduced in it. I reworded the point so it doesn't suggest that.",
+      "Small note: the 'runtime 16' version tag comes from the page customization object page, and the narrative is right to attribute it there.",
+      "Small note: the client page also lists profile extensions as a feature. The narrative doesn't mention this, and it doesn't need to."
+    ],
+    "input_hash": "11dbca02eac8ad7fb6c37feaf5faeb41e40ffd549bc0f297fb0cb3befb29e5b0",
+    "cost_usd": null
   }
 }

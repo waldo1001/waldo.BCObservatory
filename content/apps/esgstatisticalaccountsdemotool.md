@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: cac333c3c270a41d16d75894fab250cf6dc5647c339fe3723e03a666e4b38770
+  input_hash: b9326e1d0def54775c76838d80f4d6680cc3379acf9d4320abd33300be67cbc4
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ESGStatisticalAccountsDemoTool/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ESGStatisticalAccountsDemoTool/app
     title: src/Apps/W1/ESGStatisticalAccountsDemoTool/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -85,4 +85,4 @@ First-party app · folder `src/Apps/W1/ESGStatisticalAccountsDemoTool/app` · BC
 |---|---|---|
 | 5236 | [Stat. Contoso Demo Data Module](../objects/enumextension/5236.md) |  |
 
-Source: [src/Apps/W1/ESGStatisticalAccountsDemoTool/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ESGStatisticalAccountsDemoTool/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ESGStatisticalAccountsDemoTool/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ESGStatisticalAccountsDemoTool/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

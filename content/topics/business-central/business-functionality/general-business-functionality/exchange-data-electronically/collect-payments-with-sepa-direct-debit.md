@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:59.205Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -88,9 +88,7 @@ links:
   topics:
     - topic/business-central/business-functionality/general-business-functionality/exchange-data-electronically
   localizations: []
-  videos:
-    - video/kAFdLxb2ghc
-    - video/QGIr_XPp8lk
+  videos: []
   posts: []
   guidelines: []
 learn_toc_path:
@@ -104,7 +102,7 @@ children: []
 coverage:
   learn: 5
   code: 23
-  video: 2
+  video: 0
   blog: 0
   guideline: 0
 bc_forms:
@@ -171,13 +169,6 @@ Start with the SEPA Direct Debit page for the end-to-end process. Then read Set 
   - In the observatory: [Page 35630 "Bank Accounts (RU)"](../../../../../objects/page/35630-ru.md)
 - [XML schemas to prepare data exchange definitions](https://learn.microsoft.com/dynamics365/business-central/across-how-to-use-xml-schemas-to-prepare-data-exchange-definitions): Use XML schemas to set up the data exchange framework to define which data elements you want to exchange with.
   - In the observatory: [Page 9610 "XML Schema Viewer"](../../../../../objects/page/9610.md)
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [What's New: E-Documents (2024 release wave 1)](../../../../../videos/kAFdLxb2ghc.md) (video): "E-documents core app; Third-party access point integration app; Data exchange definition for e-documents"
-- [What's New: Extending E-Documents with New Interface (2025 release wave 1)](../../../../../videos/QGIr_XPp8lk.md) (video): "E-document framework error handling improvements; Send context code unit wrapper; Receive context data template"
 
 ## Business Central pages and reports
 

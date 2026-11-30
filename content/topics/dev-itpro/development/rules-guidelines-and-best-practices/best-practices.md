@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.865Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -154,13 +154,10 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-7-13-2026--e3fab4ba38
     - post/miljan-rs/966
     - post/nataliekarolak-com/4271
     - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-b--ea07ff0b07
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-33-month-enum--b394762bca
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3
     - post/thinkaboutit-be/8132
     - post/yzhums-com/75344
   guidelines: []
@@ -177,6 +174,7 @@ links:
     - change/bcquality/183
     - change/bcquality/196
     - change/bcquality/251
+    - change/bcquality/290
     - change/bcquality/98
 learn_toc_path:
   - Development
@@ -194,7 +192,7 @@ coverage:
   learn: 17
   code: 0
   video: 0
-  blog: 9
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: eaa6ed8c79aa4a9f6ef08300f6537b69d953326e78b7456545701d47f00a6f3d
@@ -205,15 +203,11 @@ narrative: generated
 
 > Best practices for developing Business Central extensions: AL code conventions, restrictions, testing, performance, security, telemetry, connectivity app requirements and user scenario documentation. It answers how to write, test, secure, monitor and prepare extensions for Marketplace validation.
 
-Path: [Development](../../development.md) > [Rules, guidelines, and best practices](../rules-guidelines-and-best-practices.md) > Best practices · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Rules, guidelines, and best practices](../rules-guidelines-and-best-practices.md) > Best practices · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section collects guidance for developers building Business Central extensions. Five subtopics cover AL code (naming, file structure, formatting, obsolete attributes and CLEAN symbols, prefix and suffix rules), restrictions (what code should avoid), testing, performance and security. Three pages at the top level cover telemetry, connectivity app requirements and user scenario documentation.
-
-Most pages tie back to Marketplace submission. The AL code pages include validation rules, the testing pages list steps required before validation, and the user scenario page describes the step-by-step guides that Microsoft validation teams use to test extension functionality. Connectivity apps listed in Business Central online have extra requirements.
-
-Start with the AL code subtopic to set conventions. Then read Testing and Performance while you build. Use the telemetry page to instrument the app for production monitoring. Before you submit, check the Restrictions, Security, user scenario and, where relevant, connectivity app pages.
+This section collects guidance for developers building Business Central extensions. Five subtopics cover AL code (naming, file structure, formatting, obsolete attributes and CLEAN symbols, prefix and suffix rules), restrictions (what code should avoid), testing, performance and security. Three pages at the top level cover telemetry, connectivity app requirements and user scenario documentation.\n\nSeveral pages tie back to Marketplace submission. The AL code pages include validation rules, the testing pages list steps required before validation, and the user scenario page describes the step-by-step guides that Microsoft validation teams use to test extension functionality. Connectivity apps listed in Business Central online have extra requirements.\n\nStart with the AL code subtopic to set conventions. Then read Testing and Performance while you build. Use the telemetry page to instrument the app for production monitoring. Before you submit, check the Restrictions, Security, user scenario and, where relevant, connectivity app pages.
 
 ## Key points
 
@@ -223,7 +217,7 @@ Start with the AL code subtopic to set conventions. Then read Testing and Perfor
 - Performance troubleshooting follows three steps: measure, locate the bottleneck, eliminate it. Guidance covers pages, web services, reports, AL code, data access and testing.
 - Security covers authentication, authorization, encryption, auditing and change logging, and the use of Azure Key Vaults for extension secrets.
 - Telemetry can be added with custom signals, Application Insights, Event Log logging, the LogMessage and SendTraceTag methods, and the feature usage system module.
-- Connectivity apps listed in Business Central online must meet requirements including app compatibility, 85% test coverage, sales volume thresholds, regulatory compliance such as PSD2 licensing, and the onboarding framework (2022 release wave 2).
+- Connectivity apps listed in Business Central online must meet requirements including app compatibility, 85% test coverage, sales volume thresholds, regulatory compliance such as PSD2 licensing, and the onboarding framework.
 - User scenario documentation needs step-by-step guides with screenshots, prerequisite steps, demo data and rapid start packages, so validation teams can test the extension.
 
 ## Subtopics
@@ -256,14 +250,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#183 Add reporting review guidance and evaluation fixtures](../../../../changes/bcquality/183.md) (code change): "Included bad and good AL code samples for each rule to guide developers"
 - [#196 Strengthen review contracts and add AL reliability guidance](../../../../changes/bcquality/196.md) (code change): "Strengthen review contracts and add AL reliability guidance. Adds seven AL reliability rules"
 - [#251 Clarify 20-character limit for assignable permission set names](../../../../changes/bcquality/251.md) (code change): "Includes best practice showing full names with prefix/affix must fit 20 characters"
+- [#290 Attachment cleanup by document type](../../../../changes/bcquality/290.md) (code change): "Quality guidance added for Business Central 29 on scoping attachment cleanup"
 - [#98 Add P0 event and interface compatibility knowledge](../../../../changes/bcquality/98.md) (code change): "Guidance added for event and interface compatibility patterns, covering enum unknown value handling"
-- [Weekly Review: Business Central AL Development – June 7–13, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-7-13-2026--e3fab4ba38.md) (community post): "AL performance hot paths improve dramatically by batching stream I/O, using TextBuilder"
 - [When “Errors” Don’t Stop the Process: A Hidden Risk in Business Central](../../../../posts/miljan-rs/966.md) (community post): "Safe usage pattern: validate first with error collection"
 - [Get the new BCQuality plugin for VS Code!](../../../../posts/nataliekarolak-com/4271.md) (community post): "helps AI agents and AL developers generate better code for Business Central"
 - [Introducing the “No Shortcuts” Series: The 100% Correct Way to Develop for Business Central](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-b--ea07ff0b07.md) (community post): "Shortcuts in development create technical debt and upgrade problems tomorrow"
-- [BC Friday Tips #33 Month Enum](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-33-month-enum--b394762bca.md) (community post): "Developers can reuse these existing enums rather than creating custom ones"
 - [BC Friday Tips #68 Always Use Field Validation](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a.md) (community post): "Field validation in Business Central extensions ensures all business logic runs and prevents data corruption"
-- [BC Friday Tips #83 Check Whether a Record Has Changed](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3.md) (community post): "Reduces code complexity when validating and modifying multiple fields"
 - [BCQuality: A Shared Quality Bar for AL Code, Built for Agents](../../../../posts/thinkaboutit-be/8132.md) (community post): "organizes domain-specific rules in markdown files filtered by BC version"
 - [Dynamics 365 Business Central: Suggested Abbreviations](../../../../posts/yzhums-com/75344.md) (community post): "Gives file-naming abbreviations for AL object types"
 

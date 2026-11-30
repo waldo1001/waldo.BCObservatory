@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.990Z"
   flags: []
 generated:
-  at: "2026-11-19T01:01:35.036Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -131,7 +131,7 @@ narrative: generated
 
 > Business Central spring 2019 (v.14) on-premises upgrade documentation: planning, application code merge, technical upgrade, data upgrade for single-tenant and multitenant deployments, cumulative update installation, and the codeunit 1 transition. It answers how to upgrade from Dynamics NAV or earlier versions to v.14.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central spring 2019 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central spring 2019 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

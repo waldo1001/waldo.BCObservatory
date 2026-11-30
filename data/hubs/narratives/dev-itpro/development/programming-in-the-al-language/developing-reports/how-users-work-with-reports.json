@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.010613
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.226Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 3's note '(2020 release wave 1 is listed)' is accurate but vague. It doesn't say what that version refers to, so an agent gets little from it.",
+      "'Last used options and filters are also available as settings' slightly reads into the page's feature 'Last used options and filters'. It is a reasonable reading but not stated outright.",
+      "The overview calls 'Run and Print Reports' the main page. That is an editorial judgment rather than something the sources say, but it is a fair one given how much that page covers."
+    ],
+    "input_hash": "209bb8ac3124876d18c0a6be542fcc52aabbeb3ed40a904bdaa1963f1e6f826f",
+    "cost_usd": null
   }
 }

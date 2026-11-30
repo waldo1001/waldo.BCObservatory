@@ -20,5 +20,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013760999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.123Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 5 labels the setting itself as preview. The source puts the preview label in the Bing Search page title, so it applies to the feature as a whole. The wording is close enough, but 'Bing Search for Copilot features (preview)' would be more exact.",
+      "The Bing Search page lists the feature as 'Chat with Copilot legacy'. The narrative says 'Chat with Copilot', which is a small loss of precision.",
+      "Key point 7 treats the troubleshooting page's feature list (activation, personalization, privacy notice, Feature Management) as checks for missing Copilot. That is a reasonable reading, but the summaries do not state it directly.",
+      "Version 29 appears in the source summaries but not in the narrative. Leaving it out is fine because the summaries do not explain what it relates to."
+    ],
+    "input_hash": "09cf827f2bb821c3b08aa63f472f0a0f9c01969403f2ae9ee38bb332a3717c80",
+    "cost_usd": null
   }
 }

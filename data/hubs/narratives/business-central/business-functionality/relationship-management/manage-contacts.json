@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.018152
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.083Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point says merging 'requires' the MERGE DUPLICATES permission set; the source says users with that permission set can access the Merge Duplicate page. The wording is slightly stronger than the source but a fair reading.",
+      "The overview's advice to set up reference data before segmenting or classifying contacts is not stated on any page. It is a reasonable inference about reading order.",
+      "The key point about the v28 version tag is accurate but adds little for an agent. Consider dropping it or folding it into the Outlook key point.",
+      "The setup key point omits business relations, although the Set Up Information page's summary mentions it (the overview includes it)."
+    ],
+    "input_hash": "5debad251773c4082e796f16457fc2ecf94aa807936aa3685ac41ad802346ba3",
+    "cost_usd": null
   }
 }

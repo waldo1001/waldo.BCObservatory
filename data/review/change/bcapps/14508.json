@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14508",
+  "input_hash": "774e026752f37462ce5a5cc8cd21ce1232b20bf40ceee72d6068f8987922c004",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-30T15:07:38.273Z",
+  "issues": [
+    "The test key point suggests that both tests use the pick worksheet. The source says one test covers a single shipment and the other covers two shipments picked from the pick worksheet.",
+    "The summary, flags and change kind are supported by the description."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024426,
+    "changes_in_call": 2
+  }
+}

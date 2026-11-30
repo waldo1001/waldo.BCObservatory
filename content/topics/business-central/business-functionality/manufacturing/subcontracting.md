@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:24:24.212Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,8 +74,7 @@ links:
   videos:
     - video/nb_a42dmSqE
     - video/QdWPlIV3Avk
-  posts:
-    - post/olofsimren-com/3928
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10080
@@ -119,6 +118,7 @@ links:
     - change/bcapps/14111
     - change/bcapps/14122
     - change/bcapps/14502
+    - change/bcapps/14645
     - change/bcapps/8747
     - change/bcapps/8750
     - change/bcapps/8752
@@ -153,7 +153,7 @@ coverage:
   learn: 5
   code: 6
   video: 2
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 50
@@ -248,6 +248,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../../changes/bcapps/14111.md) (code change): "Subcontracting Summary FactBox was added to the Released Production Order Card showing nine order-level indicators"
 - [#14122 [Subcontracting] Refresh the transfer order lines without saving in SetIsSubcontracting](../../../../changes/bcapps/14122.md) (code change): "SetIsSubcontracting on the Subc. Trans. Order Sub. page extension now calls CurrPage.Update"
 - [#14502 [main][Subcontracting] Create Return includes components and WIP from unrelated purchase orders](../../../../changes/bcapps/14502.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order"
+- [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../../../../changes/bcapps/14645.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order number"
 - [#8747 [Subcontracting] Disable "WIP Item Transfer" for Machine Center](../../../../changes/bcapps/8747.md) (code change): "Transfer WIP Item field on routing lines is now restricted"
 - [#8750 [Bug Fix] #638688: Suppress availability warning for Transfer WIP Item lines](../../../../changes/bcapps/8750.md) (code change): "WIP items are intermediate goods managed by subcontracting"
 - [#8752 [Bug Fix] #638531: Disable Open TO from PO actions on non-subcontracting lines](../../../../changes/bcapps/8752.md) (code change): "Open TO from PO actions on subcontracting purchase order lines"
@@ -271,7 +272,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9797 Bug 641388: Fix WIP transfer remainder over-creation when open line quantity is reduced](../../../../changes/bcapps/9797.md) (code change): "Fix WIP transfer remainder over-creation when open line quantity is reduced"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Subcontracting app now includes a three-step assisted setup wizard"
 - [#9892 [main] Bug 644283: Renumber Subcontracting app object ids as it clashes with partner range](../../../../changes/bcapps/9892.md) (code change): "Subcontracting app object IDs renumbered to avoid clashing"
-- [Business Central Case Study: Engineer-to-Order Manufacturing at Zook](../../../../posts/olofsimren-com/3928.md) (community post): "custom configurator, certificate automation, a tool for merging data across environments"
 - [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "New global subcontracting app; Italian subcontracting migration app"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../../videos/QdWPlIV3Avk.md) (video): "Subcontracting extension; Component supply method; Vendor location tracking"
 

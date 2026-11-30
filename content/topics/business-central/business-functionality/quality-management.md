@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.961Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,7 +161,7 @@ narrative: generated
 
 > Quality management in Business Central uses the Microsoft-published Quality Management extension to run automatic, manual, and scheduled quality inspections. It answers questions about creating and working with inspections, blocking lots, handling failed items, setup, and troubleshooting.
 
-Path: [Business functionality](../business-functionality.md) > Quality management · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Quality management · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 

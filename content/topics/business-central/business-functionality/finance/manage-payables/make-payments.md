@@ -7,12 +7,12 @@ tier: official
 language: en
 system: purchasing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.005Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -143,7 +143,6 @@ links:
     - topic/business-central/business-functionality/finance/manage-payables
   localizations: []
   videos:
-    - video/CoQH7Z-leVE
     - video/fpc_XlVEnWw
     - video/z4Ri5SAqUcc
   posts: []
@@ -175,7 +174,7 @@ children: []
 coverage:
   learn: 9
   code: 45
-  video: 3
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -249,7 +248,7 @@ narrative: generated
 
 > Making payments in Business Central covers recording vendor payments and refunds in payment journals, suggesting payments, printing and voiding checks, exporting bank files (SEPA, AMC Banking 365, positive pay), and settling invoices immediately. It answers how-to and setup questions for paying vendors.
 
-Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Manage payables](../manage-payables.md) > Make payments · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Manage payables](../manage-payables.md) > Make payments · tier official · system purchasing · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -302,7 +301,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13447 [master]"El título Importe pendiente resulta ambiguo entre varios campos de la tabla Mov. proveedor." error if you try to Create Payment for some Vendor Ledger Entries filtered by Remaining Amount <> 0 in the Spanish version.](../../../../../changes/bcapps/13447.md) (code change): "Create Payment for some Vendor Ledger Entries filtered by Remaining Amount"
 - [#14096 [29.x]-"El título Importe pendiente resulta ambiguo entre varios campos de la tabla Mov. proveedor." error if you try to Create Payment for some Vendor Ledger Entries filtered by Remaining Amount <> 0 in the Spanish version.](../../../../../changes/bcapps/14096.md) (code change): "Create Payment no longer fails with an ambiguous 'Importe pendiente' caption error"
 - [#9984 [Main] Error with unposted prepayment amounts on Order](../../../../../changes/bcapps/9984.md) (code change): "Error with unposted prepayment amounts on Order"
-- [E-invoice Matching with Copilot in Dynamics 365 Business Central (2024)](../../../../../videos/CoQH7Z-leVE.md) (video): "e-invoicing; invoice matching; copilot; purchase order"
 - [Comparing the Pay Vendor Process in Dynamics SL with Dynamics 365 Business Central](../../../../../videos/fpc_XlVEnWw.md) (video): "Payment journals; Suggest vendor payments wizard; Vendor priority functionality"
 - [Comparing the Pay Vendor Process in Dynamics GP with Dynamics 365 Business Central (2024)](../../../../../videos/z4Ri5SAqUcc.md) (video): "Payment Journals; Suggest Vendor Payments; Vendor Priority"
 

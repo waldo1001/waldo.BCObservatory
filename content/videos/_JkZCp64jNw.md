@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:57:33.406Z"
   flags: []
 generated:
-  at: "2026-11-30T11:11:33.593Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -246,13 +246,7 @@ links:
   learn: []
   objects:
     - object/page/21
-  features:
-    - feature/573319
-    - feature/573384
-    - feature/576776
-    - feature/576777
-    - feature/578068
-    - feature/579980
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -357,9 +351,7 @@ features:
     status: preview
     t: 443
     verified: true
-    status_source: roadmap
-    roadmap_ids:
-      - "578068"
+    status_source: video
   - name: Sales Order Agent Item Availability Feature
     status: unclear
     t: 555
@@ -386,13 +378,10 @@ features:
     verified: true
     status_source: video
   - name: Payables Agent
-    status: ga
+    status: preview
     t: 745
     verified: true
-    status_source: roadmap
-    roadmap_ids:
-      - "576776"
-      - "576777"
+    status_source: video
   - name: E-Document Connector
     status: unclear
     t: 898
@@ -409,12 +398,10 @@ features:
     verified: true
     status_source: video
   - name: Copilot Autofill
-    status: announced
+    status: unclear
     t: 970
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "579980"
+    status_source: video
   - name: Copilot Summarize
     status: unclear
     t: 1044
@@ -581,12 +568,10 @@ features:
     verified: false
     status_source: video
   - name: PowerBI Immersive Page Type
-    status: ga
+    status: unclear
     t: 2616
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573319"
+    status_source: video
   - name: Direct Jump from Apps List to Source Code
     status: unclear
     t: 2698
@@ -633,12 +618,10 @@ features:
     verified: false
     status_source: video
   - name: Page Scripting Tests in AL-Go
-    status: ga
+    status: unclear
     t: 3070
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573384"
+    status_source: video
 objects_mentioned:
   - other roll center
   - other allocation account
@@ -806,17 +789,17 @@ It then goes through application features (Copilot autofill and summarize, susta
 
 | Feature | Status | At | Evidence |
 |---|---|---|---|
-| Sales Order Agent | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)) | [7:23](https://www.youtube.com/watch?v=_JkZCp64jNw&t=443s) | "all of this is now available for you to try in the priv in the public preview and we have expanded this p public" ([8:25](https://www.youtube.com/watch?v=_JkZCp64jNw&t=505s)) |
+| Sales Order Agent | preview | [7:23](https://www.youtube.com/watch?v=_JkZCp64jNw&t=443s) | "all of this is now available for you to try in the priv in the public preview and we have expanded this p public" ([8:25](https://www.youtube.com/watch?v=_JkZCp64jNw&t=505s)) |
 | Sales Order Agent Item Availability Feature | status not stated | [9:15](https://www.youtube.com/watch?v=_JkZCp64jNw&t=555s) |  |
 | Sales Order Agent Email Insights | status not stated | [9:59](https://www.youtube.com/watch?v=_JkZCp64jNw&t=599s) |  |
 | Sales Order Agent Auto-Create Customer | status not stated | [10:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=636s) |  |
 | Sales Order Agent PDF Preview | status not stated | [10:52](https://www.youtube.com/watch?v=_JkZCp64jNw&t=652s) |  |
 | Agent Billing Capability | preview | [11:04](https://www.youtube.com/watch?v=_JkZCp64jNw&t=664s) | "this is something new which is entering into the world of business central is a is a agent billing capability while in private preview" ([11:04](https://www.youtube.com/watch?v=_JkZCp64jNw&t=664s)) |
-| Payables Agent | generally available (roadmap [Try Payables Agent for free without setting up email](../features/576776.md), [Speed up processing with Known Senders in Payables Agent](../features/576777.md)), demoed | [12:25](https://www.youtube.com/watch?v=_JkZCp64jNw&t=745s) | "So that's uh coming in business central right now. If we talk about coming uh in business central it's in private preview" ([14:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=898s)) |
+| Payables Agent | preview, demoed | [12:25](https://www.youtube.com/watch?v=_JkZCp64jNw&t=745s) | "So that's uh coming in business central right now. If we talk about coming uh in business central it's in private preview" ([14:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=898s)) |
 | E-Document Connector | status not stated | [14:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=898s) |  |
 | Purchase Document Draft Page | status not stated | [15:18](https://www.youtube.com/watch?v=_JkZCp64jNw&t=918s) |  |
 | Payables Agent Public Preview | announced | [15:34](https://www.youtube.com/watch?v=_JkZCp64jNw&t=934s) | "Later this year, you're going to see a public preview of that agent being able to process these invoices" ([15:34](https://www.youtube.com/watch?v=_JkZCp64jNw&t=934s)) |
-| Copilot Autofill | announced (roadmap [Fill forms faster with Autofill - Auto paste](../features/579980.md)), demoed | [16:10](https://www.youtube.com/watch?v=_JkZCp64jNw&t=970s) |  |
+| Copilot Autofill | status not stated, demoed | [16:10](https://www.youtube.com/watch?v=_JkZCp64jNw&t=970s) |  |
 | Copilot Summarize | status not stated, demoed | [17:24](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1044s) |  |
 | Sustainability Module Expansion | status not stated | [18:13](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1093s) |  |
 | Copilot Suggest Emissions | status not stated | [18:57](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1137s) |  |
@@ -850,7 +833,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Resource Packaging with App Code | status not stated | [41:53](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2513s) |  |
 | JSON and YAML Tooling | status not stated | [42:21](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2541s) |  |
 | API Call Mocking for Testing | status not stated | [42:34](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2554s) |  |
-| PowerBI Immersive Page Type | generally available (roadmap [Bookmark list views and analysis tabs](../features/573319.md)), demoed | [43:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2616s) |  |
+| PowerBI Immersive Page Type | status not stated, demoed | [43:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2616s) |  |
 | Direct Jump from Apps List to Source Code | status not stated | [44:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2698s) |  |
 | Automatic Launch Configuration Generation | status not stated | [45:13](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2713s) |  |
 | One-Click App Dependency Listing | status not stated | [45:30](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2730s) |  |
@@ -860,9 +843,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Enhanced Database Statistics Page | status not stated | [49:03](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2943s) |  |
 | Service Startup and Scaling Improvements | status not stated | [49:27](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2967s) |  |
 | AL-Go for GitHub Build Optimization | status not stated | [50:46](https://www.youtube.com/watch?v=_JkZCp64jNw&t=3046s) |  |
-| Page Scripting Tests in AL-Go | generally available (roadmap [Page Scripting enters General Availability](../features/573384.md)) | [51:10](https://www.youtube.com/watch?v=_JkZCp64jNw&t=3070s) |  |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
+| Page Scripting Tests in AL-Go | status not stated | [51:10](https://www.youtube.com/watch?v=_JkZCp64jNw&t=3070s) |  |
 
 ## AL objects mentioned
 

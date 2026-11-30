@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016415
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.007Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the Windows client page is aimed at customers and administrators; the source only mentions guidance for on-premises users. Reasonable reading, not stated.",
+      "The suggested reading order for app publishers (AL, testing, submission) is advice, not something the sources state.",
+      "Key point 7 leaves out per-tenant extensions, which the AL FAQ also covers. Key point 4 mentions them, so nothing is lost."
+    ],
+    "input_hash": "f3f6740b6a0308757ec4f8db76eb667e72a9837429d53e29156bf9dd1d6289c4",
+    "cost_usd": null
   }
 }

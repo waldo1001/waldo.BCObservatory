@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-21T00:15:56.434Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 84c0fd4aa87e4dd98eb1f2151012febfc19c3916
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/ui/reset-per-row-page-variables-in-onaftergetrecord.md
     title: "microsoft/BCQuality: Define per-record page outputs on every control-flow path"
     date: "2026-11-06"
-    commit: aaaf6c13c219294fcebf644f1662f4d77061e2f7
+    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
     t: null
     quote: null
 links:
@@ -112,4 +112,4 @@ See sample: [`reset-per-row-page-variables-in-onaftergetrecord.bad.al`](https://
 
 ---
 
-From microsoft/BCQuality at aaaf6c1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

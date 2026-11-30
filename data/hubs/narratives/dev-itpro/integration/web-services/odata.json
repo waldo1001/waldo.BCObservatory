@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.019707000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.929Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'InsertAllowed, ModifyAllowed and DeleteAllowed control them' goes slightly beyond the summary, which only lists these properties as features, but it is a reasonable reading.",
+      "The suggested reading order in the overview is editorial advice, not sourced, but it is harmless."
+    ],
+    "input_hash": "fe2f7254fb44cb96db9480ce62369477d707d755f8c868cdfc400d2db64bed19",
+    "cost_usd": null
   }
 }

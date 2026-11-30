@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/14427",
+  "input_hash": "cea12106eb0ecc20ebaac428caf45c2506ee9dbd61702eeb766fdea98dd0686c",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-11-30T15:07:53.891Z",
+  "issues": [
+    "Accurate: the new helper, the W1/ES/RU layers, the note that the receipt leg already worked, and the added tests are all supported.",
+    "The title says bug 660065 and the description says 660356. This mismatch is in the PR itself, not the page."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020622,
+    "changes_in_call": 6
+  }
+}

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.770Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -252,8 +252,6 @@ links:
   videos: []
   posts:
     - post/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26
-    - post/vondervoort-be/24
-    - post/waldo-be/318627
   guidelines: []
 learn_toc_path:
   - Development
@@ -268,7 +266,7 @@ coverage:
   learn: 29
   code: 0
   video: 0
-  blog: 3
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: f7fa283a2307b38645a0a6a5c070d9f11e217497e54ae695e9ce2e6e3db64c17
@@ -279,7 +277,7 @@ narrative: generated
 
 > Getting started with Business Central AL development: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools, adding telemetry and translations, creating runtime packages, and the ALTool, Ready to Go and Marketplace validation subtopics. It answers how-to and setup questions for new AL developers.
 
-Path: [Development](../development.md) > Get started · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Get started · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -332,7 +330,5 @@ Three subtopics extend this: ALTool for command-line compile, package and test i
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [How to Set Up a New Business Central Development Project – The 100% Correct Way](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26.md) (community post): "This guide covers the essential setup steps for creating a new Business Central AL development project"
-- [Rethinking LinterCop: Preparing for the Next Chapter](../../../posts/vondervoort-be/24.md) (community post): "LinterCop generates 50 assets per release due to AL language version"
-- [“the waldo way”](../../../posts/waldo-be/318627.md) (community post): "building a pre-packaged agentic development harness for the team to accelerate adoption"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

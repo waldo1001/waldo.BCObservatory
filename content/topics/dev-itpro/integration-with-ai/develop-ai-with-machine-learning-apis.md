@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:16.249Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,10 +49,8 @@ links:
   topics:
     - topic/dev-itpro/integration-with-ai
   localizations: []
-  videos:
-    - video/npkC4wyucyY
-  posts:
-    - post/demiliani-com/12186
+  videos: []
+  posts: []
   guidelines: []
 learn_toc_path:
   - Integration with AI
@@ -63,8 +61,8 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 1
-  blog: 1
+  video: 0
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 526ef40bcb5e1ec3825b5eee62b5680bbfdb87b9d278df849362f73bb48cda45
@@ -100,12 +98,5 @@ The three pages fit together as two API overviews plus a transparency note. Star
 - [Prediction API overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ml-prediction-api-overview): Integrate with the Azure Machine Learning web service through the prediction API in Business Central.
   - In the observatory: [Codeunit 2003 "ML Prediction Management"](../../../objects/codeunit/2003.md)
 - [Transparency Note Machine Learning APIs for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ml-transparency-note): Understand how our AI technology works with regards to Machine Learning APIs, the choices system owners can make that influence system performance and behavior, and the importance of thinking about the whole system, including the technology, the people, and the environment
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Using Azure AI Foundry Model Router in your AI projects.](../../../posts/demiliani-com/12186.md) (community post): "Azure AI Foundry Model Router intelligently routes LLM requests to the most suitable model based on query complexity"
-- [What's new in BC-Bench (2026 release wave 2)](../../../videos/npkC4wyucyY.md) (video): "AI coding agents; Bug fixing category; Pass@5 improvement with MCP"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

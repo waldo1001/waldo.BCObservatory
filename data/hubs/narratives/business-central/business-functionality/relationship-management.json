@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014577
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.714Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the key point 'Profile questionnaires classify contacts' is thin. It could be merged into the contacts key point.",
+      "Minor: the interactions key point could be read as saying that templates themselves handle automatic recording. The sources list templates and automatic recording for documents, emails, and phone calls as separate features. This does not mislead in practice."
+    ],
+    "input_hash": "023746de657b860223df58f63cc10f9c1ad93c3750b7d9a7c3fbd14f87aede03",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.944Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -146,7 +146,6 @@ links:
     - video/lRiED3AUfps
   posts:
     - post/miljan-rs/639
-    - post/thinkaboutit-be/7443
     - post/yzhums-com/77109
     - post/yzhums-com/77475
   guidelines: []
@@ -160,7 +159,7 @@ coverage:
   learn: 13
   code: 13
   video: 1
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms:
   - 1340
@@ -184,7 +183,7 @@ narrative: generated
 
 > Prepare Business Central covers the administrator and partner tasks for getting an environment ready: setup overview, configuration packages, deploying Excel and Outlook add-ins, deploying and upgrading extensions, app key vaults, and managing upcoming and newly mandatory features. It answers how-to and deployment questions.
 
-Path: [Administration](../administration.md) > Prepare Business Central · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../administration.md) > Prepare Business Central · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -197,13 +196,13 @@ Feature Management is covered by two pages: one on enabling upcoming features ea
 ## Key points
 
 - Configuration packages and questionnaires set up new companies and migrate data, with import from Excel, table and field mapping, journal creation and opening balance posting.
-- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually per user. Network endpoints must be configured for it.
+- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually per user. A separate page covers configuring network endpoints and device settings for the add-in.
 - The Outlook add-ins Contact Insights and Document Links support online, on-premises and individual-user deployment.
 - Per-tenant extension .app files are uploaded and installation is scheduled through the Admin Center or the Extension Management page. App uniqueness and version rules apply.
 - Marketplace apps are upgraded manually in production through the Extension Management page or the Admin Center.
 - Per-tenant extensions that conflict on object or field names must be uninstalled, cleaned up and reinstalled to avoid schema errors.
 - App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and granted permissions.
-- Feature Management lets admins enable upcoming features early (version 18.1 and 19.1 are mentioned). A separate page tracks optional features that became mandatory from 2023 wave 1 to 2026 wave 2.
+- Feature Management lets admins enable upcoming features early on sandbox and production environments, and optional features eventually become mandatory. A separate page tracks optional features that became mandatory from 2023 release wave 1 to 2026 release wave 2.
 
 ## Learn pages
 
@@ -284,7 +283,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Understanding the Contoso Demo Data Tool in Business Central](../../../posts/miljan-rs/639.md) (community post): "creating demo-ready companies in Business Central, starting with 2024 Wave 2 Update 3"
-- [How Do I: Create a Business Central Trial From Scratch](../../../posts/thinkaboutit-be/7443.md) (community post): "Creating a Business Central trial requires starting with a clean Microsoft 365 trial"
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../posts/yzhums-com/77109.md) (community post): "exporting and importing data, posting imported documents, showing all package errors"
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "Business Central can automatically populate the Company Information page by pulling organization details from Microsoft 365"
 - [Getting Started with Business Central (2025)](../../../videos/lRiED3AUfps.md) (video): "getting started; sample company; data migration; setup guide; company creation"

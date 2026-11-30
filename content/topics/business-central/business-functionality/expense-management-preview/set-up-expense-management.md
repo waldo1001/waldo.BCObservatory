@@ -6,12 +6,12 @@ summary: "Setup of expense management (preview) in Business Central: Expense Age
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.074Z"
   flags: []
 generated:
-  at: "2026-11-10T00:57:46.434Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -137,7 +137,7 @@ narrative: generated
 
 > Setup of expense management (preview) in Business Central: Expense Agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates, and per diem allowances. It answers how to configure each part before employees submit expenses.
 
-Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Set up expense management · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Set up expense management · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

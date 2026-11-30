@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.062Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -111,7 +111,6 @@ links:
   localizations: []
   videos:
     - video/6dEZQlmBlyI
-    - video/C5OdiYfxozc
     - video/jqVt0hYDfz0
   posts: []
   guidelines: []
@@ -124,7 +123,7 @@ children: []
 coverage:
   learn: 7
   code: 28
-  video: 3
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -164,7 +163,7 @@ narrative: generated
 
 > Data analytics and reporting in Business Central covers how to analyze and report on data: data analysis mode on lists and queries, Excel report layouts, Power BI integration and embedding, and queries as datasets or OData web services. It answers questions about choosing an analysis approach and building Excel or Power BI reports.
 
-Path: [Development](../development.md) > Data analytics and reporting · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Data analytics and reporting · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -199,7 +198,6 @@ The other pages go deeper on each option. Data analysis mode lets users explore 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Use Data from a Report inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../../videos/6dEZQlmBlyI.md) (video): "Report Region in Advanced Spreadsheets; Query Region; Chart Creation"
-- [Going Stargazing with the Business Central Observatory](../../../videos/C5OdiYfxozc.md) (video): "galaxy visualization; al objects; markdown documentation; table schema"
 - [What's Cooking in Business Central: Delivering Analysis Views in AL Extensions](../../../videos/jqVt0hYDfz0.md) (video): "Delivering Analysis Views in AL Extensions. Topics: analysis views; al extensions"
 
 ## Business Central pages and reports

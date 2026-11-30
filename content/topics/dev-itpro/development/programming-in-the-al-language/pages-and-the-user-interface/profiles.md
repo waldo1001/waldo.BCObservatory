@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.200Z"
   flags: []
 generated:
-  at: "2026-11-10T00:57:46.434Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -87,7 +87,7 @@ narrative: generated
 
 > Profiles in Business Central cover how to tailor the client to user roles, either in AL with profile, profile extension and page customization objects, or in the web client without code. It answers questions about defining role centers, changing page layout and actions per profile, and moving profiles between environments.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Pages and the user interface](../pages-and-the-user-interface.md) > Profiles · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Pages and the user interface](../pages-and-the-user-interface.md) > Profiles · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -105,7 +105,7 @@ If you prefer not to write AL, the client-based page explains how to create prof
 - Page customizations apply only to the role centers specified, and the page notes runtime 16.
 - Profile extension objects are part of profile design alongside profile and page customization objects.
 - Profiles and page customizations can be created in the web client without AL code.
-- Profile packages can be exported and imported to move profiles between environments, as described for 2024 release wave 2 (version 25.0).
+- Profile packages can be exported and imported to move profiles between environments. The client page is tagged with 2024 release wave 2 (version 25.0).
 - Profile design also covers translating profiles.
 
 ## Learn pages

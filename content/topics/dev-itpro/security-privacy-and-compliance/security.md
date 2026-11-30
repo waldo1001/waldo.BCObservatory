@@ -6,12 +6,12 @@ summary: Security in Business Central covers authentication (MFA, Conditional Ac
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.881Z"
   flags: []
 generated:
-  at: "2026-11-03T01:02:13.361Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -205,7 +205,7 @@ narrative: generated
 
 > Security in Business Central covers authentication (MFA, Conditional Access), data protection, network access control, record-level security filters, and guidance by persona for online deployments. It has subtopics for application security and on-premises security. It answers how to secure, restrict and audit access to Business Central.
 
-Path: [Security, privacy, and compliance](../security-privacy-and-compliance.md) > Security · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Security, privacy, and compliance](../security-privacy-and-compliance.md) > Security · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

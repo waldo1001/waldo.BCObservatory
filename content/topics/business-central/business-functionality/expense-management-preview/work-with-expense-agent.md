@@ -2,17 +2,17 @@
 id: topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent
 type: topic
 title: Work with Expense Agent
-summary: Expense Agent is an AI-powered app in Business Central for employees and approvers. This section covers capturing receipts and mileage, reviewing expenses, creating expense reports and travel requests, approving them, and using the mobile app (preview).
+summary: Expense Agent is an AI-powered Business Central app for employees and approvers, part of Expense management (preview). It covers capturing receipts and mileage, reviewing and editing expenses, creating expense reports and travel requests, approving them, and using the iOS and Android mobile app (preview).
 tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.048Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -118,9 +118,9 @@ narrative: generated
 
 # Work with Expense Agent
 
-> Expense Agent is an AI-powered app in Business Central for employees and approvers. This section covers capturing receipts and mileage, reviewing expenses, creating expense reports and travel requests, approving them, and using the mobile app (preview).
+> Expense Agent is an AI-powered Business Central app for employees and approvers, part of Expense management (preview). It covers capturing receipts and mileage, reviewing and editing expenses, creating expense reports and travel requests, approving them, and using the iOS and Android mobile app (preview).
 
-Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Work with Expense Agent · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Work with Expense Agent · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 

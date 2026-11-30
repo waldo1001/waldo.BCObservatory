@@ -7,12 +7,12 @@ tier: official
 language: en
 system: service
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.716Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -390,7 +390,7 @@ narrative: generated
 
 > Service management analytics in Business Central covers service statistics and a set of service reports. It answers questions about how to analyze service documents, evaluate service performance, and find what a specific service report shows.
 
-Path: [Business functionality](../../business-functionality.md) > [Service management](../service-management.md) > Service management analytics · tier official · system service · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Service management](../service-management.md) > Service management analytics · tier official · system service · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:16:41.310Z"
   flags: []
 generated:
-  at: "2026-11-10T00:51:48.195Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -296,10 +296,12 @@ features:
     verified: false
     status_source: video
   - name: Model-First LLM Approach
-    status: unclear
+    status: preview
     t: 1178
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573255"
   - name: Offline Evaluation Methodology
     status: unclear
     t: 1421
@@ -635,7 +637,7 @@ It then explains how the team built it. The team worked AI-first, with 99 percen
 | AI-First Development Approach | status not stated | [17:10](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1030s) |  |
 | Agentic Development with Code Generation | status not stated | [17:52](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1072s) |  |
 | Unified Repository Architecture | status not stated | [18:53](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1133s) |  |
-| Model-First LLM Approach | status not stated | [19:38](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1178s) |  |
+| Model-First LLM Approach | preview (roadmap [AI-Driven Approvals](../features/573255.md)) | [19:38](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1178s) |  |
 | Offline Evaluation Methodology | status not stated | [23:41](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1421s) |  |
 | Online Evaluation with LLM Judge | status not stated | [23:55](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1435s) |  |
 | Receipt Data Extraction and Categorization | status not stated, demoed | [24:26](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1466s) |  |

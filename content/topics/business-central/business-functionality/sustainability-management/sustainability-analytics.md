@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sustainability
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.850Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -159,11 +159,8 @@ links:
     - topic/business-central/business-functionality/sustainability-management/sustainability-analytics/power-bi-sustainability-app
   localizations: []
   videos:
-    - video/_ynMUzh956w
     - video/NYG4pOtW-Xw
-    - video/qPInVj03wkY
-  posts:
-    - post/thinkaboutit-be/7159
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10311
@@ -179,8 +176,8 @@ children:
 coverage:
   learn: 17
   code: 9
-  video: 3
-  blog: 1
+  video: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 104
@@ -200,25 +197,25 @@ narrative: generated
 
 > Sustainability analytics in Business Central covers ways to analyze and report sustainability data: ad-hoc analysis of ledger entries, financial reports, tracking items of concern, external ESG reporting for CSRD, and the Power BI sustainability app. It answers how-to questions on analyzing emissions and reporting ESG data.
 
-Path: [Business functionality](../../business-functionality.md) > [Sustainability management](../sustainability-management.md) > Sustainability analytics · tier official · system sustainability · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Sustainability management](../sustainability-management.md) > Sustainability analytics · tier official · system sustainability · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This area groups the tools for analyzing and reporting sustainability data recorded in Business Central. Pages cover in-product analysis (Data Analysis on the Sustainability Ledger Entries page), financial reports that include sustainability data, sustainability reports and the Role Explorer, external ESG reporting, and a subtopic for the Power BI sustainability app.
 
-For quick analysis without running reports, start with ad-hoc analysis, which uses pivot mode to look at emissions by category and scope. For reporting alongside financial figures, use sustainability financial reporting with row and column definitions. For compliance, the external ESG reporting page describes Dataverse integration, assessments, and posting reports for CSRD.
+For quick analysis without running reports, start with ad-hoc analysis, which uses pivot mode to look at emissions by category and scope. For reporting alongside financial figures, use sustainability financial reporting with row and column definitions. For compliance, the external ESG reporting page describes Dataverse integration, assessments, data sources, and posting ESG reports for CSRD.
 
-The Power BI sustainability app subtopic holds the reports, semantic model, and KPI measures for deeper dashboards. These cover emissions, carbon credits, baselines and targets, water and waste, and social ESG metrics.
+The Power BI sustainability app subtopic covers the reports, semantic model, and KPI measures for sustainability data. These cover emissions, carbon credits, baselines and targets, water and waste, and social ESG metrics.
 
 ## Key points
 
 - Ad-hoc analysis uses the Data Analysis feature on the Sustainability Ledger Entries page, with pivot mode and analysis tabs, to analyze emissions by account category and scope.
 - Sustainability financial reporting shows sustainability entries, carbon fees, and CO2e data in financial reports next to financial and statistical data, using row and column definitions.
 - The Item of Concern field and the Track Item of Concern report monitor inbound and outbound transactions of high-pollution items.
-- The Role Explorer and the Sustainability FastTab are part of the sustainability reports and analytics page.
-- External ESG reporting for CSRD integrates with Dataverse, using assessment templates and data sources, and ends with calculating and posting ESG compliance reports.
+- Sustainability reports and the Role Explorer are used to analyze emissions. The page also covers the Sustainability FastTab.
+- External ESG reporting for CSRD integrates with Dataverse, using assessment templates and data sources, and includes calculating and posting ESG compliance reports.
 - Posted ESG reports can be reviewed after posting.
-- The Power BI sustainability app has 13 pages covering emissions (CO2, CH4, N2O, CO2e), carbon credits, baselines and targets, water and waste, and social ESG metrics.
+- The Power BI sustainability app subtopic (13 Learn pages) covers reports, the semantic model, and KPI measures for emissions (CO2, CH4, N2O, CO2e), carbon credits, baselines and targets, water and waste, and social ESG metrics.
 
 ## Subtopics
 
@@ -239,10 +236,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10311 [Master] - Slice 640778: [Sustainability] Sustainability Entries should be more easy to find like other entries across BC](../../../../changes/bcapps/10311.md) (code change): "Sustainability entries can now be found more easily through a Find"
 - [#12053 Remove-Sustainability-CLEAN27-tags-for-Wave2-2026](../../../../changes/bcapps/12053.md) (code change): "Removes code marked for cleanup in Sustainability Power BI embedded pages"
-- [Business Central 2025 Release Wave 2 Is Here! (v27)](../../../../posts/thinkaboutit-be/7159.md) (community post): "Sustainability system allows emissions tracking and CSRD-compliant report generation"
-- [Introducing: Sustainability in Business Central (2024 release wave 1)](../../../../videos/_ynMUzh956w.md) (video): "Sustainability ledger entries; Standard sustainability reports; Carbon footprint tracking"
 - [What's New in Sustainability (2024 release wave 2)](../../../../videos/NYG4pOtW-Xw.md) (video): "Sustainability Manager Role Center; Sustainability Scorecards and Goals"
-- [What's New in Sustainability: Reporting CSRD (2025 release wave 2)](../../../../videos/qPInVj03wkY.md) (video): "ESG Aggregation Reporting Tool; Formula-based ESG Calculations; CSRD Preparation Reports"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:51.177Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,8 +74,7 @@ links:
     - topic/business-central/business-functionality/local-functionality/spain
   localizations: []
   videos: []
-  posts:
-    - post/miljan-rs/812
+  posts: []
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -89,7 +88,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 10751
@@ -189,12 +188,6 @@ The Cartera pages describe handling of customer and vendor payments with bills o
 - [Receivables Cartera Module in the Spanish Version [ES]](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Spain/receivables-cartera-module): Use the Receivables Cartera module to manage bills generated from sales invoices, including grouping, collection, and factoring, through the Cartera Journal.
 - [SII Invoice and Credit Memo Types for Spain](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Spain/SII-invoice-types-sales-purchase-documents): Learn how Business Central for Spain exports SII invoice and credit memo types, including simplified invoices and replacement corrective invoices.
 - [VERI*FACTU with External Service Integration [ES]](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Spain/verifactu-setup): Configure the B2Brouter connector for external VERIFACTU integration in Business Central, including API credentials, project settings, and sandbox mode.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Polishing xRechnung and ZUGFeRD in Business Central](../../../../../posts/miljan-rs/812.md) (community post): "xRechnung and ZUGFeRD formats built on the E-Documents framework"
 
 ## Business Central pages and reports
 

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.177Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,7 +89,7 @@ narrative: generated
 
 > Access with Microsoft 365 licenses covers how employees without Business Central licenses get read-only access to Business Central data through Microsoft Teams. It answers questions about what the access allows, how to set it up, how the first-time user flow works, and common licensing and permission questions.
 
-Path: [Development and administration](../../../development-and-administration.md) > [Administration tasks in Business Central](../../administration-tasks-in-business-central.md) > [Manage access to Business Central](../manage-access-to-business-central.md) > Access with Microsoft 365 licenses · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../../../development-and-administration.md) > [Administration tasks in Business Central](../../administration-tasks-in-business-central.md) > [Manage access to Business Central](../manage-access-to-business-central.md) > Access with Microsoft 365 licenses · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -102,12 +102,12 @@ Start with the overview to confirm the scenario fits, then follow the setup page
 ## Key points
 
 - Gives read-only access to Business Central data in Microsoft Teams for users with Microsoft 365 licenses and no Business Central license.
-- Teams interface is simplified, and security filters limit what data is visible.
+- Teams interface is simplified, and security filters and permission sets control what data users see.
 - Setup involves configuring permission sets, enabling access in the environment, assigning security groups, and deploying the Teams app.
 - Teams app can be deployed through centralized deployment, and an assisted setup guide supports configuration.
-- On first access, the flow checks identity, minimum requirements, license, and environment, then provisions the user record and assigns permission sets.
-- The FAQ covers permission sets, security groups, employee profile, and license configuration, and mentions versions 21.1 and 25.
-- Supports cross-organization data sharing as part of the access model.
+- On first access, the flow verifies identity, minimum requirements, license, and environment, then provisions the user record and assigns permission sets.
+- The FAQ covers permission sets, security groups, employee profile, and license configuration, and refers to versions 21.1 and 25; check the FAQ for what applies to each version.
+- Cross-organization data sharing is listed as a feature on the overview page, framed as widening data access across the organization.
 
 ## Learn pages
 

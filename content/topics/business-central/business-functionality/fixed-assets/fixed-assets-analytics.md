@@ -7,12 +7,12 @@ tier: official
 language: en
 system: fixed-assets
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.751Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -393,7 +393,7 @@ narrative: generated
 
 > Fixed assets analytics in Business Central covers how to analyze asset data through ad-hoc Data Analysis, financial reports, KPIs, standard reports, and built-in tools for disposal, insurance, maintenance, budgeting and reclassification. It answers which report or tool to use and what each shows.
 
-Path: [Business functionality](../../business-functionality.md) > [Fixed assets](../fixed-assets.md) > Fixed assets analytics · tier official · system fixed-assets · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Fixed assets](../fixed-assets.md) > Fixed assets analytics · tier official · system fixed-assets · narrative reviewed (checked by Opus)
 
 ## Overview
 

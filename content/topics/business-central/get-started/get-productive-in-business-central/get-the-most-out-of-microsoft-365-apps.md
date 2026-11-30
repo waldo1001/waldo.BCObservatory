@@ -6,12 +6,12 @@ summary: "Microsoft 365 integration in Business Central: working with Business C
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.133Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,7 +91,7 @@ narrative: generated
 
 > Microsoft 365 integration in Business Central: working with Business Central data in Excel, Word, OneDrive, Outlook and Teams. It answers questions on editing lists in Excel, mail merge with Word templates, sharing files and records, and syncing contacts to Outlook.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Get the most out of Microsoft 365 apps · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Get the most out of Microsoft 365 apps · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

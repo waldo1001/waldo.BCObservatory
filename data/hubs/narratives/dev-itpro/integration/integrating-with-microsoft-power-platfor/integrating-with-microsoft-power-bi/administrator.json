@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.009143
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:09:06.030Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the enabling page 'is dated 2022'. The source only lists '2022' under versions, so 'references 2022' would be a more careful wording. Minor.",
+      "The advice to start with the architecture page is the writer's own reading-order suggestion, not something the sources state. It is harmless and useful."
+    ],
+    "input_hash": "98f792755aa11bcf4517671c8d9cd8cf3711341aea8201eb4f686f787a33ab52",
+    "cost_usd": 0.0211552
   }
 }

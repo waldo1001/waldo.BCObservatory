@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.943Z"
   flags: []
 generated:
-  at: "2026-11-19T01:01:35.036Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -154,7 +154,7 @@ narrative: generated
 
 > Migrating Dynamics SL on-premises data to Business Central online: preparation, cloud migration setup, data replication, data upgrade and post-migration completion. It answers questions on prerequisites, connecting the databases, running and monitoring replication, fixing errors, and finishing in the new environment.
 
-Path: [Administration](../../administration.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Dynamics SL · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../administration.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Dynamics SL · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

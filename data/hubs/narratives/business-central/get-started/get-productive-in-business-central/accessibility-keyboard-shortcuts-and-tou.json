@@ -20,5 +20,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012271
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.178Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview opens with \"This section helps users\". That isn't the banned \"This hub\" wording, but it is close. Starting with the subject would read better.",
+      "Calling the PC quick reference a \"shorter list\" is a mild inference from its \"quick reference\" title and the \"Comprehensive\" wording on the other page. It is reasonable but not stated outright.",
+      "Key points 5 and 7 are thin one-feature points. They could be folded into the points above them.",
+      "The PC quick reference also lists Tell me and Find Entries as features. The narrative doesn't mention this, which is acceptable."
+    ],
+    "input_hash": "98e3527fc770ded552d9d0289effd1249141fb9da89ae9398529f00445b858d8",
+    "cost_usd": null
   }
 }

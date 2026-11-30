@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.009678999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.237Z",
+    "verdict": "approve",
+    "issues": [
+      "Calling the service overview page 'the best starting point' is an editorial judgment rather than something the sources say. It is reasonable because it is the general page.",
+      "The point that 'web service rate limiting applies' comes only from the scalability page's feature list. The page summary does not describe how it works, so the claim should stay this general."
+    ],
+    "input_hash": "91c0868fa071d05669a1e665d123d905e11cbd18e68a61a8839fce0bcd2f9a13",
+    "cost_usd": null
   }
 }

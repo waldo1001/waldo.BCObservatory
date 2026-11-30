@@ -9,22 +9,22 @@ tags:
   - localization
   - nz
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T14:48:44.529Z"
   flags: []
 generated:
-  at: "2026-11-30T11:06:24.632Z"
+  at: "2026-11-30T14:51:23.155Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 16424373dc44afdc4e2a4c017ef495a90720fddc702d32d11b75529c3c4ce69b
+  input_hash: 95725a4264c31f22d1f46542f7f667f6a8bbef1b0511ee4fe96f1b210cd05050
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-nz
     date: null
-    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
+    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
     t: null
     quote: null
 links:
@@ -161,15 +161,15 @@ learn_folder: LocalFunctionality/NewZealand
 
 > New Zealand localization of Business Central 29. It covers GST posting and settlement, withholding tax (WHT), IRD numbers, adjustment notes, EFT vendor payments, tax invoices, post-dated checks, cost-plus pricing and DPID address bar codes. It answers what NZ adds to W1 in finance, sales, purchases and banking.
 
-BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/new-zealand.md) · narrative **unreviewed** (model text not yet checked)
+BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/new-zealand.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The NZ layer is a shared APAC code base. Alongside NZ features it carries Australian and other regional objects such as ABN and BAS, Thai WHT reports and Philippine returns. Its main local capabilities are GST posting, WHT, IRD numbers and adjustment notes, EFT payments and tax invoices. The code adds about 459 fields to W1 tables. Typical additions are IRD No., WHT posting groups, Adjustment and Adjustment Applies-to, and ACY amounts. It also adds posting procedures in Gen. Jnl.-Post Line, Sales-Post and Purch.-Post, and 21 events.
+The NZ layer is a shared APAC code base. Alongside NZ features it carries Australian and other regional objects, such as ABN and BAS, Thai (TH) WHT reports and other regional WHT and VAT return reports. Its main local capabilities are GST posting, WHT, IRD numbers and adjustment notes, EFT payments and tax invoices. The code adds about 459 fields to W1 tables. Typical additions are IRD No., WHT posting groups, Adjustment and Adjustment Applies-to, and ACY amounts. It also adds procedures to Gen. Jnl.-Post Line, Sales-Post and Purch.-Post, and adds 21 events.
 
-WHT is handled by codeunit 28040 "WHTManagement", WHT setup pages and a WHT Entry page, settlement reports and certificates. GST is handled by Calculate GST Settlement, GST entry pages, full GST on prepayments and settlement exchange rates (Currency Exchange Rate fields). Banking adds EFT through codeunit 11603 "EFT Management" and table 11609 "EFT Register", plus check installments, deposit slips and bank reconciliation reports. Sales and purchase documents gain posted tax invoice and credit memo pages and posting codeunits.
+WHT is handled by codeunit 28040 "WHTManagement", WHT setup pages, a WHT Entry page, settlement reports and certificates. GST is handled by the Calculate GST Settlement report, GST entry pages, full GST on prepayments and settlement exchange rates (Currency Exchange Rate fields). Banking adds EFT through codeunit 11603 "EFT Management" and table 11609 "EFT Register", plus check installments, deposit slips and bank reconciliation reports. Sales and purchase documents gain posted tax invoice and credit memo pages, TaxInvoiceManagement and print codeunits for tax documents.
 
-Microsoft Learn documents the NZ functionality for WHT, GST, IRD numbers, adjustment notes, EFT, addresses, cost-plus pricing, financial reports and Peppol PINT A-NZ e-invoicing through the E-Documents framework. The input shows no NZ e-invoicing objects.
+Microsoft Learn documents the NZ functionality for WHT, GST, IRD numbers, adjustment notes, EFT, addresses, cost-plus pricing, financial reports and Peppol PINT A-NZ e-invoicing through the E-Documents framework. The listed objects include no NZ e-invoicing objects.
 
 ## Key points
 

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012523000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.929Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point saying SAT certificates and PAC web services are required 'before stamping' goes slightly beyond the source, which only names this setup and says the subtopic answers stamping questions. It is a reasonable reading, so no change is needed.",
+      "The overview line 'shows 2025 as the version' is supported by the page metadata but adds little for an agent."
+    ],
+    "input_hash": "23801bd893d5b5a13006aea5c1074b89125c1f2c264f24df241622bbc2695410",
+    "cost_usd": null
   }
 }

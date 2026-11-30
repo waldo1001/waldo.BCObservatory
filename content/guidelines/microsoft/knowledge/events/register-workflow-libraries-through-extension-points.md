@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:34:04.982Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6f56ecd3ce48e9cb5d1935c910928305d217bc76
@@ -42,7 +42,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/289
   related:
     - to: object/codeunit/1520
       title: codeunit 1520 "Workflow Event Handling"
@@ -113,6 +114,10 @@ See sample: [`register-workflow-libraries-through-extension-points.bad.al`](http
 ## Names
 
 - [codeunit 1520 "Workflow Event Handling"](../../../../objects/codeunit/1520.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#289 workflow-library-registration](../../../../changes/bcquality/289.md), 2026-11-30
 
 ---
 

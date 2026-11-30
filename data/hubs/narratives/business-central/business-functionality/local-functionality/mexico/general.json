@@ -19,5 +19,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.01457
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.167Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the summary says the export is 'for SAT'. The source mentions only SAT account codes, not that the files go to SAT. This reading is reasonable but not stated directly.",
+      "Minor: the source lists 'Spring 2019' as a version tag. The narrative's '(Spring 2019)' fits it, but the source doesn't say outright that it is the same thing as version 14.",
+      "Minor: the key point that names bank data conversion, EFT and credit transfer message numbers just repeats feature tags and gives an agent little to act on."
+    ],
+    "input_hash": "c1a97af418a4656ba0230b5c502e78ae8fd57a632fcace97b44d97dcc56284d6",
+    "cost_usd": null
   }
 }

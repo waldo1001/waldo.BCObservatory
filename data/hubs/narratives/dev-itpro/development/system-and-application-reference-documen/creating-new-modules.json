@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012945
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.099Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'The new-module guide references version 17.0.0.0' is supported by the page's versions field. However, it is low-value, and the source does not say what the number refers to (likely a version value used in app.json), so it could be misread as a Business Central product version.",
+      "Overview names Visual Studio Code and Git workflow only for the environment setup. The Change page also lists them, but leaving that out is not an error."
+    ],
+    "input_hash": "e9ac02ee63658772856b4f1860b3690dc15fe5e0a27ccd03b38648669753f192",
+    "cost_usd": null
   }
 }

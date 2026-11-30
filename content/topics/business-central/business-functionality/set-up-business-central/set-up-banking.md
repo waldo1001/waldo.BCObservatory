@@ -6,12 +6,12 @@ summary: "Banking setup in Business Central: bank account cards, bank statement 
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.084Z"
   flags: []
 generated:
-  at: "2026-11-12T00:57:40.556Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -143,7 +143,7 @@ narrative: generated
 
 > Banking setup in Business Central: bank account cards, bank statement import, payment file export, check layouts, Envestnet Yodlee bank feeds and the AMC Banking 365 Fundamentals extension. It answers questions on connecting banks, reconciling payments and choosing formats.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up banking · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up banking · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: service
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.157Z"
   flags: []
 generated:
-  at: "2026-11-03T01:02:13.361Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -93,7 +93,7 @@ narrative: generated
 
 > Publishing Business Central pages, queries, and codeunits as OData V4 or SOAP web service endpoints. It answers questions on publishing, bound actions, UI handling in web service calls, troubleshooting errors, and the SOAP feature key removed in version 30.0.
 
-Path: [Integration](../../integration.md) > [Web services](../web-services.md) > Publishing pages and codeunits as OData/SOAP web service endpoints · tier official · system service · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../../integration.md) > [Web services](../web-services.md) > Publishing pages and codeunits as OData/SOAP web service endpoints · tier official · system service · narrative reviewed (checked by Opus)
 
 ## Overview
 

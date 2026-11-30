@@ -5,9 +5,9 @@
   "overview": "This area covers the ways to get insight into manufacturing. The entry page, Manufacturing Analytics and Reporting, lists the options: the Power BI manufacturing app, manufacturing KPIs, data analysis on list pages, Open in Excel, built-in production reports and barcode printing for finished goods.\n\nThe Power BI Manufacturing app subtopic describes the app, its semantic model, its KPIs and measures, and reports for production orders, capacity, work centers, machine centers, scrap, WIP and variances. The built-in production reports subtopic covers standard reports for costing, BOM structure, capacity, shortages, WIP, subcontracting, shop floor documents and labels, with filters and report numbers where given. A third subtopic lists obsolete reports marked for removal, with what replaced them.\n\nThe page on viewing load on work and machine centers explains load versus capacity, bottlenecks and finite capacity scheduling. Start with the entry page to pick a tool, then go to the subtopic that matches it. Check the obsolete list before relying on an older cost or capacity report.",
   "key_points": [
     "Entry page names the analysis options: Power BI app, manufacturing KPIs, list page data analysis, Open in Excel, built-in reports and barcode printing for finished goods.",
-    "The Power BI Manufacturing app has 19 pages covering its semantic model, KPIs, measures and reports for production orders, capacity, work centers, machine centers, scrap, WIP and variances.",
-    "Built-in production reports (16 pages) cover costing, BOM structure, capacity, shortages, WIP, subcontracting, shop floor documents and labels.",
-    "Obsolete reports (11 pages) include Detailed Calculation, cost share, BOM compare, Prod. Order - Calculation, and machine and work center list and load reports; pages say what replaced them.",
+    "The Power BI Manufacturing app subtopic (19 documentation pages) covers the app, its semantic model, KPIs and measures, and reports for production orders, capacity, work centers, machine centers, scrap, WIP and variances.",
+    "The built-in production reports subtopic (16 pages) covers costing, BOM structure, capacity, shortages, WIP, subcontracting, shop floor documents and labels, with filters and report numbers where given.",
+    "The obsolete reports subtopic (11 pages) covers reports marked for removal, including Detailed Calculation, cost shares, BOM compare, Prod. Order - Calculation, and machine and work center list and load reports. Each page says what replaced the report.",
     "Load is work assigned from production orders; capacity is what resources can perform. You can compare the two to find bottlenecks.",
     "Load can be viewed by period, as net change or as balance at date, and from the work center task list.",
     "The load page also covers scheduling conflicts, capacity constrained resources and finite capacity scheduling."
@@ -20,5 +20,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013575
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.701Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 2 says 'The Power BI Manufacturing app has 19 pages'. The 19 is the number of Learn pages in the subtopic, not report pages in the app, so the wording is misleading. It now says the subtopic has 19 documentation pages. The page counts for the other subtopics are worded the same way."
+    ],
+    "input_hash": "4a8fc4ddd74083bf3c38ca4fe34bc99735b8d888a6c7d5907d5578b587cd3bdc",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.945Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,13 +155,13 @@ narrative: generated
 
 > Business Central 2020 release wave 1 (version 16) on-premises upgrade documentation. It covers upgrade paths from versions 13, 14 and 15, C/AL to AL conversion, table and field migration between extensions, installing version 16 updates, and the upgrade compatibility matrix.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2020 release wave 1 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2020 release wave 1 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section is for practitioners upgrading on-premises Business Central to 2020 release wave 1 (version 16). The entry page, "Upgrade to Business Central 2020 Wave 1", describes the two options: a technical upgrade, or refactoring the application to use the system application. The compatibility matrix helps check valid upgrade paths across versions.
 
-Source-version pages split the work. From version 15 there is a technical upgrade page and a base application upgrade page. From version 14 there are a technical upgrade page, a page for unmodified C/AL applications, and a page for customized C/AL applications moving to the Microsoft base application. Each walks through database conversion, server configuration, extension publishing, tenant synchronization, data upgrade and control add-in upgrade.
+Source-version pages split the work. From version 15 there is a technical upgrade page and a base application upgrade page. From version 14 there are a technical upgrade page, a page for unmodified C/AL applications, and a page for customized C/AL applications moving to the Microsoft base application. Common tasks across these pages include database conversion, server configuration, extension publishing or recompilation, tenant synchronization, data upgrade, control add-in upgrade, and task scheduler and encryption management.
 
 Customized version 14 solutions need extra pages: Txt2Al code conversion from C/AL to AL, the DestinationAppsForMigration setting, and the migration.json pages for moving tables and fields up or down the extension dependency graph. A separate page covers installing version 16 cumulative updates. Start with the entry page, then pick the page that matches your source version and customization level.
 

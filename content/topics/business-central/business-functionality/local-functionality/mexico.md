@@ -7,12 +7,12 @@ tier: official
 language: en
 system: localization
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.929Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -196,7 +196,7 @@ narrative: generated
 
 > Mexico local functionality in Business Central: tax (DIOT reports, RFC and CURP tax IDs, cash-basis VAT), electronic invoicing (CFDI, payment receipts, Carta de Porte), and general features such as electronic accounting, bank deposits and vendor payment files. It answers setup, reporting and SAT compliance questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Mexico · tier official · system localization · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Mexico · tier official · system localization · narrative reviewed (checked by Opus)
 
 ## Overview
 

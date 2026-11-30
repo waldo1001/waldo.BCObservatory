@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011587
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.866Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview sentence 'It mentions the 2027 release wave 1' is supported by the landing page's version metadata. It is vague, though: it doesn't say what the version applies to, and an agent could misread it as a release status. Minor.",
+      "Optional: the overview could note that the landing page also covers banking features, as its summary says."
+    ],
+    "input_hash": "f3073c5424b692fe836e92df82dc04b216d5b908915c6446b94615d7fb25ad7d",
+    "cost_usd": null
   }
 }

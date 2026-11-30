@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021153
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.800Z",
+    "verdict": "approve",
+    "issues": [
+      "Key points 4 and 5 add release wave tags in parentheses taken from page version metadata; they are sourced, but '(2023 release wave 2)' on PayPal/WorldPay could be read as the date the feature was introduced, which the summaries do not state.",
+      "The overview's page-by-page list does not name the 'Set up salespeople and purchasers' page (codes, commission percentages, assignments to customers, contacts and documents); it is only touched through sales commission and salesperson assignment, and no key point covers it.",
+      "The page on updating document dates with posting dates is only briefly mentioned, which is acceptable given its thin source summary."
+    ],
+    "input_hash": "4ab1a8620531ed569cea0553fed46e20b959692d696c8d199c41e85ec4fd4a0a",
+    "cost_usd": null
   }
 }

@@ -2,7 +2,7 @@
 id: source/yt-hougaard
 type: source
 title: Erik Hougaard
-summary: "Erik Hougaard (MVP): 24 videos in the knowledge base, 2026-09-21 to 2026-11-23, mostly about reporting, development, sales."
+summary: "Erik Hougaard (MVP): 25 videos in the knowledge base, 2026-09-21 to 2026-11-30, mostly about development, reporting, sales."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-24T00:13:35.655Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c7b9c4eb8d6a2e0e882c5244e42847dcc88800243f5094d5e70690d7526e43e3
+  input_hash: 1238a926bcbb8baa5bf610c77e0fede4dc8ff325f200c96e4bebe6fda89afc3f
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
@@ -59,6 +59,7 @@ links:
     - video/aXM5Kuo3DHM
     - video/C5OdiYfxozc
     - video/CBRjbRd7uLM
+    - video/gGgIx5EOXTE
   posts: []
   guidelines: []
 source_id: yt-hougaard
@@ -67,13 +68,13 @@ url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
 author: Erik Hougaard
 mvp: true
 full_text: false
-item_count: 24
+item_count: 25
 footprint:
   systems:
+    - id: development
+      weight: 10
     - id: reporting
       weight: 10
-    - id: development
-      weight: 9
     - id: sales
       weight: 2
     - id: administration
@@ -136,12 +137,12 @@ footprint:
     - id: feature/573336
       weight: 1
 first_item: "2026-09-21"
-last_item: "2026-11-23"
+last_item: "2026-11-30"
 ---
 
 # Erik Hougaard
 
-> Erik Hougaard (MVP): 24 videos in the knowledge base, 2026-09-21 to 2026-11-23, mostly about reporting, development, sales.
+> Erik Hougaard (MVP): 25 videos in the knowledge base, 2026-09-21 to 2026-11-30, mostly about development, reporting, sales.
 
 [https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw](https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw) · channel · tier community
 
@@ -149,8 +150,8 @@ last_item: "2026-11-23"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| reporting (10) | advanced spreadsheets (6) | table Customer (2) |
-| development (9) | al development (4) | table customer ledger entries (2) |
+| development (10) | advanced spreadsheets (6) | table Customer (2) |
+| reporting (10) | al development (4) | table customer ledger entries (2) |
 | sales (2) | data visualization (4) | table customer table (2) |
 | administration (1) | live data (4) | codeunit A_FirePistol (1) |
 | finance (1) | ai agent (3) | codeunit Azure blob storage code units (1) |
@@ -167,7 +168,7 @@ last_item: "2026-11-23"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************** 14
-- 2026-Q4: ********** 10
+- 2026-Q4: *********** 11
 
 ## Roadmap features it demonstrates
 
@@ -177,6 +178,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [How I reduced my on-prem pipeline from 138 to 17 builds of Business Central](../videos/gGgIx5EOXTE.md) (2026-11-30)
 - [Building the World's Best ControlAddIn for AL code in Business Central](../videos/CBRjbRd7uLM.md) (2026-11-23)
 - [Going Stargazing with the Business Central Observatory](../videos/C5OdiYfxozc.md) (2026-11-16)
 - [FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central](../videos/aXM5Kuo3DHM.md) (2026-11-09)
@@ -196,6 +198,5 @@ Items per quarter, oldest first:
 - [Edit Sales Orders in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/crDXSPsoIQ8.md) (2026-09-21)
 - [Make your KPIs look sharp and dazzling in Business Central (Advanced Spreadsheets and Reporting)](../videos/cV_5MGGdGtQ.md) (2026-09-21)
 - [Edit G/L Budgets in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/WYd8Qn3wVQQ.md) (2026-09-21)
-- [Use an Agent to SQL Query data inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../videos/B9VbZzC2p7E.md) (2026-09-21)
 
 Source: videos of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

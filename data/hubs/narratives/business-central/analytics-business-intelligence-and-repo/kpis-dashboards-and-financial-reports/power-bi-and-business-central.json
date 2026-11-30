@@ -11,7 +11,7 @@
     "Power BI Goals tracks KPIs with scorecards, connected goals and automated status rules.",
     "Goals supports Teams notifications and scorecard email subscriptions.",
     "Power BI semantic models can be used in Excel via live connection, connected tables and pivot tables.",
-    "Reports, dashboards and scorecards can be shared."
+    "The page on working with reports covers report sharing, dashboards and scorecards."
   ],
   "members_used": 4,
   "subtopics_used": 0,
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011219
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.158Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 8 says reports, dashboards and scorecards can all be shared. The sources only list 'Report sharing' as a feature, with dashboards and scorecards listed separately, so sharing dashboards and scorecards is an inference. I reworded it to say only what the sources support.",
+      "Every other claim in the summary, overview and key points matches the page summaries and feature lists: API pages and OData, the Power Query connector, Power BI apps, Desktop, dataflows and datamarts, embedded reports, manual or scheduled refresh, Goals scorecards with status rules, Teams notifications and email subscriptions, and the Excel live connection with connected tables and pivot tables."
+    ],
+    "input_hash": "cc28cdea4398422b1b108a21fa0a8a3d68dad31dc29e42bb1bfaa43897123eef",
+    "cost_usd": null
   }
 }

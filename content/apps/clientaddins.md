@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a1fd54f87c9ab18f7c95161bd74843568ae68d2ccd197524538c8c33d70c9e68
+  input_hash: 88935f37f45b27764afeec3325e2679eb05e7e938f0f8666a6c885244c82efe3
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ClientAddIns/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ClientAddIns/app
     title: src/Apps/W1/ClientAddIns/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -67,4 +67,4 @@ First-party app · folder `src/Apps/W1/ClientAddIns/app` · namespace `System.Se
 |---|---|---|
 |  | [OAuthAddIn](../objects/controladdin/oauthaddin.md) |  |
 
-Source: [src/Apps/W1/ClientAddIns/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ClientAddIns/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ClientAddIns/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ClientAddIns/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

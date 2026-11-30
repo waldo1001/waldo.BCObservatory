@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017655
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.816Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview says the section starts with the overview page and the assemble to order versus stock page. The summaries don't show the table of contents order, so this can't be checked, but it does no harm.",
+      "Key point 7 says costs flow into 'item and resource ledger entries'. The source summary only says 'ledger entries', but its features list item and resource journal posting, so this is a reasonable inference.",
+      "The suggested reading order for a new setup is editorial advice, not something a source states. It is sensible."
+    ],
+    "input_hash": "3c2566eab41b36f2a8ce7a523a5f5493ec60d87d8fb871972b522adfe6a37c54",
+    "cost_usd": null
   }
 }

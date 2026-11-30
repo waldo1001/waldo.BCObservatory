@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.975Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -128,11 +128,8 @@ links:
     - video/rSGCNMIBcpc
     - video/s3d9vW6tuT8
     - video/tj1vvsmAMVs
-    - video/Wc8WlLZUCJc
-    - video/YL50nOTAPIY
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
-    - post/thinkaboutit-be/8062
     - post/thinkaboutit-be/8348
   guidelines: []
   changes:
@@ -184,8 +181,8 @@ children:
 coverage:
   learn: 11
   code: 3
-  video: 16
-  blog: 3
+  video: 14
+  blog: 2
   guideline: 0
 bc_forms:
   - 4400
@@ -199,7 +196,7 @@ narrative: generated
 
 > Expense Agent (preview) is an AI-powered agent in Business Central for capturing receipts, managing expenses, building expense reports, and handling travel requests and approvals. The section answers questions about setup, daily use for submitters and approvers, and the mobile app.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Expense Agent (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Expense Agent (preview) · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -280,7 +277,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
-- [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "expense agent; mobile app; receipt scanning; mileage tracking; offline mode"
 - [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "Expense Agent: Feedback (2026 release wave 1). Topics: feedback; agent; user experience"
@@ -296,8 +292,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Expense Agent: Approvals (2026 release wave 1)](../../../videos/rSGCNMIBcpc.md) (video): "Expense Agent: Approvals; Default approver setup; Per-user approver override"
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../videos/s3d9vW6tuT8.md) (video): "What's new in Expense Agent: Use Travel Request"
 - [What's new in Expense Agent: Overview (2026 release wave 2)](../../../videos/tj1vvsmAMVs.md) (video): "What's new in Expense Agent: Overview (2026 release wave 2)"
-- [Infinity Group Internal AI Transformation](../../../videos/Wc8WlLZUCJc.md) (video): "Supplier invoicing automation; Data consolidation for AI"
-- [Introducing: Copilot for Finance: Why Is This a Game Changer (2024 release wave 2)](../../../videos/YL50nOTAPIY.md) (video): "copilot for finance; role-based agents; accounts receivable"
 
 ## Business Central pages and reports
 

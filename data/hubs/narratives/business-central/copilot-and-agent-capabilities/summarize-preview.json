@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.010271
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.211Z",
+    "verdict": "approve",
+    "issues": [
+      "The 'Troubleshoot Expense Agent Issues' page doesn't seem to be about summarize and may be filed in the wrong part of the Learn TOC. The narrative correctly treats it as a separate page. Still, listing Expense Agent troubleshooting in the summary as something this section answers could send agents here for Expense Agent questions. Consider flagging it as out of scope.",
+      "The FAQ's summary doesn't say which page to start with, so calling 'Summarize a record with Copilot' the place to start is a judgment by the writer. It is reasonable but not stated in the sources.",
+      "The overview says the FAQ explains how data permissions are respected and how harmful content is filtered. The FAQ summary does mention respecting user data permissions and lists harmful content filtering as a feature, but it gives no detail on how either works. The wording is acceptable."
+    ],
+    "input_hash": "81814a65515ff4fc273356ac7f6db73cceae344e1897845cb73530f4c536464a",
+    "cost_usd": null
   }
 }

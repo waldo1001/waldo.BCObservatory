@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:48:33.123Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -210,7 +210,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/578068
   topics: []
   localizations: []
   videos: []
@@ -274,10 +275,12 @@ cautions:
     t: 2231
 features:
   - name: Agent Runtime
-    status: unclear
+    status: preview
     t: 11
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: Agent SDK
     status: unclear
     t: 133
@@ -526,7 +529,7 @@ The talk then covers the supporting prompts: input content analysis, output vali
 
 | Feature | Status | At |
 |---|---|---|
-| Agent Runtime | status not stated | [0:11](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=11s) |
+| Agent Runtime | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)) | [0:11](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=11s) |
 | Agent SDK | status not stated | [2:13](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=133s) |
 | Logical Client API | status not stated | [2:38](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=158s) |
 | Agent Memory System | status not stated | [5:48](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=348s) |
@@ -551,6 +554,8 @@ The talk then covers the supporting prompts: input content analysis, output vali
 | Agent Knowledge Base Integration | status not stated | [37:00](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=2220s) |
 | Agent Accuracy Improvements | status not stated | [39:11](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=2351s) |
 | Tool Integration Feature | status not stated | [40:30](https://www.youtube.com/watch?v=nPF84Ufkn4k&t=2430s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

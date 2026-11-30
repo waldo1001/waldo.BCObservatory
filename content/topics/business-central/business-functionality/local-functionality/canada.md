@@ -7,12 +7,12 @@ tier: official
 language: en
 system: localization
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.005Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,7 +139,7 @@ narrative: generated
 
 > Canada local functionality in Business Central covers Canadian tax (GST/HST, sales tax, use tax, unrealized sales tax), banking and payments (deposits, SEPA Credit Transfer, AMC Banking 365 Fundamentals), and GIFI codes. It answers setup and reporting questions for the Canadian version.
 
-Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Canada · tier official · system localization · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Canada · tier official · system localization · narrative reviewed (checked by Opus)
 
 ## Overview
 

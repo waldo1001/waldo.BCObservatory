@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013118999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.157Z",
+    "verdict": "approve",
+    "issues": [
+      "The summary names only three Azure services. The landing page also lists Blob Storage, File Services, Virtual Networks and Azure OpenAI Service. These appear in the overview and key points, so this is a minor gap in scope.",
+      "The key point that the telemetry page references 2020 release wave 2 adds little. It doesn't say what that version relates to. It is supported but could be dropped or made more specific."
+    ],
+    "input_hash": "0d7c916dea69951d23579c43a825b3a8a473f47d00dfb1511299af1a62c95796",
+    "cost_usd": null
   }
 }

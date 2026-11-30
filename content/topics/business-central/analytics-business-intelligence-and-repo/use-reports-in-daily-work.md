@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,7 +99,6 @@ links:
     - topic/business-central/analytics-business-intelligence-and-repo
   localizations: []
   videos:
-    - video/1QuV_vkbNVU
     - video/z7UTBiCNOo8
   posts:
     - post/yzhums-com/76763
@@ -113,7 +112,7 @@ children: []
 coverage:
   learn: 8
   code: 9
-  video: 2
+  video: 1
   blog: 1
   guideline: 0
 bc_forms:
@@ -134,7 +133,7 @@ narrative: generated
 
 > Running and managing Business Central reports in daily work. It answers questions on finding, previewing, printing and scheduling reports, saved settings, layouts, default printers, the Report Inbox, bookmarks, and exporting datasets to Excel or XML for analysis.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Use reports in daily work · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Use reports in daily work · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -174,7 +173,6 @@ Start with the overview page, then "Run and Print Reports". Move to layouts, sav
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: How to quickly copy a report layout (Create a copy of the selected layout)](../../../posts/yzhums-com/76763.md) (community post): "Users can quickly copy an existing layout by selecting it, toggling 'Save Changes to Copy'"
-- [Introducing Spreadsheets for Business Central](../../../videos/1QuV_vkbNVU.md) (video): "Spreadsheets for Business Central; Regions; Virtual Fields; Page Regions; Permissions and Sharing"
 - [What's Cooking in Business Central: Excel Reports that Become Generally Available](../../../videos/z7UTBiCNOo8.md) (video): "Report Customization in Excel; Slicer Controls for Report Filtering"
 
 ## Business Central pages and reports

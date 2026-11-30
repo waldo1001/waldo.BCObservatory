@@ -2,16 +2,16 @@
   "hub_id": "topic/business-central/integrate-with-other-applications/microsoft-office-apps-and-microsoft-365/microsoft-onedrive",
   "input_hash": "854341710bebcc9fd350fe16010b3d7f4399c911529f64de16584d4d2d7cf3ee",
   "summary": "Microsoft OneDrive integration with Business Central: setup, administration, on-premises configuration, user actions for opening and sharing files, and FAQ. It answers questions about enabling OneDrive features, saving Excel and report files to OneDrive, and managing privacy and access.",
-  "overview": "Business Central integrates with OneDrive for Business so users can store files in the cloud, share them, and work on them with Microsoft 365 apps such as Word, Excel, and PowerPoint. Administrators can set this up so Excel workbooks and report files are saved to OneDrive automatically.\n\nThe pages split by audience. The integration overview and the FAQ explain what the integration does and which deployments are supported. The management page covers configuration, privacy, governance, and disaster recovery, including data residency. The on-premises page describes registering a Microsoft Entra app and connecting to OneDrive, with different steps for version 21 and later versus versions 19-20. The open and share page is for end users.\n\nStart with the overview to see the available actions, then use the management or on-premises page to configure the environment. Send end users to the open and share page.",
+  "overview": "Business Central integrates with OneDrive for Business so users can store files in the cloud, share them, and work on them with Microsoft 365 apps such as Word, Excel, and PowerPoint. Administrators can set this up so Excel workbooks and report files are saved to OneDrive automatically.\n\nThe pages split by audience. The integration overview explains what the integration does and which actions it adds. The FAQ answers common questions about capabilities, supported deployments, features, and troubleshooting. The management page covers configuration, privacy, governance, and disaster recovery, including data residency. The on-premises page describes registering a Microsoft Entra app and connecting to OneDrive, with different steps for version 21 and later versus versions 19-20. The open and share page is for end users.\n\nStart with the overview to see the available actions, then use the management or on-premises page to configure the environment. Send end users to the open and share page.",
   "key_points": [
     "Main user actions are Open in OneDrive, Share, Open in Excel, Edit in Excel, and Save report to file.",
     "The OneDrive Setup assisted setup guide configures the integration.",
     "Administrators can have Excel workbooks and report files saved to OneDrive automatically.",
-    "On-premises setup requires registering a Microsoft Entra app, configuring SharePoint permissions, entering the OneDrive URL, and testing the connection.",
+    "On-premises setup involves registering a Microsoft Entra app, configuring SharePoint permissions, entering the OneDrive URL, and testing the connection.",
     "On-premises procedures differ for version 21 and later versus versions 19-20.",
-    "Sharing supports sending a link or copying a link to specific people, with access control and file version history.",
+    "Users can copy files to OneDrive to edit them in online apps and share them with specific people or through a link (Send link, Copy link). The page also covers access control and file version history.",
     "Administration covers privacy notices, user access control, data residency compliance, and disaster recovery.",
-    "The FAQ covers supported deployments, features, and troubleshooting."
+    "The FAQ covers integration capabilities, supported deployments, features, and troubleshooting."
   ],
   "members_used": 5,
   "subtopics_used": 0,
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016218
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.135Z",
+    "verdict": "fix",
+    "issues": [
+      "Sharing key point garbles the source: the page says files can be shared with specific people or through shareable links (Send link, Copy link). It does not say a copied link goes to specific people. File version history and access control are features of the page, not parts of the sharing action.",
+      "The overview says the integration overview page and the FAQ both explain which deployments are supported. Only the FAQ summary mentions supported deployments."
+    ],
+    "input_hash": "854341710bebcc9fd350fe16010b3d7f4399c911529f64de16584d4d2d7cf3ee",
+    "cost_usd": null
   }
 }

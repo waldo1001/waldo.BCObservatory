@@ -4,12 +4,12 @@
   "summary": "Working with apps covers how AL extensions are identified, configured, and packaged in Business Central. It answers questions about app.json settings (app ID, version, runtime version), bundling resources and data, and library and dependency apps.",
   "overview": "This section collects practical topics for developers who build and maintain AL apps. It centers on the app.json manifest: it defines the app's identity (ID, version, name, publisher, scope) and the AL runtime version, which decides what AL capabilities are available and must be supported by every target environment, including Business Central online.\n\nOther pages cover what an extension can carry besides code. Resources can be packaged through resourceFolders and exposed to other extensions through publicResourceFolders. Data such as permission sets, web services, table data, and custom report layouts can be added so it is imported when the extension is installed. A FAQ explains library and dependency apps, which let several marketplace apps share common code.\n\nStart with the app identity page to understand what app.json fields mean and when they may change. Then read the runtime version page before choosing a target. Use the resources, data, and library FAQ pages as needed for specific packaging or dependency tasks.",
   "key_points": [
-    "App identity is managed in app.json: app ID, version numbering, name, publisher, and scope, with guidance on when each may be changed.",
+    "App identity is managed in app.json: guidance covers when and how to change the app ID, version, name, and publisher, plus scope management.",
     "The AL runtime version is set in app.json and determines AL capabilities. Pick one supported by all target environments, including Business Central online.",
     "The runtime version page lists history across release waves (2024 wave 2 through 2026 wave 2) and notes AL compiler defaults and IntelliSense support.",
-    "Resources are packaged with resourceFolders and shared with other extensions through publicResourceFolders (runtime version 18.0).",
+    "Resources are packaged with resourceFolders and shared with other extensions through publicResourceFolders; the resources page references runtime version 18.0.",
     "Resource limits: 16 MB per file, 128 MB per folder, and 256 files.",
-    "Extensions can add permission sets, web services, table data, and custom report layouts to import at install time, using the NavApp.LoadPackageData procedure for table data.",
+    "Extensions can add permission sets, web services, table data, and custom report layouts to be imported at install time; the page also covers the NavApp.LoadPackageData procedure.",
     "Library and dependency apps let multiple marketplace apps share code. Installation is automatic, based on manifest dependencies and dependency chain resolution.",
     "Library apps have versioning and technical validation considerations covered in the FAQ."
   ],
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013121
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.146Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point on resources attaches '(runtime version 18.0)' directly to publicResourceFolders; the source only lists runtime version 18.0 as a page-level version, so the attribution was softened.",
+      "Key point on extension data states NavApp.LoadPackageData is used for table data; the source only lists the procedure as a page feature without tying it to table data. Reworded.",
+      "Minor: app identity key point says guidance covers when 'each' setting (including scope) may change; source says when and how to change ID, version, name, and publisher, with scope management listed separately. Adjusted wording."
+    ],
+    "input_hash": "67d18f27e480e6ec87b020ae868fa1243346ee2acf22a95dd220188fcdf0d13e",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: purchasing
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -310,7 +310,6 @@ links:
   videos:
     - video/-SGaVGOkiF0
     - video/OvI9jaA1mJY
-    - video/Wc8WlLZUCJc
     - video/Xc3ISQ7NAaQ
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030
@@ -348,7 +347,7 @@ children:
 coverage:
   learn: 25
   code: 94
-  video: 4
+  video: 3
   blog: 5
   guideline: 0
 bc_forms:
@@ -471,7 +470,7 @@ narrative: generated
 
 > Manage payables in Business Central covers paying vendors, applying and reconciling payments, blocking vendors, handling disputes, payment tolerances, item charges, and payables analytics. It answers how-to and setup questions for accounts payable, plus related collections topics such as reminders, SEPA Direct Debit and late payment prediction.
 
-Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Manage payables · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Manage payables · tier official · system purchasing · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -548,7 +547,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../../posts/yzhums-com/76268.md) (community post): "Organizations can now define and assign dedicated numbering sequences per vendor"
 - [Introducing Payment Times Analysis in Business Central (2023 release wave 2)](../../../../videos/-SGaVGOkiF0.md) (video): "vendor payments; payment practices; due dates"
 - [What's New: Payables Agent (2026 release wave 1)](../../../../videos/OvI9jaA1mJY.md) (video): "One-to-one invoice and purchase order line matching; Receipt quantity validation"
-- [Infinity Group Internal AI Transformation](../../../../videos/Wc8WlLZUCJc.md) (video): "Supplier invoicing automation"
 - [What's New: Payables Agent Update (2025 release wave 2)](../../../../videos/Xc3ISQ7NAaQ.md) (video): "payables agent; invoice processing; vendor invoices; ai-powered automation"
 
 ## Business Central pages and reports

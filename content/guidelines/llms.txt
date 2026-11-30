@@ -3,7 +3,7 @@
 > Microsoft's BCQuality knowledge base for AL (microsoft/BCQuality, MIT): each rule and review skill as a page with its own text,
 > its good and bad examples, the objects and Learn pages it names and the pull requests that changed it. Frontmatter: schemas/frontmatter.guideline.json.
 
-485 rules and review skills, by domain.
+487 rules and review skills, by domain.
 
 ## performance
 
@@ -218,6 +218,7 @@
 - [Refresh `Last Date Modified` in both `OnModify` and `OnRename`](microsoft/knowledge/data-modeling/set-last-date-modified-in-onmodify-and-onrename.md): Master tables carry a non-editable Last Date Modified field of type Date. (microsoft)
 - [Register a new document type through Report Selections, and wire it into Document Layouts correctly](microsoft/knowledge/data-modeling/extend-report-selection-usage-for-new-document-types.md): A custom document that needs printing/emailing should be registered through table 77 "Report Selections". (microsoft)
 - [Sales, purchase, and service line prices follow the header's Prices Including VAT](microsoft/knowledge/data-modeling/document-line-prices-follow-prices-including-vat.md): Line prices are gross or net depending on the header's Prices Including VAT. (microsoft)
+- [Scope sales header attachment cleanup by document type](microsoft/knowledge/data-modeling/scope-sales-header-attachment-cleanup-by-document-type.md): In the BC 29 source, a Sales Header is identified by Document Type and No., and its Document Attachment records carry the table ID, document number, and attachment document type. (microsoft)
 - [Share MediaSet items with Insert instead of field assignment](microsoft/knowledge/data-modeling/share-mediaset-items-with-insert-not-field-assignment.md): Media and MediaSet fields store IDs that reference tenant media system tables. (microsoft)
 - [Split posting routines into Check Line / Post Line / Post Batch](microsoft/knowledge/data-modeling/check-post-line-batch-pattern.md): Business Central's own journal-based posting routines consistently follow a three-codeunit split, each with one primary responsibility — Codeunit "Gen. (microsoft)
 - [Tables must match one of Business Central's nine table-type conventions](microsoft/knowledge/data-modeling/table-design-must-match-bc-table-type-conventions.md): Business Central's Base Application follows nine recurring table types — Master, Supplemental, Subsidiary, Ledger, Register, Journal, Document, Document History, and Setup. (microsoft)
@@ -312,6 +313,7 @@
 - [Prefix temporary record event parameters with Temp](microsoft/knowledge/events/prefix-temporary-record-event-parameters-with-temp.md): When a record passed to an event is a temporary record — an in-memory buffer not persisted to the database — its parameter name must start with Temp. (microsoft)
 - [Preserve OnAfter execution when IsHandled skips the body](microsoft/knowledge/events/preserve-onafter-execution-when-ishandled-skips-the-body.md): A routine that exposes both an OnBefore… event (with var IsHandled) and a paired OnAfter… event has a subtle trap. (microsoft)
 - [Publish thin OnBefore/OnAfter integration events to expose extension points](microsoft/knowledge/events/publish-thin-onbefore-onafter-integration-events.md): A key operation — a posting, release, or validation routine — becomes a hard wall for partners when it ships no integration events: the only way to change it is to overwrite or duplicate the base code. (microsoft)
+- [Register custom workflow library entries through their extension points](microsoft/knowledge/events/register-workflow-libraries-through-extension-points.md): Business Central rebuilds the workflow event, response, and table relation libraries during an upgrade. (microsoft)
 - [Reset IsHandled before publishing only when its value can carry over](microsoft/knowledge/events/reset-ishandled-only-when-the-value-can-carry-over.md): A routine that raises an OnBefore… integration event with a var IsHandled: Boolean parameter passes that variable by reference, so a pre-existing true can affect the following control flow. (microsoft)
 - [Treat local and internal events as subscriber contracts](microsoft/knowledge/events/treat-local-and-internal-events-as-subscriber-contracts.md): The local and internal access modifiers on Business and Integration event publishers restrict who can raise the procedure; they do not prevent dependent extensions from subscribing. (microsoft)
 - [Use the IsHandled pattern to make base behaviour overridable](microsoft/knowledge/events/use-ishandled-to-make-base-behaviour-overridable.md): AL has no method overriding, so a procedure that runs its body unconditionally cannot be replaced by an extension without editing base code. (microsoft)

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7622440ea81a80548eda86bf18657b85f670fa9f1353dba93ef32f5c23a29600
+  input_hash: 0915edda83cc1ffa29d9eb024ad2ead0201b85e554fb0371dfafc6edfc95c015
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/BankDeposits/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/BankDeposits/app
     title: src/Apps/W1/BankDeposits/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -226,4 +226,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 1697 | [INTELLIGENT CLOUD - Bank Deposits](../objects/permissionsetextension/1697.md) |  |
 | 1698 | [D365 BASIC - Bank Deposits](../objects/permissionsetextension/1698.md) |  |
 
-Source: [src/Apps/W1/BankDeposits/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/BankDeposits/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/BankDeposits/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/BankDeposits/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

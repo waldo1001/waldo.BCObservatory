@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:09:07.163Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,7 +77,7 @@ narrative: generated
 
 > Integrating Business Central with Microsoft Copilot Studio covers configuring the Business Central MCP Server and building Copilot Studio agents that connect to Business Central. It answers questions about which APIs and operations agents can use, and how to connect through the connector or MCP server.
 
-Path: [Integration](../../integration.md) > [Integrating with Microsoft Fabric](../integrating-with-microsoft-fabric.md) > Integrating with Microsoft Copilot Studio · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../../integration.md) > [Integrating with Microsoft Fabric](../integrating-with-microsoft-fabric.md) > Integrating with Microsoft Copilot Studio · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 

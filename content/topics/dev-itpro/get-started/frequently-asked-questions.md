@@ -6,12 +6,12 @@ summary: Frequently asked questions for Business Central cover AL development, a
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.007Z"
   flags: []
 generated:
-  at: "2026-11-10T00:57:46.434Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -120,7 +120,7 @@ narrative: generated
 
 > Frequently asked questions for Business Central cover AL development, app testing, submission, updating and marketing validation for the marketplace, library and dependency apps, migration to Business Central online, and the discontinued Windows client. Use it for short practical answers on these topics.
 
-Path: [Get started](../get-started.md) > Frequently asked questions · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Frequently asked questions · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

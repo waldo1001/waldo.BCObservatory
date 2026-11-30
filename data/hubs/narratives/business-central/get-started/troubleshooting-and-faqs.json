@@ -5,7 +5,7 @@
   "overview": "This section collects short question-and-answer pages for Business Central. It has no subtopics. It holds four standalone pages, each focused on one area where users and admins often need quick answers.\n\nThree pages are FAQs. The Teams FAQ covers sign-in, tabs, contact search, cards for Business Central links, the details window, and guest collaboration. The Tell Me FAQ explains how users find actions, pages, reports and records, and how permissions and extensions affect results. The Copilot FAQ covers licensing, data access, capabilities, and troubleshooting for the Copilot experience that replaces Chat with Copilot starting in version 29.\n\nThe fourth page lists minimum requirements for Business Central online, including browsers, mobile operating systems, Outlook, Teams, and the Excel add-in. Start there when planning a rollout or diagnosing a client problem. Use the FAQ pages when a question concerns a specific feature.",
   "key_points": [
     "Teams FAQ covers app installation and sign-in, Business Central tabs in Teams, contact search, card expansion for links, the details window, and the Share to Teams action.",
-    "Tell Me searches for actions, pages, and reports, and can also search company data through the Advanced tab.",
+    "Tell Me searches for actions, pages, and reports, and can also search records and company data. The FAQ also covers the Advanced tab.",
     "Tell Me results are filtered by user permissions, work on mobile, and can include custom extensions.",
     "The Copilot FAQ describes the new Copilot experience that replaces Chat with Copilot starting in version 29.",
     "Copilot has read-only access to Business Central data, uses Work IQ for Microsoft 365 data, and has chat capability control, region and language support, and admin access controls.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013069
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.181Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 2 says Tell Me searches company data through the Advanced tab. The source lists 'Advanced tab' and 'Search company data' as separate features and doesn't connect them. I reworded the point so it doesn't state that unsupported link.",
+      "Everything else matches the page summaries: the Teams FAQ topics, Tell Me permissions, mobile and extensions, the Copilot experience replacing Chat with Copilot starting in version 29, Work IQ, the browser list, the latest three major versions of Android and iOS, and the on-premises considerations.",
+      "The advice in the overview to start with the requirements page when planning a rollout is guidance, not a factual claim, so I left it in."
+    ],
+    "input_hash": "35bd313933dbe6c2ec2d30ead58071c70810de09294e94969245cf78293ad2c7",
+    "cost_usd": null
   }
 }

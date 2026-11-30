@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.749Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -374,7 +374,8 @@ links:
     - topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings
     - topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data
   localizations: []
-  videos: []
+  videos:
+    - video/efoFM5uiCxg
   posts:
     - post/duiliotacconi-com/1983
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
@@ -398,7 +399,7 @@ children:
 coverage:
   learn: 34
   code: 92
-  video: 0
+  video: 1
   blog: 6
   guideline: 0
 bc_forms:
@@ -506,7 +507,7 @@ narrative: generated
 
 > Administration tasks in Business Central: access and permissions, user settings and profiles, data control, company creation, job queues, web services, printers, languages, indexes and table information. It answers how-to questions for administrators setting up and running an environment.
 
-Path: [Development and administration](../development-and-administration.md) > Administration tasks in Business Central · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../development-and-administration.md) > Administration tasks in Business Central · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -567,6 +568,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "New optional features are initially disabled and can be individually enabled by administrators"
 - [Does Dynamics 365 Business Central support browser-based translation (e.g., Microsoft Translator in Edge browser)?](../../../posts/yzhums-com/74800.md) (community post): "Business Central supports multiple languages through installed language packs available on Marketplace"
 - [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../../posts/yzhums-com/75894.md) (community post): "administrators to turn SIFT indexes on and off directly"
+- [What's New: Get Notified of Issues with Job Queues (2024 release wave 2)](../../../videos/efoFM5uiCxg.md) (video): "Job queue notifications; background processing; in-product notifications; business events"
 
 ## Business Central pages and reports
 

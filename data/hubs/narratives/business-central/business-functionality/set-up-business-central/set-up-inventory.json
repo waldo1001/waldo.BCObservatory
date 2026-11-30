@@ -2,7 +2,7 @@
   "hub_id": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
   "input_hash": "492d0ff6673c218af637b3ecb5df9994f01a41341da7ab8342273da3ba1bb656",
   "summary": "Inventory setup in Business Central: general inventory parameters, item cards and item types, copying items, units of measure, SKUs, locations, categories, item pictures and responsibility centers. It answers how to configure inventory and register items before trading.",
-  "overview": "This section covers the setup work needed before you manage inventory. It starts with company-wide policies on the Inventory Setup page, such as automatic cost posting, cost adjustment, the default costing method and concurrent posting. The \"Setting up inventory\" page gives the overview and links the other tasks.\n\nMost pages deal with items. You can learn the three item types (Inventory, Non-Inventory, Service), create item cards, and copy existing items to save time. You can also set up units of measure, organize items in categories with attributes, and bulk import pictures from a ZIP file. Item cards also cover templates, substitutions, pricing, replenishment and vendors.\n\nThe remaining pages cover where and how inventory is held. Locations define warehouses and distribution centers with bins, zones and transfer routes. Stockkeeping units hold variant and location-specific data. Responsibility centers split administration across users and locations. A sensible order is: general inventory setup, locations, item types and item cards, then the optional pages.",
+  "overview": "This section covers the setup work needed before you manage inventory. It starts with company-wide policies on the Inventory Setup page, such as automatic cost posting, cost adjustment, the default costing method and concurrent posting. The \"Setting up inventory\" page gives the overview and links the other tasks. It also mentions report selections for warehouse activities and costing.\n\nMost pages deal with items. You can learn the three item types (Inventory, Non-Inventory, Service), create item cards, and copy existing items to save time. You can also set up units of measure, organize items in categories with attributes, and bulk import pictures from a ZIP file. Item cards also cover templates, substitutions, pricing, replenishment and vendors.\n\nThe remaining pages cover where and how inventory is held. Locations define warehouses and distribution centers with bins, zones and transfer routes. Stockkeeping units hold variant and location-specific data. Responsibility centers split administration across users and locations.",
   "key_points": [
     "Inventory Setup page sets automatic cost posting, automatic cost adjustment, expected cost posting to G/L, average cost calculation, default costing method and concurrent inventory posting.",
     "Item types are Inventory, Non-Inventory and Service, and each supports different sales, purchasing and inventory features.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016579
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.962Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview ends with a recommended setup order (general inventory setup, locations, item types and item cards, then 'optional pages'). No source summary gives a sequence or marks any page as optional, so the sentence is unsupported and was removed.",
+      "Minor: saying the 'Setting up inventory' page 'links the other tasks' is an inference, but it fits that page's summary and feature list, so it was kept."
+    ],
+    "input_hash": "492d0ff6673c218af637b3ecb5df9994f01a41341da7ab8342273da3ba1bb656",
+    "cost_usd": null
   }
 }

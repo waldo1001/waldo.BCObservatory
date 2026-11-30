@@ -6,12 +6,12 @@ summary: "Sharing business data from Business Central: copying links, sharing re
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.180Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,7 +83,7 @@ narrative: generated
 
 > Sharing business data from Business Central: copying links, sharing records to Microsoft Teams, opening and sharing files in OneDrive, and viewing or editing lists in Excel. It answers how-to questions about each sharing method and when to use it.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Share business data · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Share business data · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -1,8 +1,8 @@
 {
   "hub_id": "topic/business-central/business-functionality/inventory/inventory-analytics/legacy-reports-will-be-removed",
   "input_hash": "4ba328eb83aa1f90410844dc544d76e6e58dfe1415b76008eb92e2d9396fed0e",
-  "summary": "Legacy inventory analytics reports in Business Central that are marked for removal: Inventory Availability Plan and Item Age Composition - Quantity. It answers what each report shows and how it is configured or filtered.",
-  "overview": "This section holds two older inventory reports that are listed as going to be removed. Both sit under Inventory analytics and describe how inventory data was presented before replacements were offered.\n\nThe Inventory Availability Plan report shows accumulated values such as gross requirements, scheduled receipts and planned receipts, by item and by stockkeeping unit (SKU). The page notes that an Excel replacement is available. The Item Age Composition - Quantity report shows current inventory quantities aged by posting date. You can set the aging periods and filter by location and item. It is described as obsolete.\n\nStart with the page for the report you are working with. If you plan new analysis, check the replacement noted for the availability plan rather than relying on these reports.",
+  "summary": "Legacy inventory analytics reports in Business Central that are marked for removal: Inventory Availability Plan and Item Age Composition - Quantity. Use them to learn what each report shows. Item Age Composition - Quantity also covers its aging periods and its location and item filters. Inventory Availability Plan points to an Excel replacement.",
+  "overview": "This section holds two older inventory reports that are listed as going to be removed. Both sit under Inventory analytics.\n\nThe Inventory Availability Plan report shows accumulated values such as gross requirements, scheduled receipts and planned receipts, by item and by stockkeeping unit (SKU). The page notes that an Excel replacement is available. The Item Age Composition - Quantity report shows current inventory quantities aged by posting date. You can set the aging periods and filter by location and item. It is described as obsolete.\n\nStart with the page for the report you are working with. If you plan new availability analysis, check the Excel replacement noted for the availability plan rather than relying on the legacy report.",
   "key_points": [
     "Both reports are legacy and scheduled for removal.",
     "Inventory Availability Plan shows accumulated gross requirements, scheduled receipts and planned receipts.",
@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.008722999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.238Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview says both reports 'describe how inventory data was presented before replacements were offered'. That implies both have replacements, but only the Inventory Availability Plan page mentions one (an Excel replacement). Nothing in the sources mentions a replacement for Item Age Composition - Quantity.",
+      "Minor: the summary says each page explains how the report 'is configured or filtered'. The sources only describe configuration and filtering for Item Age Composition - Quantity. The summary is reworded to match."
+    ],
+    "input_hash": "4ba328eb83aa1f90410844dc544d76e6e58dfe1415b76008eb92e2d9396fed0e",
+    "cost_usd": null
   }
 }

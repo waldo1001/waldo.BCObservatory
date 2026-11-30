@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.831Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -173,8 +173,7 @@ links:
   localizations: []
   videos:
     - video/01GoAUnpBnw
-  posts:
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b
+  posts: []
   guidelines: []
 learn_toc_path:
   - Administration
@@ -192,7 +191,7 @@ coverage:
   learn: 20
   code: 0
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 374936443e4bec96eab9ac543ee394917161b40f17c1651efccda87829b3f0ba
@@ -203,15 +202,11 @@ narrative: generated
 
 > Migration of Business Central on-premises data to Business Central online: process and roadmap, preparation, cloud migration setup, data replication, data upgrade and completion steps. It answers how to plan, run, monitor and finish a cloud migration.
 
-Path: [Administration](../../administration.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Business Central on-premises · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../administration.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Business Central on-premises · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers moving data from Business Central on-premises to Business Central online. It follows a five-phase roadmap, and the pages are grouped by phase: overview, prepare, set up cloud migration, replicate data, upgrade data, and complete the migration.
-
-Start with the Overview to understand the migration process, its components and how to manage a run from the Cloud Migration Management page. Then work through Prepare (planning, data cleaning, SQL table alignment, size estimation, performance tuning, upgrade considerations and the risks of migrating into live tenants) before you run the Cloud Migration Setup guide.
-
-After setup, replication copies the data and the data upgrade runs from the same management page. The final page in this hub, Complete Cloud Migration to Business Central Online, covers the closing tasks: migrating record links and notes, disabling cloud migration, running API data upgrade, setting up users and permissions, defining user mappings, reconfiguring integrations such as Dynamics 365 Sales, and validating the result.
+This section covers moving data from Business Central on-premises to Business Central online. The pages are grouped into an overview, preparation, cloud migration setup, data replication, data upgrade, and a page on completing the migration. The Overview also describes the five-phase migration roadmap.\n\nStart with the Overview to understand the migration process, its components and how to manage a run from the Cloud Migration Management page. Then work through Prepare (planning, data cleaning, SQL table alignment, size estimation, performance tuning, upgrade considerations and the risks of migrating into live tenants) before you run the Cloud Migration Setup guide.\n\nAfter setup, replication copies the data, and the data upgrade is run from the Cloud Migration Management page. The page Complete Cloud Migration to Business Central Online covers the closing tasks: migrating record links and notes, disabling cloud migration, running API data upgrade, setting up users and permissions, defining user mappings, reconfiguring integrations such as Dynamics 365 Sales, and validating the result.
 
 ## Key points
 
@@ -250,7 +245,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "upgrade first through version 14 and 25 waypoints, then replicate data to online"
 - [What's New: Migrate Record Links and Notes (2025 release wave 2)](../../../../videos/01GoAUnpBnw.md) (video): "cloud migration; record links; notes migration; data replication"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

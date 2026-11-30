@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.895Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -172,7 +172,7 @@ narrative: generated
 
 > Migration of Dynamics GP on-premises data to Business Central online: overview, preparation, cloud migration setup, data replication, data upgrade and completion steps. It answers questions about how to plan, configure, run, validate and finish a GP cloud migration.
 
-Path: [Administration](../../administration.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Dynamics GP · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../administration.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Dynamics GP · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

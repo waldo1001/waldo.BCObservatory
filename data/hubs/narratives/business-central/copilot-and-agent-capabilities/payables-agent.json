@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012537
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.132Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the known senders page explains how to control 'which vendors' emails are processed'; the source says the list controls 'how' emails from specific senders are processed (approve automatically, request review, reject). The reject option partly supports the current wording, but 'how' is more accurate.",
+      "Key point 8 says 'The agent can request permissions'. The source only lists 'permission requests' as a supervision feature and does not say who makes them. 'Permission requests are also covered' would be safer.",
+      "Key points 5 and 6 both say each sender can have its own policy and could be merged into one.",
+      "The setup key point leaves out known senders management and purchase order matching, which the setup page also lists. Both are covered elsewhere in the narrative, so this is acceptable."
+    ],
+    "input_hash": "2bc37d692181ae55977d4b5700208e76ebdadaa22521c0eff8eeaf9c138528a3",
+    "cost_usd": null
   }
 }

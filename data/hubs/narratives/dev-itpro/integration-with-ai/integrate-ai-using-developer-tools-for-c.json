@@ -2,14 +2,14 @@
   "hub_id": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
   "input_hash": "0c15fee34d4717abf1b834151f3661429855a849df480133842a3e8361fef70d",
   "summary": "Developer tools for Copilot in Business Central: what counts as a Copilot extension, the System.AI module and PromptDialog page type, Azure OpenAI setup and Microsoft-managed resources, preparing app Help, and the transparency note. It answers questions for AL developers and partners building AI features.",
-  "overview": "This section is for partners and AL developers who want to add generative AI to Business Central extensions. It starts with concepts: what the developer tools are (the System.AI namespace, the PromptDialog page type, partner key management, Power BI monitoring and responsible AI), and what qualifies as an extension to Copilot (LLM-based, natural language, with human-in-the-loop patterns such as previews and feedback).\n\nThe resource pages cover the backend. By default, partners use Microsoft-managed Azure OpenAI resources, with consumption-based customer billing. A bring-your-own Azure OpenAI subscription is an option for specific needs, and the setup page lists the prerequisites for it. Other pages cover making app Help usable by Copilot and influencing Copilot and agents without extending them. The transparency note covers intended use of the tools.\n\nStart with \"What are the developer tools for Copilot?\" and \"What is considered an extension to Copilot?\". Then read the AI resources page to choose a resource approach. For hands-on work, move to the subtopic \"Extend Copilot in Business Central\", which has 15 pages on building capabilities, designing the PromptDialog experience, and testing capabilities and agents.",
+  "overview": "This section is for partners and AL developers who want to add generative AI to Business Central extensions. It starts with concepts: what the developer tools are (the System.AI namespace, the PromptDialog page type, partner key management, Power BI monitoring and responsible AI), and what qualifies as an extension to Copilot (LLM-based, natural language, with human-in-the-loop patterns such as previews and feedback).\n\nThe resource pages cover the backend. By default, partners use Microsoft-managed Azure OpenAI resources, with consumption-based customer billing. A bring-your-own Azure OpenAI subscription is an option for specific needs. A setup page lists the prerequisites for integrating Azure OpenAI Service into extensions. Other pages cover making app Help usable by Copilot and influencing Copilot and agents without extending them. The transparency note describes the tools, including text and chat completion APIs, the prompt dialog UI, feature governance, the feedback loop, embeddings and the admin screen for managing AI features.\n\nStart with \"What are the developer tools for Copilot?\" and \"What is considered an extension to Copilot?\". Then read the AI resources page to choose a resource approach. For hands-on work, move to the subtopic \"Extend Copilot in Business Central\", which has 15 pages on building capabilities, designing the PromptDialog experience, and testing capabilities and agents.",
   "key_points": [
     "The developer tools include the System.AI namespace, the PromptDialog page type, partner key management, Power BI monitoring and responsible AI guidance.",
     "A Copilot extension must be LLM-based, respond to natural language, and manage AI risk with human-in-the-loop patterns such as previews, confidence indication, and undo or discard.",
-    "The default and recommended approach uses Microsoft-managed Azure OpenAI resources with GPT-4.1 and GPT-4.1-mini models and consumption-based customer billing.",
-    "Partners can use their own Azure OpenAI subscription (BYO) for specific needs. The SetManagedResourceAuthorization method and error handling for overconsumption are covered.",
+    "The default and recommended approach uses Microsoft-managed Azure OpenAI resources with GPT-4.1 and GPT-4.1-mini models and consumption-based customer billing. Partners can use their own Azure OpenAI subscription (BYO) for specific needs.",
+    "The AI resources page also covers the SetManagedResourceAuthorization method and error handling for overconsumption.",
     "Azure OpenAI setup needs an Azure subscription, verified service access, role-based permissions, a created resource, a model deployment and API key management.",
-    "Copilot and agents can use custom code and content from AL extensions without direct extensibility. Examples are Analyze list, Autofill, Chat, Summarize and Sales Order Agent (2025 wave 1).",
+    "Copilot and agents can use custom code and content from AL extensions without direct extensibility. Examples are Analyze list, Autofill, Chat, Summarize, Sales Order Agent and bank reconciliation. The page references 2025 wave 1.",
     "App Help for Copilot (preview) needs public HTTPS English documentation, indexed by Bing and set in the app.json Help property. A favicon adds brand visibility.",
     "The subtopic Extend Copilot in Business Central has 15 pages on building capabilities, PromptDialog design, and testing capabilities and agents."
   ],
@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.018195
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.797Z",
+    "verdict": "fix",
+    "issues": [
+      "The key point on bring-your-own (BYO) subscriptions also names the SetManagedResourceAuthorization method and overconsumption error handling, which suggests they apply only to BYO. The AI resources page lists them as separate features, so they were moved to their own key point.",
+      "'Sales Order Agent (2025 wave 1)' links the version to one feature. In the source, the version is tagged on the whole 'Influence Copilot and agents' page.",
+      "The overview says the setup page lists prerequisites for the BYO option. The source only says it covers prerequisites for integrating Azure OpenAI into extensions.",
+      "The overview says the transparency note 'covers intended use'. The source doesn't say that. It lists text and chat completion APIs, prompt dialog UI, feature governance, feedback loop, embeddings and an admin screen."
+    ],
+    "input_hash": "0c15fee34d4717abf1b834151f3661429855a849df480133842a3e8361fef70d",
+    "cost_usd": null
   }
 }

@@ -4,7 +4,7 @@
   "summary": "Administration of Business Central on-premises: tools (Administration Shell, Administration Center), server, web server and database configuration, encryption, session timeout, monitoring, and setup of Entra ID, Key Vault, Excel, Outlook and Dynamics 365 Sales integrations. It answers how-to questions for administrators.",
   "overview": "This section is for administrators who install and run Business Central on-premises. It covers the management tools (the Administration Shell with PowerShell cmdlets, and the Administration Center snap-in for server instances, tenants and remote servers), and the configuration of each layer: server instance, web server on IIS, and the SQL database.\n\nSeveral pages deal with security and sessions: database authentication (SQL Server or Windows, including encryption key setup), data encryption keys per tenant, user authentication, and session timeout settings. Subtopics cover monitoring with performance counters and server events, and analyzing slow SQL queries.\n\nIntegration setup pages cover registering the deployment in Microsoft Entra ID, App Key Vaults, the Excel add-in, the Outlook add-ins, and preparing Dynamics 365 Sales. Start with the Administration Shell or Administration Center and the server configuration subtopic, then move to the integration you need. Entra ID registration is a prerequisite for several of them.",
   "key_points": [
-    "Administration Shell offers PowerShell cmdlets for server instances, web server instances, databases, users and extensions, with PowerShell 7 support (version 28, 2026 release wave 1).",
+    "Administration Shell offers PowerShell cmdlets for server instances, web server instances, databases, users and extensions, and supports PowerShell 7. The page also mentions version 28 (2026 release wave 1).",
     "Administration Center is an MMC snap-in to create and manage server instances, tenants and remote servers.",
     "Database authentication covers SQL Server and Windows authentication, encryption key setup and mixed mode, for single-tenant and multitenant deployments.",
     "Each tenant supports one encryption key, managed through export, import and delete.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021731
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.730Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 1 says PowerShell 7 support came in version 28 (2026 release wave 1). The Administration Shell page lists PowerShell 7 support and also lists version 28 and 2026 release wave 1, but nothing connects them. Reworded so the version is not presented as the release that added PowerShell 7.",
+      "Minor: the overview says Entra ID registration is a prerequisite for several integrations. This is inferred, but the sources back it: the Entra page names Power BI, Universal Print and the Excel/Outlook add-ins, and the Key Vault, Excel and Outlook pages all involve Entra registration or authentication. Kept as is.",
+      "Minor: the summary does not mention analyzing database performance or user authentication, but the overview covers both. Acceptable."
+    ],
+    "input_hash": "9194cdf51682c0bc864d442a1d7f73f0a7036d1d0c7a9b99f0724a85696838d5",
+    "cost_usd": null
   }
 }

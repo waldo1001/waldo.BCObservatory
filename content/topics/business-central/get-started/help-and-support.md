@@ -6,12 +6,12 @@ summary: Help and Support in Business Central covers the help resources availabl
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:55.750Z"
   flags: []
 generated:
-  at: "2026-11-05T00:55:36.087Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -64,25 +64,21 @@ narrative: generated
 
 > Help and Support in Business Central covers the help resources available to users and the tools and processes for managing technical support. It answers questions about where to find help, how to use Chat with Copilot and the Help pane, and how to troubleshoot and escalate issues.
 
-Path: [Get started](../get-started.md) > Help and Support · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Help and Support · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section has two pages. "Resources for help and support" is for end users and describes the ways to get help in the product: Chat with Copilot, the Help pane, the Help & Support page, in-product tips, community forums, documentation, and ways to contact technical support. It applies to 2020 release wave 2 (version 18) and later.
-
-"Managing technical support" is for administrators and support staff. It describes tools and processes for troubleshooting, tenant administration, and escalation, including telemetry analysis, sandbox environments, Application Insights, event recording, and page inspection.
-
-Start with the resources page to see what users can do on their own. Then use the managing technical support page when a problem needs deeper investigation or escalation.
+This section has two pages. \"Resources for help and support\" describes the ways to get help in Business Central: Chat with Copilot, the Help pane, the Help & Support page, in-product tips, a troubleshooting section, community forums, documentation, and ways to contact technical support. It applies to 2020 release wave 2 (version 18) and later.\n\n\"Managing technical support\" describes tools and processes for troubleshooting, tenant administration, and escalation. It covers the Help and Support page, telemetry analysis, sandbox environments, Application Insights, event recording, and page inspection.\n\nStart with the resources page to see which help options are available. Then use the managing technical support page for support management workflows, deeper troubleshooting, or escalation.
 
 ## Key points
 
-- Chat with Copilot can answer help questions and explain fields.
+- Chat with Copilot is a help resource and can give explanations of fields.
 - The Help pane supports searching for help content within the product.
-- The Help & Support page includes a troubleshooting section and ways to contact technical support.
+- The resources page covers the Help & Support page, a troubleshooting section, and ways to contact technical support.
 - In-product tips, community forums, and documentation are further sources of help.
-- The resources page covers 2020 release wave 2 (version 18) and later.
+- The resources page applies to 2020 release wave 2 (version 18) and later.
 - Managing technical support covers troubleshooting, tenant administration, and escalation procedures.
-- Support tools named include telemetry analysis, Application Insights, event recording, and page inspection.
+- The support tools it names include telemetry analysis, Application Insights, event recording, and page inspection.
 - Sandbox environments are listed among the tools for support work.
 
 ## Learn pages

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014859
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.059Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the key point on attaching files implies the Incoming Document Files FactBox is the upload mechanism; the source lists the FactBox and the uploads as separate features, but this reading is reasonable.",
+      "Minor: the key point on finding posted documents leaves out that a new incoming document record can be created when none exists."
+    ],
+    "input_hash": "e4628ed4a47ae950c9f9b00e86ac4a5c1189a526ca420b1ecc91f7ef28c7d98f",
+    "cost_usd": null
   }
 }

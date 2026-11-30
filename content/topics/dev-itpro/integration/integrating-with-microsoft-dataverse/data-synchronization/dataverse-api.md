@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f43e4332134145a852a31157422d29618ac49aef23cf70377ab71124f6fbc53c
@@ -113,8 +113,7 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization
   localizations: []
   videos: []
-  posts:
-    - post/yzhums-com/64392
+  posts: []
   guidelines: []
 learn_toc_path:
   - Integration
@@ -128,7 +127,7 @@ coverage:
   learn: 11
   code: 0
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: f43e4332134145a852a31157422d29618ac49aef23cf70377ab71124f6fbc53c
@@ -154,11 +153,5 @@ Path: [Integration](../../../integration.md) > [Integrating with Microsoft Datav
 - [Retrieve Business Central Dataverse API Subscriptions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-dataverse/api/dynamics_subscriptions_get): Retrieve webhook subscriptions for the Business Central Dataverse API, including their notification URLs, resources, and expiration times.
 - [Subscription Resource for the Business Central Dataverse API](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-dataverse/resources/dynamics_subscriptions): Learn about the subscription resource used to manage webhook notifications and callback details for the Business Central Dataverse API.
 - [Update a Business Central Dataverse API Subscription](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-dataverse/api/dynamics_subscriptions_update): Renew or update a webhook subscription for the Business Central Dataverse API and complete the required notification URL handshake.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Using OAuth 2.0 to connect Dataverse tables (APIs) in Postman (Using Grant type: Client Credentials, not Implicit) – Get, Patch, Post and Delete](../../../../../posts/yzhums-com/64392.md) (community post): "OAuth 2.0 to authenticate and interact with Dataverse APIs via Postman"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

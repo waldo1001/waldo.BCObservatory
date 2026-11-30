@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -412,7 +412,6 @@ links:
     - video/8C9JmtHdExM
     - video/8VRtBLNAOiI
     - video/D56EVy3JgHA
-    - video/DJ3LPRxn27g
     - video/DvZd6y69sWk
     - video/kDiDMPEaU0E
     - video/sqjb_gsXqM8
@@ -430,6 +429,7 @@ links:
     - post/yzhums-com/71008
     - post/yzhums-com/71304
     - post/yzhums-com/71425
+    - post/yzhums-com/71489
     - post/yzhums-com/71605
     - post/yzhums-com/71648
     - post/yzhums-com/71666
@@ -490,8 +490,8 @@ children:
 coverage:
   learn: 62
   code: 82
-  video: 9
-  blog: 16
+  video: 8
+  blog: 17
   guideline: 0
 bc_forms:
   - 29
@@ -699,6 +699,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Create purchase quotes for contacts (without a vendor)](../../../posts/yzhums-com/71008.md) (community post): "you can create purchase quotes for contacts without requiring a vendor"
 - [Business Central 2026 release wave 1 (BC28): Create purchase orders from drop shipments](../../../posts/yzhums-com/71304.md) (community post): "Create purchase orders straight from sales orders marked for drop shipment"
 - [Business Central 2026 release wave 1 (BC28): Match purchase invoices to multiple order and receipt lines (new Get Order Lines action)](../../../posts/yzhums-com/71425.md) (community post): "Match purchase invoices to multiple order and receipt lines"
+- [Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced](../../../posts/yzhums-com/71489.md) (community post): "reverse posted drop shipments when neither the sales shipment nor related purchase receipt"
 - [Business Central 2026 release wave 1 (BC28): Post purchase invoices for drop shipments independently of related sales invoices](../../../posts/yzhums-com/71605.md) (community post): "post purchase invoices for drop shipments independently of related sales"
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages"
 - [Business Central 2026 release wave 1 (BC28): Use self-billed invoices](../../../posts/yzhums-com/71666.md) (community post): "self-billed invoices, allowing buyers to generate invoices on behalf of suppliers"
@@ -707,7 +708,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Allow Over Receipts of Products](../../../videos/8C9JmtHdExM.md) (video): "Over receipt codes; Over receipt code tolerance percentages; Item-level over receipt codes"
 - [Introducing: Self-Billing Invoices (2026 release wave 1)](../../../videos/8VRtBLNAOiI.md) (video): "Self-billing; purchase invoice; vendor setup; invoicing process; number series"
 - [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching"
-- [What's New: Drop Shipments (2026 release wave 1)](../../../videos/DJ3LPRxn27g.md) (video): "drop shipments; purchase order; flexible operation sequences; get order lines"
 - [What's Cooking in Business Central: Edit Purchase Order Emails before Sending them to your Supplier](../../../videos/DvZd6y69sWk.md) (video): "Edit purchase order emails before sending them to your Supplier"
 - [What's New: Matching Purchase Invoices to Order and Receipt Lines (2026 release wave 1)](../../../videos/kDiDMPEaU0E.md) (video): "Match invoice line to multiple order lines; Match invoice to partial"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Drop Shipment Process Enhancements"

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.704Z"
   flags: []
 generated:
-  at: "2026-11-15T00:50:59.995Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -350,7 +350,7 @@ narrative: generated
 
 > The AL programming language section covers language fundamentals for Business Central extensions: statements, methods, labels, error handling, access modifiers, complex types and XML comments. It also links to subtopics on variables and operators, object types, preprocessor directives and code analysis. Use it for questions on how to write and structure AL code.
 
-Path: [Development](../development.md) > The AL programming language · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > The AL programming language · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -6,12 +6,12 @@ summary: Contoso Coffee demo data is a set of fictitious company scenarios for l
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.785Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -250,7 +250,7 @@ narrative: generated
 
 > Contoso Coffee demo data is a set of fictitious company scenarios for learning Business Central. The section covers the demo apps and guided walkthroughs for manufacturing, warehousing, service and quality management, and answers how to try each area with sample data.
 
-Path: [Get started](../../get-started.md) > [Learn](../learn.md) > Contoso Coffee demo data · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Learn](../learn.md) > Contoso Coffee demo data · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

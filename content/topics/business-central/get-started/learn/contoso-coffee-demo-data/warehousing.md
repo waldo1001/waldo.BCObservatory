@@ -6,12 +6,12 @@ summary: Contoso Coffee warehousing demo data and walkthroughs in Business Centr
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.180Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,7 +84,7 @@ narrative: generated
 
 > Contoso Coffee warehousing demo data and walkthroughs in Business Central. It covers three locations (SILVER, YELLOW, WHITE) and answers questions about basic, mixed and directed warehouse flows, including receiving, put-away, picking, shipping, cross-docking and breakbulk.
 
-Path: [Get started](../../../get-started.md) > [Learn](../../learn.md) > [Contoso Coffee demo data](../contoso-coffee-demo-data.md) > Warehousing · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../../get-started.md) > [Learn](../../learn.md) > [Contoso Coffee demo data](../contoso-coffee-demo-data.md) > Warehousing · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

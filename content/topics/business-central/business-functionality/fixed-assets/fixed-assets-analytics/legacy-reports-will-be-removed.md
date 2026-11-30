@@ -2,17 +2,17 @@
 id: topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics/legacy-reports-will-be-removed
 type: topic
 title: Legacy reports (will be removed)
-summary: "Legacy fixed asset analytics reports in Business Central that are scheduled for removal: Fixed Asset Projected Value, Transaction Details, and Value Analysis. It answers questions about what each report shows and that they are obsolete from version 28.0 in favor of Excel report replacements."
+summary: "Legacy fixed asset analytics reports in Business Central that will be removed: Fixed Asset Projected Value, Fixed Asset Transaction Details, and Fixed Asset Value Analysis. Covers what each report shows. Projected Value and Transaction Details are marked obsolete from version 28.0, with Excel report replacements. The Value Analysis page labels the report legacy and references version 28.0, but it doesn't name a replacement."
 tier: official
 language: en
 system: fixed-assets
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.204Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -79,9 +79,9 @@ narrative: generated
 
 # Legacy reports (will be removed)
 
-> Legacy fixed asset analytics reports in Business Central that are scheduled for removal: Fixed Asset Projected Value, Transaction Details, and Value Analysis. It answers questions about what each report shows and that they are obsolete from version 28.0 in favor of Excel report replacements.
+> Legacy fixed asset analytics reports in Business Central that will be removed: Fixed Asset Projected Value, Fixed Asset Transaction Details, and Fixed Asset Value Analysis. Covers what each report shows. Projected Value and Transaction Details are marked obsolete from version 28.0, with Excel report replacements. The Value Analysis page labels the report legacy and references version 28.0, but it doesn't name a replacement.
 
-Path: [Business functionality](../../../business-functionality.md) > [Fixed assets](../../fixed-assets.md) > [Fixed assets analytics](../fixed-assets-analytics.md) > Legacy reports (will be removed) · tier official · system fixed-assets · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Fixed assets](../../fixed-assets.md) > [Fixed assets analytics](../fixed-assets-analytics.md) > Legacy reports (will be removed) · tier official · system fixed-assets · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -89,7 +89,7 @@ This section documents three older fixed asset reports that sit under Fixed asse
 
 The reports cover different needs. Projected Value forecasts future depreciation and book value over a period. Transaction Details lists fixed asset ledger entries for a depreciation book. Value Analysis gives a configurable examination of assets for reconciliation, check reports, and budget projections.
 
-Start here if you maintain existing processes that still use these reports, or need to understand what they did before moving to the Excel reports. For new work, use the Excel report replacements.
+Start here if you maintain existing processes that still use these reports, or need to understand what they did before moving away from them. For new work, use the Excel report replacements where the pages name one.
 
 ## Key points
 

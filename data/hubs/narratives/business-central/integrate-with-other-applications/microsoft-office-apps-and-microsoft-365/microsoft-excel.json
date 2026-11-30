@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012721
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.189Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 8 (release wave references on the on-premises add-in setup page) is accurate but of low practical value; could be merged into key point 7 in a future edit.",
+      "Key point 7 frames the listed items as requirements ('needs'); the source lists them as features of the setup page, which is consistent but slightly stronger wording.",
+      "Overview calls 'View and Edit Business Central Data in Excel' the starting point for everyday use; this is editorial framing, not stated in the sources, but reasonable."
+    ],
+    "input_hash": "c7bbd466f2dbe095bd9b67e0786d2640ebeb502fdf5469bfd3f0ed69a550b3df",
+    "cost_usd": null
   }
 }

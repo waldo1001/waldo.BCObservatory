@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.010558999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.734Z",
+    "verdict": "approve",
+    "issues": [
+      "The key point about Contoso Coffee ends with '(24 pages)'. That is a page count from the subtopic data, not useful content for readers, and could be dropped.",
+      "Small extension: the summary says 'business scenarios in CRONUS or Contoso Coffee'. The sources describe end-to-end scenarios in CRONUS and fictitious company scenarios in Contoso Coffee, so the wording still fits."
+    ],
+    "input_hash": "5ad11a3d5fae407d19b406a2fc323ec7dc7d6d1dc61a49cb620aafd846a43ecb",
+    "cost_usd": null
   }
 }

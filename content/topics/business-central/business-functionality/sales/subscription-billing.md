@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sales
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.703Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -416,7 +416,7 @@ narrative: generated
 
 > Subscription billing in Business Central covers recurring invoicing for contractually agreed services: contracts, sales, recurring billing proposals, posting, billing automation, vendor purchasing, usage-based billing, and Power BI analytics. It answers setup, lifecycle, and billing process questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Sales](../sales.md) > Subscription billing · tier official · system sales · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Sales](../sales.md) > Subscription billing · tier official · system sales · narrative reviewed (checked by Opus)
 
 ## Overview
 

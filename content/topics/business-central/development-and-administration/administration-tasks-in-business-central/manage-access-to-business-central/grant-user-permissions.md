@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -64,9 +64,7 @@ links:
   localizations: []
   videos:
     - video/asSSBl8Cj34
-    - video/YbuO1n_Lqj0
   posts:
-    - post/demiliani-com/17568
     - post/thedynamicsexplorer-com/37042
     - post/yzhums-com/22035
     - post/yzhums-com/65999
@@ -94,8 +92,8 @@ children: []
 coverage:
   learn: 2
   code: 21
-  video: 2
-  blog: 7
+  video: 1
+  blog: 6
   guideline: 0
 bc_forms:
   - 119
@@ -131,7 +129,7 @@ narrative: generated
 
 > Granting user permissions in Business Central covers creating users according to licenses and defining granular permission sets. It answers questions about adding users from Microsoft 365, assigning permissions by license type, using security groups, and setting object-level and record-level access.
 
-Path: [Development and administration](../../../development-and-administration.md) > [Administration tasks in Business Central](../../administration-tasks-in-business-central.md) > [Manage access to Business Central](../manage-access-to-business-central.md) > Grant user permissions · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../../../development-and-administration.md) > [Administration tasks in Business Central](../../administration-tasks-in-business-central.md) > [Manage access to Business Central](../manage-access-to-business-central.md) > Grant user permissions · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -170,7 +168,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Grant report layout override permissions for non-SUPER users"
 - [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card based on client signals"
 - [#9692 Fix effective permission filtering](../../../../../changes/bcapps/9692.md) (code change): "Permission buffer population prioritizes exact object IDs over wildcard object ID 0"
-- [Giving an AI agent the keys to Business Central: practical security tips.](../../../../../posts/demiliani-com/17568.md) (community post): "AI agents need their own application identity with narrow permissions built from the task backwards"
 - [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "New users get default permissions from their security groups and from the licence they are assigned"
 - [Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)](../../../../../posts/yzhums-com/22035.md) (community post): "Temporary tables do not require Table Data permissions"
 - [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../../posts/yzhums-com/65999.md) (community post): "Permission sets contain permissions for specific database objects and must be assigned to users"
@@ -178,7 +175,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)](../../../../../posts/yzhums-com/72087.md) (community post): "Excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
 - [Dynamics 365 Business Central: Why can’t a Super User create a new Company](../../../../../posts/yzhums-com/73365.md) (community post): "Only users with the SUPER permission set can create a new company"
 - [What's Cooking in Business Central: Replace Permission Sets Upon Import](../../../../../videos/asSSBl8Cj34.md) (video): "Replace permission sets upon import; Import permission sets action"
-- [What's New: Enhanced IT Audit Reporting (2026 release wave 1)](../../../../../videos/YbuO1n_Lqj0.md) (video): "Permission Overview page; Approval User Overview page; Approval Entry Overview page"
 
 ## Business Central pages and reports
 

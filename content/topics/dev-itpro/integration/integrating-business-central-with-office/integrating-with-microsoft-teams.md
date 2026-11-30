@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:36.352Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,8 +74,7 @@ links:
   localizations: []
   videos:
     - video/_OClSlushOU
-  posts:
-    - post/yzhums-com/72611
+  posts: []
   guidelines: []
 learn_toc_path:
   - Integration
@@ -89,7 +88,7 @@ coverage:
   learn: 6
   code: 0
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 046db4ac1675927d209c40e73faacdc542a406d6ea64db390f462ed3136a9f27
@@ -135,7 +134,6 @@ Start with the development overview to see the pieces, then move to the metadata
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central 2026 release wave 1 (BC28): Copy contacts from BC to Microsoft 365 (Outlook & Teams)](../../../../posts/yzhums-com/72611.md) (community post): "copy contacts from BC to Microsoft 365 Outlook and Teams"
 - [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../../videos/_OClSlushOU.md) (video): "Business Central records in Teams chat links; Sales order modification"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

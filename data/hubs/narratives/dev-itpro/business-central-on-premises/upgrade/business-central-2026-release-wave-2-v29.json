@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012365
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.193Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'Deployment changes from v23' slightly rewords the source, which describes deployment changes in v23 (port 7085, SPN delegation). 'In v23' would be more exact. Minor.",
+      "Linking force sync specifically to the Subscription Billing schema changes is a reasonable inference. The source lists both but does not explicitly tie them together.",
+      "Calling permission set migration and license import 'post-upgrade tasks' is an inference. The source lists them as features alongside 'post-upgrade configuration'. Plausible, but not stated word for word.",
+      "The considerations page also covers deleted objects (v24 and earlier), which the narrative leaves out. This is an omission, not an error."
+    ],
+    "input_hash": "c6133c054d6763d55107f984dfd1be65aea7c3ed3cca9ef2a62faca9e4a7bbdd",
+    "cost_usd": null
   }
 }

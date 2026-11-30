@@ -6,12 +6,12 @@ summary: "Report and document layouts in Business Central: Word, Excel, RDLC and
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.912Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -175,7 +175,7 @@ narrative: generated
 
 > Report and document layouts in Business Central: Word, Excel, RDLC and external layout types, composite layouts with themes and header/footer parts, per-customer and vendor assignment, available fonts, and legacy obsolete layout procedures. It answers how to create, edit, select and brand layouts for external documents.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Change the look of externally facing documents · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Change the look of externally facing documents · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

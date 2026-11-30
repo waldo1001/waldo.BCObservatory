@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.133Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,7 +92,7 @@ narrative: generated
 
 > Migration of on-premises data to Business Central online: the cloud migration process, supported source paths (Business Central, Dynamics GP, SL, NAV, custom SQL), GP data mapping, the Cloud Migration Management page, and an FAQ. It answers questions on how to plan, run, monitor and complete a migration.
 
-Path: [Development and administration](../development-and-administration.md) > Migrate to Business Central online · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../development-and-administration.md) > Migrate to Business Central online · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

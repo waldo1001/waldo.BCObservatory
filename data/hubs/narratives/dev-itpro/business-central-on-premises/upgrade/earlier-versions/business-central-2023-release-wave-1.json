@@ -2,12 +2,12 @@
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2023-release-wave-1",
   "input_hash": "966ae00a6f2a54e6b7e085a55513c1d89af2c94e0a7ab04e8e68b64236581226",
   "summary": "Upgrade guidance for on-premises Business Central 2023 release wave 1 (version 22): upgrade paths from versions 14 through 21, technical upgrade steps, C/AL to AL conversion, table and field migration between extensions, and permission and report changes. It answers how to move a given source version to version 22.",
-  "overview": "This section covers upgrading on-premises Business Central to 2023 release wave 1 (version 22). The path depends on the starting version. From versions 20 or 21 there is a direct technical upgrade. Versions 15-21 follow the System and Base Application upgrade procedure. Version 14 C/AL solutions need either the unmodified or the customized route, both of which replace the base application with Microsoft System and Base Application extensions.\n\nStart with the \"Upgrade to Business Central 2023 Wave 1\" overview and the general considerations page, which list upgrade paths and deprecated features. The compatibility matrix confirms valid minimum versions. Then pick the technical upgrade page that matches your source version. \"Install a version 22 update\" covers applying a version 22 update on-premises with PowerShell.\n\nSupporting pages cover specific tasks. These are C/AL to AL conversion with Txt2Al, migrating tables and fields between extensions with migration.json (moving down or up the dependency graph), upgrading permission sets to AL object-based permissions, and report platform changes from version 20.",
+  "overview": "This section covers upgrading on-premises Business Central to 2023 release wave 1 (version 22). The path depends on the starting version. From versions 20 or 21 there is a direct technical upgrade. Versions 15-21 follow the System and Base Application upgrade procedure. Version 14 C/AL solutions have several routes: a technical upgrade that converts C/AL customizations to an AL base application extension, or moving to the Microsoft System and Base Application extensions from either an unmodified or a customized C/AL application.\n\nStart with the \"Upgrade to Business Central 2023 Wave 1\" overview, which describes upgrade paths and deprecated features. The general considerations page covers migration to online, deprecated functionality, deployment changes, permissions and report changes. The compatibility matrix confirms valid minimum versions. Then pick the technical upgrade page that matches your source version. \"Install a version 22 update\" covers applying a version 22 update on-premises with PowerShell.\n\nSupporting pages cover specific tasks. These are C/AL to AL conversion with Txt2Al, migrating tables and fields between extensions with migration.json (moving down or up the dependency graph), upgrading permission sets to AL object-based permissions, and report platform changes from version 20.",
   "key_points": [
     "Version 22 upgrades from versions 20 or 21 involve database conversion, extension recompilation, and tenant mounting with synchronization.",
     "Versions 15-21 are upgraded to version 22 with a step-by-step procedure covering database conversion, extension publishing, data synchronization, and license import.",
-    "Version 14 upgrades convert C/AL to an AL base application extension. The Txt2Al tool handles the code conversion.",
-    "Customized and unmodified version 14 paths use the DestinationAppsForMigration server setting and migration.json for table migration.",
+    "A version 14 technical upgrade converts C/AL customizations to an AL base application extension. The Txt2Al tool handles the code conversion.",
+    "Version 14 paths that move to the Microsoft System and Base Applications use the DestinationAppsForMigration server setting. The customized path also uses migration.json for table migration.",
     "Moving tables and fields down the dependency graph uses migration.json. Moving them up needs a transition extension and a two-stage deployment.",
     "Permission sets must move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.",
     "Report upgrades for version 20 and later cover the new rendering model, event changes, and handling of Word and custom report layouts.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.023299
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.896Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 4 says both the customized and unmodified version 14 paths use migration.json. The unmodified page summary mentions only DestinationAppsForMigration configuration. migration.json is supported only for the customized path.",
+      "The overview says version 14 solutions need either the unmodified or the customized route and that both replace the base application with Microsoft System and Base Application extensions. This leaves out the separate 'Technical Upgrade From Version 14 to Version 22' page, which converts C/AL customizations into your own AL base application extension.",
+      "Minor: the overview credits the general considerations page with listing upgrade paths. The sources put upgrade paths on the 'Upgrade to Business Central 2023 Wave 1' overview page. The considerations page covers deprecated functionality, deployment changes, permissions and reports. The rewritten overview credits each page correctly."
+    ],
+    "input_hash": "966ae00a6f2a54e6b7e085a55513c1d89af2c94e0a7ab04e8e68b64236581226",
+    "cost_usd": null
   }
 }

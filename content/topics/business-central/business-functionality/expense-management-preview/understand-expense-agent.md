@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.159Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,22 +98,18 @@ narrative: generated
 
 > Expense Agent is an AI-powered agent in Business Central (preview) that captures receipts, extracts data, categorizes expenses and drafts expense reports for review. This section answers questions about what it does, how it handles email, how policy compliance works, and responsible AI considerations.
 
-Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Understand Expense Agent · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Understand Expense Agent · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Expense Agent automates expense processing in Business Central. It takes receipts from the web app or a shared mailbox, extracts the data, categorizes and itemizes expenses, groups them and creates draft expense reports. People review and approve the reports, so the agent supports the process and does not replace human decisions.
-
-The four pages cover different angles. The overview explains the agent's capabilities and channels. The email page describes how the agent detects expense-related emails, creates records, assigns them to reports and sends confirmations and reminders. The policy compliance page explains how deterministic rules and AI-assisted policy evaluation flag non-compliant expenses. The responsible AI FAQ describes the system's purpose and its human-review model.
-
-Start with the overview for the big picture. Then read the email page if you use a shared mailbox, and the policy compliance page if you need to understand flagging and checks before or after submission.
+Expense Agent automates expense processing in Business Central. It takes receipts through web, mobile and email channels, including a shared mailbox. It extracts the data, categorizes and itemizes expenses, groups them and creates draft expense reports. People review and approve the reports, so the agent supports the process and does not replace human decisions.\n\nThe four pages cover different angles. The overview explains the agent's capabilities and channels. The email page describes how the agent detects expense-related emails, creates records, assigns them to reports and sends confirmations and reminders. It also covers access control. The policy compliance page explains how deterministic rules and AI-assisted policy evaluation flag non-compliant expenses. The responsible AI FAQ describes the system's purpose and its human-review model.\n\nStart with the overview for the big picture. Then read the email page if you use a shared mailbox, and the policy compliance page if you need to understand flagging and checks before or after submission.
 
 ## Key points
 
 - Expense Agent is an AI-powered agent for expense processing, and the feature is in preview.
-- Receipts come in through the web app or a shared mailbox.
-- It extracts data, categorizes expenses, itemizes them and calculates per diem.
-- It creates draft expense reports for human review and approval.
+- Receipts come in through web, mobile and email channels, including the web app and a shared mailbox.
+- It extracts data, categorizes and itemizes expenses, calculates per diem and validates expenses against rules.
+- It groups expenses into draft expense reports for human review and approval.
 - For email, it detects expense-related emails, creates expense records, assigns them to reports, and sends confirmation emails and reminders.
 - Policy compliance combines deterministic Business Central rules with AI-assisted policy evaluation.
 - Non-compliant expenses are flagged, and policy snapshots appear in the activity timeline.

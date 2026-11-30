@@ -21,5 +21,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011441
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.005Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'Use tax and purchase tax have their own setup pages' slightly overstates the source, which only says the Tax subtopic covers setting up use tax and purchase tax; separate pages are not confirmed. Rewording to 'Setup for use tax and purchase tax is covered' would be safer."
+    ],
+    "input_hash": "9b17fafedd1b06f3b194d72032289e168edb9c740118ba54e1998b0868f144a6",
+    "cost_usd": null
   }
 }

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.019368
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.978Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview's line 'Most other pages build on that framework' goes a little beyond the sources. The Exchanging data page only says the data exchange framework and related areas must be set up before processing. It's a reasonable reading, so it can stay.",
+      "The Exchanging data page also lists currency exchange rates, but the narrative leaves it out. The omission is small."
+    ],
+    "input_hash": "e6104094af6afa28770b0d7b7276edbdfe6de3ffd4d6728d7a3343e1870291fa",
+    "cost_usd": null
   }
 }

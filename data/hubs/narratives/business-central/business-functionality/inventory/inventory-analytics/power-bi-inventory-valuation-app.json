@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.015722
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.120Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the source features call the metric 'Net Balance Value' but the summaries describe it as 'net change in value'. The narrative's 'net change' wording matches the summaries and is acceptable.",
+      "Minor: the app reports page says 'business leaders' while the report pages say 'executives and managers'. The narrative's audience wording is supported."
+    ],
+    "input_hash": "b8590e03743b4656ae66c3c9c6dde0c49cce3def8a4b2974563e9d2c35e673f9",
+    "cost_usd": null
   }
 }

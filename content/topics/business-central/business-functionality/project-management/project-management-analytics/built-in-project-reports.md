@@ -7,12 +7,12 @@ tier: official
 language: en
 system: projects
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.836Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -241,7 +241,7 @@ narrative: generated
 
 > Built-in project reports in Business Central cover project quotes, budget versus actual analysis, billing, WIP reconciliation, item usage, and resource cost, capacity and usage. It answers which report to run for a given project or resource question and which filters and currency options each offers.
 
-Path: [Business functionality](../../../business-functionality.md) > [Project management](../../project-management.md) > [Project management analytics](../project-management-analytics.md) > Built-in project reports · tier official · system projects · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Project management](../../project-management.md) > [Project management analytics](../project-management-analytics.md) > Built-in project reports · tier official · system projects · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -254,10 +254,10 @@ Start with Project Reports to find the right report. Then open the page for that
 ## Key points
 
 - Project Reports is the entry page, describing the Report Explorer and project analytics.
-- Job Quote and Job Task Quote produce customer quotes for a project or a single task and exclude budget-type lines.
+- Job Quote and Job Task Quote produce quotes for a project or a single task and exclude budget-type lines.
 - Project Actual to Budget compares budget planning lines with posted usage, with planning and posting date filters and a local or foreign currency choice.
 - Project Financial Analysis compares budgeted, usage, billable and invoiced prices across up to eight customizable amount columns.
-- Project Suggested Billing and Projects per Customer group projects by customer and show invoiced versus remaining billable amounts, with completion and invoicing percentages in the latter.
+- Project Suggested Billing groups projects by customer and shows invoiced amounts and remaining billable amounts; Projects per Customer groups projects by customer and compares budget, usage, billable and invoiced prices with completion and invoicing percentages.
 - Project WIP to G/L compares work in process on selected projects with general ledger amounts, grouped by G/L account and project posting group.
 - Item Usage per Project and Project Usage per Item summarize posted usage quantities, costs and line amounts from the item and project perspectives.
 - Resource reports cover cost breakdown of Usage entries, capacity versus usage, register entries, usage and sales statistics in local currency, and a basic resource list (report 1101).

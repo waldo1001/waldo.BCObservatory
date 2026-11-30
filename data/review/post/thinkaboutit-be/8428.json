@@ -1,0 +1,27 @@
+{
+  "item_id": "blog/thinkaboutit-be/8428",
+  "input_hash": "5a254160f761f19b60b682bc2c3e252277afebb3b332a9f19a49abe36dc9173a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-30T15:07:27.164Z",
+  "issues": [
+    "Key point 1 claims KeyAddDelta errors usually mean orphaned extension data. The post only says the error means a table key was being added, and that deleting orphaned data fixed one community sandbox case. The author says the Production cause is still unknown.",
+    "The summary and key points present Delete Orphaned Extension Data as a general fix. The post limits it to a sandbox copy, only after you confirm the retained data can be discarded, and says to involve your partner before deleting anything in Production.",
+    "The escalation point leaves out that, for online environments, the details go to the Microsoft partner, who then escalates to Microsoft Support if needed.",
+    "The feature 'table key management' is not something the post describes as a feature, so it is dropped.",
+    "The objects and the quote are supported by the post."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "dropped 1 feature(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.049252,
+    "posts_in_call": 1
+  }
+}

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.109Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,7 @@ links:
     - video/7lxkboRGw28
     - video/kOCiyVql0go
   posts:
+    - post/bertverbeek-nl/1173
     - post/demiliani-com/15981
     - post/waldo-be/318707
     - post/yzhums-com/77184
@@ -96,7 +97,7 @@ coverage:
   learn: 5
   code: 8
   video: 2
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 48508
@@ -115,7 +116,7 @@ narrative: generated
 
 > Microsoft Fabric (preview) covers mirroring Business Central online data into Microsoft Fabric OneLake. It answers questions about setup, service principal authentication, choosing companies and tables, managing synchronization, monitoring, troubleshooting, licensing and availability.
 
-Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Analyze data in business intelligence tools](../analyze-data-in-business-intelligence-to.md) > Microsoft Fabric (preview) · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Analyze data in business intelligence tools](../analyze-data-in-business-intelligence-to.md) > Microsoft Fabric (preview) · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -190,6 +191,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10348 Adding a Power BI workspace to Company Information to be used when deploying reports](../../../../changes/bcapps/10348.md) (code change): "Power BI Workspace field added to the Reporting section of Company Information"
 - [#12189 Removing the restriction of deploying Power BI reports only to evaluation companies](../../../../changes/bcapps/12189.md) (code change): "Power BI report deployment now works with regular companies"
 - [#12242 29.x: Removing the restriction of deploying Power BI reports only to evaluation companies](../../../../changes/bcapps/12242.md) (code change): "Power BI report deployment is no longer limited to evaluation companies"
+- [Late Payment prediction in Fabric instead of BC](../../../../posts/bertverbeek-nl/1173.md) (community post): "Building a late payment prediction model in Microsoft Fabric using AutoML"
 - [Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.](../../../../posts/demiliani-com/15981.md) (community post): "data mirroring for Dynamics 365 Business Central to Microsoft Fabric"
 - [Business Central data in Fabric: the way it should be](../../../../posts/waldo-be/318707.md) (community post): "native data mirroring to Microsoft Fabric, allowing users to replicate"
 - [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../../../../posts/yzhums-com/77184.md) (community post): "data mirroring to Microsoft Fabric, enabling organizations to synchronize selected companies"

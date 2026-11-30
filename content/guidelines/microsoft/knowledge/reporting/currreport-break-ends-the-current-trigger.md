@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-21T00:15:56.434Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: cffcf6224d6ba5880635a220d1890cc6077da4ac
@@ -28,7 +28,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/reporting/currreport-break-ends-the-current-trigger.md
     title: "microsoft/BCQuality: CurrReport.Break ends the current trigger"
     date: "2026-11-04"
-    commit: aaaf6c13c219294fcebf644f1662f4d77061e2f7
+    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
     t: null
     quote: null
 links:
@@ -109,4 +109,4 @@ See sample: [`currreport-break-ends-the-current-trigger.bad.al`](https://github.
 
 ---
 
-From microsoft/BCQuality at aaaf6c1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

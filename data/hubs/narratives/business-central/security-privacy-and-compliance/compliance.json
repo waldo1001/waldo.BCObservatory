@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013411
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.094Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the trial features page explains which features 'send data' to other Microsoft services; the source only says they 'connect' automatically. A minor inference, acceptable.",
+      "Certifications of the service also lists ISO 27001, which the narrative does not mention for that page. Not an error, just an omission.",
+      "Calling SOX an accounting standard follows the source page summary's own wording, so it is not a narrative error."
+    ],
+    "input_hash": "59f9c386c4bf518ceb4d5be123bfd3fd5072d0a32e6cc2cadaf60627041bbfff",
+    "cost_usd": null
   }
 }

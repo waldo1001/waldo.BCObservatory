@@ -9,22 +9,22 @@ tags:
   - localization
   - "no"
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T14:48:44.505Z"
   flags: []
 generated:
-  at: "2026-11-30T11:06:24.632Z"
+  at: "2026-11-30T14:51:23.155Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 930a832ed34efbe012a1f7d3ddbcaa76295cfc652e43bfec1486fc91538349ed
+  input_hash: 736a1ab6dc026192fc24b940d8118c172f5a15cb582f08b65a45b40bb37e30dc
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-no
     date: null
-    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
+    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
     t: null
     quote: null
 links:
@@ -129,7 +129,7 @@ learn_folder: LocalFunctionality/Norway
 
 > Norway (NO) localization of Business Central 29. It covers Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID banking, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on Norway-specific setup, fields and objects.
 
-BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/norway.md) · narrative **unreviewed** (model text not yet checked)
+BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/norway.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 

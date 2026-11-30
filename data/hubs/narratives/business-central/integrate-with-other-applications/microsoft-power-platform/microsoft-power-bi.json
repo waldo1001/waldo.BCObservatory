@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016119
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.031Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point on custom reports says 'the page mentions version 27' without context; it is supported but gives agents little usable information.",
+      "Dashboards and scorecards from the 'Working with Power BI reports' page are not mentioned; minor omission.",
+      "The reading 'sequence' in the overview is the writer's own suggestion rather than something stated in the sources, but it is reasonable."
+    ],
+    "input_hash": "5ee3b902c325f1b404a965b93873d379abc599ec0b8da9d0671879387eae06e9",
+    "cost_usd": null
   }
 }

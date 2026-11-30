@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.204Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -86,7 +86,7 @@ narrative: generated
 
 > Company hub in Business Central is a landing page for working across multiple companies and environments. It covers adding companies through environment links, using the hub to see KPIs and manage tasks, and troubleshooting connection and refresh problems.
 
-Path: [Business functionality](../business-functionality.md) > Company hub · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Company hub · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

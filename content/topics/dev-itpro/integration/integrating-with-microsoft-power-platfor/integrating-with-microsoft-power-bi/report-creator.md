@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:09:09.786Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,7 +43,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/thinkaboutit-be/7197
     - post/thinkaboutit-be/7233
     - post/yzhums-com/68178
   guidelines: []
@@ -59,7 +58,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: acba99b7a835774b9db004cb2de8d0c52c89c8b48fa9c781fec1d37fc1b9bde2
@@ -70,7 +69,7 @@ narrative: generated
 
 > Report creator covers building Power BI reports from Business Central data in Power BI Desktop, and embedding custom reports in Business Central list pages through the Power BI FactBox. It answers questions about connecting via APIs or OData web services, customizing Power Query, filtering by primary keys, and troubleshooting connections.
 
-Path: [Integration](../../../integration.md) > [Integrating with Microsoft Power Platform](../../integrating-with-microsoft-power-platfor.md) > [Integrating with Microsoft Power BI](../integrating-with-microsoft-power-bi.md) > Report creator · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../../../integration.md) > [Integrating with Microsoft Power Platform](../../integrating-with-microsoft-power-platfor.md) > [Integrating with Microsoft Power BI](../integrating-with-microsoft-power-bi.md) > Report creator · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -100,7 +99,6 @@ Start with the first page to build and publish a report. Then use the second pag
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Introducing Power BI Monitor: Unified Power BI Management in Business Central](../../../../../posts/thinkaboutit-be/7197.md) (community post): "Power BI Monitor is a Business Central extension that centralizes Power BI management"
 - [Quick Tip: Power BI Sharing Options Explained — What to Use, When, and Why](../../../../../posts/thinkaboutit-be/7233.md) (community post): "Power BI Sharing Options Explained — What to Use, When, and Why"
 - [Business Central 2025 wave 2 (BC27): Access open-sourced Power BI apps](../../../../../posts/yzhums-com/68178.md) (community post): "Developers can access source code through PowerBIReports in Business Central"
 

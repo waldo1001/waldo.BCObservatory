@@ -1,8 +1,8 @@
 {
   "hub_id": "topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics/legacy-reports-will-be-removed",
   "input_hash": "9ba716021fb0e5361491aae774c8ae24c8d93f00c1a0b174acc1f9041e4c82bf",
-  "summary": "Legacy fixed asset analytics reports in Business Central that are scheduled for removal: Fixed Asset Projected Value, Transaction Details, and Value Analysis. It answers questions about what each report shows and that they are obsolete from version 28.0 in favor of Excel report replacements.",
-  "overview": "This section documents three older fixed asset reports that sit under Fixed assets analytics and are going to be removed. Each page describes what the report does and, where stated, marks it as obsolete from version 28.0, with the Excel report as the replacement.\n\nThe reports cover different needs. Projected Value forecasts future depreciation and book value over a period. Transaction Details lists fixed asset ledger entries for a depreciation book. Value Analysis gives a configurable examination of assets for reconciliation, check reports, and budget projections.\n\nStart here if you maintain existing processes that still use these reports, or need to understand what they did before moving to the Excel reports. For new work, use the Excel report replacements.",
+  "summary": "Legacy fixed asset analytics reports in Business Central that will be removed: Fixed Asset Projected Value, Fixed Asset Transaction Details, and Fixed Asset Value Analysis. Covers what each report shows. Projected Value and Transaction Details are marked obsolete from version 28.0, with Excel report replacements. The Value Analysis page labels the report legacy and references version 28.0, but it doesn't name a replacement.",
+  "overview": "This section documents three older fixed asset reports that sit under Fixed assets analytics and are going to be removed. Each page describes what the report does and, where stated, marks it as obsolete from version 28.0, with the Excel report as the replacement.\n\nThe reports cover different needs. Projected Value forecasts future depreciation and book value over a period. Transaction Details lists fixed asset ledger entries for a depreciation book. Value Analysis gives a configurable examination of assets for reconciliation, check reports, and budget projections.\n\nStart here if you maintain existing processes that still use these reports, or need to understand what they did before moving away from them. For new work, use the Excel report replacements where the pages name one.",
   "key_points": [
     "All three reports are legacy and will be removed; the pages reference version 28.0.",
     "Fixed Asset Projected Value and Transaction Details are marked obsolete from version 28.0, with Excel report replacements.",
@@ -20,5 +20,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.010845
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.204Z",
+    "verdict": "fix",
+    "issues": [
+      "The summary says all three reports are obsolete from version 28.0 in favor of Excel report replacements. Only the Projected Value and Transaction Details pages say that. The Value Analysis page calls the report legacy and lists version 28.0, but it doesn't say obsolete or name an Excel replacement.",
+      "The overview ends by telling readers to use the Excel report replacements for new work, which suggests all three reports have one. It now says to use them where the pages name one.",
+      "The phrase 'It answers questions about' in the summary is vague filler and was tightened."
+    ],
+    "input_hash": "9ba716021fb0e5361491aae774c8ae24c8d93f00c1a0b174acc1f9041e4c82bf",
+    "cost_usd": null
   }
 }

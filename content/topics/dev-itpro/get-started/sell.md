@@ -6,12 +6,12 @@ summary: "The Sell section covers how partners and organizations take Business C
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.156Z"
   flags: []
 generated:
-  at: "2026-11-15T00:50:59.995Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -103,7 +103,7 @@ narrative: generated
 
 > The Sell section covers how partners and organizations take Business Central to customers: reselling online, onboarding customers, preparing company configuration packages, customizing the application, and selling apps through Marketplace. It answers questions about partner setup, licensing, onboarding tools, and app commercialization.
 
-Path: [Get started](../get-started.md) > Sell · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Sell · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

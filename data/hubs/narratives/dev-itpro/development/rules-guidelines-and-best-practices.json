@@ -10,7 +10,7 @@
     "Deprecating an external business event involves the Obsolete and ExternalBusinessEvent attributes, a DisplayName prefix, and event versioning (listed for version 27.0).",
     "The goal of deprecation is that external integrations are informed and can move to replacement events.",
     "The Best practices subtopic covers AL code conventions, restrictions, testing, performance, and security.",
-    "It also covers telemetry, connectivity app requirements, and user scenario documentation for Marketplace validation."
+    "Best practices also covers telemetry, connectivity app requirements, and user scenario documentation, and explains how to prepare extensions for Marketplace validation."
   ],
   "members_used": 2,
   "subtopics_used": 1,
@@ -19,6 +19,18 @@
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": true,
+    "cost_usd": null
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.848Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 7 ties telemetry, connectivity app requirements, and user scenario documentation specifically to Marketplace validation. The subtopic summary lists these as general best practice areas and names Marketplace validation as a separate goal. I reworded the point so it stays accurate.",
+      "Small note: key point 4 says the deprecation page is listed for version 27.0. That matches the page metadata, but the source doesn't say what changed in that version, so the narrative shouldn't add any more detail about it."
+    ],
+    "input_hash": "5e7fb1685fafbfd7f9a5c55cd6c5aaceb6188977b5dbef07a08c0d660c5b8d5f",
     "cost_usd": null
   }
 }

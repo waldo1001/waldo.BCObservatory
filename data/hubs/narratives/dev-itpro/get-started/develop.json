@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.019861
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.733Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the Marketplace validation subtopic has 'technical and marketing checklists'. The source only mentions a technical validation checklist and marketing validation rules, so 'marketing checklists' slightly overstates it.",
+      "Key point 5 says publishers and resellers 'must' keep apps compatible. The source calls this guidance, so the word is a little strong but still matches the intent.",
+      "Key point 6 leaves out that Microsoft is also responsible for the Lifecycle Services portal. This is an omission, not an error."
+    ],
+    "input_hash": "5cb33551398c6422551da18427cbb1339db2fc1d4c486d06c88f08bb74bb43b4",
+    "cost_usd": null
   }
 }

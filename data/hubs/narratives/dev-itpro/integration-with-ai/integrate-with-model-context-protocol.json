@@ -20,5 +20,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014741
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.108Z",
+    "verdict": "approve",
+    "issues": [
+      "The Copilot Studio key point links record operations (find, create, update, delete) and API actions to the connector, and dynamic tool discovery to the MCP route. The source lists these as page features without saying which route provides them. The split is plausible but goes slightly beyond the source. A neutral wording would be: 'Copilot Studio agents support record operations, API actions and dynamic tool discovery.'"
+    ],
+    "input_hash": "35ad536a7f6aaa2ae22587c1fb2c72bccea4acf7687469026f7bf6120f9ef801",
+    "cost_usd": null
   }
 }

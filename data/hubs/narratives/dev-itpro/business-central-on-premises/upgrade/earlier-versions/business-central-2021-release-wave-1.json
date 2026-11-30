@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021775000000000003
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.946Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point says moving tables down the dependency graph takes 'one step'. The source only says ownership moves to a lower extension using migration.json, so 'directly' would be clearer and avoid implying a single-level limit.",
+      "The overview calls the version 14 technical upgrade page 'general', but the source describes it as covering applications with C/AL customizations. This is slightly loose but not misleading."
+    ],
+    "input_hash": "7ca5aad04c36af04af38324d23588dd51f18f575cbc41269ea9447fabb422130",
+    "cost_usd": null
   }
 }

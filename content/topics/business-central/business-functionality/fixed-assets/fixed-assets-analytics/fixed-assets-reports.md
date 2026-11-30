@@ -7,12 +7,12 @@ tier: official
 language: en
 system: fixed-assets
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.798Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -286,13 +286,13 @@ narrative: generated
 
 > Fixed assets reports in Business Central: reference pages for the standard reports on asset values, depreciation, acquisitions, G/L reconciliation, insurance, maintenance and journal checks. Answers which report to use, what it shows, and which filters or setup it needs.
 
-Path: [Business functionality](../../../business-functionality.md) > [Fixed assets](../../fixed-assets.md) > [Fixed assets analytics](../fixed-assets-analytics.md) > Fixed assets reports · tier official · system fixed-assets · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Fixed assets](../../fixed-assets.md) > [Fixed assets analytics](../fixed-assets-analytics.md) > Fixed assets reports · tier official · system fixed-assets · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section documents each fixed asset report on its own page. The reports fall into a few groups: core asset and value reports (book value, analysis, details, projected value, acquisition list, list and setup), reconciliation and audit reports (G/L Analysis, FA Posting Group - Net Change, Register Entries, Document Nos.), insurance reports, maintenance reports, and test reports that check journal lines before posting.
 
-Some reports are Excel reports (Fixed Asset Analysis, Fixed Asset Details, Fixed Asset Projected Value) and the rest are standard reports. Most can be filtered by depreciation book, date range or dimensions. The insurance reports that show coverage depend on the Insurance Depr. Book setting.
+Some reports are Excel reports (Fixed Asset Analysis, Fixed Asset Details, Fixed Asset Projected Value) and the rest are standard reports. Most can be filtered by depreciation book, date range or dimensions. The Insurance - Tot. Value Insured and Insurance - Uninsured FAs reports require the Insurance Depr. Book setting and leave out inactive and disposed assets.
 
 Start with the overview page "Fixed assets reports" for the list of report types and their purposes. Then open the page for the specific report you need, for example Book Value 01 or 02 for valuation, G/L Analysis for reconciliation, or the Test reports before posting a journal.
 

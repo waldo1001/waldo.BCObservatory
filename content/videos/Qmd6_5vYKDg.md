@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:55:26.044Z"
   flags: []
 generated:
-  at: "2026-10-07T22:55:26.084Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -80,7 +80,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/578065
   topics: []
   localizations: []
   videos: []
@@ -122,40 +123,50 @@ features:
     verified: false
     status_source: video
   - name: Multi-parameter Item Search
-    status: unclear
+    status: ga
     t: 51
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578065"
   - name: Item Attributes Search
-    status: unclear
+    status: ga
     t: 65
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578065"
   - name: Item Variants Matching
     status: unclear
     t: 81
     verified: false
     status_source: video
   - name: Item Identifiers and Alternative Codes Search
-    status: unclear
+    status: ga
     t: 93
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578065"
   - name: Item References Matching
-    status: unclear
+    status: ga
     t: 104
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578065"
   - name: Extended Text and Translations Search
     status: unclear
     t: 116
     verified: false
     status_source: video
   - name: Natural Language Understanding for Item Recognition
-    status: unclear
+    status: ga
     t: 128
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578065"
 objects_mentioned: []
 quotes:
   - t: 16
@@ -219,13 +230,15 @@ The video lists the data the agent uses to match requested items: description fi
 | Feature | Status | At |
 |---|---|---|
 | Sales Order Agent | status not stated, demoed | [0:16](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=16s) |
-| Multi-parameter Item Search | status not stated | [0:51](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=51s) |
-| Item Attributes Search | status not stated | [1:05](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=65s) |
+| Multi-parameter Item Search | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [0:51](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=51s) |
+| Item Attributes Search | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [1:05](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=65s) |
 | Item Variants Matching | status not stated | [1:21](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=81s) |
-| Item Identifiers and Alternative Codes Search | status not stated | [1:33](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=93s) |
-| Item References Matching | status not stated | [1:44](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=104s) |
+| Item Identifiers and Alternative Codes Search | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [1:33](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=93s) |
+| Item References Matching | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [1:44](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=104s) |
 | Extended Text and Translations Search | status not stated | [1:56](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=116s) |
-| Natural Language Understanding for Item Recognition | status not stated | [2:08](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=128s) |
+| Natural Language Understanding for Item Recognition | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [2:08](https://www.youtube.com/watch?v=Qmd6_5vYKDg&t=128s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

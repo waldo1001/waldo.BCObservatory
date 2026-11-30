@@ -6,12 +6,12 @@ summary: "Incoming documents in Business Central: registering external documents
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.059Z"
   flags: []
 generated:
-  at: "2026-11-12T00:57:40.556Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -105,7 +105,7 @@ narrative: generated
 
 > Incoming documents in Business Central: registering external documents such as purchase invoices and expense receipts, attaching them to records and entries, using OCR to convert PDFs and images, and managing large volumes. Answers setup, creation, linking, and processing questions.
 
-Path: [Business functionality](../../business-functionality.md) > [General business functionality](../general-business-functionality.md) > Incoming documents · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [General business functionality](../general-business-functionality.md) > Incoming documents · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

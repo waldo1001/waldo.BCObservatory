@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sales
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -329,7 +329,7 @@ narrative: generated
 
 > Set up sales in Business Central covers the configuration of sales processes: Sales & Receivables rules, customers, prices and discounts, salespeople, shipping, document sending, payment services and posting policies. It also includes a subtopic on subscription billing setup. Use it for questions on configuring sales before use.
 
-Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up sales · tier official · system sales · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Set up Business Central](../set-up-business-central.md) > Set up sales · tier official · system sales · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017425000000000003
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.959Z",
+    "verdict": "approve",
+    "issues": [
+      "Summary says the hub answers 'what replaced it' for each report, but only 6 of 11 pages name a replacement (the four load reports, Item BOM Compare List, Prod. Order - Calculation). The overview handles this correctly.",
+      "The key point on Machine Center List leaves out that it can also be filtered by work center number."
+    ],
+    "input_hash": "f8eec00e3011cec2f78a44c3be8e2cadbd330b0af4723e4532ef1043a23e0ecc",
+    "cost_usd": null
   }
 }

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2c909f251b60c39c35a8ced147b3485dd38815c229b9644682732684d47c512d
+  input_hash: 7f2ae23425963d73708b22eefba3d304bbf1e388c1a569f50dc512d74d52b003
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AgentSamples/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/AgentSamples/app
     title: src/Apps/W1/AgentSamples/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -101,4 +101,4 @@ First-party app · folder `src/Apps/W1/AgentSamples/app` · namespace `System.Ag
 |  | [SVSalesOrderSubform](../objects/pagecustomization/svsalesordersubform.md) |  |
 |  | [SVSOProcessorActivities](../objects/pagecustomization/svsoprocessoractivities.md) |  |
 
-Source: [src/Apps/W1/AgentSamples/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AgentSamples/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/AgentSamples/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/AgentSamples/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

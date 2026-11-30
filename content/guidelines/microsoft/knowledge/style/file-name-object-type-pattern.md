@@ -17,7 +17,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-21T00:15:56.434Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dd8e0f1a8f07630f8dd7768547178b04eec7ba5e
@@ -26,7 +26,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/style/file-name-object-type-pattern.md
     title: "microsoft/BCQuality: Name AL source files `<ObjectName>.<ObjectType>.al`"
     date: "2026-05-21"
-    commit: aaaf6c13c219294fcebf644f1662f4d77061e2f7
+    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
     t: null
     quote: null
 links:
@@ -83,4 +83,4 @@ See sample (file-naming pattern is structural; no AL sample shipped here).
 
 ---
 
-From microsoft/BCQuality at aaaf6c1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

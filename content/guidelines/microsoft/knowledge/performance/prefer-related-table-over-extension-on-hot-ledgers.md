@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-23T00:15:10.597Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f55bcc2c5fe6357b170b4320078e38a8b96b3cda
@@ -28,7 +28,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/performance/prefer-related-table-over-extension-on-hot-ledgers.md
     title: "microsoft/BCQuality: Prefer a related table over stored fields on hot ledgers"
     date: "2026-11-19"
-    commit: aaaf6c13c219294fcebf644f1662f4d77061e2f7
+    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
     t: null
     quote: null
 links:
@@ -98,4 +98,4 @@ See sample: [`prefer-related-table-over-extension-on-hot-ledgers.bad.al`](https:
 
 ---
 
-From microsoft/BCQuality at aaaf6c1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

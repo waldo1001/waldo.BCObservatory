@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.096Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,7 +102,7 @@ narrative: generated
 
 > Updating and hotfixing covers how Business Central apps and extensions are maintained after release: lifecycle behavior through service updates, writing upgrade code, submitting updated or hotfixed Marketplace apps, and validation rules. It answers questions on versioning, upgrade triggers and tags, breaking changes, and submission FAQs.
 
-Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Updating and hotfixing · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Updating and hotfixing · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

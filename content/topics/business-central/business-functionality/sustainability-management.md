@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sustainability
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.732Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -468,7 +468,7 @@ narrative: generated
 
 > Sustainability management in Business Central covers tracking greenhouse gas emissions, water and waste intensity. It also covers the chart of sustainability accounts, journals, setup, certificates, scorecards, carbon credits, CBAM and EPR calculations, plus the analytics and value chain subtopics. It answers setup, posting, tracking and reporting questions.
 
-Path: [Business functionality](../business-functionality.md) > Sustainability management · tier official · system sustainability · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Sustainability management · tier official · system sustainability · narrative reviewed (checked by Opus)
 
 ## Overview
 

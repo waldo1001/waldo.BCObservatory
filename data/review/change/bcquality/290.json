@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcquality-prs/290",
+  "input_hash": "0b39d145a353d93a3c21d256792f488a9ba37479cf4093634748dc9c05e28e88",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-11-30T15:07:53.891Z",
+  "issues": [
+    "Summary and key points match the description: BC 29 guidance, good and bad samples with exceptions, routing and fixture updates, and source references."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020622,
+    "changes_in_call": 6
+  }
+}

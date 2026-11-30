@@ -2,7 +2,7 @@
   "hub_id": "topic/business-central/business-functionality/project-management",
   "input_hash": "e2167a643331a190b88d8d57d2dbde3f3178f0470e5f410330687e452a55cb89",
   "summary": "Project management in Business Central covers creating projects and tasks, budgeting, recording resource and item usage, time sheets, supplies, invoicing, WIP methods, and assemble-to-project. It answers how-to questions across the project lifecycle, with a subtopic on project analytics.",
-  "overview": "Project management in Business Central lets you set up a project card with tasks and planning lines, budget the work, record what is used, and invoice the customer. The pages follow that lifecycle. Start with the Project management overview, then the page on creating a project card and tasks, which describes the two-layer structure of projects and tasks.\n\nOnce the project exists, the budget page explains how line types (Budget, Billable, or both) drive estimates and comparisons with actuals. Usage pages cover resources and items through project journals, resource journals, and time sheets. Supplies, purchase orders, and assemble-to-project cover how items reach the project. Invoicing pages cover sales invoices and credit memos built from planning lines.\n\nFor progress and financial value, the WIP methods page describes five methods for estimating project value in the general ledger. The Project management analytics subtopic (33 pages) covers Power BI reports, built-in reports, ad-hoc analysis of project ledger entries, and WIP monitoring.",
+  "overview": "Project management in Business Central lets you set up a project card with tasks and planning lines, budget the work, record what is used, and invoice the customer. The pages follow that lifecycle. Start with the Project management overview, then the page on creating a project card and tasks, which describes the two-layer structure of project tasks and planning lines.\n\nOnce the project exists, the budget page explains how line types (Budget, Billable, or both) drive estimates and comparisons with actuals. Usage pages cover resources and items through project journals, resource journals, and time sheets. Supplies, purchase orders, and assemble-to-project cover how items reach the project. Invoicing pages cover sales invoices and credit memos built from planning lines.\n\nFor progress and financial value, the WIP methods page describes five methods for estimating project value in the general ledger. The Project management analytics subtopic (33 pages) covers Power BI reports, built-in reports, ad-hoc analysis of project ledger entries, and WIP monitoring.",
   "key_points": [
     "Project cards use a two-layer structure of tasks and planning lines, with support for multi-customer billing and default locations.",
     "Planning line types (Budget, Billable, or Both Budget and Billable) drive budgeting, WIP calculation and invoicing.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017573000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.712Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview says the two-layer structure is 'projects and tasks', but key point 1 says 'tasks and planning lines'. The source says project cards combine tasks and planning lines in a two-layer structure, so I changed the overview to say tasks and planning lines.",
+      "Key point 2 says line types drive invoicing. The budget page doesn't say this directly, but it follows from the Billable line type, so I kept it.",
+      "Key point 3 says Apply Usage Link links usage to planning lines. The sources only name the setting, so this is a reasonable reading rather than a stated fact. I kept it."
+    ],
+    "input_hash": "e2167a643331a190b88d8d57d2dbde3f3178f0470e5f410330687e452a55cb89",
+    "cost_usd": null
   }
 }

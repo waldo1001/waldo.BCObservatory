@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.946Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -225,7 +225,7 @@ narrative: generated
 
 > Troubleshooting in the Business Central client covers in-client diagnostic tools: page inspection, error dialogs, database locks, table information, missing indexes, event discovery, report dataset export, and the Performance Profiler. It also covers page customization, personalization, permissions and on-premises mobile app issues.
 
-Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting in the client · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting in the client · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

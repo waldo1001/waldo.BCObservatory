@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012872999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.895Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the claim that data upgrade 'starts automatically' rests only on the feature label 'Automatic migration after replication'. That is a reasonable reading but goes slightly beyond the page summary.",
+      "Minor: the overview does not mention the Cloud Migration Management page, which the Overview subtopic summary names. This is an omission, not an error."
+    ],
+    "input_hash": "9f7f85efa72b63da20b442a361c9a983aca3b94e3083ab0f11814d84fa825353",
+    "cost_usd": null
   }
 }

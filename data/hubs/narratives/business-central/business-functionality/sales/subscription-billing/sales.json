@@ -21,5 +21,20 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011533
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.168Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'Exchange rate updates can be scheduled with a job queue' is a mild inference: the source lists 'Job queue scheduling' as a feature of the foreign currency page without stating what is scheduled.",
+      "Key point linking the Update exchange rates action to refreshing amounts 'via the currency factor' connects two features that the source only lists separately.",
+      "'Price source' is wording the source does not use; the source only names Item Price, Document Price and Document Price And Discount as options.",
+      "Last key point ends vaguely ('Billing lines and deferral release are also handled'); naming billing line deletion, deferral release and contract line editing would be clearer.",
+      "Overview says the credit memo page 'explains how to correct billed contract lines', which slightly understates it; the page also covers deleting unposted invoices and adjusting billing lines."
+    ],
+    "input_hash": "72d951612b4c516ff29090d9fd7f4438440bb9fdc278a2f37677ce634d5cc525",
+    "cost_usd": null
   }
 }

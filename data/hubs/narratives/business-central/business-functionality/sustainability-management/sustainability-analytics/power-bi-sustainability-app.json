@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.020179000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.942Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point groups Sustainability Overview under emissions reports, but its source summary says it also covers water and waste usage; minor framing only.",
+      "Calling the entry page a list of 'all reports' slightly overstates it: its page summary names six reports, without the CO2e reports or Social Analysis. Acceptable."
+    ],
+    "input_hash": "c51e14bb3a5f826a779bdbb32252983de8181620d7ba07024aac268b0ab9dc34",
+    "cost_usd": null
   }
 }

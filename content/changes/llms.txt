@@ -3,8 +3,16 @@
 > Merged pull requests of Microsoft's Business Central code (microsoft/BCApps) that touch AL source: what changed, in our words,
 > joined by exact file path to the AL object pages. Tier official, metadata only. Frontmatter: schemas/frontmatter.change.json.
 
-1642 changes, newest first.
+1650 changes, newest first.
 
+- [#14540 Add read-only troubleshooting session pages](bcapps/14540.md): New read-only troubleshooting session pages in System Application let users search and review saved AI troubleshooting sessions filtered by status, with the ability to show all sessions or return to active ones. (main, 2026-11-30, feature)
+- [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](bcapps/14358.md): Validation of Unit of Measure Code on price list lines now uses the current record instead of previous values when inserting via Edit in Excel, preventing failures when the Product No. hasn't been set yet. (releases/29.x, 2026-11-30, fix)
+- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](bcapps/14427.md): Direct transfers with 'Shipment and Receipt' posting now succeed when an In-Transit Code is specified, by allowing the shipment leg to post to a real in-transit location instead of requiring a blank location. (main, 2026-11-30, fix)
+- [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](bcapps/14645.md): Return transfer orders in subcontracting now correctly filter by purchase order number to prevent including lines from unrelated orders. (releases/29.x, 2026-11-30, fix)
+- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](bcquality/279.md): Permission set testing guidance now requires tests that verify allowed operations work under the modified set, catching missing or incomplete grants that only surface at customer sites. (main, 2026-11-30, feature)
+- [#290 Attachment cleanup by document type](bcquality/290.md): Quality guidance added for Business Central 29 on scoping attachment cleanup by document type in sales headers, since quotes and orders can share the same number. (main, 2026-11-30, feature)
+- [#289 workflow-library-registration](bcquality/289.md): Quality rules now guide developers to register workflow libraries through extension points instead of only during installation, preventing data loss during upgrades. (main, 2026-11-30, feature)
+- [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](bcapps/14508.md): Fixed warehouse pick creation when FEFO and no breakbulk are configured by ensuring lot availability is calculated only from bins with the requested unit of measure, preventing incorrect line splitting and shipment shortages. (releases/29.x, 2026-11-30, fix)
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](bcapps/14598.md): Corporate card transactions can now be added to expense reports before receipt information is known, and receipts can be matched, attached, and their extracted data applied to expenses and report lines through new APIs. (main, 2026-11-29, feature)
 - [#13200 [Backport 29.x] Batch SCM extensibility requests](bcapps/13200.md): Backports six SCM extensibility requests to releases/29.x, one commit per reference. Touches Quality Management generation rules and result evaluation, Purchase Line, Customer and Requisition Line across several localization layers. Customer gains an enum-based event publisher while the option-based one is kept under CLEAN30 handling. (releases/29.x, 2026-11-27, feature)
 - [#14650 [main] Forward-port E-Document Purchase Draft extensibility](bcapps/14650.md): Page 6181 'E-Document Purchase Draft' is now extensible by removing the Extensible = false property, allowing extensions to extend this page on main. (main, 2026-11-27, feature)
@@ -1652,45 +1660,43 @@
 
 Open pull requests (no page until merged), most recently updated first; then the newest open issues and the releases.
 
-- [#12453 Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2829649](https://github.com/microsoft/BCApps/pull/12453) (open into main, updated 2026-11-29)
-- [#13606 Bug 657603: Withholding tax for employees - wrong calculation](https://github.com/microsoft/BCApps/pull/13606) (open into main, updated 2026-11-29)
-- [#14117 Bug 659454: [29.x] - Withholding tax for employees - wrong calculation](https://github.com/microsoft/BCApps/pull/14117) (open into releases/29.x, updated 2026-11-29)
-- [#14334 Bug 660000: [64bit] Overflow in item application entry. Amend tests to run with big integers](https://github.com/microsoft/BCApps/pull/14334) (open into main, updated 2026-11-29)
-- [#14388 [IRS Forms] Prepare IRIS for tax year 2026](https://github.com/microsoft/BCApps/pull/14388) (open into main, updated 2026-11-29)
-- [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](https://github.com/microsoft/BCApps/pull/14389) (open into main, updated 2026-11-29)
-- [#14395 [Expense Agent] Use BigInteger for expense ledger entry numbers](https://github.com/microsoft/BCApps/pull/14395) (open into main, updated 2026-11-29)
-- [#14446 [IT] Align protected variable PostingDescription in report Calculate Depreciation with W1](https://github.com/microsoft/BCApps/pull/14446) (open into main, updated 2026-11-29)
-- [#14488 [Bug][Subscription Billing] Processing usage data overwrites the subscription line price with the price for the whole charge period](https://github.com/microsoft/BCApps/pull/14488) (open into main, updated 2026-11-29)
-- [#14624 missing W1 key in ES in AnalysisViewBudgetEntry](https://github.com/microsoft/BCApps/pull/14624) (open into main, updated 2026-11-29)
-- [#14658 Preserve purchase order VAT group in Get Order Lines](https://github.com/microsoft/BCApps/pull/14658) (open into main, updated 2026-11-29)
-- [#14608 [main] Purchase Line allows reservation of a Non-Inventory item (Reserve = Never) against a Prod. Order Component, leaving an orphan reservation entry that blocks Purchase Order posting](https://github.com/microsoft/BCApps/pull/14608) (open into main, updated 2026-11-29)
-- [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](https://github.com/microsoft/BCApps/pull/14613) (open into main, updated 2026-11-29)
-- [#14605 [Main][All-E][Subcontracting] Create Return reports nothing to return when an open return order exists](https://github.com/microsoft/BCApps/pull/14605) (open into main, updated 2026-11-29)
-- [#14476 [main][ALL-E] Report 4412 Fixed Asset Analysis (Excel) shows malformed Period dates in Swedish ExcelInitila commit](https://github.com/microsoft/BCApps/pull/14476) (open into main, updated 2026-11-29)
-- [#14614 Honor subscriber-provided vendor email body report selections](https://github.com/microsoft/BCApps/pull/14614) (open into main, updated 2026-11-29)
-- [#14637 No. Series Copilot: find relevant number series fields with platform semantic search](https://github.com/microsoft/BCApps/pull/14637) (open into main, updated 2026-11-29)
-- [#14639 [29.x]- Item Journal approval link fails after approver switches batches](https://github.com/microsoft/BCApps/pull/14639) (open into releases/29.x, updated 2026-11-29)
-- [#10540 [Extensibility Request] issue 29518: make document logo position extensible](https://github.com/microsoft/BCApps/pull/10540) (open into main, updated 2026-11-29)
-- [#13213 [29x] Bug 653921 Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin](https://github.com/microsoft/BCApps/pull/13213) (open into releases/29.x, updated 2026-11-29)
-- [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](https://github.com/microsoft/BCApps/pull/14358) (open into releases/29.x, updated 2026-11-29)
-- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](https://github.com/microsoft/BCApps/pull/14638) (open into releases/29.x, updated 2026-11-29)
-- [#8058 [E-Document] Add OnBeforeLogErrorIfItemNotFound publisher to V1.0 import](https://github.com/microsoft/BCApps/pull/8058) (open into main, updated 2026-11-29)
-- [#14199 System Internal new body layouts and obsolete current](https://github.com/microsoft/BCApps/pull/14199) (open into main, updated 2026-11-29)
-- [#14498 Return the saved description for accessible Agent Builder agents](https://github.com/microsoft/BCApps/pull/14498) (open into main, updated 2026-11-29)
-- [#14540 Add read-only troubleshooting session pages](https://github.com/microsoft/BCApps/pull/14540) (open into main, updated 2026-11-29)
-- [#14616 [MCP] Repair orphaned configuration tools during upgrade](https://github.com/microsoft/BCApps/pull/14616) (open into main, updated 2026-11-29)
-- [#14665 Group Business Skill content actions under Actions](https://github.com/microsoft/BCApps/pull/14665) (open into main, updated 2026-11-29)
-- [#11610 Bug 660571: Obsoletion Skill: Add and fix CLEANSCHEMA tags](https://github.com/microsoft/BCApps/pull/11610) (open into main, updated 2026-11-29)
-- [#10510 Slice 611704: With Autoincrement Tax Transaction Value ID field changed to BigInteger to prevent IDENTITY exhaustion](https://github.com/microsoft/BCApps/pull/10510) (open into main, updated 2026-11-29)
+- [#14720 [MCP][Agent] Show agent descriptions in configuration and selection](https://github.com/microsoft/BCApps/pull/14720) (open into main, draft, updated 2026-11-30)
+- [#13903 Add V2 AI consumption APIs and quota checks](https://github.com/microsoft/BCApps/pull/13903) (open into main, updated 2026-11-30)
+- [#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active](https://github.com/microsoft/BCApps/pull/14685) (open into main, updated 2026-11-30)
+- [#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with "External Document No. must have a value" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and Posted Credit Memo Nos. has the same code](https://github.com/microsoft/BCApps/pull/14687) (open into main, updated 2026-11-30)
+- [#13828 [W1] Service Line: InitType() with OnAfterInitType](https://github.com/microsoft/BCApps/pull/13828) (open into main, updated 2026-11-30)
+- [#14112 Slice 638981: Add default production order location to Manufacturing Setup](https://github.com/microsoft/BCApps/pull/14112) (open into main, updated 2026-11-30)
+- [#14717 [29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.](https://github.com/microsoft/BCApps/pull/14717) (open into releases/29.x, updated 2026-11-30)
+- [#11156 Allow controlled changes to item tracking codes](https://github.com/microsoft/BCApps/pull/11156) (open into main, updated 2026-11-30)
+- [#14716 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](https://github.com/microsoft/BCApps/pull/14716) (open into releases/29.x, draft, updated 2026-11-30)
+- [#14498 Return the saved description for accessible Agent Builder agents](https://github.com/microsoft/BCApps/pull/14498) (open into main, updated 2026-11-30)
+- [#14701 [29x] Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin-](https://github.com/microsoft/BCApps/pull/14701) (open into releases/29.x, updated 2026-11-30)
+- [#14711 Changing ITs "Close Income Statement Dim. ID"](https://github.com/microsoft/BCApps/pull/14711) (open into main, updated 2026-11-30)
+- [#14639 [29.x]- Item Journal approval link fails after approver switches batches](https://github.com/microsoft/BCApps/pull/14639) (open into releases/29.x, updated 2026-11-30)
+- [#14706 [main] Clarify Expense Agent evaluation wording](https://github.com/microsoft/BCApps/pull/14706) (open into main, updated 2026-11-30)
+- [#13606 Bug 657603: Withholding tax for employees - wrong calculation](https://github.com/microsoft/BCApps/pull/13606) (open into main, updated 2026-11-30)
+- [#14605 [Main][All-E][Subcontracting] Create Return reports nothing to return when an open return order exists](https://github.com/microsoft/BCApps/pull/14605) (open into main, updated 2026-11-30)
+- [#14476 [main][ALL-E] Report 4412 Fixed Asset Analysis (Excel) shows malformed Period dates in Swedish ExcelInitila commit](https://github.com/microsoft/BCApps/pull/14476) (open into main, updated 2026-11-30)
+- [#14614 Honor subscriber-provided vendor email body report selections](https://github.com/microsoft/BCApps/pull/14614) (open into main, updated 2026-11-30)
+- [#14699 [main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.](https://github.com/microsoft/BCApps/pull/14699) (open into main, updated 2026-11-30)
+- [#14192 Changed misleading logic of onedrive file creation to not always fallback to file already exists](https://github.com/microsoft/BCApps/pull/14192) (open into main, updated 2026-11-30)
+- [#14653 [main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date](https://github.com/microsoft/BCApps/pull/14653) (open into main, updated 2026-11-30)
+- [#14649 Default country test containers to process isolation with a manual override](https://github.com/microsoft/BCApps/pull/14649) (open into main, updated 2026-11-30)
+- [#14695 Support Markdown files in Business Skills import](https://github.com/microsoft/BCApps/pull/14695) (open into main, updated 2026-11-30)
+- [#14038 Reference repository actions locally instead of @main](https://github.com/microsoft/BCApps/pull/14038) (open into main, updated 2026-11-30)
+- [#12234 Manufacturing Internal reports Body Layout](https://github.com/microsoft/BCApps/pull/12234) (open into main, draft, updated 2026-11-30)
+- [#14583 Limit merge-queue compilation to W1, CZ, IN and US](https://github.com/microsoft/BCApps/pull/14583) (open into main, updated 2026-11-30)
+- [#14388 [IRS Forms] Prepare IRIS for tax year 2026](https://github.com/microsoft/BCApps/pull/14388) (open into main, updated 2026-11-30)
+- [#14698 Fix for [Bug]: "Guided Experience Impl." OnRegisterVideo subscriber does not correctly populate the Product Video buffer from Guided Experience Item records due to error in condition](https://github.com/microsoft/BCApps/pull/14698) (open into main, updated 2026-11-30)
+- [#14668 Repair Custom Agent fixtures and restore Incoming Documents test coverage](https://github.com/microsoft/BCApps/pull/14668) (open into main, updated 2026-11-30)
+- [#14584 [29.x][ALL-E] Report 4412 Fixed Asset Analysis (Excel) shows malformed Period dates in Swedish Excel](https://github.com/microsoft/BCApps/pull/14584) (open into releases/29.x, updated 2026-11-30)
 
 Open issues:
 
+- [#14719 [Bug]: Master Data Management does not synchronize cleared Date/DateTime fields (0D / 0DT)](https://github.com/microsoft/BCApps/issues/14719) (2026-11-30, Team: Finance)
+- [#14718 [Bug]: A web client URL opened in a WebPageViewer-control addin is triggering a reload of the parent page.](https://github.com/microsoft/BCApps/issues/14718) (2026-11-30, Team: SCM)
+- [#14696 [W1][Table][5409][Prod. Order Routing Line] OnValidateRoutingStatusOnBeforeCheckFinishedRoutingStatus event](https://github.com/microsoft/BCApps/issues/14696) (2026-11-30, Team: SCM, missing-info)
 - [#14667 Fix Custom Agent test fixtures for capability ownership and instruction history](https://github.com/microsoft/BCApps/issues/14667) (2026-11-27, Approved, Bug, Team: Integrations)
-- [#14662 [Subcontracting] Allow extensions to refresh the visibility of the Production actions on the Purchase Order Subform](https://github.com/microsoft/BCApps/issues/14662) (2026-11-27, Team: SCM)
-- [#14629 Scope PR build matrix to W1 + touched countries](https://github.com/microsoft/BCApps/issues/14629) (2026-11-26, Team: SCM)
-- [#14628 Run only affected test apps on PR builds](https://github.com/microsoft/BCApps/issues/14628) (2026-11-26, Team: SCM)
-- [#14626 [Bug]: [DE] XRechnung/ZUGFeRD export writes an empty unitCode (BR-23) for G/L Account and Fixed Asset lines without a Unit of Measure Code](https://github.com/microsoft/BCApps/issues/14626) (2026-11-26, Team: Finance)
-- [#14625 [W1][Table][5900][Service Header] Add OnBeforeMessageIfServLinesExist event](https://github.com/microsoft/BCApps/issues/14625) (2026-11-26, Team: SCM)
 
 Releases:
 
@@ -1709,16 +1715,18 @@ Releases:
 
 Open pull requests (no page until merged), most recently updated first; then the newest open issues and the releases.
 
+- [#2385 Issue 2336 - Option to fail deployment](https://github.com/microsoft/AL-Go/pull/2385) (open into main, updated 2026-11-30)
+- [#2384 Publish to AppSource failback to current version.](https://github.com/microsoft/AL-Go/pull/2384) (open into main, updated 2026-11-30)
+- [#2465 De-duplicate library app dependencies when delivering app source apps.](https://github.com/microsoft/AL-Go/pull/2465) (open into main, updated 2026-11-30)
+- [#2479 Harden PR file validation and refresh E2E coverage](https://github.com/microsoft/AL-Go/pull/2479) (open into main, updated 2026-11-30)
+- [#2425 Admin API for PTE publishing/installing for BC29 and later](https://github.com/microsoft/AL-Go/pull/2425) (open into main, updated 2026-11-30)
 - [#2451 Add missing settings to JSON schema](https://github.com/microsoft/AL-Go/pull/2451) (open into main, updated 2026-11-27)
 - [#2449 Optional builds for PR validation](https://github.com/microsoft/AL-Go/pull/2449) (open into main, updated 2026-11-27)
 - [#2273 Improve file handling in Update AL-Go System Files](https://github.com/microsoft/AL-Go/pull/2273) (open into main, updated 2026-11-27)
-- [#2425 Admin API for PTE publishing/installing for BC29 and later](https://github.com/microsoft/AL-Go/pull/2425) (open into main, updated 2026-11-27)
-- [#2465 De-duplicate library app dependencies when delivering app source apps.](https://github.com/microsoft/AL-Go/pull/2465) (open into main, updated 2026-11-27)
 - [#2426 RunTests - test discovery using ALTool instead of BcContainerHelper](https://github.com/microsoft/AL-Go/pull/2426) (open into main, updated 2026-11-26)
 - [#2446 Add top-level token permissions to issue workflows](https://github.com/microsoft/AL-Go/pull/2446) (open into main, updated 2026-11-25)
 - [#2397 Support calling AL-Go workflows as reusable workflows (workflow_call)](https://github.com/microsoft/AL-Go/pull/2397) (open into main, draft, updated 2026-11-25)
 - [#2033 Hide default values from workflow dispatch input](https://github.com/microsoft/AL-Go/pull/2033) (open into main, updated 2026-11-24)
-- [#2384 Publish to AppSource failback to current version.](https://github.com/microsoft/AL-Go/pull/2384) (open into main, updated 2026-11-24)
 - [#2399 Fix framework-dependent AL tool invocation on Linux](https://github.com/microsoft/AL-Go/pull/2399) (open into main, draft, updated 2026-11-24)
 - [#2409 Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) (open into main, updated 2026-11-24)
 - [#2468 Support multi-level custom template inheritance](https://github.com/microsoft/AL-Go/pull/2468) (open into main, draft, updated 2026-11-24)
@@ -1727,7 +1735,6 @@ Open pull requests (no page until merged), most recently updated first; then the
 - [#2176 Publish to environment error preference](https://github.com/microsoft/AL-Go/pull/2176) (open into main, updated 2026-11-24)
 - [#2216 Add Test Isolation support](https://github.com/microsoft/AL-Go/pull/2216) (open into main, updated 2026-11-24)
 - [#2361 Fix incremental PR builds affected by baseline drift](https://github.com/microsoft/AL-Go/pull/2361) (open into main, updated 2026-11-24)
-- [#2385 Issue 2336 - Option to fail deployment](https://github.com/microsoft/AL-Go/pull/2385) (open into main, updated 2026-11-24)
 - [#2458 Fail when dependency artifacts built in the current run are missing](https://github.com/microsoft/AL-Go/pull/2458) (open into main, draft, updated 2026-11-24)
 - [#2462 RunTests - Code Coverage](https://github.com/microsoft/AL-Go/pull/2462) (open into main, draft, updated 2026-11-24)
 - [#2467 Support repository custom properties in conditional settings](https://github.com/microsoft/AL-Go/pull/2467) (open into main, updated 2026-11-24)
@@ -1739,6 +1746,7 @@ Open pull requests (no page until merged), most recently updated first; then the
 
 Open issues:
 
+- [#2480 [Bug]: Test app depending only on "Application Test Library" is not detected as test app and installTestLibraries is not derived](https://github.com/microsoft/AL-Go/issues/2480) (2026-11-30, bug)
 - [#2478 [Bug]: Project folder starting with a dot (e.g. .apps) is never detected as modified - incremental PR build silently skipped](https://github.com/microsoft/AL-Go/issues/2478) (2026-11-28)
 - [#2475 [Bug]: Dependency artifact download is not retried; transient 503 "Egress is over the account limit" fails the build](https://github.com/microsoft/AL-Go/issues/2475) (2026-11-26)
 - [#2459 [Bug]: Create release replaces umlauts and other non-ASCII characters in the generated release notes with '?'](https://github.com/microsoft/AL-Go/issues/2459) (2026-11-13)
@@ -1776,11 +1784,9 @@ Releases:
 
 Open pull requests (no page until merged), most recently updated first; then the newest open issues and the releases.
 
-- [#291 Document external business event transaction behavior](https://github.com/microsoft/BCQuality/pull/291) (open into main, updated 2026-11-29)
-- [#289 workflow-library-registration](https://github.com/microsoft/BCQuality/pull/289) (open into main, updated 2026-11-29)
-- [#290 Attachment cleanup by document type](https://github.com/microsoft/BCQuality/pull/290) (open into main, updated 2026-11-29)
-- [#272 knowledge(data-modeling): Init() keeps the primary key; recompute an editable derived field only while unedited](https://github.com/microsoft/BCQuality/pull/272) (open into main, updated 2026-11-28)
-- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](https://github.com/microsoft/BCQuality/pull/279) (open into main, updated 2026-11-28)
+- [#292 Refactor review fixtures into article-local registrations](https://github.com/microsoft/BCQuality/pull/292) (open into main, updated 2026-11-30)
+- [#272 knowledge(data-modeling): Init() keeps the primary key; recompute an editable derived field only while unedited](https://github.com/microsoft/BCQuality/pull/272) (open into main, updated 2026-11-30)
+- [#291 Document external business event transaction behavior](https://github.com/microsoft/BCQuality/pull/291) (open into main, updated 2026-11-30)
 - [#286 docs: link community Azure DevOps runners from the integration reference](https://github.com/microsoft/BCQuality/pull/286) (open into main, updated 2026-11-27)
 - [#285 Recognize compatible same-app extraction into extension objects](https://github.com/microsoft/BCQuality/pull/285) (open into main, updated 2026-11-25)
 - [#284 Recognize BigInteger ledger identifiers and supported Integer widening](https://github.com/microsoft/BCQuality/pull/284) (open into main, updated 2026-11-25)

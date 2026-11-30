@@ -6,12 +6,12 @@ summary: "Expense management (preview) in Business Central covers the full expen
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.081Z"
   flags: []
 generated:
-  at: "2026-11-10T00:57:46.434Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,7 +155,7 @@ narrative: generated
 
 > Expense management (preview) in Business Central covers the full expense flow: recording expenses, building and submitting expense reports, travel requests, approval, posting to the general ledger, and reimbursing employees. It answers how-to questions for employees, managers, and accountants.
 
-Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Work with expenses in Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Expense management (preview)](../expense-management-preview.md) > Work with expenses in Business Central · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

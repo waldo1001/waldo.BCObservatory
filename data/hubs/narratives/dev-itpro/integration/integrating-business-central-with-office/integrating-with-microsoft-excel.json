@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012715
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.202Z",
+    "verdict": "approve",
+    "issues": [
+      "The last key point says the layout guide 'mentions version 29', which the source supports. The pages don't say what version 29 means, so this point tells an agent very little. Next time, either explain it or fold it into the report layout point.",
+      "The overview says changes are published back 'through the Excel Add-in pane'. That is a small inference from the feature list: the page summary only says changes can be published back. It is reasonable but not stated outright.",
+      "The overview's 'four ways' framing matches the four pages rather than four separate integration features. That is acceptable."
+    ],
+    "input_hash": "eaccdddc7082ceee028b50cff589baf39ff2fb1762d479784d6911fa58f38af9",
+    "cost_usd": null
   }
 }

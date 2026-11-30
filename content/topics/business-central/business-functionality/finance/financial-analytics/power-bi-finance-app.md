@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -241,7 +241,7 @@ narrative: generated
 
 > The Power BI finance app section covers the embedded Finance Power BI app in Business Central: its setup, semantic model, KPI reference, and individual reports. It answers questions about receivables and payables aging, profitability, liquidity, liabilities, budget comparison, and ledger entry reconciliation.
 
-Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Financial analytics](../financial-analytics.md) > Power BI finance app · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Financial analytics](../financial-analytics.md) > Power BI finance app · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 

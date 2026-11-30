@@ -7,11 +7,11 @@
     "Entitlements are license-based access, permissions are assigned by administrators, and permission sets are logical groups of permissions.",
     "The permission set object has Assignable, Permissions, IncludedPermissionSets and ExcludedPermissionSets properties. Nonassignable sets can be used as building blocks.",
     "Permission set extension objects add permissions to existing sets and apply automatically when the extension is installed.",
-    "Entitlement objects (2023 release wave 2) support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and Marketplace app transactability.",
+    "Entitlement objects (documented for 2023 release wave 2) support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and support transactability for Marketplace apps.",
     "Permissions on objects can be direct or indirect, and the page lists permission abbreviations and wildcards.",
-    "The inherentpermissions attribute grants temporary read, write or execute rights to specific AL methods or events.",
-    "Upgrading from legacy data-based permissions to AL object-based permissions applies to versions 18 and 19 and involves identifying customizations and creating new AL objects.",
-    "Telemetry covers permission changes (version 17.2), permission errors (RT0031) and permission dependency cycles (RT0032), with KQL samples for analysis."
+    "The inherentpermissions attribute grants temporary read, write or execute rights to specific AL methods or events without changing user permission sets.",
+    "Upgrading from legacy data-based permissions to AL object-based permissions relates to versions 18 and 19 and to upgrades from versions before 18.0. It involves identifying customizations and creating new AL objects.",
+    "Telemetry covers permission changes (version 17.2), permission errors (RT0031) and permission dependency cycles (RT0032). The changes and errors pages include KQL samples for analysis."
   ],
   "members_used": 12,
   "subtopics_used": 0,
@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.019295
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.928Z",
+    "verdict": "fix",
+    "issues": [
+      "The entitlement key point says '(2023 release wave 2)' as if that is when entitlement objects were introduced. The source only lists that release as a version on the page, so it is now worded as 'documented for 2023 release wave 2'.",
+      "The upgrade key point says the upgrade 'applies to versions 18 and 19', but the sources only list those versions on the page. The overview page talks about upgrading from versions before 18.0. It is now worded as relating to versions 18 and 19 and to upgrades from versions before 18.0.",
+      "The telemetry key point says all three telemetry pages have KQL samples. The sources only mention KQL for the permission changes page and the permission error page, so the wording is narrowed to those two.",
+      "Small point: inherent permissions apply to AL methods or events. The overview only says methods, which is acceptable."
+    ],
+    "input_hash": "a0139fde23bbbda7f1f192751153a6f88d0811dd65daee4eae9f720d0ce30e41",
+    "cost_usd": null
   }
 }

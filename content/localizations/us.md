@@ -9,22 +9,22 @@ tags:
   - localization
   - us
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T14:48:44.560Z"
   flags: []
 generated:
-  at: "2026-11-30T11:06:24.632Z"
+  at: "2026-11-30T14:51:23.155Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 49283e9e1822a4743a482d68b1538633d781e7e2dee53da99f02c73681d7f199
+  input_hash: 5901d6d8dc72b7f7afe622c410ab76e8c794f537d2a208b22bcde30104b948cc
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-us
     date: null
-    commit: 0dc52b8d714a7f2d847ee8414cac3108b663d9aa
+    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
     t: null
     quote: null
 links:
@@ -201,24 +201,24 @@ learn_folder: LocalFunctionality/UnitedStates
 
 > United States (US) localization of Business Central 29. It covers US sales and use tax (tax areas, jurisdictions, tax details, external tax engine), IRS 1099 and 1096 forms with IRIS submission, EFT payment export, bank reconciliation and deposits. It also carries North American reports and Mexican CFDI e-invoicing objects.
 
-BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/united-states.md) · narrative **unreviewed** (model text not yet checked)
+BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/united-states.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The US layer replaces the W1 VAT model with sales tax. Tax Area, Tax Jurisdiction and Tax Detail tables, Sales Tax Calculate (codeunit 398), and the posting codeunits (Sales-Post, Purch.-Post, Serv-Documents Mgt.) add sales tax calculation, posting and many extension events. Learn documents basic tax setup, sales tax, use tax and purchase tax, and unrealized sales tax with payment discounts.
+The US layer builds on the W1 sales tax objects. Tax Area, Tax Jurisdiction and Tax Detail tables, Sales Tax Calculate (codeunit 398), and the posting codeunits (Sales-Post, Purch.-Post, Serv-Documents Mgt.) gain fields, procedures and many extension events for sales tax calculation and posting, including an external tax engine. Learn documents basic tax setup, sales tax, use tax and purchase tax, and unrealized sales tax with payment discounts.
 
 The IRS area is large. The 1099 forms use form documents, reporting periods, form boxes and IRIS transmission, and IRS 1096 has its own setup and printing. Learn covers the IRIS submission flow, the setup guide, the regulatory box changes and the legacy workflow before version 27.0. Banking adds EFT export (ACH, RB, Cecoban, IAT) driven by Data Exchange definitions, check printing fields, bank reconciliation worksheets and deposits.
 
-The code also holds North American reports, Mexican CFDI and SAT objects, Canadian provincial tax fields, Yodlee and Ceridian payroll, Shopify tax matching, and GP and SL 1099 data migration.
+The code also holds North American reports, Mexican CFDI and SAT objects, Canadian provincial tax fields, Yodlee bank feeds, Ceridian payroll import, Shopify tax matching, and GP and SL 1099 data migration.
 
 ## Key points
 
 - Sales tax: Tax Area gains Round Tax and Use External Tax Engine; Sales Tax Calculate (codeunit 398) adds external tax engine procedures and events.
-- Sales, purchase and service posting add sales tax posting, prepayment tax handling and provincial tax (Canada) procedures.
+- Sales, purchase and service posting add sales tax posting and prepayment tax handling; Purch.-Post also adds provincial sales tax procedures used for Canada.
 - IRS 1099 and 1096: IRIS XML schemas, OAuth client, transmission processing, vendor email, printing and reporting periods; Learn pages cover setup, submission and format changes.
 - EFT export for ACH, RB, Cecoban and IAT formats, with fields on Bank Account, Vendor Bank Account and Gen. Journal Line.
-- Bank reconciliation worksheet and deposits are US-specific; Source Code Setup and General Ledger Setup add number series for them.
-- Unrealized VAT and sales tax procedures in Gen. Jnl.-Post Line, and VAT Entry fields.
+- Bank reconciliation worksheet and deposits are US-specific; General Ledger Setup adds Bank Rec. Adj. Doc. Nos. and Deposit Nos., and Source Code Setup adds Bank Rec. Adjustment and Deposits source codes.
+- Gen. Jnl.-Post Line adds unrealized VAT procedures (CustUnrealizedVAT, VendUnrealizedVAT, PostUnrealVATEntry), and VAT Entry gains Tax Exemption No., STE Transaction ID and GST/HST fields.
 - Mexican CFDI e-invoicing, SAT catalogs and DIOT objects are included, with e-document fields on sales headers.
 - Shopify tax matching, GP and SL 1099 migration, Ceridian payroll and Yodlee bank feeds extend integration.
 

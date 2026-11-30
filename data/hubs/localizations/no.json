@@ -172,5 +172,19 @@
     "model": "claude-sonnet-5-5",
     "cached": true,
     "cost_usd": null
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T14:48:44.505Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 1 calls 'VAT Reporting Code' a field. In the code it is a W1 table that Norway extends; the matching fields are 'Sales VAT Reporting Code' and 'Purchase VAT Reporting Code' on VAT Posting Setup. Small wording issue.",
+      "Key point 7 says customers get GLN and Account Code. In the code, the Customer table adds only Account Code and E-Invoice, and GLN is on the sales, reminder and finance charge memo headers. The Learn page 'Set Up Norwegian Customers for EHF' does describe GLN in customer setup, so the claim is acceptable."
+    ],
+    "input_hash": "7015a207a72ea0d0d3d7cfa6bac2e65122bf49423c10dad6a50c4008109e6209",
+    "cost_usd": null,
+    "applied": [],
+    "rejected_edits": []
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.868Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -153,16 +153,14 @@ links:
   topics: []
   localizations: []
   videos:
-    - video/bCIcq1zESKk
     - video/eA7CENx7se0
-    - video/jWJc_D67Vfw
     - video/oFG9gBkd2NU
-    - video/Wc8WlLZUCJc
   posts:
     - post/demiliani-com/15935
   guidelines: []
   changes:
     - change/bcapps/10408
+    - change/bcapps/14540
 learn_toc_path:
   - Responsible AI
 toc_file: business-central/TOC.md
@@ -171,7 +169,7 @@ children: []
 coverage:
   learn: 16
   code: 0
-  video: 5
+  video: 2
   blog: 1
   guideline: 0
 bc_forms: []
@@ -183,7 +181,7 @@ narrative: generated
 
 > Responsible AI documentation for Business Central Copilot features and agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to review output or give feedback.
 
-Path: Responsible AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Responsible AI · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -229,11 +227,9 @@ Start with the index page, "Responsible AI FAQs for Dynamics 365 Business Centra
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../changes/bcapps/10408.md) (code change): "Tracks provenance Created by Agent Verified and handles low-confidence matches deterministically"
+- [#14540 Add read-only troubleshooting session pages](../../changes/bcapps/14540.md) (code change): "saved AI troubleshooting sessions filtered by status, with the ability to show all sessions"
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs from Copilot processing geography"
-- [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"
-- [20260518 - Learning AI the Way I Learned NAV](../../videos/jWJc_D67Vfw.md) (video): "ai adoption; learning patterns; privacy concerns"
 - [What's New: Enhancements to Chat with Copilot (2025 release wave 2)](../../videos/oFG9gBkd2NU.md) (video): "Copilot Safety and Data Handling"
-- [Infinity Group Internal AI Transformation](../../videos/Wc8WlLZUCJc.md) (video): "ai transformation; data consolidation; workflow automation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

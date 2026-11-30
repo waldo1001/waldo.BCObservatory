@@ -2,15 +2,15 @@
   "hub_id": "topic/business-central/business-functionality/sustainability-management/sustainability-analytics",
   "input_hash": "52191c71ccd27aa62f8a1260978752271b90a7af54c72ada0f7e2a7e6a9cf290",
   "summary": "Sustainability analytics in Business Central covers ways to analyze and report sustainability data: ad-hoc analysis of ledger entries, financial reports, tracking items of concern, external ESG reporting for CSRD, and the Power BI sustainability app. It answers how-to questions on analyzing emissions and reporting ESG data.",
-  "overview": "This area groups the tools for analyzing and reporting sustainability data recorded in Business Central. Pages cover in-product analysis (Data Analysis on the Sustainability Ledger Entries page), financial reports that include sustainability data, sustainability reports and the Role Explorer, external ESG reporting, and a subtopic for the Power BI sustainability app.\n\nFor quick analysis without running reports, start with ad-hoc analysis, which uses pivot mode to look at emissions by category and scope. For reporting alongside financial figures, use sustainability financial reporting with row and column definitions. For compliance, the external ESG reporting page describes Dataverse integration, assessments, and posting reports for CSRD.\n\nThe Power BI sustainability app subtopic holds the reports, semantic model, and KPI measures for deeper dashboards. These cover emissions, carbon credits, baselines and targets, water and waste, and social ESG metrics.",
+  "overview": "This area groups the tools for analyzing and reporting sustainability data recorded in Business Central. Pages cover in-product analysis (Data Analysis on the Sustainability Ledger Entries page), financial reports that include sustainability data, sustainability reports and the Role Explorer, external ESG reporting, and a subtopic for the Power BI sustainability app.\n\nFor quick analysis without running reports, start with ad-hoc analysis, which uses pivot mode to look at emissions by category and scope. For reporting alongside financial figures, use sustainability financial reporting with row and column definitions. For compliance, the external ESG reporting page describes Dataverse integration, assessments, data sources, and posting ESG reports for CSRD.\n\nThe Power BI sustainability app subtopic covers the reports, semantic model, and KPI measures for sustainability data. These cover emissions, carbon credits, baselines and targets, water and waste, and social ESG metrics.",
   "key_points": [
     "Ad-hoc analysis uses the Data Analysis feature on the Sustainability Ledger Entries page, with pivot mode and analysis tabs, to analyze emissions by account category and scope.",
     "Sustainability financial reporting shows sustainability entries, carbon fees, and CO2e data in financial reports next to financial and statistical data, using row and column definitions.",
     "The Item of Concern field and the Track Item of Concern report monitor inbound and outbound transactions of high-pollution items.",
-    "The Role Explorer and the Sustainability FastTab are part of the sustainability reports and analytics page.",
-    "External ESG reporting for CSRD integrates with Dataverse, using assessment templates and data sources, and ends with calculating and posting ESG compliance reports.",
+    "Sustainability reports and the Role Explorer are used to analyze emissions. The page also covers the Sustainability FastTab.",
+    "External ESG reporting for CSRD integrates with Dataverse, using assessment templates and data sources, and includes calculating and posting ESG compliance reports.",
     "Posted ESG reports can be reviewed after posting.",
-    "The Power BI sustainability app has 13 pages covering emissions (CO2, CH4, N2O, CO2e), carbon credits, baselines and targets, water and waste, and social ESG metrics."
+    "The Power BI sustainability app subtopic (13 Learn pages) covers reports, the semantic model, and KPI measures for emissions (CO2, CH4, N2O, CO2e), carbon credits, baselines and targets, water and waste, and social ESG metrics."
   ],
   "members_used": 4,
   "subtopics_used": 1,
@@ -20,5 +20,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013415
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.850Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 7 says the Power BI sustainability app 'has 13 pages'. The 13 is the number of Learn pages in the subtopic, not report pages in the app. Reworded to describe the subtopic.",
+      "Key point 4 only said the Role Explorer and the Sustainability FastTab belong to a page, which tells an agent nothing. Reworded to say what the page covers (using sustainability reports and the Role Explorer to analyze emissions).",
+      "Minor: the overview's 'for deeper dashboards' is a small addition the sources don't state. Removed it and kept the rest."
+    ],
+    "input_hash": "52191c71ccd27aa62f8a1260978752271b90a7af54c72ada0f7e2a7e6a9cf290",
+    "cost_usd": null
   }
 }

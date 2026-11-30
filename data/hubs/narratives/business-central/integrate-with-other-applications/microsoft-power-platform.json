@@ -4,14 +4,14 @@
   "summary": "Microsoft Power Platform integration with Business Central: the connector, Power Apps, Power Automate, Power BI, and Power Pages on Dataverse virtual tables. It answers questions about building apps, flows and reports on Business Central data, and about giving external users access through portals.",
   "overview": "This section covers how Business Central works with the Power Platform services. An introductory page describes connector usage and the main scenarios: custom solutions in Power Apps, flows in Power Automate, semantic models and reports in Power BI, and Power Pages on virtual tables backed by Dataverse.\n\nThree subtopics go deeper. Power Apps covers scenarios and building a canvas app through the Business Central connector. Power Automate covers automated and instant flows, using flows in the client, and troubleshooting failed runs, response size limits and missing web services. Power BI is the largest: how data is exposed (API pages, OData web services), building reports in Power BI Desktop, embedding reports in Business Central pages, prebuilt apps, licensing, on-premises connection and report management.\n\nA separate page covers Power Pages on virtual tables (preview), which lets unlicensed external users reach Business Central online data through portals. Start with the introductory page, then go to the subtopic for the service you need.",
   "key_points": [
-    "The Business Central connector is the common entry point for Power Apps and Power Automate.",
+    "Power Apps and Power Automate both work with Business Central data through the Business Central connector.",
     "Power Apps: a canvas app can be built on Business Central data through the connector.",
     "Power Automate: supports automated and instant flows, and flows can be used in the Business Central client.",
     "Power Automate troubleshooting covers failed runs, response size limits and missing web services.",
     "Power BI data is exposed through API pages and OData web services; reports are built in Power BI Desktop and can be embedded in Business Central pages.",
     "Power BI pages also cover prebuilt apps, licensing, architecture, on-premises connection and report management.",
     "Power Pages on virtual tables (preview) gives unlicensed external users access to Business Central online data via Dataverse virtual tables.",
-    "Power Pages supports anonymous and authenticated access, synthetic relations, lookup columns, basic forms and list/subgrid editing, from 2023 release wave 2 (version 23.1)."
+    "Power Pages supports anonymous and authenticated access, synthetic relations, lookup columns and basic forms; list and subgrid editing is available from 2023 release wave 2."
   ],
   "members_used": 2,
   "subtopics_used": 3,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012799000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.895Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 8 applies '2023 release wave 2 (version 23.1)' to every Power Pages feature listed. The source ties 2023 release wave 2 only to list/subgrid editing. Anonymous access, authenticated access, synthetic relations, lookup columns and basic forms have no version attached. Version 23.1 appears in the page's version list but is not tied to a specific feature.",
+      "Key point 1 calls the connector 'the common entry point' for Power Apps and Power Automate, which overstates the sources. They only say that both services build on Business Central data through the connector. The point was reworded to match.",
+      "Summary and overview are supported by the page and subtopic summaries."
+    ],
+    "input_hash": "c768d22dc782a4097264bb620d937b560d12ae977069996876a71f7106a19a00",
+    "cost_usd": null
   }
 }

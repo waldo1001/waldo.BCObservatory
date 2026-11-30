@@ -6,11 +6,11 @@
   "systems_joined": [],
   "summary": "Permission set testing guidance now requires tests that verify allowed operations work under the modified set, catching missing or incomplete grants that only surface at customer sites.",
   "key_points": [
-    "Extends the permission testing rule to cover the allow side, not just the deny side",
-    "Requires tests that lower execution context, run an operation the set should allow, and assert the result",
-    "Prevents invisible defects where permission grants are missing or incomplete",
-    "Applies when permission sets or extensions are added or modified",
-    "Based on evidence from production suites showing no permission sets were tested in lowered context"
+    "Extends the permission-test article to the allow side: a set that grants too little",
+    "When a change adds or modifies a permissionset or permissionsetextension, a test must lower the context to it, run an allowed operation and assert the result",
+    "Removing a needed grant must make that test fail",
+    "New good sample: a CUSTOMER EDITOR set and an EditorCanRunSetup test that runs Protected Setup Action Test under it",
+    "Review skill and fixtures updated; evidence: none of 16 permission sets in three apps were run in a lowered context"
   ],
   "change_kind": "feature",
   "behavior_change": false,

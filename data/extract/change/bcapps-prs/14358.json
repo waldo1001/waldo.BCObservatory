@@ -6,13 +6,13 @@
   "systems_joined": [
     "development"
   ],
-  "summary": "Validation of Unit of Measure Code on price list lines now uses the current record instead of previous values when inserting via Edit in Excel, preventing failures when the Product No. hasn't been set yet.",
+  "summary": "Inserting price list lines through Edit in Excel no longer fails with a Product No. error when the row includes a Unit of Measure Code. The CopyRecTo procedures in the Price List Line table now use the current record, not the outdated xRec, for new lines or OData clients. The web client is unchanged.",
   "key_points": [
-    "Added IsODataClient() procedure to detect when OData clients (like Edit in Excel) are sending data",
-    "CopyRecTo procedures now validate against current record values for new lines or OData clients instead of outdated xRec values",
-    "Fixes validation order issue where Unit of Measure Code was validated before Product No. was available",
-    "Prevents NavTestFieldException when inserting price list lines through Edit in Excel",
-    "Added unit test to verify new line insertion via OData with Asset Type, Asset No. and Unit of Measure Code"
+    "Added a local IsODataClient() procedure to the Price List Line table in the W1 and APAC layers",
+    "Both CopyRecTo overloads use the current record when the line is new or the client is OData/ODataV4, and xRec otherwise",
+    "Under OData, xRec stayed blank, so validating Unit of Measure Code checked an empty Product No. and failed",
+    "Edit in Excel now validates against the values sent in the row",
+    "Added test UnitOfMeasureCodeOnInsertLineViaOData to codeunit 134123 Price List Line UT"
   ],
   "change_kind": "fix",
   "behavior_change": true,

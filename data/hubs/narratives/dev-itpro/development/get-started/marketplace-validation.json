@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013311
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.062Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 4 (version and country-region checks, extension validation, AL compiler integration) is presented as general validation scope. In the sources these are features of the submission validation telemetry page, so linking the point to that page would be clearer.",
+      "Key point 3 cites 2021 release wave 1 and version 18.4 without saying what they refer to. The sources give no detail either, so the wording is fine but not very informative."
+    ],
+    "input_hash": "d9aa52bd88c818699dc79ee5ad96bfff7e33dcaa3378a4ad56a5b90ce4bdd9d2",
+    "cost_usd": null
   }
 }

@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:09:58.664Z"
   flags: []
 generated:
-  at: "2026-11-11T00:54:03.655Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -145,8 +145,7 @@ links:
     - object/report/6212
     - object/report/6211
     - object/report/6210
-  features:
-    - feature/576874
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -269,12 +268,10 @@ features:
     verified: false
     status_source: video
   - name: Sustainability APIs
-    status: ga
+    status: announced
     t: 768
     verified: true
-    status_source: roadmap
-    roadmap_ids:
-      - "576874"
+    status_source: video
   - name: Sustainability demo data module
     status: unclear
     t: 814
@@ -398,13 +395,11 @@ It then walks through the first-wave foundation: the sustainability setup page, 
 | Emissions calculation formulas | status not stated | [12:02](https://www.youtube.com/watch?v=_ynMUzh956w&t=722s) |  |
 | Sustainability ledger entries | status not stated, demoed | [12:19](https://www.youtube.com/watch?v=_ynMUzh956w&t=739s) |  |
 | Standard sustainability reports | status not stated, demoed | [12:32](https://www.youtube.com/watch?v=_ynMUzh956w&t=752s) |  |
-| Sustainability APIs | generally available (roadmap [Use new APIs in Sustainability for better integration](../features/576874.md)) | [12:48](https://www.youtube.com/watch?v=_ynMUzh956w&t=768s) | "it will come probably in next one or two minors, we will enable all these entities through APIs" ([12:32](https://www.youtube.com/watch?v=_ynMUzh956w&t=752s)) |
+| Sustainability APIs | announced | [12:48](https://www.youtube.com/watch?v=_ynMUzh956w&t=768s) | "it will come probably in next one or two minors, we will enable all these entities through APIs" ([12:32](https://www.youtube.com/watch?v=_ynMUzh956w&t=752s)) |
 | Sustainability demo data module | status not stated, demoed | [13:34](https://www.youtube.com/watch?v=_ynMUzh956w&t=814s) |  |
 | Carbon footprint, methane, and nitrogen dioxide tracking | status not stated | [9:12](https://www.youtube.com/watch?v=_ynMUzh956w&t=552s) |  |
 | Sustainability setup page | status not stated, demoed | [15:07](https://www.youtube.com/watch?v=_ynMUzh956w&t=907s) |  |
 | Emission factor configuration in subcategories | status not stated, demoed | [16:41](https://www.youtube.com/watch?v=_ynMUzh956w&t=1001s) |  |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

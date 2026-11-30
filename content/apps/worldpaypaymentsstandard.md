@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a13f9858d530b7a4772d914bdb9d9a90bac73924a7331592a41f6b06448496c3
+  input_hash: c49718c191c15c31ba3cba78022b953d6e0ceb156fa7cfecf989ea681533cd99
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/WorldPayPaymentsStandard/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/WorldPayPaymentsStandard/app
     title: src/Apps/W1/WorldPayPaymentsStandard/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -71,4 +71,4 @@ First-party app · folder `src/Apps/W1/WorldPayPaymentsStandard/app` · BC29-30 
 | 1361 | [MS - WorldPay Std. Template](../objects/table/1361.md) | WorldPay Payments Standard Account Template |
 | 1367 | [MS - WorldPay Transaction](../objects/table/1367.md) |  |
 
-Source: [src/Apps/W1/WorldPayPaymentsStandard/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/WorldPayPaymentsStandard/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/WorldPayPaymentsStandard/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/WorldPayPaymentsStandard/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

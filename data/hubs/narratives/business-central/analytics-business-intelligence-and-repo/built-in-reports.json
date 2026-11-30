@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.019521999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.799Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 1 says Report overview reaches the built-in reports 'through the Report Explorer'. The source summary says the reports are organized by business area and lists Report Explorer as a feature. The wording is a small inference but still close to the source.",
+      "The overview says both overview pages point to ad-hoc analysis, Power BI apps and sales analytics. Only the Sales report overview lists all three. Report overview lists only analysis mode. The grouping is a little loose but not misleading.",
+      "No key point covers the Service management subtopic or the Notification Email report. Both appear in the summary or overview, so this is not a gap."
+    ],
+    "input_hash": "24f200ae1a1b93e01226e4368595aaabdebd468efc1ef2b03f8ad6ca58d4a92b",
+    "cost_usd": null
   }
 }

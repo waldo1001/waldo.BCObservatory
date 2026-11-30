@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:20.721Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,9 +43,7 @@ links:
   localizations: []
   videos:
     - video/z1H6nQCEIeY
-  posts:
-    - post/thinkaboutit-be/7169
-    - post/thinkaboutit-be/8062
+  posts: []
   guidelines: []
 learn_toc_path:
   - Copilot and agent capabilities
@@ -57,7 +55,7 @@ coverage:
   learn: 2
   code: 0
   video: 1
-  blog: 2
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: a2c0173841accde9f24a48310dde1fe9baf16fd7761a9151b557dfb48baba957
@@ -97,8 +95,6 @@ Start with the how-to page to understand the workflow, then read the FAQ for the
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../../posts/thinkaboutit-be/7169.md) (community post): "Comprehensive coverage of e-documents, ZUGFeRD compliance, and digital transformation"
-- [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "payments integration with the electronic document framework"
 - [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "Introducing: E-Invoice Matching with Copilot (2024 release wave 1)"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

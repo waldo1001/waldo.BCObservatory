@@ -6,12 +6,12 @@ summary: "Microsoft Teams integration with Business Central: installing the Busi
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.030Z"
   flags: []
 generated:
-  at: "2026-11-11T00:59:22.225Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -115,7 +115,7 @@ narrative: generated
 
 > Microsoft Teams integration with Business Central: installing the Business Central app, searching contacts, sharing records and page links, adding Business Central tabs, and administering licensing, permissions, deployment and privacy. It answers setup, usage and access questions for Teams users and administrators.
 
-Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft Teams · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft Teams · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

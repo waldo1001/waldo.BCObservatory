@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013645000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.073Z",
+    "verdict": "approve",
+    "issues": [
+      "The key point about release versions (2023 release wave 2 and 2024 release wave 1) is supported, but the inputs don't say what those versions refer to, so it tells an agent very little. It could be dropped or made more specific later.",
+      "The overview says the extraction methods page 'compares' approaches and is 'the best starting point'. That is a fair reading of its feature list but slightly stronger than the source summary, which only lists the methods."
+    ],
+    "input_hash": "f2b18e96b472d0e91eb30a124cec9f269fba14b72607be9ca359b61eb6f9f08f",
+    "cost_usd": null
   }
 }

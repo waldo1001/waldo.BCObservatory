@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fa131970516fbe428156703a184aa0034da65a5b961ddeb53fb4aa7e2d18af9b
+  input_hash: 72a78172fd8cc31aab253c4c7c30e7806b20d524aea7499aaf8c28f8b961582f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/QBMigration/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/QBMigration/app
     title: src/Apps/W1/QBMigration/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -178,4 +178,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 44603 | [D365 BUS PREMIUMQuickBooks Data Migration](../objects/permissionsetextension/44603.md) |  |
 | 46049 | [D365 BASICQuickBooks Data Migration](../objects/permissionsetextension/46049.md) |  |
 
-Source: [src/Apps/W1/QBMigration/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/QBMigration/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/QBMigration/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/QBMigration/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

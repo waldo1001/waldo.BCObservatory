@@ -8,8 +8,8 @@
     "The semantic model uses a Star Schema. Fact tables hold opportunities, sales orders, invoices and credit memos. Dimension tables hold customers, items, projects and resources.",
     "Trend reports: Moving Annual Total gives a rolling 12-month total compared with the previous period. Moving Average uses a 30-day window. Period-Over-Period compares fiscal periods.",
     "Sales Forecasting predicts the next three months from historical data. It can be split by customer, item, salesperson or document type, and it shows a confidence interval.",
-    "Breakdown reports (customer, item, location, salesperson) share metrics such as Sales (LCY), Adjusted Cost (LCY), Adjusted Profit (LCY) and Adjusted Profit Margin.",
-    "Customer Retention Overview and History track New, Lost, Returning and Recovered customers over time.",
+    "The Sales by Customer, Item and Location reports share Sales (LCY), Adjusted Cost (LCY), Cost Amount Non-Inv, Adjusted Profit (LCY) and Adjusted Profit Margin. Sales by Salesperson adds Estimated Value.",
+    "Customer Retention History compares New, Lost, Returning, Recovered and Temporarily Lost customers over time. Customer Retention Overview shows retention over time, new and returning customers, loyalty sales and sales by location.",
     "Sales Overview shows outstanding orders, shipped-not-invoiced orders, unposted invoices and top customers. Opportunity, Quote and Return Order reports cover the pipeline and returns.",
     "The Sales KPIs and measures page documents how KPIs are calculated and which data they come from, including Pareto analysis, return rates and opportunity tracking."
   ],
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.033112
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.784Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 5 says the Sales by Salesperson report includes Adjusted Cost (LCY). Its page lists Sales (LCY), Sales Quantity, Adjusted Profit (LCY), Adjusted Profit Margin and Estimated Value, but not Adjusted Cost. Only the Customer, Item and Location reports list all four of the shared metrics.",
+      "Key point 6 says both Customer Retention reports track New, Lost, Returning and Recovered customers. Only the History report lists all four, plus Temporarily Lost. The Overview report lists New and Returning customers, retention over time, loyalty sales and sales by location.",
+      "Small point: the overview groups Key Sales Influencers and Sales Decomposition under 'AI and a decomposition tree'. Key Sales Influencers is the one that uses AI, and Sales Decomposition is the one that uses a decomposition tree. The wording is close enough to keep."
+    ],
+    "input_hash": "518e9fc885caa651c52f862e13683966c879a9b8423cf06723d8b7a912ee9c65",
+    "cost_usd": null
   }
 }

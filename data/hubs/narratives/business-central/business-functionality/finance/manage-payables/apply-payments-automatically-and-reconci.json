@@ -2,15 +2,14 @@
   "hub_id": "topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci",
   "input_hash": "ed8b45c97fc2e9d619837d6a239a9dc1d4993cfb2b6d06d874fb5170575c98c6",
   "summary": "Automatic payment application and bank account reconciliation in Business Central using the Payment Reconciliation Journal. It answers questions about matching bank statement lines to open customer, vendor and bank ledger entries, correcting matches manually, mapping recurring text to accounts, and transferring unapplied differences to an account.",
-  "overview": "This section explains how to reconcile a bank account and apply payments with the Payment Reconciliation Journal. Bank statement transactions, imported from a file or a bank feed, are matched by payment text to open customer or vendor ledger entries and bank account ledger entries. You can review the suggested applications before posting.\n\nThe pages build on each other. Start with \"Reconcile bank accounts and apply payments\" for the overall process and setup, then \"Reconcile payments using automatic application\" for matching and Match Confidence levels. When a match is wrong or a payment must be split across several entries, use the page on reviewing and applying payments manually. Two further pages cover lines that have no open entry to apply to: Text-to-Account mapping for recurring items such as bank fees and interest, and Transfer Difference to Account for one-off amounts posted straight to an account.",
+  "overview": "This section explains how to reconcile a bank account and apply payments with the Payment Reconciliation Journal. You import bank statement transactions, for example through a bank feed. The journal matches them by payment text to open customer, vendor and bank account ledger entries. You can review the suggested applications before posting, and you can set up payment application rules for matching.\n\nA good starting point is \"Reconcile bank accounts and apply payments\", which covers the overall process and setup. Next, \"Reconcile payments using automatic application\" covers automatic matching and Match Confidence levels. When a match is wrong or a payment must be split across several open entries, use the page on reviewing and applying payments manually. Two more pages cover statement lines that are not applied to open entries. Text-to-Account mapping handles recurring items such as bank fees and interest. Transfer Difference to Account posts an unapplied amount directly to a specified account.",
   "key_points": [
     "The Payment Reconciliation Journal matches bank statement lines to open customer, vendor and bank account ledger entries using payment text.",
-    "Bank statements can be imported from a file or a bank feed, and you can review changes before posting.",
-    "The Match Confidence field shows how reliable each automatic match is, so you can focus review on weaker matches.",
-    "On the Payment Application page, Apply Manually corrects a match or splits a payment across several open entries. Accept Application confirms a match. The Applied Amount field holds the amount applied to each entry.",
-    "The Candidate Lookback (Days) setting is part of the manual review of candidate entries.",
-    "Text-to-Account mapping posts recurring items such as bank fees and interest to a specified account, with a balancing account, and does not apply them to open entries.",
-    "Transfer Difference to Account posts an unapplied amount directly to an account. You set the Account Type, Account No. and Description, and the Difference field shows the amount."
+    "You can import bank statements, including through a bank feed, set up payment application rules, and review changes before posting.",
+    "Each automatic match gets a Match Confidence level.",
+    "On the Payment Application page, Apply Manually corrects a match or splits a payment across several open entries, and Accept Application accepts a match. The page also has the Applied Amount, Match Confidence and Currency Code fields and a Candidate Lookback (Days) setting.",
+    "Text-to-Account mapping posts recurring items such as bank fees and interest to a specified account, with a balancing account, based on text matching. It does not apply them to open entries.",
+    "Transfer Difference to Account handles payments that cannot be applied to customer, vendor or bank ledger entries by posting the unapplied amount directly to an account. It uses the Account Type, Account No., Description and Difference fields."
   ],
   "members_used": 5,
   "subtopics_used": 0,
@@ -20,5 +19,21 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.01617
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.111Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview calls Transfer Difference to Account a tool for 'one-off amounts'. The source only says it handles payments that cannot be applied automatically to customer, vendor or bank ledger entries.",
+      "Overview says 'The pages build on each other', which is an ordering claim the summaries don't support. I softened it to a suggested reading order.",
+      "The Match Confidence key point adds 'so you can focus review on weaker matches'. The source only lists Match Confidence levels, so I removed that purpose.",
+      "The Candidate Lookback (Days) key point is vague and makes an unsupported claim about what the setting does. The source only lists it as a setting on the Payment Application page, so I merged it into the Payment Application key point and described it that way.",
+      "Payment application rules for matching are in the source but were missing from the key points, so I added them.",
+      "Field roles such as Accept Application confirming a match and the Difference field showing the amount are guesses from the names. They are plausible, so I kept them in neutral wording."
+    ],
+    "input_hash": "ed8b45c97fc2e9d619837d6a239a9dc1d4993cfb2b6d06d874fb5170575c98c6",
+    "cost_usd": null
   }
 }

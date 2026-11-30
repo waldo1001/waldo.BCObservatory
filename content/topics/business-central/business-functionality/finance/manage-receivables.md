@@ -7,12 +7,12 @@ tier: official
 language: en
 system: sales
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -354,7 +354,7 @@ narrative: generated
 
 > Managing receivables in Business Central: registering and applying customer payments, reconciling bank accounts, collecting overdue balances, payment tolerances, SEPA Direct Debit, blocking customers, late payment prediction, and receivables analytics. It answers how-to and setup questions for the customer payment cycle.
 
-Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Manage receivables · tier official · system sales · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Finance](../finance.md) > Manage receivables · tier official · system sales · narrative reviewed (checked by Opus)
 
 ## Overview
 

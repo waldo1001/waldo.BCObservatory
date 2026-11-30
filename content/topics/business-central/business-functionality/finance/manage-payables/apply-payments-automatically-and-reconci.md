@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.111Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -72,8 +72,7 @@ links:
     - topic/business-central/business-functionality/finance/manage-payables
   localizations: []
   videos: []
-  posts:
-    - post/demiliani-com/17609
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10425
@@ -101,7 +100,7 @@ coverage:
   learn: 5
   code: 6
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 389
@@ -118,23 +117,22 @@ narrative: generated
 
 > Automatic payment application and bank account reconciliation in Business Central using the Payment Reconciliation Journal. It answers questions about matching bank statement lines to open customer, vendor and bank ledger entries, correcting matches manually, mapping recurring text to accounts, and transferring unapplied differences to an account.
 
-Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Manage payables](../manage-payables.md) > Apply payments automatically and reconcile bank accounts · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Finance](../../finance.md) > [Manage payables](../manage-payables.md) > Apply payments automatically and reconcile bank accounts · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section explains how to reconcile a bank account and apply payments with the Payment Reconciliation Journal. Bank statement transactions, imported from a file or a bank feed, are matched by payment text to open customer or vendor ledger entries and bank account ledger entries. You can review the suggested applications before posting.
+This section explains how to reconcile a bank account and apply payments with the Payment Reconciliation Journal. You import bank statement transactions, for example through a bank feed. The journal matches them by payment text to open customer, vendor and bank account ledger entries. You can review the suggested applications before posting, and you can set up payment application rules for matching.
 
-The pages build on each other. Start with "Reconcile bank accounts and apply payments" for the overall process and setup, then "Reconcile payments using automatic application" for matching and Match Confidence levels. When a match is wrong or a payment must be split across several entries, use the page on reviewing and applying payments manually. Two further pages cover lines that have no open entry to apply to: Text-to-Account mapping for recurring items such as bank fees and interest, and Transfer Difference to Account for one-off amounts posted straight to an account.
+A good starting point is "Reconcile bank accounts and apply payments", which covers the overall process and setup. Next, "Reconcile payments using automatic application" covers automatic matching and Match Confidence levels. When a match is wrong or a payment must be split across several open entries, use the page on reviewing and applying payments manually. Two more pages cover statement lines that are not applied to open entries. Text-to-Account mapping handles recurring items such as bank fees and interest. Transfer Difference to Account posts an unapplied amount directly to a specified account.
 
 ## Key points
 
 - The Payment Reconciliation Journal matches bank statement lines to open customer, vendor and bank account ledger entries using payment text.
-- Bank statements can be imported from a file or a bank feed, and you can review changes before posting.
-- The Match Confidence field shows how reliable each automatic match is, so you can focus review on weaker matches.
-- On the Payment Application page, Apply Manually corrects a match or splits a payment across several open entries. Accept Application confirms a match. The Applied Amount field holds the amount applied to each entry.
-- The Candidate Lookback (Days) setting is part of the manual review of candidate entries.
-- Text-to-Account mapping posts recurring items such as bank fees and interest to a specified account, with a balancing account, and does not apply them to open entries.
-- Transfer Difference to Account posts an unapplied amount directly to an account. You set the Account Type, Account No. and Description, and the Difference field shows the amount.
+- You can import bank statements, including through a bank feed, set up payment application rules, and review changes before posting.
+- Each automatic match gets a Match Confidence level.
+- On the Payment Application page, Apply Manually corrects a match or splits a payment across several open entries, and Accept Application accepts a match. The page also has the Applied Amount, Match Confidence and Currency Code fields and a Candidate Lookback (Days) setting.
+- Text-to-Account mapping posts recurring items such as bank fees and interest to a specified account, with a balancing account, based on text matching. It does not apply them to open entries.
+- Transfer Difference to Account handles payments that cannot be applied to customer, vendor or bank ledger entries by posting the unapplied amount directly to an account. It uses the Account Type, Account No., Description and Difference fields.
 
 ## Learn pages
 
@@ -166,7 +164,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9674 Fix missing table permissions on Stale Check action in Check Management Subscriber](../../../../../changes/bcapps/9674.md) (code change): "Stale Check action was failing due to missing Modify permissions"
 - [#9789 [Main]-Payment discount tolerance is doubled when posting a vendor payment](../../../../../changes/bcapps/9789.md) (code change): "payment discount tolerance was calculated twice for vendor payments"
 - [#9880 [Bug Fix] #620132: Prevent IRS 1099 data on vendor ledger entries of non-1099 vendors](../../../../../changes/bcapps/9880.md) (code change): "Prevent IRS 1099 data on vendor ledger entries of non-1099 vendors"
-- [AI and prompt injections: the invoice that approves itself.](../../../../../posts/demiliani-com/17609.md) (community post): "untrusted documents contain hidden instructions that manipulate AI model behavior, posing risk to invoice processing"
 
 ## Business Central pages and reports
 

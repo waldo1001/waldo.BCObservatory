@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:49:16.479Z"
   flags: []
 generated:
-  at: "2026-11-25T01:02:13.993Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -74,6 +74,7 @@ links:
   learn: []
   objects: []
   features:
+    - feature/573380
     - feature/576776
   topics: []
   localizations: []
@@ -114,10 +115,12 @@ features:
     verified: false
     status_source: video
   - name: Receipt quantity validation in matching
-    status: unclear
+    status: ga
     t: 34
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573380"
   - name: Inbound e-documents list enhancements
     status: unclear
     t: 46
@@ -222,7 +225,7 @@ The video also covers the inbound e-documents list, which shows more information
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | One-to-one invoice and purchase order line matching | status not stated | [0:19](https://www.youtube.com/watch?v=OvI9jaA1mJY&t=19s) |  |
-| Receipt quantity validation in matching | status not stated | [0:34](https://www.youtube.com/watch?v=OvI9jaA1mJY&t=34s) |  |
+| Receipt quantity validation in matching | generally available (roadmap [Improve purchase order matching in Payables Agent](../features/573380.md)) | [0:34](https://www.youtube.com/watch?v=OvI9jaA1mJY&t=34s) |  |
 | Inbound e-documents list enhancements | status not stated | [0:46](https://www.youtube.com/watch?v=OvI9jaA1mJY&t=46s) |  |
 | Email processing visibility | status not stated | [1:04](https://www.youtube.com/watch?v=OvI9jaA1mJY&t=64s) |  |
 | Payables Agent free trial and credit-based pricing | generally available (roadmap [Try Payables Agent for free without setting up email](../features/576776.md)) | [1:14](https://www.youtube.com/watch?v=OvI9jaA1mJY&t=74s) |  |

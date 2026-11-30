@@ -4,13 +4,13 @@
   "summary": "Value Added Tax (VAT) in Business Central: setup, posting on sales and purchases, nondeductible VAT, VAT number validation, EU-specific cases, VAT rate changes, built-in reports and submission to tax authorities. It answers how-to and configuration questions about calculating, posting, correcting and reporting VAT.",
   "overview": "This section covers the full VAT lifecycle in Business Central. It starts with an overview of VAT calculation, posting and reporting, and a Set up VAT subtopic that covers VAT rates, posting groups, registration numbers, clauses, nondeductible VAT, unrealized VAT for cash-based accounting, and VAT statement templates and names.\n\nDay-to-day pages describe working with VAT on sales and purchases (prices including VAT, VAT posting groups, VAT date, manual VAT correction, certificates of supply), using nondeductible VAT on purchase documents, and validating VAT registration numbers through the EU VAT Reg. No. Validation Service and VIES. EU-specific pages cover multiple customer VAT registration numbers and EU third-party purchase transactions.\n\nReporting and change management pages cover built-in VAT reports, submitting EC Sales List and VAT Return reports to tax authorities, and the VAT Rate Change tool, with a separate page for service contracts that the tool does not convert. Start with the overview and Set up VAT, then move to the task you need.",
   "key_points": [
-    "Set up VAT covers VAT rates, posting groups, registration numbers, clauses, nondeductible VAT, unrealized VAT and VAT statement templates.",
-    "Work with VAT on Sales and Purchases covers Prices Including VAT, VAT business and product posting groups, VAT Date, manual VAT correction and VAT difference allowance (version 23.1).",
-    "Nondeductible VAT on purchase invoices and orders can be adjusted before posting, within the maximum VAT difference allowed.",
-    "The EU VAT Reg. No. Validation Service uses the European Commission's VIES service and logs results in the VAT Registration Log.",
+    "Set up VAT covers VAT rates, posting groups, registration numbers, clauses, nondeductible VAT, unrealized VAT for cash-based accounting and VAT statement templates and names.",
+    "Work with VAT on Sales and Purchases covers Prices Including VAT, VAT business and product posting groups, VAT Date, manual VAT correction, VAT difference allowance and certificates of supply; the page references version 23.1.",
+    "Nondeductible VAT on purchase invoices and orders includes nondeductible VAT base and amount, and VAT amounts can be adjusted before posting; the page also covers the max VAT difference allowed setting.",
+    "The EU VAT Reg. No. Validation Service uses the European Commission's VIES service to verify VAT numbers for customers, vendors and contacts, with results in the VAT Registration Log.",
     "Multiple customer VAT registration numbers per country/region, including ship-to addresses with different VAT numbers, are described for 2024 release wave 2.",
-    "EU 3-Party Trade purchases are marked with a checkbox, can be filtered, and feed the VAT-VIES Declaration Tax Auth report.",
-    "The VAT Rate Change tool converts master data, journals and order lines, but service contracts must be corrected manually.",
+    "EU third-party purchases use the EU 3-Party Trade Purchase extension and Enable EU 3-Party Purchase setting; transactions are marked with the EU 3-Party Trade checkbox, can be filtered, and relate to the VAT-VIES Declaration Tax Auth report.",
+    "The VAT Rate Change tool converts VAT rates on master data, journals and order lines, but service contracts must be corrected manually.",
     "Submitting VAT reports covers the EC Sales List, VAT Return, VAT settlement, service connection, test mode and error validation."
   ],
   "members_used": 10,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.019287
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.893Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 2 ties 'version 23.1' to VAT difference allowance specifically; the source only lists version 23.1 for the 'Work with VAT on Sales and Purchases' page as a whole.",
+      "Key point 3 says nondeductible VAT adjustments are made 'within the maximum VAT difference allowed'. The page summary only mentions adjusting VAT amounts before posting; 'max vat difference allowed' appears only as a listed feature, so the wording was softened.",
+      "Minor: the EU third-party purchase page also lists the EU 3-Party Trade Purchase extension and the Enable EU 3-Party Purchase setting, which the key point left out. They were added."
+    ],
+    "input_hash": "8e49b3c759f93a6e8e21f3be0d6fd2b1454695ecf676051041e1d95fe8f6b7eb",
+    "cost_usd": null
   }
 }

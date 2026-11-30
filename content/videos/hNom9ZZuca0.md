@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:44:14.554Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -140,12 +140,10 @@ features:
     roadmap_ids:
       - "573333"
   - name: Test Data Source Interface
-    status: ga
+    status: unclear
     t: 155
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573333"
+    status_source: video
   - name: Data-driven Testing in Visual Studio Code
     status: ga
     t: 89
@@ -272,7 +270,7 @@ Test handlers provide setup and teardown at several levels. They come in two kin
 | Feature | Status | At |
 |---|---|---|
 | Data-driven Testing in AL | generally available (roadmap [Build extensible and data-driven AL test suites](../features/573333.md)), demoed | [0:32](https://www.youtube.com/watch?v=hNom9ZZuca0&t=32s) |
-| Test Data Source Interface | generally available (roadmap [Build extensible and data-driven AL test suites](../features/573333.md)), demoed | [2:35](https://www.youtube.com/watch?v=hNom9ZZuca0&t=155s) |
+| Test Data Source Interface | status not stated, demoed | [2:35](https://www.youtube.com/watch?v=hNom9ZZuca0&t=155s) |
 | Data-driven Testing in Visual Studio Code | generally available (roadmap [Build extensible and data-driven AL test suites](../features/573333.md)), demoed | [1:29](https://www.youtube.com/watch?v=hNom9ZZuca0&t=89s) |
 | Data-driven Testing in AL Tooling and MCP | generally available (roadmap [Run AL tests from command-line and CI/CD workflows](../features/573334.md)) | [3:42](https://www.youtube.com/watch?v=hNom9ZZuca0&t=222s) |
 | Test Handlers | generally available (roadmap [Build extensible and data-driven AL test suites](../features/573333.md)), demoed | [4:21](https://www.youtube.com/watch?v=hNom9ZZuca0&t=261s) |

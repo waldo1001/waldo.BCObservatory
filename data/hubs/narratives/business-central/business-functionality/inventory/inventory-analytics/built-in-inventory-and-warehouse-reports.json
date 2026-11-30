@@ -2,15 +2,15 @@
   "hub_id": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
   "input_hash": "85f374240ad781bbf42cb48425a5ddbfe600a39a55381ff96dfc98a492e611ea",
   "summary": "Built-in inventory and warehouse reports in Business Central: availability, valuation, cost and price, sales and purchase order, dimension, expiration, aging, warehouse bin and shipment reports, plus barcode and QR label reports. Answers which report shows what, and which are obsolete.",
-  "overview": "This section is a catalog of standard reports for inventory and warehouse work. Each page describes one report: what it shows, which filters or options it has, and what it is used for. An overview page, Inventory and Warehouse Reports and Analytics, introduces the area, including barcode printing.\n\nThe reports fall into a few groups. Stock position and planning: Inventory Availability, Availability Plan Excel, Item Age Composition, Item Expiration - Quantity and Item - ABC Analysis. Valuation and cost: Inventory Valuation, Status report for inventory valuation, Inventory Cost and Price List, Item Charges - Specification, Transaction Detail and the Item Dimensions reports. Orders and trading partners: Order Details, Sales Back Orders, Purchase Orders, Picking List, Customer Sales, Vendor Purchases, Top 10 List, Item Substitutions and Item/Vendor Catalog. Warehouse: Adjustment Bin, Bin List and Shipment Status. Label reports (Item GTIN, Lot No, Reference No., SN) print barcodes and QR codes using Word layouts.\n\nStart with the overview page, then go to the report that matches your question. Check the obsolete reports first: Demand Forecast and Planning Availability should not be used in new work.",
+  "overview": "This section is a catalog of standard reports for inventory and warehouse work. Each page describes one report: what it shows, which filters or options it has, and what it is used for. An overview page, Inventory and Warehouse Reports and Analytics, introduces the area, including barcode printing.\n\nThe reports fall into a few groups. Stock position and planning: Inventory Availability, Availability Plan Excel, Item Age Composition, Item Expiration - Quantity and Item - ABC Analysis. Valuation and cost: Inventory Valuation, Status report for inventory valuation, Inventory Cost and Price List, Item Charges - Specification, Transaction Detail and the Item Dimensions reports. Orders and trading partners: Order Details, Sales Back Orders, Purchase Orders, Picking List, Customer Sales, Vendor Purchases, Top 10 List, Item Substitutions and Item/Vendor Catalog. Warehouse: Adjustment Bin, Bin List and Shipment Status. Label reports (Item GTIN, Lot No, Reference No., SN) print barcodes and QR codes using Word layouts.\n\nStart with the overview page, then go to the report that matches your question. Note that Demand Forecast and Planning Availability are obsolete and planned for removal.",
   "key_points": [
     "Demand Forecast (Obsolete) was marked obsolete in version 27.0 and is planned for removal; Planning Availability is also obsolete and will be removed in a future release.",
     "Inventory Valuation shows beginning and closing balances and helps reconcile the inventory subledger to general ledger accounts; the Status report shows valuation as of a given date by entry type.",
-    "Inventory Availability and Availability Plan Excel combine on-hand stock with supply and demand from sales orders, purchase orders and transfers.",
+    "Inventory Availability combines on-hand stock with supply and demand from sales orders, purchase orders and transfers; Availability Plan Excel shows item and SKU availability with accumulated gross requirements, scheduled receipts, planned receipts and inventory levels.",
     "Order reports: Order Details and Sales Back Orders track shipment dates and overdue lines; Purchase Orders tracks expected receipt dates and overdue back orders; Picking List shows quantities to ship with location and bin.",
     "Analysis reports: ABC Analysis classifies items A, B, C by sales contribution; Top 10 List ranks by sales or inventory; Age Composition and Item Expiration find slow-moving or expiring stock.",
-    "Item Dimensions - Detail and Total break down value entries by dimension levels using analysis view configuration, and Total supports customizable analysis columns.",
-    "Item GTIN, Lot No, Reference No. and SN label reports print 1D barcodes and QR codes using Word layouts, for receiving, picking and put-away.",
+    "Item Dimensions - Detail breaks down value entries by dimension levels, and Item Dimensions - Total shows item entry totals by dimension levels with customizable analysis columns; both use analysis view configuration.",
+    "Item GTIN, Lot No, Reference No. and SN label reports print barcodes and QR codes using Word layouts, used in receiving, picking, put-away, shipping and lot traceability.",
     "Warehouse reports: Adjustment Bin (advanced warehouses), Bin List (locations with mandatory bins) and Shipment Status (open source documents by location and bin)."
   ],
   "members_used": 31,
@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.034582
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.753Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 3 says Availability Plan Excel combines on-hand stock with supply and demand from sales orders, purchase orders and transfers. The source only says that about Inventory Availability. Availability Plan Excel is described as showing item and SKU availability with running totals for gross requirements, scheduled receipts, planned receipts and inventory levels.",
+      "Key point 6 says both Item Dimensions reports break down value entries. The source says Item Dimensions - Total shows item entry totals by dimension level for a period. Only the Detail report is described in terms of value entries.",
+      "The overview's 'Check the obsolete reports first ... should not be used in new work' is awkward and goes beyond the source, which only says the reports are obsolete and planned for removal.",
+      "Minor: the label report use cases also include point-of-sale stations, shipping, lot traceability and quality testing, and only the Item GTIN report is explicitly described as using a 1D barcode."
+    ],
+    "input_hash": "85f374240ad781bbf42cb48425a5ddbfe600a39a55381ff96dfc98a492e611ea",
+    "cost_usd": null
   }
 }

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.018064
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.109Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the overview says the overview page explains the feature's 'limits'. The summaries only show a cap of up to 1,000 tables, so this wording is slightly broader than the source but not misleading.",
+      "Version 29.1 is correctly described as a version the pages refer to. It is not presented as a minimum version or release, which is appropriately careful."
+    ],
+    "input_hash": "c48a5a31177a7aedb779bc8c09620ddc5fd395e783f118a2924bd6761c839652",
+    "cost_usd": null
   }
 }

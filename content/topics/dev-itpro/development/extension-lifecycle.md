@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.734Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -336,7 +336,7 @@ narrative: generated
 
 > Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning: extension types and scopes, moving apps between scopes, migration, translation, testing, deployment, updating and hotfixing, and code deprecation. It answers questions on how to build, ship, maintain and retire AL extensions.
 
-Path: [Development](../development.md) > Extension lifecycle · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Extension lifecycle · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

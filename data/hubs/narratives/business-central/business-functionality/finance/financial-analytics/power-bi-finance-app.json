@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.029
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.833Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: key points do not mention the Late Payments, Average Collection Period, Profitability or EBITDA/EBIT reports. The overview lists them, so this is acceptable.",
+      "The overview's report groupings are editorial and not in the sources, but they are a reasonable way to organize the pages and make no unsupported factual claims."
+    ],
+    "input_hash": "3f45d10b84a52081cb44830bea4a1ca18745a782b2dc8c82742ea7a522841f2b",
+    "cost_usd": null
   }
 }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.929Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -170,7 +170,7 @@ narrative: generated
 
 > OData web services in Business Central: how to consume them in JSON and AtomPub, read the metadata document, filter data, modify records, call V4 unbound actions, run transactional batches, and troubleshoot or tune calls. It answers questions on URI syntax, supported operations, known limits, error codes and client performance.
 
-Path: [Integration](../../integration.md) > [Web services](../web-services.md) > OData · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../../integration.md) > [Web services](../web-services.md) > OData · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 

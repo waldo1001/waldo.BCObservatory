@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.018737000000000004
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.990Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the upgrade can start from 'earlier Business Central versions'; the sources only name Dynamics NAV as a starting point and say the path depends on the source version. This is a small stretch, and the summary's wording ('Dynamics NAV or earlier versions') stays within the sources.",
+      "The multitenant quick reference page is titled 'Technical Upgrade' but its summary describes a multitenant full upgrade. The overview uses the title and key point 6 uses the summary's description, so both match their sources.",
+      "The summary says data upgrade is covered for single-tenant and multitenant deployments. Only single-tenant has a detailed data upgrade page; multitenant is covered by its quick reference and the v.14 overview page, which is acceptable."
+    ],
+    "input_hash": "21a90d6f36d79d9e3801cc9a3ff1ea436c3141e7c92a58163e58144bc3db1212",
+    "cost_usd": null
   }
 }

@@ -8,7 +8,7 @@
     "The pipeline copies data table by table, with separate flows for large tables and small tables.",
     "Azure Blob Storage and a self-hosted integration runtime are part of the replication flow.",
     "Company initialization is part of the process, and change tracking is used for subsequent runs.",
-    "A diagnostics run is available to check the migration before or alongside full replication.",
+    "You can do a diagnostics run as well as a full data replication run.",
     "Progress is monitored through the migration log.",
     "You can pause a migration, abandon it, or rerun data replication.",
     "The section has two pages and no subtopics."
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011924
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:52.619Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 5 says a diagnostics run checks the migration 'before or alongside full replication'. The page summaries only say diagnostic runs are covered and don't give their timing, so I removed that wording.",
+      "Small point: the run and manage page summary also mentions migrating from 'other systems'. The narrative only names Business Central on-premises. That fits the hub's location in the table of contents, so I left it."
+    ],
+    "input_hash": "76ffe67af4be45d9c64c0f02613763dc34aaf1ffb9666c4c0b2282b0b20e3fcd",
+    "cost_usd": 0.033528
   }
 }

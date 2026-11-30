@@ -6,12 +6,12 @@ summary: Set up data exchange in Business Central covers configuring the documen
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.159Z"
   flags: []
 generated:
-  at: "2026-11-12T00:57:40.556Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,7 +82,7 @@ narrative: generated
 
 > Set up data exchange in Business Central covers configuring the document exchange service (Tradeshift), electronic document sending and receiving with PEPPOL, the general data exchange framework, and Incoming Documents. It answers setup questions for exchanging files and documents with trading partners, banks and OCR services.
 
-Path: [Business functionality](../../../business-functionality.md) > [General business functionality](../../general-business-functionality.md) > [Exchange data electronically](../exchange-data-electronically.md) > Set up data exchange · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [General business functionality](../../general-business-functionality.md) > [Exchange data electronically](../exchange-data-electronically.md) > Set up data exchange · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

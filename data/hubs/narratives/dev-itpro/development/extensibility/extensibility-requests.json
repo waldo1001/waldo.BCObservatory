@@ -2,7 +2,7 @@
   "hub_id": "topic/dev-itpro/development/extensibility/extensibility-requests",
   "input_hash": "92d504f6cc0de8dc5df7c3f3878aa483f59384066532d634eae21ebe9a3e5d96",
   "summary": "Extensibility requests in Business Central cover how to ask for or contribute missing extensibility points through the BCApps repository. They answer questions about creating requests for events, public APIs and enums, event types, and when and how to use or request IsHandled events.",
-  "overview": "This section is for developers who find that Business Central lacks an extensibility point they need, such as an event, a public API, or an enum change. It explains two routes: submitting an extensibility request in the BCApps repository, or implementing the change yourself and contributing it.\n\nThe pages fit together in a practical order. Start with \"Contribute a change yourself\" for the overall picture, then \"Create an extensibility request\" for how to file a request. \"Types of events for extensibility\" describes the event patterns (business, OnBefore/OnAfter, verify, isolated, switch, skip, handled, discovery) and their quality, which helps you pick the right kind of event to ask for.\n\nThree pages deal with the IsHandled pattern. \"Using the IsHandled pattern\" explains its drawbacks and recommends it only when better alternatives are not available. \"Minimum requirements for new IsHandled events\" lists what a request must include, such as the publisher signature, multi-extension interaction, performance, data sensitivity, and alternatives considered.",
+  "overview": "This section is for developers who find that Business Central lacks an extensibility point they need, such as an event, a public API, or an enum change. It explains two routes: submitting an extensibility request in the BCApps repository, or implementing the change yourself and contributing it.\n\nThe pages fit together in a practical order. Start with \"Contribute a change yourself\" for the overall picture, then \"Create an extensibility request\" for how to file a request. \"Types of events for extensibility\" describes the event patterns (business, OnBefore/OnAfter, verify, isolated, switch, skip, handled, discovery) and their quality, which helps you pick the right kind of event to ask for.\n\nTwo pages deal with the IsHandled pattern. \"Using the IsHandled pattern\" explains its drawbacks and recommends it only when better alternatives are not available. \"Minimum requirements for new IsHandled events\" lists what a request must include, such as the publisher signature, multi-extension interaction, performance, data sensitivity, and alternatives considered.",
   "key_points": [
     "Two routes: submit an extensibility request or implement the change yourself via the BCApps open-source repository.",
     "Requests can cover new integration events, public APIs, external access, and enum changes.",
@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012244999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.146Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview says \"Three pages deal with the IsHandled pattern\" but describes only two. Only two pages are about IsHandled: \"Using the IsHandled pattern\" and \"Minimum requirements for new IsHandled events\". \"Types of events for extensibility\" mentions handled events only in passing. The sentence now says two.",
+      "Every other claim in the summary, overview and key points is supported by the page summaries."
+    ],
+    "input_hash": "92d504f6cc0de8dc5df7c3f3878aa483f59384066532d634eae21ebe9a3e5d96",
+    "cost_usd": null
   }
 }

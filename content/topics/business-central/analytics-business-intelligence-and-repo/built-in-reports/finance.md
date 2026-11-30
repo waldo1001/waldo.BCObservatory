@@ -7,12 +7,12 @@ tier: official
 language: en
 system: finance
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.110Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -260,7 +260,7 @@ narrative: generated
 
 > Finance reporting and analytics in Business Central: built-in finance reports, payables and receivables analytics, building financial reports from account categories, and sustainability reports. It answers questions about which reports exist, how to analyze vendor and customer balances, and how to set up financial reports.
 
-Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Built-in reports](../built-in-reports.md) > Finance · tier official · system finance · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Built-in reports](../built-in-reports.md) > Finance · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 

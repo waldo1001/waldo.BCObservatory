@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.814Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -279,15 +279,11 @@ narrative: generated
 
 > Report layouts in Business Central cover how to create, edit, assign and manage Word, Excel, RDLC/RDL and custom layouts for reports and documents. It answers questions about layout design, AL rendering definitions, barcodes, fonts, hyperlinks, document layouts for customers and vendors, and obsolete legacy layout procedures.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Developing reports](../developing-reports.md) > Report layouts · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Developing reports](../developing-reports.md) > Report layouts · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Report layouts control the content and format of reports and documents. Business Central supports Word, Excel, RDLC/RDL and external layout types, plus composite layouts that combine reusable themes with headers and footers. The pages cover both the user side (choosing and managing layouts) and the developer side (defining datasets and layouts in AL).
-
-For a first pass, read "Report and document layouts overview" and "Get started creating report layouts". The latter explains choosing a format, exporting an existing layout or starting from a blank one, and managing status, validation and retirement on the Report Layouts page. "Set the layout used by a report" covers defaults per company and temporary selection from the request page.
-
-Format-specific pages follow. For Word: creating a Word layout report, the Business Central add-in, mapping fields with the XML Mapping pane, authoring tips and hyperlinks. For Excel: creating Excel layouts and the Excel layout report data contract. For RDL: creating RDL layouts and working with RDLC. Developer topics include defining multiple layouts in the rendering section, barcodes, fonts and custom report renders. Four pages marked obsolete describe older RDLC/Word workflows and point to the current pages.
+Report layouts control the content and format of reports and documents. Business Central supports Word, Excel, RDLC/RDL and external layout types, plus composite layouts that combine reusable themes with headers and footers. The pages cover both the user side (choosing and managing layouts) and the developer side (defining datasets and layouts in AL).\n\nFor a first pass, read \"Report and document layouts overview\" and \"Get started creating report layouts\". The latter explains choosing a format, exporting an existing layout or starting from a blank one, and managing status, validation and retirement on the Report Layouts page. \"Set the layout used by a report\" covers defaults per company and temporary selection from the request page.\n\nFormat-specific pages follow. For Word: creating a Word layout report, the Business Central add-in, mapping fields with the XML Mapping pane, authoring tips and hyperlinks. For Excel: creating Excel layouts and the Excel layout report data contract. For RDL: creating RDL layouts and working with RDLC. Developer topics include defining multiple layouts in the rendering section, barcodes, fonts and custom report renders. Four pages marked obsolete describe older RDLC/Word workflows for creating, importing and exporting, setting and updating custom layouts. Most of them refer readers to the current pages.
 
 ## Key points
 

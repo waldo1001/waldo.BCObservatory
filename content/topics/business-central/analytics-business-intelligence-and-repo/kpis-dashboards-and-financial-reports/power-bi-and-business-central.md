@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.158Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,7 +92,7 @@ narrative: generated
 
 > Power BI and Business Central covers using Business Central data in Power BI: building dashboards and reports, embedding reports in Business Central pages, tracking KPIs with Power BI Goals, and analyzing semantic models in Excel. It answers questions about getting data out, viewing reports, and refreshing them.
 
-Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [KPIs, dashboards, and financial reports](../kpis-dashboards-and-financial-reports.md) > Power BI and Business Central · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [KPIs, dashboards, and financial reports](../kpis-dashboards-and-financial-reports.md) > Power BI and Business Central · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -111,7 +111,7 @@ Start with the introduction to choose an approach, then go to the page for your 
 - Power BI Goals tracks KPIs with scorecards, connected goals and automated status rules.
 - Goals supports Teams notifications and scorecard email subscriptions.
 - Power BI semantic models can be used in Excel via live connection, connected tables and pivot tables.
-- Reports, dashboards and scorecards can be shared.
+- The page on working with reports covers report sharing, dashboards and scorecards.
 
 ## Learn pages
 

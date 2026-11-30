@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013575
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.096Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 5 says publishers and resellers 'must' keep apps updated. The source calls this guidance, although the enforcement periods it mentions back up the stronger word. Minor.",
+      "Key point 5 says 'Preview versions are available for testing'. The source only lists 'preview version testing' and mentions preview periods, so 'available' goes slightly beyond the source, though it is a reasonable reading. Minor."
+    ],
+    "input_hash": "7afcae1a838ccafccf59a812dfb7293d3e7b8b4df4c367112ce060461dd44d28",
+    "cost_usd": null
   }
 }

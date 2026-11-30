@@ -7,12 +7,12 @@ tier: official
 language: en
 system: crm
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.714Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -337,10 +337,8 @@ links:
     - topic/business-central/business-functionality/relationship-management/manage-sales-opportunities
     - topic/business-central/business-functionality/relationship-management/use-dynamics-365-for-sales-from-business
   localizations: []
-  videos:
-    - video/ygtO_oUPil4
-  posts:
-    - post/yzhums-com/71008
+  videos: []
+  posts: []
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -357,8 +355,8 @@ children:
 coverage:
   learn: 43
   code: 24
-  video: 1
-  blog: 1
+  video: 0
+  blog: 0
   guideline: 0
 bc_forms:
   - 1680
@@ -394,7 +392,7 @@ narrative: generated
 
 > Relationship management in Business Central covers contacts, segments, interactions, sales opportunities, marketing setup, built-in analytics reports, and the Dynamics 365 Sales integration. It answers setup and how-to questions about tracking customer communication and running the sales pipeline.
 
-Path: [Business functionality](../business-functionality.md) > Relationship management · tier official · system crm · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Relationship management · tier official · system crm · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -429,13 +427,6 @@ The subtopics follow the working flow. Manage contacts covers creating, classify
 - [Manage Business Relationships and Marketing](https://learn.microsoft.com/dynamics365/business-central/marketing-relationship-management): Use relationship management features to streamline sales, access detailed contact and prospect information, and improve customer service efficiency.
 - [Set Up Marketing and Contact Management](https://learn.microsoft.com/dynamics365/business-central/marketing-setup-marketing): Set up marketing and contact management to strengthen relationships with prospects and customers, and enhance the effectiveness of your campaigns and promotions.
   - In the observatory: [Page 5050 "Contact Card"](../../../objects/page/5050.md), [Page 5094 "Marketing Setup"](../../../objects/page/5094.md)
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Business Central 2026 release wave 1 (BC28): Create purchase quotes for contacts (without a vendor)](../../../posts/yzhums-com/71008.md) (community post): "Create purchase quotes for contacts without a vendor record first"
-- [Copilot Managing Complaints by Trimit](../../../videos/ygtO_oUPil4.md) (video): "complaint management; email processing; keyword extraction; complaint order"
 
 ## Business Central pages and reports
 

@@ -2,17 +2,17 @@
 id: topic/business-central/business-functionality/local-functionality/united-states/banking-and-payments
 type: topic
 title: Banking & payments
-summary: "Banking and payments in the US localization of Business Central: creating deposits, reconciling bank accounts with the Bank Rec. Worksheet, and making vendor payments through AMC Banking 365 Fundamentals or SEPA credit transfer. It answers setup and how-to questions for these bank tasks."
+summary: "Banking and payments under the United States local functionality in Business Central: creating deposits that consolidate customer payments, reconciling bank accounts with the Bank Rec. Worksheet, and exporting vendor payment files through AMC Banking 365 Fundamentals (US) or SEPA Credit Transfer (EU). Use it for setup and how-to questions on these bank tasks."
 tier: official
 language: en
 system: localization
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.210Z"
   flags: []
 generated:
-  at: "2026-11-07T01:06:39.442Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -109,28 +109,28 @@ narrative: generated
 
 # Banking & payments
 
-> Banking and payments in the US localization of Business Central: creating deposits, reconciling bank accounts with the Bank Rec. Worksheet, and making vendor payments through AMC Banking 365 Fundamentals or SEPA credit transfer. It answers setup and how-to questions for these bank tasks.
+> Banking and payments under the United States local functionality in Business Central: creating deposits that consolidate customer payments, reconciling bank accounts with the Bank Rec. Worksheet, and exporting vendor payment files through AMC Banking 365 Fundamentals (US) or SEPA Credit Transfer (EU). Use it for setup and how-to questions on these bank tasks.
 
-Path: [Business functionality](../../../business-functionality.md) > [Local functionality](../../local-functionality.md) > [United States](../united-states.md) > Banking & payments · tier official · system localization · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../../business-functionality.md) > [Local functionality](../../local-functionality.md) > [United States](../united-states.md) > Banking & payments · tier official · system localization · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers three US-specific banking tasks. Deposits let you consolidate customer payments into a bank deposit. Bank reconciliation uses the Bank Rec. Worksheet page to compare bank account ledger entries with bank statements. Payments cover exporting payment files for vendors.
+This section covers three banking tasks listed under the United States local functionality. Deposits let you consolidate customer payments into a bank deposit. Bank reconciliation uses the Bank Rec. Worksheet page to compare bank account ledger entries with bank statements. Payments cover exporting vendor payment files, either through the AMC Banking 365 Fundamentals extension (US) or in SEPA Credit Transfer format (EU).
 
-The pages are independent and have no subtopics. A common order follows the money: record customer payments and group them into deposits, pay vendors through electronic payment files, then reconcile the bank account against the statement.
+The pages are independent and have no subtopics. One way to move through them: group incoming customer payments into deposits, pay vendors through electronic payment files, then reconcile the bank account against the statement.
 
-Start with "Create deposits [US]" if you handle incoming payments, "Make payments with AMC banking (US) or SEPA credit transfer (EU)" for outgoing vendor payments, and "Reconciling Bank Accounts [US]" for month-end bank matching.
+Start with "Create deposits [US]" for incoming payments, "Make payments with AMC banking (US) or SEPA credit transfer (EU)" for outgoing vendor payments, and "Reconciling Bank Accounts [US]" for matching ledger entries to bank statements.
 
 ## Key points
 
 - Deposits consolidate customer payments into a bank deposit in the US localization.
 - Bank reconciliation in the US version uses the Bank Rec. Worksheet page.
-- The worksheet matches bank account ledger entries with statements and marks cleared transactions.
+- The worksheet matches bank account ledger entries with bank statements and marks cleared transactions.
 - You can post reconciliation adjustments, view posted reconciliations, and print test reports.
-- Vendor payments can be exported as SEPA Credit Transfer files.
-- The AMC Banking 365 Fundamentals extension supports electronic bank transfers and bank data conversion.
-- The payment page covers electronic funds transfer (EFT) and credit transfer message numbers.
-- The reconciliation page is tagged 2023 release wave 2.
+- Vendor payments can be exported as SEPA Credit Transfer files (EU) or sent through the AMC Banking 365 Fundamentals extension (US).
+- AMC Banking 365 Fundamentals supports electronic bank transfers and bank data conversion.
+- The payment page also covers electronic funds transfer (EFT) and credit transfer message numbers.
+- The reconciliation page is tagged with the 2023 release wave 2 version.
 
 ## Learn pages
 

@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017383
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.911Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview's reading order ('Start with...', 'Then use...', 'The remaining pages build on that') is the writer's own guidance, not stated in the sources; acceptable as framing.",
+      "'priced, scheduled and invoiced' is a light interpretation; only contract invoicing is explicitly mentioned in the sources.",
+      "Key points omit loaners, service shelves and some process setup details (document routing by contact, one service item per order); optional to add."
+    ],
+    "input_hash": "57fb80da1ba5c6b425a37f37f6470a3dcbee27a118483b280339b69523bc1646",
+    "cost_usd": null
   }
 }

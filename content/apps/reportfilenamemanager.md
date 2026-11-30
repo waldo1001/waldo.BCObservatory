@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2e6d842e353605dc1d0dc364c917c66c0b799a6eefb68a53e3939ef20cfce473
+  input_hash: ac3d4023497e59c099aea02061146e31d9d61558466bc2070c4f12667b89b094
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ReportFilenameManager/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ReportFilenameManager/app
     title: src/Apps/W1/ReportFilenameManager/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -216,4 +216,4 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 |---|---|---|
 | 8125 | [Report Filename Mgr.](../objects/permissionset/8125.md) | Report Filename Manager |
 
-Source: [src/Apps/W1/ReportFilenameManager/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/ReportFilenameManager/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ReportFilenameManager/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ReportFilenameManager/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

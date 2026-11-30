@@ -6,12 +6,12 @@ summary: Application security in Business Central covers the layered security mo
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.236Z"
   flags: []
 generated:
-  at: "2026-11-03T01:02:13.361Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,7 +107,7 @@ narrative: generated
 
 > Application security in Business Central covers the layered security model, creating users according to licenses, and object permissions set with AL permission sets. It answers questions about authentication, authorization, user and license setup, and how read, insert, modify, delete and execute permissions work.
 
-Path: [Security, privacy, and compliance](../../security-privacy-and-compliance.md) > [Security](../security.md) > Application security · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Security, privacy, and compliance](../../security-privacy-and-compliance.md) > [Security](../security.md) > Application security · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

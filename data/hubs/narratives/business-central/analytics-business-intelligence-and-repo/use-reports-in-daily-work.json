@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016361
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.018Z",
+    "verdict": "approve",
+    "issues": [
+      "The saved-settings key point says last used options and filters are reused 'via the Report Settings page'. The source lists the Report Settings page and last used options and filters as separate features, so this phrasing loosely joins them.",
+      "Not mentioned, which is acceptable: binary data handling on the dataset export page, and the entry page's note on analyzing report data in Excel."
+    ],
+    "input_hash": "88f62c35cb4f552320ab07f3f0f8205a57aed1c406bfa000c139962bad04602a",
+    "cost_usd": null
   }
 }

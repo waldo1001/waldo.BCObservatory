@@ -21,5 +21,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016855000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:41.881Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the summary attaches 'for online deployments' to the whole list, including security filters and the persona guide. Only the core Security page and the FAQ's data isolation item are explicitly online-scoped. On-premises has its own subtopic, so this is acceptable."
+    ],
+    "input_hash": "c415884757dbf056b691c5e406a647d71e92a2be8e0ca65ae13dfbd79af5b912",
+    "cost_usd": null
   }
 }

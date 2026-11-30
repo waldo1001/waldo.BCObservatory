@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:41.691Z"
+  at: "2026-11-30T13:33:07.232Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7caa76e944588e0f2b6f83b2e1a850f2639d5ead
@@ -40,6 +40,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/279
     - change/bcquality/141
     - change/bcquality/208
     - change/bcquality/196
@@ -258,6 +259,7 @@ The empty-corpus case produces:
 
 ## Changed by
 
+- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../../../../changes/bcquality/279.md), 2026-11-30
 - [#141 knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental](../../../../changes/bcquality/141.md), 2026-11-12
 - [#208 2 AL/BC patterns: TableRelation field length and RecordRef.Open Temp parameter](../../../../changes/bcquality/208.md), 2026-10-06
 - [#196 Strengthen review contracts and add AL reliability guidance](../../../../changes/bcquality/196.md), 2026-09-29

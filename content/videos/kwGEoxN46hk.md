@@ -20,7 +20,7 @@ review:
   at: "2026-10-07T22:47:09.144Z"
   flags: []
 generated:
-  at: "2026-11-08T00:54:33.212Z"
+  at: "2026-11-30T14:55:02.403Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -65,8 +65,7 @@ evidence:
 links:
   learn: []
   objects: []
-  features:
-    - feature/578065
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -98,19 +97,15 @@ chapters:
     title: Managing Multiple Agents in Parallel
 features:
   - name: Multiple Sales Order Agents in Parallel
-    status: ga
+    status: unclear
     t: 23
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578065"
+    status_source: video
   - name: Dedicated Folder Configuration for Agents
-    status: ga
+    status: unclear
     t: 57
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578065"
+    status_source: video
   - name: Agent Message Review Settings
     status: unclear
     t: 71
@@ -122,19 +117,15 @@ features:
     verified: false
     status_source: video
   - name: Contact Matching Options for Unknown Senders
-    status: ga
+    status: unclear
     t: 141
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578065"
+    status_source: video
   - name: Agent Statistics and Navigation
-    status: ga
+    status: unclear
     t: 185
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578065"
+    status_source: video
 objects_mentioned: []
 quotes:
   - t: 23
@@ -187,16 +178,16 @@ It walks through activating a second agent, giving it a dedicated email folder, 
 
 ## Features
 
-| Feature | Status | At |
-|---|---|---|
-| Multiple Sales Order Agents in Parallel | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)), demoed | [0:23](https://www.youtube.com/watch?v=kwGEoxN46hk&t=23s) |
-| Dedicated Folder Configuration for Agents | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)), demoed | [0:57](https://www.youtube.com/watch?v=kwGEoxN46hk&t=57s) |
-| Agent Message Review Settings | status not stated, demoed | [1:11](https://www.youtube.com/watch?v=kwGEoxN46hk&t=71s) |
-| Custom Agent Signature | status not stated, demoed | [1:35](https://www.youtube.com/watch?v=kwGEoxN46hk&t=95s) |
-| Contact Matching Options for Unknown Senders | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)), demoed | [2:21](https://www.youtube.com/watch?v=kwGEoxN46hk&t=141s) |
-| Agent Statistics and Navigation | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)), demoed | [3:05](https://www.youtube.com/watch?v=kwGEoxN46hk&t=185s) |
+Every feature below: status not stated, demoed.
 
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
+| Feature | At |
+|---|---|
+| Multiple Sales Order Agents in Parallel | [0:23](https://www.youtube.com/watch?v=kwGEoxN46hk&t=23s) |
+| Dedicated Folder Configuration for Agents | [0:57](https://www.youtube.com/watch?v=kwGEoxN46hk&t=57s) |
+| Agent Message Review Settings | [1:11](https://www.youtube.com/watch?v=kwGEoxN46hk&t=71s) |
+| Custom Agent Signature | [1:35](https://www.youtube.com/watch?v=kwGEoxN46hk&t=95s) |
+| Contact Matching Options for Unknown Senders | [2:21](https://www.youtube.com/watch?v=kwGEoxN46hk&t=141s) |
+| Agent Statistics and Navigation | [3:05](https://www.youtube.com/watch?v=kwGEoxN46hk&t=185s) |
 
 ## Quotes
 

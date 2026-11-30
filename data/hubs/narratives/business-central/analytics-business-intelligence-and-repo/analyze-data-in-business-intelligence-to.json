@@ -2,10 +2,10 @@
   "hub_id": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to",
   "input_hash": "d7af4654d2104ca17ee54faf86229c000d5a4340fd4d409dc662aee510da6735",
   "summary": "Analyzing Business Central data in external BI tools: exporting data to Microsoft Fabric, Power BI, data warehouses and data lakes, using the API v2.0, mirroring to Fabric OneLake (preview), and performance guidance for AL developers. It answers questions about getting data out of Business Central for reporting.",
-  "overview": "This section explains how to move Business Central data into external business intelligence tools. The entry page gives the options: mirror data to Microsoft Fabric, connect Power BI, or extract data to a data warehouse or data lake through the Business Central API.\n\nThe API (v2.0) page is the reference for building connect apps with REST APIs, including API pages, operations, code examples and the transition from v1.0. The Microsoft Fabric (preview) subtopic covers mirroring online data into OneLake, from setup and service principal authentication to choosing companies and tables, managing synchronization, monitoring, troubleshooting, licensing and availability.\n\nThe Performance Articles for AL Developers page covers tuning pages, web services, reports, AL coding patterns and data access, which matters when analytics or integrations put load on the system. Start with the overview page to pick an approach, then go to the Fabric subtopic or the API reference.",
+  "overview": "This section explains how to move Business Central data into external business intelligence tools. The entry page gives the options: mirror data to Microsoft Fabric, connect Power BI, or extract data to a data warehouse or data lake through the Business Central API.\n\nThe API (v2.0) page is the reference for building connect apps with REST APIs, including API pages, operations, code examples and the transition from v1.0. The Microsoft Fabric (preview) subtopic covers mirroring online data into OneLake, from setup and service principal authentication to choosing companies and tables, managing synchronization, monitoring, troubleshooting, licensing and availability.\n\nThe Performance Articles for AL Developers page covers tuning pages, web services, reports, AL coding patterns, data access and testing strategies. Start with the overview page to pick an approach, then go to the Fabric subtopic or the API reference.",
   "key_points": [
     "Export targets named: Microsoft Fabric, Power BI, data warehouses and data lakes.",
-    "Business Central data can be mirrored into Microsoft Fabric OneLake (preview, online data only).",
+    "Business Central online data can be mirrored into Microsoft Fabric OneLake (preview).",
     "Fabric mirroring topics include service principal authentication, choosing companies and tables, managing synchronization, monitoring and troubleshooting.",
     "The Fabric subtopic also covers licensing and availability.",
     "API v2.0 supports connect apps built with REST APIs to integrate with third-party services.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012277
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.016Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point says Fabric mirroring is for 'online data only'; the subtopic summary says it mirrors Business Central online data but does not say other data is excluded. Reworded without 'only'.",
+      "Overview adds 'which matters when analytics or integrations put load on the system', which is the writer's own reasoning and not in the performance page summary. Replaced it with the page's stated scope, which includes testing strategies.",
+      "Minor: the release-wave key point is supported but of low value to an agent; kept."
+    ],
+    "input_hash": "d7af4654d2104ca17ee54faf86229c000d5a4340fd4d409dc662aee510da6735",
+    "cost_usd": null
   }
 }

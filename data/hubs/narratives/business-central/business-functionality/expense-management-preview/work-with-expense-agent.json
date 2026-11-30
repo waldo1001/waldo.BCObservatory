@@ -1,7 +1,7 @@
 {
   "hub_id": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
   "input_hash": "26e15d41839da9ef43c7d3fefa036446a74cd426d27bfdc9b5687b0c1b0ab4f6",
-  "summary": "Expense Agent is an AI-powered app in Business Central for employees and approvers. This section covers capturing receipts and mileage, reviewing expenses, creating expense reports and travel requests, approving them, and using the mobile app (preview).",
+  "summary": "Expense Agent is an AI-powered Business Central app for employees and approvers, part of Expense management (preview). It covers capturing receipts and mileage, reviewing and editing expenses, creating expense reports and travel requests, approving them, and using the iOS and Android mobile app (preview).",
   "overview": "Expense Agent helps employees manage business expenses in Business Central. It scans receipts with AI, tracks spending, supports mileage expenses, and groups expenses into reports that are checked against company policy before submission. Travel requests let employees get approval for trips before they incur costs.\n\nThe pages follow the expense workflow. Start with the overview, then read about uploading receipts and creating mileage expenses, and reviewing and editing expenses. Next come creating and submitting expense reports and travel requests. The approval page is for approvers. The mobile app page covers the same tasks on iOS and Android, including offline use.",
   "key_points": [
     "Expense Agent scans receipt images with AI and extracts merchant, amount, date, and category.",
@@ -20,5 +20,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013663
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.048Z",
+    "verdict": "fix",
+    "issues": [
+      "The summary marks only the mobile app as preview. The table of contents path shows the whole area sits under 'Expense management (preview)', so the summary now says that. Agents need to know a feature's status.",
+      "Minor: 'Draft report auto-assignment' (upload page) and 'receipt matching' (travel request page) aren't mentioned. They aren't required, so they weren't added.",
+      "Minor: the source names 'Automatic currency conversion' as a feature on the upload page. Linking it specifically to mileage expenses goes slightly beyond the source but is acceptable."
+    ],
+    "input_hash": "26e15d41839da9ef43c7d3fefa036446a74cd426d27bfdc9b5687b0c1b0ab4f6",
+    "cost_usd": null
   }
 }

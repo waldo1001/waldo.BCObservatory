@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.073Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -163,7 +163,7 @@ narrative: generated
 
 > Integration of Business Central with Azure and Microsoft infrastructure services: Entra ID users, licenses and security groups, multifactor authentication, Azure security service tags, Application Insights telemetry, and Universal Print. It answers setup and access-control questions for online and on-premises deployments.
 
-Path: [Integration](../integration.md) > Integrating with infrastructure services · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../integration.md) > Integrating with infrastructure services · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 

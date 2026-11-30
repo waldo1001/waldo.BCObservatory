@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcquality-prs/279",
+  "input_hash": "1a654d89494b38fe8bd956822d7b3fdba4148160c04a8b5f59b9e10c6380e37a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-11-30T15:07:53.891Z",
+  "issues": [
+    "A key point overstated the evidence. The PR found none of 16 shipped permission sets tested in a lowered context in three apps, not that no permission sets were tested at all.",
+    "'Prevents invisible defects' goes beyond what the PR says. The guidance only requires a test that would fail if a needed grant were removed.",
+    "The new good sample was not mentioned."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020622,
+    "changes_in_call": 6
+  }
+}

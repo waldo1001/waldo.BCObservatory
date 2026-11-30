@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ab1c71e286b5263f4f107061915ab9084416fa4aa32d11520251e22c3ee0daf5
+  input_hash: b7a7ad5806be6e042619b3f6f91bec7420fa9545fafa4dd9bc4162d9d93f8355
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/CrossEnvironmentIntercompany/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/CrossEnvironmentIntercompany/app
     title: src/Apps/W1/CrossEnvironmentIntercompany/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -113,4 +113,4 @@ First-party app · folder `src/Apps/W1/CrossEnvironmentIntercompany/app` · name
 | 30401 | [Execute All Objects](../objects/permissionset/30401.md) |  |
 | 30402 | [Data Access IC CE](../objects/permissionset/30402.md) | Data Access Intercompany Cross Environment |
 
-Source: [src/Apps/W1/CrossEnvironmentIntercompany/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/CrossEnvironmentIntercompany/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/CrossEnvironmentIntercompany/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/CrossEnvironmentIntercompany/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

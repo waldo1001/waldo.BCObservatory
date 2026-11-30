@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -306,8 +306,6 @@ links:
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
   localizations: []
   videos:
-    - video/6SyNNeHQDUo
-    - video/cwCZUHgDb9Q
     - video/iHgaNJucyvI
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72
@@ -326,7 +324,7 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 3
+  video: 1
   blog: 5
   guideline: 0
 bc_forms:
@@ -460,7 +458,7 @@ narrative: generated
 
 > Customization of Business Central for organizations and users: profile page layouts, Premium vs Essentials experience, colored cue indicators, personalization, and extensions. It answers how to change what users see and how to install or manage apps.
 
-Path: [Development and administration](../development-and-administration.md) > Customize Business Central · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development and administration](../development-and-administration.md) > Customize Business Central · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -500,8 +498,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to add custom pages, reports, and queries to Role Explorer (Customizing Role Explorer)](../../../posts/yzhums-com/66714.md) (community post): "adding custom pages, reports, and queries to role centers"
 - [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "Administrators can clear all customized pages for a Business Central profile to return it to its original state"
-- [What's New: Co-Development Initiative (2024 release wave 2)](../../../videos/6SyNNeHQDUo.md) (video): "co-development; community contributions; github collaboration; copilot features; setup improvements"
-- [Tips and Tricks for Better Pasting with Magic Page for Business Central](../../../videos/cwCZUHgDb9Q.md) (video): "Magic Paste bulk customer creation; Magic Paste key-based record updates; Magic Paste selective column pasting"
 - [What's new: Add existing table fields to pages (2023 release wave 2)](../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; role customization; personalization; page design"
 
 ## Business Central pages and reports

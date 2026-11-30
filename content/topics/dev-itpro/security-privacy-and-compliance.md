@@ -6,12 +6,12 @@ summary: Security, privacy, and compliance in Business Central covers how to sec
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:41.784Z"
   flags: []
 generated:
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -281,7 +281,7 @@ narrative: generated
 
 > Security, privacy, and compliance in Business Central covers how to secure and audit access, how the online service is run, and what privacy and compliance information Microsoft provides. It answers questions about authentication, data protection, auditing of changes, service availability, certifications, and personal data handling.
 
-Path: Security, privacy, and compliance · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Security, privacy, and compliance · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

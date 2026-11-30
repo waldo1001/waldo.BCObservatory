@@ -21,5 +21,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011807
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.227Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the overview says the monitoring page covers only the Fabric Synchronization Overview and Synchronization Details views. The source summary says monitoring also uses the Microsoft Fabric Mirroring Setup page. This is an omission, not an unsupported claim."
+    ],
+    "input_hash": "15a5130f429f7902aa2072e7895f08a9dda8d8fa5880293d7824336de96505c0",
+    "cost_usd": null
   }
 }

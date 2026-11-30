@@ -21,5 +21,16 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011314999999999999
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-11-30T15:08:42.123Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview only describes the setup and configuration page. It could also briefly mention the result, template, generation rule and workflow pages, but nothing in it is wrong."
+    ],
+    "input_hash": "9da10e19f26b23664c55f669e4c6fcc61622443e2b6b3e883e690c163fdf0c86",
+    "cost_usd": null
   }
 }

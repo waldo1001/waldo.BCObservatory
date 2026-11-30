@@ -6,12 +6,12 @@ summary: "Microsoft OneDrive integration with Business Central: setup, administr
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.135Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,13 +91,13 @@ narrative: generated
 
 > Microsoft OneDrive integration with Business Central: setup, administration, on-premises configuration, user actions for opening and sharing files, and FAQ. It answers questions about enabling OneDrive features, saving Excel and report files to OneDrive, and managing privacy and access.
 
-Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft OneDrive · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Integrate with other applications](../../integrate-with-other-applications.md) > [Microsoft Office apps and Microsoft 365](../microsoft-office-apps-and-microsoft-365.md) > Microsoft OneDrive · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
 Business Central integrates with OneDrive for Business so users can store files in the cloud, share them, and work on them with Microsoft 365 apps such as Word, Excel, and PowerPoint. Administrators can set this up so Excel workbooks and report files are saved to OneDrive automatically.
 
-The pages split by audience. The integration overview and the FAQ explain what the integration does and which deployments are supported. The management page covers configuration, privacy, governance, and disaster recovery, including data residency. The on-premises page describes registering a Microsoft Entra app and connecting to OneDrive, with different steps for version 21 and later versus versions 19-20. The open and share page is for end users.
+The pages split by audience. The integration overview explains what the integration does and which actions it adds. The FAQ answers common questions about capabilities, supported deployments, features, and troubleshooting. The management page covers configuration, privacy, governance, and disaster recovery, including data residency. The on-premises page describes registering a Microsoft Entra app and connecting to OneDrive, with different steps for version 21 and later versus versions 19-20. The open and share page is for end users.
 
 Start with the overview to see the available actions, then use the management or on-premises page to configure the environment. Send end users to the open and share page.
 
@@ -106,11 +106,11 @@ Start with the overview to see the available actions, then use the management or
 - Main user actions are Open in OneDrive, Share, Open in Excel, Edit in Excel, and Save report to file.
 - The OneDrive Setup assisted setup guide configures the integration.
 - Administrators can have Excel workbooks and report files saved to OneDrive automatically.
-- On-premises setup requires registering a Microsoft Entra app, configuring SharePoint permissions, entering the OneDrive URL, and testing the connection.
+- On-premises setup involves registering a Microsoft Entra app, configuring SharePoint permissions, entering the OneDrive URL, and testing the connection.
 - On-premises procedures differ for version 21 and later versus versions 19-20.
-- Sharing supports sending a link or copying a link to specific people, with access control and file version history.
+- Users can copy files to OneDrive to edit them in online apps and share them with specific people or through a link (Send link, Copy link). The page also covers access control and file version history.
 - Administration covers privacy notices, user access control, data residency compliance, and disaster recovery.
-- The FAQ covers supported deployments, features, and troubleshooting.
+- The FAQ covers integration capabilities, supported deployments, features, and troubleshooting.
 
 ## Learn pages
 

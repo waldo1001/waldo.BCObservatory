@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:43.200Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -85,7 +85,6 @@ links:
   posts:
     - post/jpearson-blog/1485
     - post/jpearson-blog/1535
-    - post/yzhums-com/65525
   guidelines: []
   changes:
     - change/bcapps/11171
@@ -102,7 +101,7 @@ coverage:
   learn: 7
   code: 0
   video: 0
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 4cc591df9ed392d40fdbd824d2af29a0ad8b2630152dcb1497a0ce948eb96f88
@@ -161,6 +160,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12194 Harden web request helpers: opt-in default credentials](../../../../changes/bcapps/12194.md) (code change): "default credentials by default and require callers to opt in"
 - [Calling Business Central APIs Without a Client Secret](../../../../posts/jpearson-blog/1485.md) (community post): "Managed identities assigned to Azure resources can obtain access tokens"
 - [Calling Business Central Directly from a Managed Identity](../../../../posts/jpearson-blog/1535.md) (community post): "Managed identities can be granted Business Central API permissions directly"
-- [Dynamics 365 Business Central: How to quickly check if a Url is secure (Use https) via AL](../../../../posts/yzhums-com/65525.md) (community post): "HTTPS encryption is critical for protecting sensitive data transmission in external integrations."
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

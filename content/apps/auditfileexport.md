@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T11:07:49.887Z"
+  at: "2026-11-30T14:53:51.939Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5fcff6475861b067f66aaa909a480de111742b81fd9f5d5d8ceb826df6d5d360
+  input_hash: 2105e6cbf886572e26ac5b7221d57dddee147447bc2079beb81f0b6aba62a080
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AuditFileExport/app
+    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/AuditFileExport/app
     title: src/Apps/W1/AuditFileExport/app (main)
     date: null
-    commit: 4d60d10920084a35a6231e5a0ffbd0577b0c399e
+    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
     t: null
     quote: null
 links:
@@ -229,4 +229,4 @@ Videos and posts that name this app's objects by exact type and name.
 - [What's New: The Danish Bookkeeping Act (2024 release wave 1)](../videos/hcu7T3qLdDA.md) (video, 2024-04-04): names Page 5266 "Audit File Export Documents"
 - [What's New: The Danish Bookkeeping Act (2023 release wave 2)](../videos/205F8ljmInU.md) (video, 2023-12-11): names Page 5260 "G/L Account Mapping"
 
-Source: [src/Apps/W1/AuditFileExport/app](https://github.com/microsoft/BCApps/tree/4d60d10920084a35a6231e5a0ffbd0577b0c399e/src/Apps/W1/AuditFileExport/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/AuditFileExport/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/AuditFileExport/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

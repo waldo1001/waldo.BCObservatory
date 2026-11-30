@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-11-30T15:08:42.071Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-11-30T15:09:09.787Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -108,7 +108,7 @@ narrative: generated
 
 > System and application reference documentation describes how the Business Central application is split into modular layers, mainly System Application (ERP agnostic) and Business Foundation (ERP related). It answers questions about the layered architecture and how to create or contribute System Application modules in the BCApps repository.
 
-Path: [Development](../development.md) > System and application reference documentation · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > System and application reference documentation · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
