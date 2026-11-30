@@ -17,6 +17,7 @@ import { exists, readJsonOr, listFiles, readJson, readText, removeIfExists, writ
 import { fileKey, type ManifestItem } from "../lib/manifest.js";
 import { validateOrThrow } from "../lib/schema.js";
 import { sha256 } from "../lib/text.js";
+import { logger } from "../lib/log.js";
 import type { StageContext } from "../orchestrator/execute.js";
 import { postExtractionPath, PROMPT_VERSION, STAGE, type PostExtraction } from "../extract/post.js";
 import { postKey, postRawPath } from "../fetch/post.js";
@@ -30,6 +31,7 @@ import { applyCrossLinks, crossLinkSection, crossLinksFor, listOnly, type CrossL
 import { cautionsPath, type Caution, type CautionRecord } from "../extract/cautions.js";
 
 const cell = (s: string) => s.replace(/\|/g, "\\|").replace(/\s+/g, " ").trim();
+const log = logger("post");
 export const postPageKey = (item: Pick<ManifestItem, "id" | "source">) => `${item.source}/${fileKey(postKey(item))}`;
 const stable = (p: string) => p.replace(/^(generated:\n {2}at: ).*$/m, "$1");
 
@@ -96,7 +98,9 @@ export function policyCheckedPage(item: ManifestItem, x: PostExtraction, src: Po
   let page = renderPostPage(item, x, src, now, preview, index, xlinks, cautions);
   const rawPath = postRawPath(item);
   if (src.full_text || !exists(rawPath)) return page;
-  const check = repeatChecker(readText(rawPath), [item.title ?? ""]);
+  // D132: a cross-linked page's title names that page, as the post's own title names the post (D121); a post that
+  // lists the author's earlier posts quotes those titles, and yzhums.com titles reach 25 words (D120)
+  const check = repeatChecker(readText(rawPath), [item.title ?? "", ...xlinks.map((r) => r.title)]);
   if (!check(page)) return page;
   // D106: cautions are quotes too; when the page repeats the post with them, it goes on without them
   if (cautions.length) { cautions = []; page = renderPostPage(item, x, src, now, preview, index, xlinks, cautions); if (!check(page)) return page; }
@@ -126,7 +130,9 @@ export async function rerenderPostPages(items: ManifestItem[], sources: Map<stri
   let n = 0;
   for (const item of items) {
     if (!item.stages.published || !exists(postExtractionPath(ctx.dataDir, item))) continue;
-    await publish(item, ctx);
+    const r = await publish(item, ctx);
+    // a page that repeats its post even after scrubbing is removed (D55); say so, the caller only counts
+    if ("skip" in r) log.warn(`post ${item.id}: the re-render repeats the post, page removed (${r.skip})`);
     n++;
   }
   return n;
@@ -167,6 +173,16 @@ export function pendingMentionPages(items: ManifestItem[], dataDir: string, cont
       || JSON.stringify(postCautions(dataDir, item)) !== JSON.stringify((data as { cautions?: unknown[] }).cautions ?? [])
       || !content.includes(want.lines.join("\n").trim());
   });
+}
+
+/**
+ * Published posts that have an extraction and no page (D132): a re-render that found a repeat removed the page and
+ * told nobody (yzhums.com 68656, 2026-11-30), so the manifest still said published and six pages linked to nothing.
+ * The nightly renders them again. A post skipped for a reason (`skip`, e.g. leak) has no page on purpose.
+ */
+export function missingPostPages(items: ManifestItem[], dataDir: string, contentDir: string): ManifestItem[] {
+  return items.filter((item) => item.stages.published && !item.skip && exists(postExtractionPath(dataDir, item))
+    && !exists(resolve(contentDir, "posts", `${postPageKey(item)}.md`)));
 }
 
 /** content/posts/llms.txt: every post page, newest first. */
