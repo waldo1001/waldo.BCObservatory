@@ -113,7 +113,7 @@
 {"type":"report","id":291,"name":"Delete Invd Blnkt Sales Orders","app":"Base Application","hash":"a059a680a2313408fa9d75882e07fdc4a13baa34c79e7a091f046a582c72d9c0","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":292,"name":"Copy Sales Document","app":"Base Application","hash":"a8a519dea5a9df04cbf399f72b915800158744e9515e7d5435f5e4079c71a356","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":295,"name":"Combine Shipments","app":"Base Application","hash":"55e16612da2c5b86c476b9be9ad6b9c7c04b87ff8531d82e79daa2cb43282c4c","obsolete":null,"commit":null,"build":null}
-{"type":"report","id":296,"name":"Batch Post Sales Orders","app":"Base Application","hash":"9aac2ab4b77196b7905e8b0e49b86ac734731321772e37cde7545110203f683a","obsolete":null,"commit":null,"build":null}
+{"type":"report","id":296,"name":"Batch Post Sales Orders","app":"Base Application","hash":"dc31419239865477c269c2691e62de473ef946cafa34797a9add5566386ae185","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":297,"name":"Batch Post Sales Invoices","app":"Base Application","hash":"614fd01fd46ec592d04407c65ef27d1e7cada2e48ba51e99033583d028684e97","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":298,"name":"Batch Post Sales Credit Memos","app":"Base Application","hash":"46fc8e846748021a4893b7ba85393e2b0af3d7ded8de55b95876e84611adce00","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":299,"name":"Delete Invoiced Sales Orders","app":"Base Application","hash":"06de79385d8c660274e2e840ef0f39b21b18af58495938277cb113371f00b846","obsolete":null,"commit":null,"build":null}
@@ -164,7 +164,7 @@
 {"type":"report","id":491,"name":"Delete Invd Blnkt Purch Orders","app":"Base Application","hash":"4151d205a2a7c43d91187bfc4e1a1d97ee2e3a29badbad1e343f072f261a4fbb","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":492,"name":"Copy Purchase Document","app":"Base Application","hash":"0a4cb70165b4348c4ad314ccd5288e13094cb059f17ed27193cb054ac51a2c49","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":493,"name":"Carry Out Action Msg. - Req.","app":"Base Application","hash":"d6ad0d4293bdfe3c83ec2cb52a35a83909ba153c61795ef52e7051bf8d2fb354","obsolete":null,"commit":null,"build":null}
-{"type":"report","id":496,"name":"Batch Post Purchase Orders","app":"Base Application","hash":"2c562ab5eed72d780e647bf372f60a0c452a964b25428a429f82ad9123239f92","obsolete":null,"commit":null,"build":null}
+{"type":"report","id":496,"name":"Batch Post Purchase Orders","app":"Base Application","hash":"2c8a12be93e433ab409a15b50a48681b5974d06040ec31f4f321876af77fbe26","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":497,"name":"Batch Post Purchase Invoices","app":"Base Application","hash":"99e9e97bf5c3822b555f936996ccd7de961c1f47f31a7a208bfbecbc2b213da7","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":498,"name":"Batch Post Purch. Credit Memos","app":"Base Application","hash":"23f3d5c7a19c89b6a67338e4bd65d1baad5cba9ef67ac2b01150894c323a07b9","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":499,"name":"Delete Invoiced Purch. Orders","app":"Base Application","hash":"1f280949364949556696e5e6b81f41e15996f9febe00c1b9ffbfacb23fa46b45","obsolete":null,"commit":null,"build":null}
@@ -258,9 +258,9 @@
 {"type":"report","id":1088,"name":"Job Split Planning Line","app":"Base Application","hash":"9be31b03c89682472716df04dac64e30637cd0e70df969e10f996c77e4bea19e","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":1090,"name":"Job Calc. Remaining Usage","app":"Base Application","hash":"974a9c589e9775233aa8e9b3c9c834b4dac59c2deac53f9e2d52118311925f2c","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":1091,"name":"Job Transfer To Planning Lines","app":"Base Application","hash":"06244a79eab04a52e16a36b619356d3d6356cbc84213efaf278ba4ad71705967","obsolete":null,"commit":null,"build":null}
-{"type":"report","id":1092,"name":"Job Transfer to Credit Memo","app":"Base Application","hash":"f9038d7a84e68884768f65004255adcac799b5f490d5778746525c316f5a4947","obsolete":null,"commit":null,"build":null}
+{"type":"report","id":1092,"name":"Job Transfer to Credit Memo","app":"Base Application","hash":"323c72fbb53722daef3d8b9d51c26d575d6029a1e45d4e5a1b35e2803570eaf6","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":1093,"name":"Job Create Sales Invoice","app":"Base Application","hash":"512a28adbb23b54a666a415322ddd2c8ea1df8b30bf40e2be486a276f7619768","obsolete":null,"commit":null,"build":null}
-{"type":"report","id":1094,"name":"Job Transfer to Sales Invoice","app":"Base Application","hash":"67b402ab5b16b12f3a548cb0e11444aa942ee7727cb4125f7a47846068e1610f","obsolete":null,"commit":null,"build":null}
+{"type":"report","id":1094,"name":"Job Transfer to Sales Invoice","app":"Base Application","hash":"e3c2dedce0bf1b01e49b826f76f5316ab6e166b013ad339f2f67921639956c90","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":1095,"name":"Update Job Item Cost","app":"Base Application","hash":"c3397630db095b3005671ba31ae602d13c46392a11405ef1d3aacb0d8dfb860c","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":1101,"name":"Resource - List","app":"Base Application","hash":"f1d8c5dabae8969e34bf600d0d768ae84a23cb62ed220775d254e4227065091e","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":1102,"name":"Resource Journal - Test","app":"Base Application","hash":"882fa3b48ccc6b2a75802cbfbfa6db646484da9ccd2d75e451a84a8659a8466c","obsolete":null,"commit":null,"build":null}
@@ -597,7 +597,7 @@
 {"type":"report","id":7323,"name":"Create Invt Put-away/Pick/Mvmt","app":"Base Application","hash":"b33b22c9ae57d6ced4589e097aabbbf8f254304259de804c288a3c6642863baa","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":7380,"name":"Calculate Phys. Invt. Counting","app":"Base Application","hash":"803340114a674b97967b86800476445955d97457eae6a7d508e2c50ad8984ecf","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":7390,"name":"Whse. Calculate Inventory","app":"Base Application","hash":"655d2584e856643b6b21749b2ffb85131e91fbb596e10d7d2f63dedf1d99f67c","obsolete":null,"commit":null,"build":null}
-{"type":"report","id":7391,"name":"Whse. Get Bin Content","app":"Base Application","hash":"a5b1ba37d9ffe5083e0fd1aaeb501f85b9136f27e7e213adb1033d3aa8b56e41","obsolete":null,"commit":null,"build":null}
+{"type":"report","id":7391,"name":"Whse. Get Bin Content","app":"Base Application","hash":"6e49032c4480365269e74403385b9300ccf3e254038ff13ee14d859752a338c7","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":7398,"name":"Date Compress Whse. Entries","app":"Base Application","hash":"d09d37f6668b7aa5e7f70754e36b5734fce58e8b14ebd8263ce1b1bd78abc83e","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":7399,"name":"Delete Empty Whse. Registers","app":"Base Application","hash":"64e71092e466d121a04dbdafacd3d4b42a3f239b3532c6f48b6ace3c32d36c6b","obsolete":null,"commit":null,"build":null}
 {"type":"report","id":8313,"name":"Get License Permissions","app":"Base Application","hash":"92c926c61f61b0011766e7b22e5dc2a6fcc108fed577daf04ebf5aba18767768","obsolete":null,"commit":null,"build":null}

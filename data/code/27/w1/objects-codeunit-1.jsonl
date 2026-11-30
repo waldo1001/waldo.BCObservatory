@@ -158,7 +158,7 @@
 {"type":"codeunit","id":250,"name":"Gen. Jnl.-Post via Job Queue","app":"Base Application","hash":"cea2ab1a8a1cd2cb0efc16a9267b39b458cc0c5ff9c68197c1ce9f05059af270","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":257,"name":"Experience Tier","app":"Base Application","hash":"688d29c1e69235de3ae1b53772684d4c473316b56c8e75ae8e31d565b3f0bbfb","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":260,"name":"Document-Mailing","app":"Base Application","hash":"62353d04b0d93cf3036f3fcaa729a7543ba29fa550680217df257c1e524d5ab8","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":265,"name":"Feature Key Management","app":"Base Application","hash":"49ac956638f97f6d12eeb1485311ddcf0bb3547aed0b4c755ff168d525f5d3a6","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":265,"name":"Feature Key Management","app":"Base Application","hash":"4a5dde3a150a602f2606903e8ad9970d19126ec1f2ce36394b5accd63f61a268","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":270,"name":"ResJnlManagement","app":"Base Application","hash":"12a0781e6599b645b79ea36bbc0ef8e983c33aa0f8dd22581d571b8094900657","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":271,"name":"Res. Jnl.-Post","app":"Base Application","hash":"de683942372f6e7993ea294486f3672147c8edc855dd316bbcb955e6ef0255ee","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":272,"name":"Res. Jnl.-Post+Print","app":"Base Application","hash":"bfdb235f9912f821d48667047685edd353a52ac0131edb555d0987323e6d6ea3","obsolete":null,"commit":null,"build":null}
@@ -326,7 +326,7 @@
 {"type":"codeunit","id":490,"name":"Parallel Session Management","app":"Base Application","hash":"c31316079933c27e13e6cfb57c47d0415859087e0cac69dff673a63323bbec3d","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":491,"name":"Memory Mapped File","app":"Base Application","hash":"34bb1dd79430755924f28cb53eed9814fa024e947451406454ddbffb1dd76a89","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":500,"name":"Enum Assignment Management","app":"Base Application","hash":"2807bef55ed3ad490e0cc3cad4962cbbe502ae6c42ef916c99fbd7805f3d00b9","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":501,"name":"OAuth2","app":"System Application","hash":"06905924f3c809f953b5353ca26c72a40642b243f685219e1337f56e3360a0f4","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":501,"name":"OAuth2","app":"System Application","hash":"57a637e3590fbc600dc76779d4179cf663090417cf17d2af354250fcd99ebef8","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":502,"name":"OAuth2Impl","app":"System Application","hash":"833dad11b02a2248b5870f279f90de9d2404bb77b36bbf512de30d8a021b37ae","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":510,"name":"Change Log Entry - Delete","app":"Base Application","hash":"f817bb4fd6c117d5eb38c1baba922a211fd99c7989497b03b31dad8356121f42","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":532,"name":"IC Data Exchange Database","app":"Base Application","hash":"09b5a7e8bf2906f6397d3281450704804011d52b374e7844cbacb9f3804a6533","obsolete":null,"commit":null,"build":null}
@@ -585,7 +585,7 @@
 {"type":"codeunit","id":1296,"name":"BankPaymentApplLines-Delete","app":"Base Application","hash":"7519bd525189da90d7cd57b24f1e6f8d47d78f481a9c40fe12963805453f3c38","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1297,"name":"Http Web Request Mgt.","app":"Base Application","hash":"67381edcebd638fdbf7e5f88e467cba20d6ff73da213aeb29178e959077ec6df","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1299,"name":"Web Request Helper","app":"Base Application","hash":"1edb4162261cb2a60fde1d34a482b92ac448c2d538bac9a9ecf2c8a1df3750ed","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":1302,"name":"Customer Mgt.","app":"Base Application","hash":"705cad6906516113b1a4537a15505af0954ad6eb435a7107f5aa52a0ad55588c","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":1302,"name":"Customer Mgt.","app":"Base Application","hash":"64cff96118a8a0579cb9f3fd49a9d7520c4e142fe74b1484410a81224941f4dd","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1303,"name":"Correct Posted Sales Invoice","app":"Base Application","hash":"a3c7bafe63d48cfbf11dbd3fcd0b286dc38cb60009e6affba196a19b88f9f4bf","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1304,"name":"Sales-Quote to Invoice Yes/No","app":"Base Application","hash":"e14060fe8dd0559be5c33195fedd85030b2f1fa8bf5dfc2744a302db3b89fa2b","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1305,"name":"Sales-Quote to Invoice","app":"Base Application","hash":"ee37810a08ff2e15503be39adac04b050312e80f61ecceb7880157305ea50398","obsolete":null,"commit":null,"build":null}
@@ -691,7 +691,7 @@
 {"type":"codeunit","id":1487,"name":"Encoding Impl.","app":"System Application","hash":"935222557f7e2d6bd3f7e8906314a6592a19583a57d418acb9bdb6a2e6e56403","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1488,"name":"Edit in Excel Workbook","app":"System Application","hash":"5920f40884cc768b73ecbf888e932adfcbaf446f648a13c4b5d90cf5aa055dc2","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1489,"name":"Edit in Excel Workbook Impl.","app":"System Application","hash":"0b1b2c007931c2d0977ad85c56b07905d6cf0bd5b9028612280951eb5997bbeb","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":1490,"name":"Edit in Excel Filters","app":"System Application","hash":"a2a04d19a0c64a5190d7152e8654a9340eefdb4cb93bf87924dd73690f03459e","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":1490,"name":"Edit in Excel Filters","app":"System Application","hash":"21c90a101db6b35ea6b055e714d7d3c9b36cfd9aec8451153e3c5dc09ddd37a3","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1491,"name":"Edit in Excel Filters Impl.","app":"System Application","hash":"28e3b1c5553592e87b3f36a9ecdaba938e9fe5bbc35b90f17ac6df338bbbbd78","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1500,"name":"Open Deposits Page","app":"Base Application","hash":"474f02451116ed4323a3b67e66934a96ea479d1a2cf1fd878cd833b6622e2bd7","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1501,"name":"Workflow Management","app":"Base Application","hash":"8af22a4e397ba88f7cf8530831ee1264ab1b39c7a23cd8f169e365314cf52203","obsolete":null,"commit":null,"build":null}
@@ -879,7 +879,7 @@
 {"type":"codeunit","id":2024,"name":"Image Analysis Wrapper V1.0","app":"Base Application","hash":"ebc7bcbf72fb2300330e79a5bd396e6a5ee2b202861600c4ffcef2f567921fa7","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2103,"name":"O365 Sales Cancel Invoice","app":"Base Application","hash":"750a0f58d0c3098cd8779346776f96d96bd348a32c0395ab8eede15281c90a86","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2105,"name":"O365 Sales Invoice Payment","app":"Base Application","hash":"a607a0957d641ed7bd2cca2cd9c56fba232ee003a0cb1f4e997b5e26729c8d10","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":2114,"name":"O365 HTML Templ. Mgt.","app":"Base Application","hash":"6d38f2a68c82fb162c3f6af5094e151bf54cd58f68b7dc6a0b573c6a6a004f26","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":2114,"name":"O365 HTML Templ. Mgt.","app":"Base Application","hash":"030020efeeb1a0a6134cf800e30f75f0ba9ff526cee8c761e76d342cd8196509","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2135,"name":"O365 Setup Email","app":"Base Application","hash":"50ca151608832c579e36719f7dc1072bcec187369701973ef2ed8a221134b125","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2200,"name":"Azure Key Vault","app":"System Application","hash":"f4a406cd93669aa56b222b837683f3e61112209067e894f36a7579c27bb607eb","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2202,"name":"Azure Key Vault Impl.","app":"System Application","hash":"c43c74136916a5b99d9c83dc28cc18975440a22df29508c6a29ff6e5e2a1689b","obsolete":null,"commit":null,"build":null}
@@ -1444,7 +1444,7 @@
 {"type":"codeunit","id":6153,"name":"API Webhook Notification Mgt.","app":"Base Application","hash":"c824af176dddcc68c7fbe5d7a0a4eef6da0f36f15909365ffd1d472bfe3661e4","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6154,"name":"API Webhook Notification Send","app":"Base Application","hash":"8ec0012aecf92ca8b51c217f196fc3504a8bfc8ed1dd1b1ab27e1d26bc63b108","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6200,"name":"Non-Deductible VAT","app":"Base Application","hash":"036fbee193c8099329d2a9a652e9dd3d2d08a9acc797bdddbb3cc5d272909059","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":6201,"name":"Non-Ded. VAT Impl.","app":"Base Application","hash":"09249a4991dfc8f0f2e95f83de8093418609b4029cb24a3053ee62aedb24ec31","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":6201,"name":"Non-Ded. VAT Impl.","app":"Base Application","hash":"f6e8b341f6b91999cade19eccc42ad802feb2fa81111504513511920787e04b4","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6223,"name":"OpenXML Management","app":"Base Application","hash":"a1f216ce278d36b6415f046f8f9c6f6d223170153083ffa5727ad6573a463c2c","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6224,"name":"XML DOM Management","app":"Base Application","hash":"34ed8c6b137dce15c60eb4472bacc2e8a61a930c72c1ee45a5632d51ccbe2967","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6227,"name":"Signed XML Mgt.","app":"Base Application","hash":"252609aa3e582f24b4ee37ac982f0753a392907676edc427e0eb0cba3eefcc1e","obsolete":null,"commit":null,"build":null}
@@ -1461,7 +1461,7 @@
 {"type":"codeunit","id":6309,"name":"PBI Sales Pipeline Chart Calc.","app":"Base Application","hash":"ce13245b4b0e621fa841ca7fa3d6531f024940e0257eb693d0449df036a6db2a","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6310,"name":"PBI Top Opportunities Calc.","app":"Base Application","hash":"2114394496c3cfc321a1fca582a5c0257c4ab977ca354051adccca1620de08df","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6319,"name":"Power BI Workspace Mgt.","app":"Base Application","hash":"3b0162f28e8d158c6fd90290c87e9ff71413908621e8b5a1ced5d5b9e33a728b","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":6320,"name":"Power BI Filter Helper","app":"Base Application","hash":"2acc9b6511e5741f4693283aa930a9f656e5a7d00948eaec5f2fa6e284ad8598","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":6320,"name":"Power BI Filter Helper","app":"Base Application","hash":"ec85dd85396933b4d94660e25baacd1234e5a519da377ffc01efa28aa1830790","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6321,"name":"Power BI Rest Service Provider","app":"Base Application","hash":"0afcbe0347ec4eedaba8db5dd89884c298c0019da17b2029e22447c54a49f422","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6324,"name":"Power BI Url Mgt","app":"Base Application","hash":"f82d2dd21463a12eaa7275f3cdd1831ea4ef84a83b5e55c6d9da9ce40a1347da","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6325,"name":"Power BI Report Synchronizer","app":"Base Application","hash":"8951f56bc12778c2ea1fb7e7ef05805c688af67d40cdc6db5d299b493262f388","obsolete":null,"commit":null,"build":null}
@@ -1687,8 +1687,8 @@
 {"type":"codeunit","id":7765,"name":"AOAI Text Completion Params","app":"System Application","hash":"9b171604fd0cf5dff26c119d5e2995e0f82b3a12f7f47bfb8a82b1e149ef2b39","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":7766,"name":"AOAI TextCompletionParams Impl","app":"System Application","hash":"9554057ac94eb24317060ec7e9782ed4e8113a6b7b1ee57940f3bd7ec8d9a149","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":7767,"name":"AOAI Authorization","app":"System Application","hash":"afa510923d5042c09724610bc8e7b3f3b0f172f36dc9880e5364124b27cd147a","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":7768,"name":"AOAI Deployments","app":"System Application","hash":"783c30f25d88ca181d0c8d200e62240798367da25b364ff9ee97542cfe72401a","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":7769,"name":"AOAI Deployments Impl","app":"System Application","hash":"2fd4c2aa316252e817a2c6deda557870289b288fdc0a8ed1a7377abf8435af3c","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":7768,"name":"AOAI Deployments","app":"System Application","hash":"5a35a2b682b503d76f5eba7e5fd1c3dd6b5117dd12419784a5d795d1d54c8865","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":7769,"name":"AOAI Deployments Impl","app":"System Application","hash":"0fc030e5078b6fe710ba658cf056edac0f514af7020e960043d2a60477f4563c","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":7770,"name":"AOAI Operation Response","app":"System Application","hash":"aed9d1df76d904577d83ee58fef8a07d9a4523678457b656bc453a1f6f1a4db1","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":7771,"name":"Azure OpenAI","app":"System Application","hash":"9f162eb4bb6257fe98d42385588f85e1028cb76bc80f887c174ea9dfe3450fef","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":7772,"name":"Azure OpenAI Impl","app":"System Application","hash":"4846b018b1f469c1c6243ed05ac28563c499d9d3416edd0aef9e3757ee282141","obsolete":null,"commit":null,"build":null}
@@ -2044,9 +2044,9 @@
 {"type":"codeunit","id":9993,"name":"Upgrade Tag Install","app":"System Application","hash":"5b46a1de94a4343d7118aca0a9c0befdc57cfa45e6d002ce8c49f2abd6f6a48c","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9994,"name":"API Data Upgrade","app":"Base Application","hash":"33d7365ba8e1c8697d4812316addb7922b2cdd3c7e4563af6a6eef1a6be7cf4d","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9996,"name":"Upgrade Tag Impl.","app":"System Application","hash":"220cc0dab1514567eabd78683cb91c3a1924e762c275014dba2234a05075786c","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":9998,"name":"Upgrade Tag Definitions","app":"Base Application","hash":"9b6ee1597c782d6d8693f71ddef8cdfc2f5715f2700c283f8e0e9cc08c0b4b6f","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":9998,"name":"Upgrade Tag Definitions","app":"Base Application","hash":"d45dbf7502ac349bf25750f274c75ac4138e479a52401e31f7016ac278d3ea92","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9999,"name":"Upgrade Tag","app":"System Application","hash":"b1776262e0d529d4727262c2064cc4f98a85700a1fd282166e53262842660964","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":104000,"name":"Upgrade - BaseApp","app":"Base Application","hash":"911905445d89cc767b22a50adc8ce26a9aace6cc8845793d00acaba284408477","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":104000,"name":"Upgrade - BaseApp","app":"Base Application","hash":"e6baa0f24d7b642fb1d9ca53a45c719f491b3dbf02eaffbb9f75a2725f90b7a3","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":104010,"name":"Upg Set Country App Areas","app":"Base Application","hash":"7c78957483189cfdae383688c4dcccce01134da03ecaf41e595778e3b39b7cd7","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":104020,"name":"Upg Secrets to Isol. Storage","app":"Base Application","hash":"6488d9180431b510f35cfdb7cd0a2b402dc2a452fbca11b28a2c37f9410c2bbd","obsolete":{"state":"Pending","tag":"26.0","reason":"The table Service Password deleted in version 26."},"commit":null,"build":null}
 {"type":"codeunit","id":104021,"name":"Upgrade Item Cross Reference","app":"Base Application","hash":"d7af6e37ff0635b63bdc798690cb42fca96954a146a96a547c94bfa51ef53f2c","obsolete":{"state":"Pending","tag":"26.0","reason":"The table Item Cross Reference deleted in version 26."},"commit":null,"build":null}
@@ -2160,7 +2160,7 @@
 {"type":"codeunit","id":99000851,"name":"Assembly Line-Planning","app":"Base Application","hash":"3bc6be0246ca4bce444fa9058b9e00b714bb311e52ae7cfdccb7b8b5bd16ca61","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":99000852,"name":"Job Planning Line-Planning","app":"Base Application","hash":"b1c5ce3bff32afd24486214fedbed8ce034dab315672dd650b7e6029a2464ab1","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":99000853,"name":"Service Line-Planning","app":"Base Application","hash":"9f510b8d4217719bacea7dec73b6a46bd35b10faa99b2855d95f977ec9371aff","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":99000854,"name":"Inventory Profile Offsetting","app":"Base Application","hash":"0f4cea10a348370b81106273fdfa07b91211dcee5887439a59265a1bf12126dd","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":99000854,"name":"Inventory Profile Offsetting","app":"Base Application","hash":"8a3b3203cff9b08b676f5de0845ebace04c2928ed53307adc083edaff383986d","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":99000855,"name":"Planning-Get Parameters","app":"Base Application","hash":"b2f07e47ca858e776357623b3e5561853c23517b8035ccc99db75e4cc31c4349","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":99000856,"name":"Planning Transparency","app":"Base Application","hash":"61ea90ab6ccf48a336a1e0b9f8875bb6644ebccb85d072329f0b3cf97519876b","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":99000857,"name":"Prod. Order Line-Planning","app":"Base Application","hash":"0dc3ebb84d7a7ff5ac797de3658bd8cc11f03a541edbe999b650629e1e34eb15","obsolete":null,"commit":null,"build":null}

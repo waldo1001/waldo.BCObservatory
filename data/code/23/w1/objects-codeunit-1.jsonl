@@ -148,7 +148,7 @@
 {"type":"codeunit","id":249,"name":"VAT Registration Log Mgt.","app":"Base Application","hash":"1a351a72fe63cc5a9d46c54fdb4f65c5534ebab6a1717e97dec842a63f81762e","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":250,"name":"Gen. Jnl.-Post via Job Queue","app":"Base Application","hash":"3ef1d5164c4eec6aaff5f9f5acec865dea09961bbc6e772c8cc5113793147b40","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":260,"name":"Document-Mailing","app":"Base Application","hash":"63a280a6c4ab377a52f85b7c0abb229671e67391b667b6877803d8353256cf5a","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":265,"name":"Feature Key Management","app":"Base Application","hash":"42cd3bbfe9119353f733ba650156946d593199836a7ff6ba4b06c48d661a7275","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":265,"name":"Feature Key Management","app":"Base Application","hash":"60f4a271be3855927b5c656ef01a84c9c957c3750139a97f5fcae28519d35b5a","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":270,"name":"ResJnlManagement","app":"Base Application","hash":"12a0781e6599b645b79ea36bbc0ef8e983c33aa0f8dd22581d571b8094900657","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":271,"name":"Res. Jnl.-Post","app":"Base Application","hash":"de683942372f6e7993ea294486f3672147c8edc855dd316bbcb955e6ef0255ee","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":272,"name":"Res. Jnl.-Post+Print","app":"Base Application","hash":"bfdb235f9912f821d48667047685edd353a52ac0131edb555d0987323e6d6ea3","obsolete":null,"commit":null,"build":null}
@@ -385,7 +385,7 @@
 {"type":"codeunit","id":920,"name":"Period Form Lines Mgt.","app":"Base Application","hash":"d815f5ea3a70bec31ad597c8f8bd6add5aec31a55f90ba151dd7e0bffc51b57e","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":925,"name":"Assembly Header-Reserve","app":"Base Application","hash":"fc23ed9d3bb3efbb1023a0ee42fec7e1745fd217d2f487bb2ab8e9af668f7383","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":926,"name":"Assembly Line-Reserve","app":"Base Application","hash":"448070d383a82e220b2ed544162669658aa4caac1da3e9b7592723153d3303b5","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":950,"name":"Time Sheet Management","app":"Base Application","hash":"7c081ee398b55f03e624c61f9232567d47cb0ea307a18858304a10bedc4924b2","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":950,"name":"Time Sheet Management","app":"Base Application","hash":"672218346f75ddee4ea4a368213c6d1581b218c3d3ea7c265799ca958abed7bd","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":951,"name":"Time Sheet Approval Management","app":"Base Application","hash":"bb25c414a06bea0c7b63b34457a49263df300775b4346df7e152f4d2561a6e57","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":952,"name":"Time Sheet Chart Mgt.","app":"Base Application","hash":"443d93e75a12d23ac37ff207a6bfb76c046e61634013bc036988dcff5f7d8989","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":960,"name":"Posting Group Change","app":"Base Application","hash":"1dc74c0948091f1672278f1d2ed05bac8033afac2541807bcbdb27dc3792122e","obsolete":null,"commit":null,"build":null}
@@ -480,7 +480,7 @@
 {"type":"codeunit","id":1260,"name":"Imp. SEPA CAMT Gen. Jnl.","app":"Base Application","hash":"a62a8bec5057f1cc33a21f0204bad6a2c0bdd3d97d5bd4e163d1e9cbc7ccf827","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1261,"name":"Imp. SEPA CAMT Bank Rec. Lines","app":"Base Application","hash":"43e9da37e119509df2d6935d6594e140c1f17712527da4c8cd11e718bb0ec2e7","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1262,"name":"Pre & Post Process XML Import","app":"Base Application","hash":"65786fdfa7c5eded46d6e78ea6b1afbb53d6c037b7a701d251d276dbd0403dd9","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":1266,"name":"Cryptography Management","app":"System Application","hash":"25c794db7292d1d5cad215dee9aa8021a5d6ba156e47d5c3875b930746e24f36","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":1266,"name":"Cryptography Management","app":"System Application","hash":"449eb8efa34801604712b4b7563912cecf881ef9b81a1e8fe237a75b24ebc6ed","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1268,"name":"Export Launcher","app":"Base Application","hash":"90aa1993f05bac675fc745abdcda6d936c637287d3b92527330bc7076e6cf072","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1269,"name":"Export Mapping","app":"Base Application","hash":"68ff0e5241efd2a696d0d41a77756b6fcb9f19c54fd070626cca1edf90e99b50","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1270,"name":"Exp. Launcher Gen. Jnl.","app":"Base Application","hash":"455a7434061a18b09737be67de22a3a919b2a05f302ef19d6139d7a26f95543c","obsolete":null,"commit":null,"build":null}
@@ -581,7 +581,7 @@
 {"type":"codeunit","id":1415,"name":"Automatic Import of Bank Stmt.","app":"Base Application","hash":"afb16b7b5188e67f147d337ba692d182c979153fe2c228128f3ec0e0cc301801","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1420,"name":"Doc. Exch. Serv.- Doc. Status","app":"Base Application","hash":"5bc2992d29c475a2546b7138c43f487fdbb55adb2f6c292f87a128c21fc3f92e","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1421,"name":"Doc. Exch. Serv. - Recv. Docs.","app":"Base Application","hash":"c28c7f12946ea892962df0ae400464ecd3864e865cf67f8c151bda1e2dd86329","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":1430,"name":"Role Center Notification Mgt.","app":"Base Application","hash":"f127e80398efb7bd15fb7bfe23c491d8202e4a48928cb3fb337d648715090f1d","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":1430,"name":"Role Center Notification Mgt.","app":"Base Application","hash":"7b808839b4965e7524d5b7383cb3ca252332d6e78d017e3b9fbdf6baccfefe9d","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1431,"name":"Forward Link Mgt.","app":"Base Application","hash":"f2464f24c3de3f93b35ab0f5eb45599d6d18513f1d8be9346c6450102b037186","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1432,"name":"Satisfaction Survey Impl.","app":"System Application","hash":"b1b1487917c7800368de0432e5b3292a3624d37349019069623ab49473ec3e7c","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":1433,"name":"Satisfaction Survey Mgt.","app":"System Application","hash":"61ff06d085061248f4438d397d94d6dccd244d6095e3c4d2cdae3d4fd6acf1d7","obsolete":null,"commit":null,"build":null}
@@ -783,11 +783,11 @@
 {"type":"codeunit","id":2014,"name":"Entity Text AI Install","app":"System Application","hash":"a7d001d55214f300c9581aca7cc19969a4b2093d68e4b570cea2a6585f5f1a1a","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2015,"name":"Entity Text AI Upgrade","app":"System Application","hash":"2865af2a548694a5d61972dc0f25fd8d5a1c3cb30889747554e71e1043d6e778","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2020,"name":"Image Analysis Management","app":"Base Application","hash":"b5c4cfb0b830f465c67e401c7106b0bb62d6647a626f7db2aa821d614b1e3916","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":2021,"name":"Image Analysis Result","app":"Base Application","hash":"a99b8ec8b305274f67ce12aed3eeb8a88c06a1dce2ff4cf386d856ddc485cff1","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":2021,"name":"Image Analysis Result","app":"Base Application","hash":"8e60518caf9291a640207acd0284ff3169fe9192a87f7cbf442b2a1798a6e302","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2023,"name":"Image Analysis Wrapper V3.2","app":"Base Application","hash":"9278a57ff537468884ee8c9874eed4e771d01a607f75d53e28ac6af8d3647b35","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2024,"name":"Image Analysis Wrapper V1.0","app":"Base Application","hash":"7457e7f31ee62fef26abf70a398d1e0cf824aa4d6039296f07a4ea4d46b61c13","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2100,"name":"O365 Sales Statistics","app":"Base Application","hash":"56974ec31ead14555db924223b9409168231067bc950f890be417807b0d50bfd","obsolete":{"state":"Pending","tag":"21.0","reason":"Microsoft Invoicing has been discontinued."},"commit":null,"build":null}
-{"type":"codeunit","id":2103,"name":"O365 Sales Cancel Invoice","app":"Base Application","hash":"355eeb80ebd59a01a92829dfc96afe1acbb65ea475f1622e4712ee3ac6183dd2","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":2103,"name":"O365 Sales Cancel Invoice","app":"Base Application","hash":"9f3cc284303e983ee6848bcb49c66183b76bca2cc1454c78cc3662aae2f3bc98","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2104,"name":"O365 Send + Resend Invoice","app":"Base Application","hash":"037b2036aa39e5d471b40f8d94747774401f621b96e082616eeb410dd4432a3f","obsolete":{"state":"Pending","tag":"21.0","reason":"Microsoft Invoicing has been discontinued."},"commit":null,"build":null}
 {"type":"codeunit","id":2105,"name":"O365 Sales Invoice Payment","app":"Base Application","hash":"023cd551b7a294a66153afc48751c96353c4522773dd4c2a5f74772050048f73","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":2107,"name":"O365 Sales Management","app":"Base Application","hash":"409620d60f9af2ed4e2342a98296adaeb84121acb5249578588217d4924272e8","obsolete":{"state":"Pending","tag":"21.0","reason":"Microsoft Invoicing has been discontinued."},"commit":null,"build":null}
@@ -1202,7 +1202,7 @@
 {"type":"codeunit","id":5774,"name":"Whse.-Production Release","app":"Base Application","hash":"f16cc519d2786099ae8ead070ac431c31d97fd1cd481ca90f903e87f30c0bdee","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":5775,"name":"Whse. Management","app":"Base Application","hash":"b67321b59ec0f827a298bbceac632d9decb42334a4e670f1435407edb91a6540","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":5776,"name":"Warehouse Document-Print","app":"Base Application","hash":"a95c6f49a6622dad00201f0b9b9659626a7f0eefe4ed44c92c31c04486e02860","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":5777,"name":"Whse. Validate Source Line","app":"Base Application","hash":"59a2a8de567478de92762a200d4b3e57d02b74e91a86724bfbde19774d74705b","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":5777,"name":"Whse. Validate Source Line","app":"Base Application","hash":"6aac7622ec48914710e69a9ae61cfe43a8cdb0de8ee6ebdac44dfbc469a4f8b5","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":5778,"name":"Whse. Create Pick","app":"Base Application","hash":"ca99964c9c982edc512512519f099ed88fa7590400db6f1cd1769d83e6fda814","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":5779,"name":"Whse.-Printed","app":"Base Application","hash":"1eca4949e9f75a72a65fa2e32d3caa9ad3cc8b73a7baebf09788aca3dfb1c5c4","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":5780,"name":"Whse. Cross-Dock Management","app":"Base Application","hash":"34a37c9e9e0d1541511f85b88638157e20cdcc9b62c6b4ca1f66df970cefbded","obsolete":null,"commit":null,"build":null}
@@ -1333,7 +1333,7 @@
 {"type":"codeunit","id":6241,"name":"Xml Validation Impl.","app":"System Application","hash":"a88b0aab5d6f4a9cede615df6c8f3f4489de9092d751ae1f2a162af14d1775d9","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6299,"name":"Power BI Embed Helper","app":"Base Application","hash":"c5c83620e45577cc56f756c209818aa331d306ec199e0d4e715ebbb789882571","obsolete":{"state":"Pending","tag":"23.0","reason":"This functionality has been replaced by the Power BI javascript library"},"commit":null,"build":null}
 {"type":"codeunit","id":6300,"name":"Azure AD Mgt.","app":"Base Application","hash":"9802d96343ad11e3b22406741c67b375cd2bf4603fa7e64dcaa1c46d4f9b5624","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":6301,"name":"Power BI Service Mgt.","app":"Base Application","hash":"011cc97064aeabbda622d05a5690e1b7744ab308fba07a14bd3af6658afbb755","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":6301,"name":"Power BI Service Mgt.","app":"Base Application","hash":"4d61a02f2a98798ef4ad1c6d69a59a8966dc65254721247519b56a500f6a22a8","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6302,"name":"Power BI Label Mgt.","app":"Base Application","hash":"1b32d68ff20883cc9c41cfa6707d3781d2fc088acb8dd6e41ab7b20f370b35d9","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6303,"name":"Azure AD Auth Flow","app":"Base Application","hash":"d349f7f6b2942aff3d6530a9e445fdd45ad6a7e86cd5cb9eec4f2f53b34ca5c1","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6304,"name":"Setup Azure AD Mgt. Provider","app":"Base Application","hash":"81c9c8729b7ed817cae652040c7f02fa714bc634c92e1e8f2869ffc3cfa3956f","obsolete":null,"commit":null,"build":null}
@@ -1346,7 +1346,7 @@
 {"type":"codeunit","id":6317,"name":"Power BI Session Manager","app":"Base Application","hash":"0e3d6f6b50b845044a607d3261fb93a15ece97ba3dfe0bf11b44b2f812c6c26b","obsolete":{"state":"Pending","tag":"21.0","reason":"Caching the license state caused a degraded user experience. Power BI license will be checked just in time."},"commit":null,"build":null}
 {"type":"codeunit","id":6318,"name":"PBI Check License Task","app":"Base Application","hash":"d47a84ce925718693c4d456f4d4a7bad600241b85953a0a6bd55bdaa0512b40f","obsolete":{"state":"Pending","tag":"21.0","reason":"This codeunit has been merged into codeunit 6301 \"Power BI Service Mgt.\", procedure CheckForPowerBILicenseInForeground."},"commit":null,"build":null}
 {"type":"codeunit","id":6319,"name":"Power BI Workspace Mgt.","app":"Base Application","hash":"64a9a329b1a886c37b0a1b3ad26a75fe590ff49dc7a1555df591dbaafd3750f5","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":6320,"name":"Power BI Filter Helper","app":"Base Application","hash":"2acc9b6511e5741f4693283aa930a9f656e5a7d00948eaec5f2fa6e284ad8598","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":6320,"name":"Power BI Filter Helper","app":"Base Application","hash":"33642432ed0b677804c246533f4765c903feb795fb600fbd8ee147d659b3d9fd","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6321,"name":"Power BI Rest Service Provider","app":"Base Application","hash":"788f7dc06728021e2bcd299818852f5eb63c65a363df74f52a9c4d35b42e8e2b","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6324,"name":"Power BI Url Mgt","app":"Base Application","hash":"f82d2dd21463a12eaa7275f3cdd1831ea4ef84a83b5e55c6d9da9ce40a1347da","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":6325,"name":"Power BI Report Synchronizer","app":"Base Application","hash":"d16daf1aca1c18888567a4a4e88f31b3702cec0654b2f86c298e49e0e4d99867","obsolete":null,"commit":null,"build":null}
@@ -1674,7 +1674,7 @@
 {"type":"codeunit","id":9076,"name":"Res. Journal Errors Mgt.","app":"Base Application","hash":"edf24b56dff0537f215e0bf60a1dd8b9b8cdd674b58b019ee340e2c0fd9323ac","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9077,"name":"Item Journal Errors Mgt.","app":"Base Application","hash":"1ae492d4cd42786346cce44df65d7e5159fa3d36144bc5930fedc44c933026bc","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9078,"name":"Check Item Jnl. Line. Backgr.","app":"Base Application","hash":"85f6b17118086b7928648d8657fa3ff84da2d6316657aa4411fbd8dc4538a76e","obsolete":null,"commit":null,"build":null}
-{"type":"codeunit","id":9079,"name":"Background Error Handling Mgt.","app":"Base Application","hash":"fb99d5c750586d5430ca61de0936c598e534c430d7649703ec9781de26080c26","obsolete":null,"commit":null,"build":null}
+{"type":"codeunit","id":9079,"name":"Background Error Handling Mgt.","app":"Base Application","hash":"35c0b8239d2c455c739289d942fa6fc975722269e191fb0e887c823ff6590b1b","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9080,"name":"Journal Errors Mgt.","app":"Base Application","hash":"1a1b42ea14b7c2a36ede6d2cd42b2c73b56efeebe2cfc0081d97cd81c80e1b47","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9081,"name":"Check Gen. Jnl. Line. Backgr.","app":"Base Application","hash":"8d0f26571d5ae4071fbcf589cf3f29a73255e4e86e0ccd26d5d743b2d666577b","obsolete":null,"commit":null,"build":null}
 {"type":"codeunit","id":9082,"name":"Calculate Customer Stats.","app":"Base Application","hash":"33252da1e233b44009843733d9150fd4311fec33fee81728f3f7d482c4782915","obsolete":null,"commit":null,"build":null}

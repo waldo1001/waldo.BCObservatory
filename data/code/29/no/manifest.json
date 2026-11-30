@@ -6,7 +6,7 @@
   "country": "no",
   "layer": "overlay",
   "branch": "releases/29.x",
-  "commit": "baedf68df311071024c0711fde8b1fbac33ec290",
+  "commit": "68c3d5a3047b28f35c68f04cb97d40812003a227",
   "build": "29.2.0.0",
   "apps": [
     "Base Application",
@@ -18,20 +18,20 @@
   "files": 448,
   "parse_errors": 4,
   "added": 280,
-  "replaced": 75,
+  "replaced": 77,
   "absent": [],
   "chain": [
     "w1",
     "no"
   ],
-  "extractor": "4",
+  "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 355,
+  "objects": 357,
   "by_type": {
     "codeunit": 82,
     "enum": 7,
     "enumextension": 1,
-    "page": 55,
+    "page": 57,
     "pageextension": 37,
     "permissionset": 4,
     "permissionsetextension": 14,

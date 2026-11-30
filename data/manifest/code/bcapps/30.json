@@ -6,23 +6,23 @@
   "title": "microsoft/BCApps main (BC30)",
   "url": "https://github.com/microsoft/BCApps/tree/main",
   "published_at": null,
-  "state": "stale",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-28T08:48:53.870Z",
-      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+      "at": "2026-11-30T08:22:49.386Z",
+      "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
       "branch": "main"
     },
     "extracted": {
-      "at": "2026-10-28T09:01:19.677Z",
-      "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
-      "w1_objects": 9502,
-      "app_objects": 6994,
-      "files": 9602,
-      "parse_errors": 0,
+      "at": "2026-11-30T08:36:50.432Z",
+      "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+      "w1_objects": 9508,
+      "app_objects": 7174,
+      "files": 9608,
+      "parse_errors": 1,
       "countries": {
         "at": {
           "added": 132,
@@ -31,7 +31,7 @@
         },
         "au": {
           "added": 171,
-          "replaced": 121,
+          "replaced": 120,
           "absent": 0
         },
         "be": {
@@ -41,7 +41,7 @@
         },
         "ca": {
           "added": 612,
-          "replaced": 147,
+          "replaced": 144,
           "absent": 0
         },
         "ch": {
@@ -55,37 +55,37 @@
           "absent": 0
         },
         "de": {
-          "added": 220,
+          "added": 221,
           "replaced": 63,
           "absent": 1
         },
         "dk": {
-          "added": 432,
+          "added": 409,
           "replaced": 0,
           "absent": 0
         },
         "es": {
           "added": 400,
-          "replaced": 143,
+          "replaced": 141,
           "absent": 0
         },
         "fi": {
-          "added": 56,
-          "replaced": 50,
+          "added": 74,
+          "replaced": 49,
           "absent": 0
         },
         "fr": {
           "added": 283,
-          "replaced": 70,
+          "replaced": 71,
           "absent": 0
         },
         "gb": {
-          "added": 264,
-          "replaced": 55,
+          "added": 228,
+          "replaced": 41,
           "absent": 0
         },
         "in": {
-          "added": 1262,
+          "added": 1260,
           "replaced": 0,
           "absent": 0
         },
@@ -95,13 +95,13 @@
           "absent": 0
         },
         "it": {
-          "added": 353,
-          "replaced": 195,
+          "added": 346,
+          "replaced": 194,
           "absent": 0
         },
         "mx": {
           "added": 611,
-          "replaced": 147,
+          "replaced": 144,
           "absent": 0
         },
         "nl": {
@@ -110,18 +110,18 @@
           "absent": 0
         },
         "no": {
-          "added": 279,
-          "replaced": 75,
+          "added": 281,
+          "replaced": 77,
           "absent": 0
         },
         "nz": {
           "added": 170,
-          "replaced": 109,
+          "replaced": 108,
           "absent": 0
         },
         "ru": {
           "added": 659,
-          "replaced": 220,
+          "replaced": 221,
           "absent": 0
         },
         "se": {
@@ -131,7 +131,7 @@
         },
         "us": {
           "added": 825,
-          "replaced": 147,
+          "replaced": 144,
           "absent": 0
         }
       }
@@ -152,7 +152,7 @@
       "at": "2026-10-28T10:28:34.844Z"
     }
   },
-  "input_hash": "4d60d10920084a35a6231e5a0ffbd0577b0c399e:x4:cb1a23f6b",
+  "input_hash": "4d60d10920084a35a6231e5a0ffbd0577b0c399e:x5:cb1a23f6b",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -162,5 +162,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ecbe775a03086cc7a0430ae13ef0708b36390edbe10aa271ece7f365aa2d6fda"
+  "output_hash": "4d60d10920084a35a6231e5a0ffbd0577b0c399e"
 }

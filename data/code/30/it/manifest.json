@@ -6,7 +6,7 @@
   "country": "it",
   "layer": "overlay",
   "branch": "main",
-  "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+  "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -15,23 +15,22 @@
     "ServiceDeclarationIT",
     "SubcontractingMigrationIT"
   ],
-  "files": 762,
+  "files": 755,
   "parse_errors": 5,
-  "added": 353,
-  "replaced": 195,
+  "added": 346,
+  "replaced": 194,
   "absent": [],
   "chain": [
     "w1",
     "it"
   ],
-  "extractor": "4",
+  "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 548,
+  "objects": 540,
   "by_type": {
-    "codeunit": 103,
+    "codeunit": 98,
     "enum": 14,
-    "enumextension": 1,
-    "page": 133,
+    "page": 131,
     "pageextension": 31,
     "permissionset": 4,
     "permissionsetextension": 2,
@@ -43,7 +42,6 @@
   "shards": [
     "objects-codeunit-1.jsonl",
     "objects-enum-1.jsonl",
-    "objects-enumextension-1.jsonl",
     "objects-page-1.jsonl",
     "objects-pageextension-1.jsonl",
     "objects-permissionset-1.jsonl",

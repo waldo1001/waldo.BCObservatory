@@ -6,7 +6,7 @@
   "country": "fr",
   "layer": "overlay",
   "branch": "main",
-  "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+  "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -21,18 +21,18 @@
     "ServiceDeclarationFR",
     "XMLAuditFile"
   ],
-  "files": 437,
+  "files": 435,
   "parse_errors": 6,
   "added": 283,
-  "replaced": 70,
+  "replaced": 71,
   "absent": [],
   "chain": [
     "w1",
     "fr"
   ],
-  "extractor": "4",
+  "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 353,
+  "objects": 354,
   "by_type": {
     "codeunit": 67,
     "enum": 5,
@@ -43,7 +43,7 @@
     "permissionsetextension": 14,
     "report": 66,
     "reportextension": 4,
-    "table": 65,
+    "table": 66,
     "tableextension": 20,
     "xmlport": 6
   },

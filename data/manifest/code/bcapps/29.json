@@ -6,19 +6,19 @@
   "title": "microsoft/BCApps releases/29.x (BC29)",
   "url": "https://github.com/microsoft/BCApps/tree/releases/29.x",
   "published_at": null,
-  "state": "published",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-28T00:13:24.897Z",
-      "commit": "baedf68df311071024c0711fde8b1fbac33ec290",
+      "at": "2026-11-30T08:22:41.278Z",
+      "commit": "68c3d5a3047b28f35c68f04cb97d40812003a227",
       "branch": "releases/29.x"
     },
     "extracted": {
-      "at": "2026-11-28T00:17:38.787Z",
-      "commit": "baedf68df311071024c0711fde8b1fbac33ec290",
+      "at": "2026-11-30T08:26:36.558Z",
+      "commit": "68c3d5a3047b28f35c68f04cb97d40812003a227",
       "w1_objects": 9478,
       "app_objects": 7079,
       "files": 9578,
@@ -41,7 +41,7 @@
         },
         "ca": {
           "added": 612,
-          "replaced": 147,
+          "replaced": 149,
           "absent": 0
         },
         "ch": {
@@ -81,7 +81,7 @@
         },
         "gb": {
           "added": 264,
-          "replaced": 54,
+          "replaced": 57,
           "absent": 0
         },
         "in": {
@@ -101,7 +101,7 @@
         },
         "mx": {
           "added": 611,
-          "replaced": 147,
+          "replaced": 149,
           "absent": 0
         },
         "nl": {
@@ -111,7 +111,7 @@
         },
         "no": {
           "added": 280,
-          "replaced": 75,
+          "replaced": 77,
           "absent": 0
         },
         "nz": {
@@ -131,7 +131,7 @@
         },
         "us": {
           "added": 838,
-          "replaced": 147,
+          "replaced": 149,
           "absent": 0
         }
       }
@@ -152,15 +152,15 @@
       "at": "2026-11-28T00:52:47.264Z"
     }
   },
-  "input_hash": "baedf68df311071024c0711fde8b1fbac33ec290:x4:cb1a23f6b",
+  "input_hash": "68c3d5a3047b28f35c68f04cb97d40812003a227:x5:cb1a23f6b",
   "attempts": 0,
   "flags": [],
   "meta": {
     "major": "29",
     "branch": "releases/29.x",
-    "sha": "baedf68df311071024c0711fde8b1fbac33ec290"
+    "sha": "68c3d5a3047b28f35c68f04cb97d40812003a227"
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "40eb0f32eb8d1a76b90ed9f4ad989a2bf3d8166611863e9b3c3afe093fae72d3"
+  "output_hash": "68c3d5a3047b28f35c68f04cb97d40812003a227"
 }

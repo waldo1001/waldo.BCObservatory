@@ -6,7 +6,7 @@
   "country": "de",
   "layer": "overlay",
   "branch": "main",
-  "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+  "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -20,7 +20,7 @@
   ],
   "files": 333,
   "parse_errors": 0,
-  "added": 220,
+  "added": 221,
   "replaced": 63,
   "absent": [
     "page/742"
@@ -30,15 +30,15 @@
     "dach",
     "de"
   ],
-  "extractor": "4",
+  "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 283,
+  "objects": 284,
   "by_type": {
     "codeunit": 59,
     "enum": 4,
     "enumextension": 8,
     "page": 39,
-    "pageextension": 27,
+    "pageextension": 28,
     "permissionset": 3,
     "permissionsetextension": 11,
     "report": 33,

@@ -6,7 +6,7 @@
   "country": "ru",
   "layer": "overlay",
   "branch": "main",
-  "commit": "d2abc1d2ceae394331716c8183ef60e1534c2ce0",
+  "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -16,15 +16,15 @@
   "files": 1095,
   "parse_errors": 0,
   "added": 659,
-  "replaced": 220,
+  "replaced": 221,
   "absent": [],
   "chain": [
     "w1",
     "ru"
   ],
-  "extractor": "4",
+  "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 879,
+  "objects": 880,
   "by_type": {
     "codeunit": 119,
     "enum": 19,
@@ -33,7 +33,7 @@
     "permissionset": 10,
     "permissionsetextension": 1,
     "query": 1,
-    "report": 144,
+    "report": 145,
     "table": 267,
     "tableextension": 7,
     "xmlport": 9
