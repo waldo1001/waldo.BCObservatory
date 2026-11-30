@@ -1,6 +1,7 @@
 # Plan: extract-procedures-after-var (issue #64, D131, M64)
 
-Status: proposed. Spec: docs/specs/extract-procedures-after-var.md.
+Status: built 2026-11-30 by the League (PR #65), then taken over and reviewed by hand (spec section 12). Spec:
+docs/specs/extract-procedures-after-var.md.
 
 ## Blast radius: risky
 

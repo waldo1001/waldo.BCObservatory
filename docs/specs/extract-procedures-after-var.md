@@ -1,12 +1,12 @@
 ---
 issue: 64
-status: draft
+status: implemented
 ---
 
 # Procedures in a #if region after the global variables are extracted
 
-Status: proposed, 2026-11-29. Decision: D131 (reserved, appended to `docs/DECISIONS.md` at ship time). Milestone: M64
-(reserved). Owner: waldo. Scope: `pipeline/code/extract.ts` (one helper, two call sites, `EXTRACTOR_VERSION` 5), one
+Status: implemented, 2026-11-30 (section 12 records what was built and where it differs). Decision: D131 (appended
+2026-11-30). Milestone: M64. Owner: waldo. Scope: `pipeline/code/extract.ts` (one helper, two call sites, `EXTRACTOR_VERSION` 5), one
 input of the timelines stamp in `pipeline/code/diff.ts`, a fixture and tests, three lines in `docs/RUNBOOK.md`. Every
 claim below was verified against the tree at `7f146053d22` on 2026-11-29. Not in scope: a tree-sitter-al major bump,
 the `al-object@1` schema (unchanged), the call graph, any page template, the MCP and the plugin (no release).
@@ -321,19 +321,61 @@ affected objects.
 
 ## 11. Definition of Done
 
-- [ ] Tests 1-7 exist; 1-5 and 7 failed before the change and pass after; `npm run typecheck && npm test` green.
-- [ ] `procedures()` and the trigger list read `members(body)`; no other extractor function changed its walk.
-- [ ] `EXTRACTOR_VERSION` is `"5"`; the timelines stamp holds each W1 manifest's `extractor`.
-- [ ] The build's diff touches no file under `content/` or `data/`.
-- [ ] `docs/RUNBOOK.md` has the extractor 5 lines of section 12.
-- [ ] HANDOFF says the rollout (task 6) is the owner's and still open, with the command.
-- [ ] D131 appended to docs/DECISIONS.md; PLAN M64 marked shipped; HANDOFF entry moved from "Open specs" to "Where
+- [x] Tests 1-7 exist; 1-5 and 7 failed before the change and pass after; `npm run typecheck && npm test` green.
+- [x] `procedures()` and the trigger list read `members(body)`; no other extractor function changed its walk.
+- [x] `EXTRACTOR_VERSION` is `"5"`; the timelines stamp holds each W1 manifest's `extractor`.
+- [x] The build's diff touches no file under `content/` or `data/`.
+- [x] `docs/RUNBOOK.md` has the extractor 5 lines of section 12.
+- [x] HANDOFF says the rollout (task 6) is the owner's and still open, with the command.
+- [x] D131 appended to docs/DECISIONS.md; PLAN M64 marked shipped; HANDOFF entry moved from "Open specs" to "Where
       things stand"; section 12 "Built, deviations" inserted (this section kept as 13, marked applied) and status
       implemented in the frontmatter and the body. A League build leaves the spec alone and writes section 12 and the
       status lines into docs/built/extract-procedures-after-var.md; the PR's review moves them in (sdd-build section 4,
       sdd-review section 6).
 
-## 12. Proposed edits to other files (not applied)
+## 12. Built, deviations (2026-11-30)
+
+Built by waldo.Jarvis's League on branch `league/64-draft-spec-for-issue-64-a3` (PR #65), taken over by hand after the
+League quarantined it, and reviewed on 2026-11-30 (review of PR #65). Every Definition of Done item above was ticked
+by that review, on head `3746d6e19b0` plus the review commit.
+
+**Built:** `members()` in `pipeline/code/extract.ts`, used by `procedures()` and the trigger list; `EXTRACTOR_VERSION`
+`"5"`; the header and version comments; `mw.extractor` in the timelines stamp of `pipeline/code/diff.ts`; the fixture
+`tests/fixtures/al/var-region.al`, byte for byte the one of section 4; tests 1-7; the RUNBOOK extractor 5 lines;
+D131; PLAN M64; the HANDOFF entry.
+
+**Verified by the review of PR #65:**
+
+- `npm run typecheck` clean; `npm test` 846 tests, 845 pass, 0 fail, 1 skipped, on a clean install (Node 22.23.4).
+  CI `pr-validate` green on `3746d6e19b0`.
+- Red was real. The builder saw only test 7 fail before the change and did not capture a red run for tests 1-5. The
+  review put `extract.ts` back to `origin/main` and ran `tests/unit/code-extract.test.ts`: 2 fail (the new test and
+  the version assertion), 9 pass.
+- The diff against the merge base touches no file under `content/` or `data/`.
+- The League's commits left this spec and `CLAUDE.md` alone.
+- Real data: extractor 4 and extractor 5 side by side over BCApps `releases/29.x` at `4c1c1638` (28,252 files, 28,095
+  objects): 30 objects get a new hash, 55 procedures are added, 41 of them obsolete, 9 events, 0 triggers; no other
+  member of any object differs; parse errors 25 before and after. Codeunit 7106 gains `GetLastSyncStartDateTime` and
+  the overload of `GetContacts`.
+
+**Deviations and corrections:**
+
+- **The spec's count was 4 too high.** Section 1 says 59 procedures sit in a var block and all 59 are in the branch
+  the shipped build takes. 59 nodes is right; 55 are in the taken branch. The other 4 are the `#else` twins of four
+  obsoleted procedures in the GB layer's table 747 "VAT Report Archive", which the build does not compile and the
+  extractor rightly leaves out. Cause: the spec's probe gave a whole region the condition of its `#if`. So GB adds 14,
+  not 18, and the radar gains 55 rows in BC29, not 59. The obsolete and event counts (41, 9) hold. D131, PLAN and
+  HANDOFF carry the corrected number.
+- **Dates.** The build ran on 2026-11-30, not 2026-11-29 as the builder wrote; PLAN and HANDOFF say 2026-11-30.
+- **The League quarantined the build** ("could not bring the branch up to date") while `main` failed
+  `validate:content` for an unrelated reason (D132, PR #66). The branch was brought up to date by hand: one merge of
+  `main`, one conflict in `docs/DECISIONS.md`, both entries kept.
+- No deviation in the code.
+
+**Operator steps open:** the catch-up run of task 6,
+`gh workflow run nightly.yml --ref main -f pillars=code -f unlimited=true`, then the phase 2 checks of section 7.
+
+## 13. Proposed edits to other files (applied 2026-11-30, see section 12)
 
 **`docs/DECISIONS.md`**, appended:
 
