@@ -1,0 +1,80 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 289,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/289",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-11-30T09:38:14Z",
+  "merge_commit_sha": "39f77bbfc4da14c5f5064927cd0f3d9df55de7e1",
+  "author": "fernandoartalf",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "workflow-library-registration",
+  "body_hash": "134f4c8f5055cf6aa42236f717def91081d3667d28ab1198d1df7ef4e907ae15",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "evaluation/review-fixtures.json",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/events/register-workflow-libraries-through-extension-points.bad.al",
+      "status": "added",
+      "additions": 32,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/events/register-workflow-libraries-through-extension-points.good.al",
+      "status": "added",
+      "additions": 30,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/events/register-workflow-libraries-through-extension-points.md",
+      "status": "added",
+      "additions": 38,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 108,
+    "deletions": 2,
+    "al": 3
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/events/register-workflow-libraries-through-extension-points.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/events/register-workflow-libraries-through-extension-points.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/events/register-workflow-libraries-through-extension-points.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

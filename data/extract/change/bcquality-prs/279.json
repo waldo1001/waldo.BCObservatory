@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/279",
+  "number": 279,
+  "title": "knowledge(testing): a changed permission set needs a test that runs an allowed operation under it",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Permission set testing guidance now requires tests that verify allowed operations work under the modified set, catching missing or incomplete grants that only surface at customer sites.",
+  "key_points": [
+    "Extends the permission testing rule to cover the allow side, not just the deny side",
+    "Requires tests that lower execution context, run an operation the set should allow, and assert the result",
+    "Prevents invisible defects where permission grants are missing or incomplete",
+    "Applies when permission sets or extensions are added or modified",
+    "Based on evidence from production suites showing no permission sets were tested in lowered context"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004015,
+    "changes_in_call": 1
+  }
+}

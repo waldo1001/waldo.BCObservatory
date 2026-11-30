@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14540",
+  "number": 14540,
+  "title": "Add read-only troubleshooting session pages",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "New read-only troubleshooting session pages in System Application let users search and review saved AI troubleshooting sessions filtered by status, with the ability to show all sessions or return to active ones.",
+  "key_points": [
+    "Two new pages added: a searchable list and card view for troubleshooting sessions backed by the virtual table",
+    "Sessions are filtered by default to show InProgress and AwaitingUser statuses",
+    "Users can toggle between filtered (active) and unfiltered (all) views",
+    "Sessions with Concluded status are hidden by default",
+    "Owner names and escaped rich content from saved reports are displayed"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Users need to find and review their saved troubleshooting sessions without being able to change them.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003781,
+    "changes_in_call": 1
+  }
+}

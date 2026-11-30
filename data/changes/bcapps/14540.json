@@ -1,0 +1,99 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14540,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14540",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-11-30T13:16:07Z",
+  "merge_commit_sha": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+  "author": "kckMS",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Add read-only troubleshooting session pages",
+  "body_hash": "18d0c4b321e83a29c0c14714ac6ae88e1330630e860d7b60aaa393e1c98ef320",
+  "fixes_issues": [],
+  "work_items": [
+    651767
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/AI/README.md",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionCard.Page.al",
+      "status": "added",
+      "additions": 108,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionLookup.Codeunit.al",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessions.Page.al",
+      "status": "added",
+      "additions": 138,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/AI/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/System Application/Test/AI/src/TroubleshootingSessionPages.Codeunit.al",
+      "status": "added",
+      "additions": 161,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 466,
+    "deletions": 1,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionCard.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionLookup.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessions.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14645",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502",
+  "url": "https://github.com/microsoft/BCApps/pull/14645",
+  "published_at": "2026-11-30T09:54:37Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:34:08.998Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-11-30T13:34:15.838Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003342
+    },
+    "linked": {
+      "at": "2026-11-30T13:34:16.115Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa"
+    },
+    "published": {
+      "at": "2026-11-30T13:34:16.123Z",
+      "path": "content/changes/bcapps/14645.md"
+    }
+  },
+  "input_hash": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14645,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "subcontracting create return includes components and wip from unrelated purchase orders 14502"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "52cd851cf43d35d8b2558f582b80c6bbc8d1df97cfad078e088a20b293f2015e"
+}

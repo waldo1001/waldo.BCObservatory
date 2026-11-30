@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/14358",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)",
+  "url": "https://github.com/microsoft/BCApps/pull/14358",
+  "published_at": "2026-11-30T13:09:49Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:33:42.740Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-11-30T13:33:51.809Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004289
+    },
+    "linked": {
+      "at": "2026-11-30T13:33:52.065Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa"
+    },
+    "published": {
+      "at": "2026-11-30T13:33:52.074Z",
+      "path": "content/changes/bcapps/14358.md"
+    }
+  },
+  "input_hash": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14358,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "edit in excel insert fails on price list lines page 7001 unit of measure code validated before product no is set causing navtestfieldexception on price asset table 7003"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7ae00a0e2e3cfb5c3b19ac3f3623057bec3b1f66bb20b4036ec8c352060b6c9e"
+}

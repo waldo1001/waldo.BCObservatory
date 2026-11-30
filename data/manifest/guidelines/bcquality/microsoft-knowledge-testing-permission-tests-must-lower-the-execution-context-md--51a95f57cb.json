@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Permission tests must actually lower the execution context",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/testing/permission-tests-must-lower-the-execution-context.md",
-  "published_at": "2026-09-09T15:31:03.000Z",
+  "published_at": "2026-11-30T09:39:58.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,17 +13,17 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:29:00.692Z",
-      "blob": "1722578ed0eb4aa4bcd887b7b8cea45a252ee484",
-      "words": 391,
+      "at": "2026-11-30T13:33:33.357Z",
+      "blob": "ccbfbd3403c84f0c67e067cc3e6cdd59af28589c",
+      "words": 630,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:29:00.750Z",
+      "at": "2026-11-30T13:33:41.528Z",
       "path": "content/guidelines/microsoft/knowledge/testing/permission-tests-must-lower-the-execution-context.md"
     }
   },
-  "input_hash": "1722578ed0eb4aa4bcd887b7b8cea45a252ee484",
+  "input_hash": "ccbfbd3403c84f0c67e067cc3e6cdd59af28589c",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -44,7 +44,7 @@
       "false-positive"
     ],
     "ai_usage": null,
-    "words": 391,
+    "words": 630,
     "identifiers": [
       "TestPermissions"
     ],
@@ -80,5 +80,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1722578ed0eb4aa4bcd887b7b8cea45a252ee484"
+  "output_hash": "ccbfbd3403c84f0c67e067cc3e6cdd59af28589c"
 }

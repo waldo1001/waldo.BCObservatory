@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14358",
+  "number": 14358,
+  "title": "[29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development"
+  ],
+  "summary": "Validation of Unit of Measure Code on price list lines now uses the current record instead of previous values when inserting via Edit in Excel, preventing failures when the Product No. hasn't been set yet.",
+  "key_points": [
+    "Added IsODataClient() procedure to detect when OData clients (like Edit in Excel) are sending data",
+    "CopyRecTo procedures now validate against current record values for new lines or OData clients instead of outdated xRec values",
+    "Fixes validation order issue where Unit of Measure Code was validated before Product No. was available",
+    "Prevents NavTestFieldException when inserting price list lines through Edit in Excel",
+    "Added unit test to verify new line insertion via OData with Asset Type, Asset No. and Unit of Measure Code"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004289,
+    "changes_in_call": 1
+  }
+}

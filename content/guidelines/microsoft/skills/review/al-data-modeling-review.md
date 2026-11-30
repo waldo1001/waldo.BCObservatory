@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:16.203Z"
+  at: "2026-11-30T13:34:01.837Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 725a924ebd21ec4aa97f524d9c65efc9ce8dff54
+  input_hash: 31316b407b1759bcd378f5b182eb11b79cce3427
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-data-modeling-review.md
     title: "microsoft/BCQuality: AL data-modeling review"
-    date: "2026-10-20"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-11-30"
+    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
     t: null
     quote: null
 links:
@@ -94,6 +94,11 @@ links:
       by: code
     - to: object/table/7006
       title: table 7006 "Price Calculation Setup"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/1173
+      title: table 1173 "Document Attachment"
       label: possibly related
       why: a code span in the rule names it
       by: code
@@ -208,7 +213,7 @@ Reviews AL source changes against the `data-modeling` knowledge domain in BCQual
 
 An orchestrator invokes this skill with a `pr-diff`, `file-path`, or `folder-path`. Data-modeling findings are narrow by design — they apply when the review scope contains setup or master tables, their card pages, primary keys, number-series assignment, block enforcement, audit fields, document print/email/Post-and-Send actions, `Navigate` page subscribers, Report Selection registration or dispatch, price-calculation/price-source extensibility, code that reads or writes sales/purchase/service line price and amount fields, `TransferFields`-based posting-cascade field mirroring, `TableRelation` field-length design, barcode/report-layout font-provider usage, dimension wiring, journal-based posting-routine structure, Item Ledger Entry document-number lookups after a combined sales post, code that reads a `Blob` field's stream, or code that inserts or deletes master/reference records.
 
-It also applies when a business-facing field or consumer derives unresolved-work or completion status from the existence or absence of queue, log, staging, or buffer records, or a changed cleanup path deletes records used by such a consumer. This includes consumer-only changes without schema edits. The skill returns `not-applicable` when none of those apply.
+It also applies when a business-facing field or consumer derives unresolved-work or completion status from the existence or absence of queue, log, staging, or buffer records, when a changed cleanup path deletes records used by such a consumer, or when custom code cleans up sales header document attachments. This includes consumer-only changes without schema edits. The skill returns `not-applicable` when none of those apply.
 
 ## Source
 
@@ -238,6 +243,7 @@ A file enters the candidate worklist when its `keywords` intersect the extracted
 The following targeted checks cover every current `data-modeling` article. Treat each as a candidate-selection cue: when the signal appears in changed code, add the named article to the worklist and evaluate it in Action.
 
 - A business-facing field or consumer derives unresolved-work or completion status from the existence or absence of queue, log, staging, or buffer records (for example, an `exist` FlowField or `IsEmpty` read), or a changed cleanup path deletes records used by such a consumer — `business-state-must-have-a-domain-owner`.
+- Custom code deletes `Document Attachment` records for one `Sales Header`, or calls attachment management for that cleanup — `scope-sales-header-attachment-cleanup-by-document-type`. Do not infer a defect from an intentionally cross-type operation or a cleanup already constrained to the owner's document type.
 - A `* Setup` table or its page changes singleton structure, uses a nonblank or generated key, permits insert/delete, uses a List page, or does not ensure the blank-keyed row exists — `setup-table-is-a-singleton`.
 - A new field is typed `Media`, `MediaSet`, or `BLOB` and the field's caption/name suggests a picture or image — `pictures-must-use-media-not-blob`.
 - Code outside a test codeunit or a demo-data generator calls `WorkDate(NewDate)` (the assignment form, not a bare `WorkDate()` read) as part of logic whose purpose is unrelated to the work date itself — `code-must-not-change-workdate`. A test deliberately setting a date context, or a demo-data routine that saves, sets, and restores the work date to backdate the data it creates, is not this anti-pattern.
@@ -299,7 +305,7 @@ Outcome selection:
 
 - `completed` — the skill evaluated every worklist item.
 - `no-knowledge` — no applicable data-modeling knowledge survived filtering.
-- `not-applicable` — the diff touches no setup/master table, page, key, numbering, block-check, or audit-field surface, and no document print/email/Post-and-Send action, `Navigate` subscriber, Report Selection registration/dispatch, price-calculation/price-source extensibility point, sales/purchase/service line price or amount read/write, posting-cascade `TransferFields` mirroring, `TableRelation` field length, barcode/report-font-provider usage, dimension wiring, posting-routine structure, Item-Ledger-Entry-document-number surface, `Blob` stream read, master/reference-record insert/delete call, or the technical-record existence/cleanup dependency described in the opening scope (including consumer-only changes).
+- `not-applicable` — the diff touches no setup/master table, page, key, numbering, block-check, or audit-field surface, and no document print/email/Post-and-Send action, `Navigate` subscriber, Report Selection registration/dispatch, price-calculation/price-source extensibility point, sales/purchase/service line price or amount read/write, posting-cascade `TransferFields` mirroring, `TableRelation` field length, barcode/report-font-provider usage, dimension wiring, posting-routine structure, Item-Ledger-Entry-document-number surface, `Blob` stream read, master/reference-record insert/delete call, sales-header attachment cleanup, or the technical-record existence/cleanup dependency described in the opening scope (including consumer-only changes).
 - `partial` — a budget was hit before the worklist was exhausted.
 - `failed` — an unrecoverable error occurred.
 
@@ -364,6 +370,7 @@ The empty-corpus case produces:
 - [table 60 "Document Sending Profile"](../../../../objects/table/60.md) (possibly related: a code span names it)
 - [interface "Price Calculation"](../../../../objects/interface/price-calculation.md) (possibly related: a code span names it)
 - [table 7006 "Price Calculation Setup"](../../../../objects/table/7006.md) (possibly related: a code span names it)
+- [table 1173 "Document Attachment"](../../../../objects/table/1173.md) (possibly related: a code span names it)
 - [table 15 "G/L Account"](../../../../objects/table/15.md) (possibly related: a code span names it)
 - [enum 9657 "Custom Report Selection Sales"](../../../../objects/enum/9657.md) (possibly related: a code span names it)
 - [enum 9658 "Report Selection Usage Vendor"](../../../../objects/enum/9658.md) (possibly related: a code span names it)
@@ -396,4 +403,4 @@ The empty-corpus case produces:
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

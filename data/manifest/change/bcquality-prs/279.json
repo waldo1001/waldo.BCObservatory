@@ -1,0 +1,58 @@
+{
+  "id": "change/bcquality-prs/279",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "knowledge(testing): a changed permission set needs a test that runs an allowed operation under it",
+  "url": "https://github.com/microsoft/BCQuality/pull/279",
+  "published_at": "2026-11-30T09:39:59Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:34:33.037Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 4,
+      "objects": 0,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-11-30T13:34:41.599Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.004015
+    },
+    "linked": {
+      "at": "2026-11-30T13:34:41.600Z",
+      "objects": 0,
+      "unjoined": 4,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-11-30T13:34:42.578Z",
+      "path": "content/changes/bcquality/279.md"
+    }
+  },
+  "input_hash": "7fcef386fd6471f114a9106b746b2e512ed840dc:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 279,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "7fcef386fd6471f114a9106b746b2e512ed840dc",
+    "author": "MichaelDieringer",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "knowledge testing a changed permission set needs a test that runs an allowed operation under it"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2719753a22785d2e28a4e624554f4112f4e410f606f500e477b65b13bf1edeb8"
+}

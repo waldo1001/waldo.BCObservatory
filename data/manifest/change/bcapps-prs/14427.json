@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/14427",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Bug 660065 Direct transfer with \"Shipment and Receipt\" posting can't be posted when an In-Transit Code is specified",
+  "url": "https://github.com/microsoft/BCApps/pull/14427",
+  "published_at": "2026-11-30T12:05:18Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:34:05.325Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-11-30T13:34:14.406Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004075
+    },
+    "linked": {
+      "at": "2026-11-30T13:34:14.705Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "4d60d10920084a35a6231e5a0ffbd0577b0c399e"
+    },
+    "published": {
+      "at": "2026-11-30T13:34:14.715Z",
+      "path": "content/changes/bcapps/14427.md"
+    }
+  },
+  "input_hash": "c6a96a855b61cf62533ce318384814ebf9dab57e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14427,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c6a96a855b61cf62533ce318384814ebf9dab57e",
+    "author": "MSNehaNawal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 660065 direct transfer with shipment and receipt posting can t be posted when an in transit code is specified"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "613b46ec07ec393ba2ba52dca107dcdb35e2dcdfb278566418fd38dae3a66d7f"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/data-modeling/scope-sales-header-attachment-cleanup-by-document-type.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Scope sales header attachment cleanup by document type",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/scope-sales-header-attachment-cleanup-by-document-type.md",
+  "published_at": "2026-11-30T09:38:42.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:33:54.590Z",
+      "blob": "c6e97223e1933a606dd51d36fd6d797652cd796d",
+      "words": 250,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-11-30T13:33:58.917Z",
+      "path": "content/guidelines/microsoft/knowledge/data-modeling/scope-sales-header-attachment-cleanup-by-document-type.md"
+    }
+  },
+  "input_hash": "c6e97223e1933a606dd51d36fd6d797652cd796d",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/data-modeling/scope-sales-header-attachment-cleanup-by-document-type.md",
+    "description": "In the BC 29 source, a Sales Header is identified by Document Type and No., and its Document Attachment records carry the table ID, document number, and attachment document type. A quote and an order can therefore have the same number without being the same owner.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "document-attachment",
+      "sales-header",
+      "document-type",
+      "document-number",
+      "deleteall",
+      "attachment-cleanup"
+    ],
+    "ai_usage": null,
+    "words": 250,
+    "identifiers": [
+      "RecordRef",
+      "DeleteAttachedDocuments"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "data-modeling",
+      "keywords": [
+        "document-attachment",
+        "sales-header",
+        "document-type",
+        "document-number",
+        "deleteall",
+        "attachment-cleanup"
+      ],
+      "bc_version": [
+        "29"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "In the BC 29 source, a Sales Header is identified by Document Type and No., and its Document Attachment records carry the table ID, document number, and attachment document type. A quote and an order can therefore have the same number without being the same owner."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c6e97223e1933a606dd51d36fd6d797652cd796d"
+}

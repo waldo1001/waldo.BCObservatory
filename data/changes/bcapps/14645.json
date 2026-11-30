@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14645,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14645",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-11-30T09:54:37Z",
+  "merge_commit_sha": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502",
+  "body_hash": "6050b0be2ca23722970ab6ebf84b32452fcdfbadbe2c23a36ec57831d71384df",
+  "fixes_issues": [],
+  "work_items": [
+    653930
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCreateSubCReturnOrder.Report.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWIPTransCreateTest.Codeunit.al",
+      "status": "modified",
+      "additions": 231,
+      "deletions": 10,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 232,
+    "deletions": 10,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCreateSubCReturnOrder.Report.al",
+        "status": "modified",
+        "key": "report/20502",
+        "type": "report",
+        "id": 20502,
+        "name": "Subc. Create SubCReturnOrder",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "report/20502"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

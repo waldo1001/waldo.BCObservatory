@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14508",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.",
+  "url": "https://github.com/microsoft/BCApps/pull/14508",
+  "published_at": "2026-11-30T08:22:29Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    }
+  },
+  "input_hash": "68c3d5a3047b28f35c68f04cb97d40812003a227:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14508,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "68c3d5a3047b28f35c68f04cb97d40812003a227",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "warehouse picks creating incorrect line splitting final pick"
+  }
+}

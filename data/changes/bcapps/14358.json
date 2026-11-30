@@ -1,0 +1,90 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14358,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14358",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-11-30T13:09:49Z",
+  "merge_commit_sha": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3",
+  "author": "DhavalMore88",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: SCM"
+  ],
+  "community_contribution": true,
+  "title": "[29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)",
+  "body_hash": "36223bdaca6d20385e283ea714a1b1bafb8d679b401b5a72cd59d804739afc31",
+  "fixes_issues": [],
+  "work_items": [
+    657858
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/APAC/BaseApp/Pricing/PriceList/PriceListLine.Table.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Pricing/PriceList/PriceListLine.Table.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/ERM/PriceListLineUT.Codeunit.al",
+      "status": "modified",
+      "additions": 313,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 331,
+    "deletions": 4,
+    "al": 2
+  },
+  "join": {
+    "major": "29",
+    "commit": "0dc52b8d714a7f2d847ee8414cac3108b663d9aa",
+    "objects": [
+      {
+        "path": "src/Layers/APAC/BaseApp/Pricing/PriceList/PriceListLine.Table.al",
+        "status": "modified",
+        "key": "table/7001",
+        "type": "table",
+        "id": 7001,
+        "name": "Price List Line",
+        "app": "Base Application",
+        "cc": "au",
+        "page": "table/7001"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Pricing/PriceList/PriceListLine.Table.al",
+        "status": "modified",
+        "key": "table/7001",
+        "type": "table",
+        "id": 7001,
+        "name": "Price List Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/7001"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "development"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

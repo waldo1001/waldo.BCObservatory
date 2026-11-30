@@ -1,0 +1,75 @@
+{
+  "id": "video/yt-hougaard/gGgIx5EOXTE",
+  "pillar": "video",
+  "source": "yt-hougaard",
+  "tier": "community",
+  "title": "How I reduced my on-prem pipeline from 138 to 17 builds of Business Central",
+  "url": "https://www.youtube.com/watch?v=gGgIx5EOXTE",
+  "published_at": "2026-11-30T11:00:20.000Z",
+  "language": "en",
+  "state": "linked",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:33:42.079Z",
+      "captions": "auto:en-orig",
+      "duration_s": 856
+    },
+    "captioned": {
+      "at": "2026-11-30T13:33:51.702Z",
+      "path": "vault:captions/community/yt-hougaard/gGgIx5EOXTE.vtt",
+      "vtt_sha256": "0f70b630a6140b09807b25b8f771630d88901fb87f0765f264cb51c9cfa436e6",
+      "segments": 73,
+      "words": 1779,
+      "lang": "en-orig",
+      "kind": "auto"
+    },
+    "extracted": {
+      "at": "2026-11-30T13:34:14.387Z",
+      "path": "data/extract/video/gGgIx5EOXTE.json",
+      "prompt": "extract-video@1",
+      "windows": 1,
+      "trimmed_for_policy": 1,
+      "features": 4,
+      "quotes": 6,
+      "quotes_dropped": 1,
+      "models": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "cost_usd": 0.022233
+    },
+    "summarized": {
+      "at": "2026-11-30T13:34:23.873Z",
+      "path": "data/summary/video/gGgIx5EOXTE.json",
+      "prompt": "summarize-video@2",
+      "model": "claude-sonnet-5-5",
+      "cost_usd": 0.017188
+    },
+    "linked": {
+      "at": "2026-11-30T13:34:23.875Z",
+      "systems": [
+        "development",
+        "platform",
+        "integration"
+      ],
+      "topics": 10,
+      "objects_as_heard": 1
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "duration_s": 856,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f845844aca370bcd9be072dc148c9d058076345e3b2fbae8e6c86b3276f2c36b"
+}

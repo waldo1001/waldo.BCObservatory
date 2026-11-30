@@ -1,0 +1,45 @@
+{
+  "id": "blog/thinkaboutit-be/8428",
+  "pillar": "blog",
+  "source": "thinkaboutit-be",
+  "tier": "community",
+  "title": "Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta",
+  "url": "https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/",
+  "published_at": "2026-11-30T10:43:25.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-11-30T13:33:07.232Z"
+    },
+    "fetched": {
+      "at": "2026-11-30T13:33:41.186Z",
+      "path": "vault:posts/thinkaboutit-be/8428.md",
+      "words": 491
+    },
+    "extracted": {
+      "at": "2026-11-30T13:33:51.740Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.005713
+    },
+    "summarized": {
+      "at": "2026-11-30T13:33:51.741Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-11-30T13:33:51.742Z"
+    },
+    "published": {
+      "at": "2026-11-30T13:33:51.795Z",
+      "path": "content/posts/thinkaboutit-be/8428.md"
+    }
+  },
+  "input_hash": "2026-11-30T10:43:25.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "40dc45d2fa5f568b19fb746ed7a06263e461a6cd005f9e24a45545419ce5e556"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "blog/thinkaboutit-be/8428",
+  "url": "https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/",
+  "title": "Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta",
+  "source": "thinkaboutit-be",
+  "published_at": "2026-11-30T10:43:25.000Z",
+  "words": 491,
+  "summary": "When a Business Central 29.1 update fails with a KeyAddDelta error indicating a duplicate key, check the Operations log for error details, test the update in a sandbox copy, and use Delete Orphaned Extension Data to remove data from unpublished extensions before retrying the update.",
+  "key_points": [
+    "KeyAddDelta errors during updates typically indicate orphaned extension data left behind by unpublished apps",
+    "Test failed updates in a sandbox environment first before attempting fixes in production",
+    "Delete Orphaned Extension Data feature can resolve schema synchronization failures related to duplicate keys",
+    "Collect operation ID, error details, and schema versions from the admin center Operations log for Microsoft Support escalation"
+  ],
+  "systems": [
+    "administration",
+    "platform"
+  ],
+  "topics": [
+    "update failures",
+    "keyadddelta error",
+    "orphaned data",
+    "schema synchronization",
+    "troubleshooting",
+    "extensions"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "Customer"
+    },
+    {
+      "type": "table",
+      "name": "18"
+    },
+    {
+      "type": "other",
+      "name": "TableExtension 7244"
+    }
+  ],
+  "features": [
+    "Delete Orphaned Extension Data",
+    "Operations log",
+    "schema synchronization",
+    "table key management"
+  ],
+  "versions": [
+    "29.0",
+    "29.1"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "KeyAddDelta tells us what Business Central was doing when it stopped. It was adding a table key.",
+      "why_it_matters": "Understanding the KeyAddDelta error helps diagnose that the system encountered a duplicate key during update schema changes"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005713,
+    "posts_in_call": 1
+  }
+}

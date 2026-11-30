@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/290",
+  "number": 290,
+  "title": "Attachment cleanup by document type",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Quality guidance added for Business Central 29 on scoping attachment cleanup by document type in sales headers, since quotes and orders can share the same number.",
+  "key_points": [
+    "New quality rule guidance for BC 29 addressing attachment cleanup scope",
+    "Clarifies that filtering by only table ID and number can inadvertently delete another document's attachments",
+    "Provides good and bad code examples with documented exceptions for intentional cross-type cleanup",
+    "Updates review routing and test fixture coverage",
+    "References attachment management and external storage sources"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "A quote and an order can share a number, so filtering only by table ID and number can delete another document's attachments.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003429,
+    "changes_in_call": 1
+  }
+}

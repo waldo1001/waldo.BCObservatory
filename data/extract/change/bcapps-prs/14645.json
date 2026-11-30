@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14645",
+  "number": 14645,
+  "title": "[29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Return transfer orders in subcontracting now correctly filter by purchase order number to prevent including lines from unrelated orders.",
+  "key_points": [
+    "Return transfer headers are now filtered by Subcontr. Purch. Order No. to isolate purchase orders",
+    "Prevents lines from different purchase orders being incorrectly included in return transfers",
+    "Regression test coverage expanded to verify purchase order isolation",
+    "Affects the Subc. Create SubCReturnOrder report logic"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003342,
+    "changes_in_call": 1
+  }
+}
