@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/13479",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts",
+  "url": "https://github.com/microsoft/BCApps/pull/13479",
+  "published_at": "2026-11-30T17:19:35Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-01T00:18:34.235Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 8,
+      "objects": 5,
+      "unjoined": 3
+    },
+    "extracted": {
+      "at": "2026-12-01T00:18:41.588Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004385
+    },
+    "linked": {
+      "at": "2026-12-01T00:18:41.860Z",
+      "objects": 5,
+      "unjoined": 3,
+      "commit": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3"
+    },
+    "published": {
+      "at": "2026-12-01T00:18:41.926Z",
+      "path": "content/changes/bcapps/13479.md"
+    }
+  },
+  "input_hash": "dbe0726bd63ba32b7c75d6689c863cc76d0c2e37:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13479,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "dbe0726bd63ba32b7c75d6689c863cc76d0c2e37",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "all e canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than purchase receipts"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4ebceb45fb0264161b29eae0384ed41304b7993da7233751cd5dcca660f436f0"
+}

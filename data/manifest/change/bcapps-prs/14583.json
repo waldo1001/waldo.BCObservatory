@@ -1,0 +1,37 @@
+{
+  "id": "change/bcapps-prs/14583",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Limit merge-queue compilation to W1, CZ, IN and US",
+  "url": "https://github.com/microsoft/BCApps/pull/14583",
+  "published_at": "2026-11-30T21:04:59Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    }
+  },
+  "input_hash": "ddc8dc912592c6ad016a6346f8fc8d2c5d94ea34:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14583,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ddc8dc912592c6ad016a6346f8fc8d2c5d94ea34",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [
+      "Build: Automation",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "limit merge queue compilation to w1 cz in and us"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-01T00:18:32.637Z",
+  "retry_after": null
+}

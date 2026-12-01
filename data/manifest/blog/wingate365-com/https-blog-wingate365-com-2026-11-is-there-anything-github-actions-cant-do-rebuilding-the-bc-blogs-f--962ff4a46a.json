@@ -1,0 +1,45 @@
+{
+  "id": "blog/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
+  "pillar": "blog",
+  "source": "wingate365-com",
+  "tier": "community",
+  "title": "Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed",
+  "url": "https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
+  "published_at": "2026-11-30T09:00:00.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-01T00:18:24.180Z",
+      "path": "vault:posts/wingate365-com/https-blog-wingate365-com-2026-11-is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-f--962ff4a46a.md",
+      "words": 1584
+    },
+    "extracted": {
+      "at": "2026-12-01T00:18:33.159Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.006535
+    },
+    "summarized": {
+      "at": "2026-12-01T00:18:33.161Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-01T00:18:33.163Z"
+    },
+    "published": {
+      "at": "2026-12-01T00:18:33.289Z",
+      "path": "content/posts/wingate365-com/https-blog-wingate365-com-2026-11-is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-f--962ff4a46a.md"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "dc4e99de93b267b5ef9c0ee00183d2fcb9372f848345146ba141dd6529eba856"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "blog/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
+  "url": "https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
+  "title": "Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed",
+  "source": "wingate365-com",
+  "published_at": "2026-11-30T09:00:00.000Z",
+  "words": 1584,
+  "summary": "An aggregator for Business Central blogs, videos and GitHub commits was rebuilt entirely on GitHub Actions, replacing third-party services. It now fetches 130+ feeds every 10 minutes, publishes to three RSS feeds and WhatsApp groups, and powers a public stats site, all with improved reliability and no service costs.",
+  "key_points": [
+    "GitHub Actions replaced Feed Informer and Make to handle scheduling, feed fetching, deduplication, posting and storage in a single workflow",
+    "Stable post IDs, date handling and a sent log ensure posts appear exactly once and nothing silently drops",
+    "The D365 BC Feeds site shows feed health statistics, source details and status to help discover new BC content",
+    "Blog suggestions flow through GitHub issues where a bot validates feeds and prevents duplicates before merging new sources",
+    "A monthly JSON Lines history log preserves all posts ever seen for duplicate detection and powering stats pages"
+  ],
+  "systems": [
+    "integration",
+    "reporting",
+    "platform"
+  ],
+  "topics": [
+    "github actions",
+    "feed aggregation",
+    "rss",
+    "automation",
+    "deduplication",
+    "community",
+    "open source"
+  ],
+  "objects": [],
+  "features": [
+    "RSS feed aggregation",
+    "WhatsApp posting automation",
+    "Feed health monitoring",
+    "Duplicate detection",
+    "Automated feed suggestion validation",
+    "Title translation",
+    "Post history logging"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "is there anything you can't do with GitHub Actions?",
+      "why_it_matters": "Captures the post's main theme that GitHub Actions proved flexible enough to replace multiple specialized services"
+    },
+    {
+      "text": "New posts now reach WhatsApp within about 10 minutes, instead of up to three hours.",
+      "why_it_matters": "Shows the concrete performance improvement achieved by consolidating the pipeline"
+    },
+    {
+      "text": "Everything about it is visible to anyone who wants to look.",
+      "why_it_matters": "Highlights the transparency and open-source nature of the solution built entirely in a public repo"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006535,
+    "posts_in_call": 1
+  }
+}

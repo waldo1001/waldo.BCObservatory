@@ -2,30 +2,35 @@
   "item_id": "docs/learn-smb-docs/business-central/subcontract-wip-transfers.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
   "title": "Transfer WIP items between subcontractors",
-  "blob": "f4d6d365bc9d91b8d0b2e7f23b6c713ad36f39af",
-  "summary": "Transfer work-in-progress items between subcontractor locations in multi-stage manufacturing, tracking quantities in dedicated ledger entries while maintaining production order cost accounting.",
+  "blob": "1bb189e6c4c1f815a11d70787f9fa63b01d64c61",
+  "summary": "WIP item transfers document the movement of semi-finished products between subcontractor locations using transfer orders that create entries in a Subcontractor WIP Ledger Entry table instead of standard inventory entries. Use this to manage multi-stage subcontracting where production order parent items progress through operations at different subcontractors.",
   "systems": [
     "manufacturing",
-    "warehouse",
-    "inventory"
+    "purchasing"
   ],
   "topics": [
     "subcontracting",
     "wip transfers",
     "work-in-progress",
+    "routing",
     "transfer orders",
-    "inventory management",
-    "cost tracking"
+    "production orders"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "table",
+      "name": "Subcontractor WIP Ledger Entry"
+    }
+  ],
   "features": [
-    "WIP item transfers",
-    "transfer WIP item flag",
-    "WIP ledger entries",
-    "WIP quantity adjustment",
-    "transfer mode selection",
-    "in-transit codes",
-    "return transfer orders"
+    "Transfer WIP Item flag on routing lines",
+    "Operation-specific transfer descriptions",
+    "WIP ledger entry tracking",
+    "WIP quantity adjustments",
+    "WIP quantity cleanup when finishing production orders",
+    "Transfer modes with in-transit codes",
+    "Direct transfer support",
+    "Inventory pick and put-away for WIP transfers"
   ],
   "versions": [],
   "parts": 1,
@@ -34,8 +39,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01081,
-      "pages_in_call": 5
+      "cost_usd": 0.011896,
+      "pages_in_call": 1
     }
   ]
 }

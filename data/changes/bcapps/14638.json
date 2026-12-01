@@ -1,0 +1,103 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14638,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14638",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-11-30T16:37:44Z",
+  "merge_commit_sha": "4c849ee3d5d440408c769e68b719f765b7e488cd",
+  "author": "DhavalMore88",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: SCM"
+  ],
+  "community_contribution": true,
+  "title": "[29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.",
+  "body_hash": "b755af5f3111ffa85a177dfa922a1c101d32efb5381513c96a084b2a8cf000ba",
+  "fixes_issues": [],
+  "work_items": [
+    652998
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/APAC/BaseApp/Inventory/Costing/InventoryAdjustment.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Costing/InventoryAdjustment.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Manufacturing/SCMProductionOrdersIV.Codeunit.al",
+      "status": "modified",
+      "additions": 172,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 202,
+    "deletions": 3,
+    "al": 3
+  },
+  "join": {
+    "major": "29",
+    "commit": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3",
+    "objects": [
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Costing/InventoryAdjustment.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5895",
+        "type": "codeunit",
+        "id": 5895,
+        "name": "Inventory Adjustment",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "codeunit/5895"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5895",
+        "type": "codeunit",
+        "id": 5895,
+        "name": "Inventory Adjustment",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5895"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/APAC/BaseApp/Inventory/Costing/InventoryAdjustment.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

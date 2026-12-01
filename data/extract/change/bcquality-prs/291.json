@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/291",
+  "number": 291,
+  "title": "Document external business event transaction behavior",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Documentation and skill examples added to clarify that external business event notifications are sent only after commit and are lost on rollback, with new examples for the events review skill covering BC 22.",
+  "key_points": [
+    "External business event notifications require a commit to be sent; they are not sent on rollback",
+    "Documentation clarifies this behavior does not require an unconditional commit or special flags for normal event raises",
+    "Added illustrative good and bad practice examples showing proper external business event handling",
+    "Events review skill now discovers and evaluates ExternalBusinessEvent attribute patterns",
+    "Examples include BC 22 context, as the feature requires runtime 11.0 or later"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "external business event notifications are sent only after commit and are lost on rollback",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003713,
+    "changes_in_call": 1
+  }
+}

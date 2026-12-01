@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2479",
+  "number": 2479,
+  "title": "Harden PR file validation and refresh E2E coverage",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "AL-Go's PR file validation has been strengthened with improved checks and new regression test coverage, plus E2E upgrade testing now starts at version 9.0.",
+  "key_points": [
+    "Hardened PR file validation logic in VerifyPRChanges action",
+    "Added 25 targeted regression tests for validation edge cases",
+    "E2E workflow now includes upgrade testing starting at v9.0",
+    "Tests pass on both PowerShell 5.1 and 7",
+    "Scripts pass PowerShell analyzer checks"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": "Tighten PR file validation, add regression coverage, and start E2E upgrade testing at v9.0.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003636,
+    "changes_in_call": 1
+  }
+}

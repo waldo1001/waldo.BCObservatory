@@ -1,0 +1,83 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/events/external-business-events-require-commit-for-notification.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "External business event notifications require a committed transaction",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/events/external-business-events-require-commit-for-notification.md",
+  "published_at": "2026-11-30T15:05:15.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-01T00:18:23.921Z",
+      "blob": "e0d984e7f82b18384bd76bba363986662c4f414a",
+      "words": 232,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-01T00:18:32.172Z",
+      "path": "content/guidelines/microsoft/knowledge/events/external-business-events-require-commit-for-notification.md"
+    }
+  },
+  "input_hash": "e0d984e7f82b18384bd76bba363986662c4f414a",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.md",
+    "description": "Notifications for an ExternalBusinessEvent are sent only after the current transaction commits. If that transaction rolls back, the notification is not sent, even if the event was raised before the error. This differs from reasoning about AL BusinessEvent or IntegrationEvent subscribers.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "externalbusinessevent",
+      "business-event",
+      "transaction",
+      "commit",
+      "rollback",
+      "notification"
+    ],
+    "ai_usage": null,
+    "words": 232,
+    "identifiers": [
+      "ExternalBusinessEvent",
+      "BusinessEvent",
+      "IntegrationEvent",
+      "EventCategory"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "events",
+      "keywords": [
+        "externalbusinessevent",
+        "business-event",
+        "transaction",
+        "commit",
+        "rollback",
+        "notification"
+      ],
+      "bc_version": [
+        "22.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Notifications for an ExternalBusinessEvent are sent only after the current transaction commits. If that transaction rolls back, the notification is not sent, even if the event was raised before the error. This differs from reasoning about AL BusinessEvent or IntegrationEvent subscribers."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e0d984e7f82b18384bd76bba363986662c4f414a"
+}

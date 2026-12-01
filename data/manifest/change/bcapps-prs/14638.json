@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/14638",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.",
+  "url": "https://github.com/microsoft/BCApps/pull/14638",
+  "published_at": "2026-11-30T16:37:44Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-01T00:18:35.063Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-01T00:18:43.103Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004281
+    },
+    "linked": {
+      "at": "2026-12-01T00:18:43.345Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3"
+    },
+    "published": {
+      "at": "2026-12-01T00:18:43.352Z",
+      "path": "content/changes/bcapps/14638.md"
+    }
+  },
+  "input_hash": "4c849ee3d5d440408c769e68b719f765b7e488cd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14638,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "4c849ee3d5d440408c769e68b719f765b7e488cd",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "adjust cost creates an output value entry with entry type variance and expected cost yes after reversing a finished production order"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bb7432f01f0a5040cee081fe59e5f46c097150fc208c3dfc3f26b34807ba006d"
+}

@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14614",
+  "number": 14614,
+  "title": "Honor subscriber-provided vendor email body report selections",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "The GetEmailBodyForVend function now correctly honors vendor email body selections supplied by extensions through the OnGetEmailBodyVendorTextOnAfterNotFindEmailBodyUsage event, fixing a regression where the function returned false despite the subscriber setting EmailBodyUsageFound to true.",
+  "key_points": [
+    "Repositioned early return statements to remain inside the not-found condition",
+    "Allows subscriber-provided report selections to render properly when no vendor email body is configured",
+    "Maintains backward compatibility for cases where the subscriber supplies no selection",
+    "Added test coverage for the Temp Blob overload and event behavior across multiple localizations",
+    "Fixes a customer-reported issue where selected layouts never rendered"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004527,
+    "changes_in_call": 1
+  }
+}

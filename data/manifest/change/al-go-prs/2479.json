@@ -1,0 +1,58 @@
+{
+  "id": "change/al-go-prs/2479",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Harden PR file validation and refresh E2E coverage",
+  "url": "https://github.com/microsoft/AL-Go/pull/2479",
+  "published_at": "2026-11-30T14:12:58Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-01T00:18:54.467Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-01T00:19:01.137Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003636
+    },
+    "linked": {
+      "at": "2026-12-01T00:19:01.139Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-01T00:19:01.151Z",
+      "path": "content/changes/al-go/2479.md"
+    }
+  },
+  "input_hash": "fe0f0570e178e310512748f119239bdc746276e7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2479,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "fe0f0570e178e310512748f119239bdc746276e7",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "harden pr file validation and refresh e2e coverage"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "58c9bc87e5d1647ca6f52b0c3de69b2b1866530b29be15a0700b6d43432942e0"
+}

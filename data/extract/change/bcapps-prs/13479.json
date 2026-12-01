@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13479",
+  "number": 13479,
+  "title": "[29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform",
+    "purchasing",
+    "sales"
+  ],
+  "summary": "Fixed a bug where canceling a posted purchase invoice could fail or reverse item charges incorrectly when charges were assigned to documents other than Purchase Receipts. The fix now handles all supported document types and uses the correct cost amount field for each.",
+  "key_points": [
+    "Item charge assignments are now recreated for all supported document types (Purchase Receipt, Transfer Receipt, Purchase Return Shipment, Sales Shipment, Sales Return Receipt)",
+    "Corrected cost amount field usage: Cost Amount (Non-Invtbl.) for Purchase Return Shipment and Sales Shipment; Cost Amount (Actual) for others",
+    "Rounding adjustments now only affect supported value entries, preventing misallocation to unrelated charges",
+    "Bug affects posting and reversal of purchase invoices with item charges on multiple document types"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004385,
+    "changes_in_call": 1
+  }
+}

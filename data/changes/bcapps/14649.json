@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14649,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14649",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-11-30T17:31:00Z",
+  "merge_commit_sha": "22c2367cd0ee07c89637e642af0305ad94a2f8b5",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Default country test containers to process isolation with a manual override",
+  "body_hash": "1f4341ee7c947ff1137b69b9a6a366de7eca8c942171ea6a981964c3d41779c5",
+  "fixes_issues": [],
+  "work_items": [
+    661302
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 11,
+    "deletions": 0,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

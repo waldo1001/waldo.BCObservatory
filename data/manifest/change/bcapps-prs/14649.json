@@ -1,0 +1,37 @@
+{
+  "id": "change/bcapps-prs/14649",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Default country test containers to process isolation with a manual override",
+  "url": "https://github.com/microsoft/BCApps/pull/14649",
+  "published_at": "2026-11-30T17:31:00Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    }
+  },
+  "input_hash": "22c2367cd0ee07c89637e642af0305ad94a2f8b5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14649,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "22c2367cd0ee07c89637e642af0305ad94a2f8b5",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [
+      "Build: scripts & configs",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "default country test containers to process isolation with a manual override"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-01T00:18:33.567Z",
+  "retry_after": null
+}

@@ -1,0 +1,189 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 13479,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/13479",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-11-30T17:19:35Z",
+  "merge_commit_sha": "dbe0726bd63ba32b7c75d6689c863cc76d0c2e37",
+  "author": "sanjmaurya",
+  "author_type": "User",
+  "labels": [
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "[29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts",
+  "body_hash": "a67bb1066ec3dba2c824095d6bc3960cd0e9bf25a1d482c59f2bb59e3a4e7211",
+  "fixes_issues": [],
+  "work_items": [
+    657337
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 20,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 20,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/Tests/SCM/SCMPurchaseCorrectInvoice.Codeunit.al",
+      "status": "modified",
+      "additions": 309,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 20,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NL/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 20,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 20,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Purchases/Document/ItemChargeAssgntPurch.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Document/ItemChargeAssgntSales.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 20,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM/SCMPurchaseCorrectInvoice.Codeunit.al",
+      "status": "modified",
+      "additions": 309,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 980,
+    "deletions": 124,
+    "al": 8
+  },
+  "join": {
+    "major": "29",
+    "commit": "0cf83209e19c2e1b5cab4c1333c4066bff9557c3",
+    "objects": [
+      {
+        "path": "src/Layers/ES/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6620",
+        "type": "codeunit",
+        "id": 6620,
+        "name": "Copy Document Mgt.",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "codeunit/6620"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6620",
+        "type": "codeunit",
+        "id": 6620,
+        "name": "Copy Document Mgt.",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "codeunit/6620"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Purchases/Document/ItemChargeAssgntPurch.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5805",
+        "type": "codeunit",
+        "id": 5805,
+        "name": "Item Charge Assgnt. (Purch.)",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5805"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Document/ItemChargeAssgntSales.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5807",
+        "type": "codeunit",
+        "id": 5807,
+        "name": "Item Charge Assgnt. (Sales)",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5807"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6620",
+        "type": "codeunit",
+        "id": 6620,
+        "name": "Copy Document Mgt.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/6620"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/IT/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NL/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "platform",
+    "purchasing",
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14638",
+  "number": 14638,
+  "title": "[29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Fixed a bug where Adjust Cost incorrectly created variance value entries with Expected Cost set to Yes instead of No for reopened and reversed production orders, which caused G/L posting failures.",
+  "key_points": [
+    "Variance and Indirect Cost entries now use Valued Quantity instead of Invoiced Quantity when posting cost adjustments",
+    "New GetActualCostAdjmtInvoicedQty procedure ensures these entries are posted as actual cost with Expected Cost = No",
+    "Prevents imbalanced expected cost amounts and Post Inventory Cost to G/L failures",
+    "Applied consistently across W1, APAC, and RU layers",
+    "Fixes a specific scenario where reopening, reversing, and re-posting production orders caused the issue"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "finance"
+  ],
+  "quote": "For Variance and Indirect Cost entries with no invoiced quantity, it returns the original entry's Valued Quantity.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004281,
+    "changes_in_call": 1
+  }
+}

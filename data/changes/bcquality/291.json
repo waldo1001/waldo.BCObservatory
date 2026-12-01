@@ -1,0 +1,92 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 291,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/291",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-11-30T15:05:16Z",
+  "merge_commit_sha": "58071eb12e62e689492d155fa88afcbf0246a689",
+  "author": "fernandoartalf",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Document external business event transaction behavior",
+  "body_hash": "1fc213bcbd0737362d362810269293db7dcc95b0f8bcf174e12d1eabc86333f8",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "evaluation/review-fixtures.json",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.bad.al",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.good.al",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.md",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-events-review.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 126,
+    "deletions": 1,
+    "al": 4
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/events/external-business-events-require-commit-for-notification.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-events-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

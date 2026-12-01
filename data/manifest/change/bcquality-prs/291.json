@@ -1,0 +1,58 @@
+{
+  "id": "change/bcquality-prs/291",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Document external business event transaction behavior",
+  "url": "https://github.com/microsoft/BCQuality/pull/291",
+  "published_at": "2026-11-30T15:05:16Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-01T00:17:57.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-01T00:18:35.200Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 4,
+      "objects": 0,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-01T00:18:42.173Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003713
+    },
+    "linked": {
+      "at": "2026-12-01T00:18:42.174Z",
+      "objects": 0,
+      "unjoined": 4,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-01T00:18:43.096Z",
+      "path": "content/changes/bcquality/291.md"
+    }
+  },
+  "input_hash": "58071eb12e62e689492d155fa88afcbf0246a689:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 291,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "58071eb12e62e689492d155fa88afcbf0246a689",
+    "author": "fernandoartalf",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "document external business event transaction behavior"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d83c34134d714a172e9d9b1fb97038db297ec514828f7ec2e3f21f6d7ea5d2da"
+}
