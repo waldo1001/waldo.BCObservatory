@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14638",
+  "input_hash": "2288036ae257969b34f36d2ee5e99ca89140c7163af69bc5e50a28e0bab1ad00",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-01T01:07:31.009Z",
+  "issues": [
+    "The summary and key points match the description. The Valued Quantity replacement applies only to Variance and Indirect Cost entries with no invoiced quantity, in the actual cost branch, which the second point covers."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025521,
+    "changes_in_call": 6
+  }
+}

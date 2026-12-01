@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ca5c358d1f2537962ef81aaaa00f863c8bef7b436f73763dc9dcc7ac359c6cdf
+  input_hash: 9f6566d3ddd461a54934f96fe602ccb83ba1af2e19b0814bef410a2bcbfdb1ef
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -43,10 +43,10 @@ links:
     - change/bcapps/13361
     - change/bcapps/7546
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/payables-agent
-      title: Payables Agent Overview in Business Central
+    - to: https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent
+      title: Payables Agent Frequently Asked Questions
       label: possibly related
-      why: Documents Payables Agent matching of invoice lines to purchase order lines
+      why: Historical purchase lines; Learn page explains Payables Agent automatically processes vendor invoices.
       by: model
 object_type: pagecustomization
 object_id: null
@@ -84,7 +84,7 @@ relations:
 
 > Page customization "PA Hist. Purchase Lines" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al) · facts from BC29
 
 ## Recent changes
 
@@ -100,7 +100,7 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Payables Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/payables-agent) — possibly related: Documents Payables Agent matching of invoice lines to purchase order lines (model-linked)
+- [Payables Agent Frequently Asked Questions](https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent) — possibly related: Historical purchase lines; Learn page explains Payables Agent automatically processes vendor invoices. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

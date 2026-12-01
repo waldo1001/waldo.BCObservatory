@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1cd4c35b07da8c396bd5e71bf37ae16e8a7c2a91e7bb04e09bf25870e5a2f397
+  input_hash: d2e51f2d07111f9b613360c69d35698d9689447ae09a7c0dc05b185d14e57990
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralBasicFinancials.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralBasicFinancials.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralBasicFinancials.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -42,15 +42,10 @@ links:
   changes:
     - change/bcapps/9859
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
-      title: Expense Agent Overview in Business Central
+    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview
+      title: Expense Agent Overview for Business Central
       label: possibly related
-      why: Documents Expense Agent automated expense management functionality.
-      by: model
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
-      title: Set Up Expense Agent in Business Central
-      label: possibly related
-      why: Documents Expense Agent setup and configuration for users.
+      why: Expense Agent overview covering features available in Business Central licenses
       by: model
 object_type: entitlement
 object_id: null
@@ -88,7 +83,7 @@ relations:
 
 > Entitlement "EA - Dynamics 365 Business Central Basic Financials" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralBasicFinancials.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralBasicFinancials.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -103,8 +98,7 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Expense Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent) — possibly related: Documents Expense Agent automated expense management functionality. (model-linked)
-- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Documents Expense Agent setup and configuration for users. (model-linked)
+- [Expense Agent Overview for Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview) — possibly related: Expense Agent overview covering features available in Business Central licenses (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:25.040Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -281,6 +281,7 @@ links:
     - change/bcapps/12541
     - change/bcapps/13201
     - change/bcapps/13331
+    - change/bcapps/14508
     - change/bcapps/8905
     - change/bcapps/9224
     - change/bcapps/9333
@@ -403,6 +404,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12541 Preserve transfer line UOM when toggling Direct Transfer](../../../changes/bcapps/12541.md) (code change): "Preserve transfer line UOM when toggling Direct Transfer"
 - [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../changes/bcapps/13201.md) (code change): "Retention policy now works correctly with posted inventory documents"
 - [#13331 [Main]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/13331.md) (code change): "Fixed lot quantity calculation in FEFO picking to respect unit of measure constraints"
+- [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/14508.md) (code change): "preventing incorrect line splitting and shipment shortages"
 - [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../changes/bcapps/8905.md) (code change): "Reservation entries for project job planning lines now get the same source reference"
 - [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Whse.-Source - Create Document. The description does not say what each fix does"
 - [#9333 [Main]-Bin content Block Movement does not prevent outbound posting for negative adjustments and sales orders](../../../changes/bcapps/9333.md) (code change): "Warehouse management logic updated to enforce bin content block rules consistently"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -505,7 +505,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace"
 - [Managing Apps in the Business Central Admin Center](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "per-tenant extensions, all reviewed on the admin center Manage Apps page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
-- [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../../posts/thinkaboutit-be/8428.md) (community post): "Delete Orphaned Extension Data to remove data from unpublished extensions"
+- [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../../posts/thinkaboutit-be/8428.md) (community post): "Delete Orphaned Extension Data let the update finish in a sandbox"
 
 ## Business Central pages and reports
 

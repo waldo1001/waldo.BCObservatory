@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:52.535Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,8 +99,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/aardvarklabs-blog/2838
-    - post/aardvarklabs-blog/2875
     - post/demiliani-com/12267
     - post/duiliotacconi-com/1717
     - post/duiliotacconi-com/1850
@@ -135,7 +133,7 @@ coverage:
   learn: 9
   code: 0
   video: 0
-  blog: 8
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 1242a3f477119c1dd5c8b2c5e078f53fa12519072c5f7804aaef3189aae77595
@@ -191,15 +189,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10970 [Master] -SubBilling BillingLine doesn't consider entries for usage date ranges crossing periods](../../../../../changes/bcapps/10970.md) (code change): "Fixed subscription billing to correctly include usage data entries whose charge periods span"
 - [#11824 [29.x][Subscription Billing] Sales-Explode BOM fails for foreign-currency customers](../../../../../changes/bcapps/11824.md) (code change): "Sales Subscription Line creation now correctly handles cached Sales Line data"
 - [#14135 [Job Queue] Don't cancel the executed task when scheduling the next run](../../../../../changes/bcapps/14135.md) (code change): "System Task ID is still cleared, and other task IDs are still cancelled"
-- [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](../../../../../changes/bcapps/14358.md) (code change): "validation of Unit of Measure Code on price list lines"
+- [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](../../../../../changes/bcapps/14358.md) (code change): "Inserting price list lines through Edit in Excel no longer fails with a Product No. error"
 - [#9712 [master] - Changing the contact of a Customer Subscription Contract doesn't update the email of the contract.](../../../../../changes/bcapps/9712.md) (code change): "Fixed missing email and phone number update when 'Sell-to Contact No.' is validated"
 - [#9850 Fix VariantCode lost during Contract Price Update proposal](../../../../../changes/bcapps/9850.md) (code change): "Variant code from subscription header service object is now correctly passed"
 - [#133 Add TransferFields SkipFieldsNotMatchingType guidance](../../../../../changes/bcquality/133.md) (code change): "TransferFields only errors on type mismatches within the same extension"
 - [#209 3 AL/BC patterns: Insert/Delete trigger defaults on master data and declined Confirm in OnValidate](../../../../../changes/bcquality/209.md) (code change): "Record.Insert() and Delete() skip OnInsert and OnDelete by default"
 - [#264 knowledge(upgrade): clarify DataTransfer defaults and bypass safety](../../../../../changes/bcquality/264.md) (code change): "DataTransfer is preferred for equivalent field initialization and copies at any record count"
 - [#290 Attachment cleanup by document type](../../../../../changes/bcquality/290.md) (code change): "filtering by only table ID and number can inadvertently delete"
-- [Importing Multi-Tab Excel Files into Business Central](../../../../../posts/aardvarklabs-blog/2838.md) (community post): "Process headers first then lines using the stored keys to establish parent child relationships"
-- [Managing Optional Extensions in Business Central AL Code](../../../../../posts/aardvarklabs-blog/2875.md) (community post): "Use RecordRef and FieldRef with field numbers taken from page inspection"
 - [Dynamics 365 Business Central: finally we’ll have TRUNCATE table in SaaS.](../../../../../posts/demiliani-com/12267.md) (community post): "Rec.Truncate AL method to enable efficient bulk deletion of table rows"
 - [LockTimeoutDuration in AL](../../../../../posts/duiliotacconi-com/1717.md) (community post): "AL code can call Database.LockTimeoutDuration to raise or lower the lock timeout"
 - [Rec.Truncate in AL](../../../../../posts/duiliotacconi-com/1850.md) (community post): "Rec.Truncate is a new AL method based on SQL Server TRUNCATE"

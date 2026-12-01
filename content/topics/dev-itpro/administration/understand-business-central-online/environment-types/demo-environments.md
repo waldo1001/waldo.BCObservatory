@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:25.430Z"
   flags: []
 generated:
-  at: "2026-10-26T06:43:56.210Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,6 +61,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/thinkaboutit-be/7443
     - post/yzhums-com/72433
   guidelines: []
 learn_toc_path:
@@ -75,7 +76,7 @@ coverage:
   learn: 4
   code: 2
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 2500
@@ -149,6 +150,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [How Do I: Create a Business Central Trial From Scratch](../../../../../posts/thinkaboutit-be/7443.md) (community post): "Trial timer activates only when creating a new company beyond the default Cronus demo company"
 - [How to create a new Demo & Trial Business Central tenant via Microsoft Demo eXperiences (MDX) – formerly CDX](../../../../../posts/yzhums-com/72433.md) (community post): "Trial tenants are claimed through the Experiences section by selecting an experience and choosing 'Claim new tenant'"
 
 ## Business Central pages and reports

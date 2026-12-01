@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7655a28f620d72859a3b7defe0d3e50795d3030aed4667e1da1f6fc8cbe72daf
+  input_hash: b3a523401c7216b6250240d393424676b6a2c043ee7a1eb723aec440f6cbba69
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al
     title: src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -43,7 +43,7 @@ links:
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration
       title: Custom migration from any SQL source
       label: possibly related
-      why: Documents custom migration setup from SQL sources to Business Central online.
+      why: Explains custom migrations from SQL sources using BC14 reimplementation tool extension.
       by: model
 object_type: interface
 object_id: null
@@ -82,7 +82,7 @@ relations:
 
 > Interface "BC14 Migrator" in HybridBC14 (Microsoft.DataMigration.BC14Reimplementation). 5 public procedures. Introduced in BC29, still in BC30.
 
-HybridBC14 · Microsoft.DataMigration.BC14Reimplementation · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al) · facts from BC29
+HybridBC14 · Microsoft.DataMigration.BC14Reimplementation · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/HybridBC14/app/src/Migration/BC14Migrator.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -155,7 +155,7 @@ HybridBC14 · Microsoft.DataMigration.BC14Reimplementation · BC29-30 · [source
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Custom migration from any SQL source](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration) — possibly related: Documents custom migration setup from SQL sources to Business Central online. (model-linked)
+- [Custom migration from any SQL source](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration) — possibly related: Explains custom migrations from SQL sources using BC14 reimplementation tool extension. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3383a028f8c4d5aa29d092173947eb0344f1eebad310a31852877fea5aa7c325
+  input_hash: a0d70d40d2784d44502ba72a5338ed6a921bfe1538d72c92abf8a7e7a7fce91a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAPostedPurchDoc.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAPostedPurchDoc.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAPostedPurchDoc.PageCust.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -41,6 +41,12 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13361
+  related:
+    - to: https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent
+      title: Payables Agent Frequently Asked Questions
+      label: possibly related
+      why: Posted purchase documents UI; Learn page explains Payables Agent creates draft purchase documents.
+      by: model
 object_type: pagecustomization
 object_id: null
 name: PA Posted Purch. Doc.
@@ -77,7 +83,7 @@ relations:
 
 > Page customization "PA Posted Purch. Doc." in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAPostedPurchDoc.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAPostedPurchDoc.PageCust.al) · facts from BC29
 
 ## Recent changes
 
@@ -87,6 +93,12 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209
 
 - Present in: BC29-30
 - Changed (declaration) in: none
+
+## Possibly related
+
+No source states these links: they share an object, a model read them, or a person found the same subject.
+
+- [Payables Agent Frequently Asked Questions](https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent) — possibly related: Posted purchase documents UI; Learn page explains Payables Agent creates draft purchase documents. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

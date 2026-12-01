@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:18:32.242Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a6f03b372853cc8f212e1847e75c42780ef84a79
@@ -38,6 +38,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/291
     - change/bcquality/228
     - change/bcquality/213
     - change/bcquality/152
@@ -250,6 +251,7 @@ When no applicable events knowledge is available, the report is:
 
 ## Changed by
 
+- [#291 Document external business event transaction behavior](../../../../changes/bcquality/291.md), 2026-11-30
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md), 2026-10-20
 - [#213 knowledge(events): database trigger setup flags may only be set to true](../../../../changes/bcquality/213.md), 2026-10-05
 - [#152 knowledge(events): ChangeCompany leaves triggers and trigger-event subscribers running in the calling company](../../../../changes/bcquality/152.md), 2026-09-15

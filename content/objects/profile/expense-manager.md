@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 142d0ee0ee1728032b66289491c618f319f6e312254f72b3e09117c9b50835e2
+  input_hash: 7a931ba4f3879e5275cfeb0121e0e244f9d141fb4915fa4c352b3d1f9be59b67
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Common/Profiles/ExpenseManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Common/Profiles/ExpenseManager.Profile.al
     title: src/Apps/W1/ExpenseAgent/app/src/Common/Profiles/ExpenseManager.Profile.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -42,10 +42,15 @@ links:
   changes:
     - change/bcapps/9859
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
-      title: Set Up Expense Agent in Business Central
+    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview
+      title: Expense Agent Overview for Business Central
       label: possibly related
-      why: Documents Expense Agent setup and configuration in Business Central
+      why: Documents Expense Agent app enabling employees to manage business expenses and submit reports.
+      by: model
+    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports
+      title: Review and Approve Expense Reports
+      label: possibly related
+      why: Documents expense report review and approval workflows managed by EXPENSE MANAGER profile users.
       by: model
 object_type: profile
 object_id: null
@@ -84,7 +89,7 @@ relations:
 
 > Profile "EXPENSE MANAGER" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · captioned "Expense Manager" · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Common/Profiles/ExpenseManager.Profile.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · captioned "Expense Manager" · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Common/Profiles/ExpenseManager.Profile.al) · facts from BC29
 
 ## Properties
 
@@ -105,7 +110,8 @@ ExpenseAgent · Microsoft.ExpenseAgent · captioned "Expense Manager" · BC29-30
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Documents Expense Agent setup and configuration in Business Central (model-linked)
+- [Expense Agent Overview for Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview) — possibly related: Documents Expense Agent app enabling employees to manage business expenses and submit reports. (model-linked)
+- [Review and Approve Expense Reports](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports) — possibly related: Documents expense report review and approval workflows managed by EXPENSE MANAGER profile users. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

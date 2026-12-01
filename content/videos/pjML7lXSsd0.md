@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:48:09.176Z"
   flags: []
 generated:
-  at: "2026-11-30T14:55:02.403Z"
+  at: "2026-12-01T01:04:45.805Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -237,7 +237,7 @@ features:
     roadmap_ids:
       - "573255"
   - name: Credit card provider integration
-    status: announced
+    status: preview
     t: 221
     verified: false
     status_source: roadmap
@@ -502,7 +502,7 @@ The demo covers the non-agent path: setup of expense users, categories, subcateg
 | Expense agent with AI-driven categorization | status not stated | [0:44](https://www.youtube.com/watch?v=pjML7lXSsd0&t=44s) |
 | Expense collection and itemization | status not stated, demoed | [1:38](https://www.youtube.com/watch?v=pjML7lXSsd0&t=98s) |
 | Expense approval workflow | preview (roadmap [AI-Driven Approvals](../features/573255.md)), demoed | [3:54](https://www.youtube.com/watch?v=pjML7lXSsd0&t=234s) |
-| Credit card provider integration | announced (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [3:41](https://www.youtube.com/watch?v=pjML7lXSsd0&t=221s) |
+| Credit card provider integration | preview (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [3:41](https://www.youtube.com/watch?v=pjML7lXSsd0&t=221s) |
 | Expense management rules | announced (roadmap [Set expense spend limits in Expense Management](../features/573607.md)), demoed | [5:04](https://www.youtube.com/watch?v=pjML7lXSsd0&t=304s) |
 | Per diem configuration by location | status not stated, demoed | [5:41](https://www.youtube.com/watch?v=pjML7lXSsd0&t=341s) |
 | Expense payment methods | status not stated, demoed | [7:59](https://www.youtube.com/watch?v=pjML7lXSsd0&t=479s) |

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 05112b0bfaea02dd7984e278f233be05e6d8d154cba0946034ab15fc66e9baf0
+  input_hash: 7ab4caf5acc8a7f0249ce6c7cca71bba3a73a8f7d6a7635108148e172b69841f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADynamics365AdminPartner.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADynamics365AdminPartner.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADynamics365AdminPartner.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -46,7 +46,7 @@ links:
     - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
       title: Set Up Expense Agent in Business Central
       label: possibly related
-      why: Documents Expense Agent setup and configuration for administrators.
+      why: Admin partner entitlement; page documents Expense Agent setup and configuration.
       by: model
 object_type: entitlement
 object_id: null
@@ -84,7 +84,7 @@ relations:
 
 > Entitlement "EA - Dynamics 365 Admin - Partner" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADynamics365AdminPartner.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EADynamics365AdminPartner.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -100,7 +100,7 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Documents Expense Agent setup and configuration for administrators. (model-linked)
+- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Admin partner entitlement; page documents Expense Agent setup and configuration. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

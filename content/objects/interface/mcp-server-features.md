@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fec358a410031430618e7b1fa73870da7d6412704d8080df7673bccb99c6dff2
+  input_hash: 2db613a23b783d26717c1a8a15808f009aee50fc173fa9afb73c26bbe13836d5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al
     title: src/System Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -45,12 +45,12 @@ links:
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/mcp-overview
       title: Business Central MCP Server Overview and Setup
       label: possibly related
-      why: Documents MCP Server overview and setup for AI client integration.
+      why: MCP Server Features interface enables AI clients to interact with Business Central through Model Context Protocol standard.
       by: model
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/configure-mcp-server
       title: Configure Business Central MCP Server
       label: possibly related
-      why: Documents configuring MCP Server features for AI agents to access Business Central.
+      why: MCP Server Features interface configuration to enable agents to perform operations on Business Central data.
       by: model
 object_type: interface
 object_id: null
@@ -89,7 +89,7 @@ relations:
 
 > Interface "MCP Server Features" in System Application (System.MCP). 7 public procedures. Introduced in BC29, still in BC30.
 
-System Application · System.MCP · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al) · facts from BC29
+System Application · System.MCP · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al) · facts from BC29
 
 ## Properties
 
@@ -127,8 +127,8 @@ System Application · System.MCP · BC29-30 · [source at 0cf83209](https://gith
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Business Central MCP Server Overview and Setup](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/mcp-overview) — possibly related: Documents MCP Server overview and setup for AI client integration. (model-linked)
-- [Configure Business Central MCP Server](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/configure-mcp-server) — possibly related: Documents configuring MCP Server features for AI agents to access Business Central. (model-linked)
+- [Business Central MCP Server Overview and Setup](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/mcp-overview) — possibly related: MCP Server Features interface enables AI clients to interact with Business Central through Model Context Protocol standard. (model-linked)
+- [Configure Business Central MCP Server](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/configure-mcp-server) — possibly related: MCP Server Features interface configuration to enable agents to perform operations on Business Central data. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

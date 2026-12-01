@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9a1013e993f0bf9363a120e6dcd9dbedbd8ea4c78e2153b5d688ab7c7f96f026
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralPremiumEmbedded.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralPremiumEmbedded.Entitlement.al
     title: src/System Application/App/Entitlements/Dynamics365BusinessCentralPremiumEmbedded.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Premium - Embedded" in System Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-System Application · System.Security.AccessControl · BC23-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralPremiumEmbedded.Entitlement.al) · facts from BC29
+System Application · System.Security.AccessControl · BC23-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralPremiumEmbedded.Entitlement.al) · facts from BC29
 
 ## Across versions
 

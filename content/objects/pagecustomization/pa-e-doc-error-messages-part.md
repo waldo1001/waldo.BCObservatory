@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9ff7664aeef0946a6f56b62b8df6a3debd3519b9d769eeb3c0be0968c6b9d18c
+  input_hash: 5d26528ea6995db5b9fe548ae8f491acac6b446fdf37fee2b1be794b50fee805
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocErrorMessagesPart.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocErrorMessagesPart.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocErrorMessagesPart.PageCust.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -41,6 +41,12 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13361
+  related:
+    - to: https://learn.microsoft.com/dynamics365/business-central/product-error-messages
+      title: Warnings and error messages
+      label: possibly related
+      why: Error messages UI part; Learn page covers error messages and warnings in Business Central.
+      by: model
 object_type: pagecustomization
 object_id: null
 name: PA E-Doc. Error Messages Part
@@ -77,7 +83,7 @@ relations:
 
 > Page customization "PA E-Doc. Error Messages Part" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocErrorMessagesPart.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocErrorMessagesPart.PageCust.al) · facts from BC29
 
 ## Recent changes
 
@@ -87,6 +93,12 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209
 
 - Present in: BC29-30
 - Changed (declaration) in: none
+
+## Possibly related
+
+No source states these links: they share an object, a model read them, or a person found the same subject.
+
+- [Warnings and error messages](https://learn.microsoft.com/dynamics365/business-central/product-error-messages) — possibly related: Error messages UI part; Learn page covers error messages and warnings in Business Central. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

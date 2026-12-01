@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9ac4704aaf3fd4174ba3aeb9c81a81de415d1e0dea116ac158f5ed930120fb0f
@@ -803,7 +803,7 @@ Items per quarter, oldest first:
 - [Calculate withholding tax automatically in expense reports](../features/573304.md): Expense Agent, in preview, GA 2027-04, 2 videos
 - [Carry subcontracting instructions into purchase orders](../features/573345.md): Supply Chain Management, generally available, GA 2026-10, 2 videos
 - [Create expense reports per trip automatically](../features/573257.md): Expense Agent, in preview, GA 2026-11, 2 videos
-- [Create expenses from credit card feeds](../features/573256.md): Expense Agent, announced, GA 2026-12, 2 videos
+- [Create expenses from credit card feeds](../features/573256.md): Expense Agent, in preview, GA 2026-12, 2 videos
 - [Cross-environment Master Data Management](../features/573613.md): Finance, in preview, GA 2027-01, 2 videos
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 2 videos
 - [Profile slow Business Central sessions with AI agents](../features/573335.md): Development, generally available, GA 2026-10, 2 videos
@@ -834,7 +834,7 @@ Items per quarter, oldest first:
 - [Design document reports with the updated Word add-in](../features/573328.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 - [Design header/footer layouts for document reports with the updated Word add-in](../features/573331.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 - [Discover objects in connected Business Central environments](../features/573339.md): Development, generally available, GA 2026-10, 1 video
-- [Enable approving limits and alternate approvers when primary is not available](../features/573605.md): Expense Agent, announced, GA 2027-02, 1 video
+- [Enable approving limits and alternate approvers when primary is not available](../features/573605.md): Expense Agent, in preview, GA 2027-02, 1 video
 - [Enable SAF-T audit file format](../features/573619.md): Austria, in preview, GA 2027-04, 1 video
 - [Enable SAF-T audit file format](../features/573620.md): Iceland, in preview, GA 2027-04, 1 video
 - [Evolve AL interfaces with default implementations](../features/573352.md): Development, generally available, GA 2026-10, 1 video

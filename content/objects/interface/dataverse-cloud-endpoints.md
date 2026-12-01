@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 915971181f9d8db662f2b9a443bea57d2725505dbf438ab946f4cefc94a46e61
+  input_hash: 7b2f5e912c68cc2bb20021f54d4e108e65ef53618cb38a8136abeabfe7621778
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Layers/W1/BaseApp/Integration/Dataverse/DataverseCloudEndpoints.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Layers/W1/BaseApp/Integration/Dataverse/DataverseCloudEndpoints.Interface.al
     title: src/Layers/W1/BaseApp/Integration/Dataverse/DataverseCloudEndpoints.Interface.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -46,7 +46,12 @@ links:
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/administration-custom-cds-integration
       title: Customizing an integration with Microsoft Dataverse
       label: possibly related
-      why: Documents Dataverse integration for synchronizing data between Business Central and Dataverse.
+      why: Covers customizing Dataverse integration including required interfaces and mappings.
+      by: model
+    - to: https://learn.microsoft.com/dynamics365/business-central/admin-common-data-service
+      title: Integrate with Microsoft Dataverse via data sync
+      label: possibly related
+      why: Documents Dataverse integration setup and cloud endpoints configuration for Business Central.
       by: model
 object_type: interface
 object_id: null
@@ -86,7 +91,7 @@ relations:
 
 > Interface "Dataverse Cloud Endpoints" in Base Application (Microsoft.Integration.Dataverse). 4 public procedures. Introduced in BC29, still in BC30, changed in BC30.
 
-Base Application · Microsoft.Integration.Dataverse · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Layers/W1/BaseApp/Integration/Dataverse/DataverseCloudEndpoints.Interface.al) · facts from BC29
+Base Application · Microsoft.Integration.Dataverse · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Layers/W1/BaseApp/Integration/Dataverse/DataverseCloudEndpoints.Interface.al) · facts from BC29
 
 ## Properties
 
@@ -120,7 +125,8 @@ Base Application · Microsoft.Integration.Dataverse · BC29-30 · [source at 0cf
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Customizing an integration with Microsoft Dataverse](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/administration-custom-cds-integration) — possibly related: Documents Dataverse integration for synchronizing data between Business Central and Dataverse. (model-linked)
+- [Customizing an integration with Microsoft Dataverse](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/administration-custom-cds-integration) — possibly related: Covers customizing Dataverse integration including required interfaces and mappings. (model-linked)
+- [Integrate with Microsoft Dataverse via data sync](https://learn.microsoft.com/dynamics365/business-central/admin-common-data-service) — possibly related: Documents Dataverse integration setup and cloud endpoints configuration for Business Central. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

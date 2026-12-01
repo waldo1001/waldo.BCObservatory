@@ -6,13 +6,13 @@
   "systems_joined": [],
   "summary": "Documentation and skill examples added to clarify that external business event notifications are sent only after commit and are lost on rollback, with new examples for the events review skill covering BC 22.",
   "key_points": [
-    "External business event notifications require a commit to be sent; they are not sent on rollback",
-    "Documentation clarifies this behavior does not require an unconditional commit or special flags for normal event raises",
-    "Added illustrative good and bad practice examples showing proper external business event handling",
-    "Events review skill now discovers and evaluates ExternalBusinessEvent attribute patterns",
-    "Examples include BC 22 context, as the feature requires runtime 11.0 or later"
+    "External business event notifications are sent only after commit and are lost on rollback",
+    "Reviewers should not require an unconditional commit or flag normal transactional raises of these events",
+    "Adds illustrative good and bad AL examples",
+    "The events review skill now discovers ExternalBusinessEvent",
+    "Both examples are added to the review evaluation fixtures with BC 22 context, since the attribute needs runtime 11.0"
   ],
-  "change_kind": "feature",
+  "change_kind": "other",
   "behavior_change": false,
   "breaking": false,
   "obsoletions": [],

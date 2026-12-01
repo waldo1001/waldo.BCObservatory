@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:15.642Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -227,7 +227,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#213 knowledge(events): database trigger setup flags may only be set to true](../../../../changes/bcquality/213.md) (code change): "subscribers to GetDatabaseTableTriggerSetup should only set the shared trigger flags to true"
 - [#223 knowledge(data-modeling): code that calculates a unit price rounds it to the currency's Unit-Amount Rounding Precision](../../../../changes/bcquality/223.md) (code change): "Subscribers that handle OnUpdateUnitPriceOnBeforeFindPrice or OnUpdateDirectUnitCostOnBeforeFindPrice"
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../../changes/bcquality/281.md) (code change): "subscribers never break at any position; the only exception is callers"
-- [#289 workflow-library-registration](../../../../changes/bcquality/289.md) (code change): "register custom workflow events, responses, and table relations"
+- [#289 workflow-library-registration](../../../../changes/bcquality/289.md) (code change): "custom workflow events, responses and table relations should be registered through the workflow library"
 - [#98 Add P0 event and interface compatibility knowledge](../../../../changes/bcquality/98.md) (code change): "Event parameter compatibility rules clarified: local/internal subscribers bind by name"
 - [Obsoleted and “no longer invoked” events in v26 Business Central](../../../../posts/waldo-be/317951.md) (community post): "82 obsoleted events from the legacy invoice posting system"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "Event subscribers can hook into OnBeforeSaveReportAsPDF and OnBeforeSaveAttachment to modify the standard behavior"

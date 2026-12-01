@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 666331981def201576f76165eca20d993e81f0d4011fadcf166657de01342faf
+  input_hash: 06c571799115eaf90e420690e5c8c7212869a80870ff8326dbe8c2f9b59d52d1
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EAMicrosoft365Teams.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EAMicrosoft365Teams.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EAMicrosoft365Teams.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -42,15 +42,10 @@ links:
   changes:
     - change/bcapps/9859
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
-      title: Expense Agent Overview in Business Central
+    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
+      title: Set Up Expense Agent in Business Central
       label: possibly related
-      why: Expense Agent overview documents Teams users' access to expense submission and management.
-      by: model
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app
-      title: Use the Expense Agent Mobile App (preview)
-      label: possibly related
-      why: Mobile app documentation covers Teams users' expense capture and submission capabilities.
+      why: Setup of Expense Agent including Teams communication channels.
       by: model
 object_type: entitlement
 object_id: null
@@ -88,7 +83,7 @@ relations:
 
 > Entitlement "EA - Microsoft 365 Teams" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EAMicrosoft365Teams.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EAMicrosoft365Teams.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -103,8 +98,7 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Expense Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent) — possibly related: Expense Agent overview documents Teams users' access to expense submission and management. (model-linked)
-- [Use the Expense Agent Mobile App (preview)](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app) — possibly related: Mobile app documentation covers Teams users' expense capture and submission capabilities. (model-linked)
+- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Setup of Expense Agent including Teams communication channels. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

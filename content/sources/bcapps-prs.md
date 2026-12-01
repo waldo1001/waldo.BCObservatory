@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1482 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1486 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 4ad7613800650c1ecbba677396ab618b41f4194b7839be4ffa552d06fc9c4eb4
+  input_hash: fc5358961966b71f216861c673fb3ccd07862ee3e628a47422ed7276262c2fd6
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1517,51 +1517,55 @@ links:
     - change/bcapps/14427
     - change/bcapps/14358
     - change/bcapps/14540
+    - change/bcapps/14614
+    - change/bcapps/14638
+    - change/bcapps/13479
+    - change/bcapps/14574
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1482
+item_count: 1486
 footprint:
   systems:
     - id: development
       weight: 665
     - id: finance
-      weight: 578
+      weight: 580
     - id: integration
       weight: 449
     - id: inventory
-      weight: 288
+      weight: 290
     - id: sales
-      weight: 264
+      weight: 265
     - id: manufacturing
       weight: 214
   topics:
     - id: bc30
-      weight: 1343
+      weight: 1345
     - id: main
-      weight: 1343
+      weight: 1345
     - id: fix
-      weight: 930
+      weight: 934
     - id: feature
       weight: 413
     - id: bc29
-      weight: 139
+      weight: 141
     - id: releases/29.x
-      weight: 139
+      weight: 141
     - id: refactor
       weight: 58
     - id: performance
       weight: 39
     - id: codeunit gen. jnl.-post line
-      weight: 30
+      weight: 31
     - id: other
       weight: 24
   objects:
     - id: codeunit Gen. Jnl.-Post Line
-      weight: 36
+      weight: 37
     - id: page Expense Agent Setup Wizard
       weight: 27
     - id: table Expense Report Header
@@ -1591,7 +1595,7 @@ last_item: "2026-11-30"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1482 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1486 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1599,15 +1603,15 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (665) | bc30 (1343) | codeunit Gen. Jnl.-Post Line (36) |
-| finance (578) | main (1343) | page Expense Agent Setup Wizard (27) |
-| integration (449) | fix (930) | table Expense Report Header (24) |
-| inventory (288) | feature (413) | table Expense Report Line (22) |
-| sales (264) | bc29 (139) | codeunit Expense Report-Post (20) |
-| manufacturing (214) | releases/29.x (139) | permissionset Expense Agent - Objects (20) |
+| development (665) | bc30 (1345) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (580) | main (1345) | page Expense Agent Setup Wizard (27) |
+| integration (449) | fix (934) | table Expense Report Header (24) |
+| inventory (290) | feature (413) | table Expense Report Line (22) |
+| sales (265) | bc29 (141) | codeunit Expense Report-Post (20) |
+| manufacturing (214) | releases/29.x (141) | permissionset Expense Agent - Objects (20) |
 |  | refactor (58) | permissionset Expense Management - Objects (20) |
 |  | performance (39) | table Expense Agent Setup (20) |
-|  | codeunit gen. jnl.-post line (30) | table Expense (19) |
+|  | codeunit gen. jnl.-post line (31) | table Expense (19) |
 |  | other (24) | table Purchase Line (19) |
 |  |  | page Expense Agent Setup (18) |
 |  |  | table Sales Line (18) |
@@ -1617,10 +1621,14 @@ last_item: "2026-11-30"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 600
+- 2026-Q4: **************************************** 604
 
 ## Most recent
 
+- [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../changes/bcapps/14574.md) (2026-11-30)
+- [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../changes/bcapps/13479.md) (2026-11-30)
+- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../changes/bcapps/14638.md) (2026-11-30)
+- [#14614 Honor subscriber-provided vendor email body report selections](../changes/bcapps/14614.md) (2026-11-30)
 - [#14540 Add read-only troubleshooting session pages](../changes/bcapps/14540.md) (2026-11-30)
 - [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](../changes/bcapps/14358.md) (2026-11-30)
 - [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../changes/bcapps/14427.md) (2026-11-30)
@@ -1637,9 +1645,5 @@ Items per quarter, oldest first:
 - [#14500 Adding "Description 2" when available under ram:Description](../changes/bcapps/14500.md) (2026-11-27)
 - [#13885 [Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line](../changes/bcapps/13885.md) (2026-11-27)
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../changes/bcapps/14579.md) (2026-11-27)
-- [#14534 Fix Sales FR feature activation data migration](../changes/bcapps/14534.md) (2026-11-27)
-- [#14448 [main] Fix ELSTER UStVA 2026 XML export](../changes/bcapps/14448.md) (2026-11-27)
-- [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../changes/bcapps/14284.md) (2026-11-27)
-- [#14623 Allow agent eval suites to run on a selected model from UI](../changes/bcapps/14623.md) (2026-11-27)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

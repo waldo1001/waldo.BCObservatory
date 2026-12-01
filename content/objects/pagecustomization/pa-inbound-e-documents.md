@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1861c4e9443639e4e4f6c72e17f69d1ad84a9aa51e7362b8a81079a1113697ea
+  input_hash: da131bfa800c32ead7249fcd7afd18db6bda97c748ed6a90d67d073d98d0bcc8
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -41,6 +41,17 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13361
+  related:
+    - to: https://learn.microsoft.com/dynamics365/business-central/payables-agent
+      title: Payables Agent Overview in Business Central
+      label: possibly related
+      why: Inbound e-documents processing; Learn page describes Payables Agent extracts e-document data from email.
+      by: model
+    - to: https://learn.microsoft.com/dynamics365/business-central/supervise-agent-tasks
+      title: Supervise Agent Activities in Business Central
+      label: possibly related
+      why: Agent activities supervision UI; Learn page covers supervising autonomous agents' work.
+      by: model
 object_type: pagecustomization
 object_id: null
 name: PA Inbound E-Documents
@@ -77,7 +88,7 @@ relations:
 
 > Page customization "PA Inbound E-Documents" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al) · facts from BC29
 
 ## Recent changes
 
@@ -87,6 +98,13 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209
 
 - Present in: BC29-30
 - Changed (declaration) in: none
+
+## Possibly related
+
+No source states these links: they share an object, a model read them, or a person found the same subject.
+
+- [Payables Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/payables-agent) — possibly related: Inbound e-documents processing; Learn page describes Payables Agent extracts e-document data from email. (model-linked)
+- [Supervise Agent Activities in Business Central](https://learn.microsoft.com/dynamics365/business-central/supervise-agent-tasks) — possibly related: Agent activities supervision UI; Learn page covers supervising autonomous agents' work. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

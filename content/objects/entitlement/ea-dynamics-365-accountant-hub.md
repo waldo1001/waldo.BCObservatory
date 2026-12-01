@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9bbf1be12dc61f5c45d5c7632b3ecebfbbecd70adccc72ae47909d4413ce990a
+  input_hash: b83ff7c938f44dc972a1d07cba82977be08fbf9bbfc7b332c2376b2bb57f1b36
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365AccountantHub.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365AccountantHub.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365AccountantHub.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -45,12 +45,12 @@ links:
     - to: https://learn.microsoft.com/dynamics365/business-central/finance-accounting
       title: Accountant experiences in Business Central
       label: possibly related
-      why: Documents accountant role center access and accountant experiences in Business Central.
+      why: Accountant Hub entitlement; page documents accountant role center and experiences.
       by: model
-    - to: https://learn.microsoft.com/dynamics365/business-central/company-hub
-      title: Manage Work Across Multiple Companies in the Company Hub
+    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports
+      title: Review and Approve Expense Reports
       label: possibly related
-      why: Documents company hub for managing work across multiple Business Central companies.
+      why: Accountant Hub entitlement; page documents expense report review and approval workflows.
       by: model
 object_type: entitlement
 object_id: null
@@ -88,7 +88,7 @@ relations:
 
 > Entitlement "EA - Dynamics 365 - Accountant Hub" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365AccountantHub.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365AccountantHub.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -103,8 +103,8 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Accountant experiences in Business Central](https://learn.microsoft.com/dynamics365/business-central/finance-accounting) — possibly related: Documents accountant role center access and accountant experiences in Business Central. (model-linked)
-- [Manage Work Across Multiple Companies in the Company Hub](https://learn.microsoft.com/dynamics365/business-central/company-hub) — possibly related: Documents company hub for managing work across multiple Business Central companies. (model-linked)
+- [Accountant experiences in Business Central](https://learn.microsoft.com/dynamics365/business-central/finance-accounting) — possibly related: Accountant Hub entitlement; page documents accountant role center and experiences. (model-linked)
+- [Review and Approve Expense Reports](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports) — possibly related: Accountant Hub entitlement; page documents expense report review and approval workflows. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

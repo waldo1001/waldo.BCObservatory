@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics
 type: topic
 title: Fixed assets analytics
-summary: Fixed assets analytics in Business Central covers how to analyze asset data through ad-hoc Data Analysis, financial reports, KPIs, standard reports, and built-in tools for disposal, insurance, maintenance, budgeting and reclassification. It answers which report or tool to use and what each shows.
+summary: "Fixed assets analytics in Business Central: ad-hoc data analysis, financial reports and KPIs, built-in on-screen tools, standard reports, and legacy reports being removed. It answers which tool or report to use for asset values, depreciation, acquisitions, insurance, maintenance and budgets."
 tier: official
 language: en
 system: fixed-assets
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.751Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 2822fc68a6d8c172492ce69853d8997ec1910daef5b2e08a3072dd91783498c3
+  input_hash: 55768c12c31acd074ce62a0be8616a4d7643d66e32d9a2642fc026c563ed59a6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ad-hoc-analysis-fa
@@ -391,27 +391,27 @@ narrative: generated
 
 # Fixed assets analytics
 
-> Fixed assets analytics in Business Central covers how to analyze asset data through ad-hoc Data Analysis, financial reports, KPIs, standard reports, and built-in tools for disposal, insurance, maintenance, budgeting and reclassification. It answers which report or tool to use and what each shows.
+> Fixed assets analytics in Business Central: ad-hoc data analysis, financial reports and KPIs, built-in on-screen tools, standard reports, and legacy reports being removed. It answers which tool or report to use for asset values, depreciation, acquisitions, insurance, maintenance and budgets.
 
-Path: [Business functionality](../../business-functionality.md) > [Fixed assets](../fixed-assets.md) > Fixed assets analytics · tier official · system fixed-assets · narrative reviewed (checked by Opus)
+Path: [Business functionality](../../business-functionality.md) > [Fixed assets](../fixed-assets.md) > Fixed assets analytics · tier official · system fixed-assets · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This area explains the ways to analyze fixed assets data in Business Central. The overview page, Fixed Assets Analytics and Reporting, lists the options: financial reports, KPIs, data analysis on list pages, Open in Excel, dimensions analysis and company consolidation, plus built-in reports and on-screen tools for acquisitions, depreciation, insurance and budgets.
+Fixed assets analytics covers the ways to examine fixed asset data in Business Central. The overview page explains the options: financial reports, KPIs, ad-hoc analysis, built-in reports and on-screen analytics tools. These help track acquisitions, depreciation, insurance and budgets. It also mentions Open in Excel, dimensions analysis and company consolidation.
 
-A separate page covers ad-hoc analysis. The Data Analysis feature works directly from the FA Ledger Entries and General Ledger Entries list pages, without running a report. It offers Analysis Mode and Pivot Mode with customizable tabs, so you can track asset values and depreciation changes interactively.
+For quick, interactive work, the ad-hoc analysis page describes the Data Analysis feature on the FA Ledger Entries and General Ledger Entries list pages. You can use Analysis Mode and Pivot Mode to track asset values and depreciation changes without running a report.
 
-Three subtopics sit below. Built-in tools cover disposing, insuring, maintaining, budgeting and reclassifying assets. Fixed assets reports is the reference for the standard reports. Legacy reports lists three reports scheduled for removal. Start with the overview page, then go to the reports reference to pick a report.
+The subtopics go deeper. The built-in tools cover disposing or retiring, insuring, maintaining, budgeting and reclassifying assets. The reports subtopic is a reference for the standard reports. The legacy subtopic lists three reports that will be removed. Start with the overview page, then pick the subtopic that fits the task.
 
 ## Key points
 
-- Data Analysis works from the FA Ledger Entries and General Ledger Entries list pages, with no report run needed.
-- Analysis Mode and Pivot Mode allow interactive analysis with customizable tabs and pivot tables.
-- The overview also names financial reporting, KPIs, Open in Excel, dimensions analysis and company consolidation as analysis options.
-- Built-in tools (5 pages) cover disposal or retirement, insurance, maintenance, budgeting, and transferring, splitting or combining assets.
-- Fixed assets reports (23 pages) cover asset values, depreciation, acquisitions, G/L reconciliation, insurance, maintenance and journal checks, with filters and setup needs.
-- Legacy reports Fixed Asset Projected Value, Transaction Details and Value Analysis are obsolete from version 28.0 and will be removed.
-- Excel report replacements are the successors to the legacy reports.
+- Data Analysis on FA Ledger Entries and General Ledger Entries list pages gives ad-hoc analysis without running reports, with Analysis Mode and Pivot Mode.
+- The overview lists the analysis options: financial reports, KPIs, ad-hoc analysis, built-in reports, on-screen tools, Open in Excel, dimensions analysis and company consolidation.
+- Built-in tools cover posting disposals or retirements, insurance coverage, maintenance cost tracking, budgeting, and transferring, splitting or combining assets.
+- The fixed assets reports subtopic has 23 reference pages. It covers asset values, depreciation, acquisitions, G/L reconciliation, insurance, maintenance and journal checks.
+- The report pages say which filters or setup each report needs.
+- Fixed Asset Projected Value and Fixed Asset Transaction Details are marked obsolete from version 28.0, with Excel report replacements.
+- Fixed Asset Value Analysis is labeled legacy and references version 28.0, but no replacement is named.
 
 ## Subtopics
 

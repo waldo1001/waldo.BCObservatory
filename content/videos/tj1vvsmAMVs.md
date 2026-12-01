@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:45:29.292Z"
   flags: []
 generated:
-  at: "2026-11-01T00:41:18.124Z"
+  at: "2026-12-01T01:04:45.805Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -211,21 +211,21 @@ features:
     roadmap_ids:
       - "573254"
   - name: Credit Card Feeds Manual Upload
-    status: announced
+    status: preview
     t: 194
     verified: true
     status_source: roadmap
     roadmap_ids:
       - "573256"
   - name: Reactive Credit Card Expense Creation
-    status: announced
+    status: preview
     t: 248
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573256"
   - name: Proactive Credit Card Reconciliation
-    status: announced
+    status: preview
     t: 275
     verified: false
     status_source: roadmap
@@ -390,9 +390,9 @@ The main functional areas are mileage handling, credit card feeds, AI-driven tra
 |---|---|---|---|
 | Improved Mileage Handling with Period-Based Rates | preview (roadmap [Add date ranges and vehicle types in your mileage calculation](../features/573254.md)) | [1:50](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=110s) |  |
 | Vehicle Type-Specific Mileage Rates | preview (roadmap [Add date ranges and vehicle types in your mileage calculation](../features/573254.md)) | [2:27](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=147s) |  |
-| Credit Card Feeds Manual Upload | announced (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [3:14](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=194s) | "it will not be available from October, it will be available from December, so 2029.2." ([3:29](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=209s)) |
-| Reactive Credit Card Expense Creation | announced (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [4:08](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=248s) |  |
-| Proactive Credit Card Reconciliation | announced (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [4:35](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=275s) |  |
+| Credit Card Feeds Manual Upload | preview (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [3:14](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=194s) | "it will not be available from October, it will be available from December, so 2029.2." ([3:29](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=209s)) |
+| Reactive Credit Card Expense Creation | preview (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [4:08](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=248s) |  |
+| Proactive Credit Card Reconciliation | preview (roadmap [Create expenses from credit card feeds](../features/573256.md)) | [4:35](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=275s) |  |
 | AI-Driven Travel Expense Policy Compliance | preview (roadmap [AI-Driven Approvals](../features/573255.md)), demoed | [5:00](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=300s) |  |
 | Policy Flagging for Non-Compliant Expenses | preview (roadmap [AI-Driven Approvals](../features/573255.md)), demoed | [6:18](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=378s) |  |
 | Enhanced Approval History and Audit Trail | announced | [7:01](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=421s) | "it will come gradually from October to December, but all these features will be in next 2 months." ([7:39](https://www.youtube.com/watch?v=tj1vvsmAMVs&t=459s)) |

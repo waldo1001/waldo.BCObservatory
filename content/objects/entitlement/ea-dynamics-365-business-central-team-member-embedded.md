@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 6777f536552c59ced0a343c20b528540eab89174e24cf41837b2b6f08228deff
+  input_hash: 46e43aefac908126948a36460b24e71451def3f6899c05d01752b26cdbdff6b7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralTeamMemberEmbedded.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralTeamMemberEmbedded.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralTeamMemberEmbedded.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -42,15 +42,10 @@ links:
   changes:
     - change/bcapps/9859
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
-      title: Expense Agent Overview in Business Central
-      label: possibly related
-      why: Expense Agent overview covers embedded Team Member access to expense features.
-      by: model
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/licensing
       title: Licensing in Business Central
       label: possibly related
-      why: Licensing page explains embedded Team Member plan entitlements in Business Central.
+      why: Documents Team Member embedded licensing entitlements.
       by: model
 object_type: entitlement
 object_id: null
@@ -88,7 +83,7 @@ relations:
 
 > Entitlement "EA - Dynamics 365 Business Central Team Member - Embedded" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralTeamMemberEmbedded.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralTeamMemberEmbedded.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -103,8 +98,7 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Expense Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent) — possibly related: Expense Agent overview covers embedded Team Member access to expense features. (model-linked)
-- [Licensing in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/licensing) — possibly related: Licensing page explains embedded Team Member plan entitlements in Business Central. (model-linked)
+- [Licensing in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/licensing) — possibly related: Documents Team Member embedded licensing entitlements. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

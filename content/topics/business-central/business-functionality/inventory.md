@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/inventory
 type: topic
 title: Inventory
-summary: Inventory in Business Central covers item setup, categories and attributes, variants, item tracking, counting and adjusting stock, transfers, reservations, availability, BOMs and responsibility centers. It answers how-to questions on managing items and stock, plus where to find inventory analytics and reports.
+summary: Inventory in Business Central covers item setup, categories and attributes, variants, item tracking, counting and adjusting stock, reservations, transfers, availability, bills of material and responsibility centers. It answers how-to questions on registering and maintaining items and controlling stock. A subtopic covers inventory analytics.
 tier: official
 language: en
 system: inventory
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-20T01:01:29.535Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 54224a46c2ddb2f744b3fa65a6f02959f61b4eb630ed739ac18a7f5479d869b7
+  input_hash: 5630ed2be8624893a9e843bcc50a74c852e2ae001458699a5efdb767588ea551
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-abc-analysis
@@ -429,6 +429,7 @@ links:
   videos:
     - video/198d9piIoE0
     - video/64_cQzp8BP4
+    - video/q9Q1fOA0818
     - video/sqjb_gsXqM8
   posts:
     - post/duiliotacconi-com/1457
@@ -473,7 +474,7 @@ children:
 coverage:
   learn: 75
   code: 101
-  video: 3
+  video: 4
   blog: 12
   guideline: 0
 bc_forms:
@@ -586,28 +587,28 @@ narrative: generated
 
 # Inventory
 
-> Inventory in Business Central covers item setup, categories and attributes, variants, item tracking, counting and adjusting stock, transfers, reservations, availability, BOMs and responsibility centers. It answers how-to questions on managing items and stock, plus where to find inventory analytics and reports.
+> Inventory in Business Central covers item setup, categories and attributes, variants, item tracking, counting and adjusting stock, reservations, transfers, availability, bills of material and responsibility centers. It answers how-to questions on registering and maintaining items and controlling stock. A subtopic covers inventory analytics.
 
-Path: [Business functionality](../business-functionality.md) > Inventory · tier official · system inventory · narrative reviewed (checked by Opus)
+Path: [Business functionality](../business-functionality.md) > Inventory · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This area describes how to register and maintain the goods and services a business trades, and how to control the stock of those items. Core pages cover item cards, item templates, catalog items, item references, variants, categories, attributes and marketing text (which Copilot can suggest). Related pages cover blocking items or variants from sales, purchasing, service and production.
+This section explains how to set up and run inventory in Business Central. It starts with item cards for goods or services, then covers organizing items with categories, attributes, variants, item references, catalog items and bills of material. Copilot can suggest marketing text for items.
 
-Stock handling is covered by pages on counting and adjusting inventory (physical inventory orders, recordings, journals, cycle counting), transferring items between locations, reserving items, and getting an availability overview. Item tracking is covered in three steps: set up tracking codes for serial, lot and package numbers, track items through transactions, then trace them through posted entries. Bills of material and responsibility centers are covered for assembly, production and organizational needs.
+Day-to-day pages cover tracking and controlling stock: serial, lot and package tracking and tracing, reservations, blocking items, transfers between locations, availability overviews, and physical counting and adjustments. Responsibility centers help organize operations across areas and locations.
 
-Start with "Managing inventory" for the overall picture, then "Create item cards for goods or services". The Inventory analytics subtopic (56 pages) covers Power BI apps, built-in inventory and warehouse reports, legacy reports and ad-hoc analysis of item ledger entries.
+Start with "Managing inventory" for the overall picture and "Create item cards for goods or services" for setup. The Inventory analytics subtopic covers Power BI apps, built-in and legacy reports, and analysis of item ledger entries.
 
 ## Key points
 
-- Item cards define item type (inventory, non-inventory, service), costing method, templates, substitutions, pricing, replenishment, vendors and warehouse settings.
-- Copilot can suggest marketing text for items, with options for tone, format, length and emphasis; text can also be written manually.
-- Items can be organized with categories (including parent categories) and attributes, which are inherited and can be used to filter items, including for web shop searches.
-- Variants track sizes, colors or configurations under one item, with variant attributes, pictures, translations, item references and stockkeeping units.
-- Item tracking codes support serial, lot and package numbers, with expiration date rules, warranty date formulas and warehouse tracking toggles; Item Tracing and Find Entries trace them through posted transactions.
-- Physical inventory is counted with physical inventory orders and recordings, or with journals that support cycle counting and expected quantity calculation.
-- Transfers use transfer orders or item reclassification journals, with direct transfers, optional in-transit locations, undo shipment and batch posting via job queue.
-- Items or variants can be blocked for sales, purchasing, service or production, and items can be reserved on sales, purchase, service, assembly, transfer and production orders.
+- Item cards represent goods or services, with item types (inventory, non-inventory, service), costing methods, templates, substitutions, pricing and replenishment settings.
+- Items can be organized with categories (including parent categories) and item attributes, which support filtering and web shop searches.
+- Product variants track sizes, colors or configurations under one item, with variant attributes, pictures, translations and stockkeeping units.
+- Item tracking codes set up serial, lot and package tracking, with expiration dates, warranty formulas and warehouse tracking; Item Tracing and Find Entries trace tracked items through posted transactions.
+- Inventory counts use physical inventory orders and recordings or journals, with cycle counting and adjustment bins.
+- Items can be reserved for sales, purchase, service, assembly, transfer and production orders, including auto reserve and bulk reservations.
+- Transfer orders or reclassification journals move stock between locations, with direct transfers and optional in-transit tracking.
+- Items or variants can be blocked from sales, purchasing, service or production; bills of material come as assembly BOMs and production BOMs; Copilot can draft item marketing text.
 
 ## Subtopics
 
@@ -684,6 +685,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish between positive and negative adjustments created from Item Journals"
 - [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../videos/198d9piIoE0.md) (video): "Reservation Worksheet and Fulfillment Suggestions"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
+- [Microsoft Dynamics 365 Business Central](../../../videos/q9Q1fOA0818.md) (video): "inventory management; power platform; microsoft 365 integration; compliance"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Item Variants with Pictures and Attributes"
 
 ## Business Central pages and reports

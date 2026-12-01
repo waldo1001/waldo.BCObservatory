@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T00:47:23.059Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -359,6 +359,7 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/summarize-preview
   localizations: []
   videos:
+    - video/JBGuaqk5nXk
     - video/q0TxpWfm9rc
     - video/xJ8gYzvWnTI
   posts:
@@ -393,7 +394,7 @@ children:
 coverage:
   learn: 55
   code: 35
-  video: 2
+  video: 3
   blog: 1
   guideline: 0
 bc_forms:
@@ -496,6 +497,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13469 [SOA] Do not show duplicate-contact notification on outgoing email](../../changes/bcapps/13469.md) (code change): "Sales Order Agent no longer displays the duplicate-contact notification"
 - [#13495 Migrate SOA auxiliary calls to GPT-5.6 and refine date-filter handling](../../changes/bcapps/13495.md) (code change): "Sales Order Agent now uses GPT-5.6 Ceres instead of GPT-4.1"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
+- [What's New: Copilot for Sustainability (2025 release wave 1)](../../videos/JBGuaqk5nXk.md) (video): "Calculate CO2 copilot action; Automated emission factor suggestions"
 - [What's New: Enhancements to Copilot Summaries (2025 release wave 2)](../../videos/q0TxpWfm9rc.md) (video): "Developer Configuration for Summarization; Enhanced Fields for Richer Insights"
 - [What's New: Business Central User Experience and Productivity (2026 release wave 1)](../../videos/xJ8gYzvWnTI.md) (video): "agent task pane; sales order agent; payables agent; review bar"
 

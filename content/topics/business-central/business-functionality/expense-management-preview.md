@@ -2,20 +2,20 @@
 id: topic/business-central/business-functionality/expense-management-preview
 type: topic
 title: Expense management (preview)
-summary: Expense management (preview) in Business Central covers how employees submit work-related expenses, manually or with the AI-powered Expense Agent, and how they are approved, posted and reimbursed. It answers questions on setup, daily use, how the agent works, and troubleshooting.
+summary: Expense management (preview) in Business Central covers how employees submit work-related expenses for reimbursement, manually or through the AI-powered Expense Agent. It answers questions on setup, daily expense work, Expense Agent behavior and use, and troubleshooting.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.782Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 6e437465887144dec4fac07b8dc1537d8f2c888b02b23c3960812eccd6b43dc7
+  input_hash: 8c1fb9db06438f13928f41e7279d06c7baaba0ae938a7b4dde122ac99e3c9e6c
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports
@@ -329,28 +329,28 @@ narrative: generated
 
 # Expense management (preview)
 
-> Expense management (preview) in Business Central covers how employees submit work-related expenses, manually or with the AI-powered Expense Agent, and how they are approved, posted and reimbursed. It answers questions on setup, daily use, how the agent works, and troubleshooting.
+> Expense management (preview) in Business Central covers how employees submit work-related expenses for reimbursement, manually or through the AI-powered Expense Agent. It answers questions on setup, daily expense work, Expense Agent behavior and use, and troubleshooting.
 
-Path: [Business functionality](../business-functionality.md) > Expense management (preview) · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Business functionality](../business-functionality.md) > Expense management (preview) · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Expense management lets employees submit work-related expenses for reimbursement. They can enter expenses manually or use the AI-powered Expense Agent. The area supports approval workflows, VAT calculation and reclaim, per diem and mileage allowances, and travel requests.
+Expense management lets employees submit work-related expenses for reimbursement, either by manual entry or through the AI-powered Expense Agent. It supports approval workflows, VAT calculation and reclaim, per diem and mileage allowances, and travel requests. Expense reports can be posted to the general ledger and reimbursed.
 
-The pages are split by task. The overview page introduces the concepts. One subtopic covers setup: activating Expense Agent, categories, rules and AI policies, users and teams, approvers, mileage rates and per diem. Two subtopics cover daily use: one for working with expenses in Business Central (reports, travel requests, approval, posting, reimbursement) and one for working with Expense Agent (receipt and mileage capture, review, approval, mobile app). A fourth subtopic explains what the agent does, how it handles email, how policy compliance works, and responsible AI considerations.
+The pages fit together by role and task. Administrators start with "Set up expense management" to activate Expense Agent and configure categories, rules, AI policies, expense users and teams, approvers, mileage rates, and per diem allowances. Employees, managers, and accountants then use "Work with expenses in Business Central" for the full flow from recording to posting and reimbursement. "Work with Expense Agent" covers receipt and mileage capture, review, reports, travel requests, approval, and the iOS and Android mobile app (preview).
 
-Start with the overview, then read the Understand Expense Agent pages if you plan to use the agent. Next, follow the setup pages before employees submit anything. The troubleshooting page covers sign-in, receipt uploads, policy violations, travel requests, validation failures and email processing.
+For background, "Understand Expense Agent" explains what the agent does, how it handles email, how policy compliance works, and responsible AI considerations. A troubleshooting page covers sign-in, receipt uploads, policy violations, travel requests, per diem, posting, email processing, and validation failures. Start with the overview page, then setup.
 
 ## Key points
 
-- The feature is in preview, and employees can submit expenses manually or through Expense Agent.
-- Expense Agent scans receipts, extracts data, categorizes expenses and drafts expense reports for review.
-- Setup covers agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates and per diem allowances.
-- Expense reports go through approval, then are posted to the general ledger and employees are reimbursed. Travel requests can also be created and approved.
-- VAT calculation and reclaim, per diem and mileage allowances are supported.
-- Expense Agent has a mobile app (preview) for employees and approvers.
-- The Understand section covers email handling, policy compliance and responsible AI considerations.
-- A troubleshooting page covers sign-in, receipt uploads, policy violations, travel requests, per diem, posting and email processing.
+- Expense management is in preview and supports manual entry or AI-powered Expense Agent submission.
+- Setup covers Expense Agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates, and per diem allowances.
+- The expense flow includes recording expenses, building and submitting expense reports, travel requests, approval, general ledger posting, and employee reimbursement.
+- Expense Agent captures receipts and mileage, extracts data, categorizes expenses, and drafts expense reports for review.
+- Expense Agent has an iOS and Android mobile app (preview) for employees and approvers.
+- Features include approval workflows, VAT calculation and reclaim, per diem, and mileage allowances.
+- The understanding section explains email handling, policy compliance, and responsible AI considerations.
+- The troubleshooting page covers sign-in, receipt upload and AI detection, policy violations, travel requests, per diem calculation, posting, and email processing.
 
 ## Subtopics
 

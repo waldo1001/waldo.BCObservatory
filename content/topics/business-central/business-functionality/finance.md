@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:52.650Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -857,6 +857,7 @@ links:
     - video/lcpk-gPfGQU
     - video/N_J1HB_fUCM
     - video/pE19K17wpgI
+    - video/q9Q1fOA0818
   posts:
     - post/miljan-rs/908
     - post/thedynamicsexplorer-com/10122
@@ -896,7 +897,7 @@ children:
 coverage:
   learn: 258
   code: 523
-  video: 6
+  video: 7
   blog: 3
   guideline: 0
 bc_forms:
@@ -1511,6 +1512,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Excise Taxes Framework (2025 release wave 2)](../../../videos/lcpk-gPfGQU.md) (video): "Excise Tax Framework; Excise Journal; Excise Tax Registration Transaction Logs"
 - [What's new in Finance: Overview (2026 release wave 2)](../../../videos/N_J1HB_fUCM.md) (video): "Topics: excise taxes; self-billing; withholding taxes; cross environment master data; peppol"
 - [What's New: Using Enforced Digital Vouchers (2023 release wave 2)](../../../videos/pE19K17wpgI.md) (video): "Enforced Digital Vouchers; Automatic Digital Voucher Generation;"
+- [Microsoft Dynamics 365 Business Central](../../../videos/q9Q1fOA0818.md) (video): "cloud adoption; small and medium business; ai integration; inventory management"
 
 ## Business Central pages and reports
 

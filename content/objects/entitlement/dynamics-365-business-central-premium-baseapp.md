@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1ee9a6cbecc36bf6a33eca910b93518816c0b6fce954656dacbac2f76e5101b2
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Premium BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC28.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al) · facts from BC29
 
 ## Across versions
 

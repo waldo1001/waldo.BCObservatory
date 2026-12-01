@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:10.067Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -42,7 +42,9 @@ links:
     - topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/64057
+    - post/yzhums-com/67761
   guidelines: []
   changes:
     - change/bcapps/10346
@@ -51,7 +53,6 @@ links:
     - change/bcapps/8556
     - change/bcquality/157
     - change/bcquality/187
-    - change/bcquality/279
     - change/bcquality/49
     - change/bcquality/99
 learn_toc_path:
@@ -66,7 +67,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 0
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 6c89dc26efa30a17537ece60767fa3ce2a7e9049c191393d9ad1dd5a2b8afdde
@@ -113,8 +114,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8556 [Quality Management] Enforce rules and restrictions with indirect and implicit permissions](../../../../../changes/bcapps/8556.md) (code change): "Quality Management uses InherentPermissions so that, when no setup or triggered generation"
 - [#157 18 more AL/BC patterns: data-modeling, testing, style, security, error-handling, ui, upgrade, web-services, appsource](../../../../../changes/bcquality/157.md) (code change): "Security, error handling, UI, upgrade, web services and AppSource guidance on permission sets"
 - [#187 Code reviewer skill for recognizing and validating unauthenticated responses](../../../../../changes/bcquality/187.md) (code change): "Helps enforce security best practices in extension code"
-- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../../../../../changes/bcquality/279.md) (code change): "permission sets or extensions are added or modified"
 - [#49 Promote security knowledge from community to Microsoft layer](../../../../../changes/bcquality/49.md) (code change): "Best practice guidance improved for temporary table data protection"
 - [#99 Add lifecycle error and privacy knowledge](../../../../../changes/bcquality/99.md) (code change): "ErrorInfo privacy exposure, and FeatureTelemetry logging, plus related review skills"
+- [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../../posts/yzhums-com/64057.md) (community post): "protect sensitive values from exposure"
+- [Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)](../../../../../posts/yzhums-com/67761.md) (community post): "conceal sensitive text field values by default with a toggle"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

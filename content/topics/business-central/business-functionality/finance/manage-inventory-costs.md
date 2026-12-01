@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:33.535Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -168,6 +168,7 @@ links:
     - change/bcapps/13442
     - change/bcapps/14186
     - change/bcapps/14450
+    - change/bcapps/14638
     - change/bcapps/9005
     - change/bcapps/9118
     - change/bcapps/9212
@@ -271,6 +272,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13442 [SCM] Post Inventory Cost to G/L: stop using marks, add clean-up for Post Value Entry to G/L](../../../../changes/bcapps/13442.md) (code change): "Post Inventory Cost to G/L: stop using marks, add clean-up"
 - [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../changes/bcapps/14186.md) (code change): "WIP value no longer depends on the Starting Date used"
 - [#14450 [29.x] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14450.md) (code change): "removes the quantity discrepancy it caused in Inventory Valuation"
+- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/14638.md) (code change): "ensures these entries are posted as actual cost with Expected Cost = No"
 - [#9005 (Bug 641089) Guard Item Ledger/Value Entry No. allocation in Item Jnl.-Post Line with CommitBehavior::Ignore](../../../../changes/bcapps/9005.md) (code change): "Item journal posting now prevents duplicate-key errors in concurrent scenarios"
 - [#9118 Bugs/master GitHub event batch 1745](../../../../changes/bcapps/9118.md) (code change): "Item Jnl.-Post Line changed in W1, APAC, CH, ES, IT and RU"
 - [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Cost Adjustment and Item Card pages now show a single"

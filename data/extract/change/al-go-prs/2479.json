@@ -4,16 +4,14 @@
   "title": "Harden PR file validation and refresh E2E coverage",
   "repo": "microsoft/AL-Go",
   "systems_joined": [],
-  "summary": "AL-Go's PR file validation has been strengthened with improved checks and new regression test coverage, plus E2E upgrade testing now starts at version 9.0.",
+  "summary": "Tightens AL-Go's PR file validation in the VerifyPRChanges action, adds regression tests for it, and makes E2E upgrade testing start at v9.0.",
   "key_points": [
-    "Hardened PR file validation logic in VerifyPRChanges action",
-    "Added 25 targeted regression tests for validation edge cases",
-    "E2E workflow now includes upgrade testing starting at v9.0",
-    "Tests pass on both PowerShell 5.1 and 7",
-    "Scripts pass PowerShell analyzer checks"
+    "PR file validation in VerifyPRChanges.ps1 is tightened",
+    "Regression cases are added to the VerifyPRChanges action tests",
+    "The E2E workflow now starts upgrade testing at v9.0"
   ],
-  "change_kind": "feature",
-  "behavior_change": false,
+  "change_kind": "fix",
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

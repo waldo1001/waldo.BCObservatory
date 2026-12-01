@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a05fea803b42ec31f32bd19efd886a0483c0aa95a8ac0db30429a3f340574791
+  input_hash: 3c69c0a1915c3f1166601058941d63a5422721be3f2bc43e6d63894a81cc2dd9
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseLineAccountProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseLineAccountProvider.Interface.al
     title: src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseLineAccountProvider.Interface.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -42,10 +42,10 @@ links:
   changes:
     - change/bcapps/12070
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/purchasing-how-to-receive-and-convert-electronic-documents
-      title: Receive and Convert Electronic Documents
+    - to: https://learn.microsoft.com/dynamics365/business-central/finance-how-use-edocuments-purchase
+      title: Use E-Documents in the purchase process
       label: possibly related
-      why: Maps e-invoice lines to purchase accounts for converting electronic documents to purchase invoices.
+      why: Interface for purchase line account provider in e-document processing. Documents e-documents in purchase process.
       by: model
 object_type: interface
 object_id: null
@@ -86,7 +86,7 @@ relations:
 
 > Interface "IPurchaseLineAccountProvider" in EDocument (Microsoft.eServices.EDocument.Processing.Interfaces). 1 public procedures. Introduced in BC29, gone after BC29. Obsolete (Pending since 27.0).
 
-EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseLineAccountProvider.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IPurchaseLineAccountProvider.Interface.al) · facts from BC29
 
 ## Properties
 
@@ -114,7 +114,7 @@ EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29 · [sou
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Receive and Convert Electronic Documents](https://learn.microsoft.com/dynamics365/business-central/purchasing-how-to-receive-and-convert-electronic-documents) — possibly related: Maps e-invoice lines to purchase accounts for converting electronic documents to purchase invoices. (model-linked)
+- [Use E-Documents in the purchase process](https://learn.microsoft.com/dynamics365/business-central/finance-how-use-edocuments-purchase) — possibly related: Interface for purchase line account provider in e-document processing. Documents e-documents in purchase process. (model-linked)
 
 ## Deprecations
 

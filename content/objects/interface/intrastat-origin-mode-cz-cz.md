@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 267b365cdd796fd9f2e87976d0ef8aece625472399be48e25ad6d976bcd86a37
+  input_hash: 83ab417b16f3fafe8e164d4394c94dddb203fddde7f56e757181660732355dd0
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/CZ/IntrastatCZ/app/src/Interfaces/IntrastatOriginModeCZ.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/CZ/IntrastatCZ/app/src/Interfaces/IntrastatOriginModeCZ.Interface.al
     title: src/Apps/CZ/IntrastatCZ/app/src/Interfaces/IntrastatOriginModeCZ.Interface.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -43,15 +43,10 @@ links:
   changes:
     - change/bcapps/12846
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-24-2
-      title: Update 24.2 for Microsoft Dynamics 365 Business Central 2024 Release Wave 1
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-role-customization
+      title: Role-Based Customization in Business Central
       label: possibly related
-      why: Interface implements Intrastat country of origin automation covered in Business Central 24.2 update.
-      by: model
-    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-24-4
-      title: Update 24.4 for Microsoft Dynamics 365 Business Central 2024 Release Wave 1
-      label: possibly related
-      why: Interface supports Intrastat country of origin general availability documented in Business Central 24.4 update.
+      why: CZ layer customization interface relates to role-based customization in Business Central.
       by: model
 object_type: interface
 object_id: null
@@ -87,7 +82,7 @@ relations:
 
 > Interface "Intrastat Origin Mode CZ" (CZ) in the CZ country layer (Microsoft.Inventory.Intrastat). 1 public procedures. Introduced in BC29, still in BC30.
 
-CZ country layer · Microsoft.Inventory.Intrastat · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/CZ/IntrastatCZ/app/src/Interfaces/IntrastatOriginModeCZ.Interface.al) · facts from BC29
+CZ country layer · Microsoft.Inventory.Intrastat · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/CZ/IntrastatCZ/app/src/Interfaces/IntrastatOriginModeCZ.Interface.al) · facts from BC29
 
 An object of the [CZ localization](../../localizations/cz.md), not part of W1.
 
@@ -108,8 +103,7 @@ An object of the [CZ localization](../../localizations/cz.md), not part of W1.
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Update 24.2 for Microsoft Dynamics 365 Business Central 2024 Release Wave 1](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-24-2) — possibly related: Interface implements Intrastat country of origin automation covered in Business Central 24.2 update. (model-linked)
-- [Update 24.4 for Microsoft Dynamics 365 Business Central 2024 Release Wave 1](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-24-4) — possibly related: Interface supports Intrastat country of origin general availability documented in Business Central 24.4 update. (model-linked)
+- [Role-Based Customization in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-role-customization) — possibly related: CZ layer customization interface relates to role-based customization in Business Central. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

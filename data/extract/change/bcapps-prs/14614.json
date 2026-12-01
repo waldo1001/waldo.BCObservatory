@@ -6,7 +6,7 @@
   "systems_joined": [
     "platform"
   ],
-  "summary": "The GetEmailBodyForVend function now correctly honors vendor email body selections supplied by extensions through the OnGetEmailBodyVendorTextOnAfterNotFindEmailBodyUsage event, fixing a regression where the function returned false despite the subscriber setting EmailBodyUsageFound to true.",
+  "summary": "GetEmailBodyForVend now honors a report selection supplied by a subscriber to OnGetEmailBodyVendorTextOnAfterNotFindEmailBodyUsage when no vendor email body is configured. Previously it returned false even when the subscriber set EmailBodyUsageFound to true, so the layout never rendered.",
   "key_points": [
     "Repositioned early return statements to remain inside the not-found condition",
     "Allows subscriber-provided report selections to render properly when no vendor email body is configured",

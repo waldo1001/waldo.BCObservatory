@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/business-functionality/expense-management-preview",
-  "input_hash": "6e437465887144dec4fac07b8dc1537d8f2c888b02b23c3960812eccd6b43dc7",
-  "summary": "Expense management (preview) in Business Central covers how employees submit work-related expenses, manually or with the AI-powered Expense Agent, and how they are approved, posted and reimbursed. It answers questions on setup, daily use, how the agent works, and troubleshooting.",
-  "overview": "Expense management lets employees submit work-related expenses for reimbursement. They can enter expenses manually or use the AI-powered Expense Agent. The area supports approval workflows, VAT calculation and reclaim, per diem and mileage allowances, and travel requests.\n\nThe pages are split by task. The overview page introduces the concepts. One subtopic covers setup: activating Expense Agent, categories, rules and AI policies, users and teams, approvers, mileage rates and per diem. Two subtopics cover daily use: one for working with expenses in Business Central (reports, travel requests, approval, posting, reimbursement) and one for working with Expense Agent (receipt and mileage capture, review, approval, mobile app). A fourth subtopic explains what the agent does, how it handles email, how policy compliance works, and responsible AI considerations.\n\nStart with the overview, then read the Understand Expense Agent pages if you plan to use the agent. Next, follow the setup pages before employees submit anything. The troubleshooting page covers sign-in, receipt uploads, policy violations, travel requests, validation failures and email processing.",
+  "input_hash": "8c1fb9db06438f13928f41e7279d06c7baaba0ae938a7b4dde122ac99e3c9e6c",
+  "summary": "Expense management (preview) in Business Central covers how employees submit work-related expenses for reimbursement, manually or through the AI-powered Expense Agent. It answers questions on setup, daily expense work, Expense Agent behavior and use, and troubleshooting.",
+  "overview": "Expense management lets employees submit work-related expenses for reimbursement, either by manual entry or through the AI-powered Expense Agent. It supports approval workflows, VAT calculation and reclaim, per diem and mileage allowances, and travel requests. Expense reports can be posted to the general ledger and reimbursed.\n\nThe pages fit together by role and task. Administrators start with \"Set up expense management\" to activate Expense Agent and configure categories, rules, AI policies, expense users and teams, approvers, mileage rates, and per diem allowances. Employees, managers, and accountants then use \"Work with expenses in Business Central\" for the full flow from recording to posting and reimbursement. \"Work with Expense Agent\" covers receipt and mileage capture, review, reports, travel requests, approval, and the iOS and Android mobile app (preview).\n\nFor background, \"Understand Expense Agent\" explains what the agent does, how it handles email, how policy compliance works, and responsible AI considerations. A troubleshooting page covers sign-in, receipt uploads, policy violations, travel requests, per diem, posting, email processing, and validation failures. Start with the overview page, then setup.",
   "key_points": [
-    "The feature is in preview, and employees can submit expenses manually or through Expense Agent.",
-    "Expense Agent scans receipts, extracts data, categorizes expenses and drafts expense reports for review.",
-    "Setup covers agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates and per diem allowances.",
-    "Expense reports go through approval, then are posted to the general ledger and employees are reimbursed. Travel requests can also be created and approved.",
-    "VAT calculation and reclaim, per diem and mileage allowances are supported.",
-    "Expense Agent has a mobile app (preview) for employees and approvers.",
-    "The Understand section covers email handling, policy compliance and responsible AI considerations.",
-    "A troubleshooting page covers sign-in, receipt uploads, policy violations, travel requests, per diem, posting and email processing."
+    "Expense management is in preview and supports manual entry or AI-powered Expense Agent submission.",
+    "Setup covers Expense Agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates, and per diem allowances.",
+    "The expense flow includes recording expenses, building and submitting expense reports, travel requests, approval, general ledger posting, and employee reimbursement.",
+    "Expense Agent captures receipts and mileage, extracts data, categorizes expenses, and drafts expense reports for review.",
+    "Expense Agent has an iOS and Android mobile app (preview) for employees and approvers.",
+    "Features include approval workflows, VAT calculation and reclaim, per diem, and mileage allowances.",
+    "The understanding section explains email handling, policy compliance, and responsible AI considerations.",
+    "The troubleshooting page covers sign-in, receipt upload and AI detection, policy violations, travel requests, per diem calculation, posting, and email processing."
   ],
   "members_used": 2,
   "subtopics_used": 4,
   "prompt_version": 1,
-  "at": "2026-11-10T00:57:03.658Z",
+  "at": "2026-12-01T01:08:40.768Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013198999999999999
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.782Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point 4 says travel requests are posted to the general ledger and reimbursed. The sources only say expense reports are posted and reimbursed. Travel requests are described as created and approved, not posted. I rewrote the point to separate the two.",
-      "Minor: the reading order in the overview (overview, then Understand, then setup) is editorial advice, not something the sources state. It is reasonable, so I kept it."
-    ],
-    "input_hash": "6e437465887144dec4fac07b8dc1537d8f2c888b02b23c3960812eccd6b43dc7",
-    "cost_usd": null
+    "cost_usd": 0.013917
   }
 }

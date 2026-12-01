@@ -516,6 +516,20 @@
         }
       ]
     },
+    "change/al-go/2479": {
+      "kind": "change",
+      "key": "change/al-go/2479",
+      "hash": "b48e6159161de78d343f679ce0db284324ae0c18ae40ef04b361c337b9276b54",
+      "title": "#2479 Harden PR file validation and refresh E2E coverage",
+      "source": "al-go-prs",
+      "at": "2026-12-01T01:05:24.176Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "E2E upgrade testing now starts at version 9.0. Tests pass on both PowerShell"
+        }
+      ]
+    },
     "change/bcapps/10005": {
       "kind": "change",
       "key": "change/bcapps/10005",
@@ -12205,6 +12219,24 @@
       "at": "2026-11-05T00:50:28.309Z",
       "matches": []
     },
+    "change/bcapps/13479": {
+      "kind": "change",
+      "key": "change/bcapps/13479",
+      "hash": "8ff9fe61a506dbda9be797cb450c8f7f99639a9c8de60433cf772c4980e7e9a3",
+      "title": "#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts",
+      "source": "bcapps-prs",
+      "at": "2026-12-01T01:05:21.034Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "canceling a posted purchase invoice could fail or reverse item charges incorrectly"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Item charge assignments are now recreated for all supported document types"
+        }
+      ]
+    },
     "change/bcapps/13481": {
       "kind": "change",
       "key": "change/bcapps/13481",
@@ -14658,18 +14690,14 @@
     "change/bcapps/14358": {
       "kind": "change",
       "key": "change/bcapps/14358",
-      "hash": "c2d4cb7c05f30a11316d12761da418219e3a0b932bc76f357a707df1c8e45f2a",
+      "hash": "2e8668e5952c095cd03e3a72b5e392c78ee10bb1812b0807bc3f254c092ac060",
       "title": "#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)",
       "source": "bcapps-prs",
-      "at": "2026-11-30T14:55:38.751Z",
+      "at": "2026-12-01T01:05:24.176Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "validation of Unit of Measure Code on price list lines"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "Added unit test to verify new line insertion via OData"
+          "quote": "Inserting price list lines through Edit in Excel no longer fails with a Product No. error"
         }
       ]
     },
@@ -15093,17 +15121,17 @@
     "change/bcapps/14508": {
       "kind": "change",
       "key": "change/bcapps/14508",
-      "hash": "f438650673818aead16d11ab67b3412e86e54fce30cfde4af43eadbd10807480",
+      "hash": "a4266c25925a815f3a27cc738996c1f62fb9ef937d672ca789a95b490bd52c21",
       "title": "#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.",
       "source": "bcapps-prs",
-      "at": "2026-11-30T14:55:33.660Z",
+      "at": "2026-12-01T01:05:19.874Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/warehouse-management/outbound-warehouse-processes",
           "quote": "Fixed warehouse pick creation when FEFO and no breakbulk are configured"
         },
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-warehouse-management",
+          "topic": "topic/business-central/business-functionality/warehouse-management",
           "quote": "preventing incorrect line splitting and shipment shortages"
         }
       ]
@@ -15182,6 +15210,20 @@
         }
       ]
     },
+    "change/bcapps/14574": {
+      "kind": "change",
+      "key": "change/bcapps/14574",
+      "hash": "95af55d9c63ca9f0afc3645610fdf4eeba5d5b60895bec1e3ab3cca7e3782bb7",
+      "title": "#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241",
+      "source": "bcapps-prs",
+      "at": "2026-12-01T01:05:20.106Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci",
+          "quote": "payments with different vendor posting groups than invoices failed to clear unrealized"
+        }
+      ]
+    },
     "change/bcapps/14578": {
       "kind": "change",
       "key": "change/bcapps/14578",
@@ -15235,6 +15277,15 @@
         }
       ]
     },
+    "change/bcapps/14614": {
+      "kind": "change",
+      "key": "change/bcapps/14614",
+      "hash": "135925ea15599ac3460d85747e3c697a1f7ded0d0de51327b3024f5f6be92100",
+      "title": "#14614 Honor subscriber-provided vendor email body report selections",
+      "source": "bcapps-prs",
+      "at": "2026-12-01T01:05:21.034Z",
+      "matches": []
+    },
     "change/bcapps/14619": {
       "kind": "change",
       "key": "change/bcapps/14619",
@@ -15260,6 +15311,28 @@
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "Agent eval suites now support selecting a model from the UI"
+        }
+      ]
+    },
+    "change/bcapps/14638": {
+      "kind": "change",
+      "key": "change/bcapps/14638",
+      "hash": "0c8c8a3e4a268d28feab7b278f380c145bad153345129e32a21c804834179a6e",
+      "title": "#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.",
+      "source": "bcapps-prs",
+      "at": "2026-12-01T01:05:26.266Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Adjust Cost incorrectly created variance value entries with Expected Cost"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing/design-details-posting-date-on-adjustmen",
+          "quote": "variance value entries with Expected Cost set to Yes instead of No"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "ensures these entries are posted as actual cost with Expected Cost = No"
         }
       ]
     },
@@ -22516,18 +22589,14 @@
     "change/bcquality/279": {
       "kind": "change",
       "key": "change/bcquality/279",
-      "hash": "a92304d51af023e28895f8ef9cd950a4e68b440afab516e4d6dc3d8931e41982",
+      "hash": "fc9b058b9af0e64d4fdf753137f68ff04fea392247fc650ce3dbe20fc0df2770",
       "title": "#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it",
       "source": "bcquality-prs",
-      "at": "2026-11-30T14:55:38.751Z",
+      "at": "2026-12-01T01:05:24.176Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
-          "quote": "a changed permission set needs a test that runs"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
-          "quote": "permission sets or extensions are added or modified"
+          "quote": "a test must lower the context to it, run an allowed operation and assert the result"
         }
       ]
     },
@@ -22570,18 +22639,14 @@
     "change/bcquality/289": {
       "kind": "change",
       "key": "change/bcquality/289",
-      "hash": "ffd07d0d3f81acbfeda4f933fb349297ad2723c27fa948ec321e4af7b0b0b323",
+      "hash": "84e198fa0f49db3fb21d1645e788c15bc9fabb9cd6bb40f18cbc39d20f6e9047",
       "title": "#289 workflow-library-registration",
       "source": "bcquality-prs",
-      "at": "2026-11-30T14:55:38.751Z",
+      "at": "2026-12-01T01:05:24.176Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/migration",
-          "quote": "preventing data loss during upgrades"
-        },
-        {
           "topic": "topic/dev-itpro/development/extensibility/using-events",
-          "quote": "register custom workflow events, responses, and table relations"
+          "quote": "custom workflow events, responses and table relations should be registered through the workflow library"
         }
       ]
     },
@@ -22600,6 +22665,20 @@
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
           "quote": "Quality guidance added for Business Central 29 on scoping attachment cleanup"
+        }
+      ]
+    },
+    "change/bcquality/291": {
+      "kind": "change",
+      "key": "change/bcquality/291",
+      "hash": "0ef9267b230fa6f1089f09d02aac076264d7165cdda176d81a33011739dbf402",
+      "title": "#291 Document external business event transaction behavior",
+      "source": "bcquality-prs",
+      "at": "2026-12-01T01:05:24.176Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
+          "quote": "external business event notifications are sent only after commit and are lost on rollback"
         }
       ]
     },
@@ -24310,16 +24389,25 @@
     "post/aardvarklabs-blog/4198": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4198",
-      "hash": "c530cc31a757c75273445a2a12af9b4cd33811dc684f2656cf1a29649ada5a1b",
+      "hash": "8067f01978c6a5b9b7808757f5c3f217ddde439cf5d10c17b1028068a0747cf7",
       "title": "Boosting Software Development with AI: Manage Your Agents",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-29T00:44:52.411Z",
+      "at": "2026-12-01T01:05:25.612Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Boosting Software Development with AI: Manage Your Agents"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "ai agents; agent management; developer productivity; github copilot"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+            "reason": "About managing developer AI agents such as GitHub Copilot for productivity, not Business Central agents in AL."
+          }
+        ]
+      }
     },
     "post/bccaptain-com-au/https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/": {
       "kind": "post",
@@ -25313,16 +25401,20 @@
     "post/demiliani-com/12705": {
       "kind": "post",
       "key": "post/demiliani-com/12705",
-      "hash": "920b83f418c5a0c435563d1ac59e3bafd20d71b55cd1b328f865fbc1f6109d5e",
+      "hash": "02864bb36f221fc657b4df3668349d8240f99fe9f320c19c9d6b00befbd9d7a8",
       "title": "Understanding LLM performance degradation: a deep dive into Context Window limits",
       "source": "demiliani-com",
-      "at": "2026-11-26T01:01:48.993Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration-with-ai",
-          "quote": "Understanding LLM performance degradation: a deep dive into Context Window limits"
-        }
-      ]
+      "at": "2026-12-01T01:05:33.448Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration-with-ai",
+            "reason": "Covers context window limits of LLMs in general; nothing in the evidence ties it to the Business Central developer tools for Copilot, agents or the Model Context Protocol (MCP)."
+          }
+        ]
+      }
     },
     "post/demiliani-com/12734": {
       "kind": "post",
@@ -26334,16 +26426,20 @@
     "post/demiliani-com/17492": {
       "kind": "post",
       "key": "post/demiliani-com/17492",
-      "hash": "ea2c377b62d4222579241432858dafde90036c125ff4ba1f5b39ff130d3f68e2",
+      "hash": "928e05fd7fa37b14605602cdb37649420391a7fdaa7157aa1106970a5d4164c5",
       "title": "Securing your Azure Storage Account: a guide to enabling Business Central-only access using Network Security Perimeter (part2) – now with Service Tags.",
       "source": "demiliani-com",
-      "at": "2026-11-25T01:02:58.804Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "Administrators can restrict an Azure Storage Account to Business Central traffic"
-        }
-      ]
+      "at": "2026-12-01T01:05:29.149Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
+            "reason": "About Azure network security rules for a storage account, which this section does not document."
+          }
+        ]
+      }
     },
     "post/demiliani-com/17508": {
       "kind": "post",
@@ -26467,16 +26563,20 @@
     "post/demiliani-com/17568": {
       "kind": "post",
       "key": "post/demiliani-com/17568",
-      "hash": "f39bc8ad3f25030296578e57465714bf58a8925e6ac3a52a07020b7734307289",
+      "hash": "c2646ae33f7714dd7149f89b281f3d2922d89b88e93c8e6011025468482785a4",
       "title": "Giving an AI agent the keys to Business Central: practical security tips.",
       "source": "demiliani-com",
-      "at": "2026-11-25T01:02:58.804Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "AI agents need their own application identity with narrow permissions built from the task backwards"
-        }
-      ]
+      "at": "2026-12-01T01:05:29.149Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
+            "reason": "Its subject is overall security for AI agents (identity, prompt injection, approvals), not granting permissions to users."
+          }
+        ]
+      }
     },
     "post/demiliani-com/17586": {
       "kind": "post",
@@ -26504,16 +26604,20 @@
     "post/demiliani-com/17609": {
       "kind": "post",
       "key": "post/demiliani-com/17609",
-      "hash": "b0ae174b802d85b9f1f5aa5d36e14fd7dd29349a439aa12b04c204b978359f32",
+      "hash": "51684b89fed99d84bb58dcca5120c6eb85a0329190de8c4cd1da73fd132159be",
       "title": "AI and prompt injections: the invoice that approves itself.",
       "source": "demiliani-com",
-      "at": "2026-11-25T01:02:58.804Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci",
-          "quote": "untrusted documents contain hidden instructions that manipulate AI model behavior, posing risk to invoice processing"
-        }
-      ]
+      "at": "2026-12-01T01:05:29.149Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci",
+            "reason": "It is about prompt-injection security in an external AI invoice-extraction pipeline, not about applying payments automatically or reconciling bank accounts."
+          }
+        ]
+      }
     },
     "post/demiliani-com/17653": {
       "kind": "post",
@@ -28810,20 +28914,24 @@
     "post/gerardorenteria-blog/14595": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/14595",
-      "hash": "d578ce4454e6a9062c48e002c1fa8f1dc0d4bd8af0c735e02cd1cde8b5220ddc",
+      "hash": "8bd25b763cf1c1942a99ba224c6b7a61c6cb4873263c95fdb70af449fe17fc64",
       "title": "New Application Ideas of Dynamics 365 Business Central (2026 APR)",
       "source": "gerardorenteria-blog",
-      "at": "2026-11-09T00:41:45.860Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/sales",
-          "quote": "Community-submitted feature ideas span multiple Business Central modules including finance, sales, purchasing"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance",
-          "quote": "Ideas address both core functionality improvements and localization needs"
-        }
-      ]
+      "at": "2026-12-01T01:05:33.448Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/sales",
+            "reason": "Roundup of community ideas across many modules, not about what the sales section documents."
+          },
+          {
+            "topic": "topic/business-central/business-functionality/finance",
+            "reason": "A cross-module list of feature requests; its subject is not finance."
+          }
+        ]
+      }
     },
     "post/gerardorenteria-blog/14610": {
       "kind": "post",
@@ -29132,24 +29240,28 @@
     "post/gerardorenteria-blog/15508": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/15508",
-      "hash": "9c3779aa7c8babd21f6b7b7284aa20be5f92de00d6033d002d03c60b4b5e7f9e",
+      "hash": "abc8acc02ccaf08edbfc0b3d06d1beb7ee349a9513b362889ee60a9cfc21a527",
       "title": "New Application Ideas of Dynamics 365 Business Central (2026 OCT)",
       "source": "gerardorenteria-blog",
-      "at": "2026-11-17T00:55:38.779Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
-          "quote": "Finance and localization ideas focus on e-invoicing (French rules, ZUGFeRD, EN 16931, E-Document for AT and CH)"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance",
-          "quote": "Finance and localization ideas focus on e-invoicing and on SEPA and ISO 20022 exports"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "It covers Copilot, development, financial management, localization and e-invoicing"
-        }
-      ]
+      "at": "2026-12-01T01:05:33.448Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
+            "reason": "A monthly roundup of community feature ideas across every area; the E-Document ideas are a small part, and they are requests rather than anything the section documents."
+          },
+          {
+            "topic": "topic/business-central/business-functionality/finance",
+            "reason": "A product-wide roundup of community ideas, not finance documentation content."
+          },
+          {
+            "topic": "topic/business-central/copilot-and-agent-capabilities",
+            "reason": "Community idea roundup across all areas; Copilot is only mentioned in passing."
+          }
+        ]
+      }
     },
     "post/gerardorenteria-blog/15515": {
       "kind": "post",
@@ -34622,16 +34734,25 @@
     "post/thinkaboutit-be/7443": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7443",
-      "hash": "f8996a6c552d8e4508dabe90ef3c04167d802ea1523c42651a4c54b2684c2423",
+      "hash": "f5b05f35d408ceaae4b460ec99b24852bf1a4d00c3a7f10135e4e33ac1db840c",
       "title": "How Do I: Create a Business Central Trial From Scratch",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T01:57:11.139Z",
+      "at": "2026-12-01T01:05:35.979Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/prepare-business-central",
-          "quote": "Creating a Business Central trial requires starting with a clean Microsoft 365 trial"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments",
+          "quote": "Trial timer activates only when creating a new company beyond the default Cronus demo company"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/administration/prepare-business-central",
+            "reason": "Mainly about signing up for a trial and its time limits; I assume a sibling section such as Understand Business Central online documents trials more exactly."
+          }
+        ]
+      }
     },
     "post/thinkaboutit-be/7486": {
       "kind": "post",
@@ -35615,36 +35736,41 @@
     "post/thinkaboutit-be/8418": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8418",
-      "hash": "382293fedafb748334a63fb146b1febb04a272ee0250498b65c339b6c020f7c7",
+      "hash": "43db9ab96dbfd0afad773c2ee74e5cc180d792fc73113bbd582286628a1b7b46",
       "title": "Business Central 29: What’s New in Page Scripting?",
       "source": "thinkaboutit-be",
-      "at": "2026-11-27T01:01:38.977Z",
+      "at": "2026-12-01T01:05:25.612Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "recording and replaying bulk actions on selected records in lists"
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Page Scripting integrates with CI/CD pipelines and complements AL automated tests"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
+            "reason": "Page Scripting is a testing tool documented elsewhere, not page object development."
+          }
+        ]
+      }
     },
     "post/thinkaboutit-be/8428": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8428",
-      "hash": "1383111d37e157821d5abc0a0615ae6a8a1e8f6110be3d36ef0cb667e9e86ed1",
+      "hash": "ab16c85c603ec2a8fd2556145a37bac9234be36a08ed0e9613420e0d3ddc7a2b",
       "title": "Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta",
       "source": "thinkaboutit-be",
-      "at": "2026-11-30T14:55:34.850Z",
+      "at": "2026-12-01T01:05:21.611Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "check the Operations log for error details, test the update in a sandbox"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+          "quote": "Business Central update from 29.0 to 29.1 failed with a KeyAddDelta duplicate-key error"
         },
         {
           "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "Delete Orphaned Extension Data to remove data from unpublished extensions"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "Collect operation ID, error details, and schema versions from the admin center Operations log"
+          "quote": "Delete Orphaned Extension Data let the update finish in a sandbox"
         }
       ]
     },
@@ -36254,16 +36380,25 @@
     "post/vondervoort-be/24": {
       "kind": "post",
       "key": "post/vondervoort-be/24",
-      "hash": "99da1a19636495f2f461456eb78e8a68235a9a8469b35bc7f6b304612b3679f4",
+      "hash": "bdd619ffbda51febf266d7493d031a3fbe54dc032f48ae4d4ffcbb9bbbc5edc7",
       "title": "Rethinking LinterCop: Preparing for the Next Chapter",
       "source": "vondervoort-be",
-      "at": "2026-11-27T01:01:38.977Z",
+      "at": "2026-12-01T01:05:25.612Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/get-started",
-          "quote": "LinterCop generates 50 assets per release due to AL language version"
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "quote": "code analyzer for AL, faces architectural limitations that require fundamental redesign"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/get-started",
+            "reason": "Discusses how the LinterCop analyzer is built, which fits code-analysis rules and guidelines, not getting started."
+          }
+        ]
+      }
     },
     "post/vondervoort-be/37": {
       "kind": "post",
@@ -36786,16 +36921,25 @@
     "post/wingate365-com/https://blog.wingate365.com/2025/10/south-coast-summit-2025-ai-driven-page.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2025/10/south-coast-summit-2025-ai-driven-page.html",
-      "hash": "658f27c8b7a7e0e7cd562923c5545bf0e3e843751e8f19fc65c23463acb5c309",
+      "hash": "3da485c48e946087c698582f1d3e32c6543f007ff09b578c1048e74a38614138",
       "title": "South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365",
       "source": "wingate365-com",
-      "at": "2026-11-27T01:01:38.977Z",
+      "at": "2026-12-01T01:05:25.612Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "Page scripting baseline creation provides foundation for AI"
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "structured approach to using AI for creating and scaling page scripting test automation"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
+            "reason": "About AI-driven page scripting test automation, not page development."
+          }
+        ]
+      }
     },
     "post/wingate365-com/https://blog.wingate365.com/2025/11/delivering-bc-in-age-of-ai-which-soft.html": {
       "kind": "post",
@@ -36977,6 +37121,15 @@
           }
         ]
       }
+    },
+    "post/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html": {
+      "kind": "post",
+      "key": "post/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
+      "hash": "6a238461cb697133d46fff0436cfa4f452c56fbd76c6edba28dc610b14ad9533",
+      "title": "Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed",
+      "source": "wingate365-com",
+      "at": "2026-12-01T01:05:20.888Z",
+      "matches": []
     },
     "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html": {
       "kind": "post",
@@ -37810,16 +37963,33 @@
     "post/yzhums-com/64057": {
       "kind": "post",
       "key": "post/yzhums-com/64057",
-      "hash": "f70bec5d3dae33fdaf9f26e95bf94dd723bcca9c01c1290a6cc866501d946db9",
+      "hash": "b75787e8c29caab933e88a09b1141bed92e64d943ae2f2d5f307e14ffe1009bb",
       "title": "Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:42.342Z",
+      "at": "2026-12-01T01:05:30.443Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/using-azure-key-vault-for-app-secrets",
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
           "quote": "WriteWithSecretsTo is a new method on the JsonObject type that adds SecretText values"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
+          "quote": "The JsonObject type gets a new method, WriteWithSecretsTo"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
+          "quote": "protect sensitive values from exposure"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/using-azure-key-vault-for-app-secrets",
+            "reason": "About the SecretText JsonObject method WriteWithSecretsTo, which is a different capability from the Azure Key Vault app secrets this section documents."
+          }
+        ]
+      }
     },
     "post/yzhums-com/64148": {
       "kind": "post",
@@ -39056,16 +39226,29 @@
     "post/yzhums-com/67761": {
       "kind": "post",
       "key": "post/yzhums-com/67761",
-      "hash": "864ec7d032a8b586673b2069314c8d96cdfaa7b5046149084a5ab660fd002aad",
+      "hash": "ebe2ac7bdf1f75f1f53b5695a1141b226880ea85f301b969a0f4668bbf9885a7",
       "title": "Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:25.347Z",
+      "at": "2026-12-01T01:05:30.443Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
-          "quote": "MaskType field-level property that allows developers to conceal sensitive text"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
+          "quote": "MaskType is a new enum property with values None and Concealed"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
+          "quote": "conceal sensitive text field values by default with a toggle"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
+            "reason": "MaskType is a field property that hides values on screen, which belongs with tables and pages, not this section."
+          }
+        ]
+      }
     },
     "post/yzhums-com/67791": {
       "kind": "post",
@@ -43651,16 +43834,25 @@
     "post/yzhums-com/77153": {
       "kind": "post",
       "key": "post/yzhums-com/77153",
-      "hash": "421a2ef0d3248ae593075e6b5b58dbed0cb21653671db4ca8d7d05c8c59a7a3b",
+      "hash": "418b0f4b4049502cfe307d7e3dd78cc432ed396b8217b8cf546290744cd7c3d1",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)",
       "source": "yzhums-com",
-      "at": "2026-11-10T00:52:45.405Z",
+      "at": "2026-12-01T01:05:35.979Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "Lists the November 2026 cumulative updates for Business Central: BC29 CU01"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+          "quote": "BC29 CU01 ships for SaaS and on-premises on platform 29.0.57431"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/administration/understand-business-central-online",
+            "reason": "Only lists build numbers and support dates, with nothing about environments or how the online service works."
+          }
+        ]
+      }
     },
     "post/yzhums-com/77170": {
       "kind": "post",
@@ -43747,20 +43939,24 @@
     "post/yzhums-com/77505": {
       "kind": "post",
       "key": "post/yzhums-com/77505",
-      "hash": "3a630b098037e443e884c34d5f9c67d978d25044ae1dd42784be0624ee270aa5",
+      "hash": "05d4a542e1657e976811a350e7b7b8c9495ef65ab101e3377e37dea7135dd1e0",
       "title": "Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)",
       "source": "yzhums-com",
-      "at": "2026-11-25T01:03:07.971Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/web-services/apis",
-          "quote": "Microsoft pages can no longer be exposed as OData endpoints starting in BC v30"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/deprecating-code",
-          "quote": "must copy the page source code into their own extensions before upgrading"
-        }
-      ]
+      "at": "2026-12-01T01:05:29.149Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration/web-services/apis",
+            "reason": "About removing OData endpoints for Microsoft UI pages, which the section on publishing pages as OData endpoints covers more exactly."
+          },
+          {
+            "topic": "topic/dev-itpro/development/extension-lifecycle/deprecating-code",
+            "reason": "Announces the removal of a product capability (OData on Microsoft UI pages), not how to deprecate AL code with obsolete attributes."
+          }
+        ]
+      }
     },
     "post/yzhums-com/77607": {
       "kind": "post",
@@ -46275,20 +46471,29 @@
     "video/bHXEbtsx0JY": {
       "kind": "video",
       "key": "video/bHXEbtsx0JY",
-      "hash": "2ef279fa3b2b0c537c03d679b236053dc17e0ed2f25dad13c04d68ab14a578e2",
+      "hash": "9d22cd0f9ad7ab14f9ad09a5c8d1ee5415c233f17f40dd138569c742443c2093",
       "title": "What's New: Sustainability Copilot (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:55:00.084Z",
+      "at": "2026-12-01T01:05:28.581Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "Sustainability Copilot emissions calculation copilot sustainability journal emission factors"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/sustainability-management/sustainability-value-chain",
-          "quote": "Calculate CO2 Sustainability Journal Emission Factor Lookup Date-based Emission Factor Versioning"
+          "topic": "topic/business-central/business-functionality/sustainability-management",
+          "quote": "Calculate CO2 in Sustainability Journal; Emission Factor Lookup"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/copilot-and-agent-capabilities",
+            "reason": "Sustainability emissions Copilot isn't among this section's subtopics and is likely documented with sustainability."
+          },
+          {
+            "topic": "topic/business-central/business-functionality/sustainability-management/sustainability-value-chain",
+            "reason": "Covers Copilot emissions calculation in the sustainability journal, not value chain tracking."
+          }
+        ]
+      }
     },
     "video/BLG85XynogQ": {
       "kind": "video",
@@ -46512,16 +46717,20 @@
     "video/C5OdiYfxozc": {
       "kind": "video",
       "key": "video/C5OdiYfxozc",
-      "hash": "5cd3f24e627d3f76c73fc5851faab2869edd29fdbba07d4c94c4b7dad1383341",
+      "hash": "f21551975c2e49536cc1b4c3dac766d5bcab8b371e809415e98e7ea528530bf4",
       "title": "Going Stargazing with the Business Central Observatory",
       "source": "yt-hougaard",
-      "at": "2026-11-27T01:01:39.240Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/data-analytics-and-reporting",
-          "quote": "galaxy visualization; al objects; markdown documentation; table schema"
-        }
-      ]
+      "at": "2026-12-01T01:05:25.612Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/data-analytics-and-reporting",
+            "reason": "BC Observatory is a metadata/documentation browsing tool with an MCP server, not about data analytics or reporting."
+          }
+        ]
+      }
     },
     "video/c91E6IykUnk": {
       "kind": "video",
@@ -47019,16 +47228,25 @@
     "video/DJ3LPRxn27g": {
       "kind": "video",
       "key": "video/DJ3LPRxn27g",
-      "hash": "99f8cab7cfe33f097b1c2ef8e17e6c783115cb00f80f8b32d4d8ce17b99d6e19",
+      "hash": "b41fa844f8240e503e37c11b2873f459b3b54072c6bf1d540c03ac6cfb83e8f6",
       "title": "What's New: Drop Shipments (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T16:27:36.417Z",
+      "at": "2026-12-01T01:05:27.643Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "drop shipments; purchase order; flexible operation sequences; get order lines"
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "Drop Shipments; flexible operation sequences; Get Order Lines; Receipt on Invoice"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/purchasing",
+            "reason": "Drop shipments are documented in the sibling Sales section."
+          }
+        ]
+      }
     },
     "video/Dkd8_cGzIvc": {
       "kind": "video",
@@ -47961,16 +48179,25 @@
     "video/gGgIx5EOXTE": {
       "kind": "video",
       "key": "video/gGgIx5EOXTE",
-      "hash": "357315dd8b7db320198f1b8f63453ce5595329a126e17a2da93504d390b919c6",
+      "hash": "7c665b34e4e1dba51ad35b8088007ede8ef82067b9f7060cd553f7bb536dd2c9",
       "title": "How I reduced my on-prem pipeline from 138 to 17 builds of Business Central",
       "source": "yt-hougaard",
-      "at": "2026-11-30T14:55:38.751Z",
+      "at": "2026-12-01T01:05:25.612Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
-          "quote": "reduced my on-prem pipeline from 138 to 17 builds"
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "on-prem; runtime apps; emit version; pipeline optimization"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+            "reason": "It is about making a CI/CD build pipeline more efficient across many runtime versions, not about upgrading Business Central on-premises."
+          }
+        ]
+      }
     },
     "video/gHcgL469x_E": {
       "kind": "video",
@@ -48905,16 +49132,29 @@
     "video/JBGuaqk5nXk": {
       "kind": "video",
       "key": "video/JBGuaqk5nXk",
-      "hash": "d742920a4ead20b80b5e3ae9ad6f7fc5620218798f0f554826a18c77b97a6baa",
+      "hash": "b9f8b39223f9c12c93a3087ddc93885153080fbbdda18633658ab0d552126b9b",
       "title": "What's New: Copilot for Sustainability (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:55:00.084Z",
+      "at": "2026-12-01T01:05:28.581Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/sustainability-management/sustainability-value-chain",
-          "quote": "emissions calculation sustainability journal emission factors carbon accounting"
+          "topic": "topic/business-central/business-functionality/sustainability-management",
+          "quote": "Calculate CO2 copilot action; Emission factor file uploads"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
+          "quote": "Calculate CO2 copilot action; Automated emission factor suggestions"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/sustainability-management/sustainability-value-chain",
+            "reason": "Covers Copilot emission factor calculation in journals, not the value chain."
+          }
+        ]
+      }
     },
     "video/Jbo2DOCd7Pw": {
       "kind": "video",
@@ -49410,16 +49650,20 @@
     "video/KbXzMR4n4h8": {
       "kind": "video",
       "key": "video/KbXzMR4n4h8",
-      "hash": "517742186832a4dc61a80c47f50380c5ebb157e608b63ff16d6cce18d04bb2ed",
+      "hash": "788f8fdf3b077d5106a42b21d3dd63e203526c6796e13edc3a38d16c82e3a15f",
       "title": "What's New: Commerce Capabilities of Business Central Apps (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-25T01:02:47.491Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/administration/automation-api/extension",
-          "quote": "Appsource transact for Business Central apps"
-        }
-      ]
+      "at": "2026-12-01T01:05:29.149Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/administration/automation-api/extension",
+            "reason": "The video covers AppSource selling, licensing and entitlements, which this section does not document."
+          }
+        ]
+      }
     },
     "video/kCTYPb5t5XQ": {
       "kind": "video",
@@ -51460,16 +51704,33 @@
     "video/q9Q1fOA0818": {
       "kind": "video",
       "key": "video/q9Q1fOA0818",
-      "hash": "7f1d98f29b7e8e652f0c9e00fe87e0bd7f4f51d24d217ed45a93ab4faf0f2a04",
+      "hash": "a24c913db54a68d0093a34a05541544ab4bf9dbde2b6d0bb85c0bbdcaac46e2e",
       "title": "Microsoft Dynamics 365 Business Central",
       "source": "yt-microsoft",
-      "at": "2026-11-26T01:02:02.647Z",
+      "at": "2026-12-01T01:05:30.382Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "AI capabilities for repetitive tasks; Dynamics 365 Copilot"
+          "topic": "topic/business-central/business-functionality/finance",
+          "quote": "cloud adoption; small and medium business; ai integration; inventory management"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "inventory management; power platform; microsoft 365 integration; compliance"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "ai integration; Dynamics 365 Copilot; Automated workflows; Real-time insights"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/copilot-and-agent-capabilities",
+            "reason": "General Business Central marketing overview that only mentions Copilot in passing."
+          }
+        ]
+      }
     },
     "video/qABlX4AL3GM": {
       "kind": "video",
@@ -54898,16 +55159,29 @@
     "video/YL50nOTAPIY": {
       "kind": "video",
       "key": "video/YL50nOTAPIY",
-      "hash": "785decd95117254d39b53f631371fe448b2afc664e38a2107ce487d3dff1fc2d",
+      "hash": "5d246f0ff26b569037769622e675ec4aef100e7198ab1e1c2757d6637697dd9e",
       "title": "Introducing: Copilot for Finance: Why Is This a Game Changer (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-26T01:02:03.969Z",
+      "at": "2026-12-01T01:05:30.382Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "copilot for finance; role-based agents; accounts receivable"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
+          "quote": "Copilot for Finance; role-based agents; accounts receivable; collections"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "extensibility; roadmap. Shows: Copilot for Finance Extensibility"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-01T01:05:11.077Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+            "reason": "Covers Copilot for Finance, a separate product focused on collections, not the Expense Agent."
+          }
+        ]
+      }
     },
     "video/yLKISB83KW8": {
       "kind": "video",

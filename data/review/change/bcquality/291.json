@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcquality-prs/291",
+  "input_hash": "42ae4b593b80b387fe883d3e4cd7c5d2cbb3c8c7f9f9e6ef3e39cbd78ce63cca",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-01T01:07:31.009Z",
+  "issues": [
+    "This is documentation and review-skill guidance, not a product feature, so change_kind is other.",
+    "Key point 2 misreads the guidance. It tells reviewers not to require an unconditional commit and not to flag normal transactional event raises; it says nothing about special flags."
+  ],
+  "applied": [
+    "key points rewritten",
+    "kind other"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025521,
+    "changes_in_call": 6
+  }
+}

@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b9ae767a9cab20fc971a43620ec050b592382851e2221de9beb88fd7158db4c4
+  input_hash: b990ecfa01df5c50f99262cbddd24fefaafd83ab92ec226f48c8ae69a2167474
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al
@@ -41,6 +41,12 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13361
+  related:
+    - to: https://learn.microsoft.com/dynamics365/business-central/payables-agent
+      title: Payables Agent Overview in Business Central
+      label: possibly related
+      why: Documents Payables Agent autonomous AI agent processing vendor invoices and credit notes from email.
+      by: model
 object_type: profile
 object_id: null
 name: Payables Agent Profile
@@ -92,6 +98,12 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC30 · [source at f53bb0f1](h
 
 - Present in: BC30
 - Changed (declaration) in: none
+
+## Possibly related
+
+No source states these links: they share an object, a model read them, or a person found the same subject.
+
+- [Payables Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/payables-agent) — possibly related: Documents Payables Agent autonomous AI agent processing vendor invoices and credit notes from email. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

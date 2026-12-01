@@ -1,36 +1,24 @@
 {
   "hub_id": "topic/business-central/integrate-with-other-applications",
-  "input_hash": "9eb725a7ae503621e45ff0bb3feaace406b8836428f088ca538a202e9658c4bb",
-  "summary": "Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric, and Shopify. It answers questions about which integrations exist, what they do, and where to find setup and sync details.",
-  "overview": "This section covers how Business Central connects to other Microsoft and third-party applications. The integration overview page is the best starting point. It describes the business scenarios and benefits for Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify, including Dataverse virtual tables, webhooks and Fabric data mirroring.\n\nThe subtopics go into detail. Office apps and Microsoft 365 covers Excel, OneDrive, Outlook, Teams and Word. Power Platform covers the connector, Power Apps, Power Automate, Power BI and Power Pages. Dataverse covers connection setup, user accounts, ownership, table and field mappings, synchronization and troubleshooting. Dynamics 365 Field Service has its own subtopic.\n\nTwo pages sit directly in this section. Integrating with Dynamics 365 Sales explains how to synchronize data through Dataverse, process sales orders and view inventory availability. The Shopify Connector overview describes synchronization of products, inventory, customers, orders, fulfillments, transactions and payouts with one or more Shopify stores.",
+  "input_hash": "31c15e735505b1445c72e21e3fb7ea48a33de56b40a021d6f3642bb8a073a101",
+  "summary": "Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify. It answers questions about which integrations exist, what they do, and how to set up and synchronize data with them.",
+  "overview": "This section covers how Business Central connects to other products. The integration overview page is the best starting point. It describes the scenarios at business level: Office apps, Power Platform, Dataverse data synchronization and virtual tables, Microsoft Fabric data mirroring, webhooks, and the Sales, Field Service and Shopify integrations.\n\nSubtopics go into detail. Microsoft Office apps and Microsoft 365 covers Excel, OneDrive, Outlook, Teams and Word. Power Platform covers the connector, Power Apps, Power Automate, Power BI and Power Pages. Microsoft Dataverse covers connection, user accounts, mappings, synchronization and error troubleshooting. Dynamics 365 Field Service covers work order integration.\n\nTwo own pages cover specific integrations. Integrating with Dynamics 365 Sales explains how to connect through Dataverse and set up synchronization. The Shopify Connector overview describes syncing between Shopify stores and Business Central. For Sales or Field Service, read the Dataverse pages first, because both integrations run through Dataverse.",
   "key_points": [
-    "The integration overview lists the available scenarios: Office apps, Power Platform, Dataverse, Sales, Field Service, Fabric mirroring, Shopify and webhooks.",
-    "Microsoft 365 integration covers editing data in Excel, saving files to OneDrive, syncing contacts with Outlook, sharing records in Teams and designing Word layouts.",
-    "Power Platform integration includes the connector, Power Apps, Power Automate, Power BI, and Power Pages on Dataverse virtual tables for external users.",
-    "Dataverse integration covers connecting, user accounts, ownership models, table and field mappings, manual and scheduled sync, change notifications and troubleshooting.",
-    "Dynamics 365 Sales integration runs through Dataverse and needs connection settings, security roles, unit group mapping and table synchronization. It supports bidirectional sync, sales order processing, item availability and record coupling.",
-    "Dynamics 365 Field Service integration comes in Project-only and Project and Service types. It syncs work orders and handles consumption posting, inventory availability, resource bookings and sales invoices.",
-    "The Shopify Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts. It supports multiple stores and two-way data flow."
+    "The integration overview lists scenarios for Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify.",
+    "Microsoft 365 integration covers editing data in Excel, saving files to OneDrive, syncing contacts with Outlook, sharing records in Teams, and designing Word layouts.",
+    "Power Platform integration covers the connector, Power Apps, Power Automate, Power BI, and Power Pages on Dataverse virtual tables for external users.",
+    "Dataverse integration covers connecting, user accounts, ownership models, table and field mappings, manual and scheduled sync, virtual tables, and sync error troubleshooting.",
+    "Dynamics 365 Sales integration uses Dataverse and involves connection settings, security roles, unit group mapping, table synchronization, record coupling, sales order processing and item availability.",
+    "Field Service integration syncs work orders with project journals, project tasks or service orders, and comes as Project-only or Project and Service types.",
+    "The Shopify Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts, supports multiple stores, and exports posted sales invoices."
   ],
   "members_used": 3,
   "subtopics_used": 4,
   "prompt_version": 1,
-  "at": "2026-11-27T01:04:56.928Z",
+  "at": "2026-12-01T01:08:50.630Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.016185
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T00:47:21.521Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the overview gives Field Service only one sentence while its key point carries the detail; acceptable.",
-      "Minor: the Dataverse key point says 'change notifications' where the source specifies Power Automate change notifications; not wrong, just less precise."
-    ],
-    "input_hash": "9eb725a7ae503621e45ff0bb3feaace406b8836428f088ca538a202e9658c4bb",
-    "cost_usd": 0.047608
+    "cost_usd": 0.015899000000000003
   }
 }

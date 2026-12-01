@@ -1352,16 +1352,16 @@
     },
     "change/bcapps/10277": {
       "kind": "change",
-      "hash": "9ba625e3627f71a859fda9a1ac25078147bd91368907b6fcf637842fbaf795de",
-      "at": "2026-11-18T00:55:59.899Z",
+      "hash": "20f03df4aa5cfb45e84b573574e79fcef7c3d0a3af26552ed4519af79f40e398",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/warehouse-how-to-put-items-away-with-warehouse-put-aways",
-          "reason": "Documents warehouse put-away operations in advanced configurations with zone and bin management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
+          "reason": "Documents WIP item transfers between subcontractors and inventory operations on purchase lines"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/warehouse-how-to-put-away-production-output",
-          "reason": "Documents put-away of production output using inventory put-aways in basic configurations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/warehouse-how-to-put-items-away-with-warehouse-put-aways",
+          "reason": "Documents warehouse put-away operations extended for subcontracting and inventory put-away processes"
         }
       ]
     },
@@ -2921,16 +2921,12 @@
     },
     "change/bcapps/10635": {
       "kind": "change",
-      "hash": "84a7b3e55fbd8b1372a1f27201813f13940f53f648f9edfa8db3a3118608391e",
-      "at": "2026-11-06T00:58:26.640Z",
+      "hash": "52a482a14b3d4d78334396a44795104f4b70b6b7aa13e73435f1e470055e87ba",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-prices",
-          "reason": "Documents subcontractor prices assigned to vendors and work centers, relevant to Subcontractor Price table modifications."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Italy/italian-subcontracting",
-          "reason": "Covers Italian subcontracting deprecation and migration to new Subcontracting app for partner migration."
+          "reason": "Documents subcontractor prices table structure and extensibility for subcontracting cost management"
         }
       ]
     },
@@ -3108,12 +3104,12 @@
     },
     "change/bcapps/10748": {
       "kind": "change",
-      "hash": "c651c4e452a41dfc426c1044a091cb132b50036f62df93c7507045cf4a110582",
-      "at": "2026-11-19T00:56:03.335Z",
+      "hash": "0f3ee07566c3e643542ea6134b16a65a291902433bc1bed1fed5b4fc314c1568",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/sales-order-agent-item-availability",
-          "reason": "Sales Order Agent setup resolution; page documents item availability in Sales Order Agent."
+          "reason": "Documents item availability setup and resolution for Sales Order Agent functionality"
         }
       ]
     },
@@ -4613,16 +4609,16 @@
     },
     "change/bcapps/11280": {
       "kind": "change",
-      "hash": "52a2dc5d588bbb289ea98d29c1c7b033f56ad0e0c49916d06e0824e46a214cbc",
-      "at": "2026-11-21T00:55:02.205Z",
+      "hash": "f841afc51e59ab2c11ca59bf30ff2035a15b0a5fd605bf87ff0778183a9b6092",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-location-management",
-          "reason": "Direct transfers from warehouse for subcontracting locations setup and configuration."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-transfer-between-locations",
+          "reason": "Documents transfer of items between locations for subcontracting from warehouse sources"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Subcontracting transfer orders and component management between company and subcontractor locations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-location-management",
+          "reason": "Documents setup of subcontracting locations and transfer routes for direct transfers"
         }
       ]
     },
@@ -6205,14 +6201,9 @@
     },
     "change/bcapps/11939": {
       "kind": "change",
-      "hash": "fce2494299cf7c6a5f0ea316e8fb3ccca300af395b8cdd6b9433f3f06b8471fa",
-      "at": "2026-11-23T00:55:58.799Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Documents transfer of work-in-progress items between subcontractors, relevant to showing transfer quantities."
-        }
-      ]
+      "hash": "3fb1a37617e06629e513de2b13ddaa7c7b8e76afef7ad9edea949cd5b024c7f3",
+      "at": "2026-12-01T01:06:29.629Z",
+      "picks": []
     },
     "change/bcapps/11941": {
       "kind": "change",
@@ -6271,12 +6262,12 @@
     },
     "change/bcapps/11959": {
       "kind": "change",
-      "hash": "2f59225c53ab028ab7c3399215ca4be4607b000f6d9f8dc77ab4a1577a61cbe5",
-      "at": "2026-10-28T10:51:40.536Z",
+      "hash": "bea559934a1129a48bd21b2fffba778aa834849fb2db02477746bea477ee944c",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-register-consumption-and-output",
-          "reason": "Explains production order consumption and component tracking for finished goods."
+          "reason": "Documents production journal consumption posting and quantity tracking for production order completion"
         }
       ]
     },
@@ -6551,16 +6542,12 @@
     },
     "change/bcapps/12066": {
       "kind": "change",
-      "hash": "97d6cfc0b729252fd6dbe1da4a1e854d22aedaa59ecffa2fbd02518c117b8a97",
-      "at": "2026-11-23T00:55:59.456Z",
+      "hash": "9f1e05d2ec366035b6c8e4e3a826646e1e0b1ff910dc5794117b2f7648c62afd",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5871",
-          "reason": "Report documents item availability timeline tracking for BOM fulfillment planning."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000788",
-          "reason": "Report shows production order shortage detection and inventory development tracking."
+          "reason": "Documents item availability timeline tracking for bill of materials component fulfillment"
         }
       ]
     },
@@ -6874,12 +6861,12 @@
     },
     "change/bcapps/12153": {
       "kind": "change",
-      "hash": "8ea629d81801225d896a9ac33fae92c437fdcf73050c2637a82cc78add57b6d6",
-      "at": "2026-11-27T01:02:42.381Z",
+      "hash": "7cc914ea22dafa4a64f9fad6155b0fc1c80112399686477b642b0a3bb1881767",
+      "at": "2026-12-01T01:06:29.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-about-finished-production-order-costs",
-          "reason": "Explains cost calculation and adjustment for finished production orders, directly relevant to variance entries."
+          "reason": "Documents finished production order cost adjustment and variance entries after reversal"
         }
       ]
     },
@@ -9708,6 +9695,21 @@
         }
       ]
     },
+    "change/bcapps/13479": {
+      "kind": "change",
+      "hash": "2325f91d4fe93bee327ac026e47dabb61052e31d51afce3cb35a0b3d9730ee67",
+      "at": "2026-12-01T01:06:30.131Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-correct-cancel-sales-invoice",
+          "reason": "Explains canceling posted purchase invoices and automatic corrective document creation."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5806",
+          "reason": "Documents item charges specification and their posting in various document types."
+        }
+      ]
+    },
     "change/bcapps/13481": {
       "kind": "change",
       "hash": "1f9d0ed0f157a6cd0ce1a3e1784aae721fe084cd1adb0371be39f8faa4a8bd3c",
@@ -9913,16 +9915,16 @@
     },
     "change/bcapps/13562": {
       "kind": "change",
-      "hash": "2f59225c53ab028ab7c3399215ca4be4607b000f6d9f8dc77ab4a1577a61cbe5",
-      "at": "2026-11-28T01:05:58.941Z",
+      "hash": "bea559934a1129a48bd21b2fffba778aa834849fb2db02477746bea477ee944c",
+      "at": "2026-12-01T01:06:30.131Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-production-order-posting",
-          "reason": "Production order posting cost calculation details explain component consumption tracking and rounding issues."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-register-consumption-and-output",
+          "reason": "Explains production journal consumption registration and quantity updates for production orders."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-post-consumption",
-          "reason": "Batch posting of production consumption tracks component usage calculations and quantity management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-production-order-posting",
+          "reason": "Details production order posting process converting consumed components and tracked quantities."
         }
       ]
     },
@@ -11413,12 +11415,16 @@
     },
     "change/bcapps/14186": {
       "kind": "change",
-      "hash": "7c8e0218d05fb88643c1ff1610e58364678780c59d03e5936d51f099d8a000f8",
-      "at": "2026-11-30T14:56:34.455Z",
+      "hash": "e655001a083a5f835d601c22119af8e6728d7af42c799c15fde220ebc2d79196",
+      "at": "2026-12-01T01:06:30.131Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5802",
-          "reason": "The Production Order - WIP report displays work-in-process costs affected by valuation."
+          "reason": "Production Order WIP report displays WIP costs affected by consumption and posting dates."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-valuation",
+          "reason": "Explains inventory valuation using cost entries and WIP report calculations by posting date."
         }
       ]
     },
@@ -12128,6 +12134,17 @@
         }
       ]
     },
+    "change/bcapps/14540": {
+      "kind": "change",
+      "hash": "5e6c388ce4b1ccbfe8851896ec999c4cde0ba218835325cd71cb9d5fc696fbd7",
+      "at": "2026-12-01T01:06:30.131Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debug-mcp-server",
+          "reason": "Troubleshooting session pages support debugging AL runtime errors and analysis."
+        }
+      ]
+    },
     "change/bcapps/14541": {
       "kind": "change",
       "hash": "df8e3f6f2f895c677e4aa27bc5d30af1f07ee02b1ce75299d8699368abe574c1",
@@ -12136,6 +12153,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-httpclient",
           "reason": "Change sends HTTP headers on company-bound requests; page documents calling external services using HttpClient data type."
+        }
+      ]
+    },
+    "change/bcapps/14574": {
+      "kind": "change",
+      "hash": "310e51f2dc8f705c635fb3bd33b32d9c9b6ed29aaf2a6f807d39db6acbcbdbd3",
+      "at": "2026-12-01T01:06:30.131Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/how-to-use-multiple-payables-receivables-accounts",
+          "reason": "Multiple payables/receivables accounts allow posting to alternative G/L accounts via posting groups."
         }
       ]
     },
@@ -12167,6 +12195,17 @@
         }
       ]
     },
+    "change/bcapps/14614": {
+      "kind": "change",
+      "hash": "4935bd509daebc6458d0ad26bdcb1edd3572ae21cfe00ac4ff44580a83e53f5b",
+      "at": "2026-12-01T01:06:30.131Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-how-send-documents-email",
+          "reason": "Documents sending emails with customizable templates and report selections."
+        }
+      ]
+    },
     "change/bcapps/14619": {
       "kind": "change",
       "hash": "b2dc1c3b3118f33459cf8cc9fc1a26ad079439c0e11810375186e37a81651444",
@@ -12185,6 +12224,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models",
           "reason": "Change allows model selection from UI for agent eval suites; page documents AI model selection and lifecycle management."
+        }
+      ]
+    },
+    "change/bcapps/14638": {
+      "kind": "change",
+      "hash": "7cc914ea22dafa4a64f9fad6155b0fc1c80112399686477b642b0a3bb1881767",
+      "at": "2026-12-01T01:06:30.131Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-about-finished-production-order-costs",
+          "reason": "Explains cost adjustment on finished production orders and variance entries creation."
         }
       ]
     },
@@ -12819,12 +12869,12 @@
     },
     "change/bcapps/9062": {
       "kind": "change",
-      "hash": "611aa63054cf2bc5995dc05a425310fd18145d452a69991c381315e59e51185e",
-      "at": "2026-11-30T14:56:48.081Z",
+      "hash": "d209fd6b4378dbb0927a74fcc55c363ca8380bffd28eaca234fe27f6a0a9578c",
+      "at": "2026-12-01T01:06:30.131Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-valuation",
-          "reason": "Documents inventory valuation calculations that determine WIP consumption amounts in reports"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5802",
+          "reason": "Production Order WIP report displays consumption amounts in work-in-process valuation."
         }
       ]
     },
@@ -12926,12 +12976,12 @@
     },
     "change/bcapps/9079": {
       "kind": "change",
-      "hash": "79bc7b5854672a445dc51c673d29c2c7be26b5cab3b5a59fe59498b3950ffdf1",
-      "at": "2026-11-30T14:56:49.126Z",
+      "hash": "113c858f64c689780dc302fe00a42f6a3572e2a441bd05f78d3b3822d9a5c3b5",
+      "at": "2026-12-01T01:06:29.558Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5872",
-          "reason": "BOM Cost Share Distribution report shows cost breakdown by component, related to cost shares filtering."
+          "reason": "Report 5848 displays how costs distribute through BOM components, matching the BOM Cost Share Distribution report."
         }
       ]
     },
@@ -12981,12 +13031,12 @@
     },
     "change/bcapps/9085": {
       "kind": "change",
-      "hash": "012c56e1e4c196261c41d4fcfed3bf57c2b1e74394b40f20612c0df337fcf709",
-      "at": "2026-10-28T10:51:57.230Z",
+      "hash": "4b455e51e2f4746676aa28d76ea19d24305d36dff7a591a7f18b20aac6ae48ae",
+      "at": "2026-12-01T01:06:29.558Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-location-management",
-          "reason": "Documents setting up subcontracting locations and transfer routes that direct transfers must respect."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
+          "reason": "Transfer order creation for WIP items between subcontractor locations with guided error handling."
         }
       ]
     },
@@ -13135,12 +13185,12 @@
     },
     "change/bcapps/9120": {
       "kind": "change",
-      "hash": "a8afc2826d4e259878911383c5d587e1be142c12718034478e672a7a562e1e11",
-      "at": "2026-11-30T14:56:53.787Z",
+      "hash": "6d66886a3314715ebd69fd464920e7d6833727239d697736c0975b9bdf554f76",
+      "at": "2026-12-01T01:06:29.558Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Subcontracting finished and released production order pages manage WIP transfers between subcontractors."
+          "reason": "UI reorganization for subcontracting transfer orders on production order pages."
         }
       ]
     },
@@ -15120,16 +15170,16 @@
     },
     "change/bcapps/9580": {
       "kind": "change",
-      "hash": "480d5333e498538f36b63d583dae0d8179a19d89e5d335c0e11e83057b6273a6",
-      "at": "2026-11-30T14:57:06.672Z",
+      "hash": "47e7fe71df503d71ed89a8133d115cea77356968de530731cbc26c46243aa670",
+      "at": "2026-12-01T01:06:29.558Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000780",
-          "reason": "Manufacturing reports now include action tooltips; Capacity Task List report involved."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000789",
+          "reason": "Manufacturing reports including Subcontractor Dispatch List and production order shortage reports."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000789",
-          "reason": "Manufacturing reports updated; Subcontractor - Dispatch List included."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000788",
+          "reason": "Report action tooltips for Prod. Order Shortage List report documentation."
         }
       ]
     },
@@ -20459,23 +20509,18 @@
     },
     "object/codeunit/20504": {
       "kind": "object",
-      "hash": "6a01fe923ab617ac3a187f5023ec46caada93733525f9ed1c9f561d629dbedb3",
-      "at": "2026-11-30T14:57:41.211Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Documents transferring work-in-progress items between subcontractor locations in multi-stage manufacturing."
-        }
-      ]
+      "hash": "319a561b43cabb12fc5cb3aef8b1ffb941066fb4ecb8d308dfe4e1cfa3bd4426",
+      "at": "2026-12-01T01:06:29.558Z",
+      "picks": []
     },
     "object/codeunit/20505": {
       "kind": "object",
-      "hash": "8877d2e4e81203a69342ab453d9bd6c5732b9667fd85fbaa4cc6f52de8fa60b3",
-      "at": "2026-11-30T14:57:41.211Z",
+      "hash": "9f35874b23177caf28560f4de6f4629394d8b4f8a1760598b9c1d2da4ff23a9b",
+      "at": "2026-12-01T01:06:29.558Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Subcontracting overview covers managing manufacturing operations delegated to vendors and core processes."
+          "reason": "Codeunit coordinates subcontracting workflows and vendor management."
         }
       ]
     },
@@ -20492,14 +20537,9 @@
     },
     "object/codeunit/20507": {
       "kind": "object",
-      "hash": "4315b85f772c8b567bdfdf1c197c85c257a12e31d7245238f373a813d45ba80f",
-      "at": "2026-10-24T00:28:40.452Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Transfer header extensions manage component transfers and location assignments for subcontracting."
-        }
-      ]
+      "hash": "193955461961e7b021ece57632063ea46fde1201c6aeb829356e1e99fda4aea1",
+      "at": "2026-12-01T01:06:29.558Z",
+      "picks": []
     },
     "object/codeunit/20508": {
       "kind": "object",
@@ -20514,14 +20554,9 @@
     },
     "object/codeunit/20509": {
       "kind": "object",
-      "hash": "550a92b7ff9d9a41f061b595e88f2493d474d0d7bf76a3cf410efdddbeb66db1",
-      "at": "2026-10-24T00:28:40.452Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Manages shipment data for component transfers to subcontractors in manufacturing operations."
-        }
-      ]
+      "hash": "6bcfaf5a37cf0fad302424ee48875e897d97140208e9a9d059aa80f1abe58bf7",
+      "at": "2026-12-01T01:06:29.558Z",
+      "picks": []
     },
     "object/codeunit/20511": {
       "kind": "object",
@@ -20602,9 +20637,14 @@
     },
     "object/codeunit/20518": {
       "kind": "object",
-      "hash": "a35b5c38b39b8fb669a11fb82580e819f224bf7efc54ffad5de86a291996b38e",
-      "at": "2026-10-24T00:28:41.011Z",
-      "picks": []
+      "hash": "7ea461ebbbef7e84c3fdccdaf60e507646933199563c2693312b8e6e3c1ded6a",
+      "at": "2026-12-01T01:06:28.904Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
+          "reason": "Documents subcontracting overview and management of manufacturing operations delegated to vendors."
+        }
+      ]
     },
     "object/codeunit/20519": {
       "kind": "object",
@@ -20766,23 +20806,23 @@
     },
     "object/codeunit/20537": {
       "kind": "object",
-      "hash": "ec55243f67c35a00e4e0fbb26914b631526855740efe47049efd74be2238dbab",
-      "at": "2026-10-24T00:28:43.470Z",
+      "hash": "35bd07c714f91bca91f3ca84874ad02518cdac94caa5ff7732fee854d2a8e51e",
+      "at": "2026-12-01T01:06:28.904Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Handles transfer shipments for subcontracting component supply"
+          "reason": "Documents managing components in subcontracting and transfer order handling for subcontracting operations."
         }
       ]
     },
     "object/codeunit/20538": {
       "kind": "object",
-      "hash": "2b7c8070c65ff3a44d38707e1d375f8b154ace7e36cf627e22e610ca933054bf",
-      "at": "2026-10-24T00:28:43.470Z",
+      "hash": "852a839762c06a87e84b37db114d7c27e3ba252f6cbebd1b0625269eb69e16bd",
+      "at": "2026-12-01T01:06:28.904Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Handles transfer receipts in subcontracting component management"
+          "reason": "Documents managing components in subcontracting and receipt handling for subcontracting operations."
         }
       ]
     },
@@ -20843,12 +20883,12 @@
     },
     "object/codeunit/20544": {
       "kind": "object",
-      "hash": "7dc3e83694667ada0688081cf5e2980608bd6c5fa624328d3088e5ee9d7442a3",
-      "at": "2026-10-24T00:28:47.389Z",
+      "hash": "d5dd4a983380e3546e6bbd0c0b6561fb83dea451759de62256b27d03a004a850",
+      "at": "2026-12-01T01:06:28.904Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Documents managing transfer order lines and component supply in subcontracting"
+          "reason": "Documents managing components and transfer lines in subcontracting operations to vendors."
         }
       ]
     },
@@ -20865,12 +20905,12 @@
     },
     "object/codeunit/20548": {
       "kind": "object",
-      "hash": "a11de007c4dbdd4fa60b4b640b329867840953ef1a86ce1891489a1a1742850b",
-      "at": "2026-10-24T00:28:47.389Z",
+      "hash": "6cbb9198e1c0ae9d43a197b4b69c6b459bf6b86884065967d2a4a7ba3402bf81",
+      "at": "2026-12-01T01:06:28.904Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Documents managing direct transfer lines for component supply in subcontracting"
+          "reason": "Documents managing components in subcontracting and direct transfer operations."
         }
       ]
     },
@@ -20909,9 +20949,14 @@
     },
     "object/codeunit/20557": {
       "kind": "object",
-      "hash": "3597b3672dbd5024a17ae4fed7a51fe133fcca2f5008625c37b1fb0b5ee8d99e",
-      "at": "2026-11-30T14:57:45.782Z",
-      "picks": []
+      "hash": "d83433824f4105741aa0bb047ddf02f8778670e365a889d16c71773a9d4f5088",
+      "at": "2026-12-01T01:06:28.904Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-prices",
+          "reason": "Documents setting up and managing subcontractor prices for work centers and task codes."
+        }
+      ]
     },
     "object/codeunit/20558": {
       "kind": "object",
@@ -21056,12 +21101,12 @@
     },
     "object/codeunit/20574": {
       "kind": "object",
-      "hash": "4618724d1fa23e6c87b6ddf1fab7ce02a2e9acdf5ed36c63b0cbd69e440ae6a0",
-      "at": "2026-11-30T14:57:47.043Z",
+      "hash": "74747826657279c07ea32619cb430fee55e169cc6d69e9dacf17277e7c64cf30",
+      "at": "2026-12-01T01:06:28.904Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/set-up-process-subcontracting-operation",
-          "reason": "Extends item tracking in subcontracting to manage components and WIP transfers."
+          "reason": "Documents item tracking in subcontracting operations and receiving subcontracted output."
         }
       ]
     },
@@ -24524,18 +24569,23 @@
     },
     "object/codeunit/46947": {
       "kind": "object",
-      "hash": "7680ced93da0d91fe73c7673e16beee52b6f0cad125813cb2ce048a56e0499b4",
-      "at": "2026-11-30T14:58:08.690Z",
-      "picks": []
+      "hash": "3dd01e0efeffabd0a05d8cd7413744c3d46e82e56d7100cf4fea7e94e9c00ae6",
+      "at": "2026-12-01T01:06:28.904Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-c5-data-migration",
+          "reason": "Documents data migration of item ledger entries from legacy systems to Business Central."
+        }
+      ]
     },
     "object/codeunit/46948": {
       "kind": "object",
-      "hash": "55687f6926d369ffb9b70077579e0fe00bc0ec2c52af8cb29f774b193cbf9f3b",
-      "at": "2026-11-30T14:58:08.690Z",
+      "hash": "38012c2ae7f1a41e6115654b696a1a457b5afe78289613d098f5cdc7ea5e3b44",
+      "at": "2026-12-01T01:06:29.107Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration",
-          "reason": "Details custom migrations from SQL sources, applicable to item ledger data transfer during migration."
+          "reason": "Codeunit migrates item ledger entries from BC14 using data migration framework."
         }
       ]
     },
@@ -25847,12 +25897,12 @@
     },
     "object/codeunit/5856": {
       "kind": "object",
-      "hash": "43b8cbe0220eeba5ad5955eebecea545ee83a30b39cbd79a9f58796186e7bd52",
-      "at": "2026-11-30T14:58:19.185Z",
+      "hash": "6225cb744005ac5fd07f89ad5e2aaa940f8fe5e56aee68f75cef831f9108288c",
+      "at": "2026-12-01T01:06:29.107Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-transfer-between-locations",
-          "reason": "Documents transfer orders and posting processes for moving items between locations."
+          "reason": "Codeunit posts transfer orders, handling inventory transfers between locations."
         }
       ]
     },
@@ -29307,6 +29357,17 @@
         }
       ]
     },
+    "object/codeunit/7756": {
+      "kind": "object",
+      "hash": "757a1d2d8e2030e9708f7c212ced1abc934000df9b258c1749abe45891964341",
+      "at": "2026-12-01T01:06:29.107Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debug-mcp-server",
+          "reason": "Codeunit supports troubleshooting session lookup using AI for AL runtime analysis."
+        }
+      ]
+    },
     "object/codeunit/7760": {
       "kind": "object",
       "hash": "4309be5fcdf292ebe37400706a67e3cd224cfbca49ba0285ab1c828d00c3a785",
@@ -31349,16 +31410,12 @@
     },
     "object/codeunit/99000838": {
       "kind": "object",
-      "hash": "75abba384acac8fc7b16bef687d3f853b0f51d6ad59a2fcf39b0ccc435a1e3a1",
-      "at": "2026-11-30T14:59:03.835Z",
+      "hash": "16ee9875714e7e836587096718c8e3d043d075246dcc0ffca807380720f62b47",
+      "at": "2026-12-01T01:06:29.107Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/Reservation-Entry-table-features-that-update-the-table",
-          "reason": "Reservation Entry table stores production order component reservation and item tracking information."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-item-tracking-lines-window",
-          "reason": "Item Tracking Lines page describes how tracking and reservation records are managed for components."
+          "reason": "Codeunit manages reservations and item tracking for production order components."
         }
       ]
     },
@@ -31611,16 +31668,12 @@
     },
     "object/codeunit/99000875": {
       "kind": "object",
-      "hash": "d344262e9c0c1018213b39e23702bfca71bfa13e84dbb35b406266d771089122",
-      "at": "2026-11-30T14:59:03.357Z",
+      "hash": "1d92509a40cea46f93fae1e39778af6c6eef6d23c61030fcf26e7aee9135c823",
+      "at": "2026-12-01T01:06:29.107Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000762",
-          "reason": "Manages production order availability and transfers from production components and orders."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99001048",
-          "reason": "Handles item availability calculations from production orders for Planning Availability report."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-209",
+          "reason": "Codeunit calculates production order availability for sales and shipment planning."
         }
       ]
     },
@@ -32283,12 +32336,12 @@
     },
     "object/enum/20501": {
       "kind": "object",
-      "hash": "1d756aac05a4cd2125c702dc3ac5dc44b4e27972b64632b1cb31c9c652dbfadd",
-      "at": "2026-10-24T00:30:31.437Z",
+      "hash": "8034046badea25a229df4f8cf700325832399be74a88509b26d343824ebda3a8",
+      "at": "2026-12-01T01:06:29.107Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Transfer source type enum supports transferring WIP items between subcontractors."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
+          "reason": "Enum defines transfer source types in subcontracting component supply workflows."
         }
       ]
     },
@@ -35110,12 +35163,12 @@
     },
     "object/page/20501": {
       "kind": "object",
-      "hash": "246d412cf9422d260cf868e91cb8eb0f5152261f5fc951ab283ff17e3a3159b8",
-      "at": "2026-10-24T00:30:58.805Z",
+      "hash": "11cb80ec026001da866a0a4da98785cc350986062085db58cfa42b8f504cf4db",
+      "at": "2026-12-01T01:06:29.107Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Tracks work-in-progress transfers between subcontractors with line-level details."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
+          "reason": "Page factbox displays subcontracting transfer line details and status information."
         }
       ]
     },
@@ -39272,6 +39325,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/microsoft-copilot-in-business-central-application-card",
           "reason": "Documents Copilot integration and capabilities in Business Central, relevant to GA version of Copilot capabilities."
+        }
+      ]
+    },
+    "object/page/7785": {
+      "kind": "object",
+      "hash": "68020656686ae4347fd27511ba8a34c7ee520a54a784089275b201ab0e3b7629",
+      "at": "2026-12-01T01:06:29.107Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-stop-session-trace",
+          "reason": "Page displays troubleshooting sessions with telemetry data for session stop analysis."
         }
       ]
     },
@@ -50187,17 +50251,6 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/subcontracting-pricing-item-charges",
           "reason": "Scenario demonstrating subcontracting price list setup and pricing configuration."
-        }
-      ]
-    },
-    "object/table/20560": {
-      "kind": "object",
-      "hash": "c495f69a71acece876a1c39da52c731a81e4d73729930a8117c855d73be9edb6",
-      "at": "2026-11-30T15:00:50.165Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Documents tracking WIP quantities between subcontractors using ledger entries."
         }
       ]
     },

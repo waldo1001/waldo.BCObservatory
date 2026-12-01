@@ -10,10 +10,10 @@
   ],
   "summary": "Fixed a bug where canceling a posted purchase invoice could fail or reverse item charges incorrectly when charges were assigned to documents other than Purchase Receipts. The fix now handles all supported document types and uses the correct cost amount field for each.",
   "key_points": [
-    "Item charge assignments are now recreated for all supported document types (Purchase Receipt, Transfer Receipt, Purchase Return Shipment, Sales Shipment, Sales Return Receipt)",
-    "Corrected cost amount field usage: Cost Amount (Non-Invtbl.) for Purchase Return Shipment and Sales Shipment; Cost Amount (Actual) for others",
-    "Rounding adjustments now only affect supported value entries, preventing misallocation to unrelated charges",
-    "Bug affects posting and reversal of purchase invoices with item charges on multiple document types"
+    "Canceling a posted purchase invoice now recreates item charge assignments for Purchase Receipt, Transfer Receipt, Purchase Return Shipment, Sales Shipment and Sales Return Receipt",
+    "Cost Amount (Non-Invtbl.) is used for Purchase Return Shipment and Sales Shipment; Cost Amount (Actual) is used for the other targets",
+    "Rounding is based only on supported value entries, so skipped targets no longer shift quantities to the remaining assignments",
+    "Changes are in Copy Document Mgt. across several layers, with small edits to the purchase and sales item charge assignment codeunits"
   ],
   "change_kind": "fix",
   "behavior_change": true,

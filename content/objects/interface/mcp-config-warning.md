@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 091e919c50bdb0de38c605ae5fdb707b79d5fcd39602c47094a579412e2fd50c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPConfigWarning.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPConfigWarning.Interface.al
     title: src/System Application/App/MCP/src/Configuration/Interfaces/MCPConfigWarning.Interface.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -77,7 +77,7 @@ relations:
 
 > Interface "MCP Config Warning" in System Application (System.MCP). 4 public procedures. Introduced in BC28, still in BC30.
 
-System Application · System.MCP · BC28-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPConfigWarning.Interface.al) · facts from BC29
+System Application · System.MCP · BC28-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPConfigWarning.Interface.al) · facts from BC29
 
 ## Properties
 

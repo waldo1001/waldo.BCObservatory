@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1613c2543f0d8215440ee088331be38d738c5b2b174a0700fe62b542b2b1a3ba
+  input_hash: 845740dccc4c10aaab22c85491ede53f9ebfc909e69c2d583f501e9edb50b9ed
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PADeferralTemplateList.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PADeferralTemplateList.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PADeferralTemplateList.PageCust.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -42,6 +42,12 @@ links:
   changes:
     - change/bcapps/13361
     - change/bcapps/7546
+  related:
+    - to: https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup
+      title: Set Up Payables Agent in Business Central
+      label: possibly related
+      why: Page customization for deferral templates; Learn page covers Payables Agent configuration and setup.
+      by: model
 object_type: pagecustomization
 object_id: null
 name: PA Deferral Template List
@@ -78,7 +84,7 @@ relations:
 
 > Page customization "PA Deferral Template List" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PADeferralTemplateList.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PADeferralTemplateList.PageCust.al) · facts from BC29
 
 ## Recent changes
 
@@ -89,6 +95,12 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 0cf83209
 
 - Present in: BC29-30
 - Changed (declaration) in: none
+
+## Possibly related
+
+No source states these links: they share an object, a model read them, or a person found the same subject.
+
+- [Set Up Payables Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup) — possibly related: Page customization for deferral templates; Learn page covers Payables Agent configuration and setup. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

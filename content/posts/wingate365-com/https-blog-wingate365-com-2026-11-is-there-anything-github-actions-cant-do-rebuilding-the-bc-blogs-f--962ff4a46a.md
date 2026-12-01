@@ -2,7 +2,7 @@
 id: post/wingate365-com/https-blog-wingate365-com-2026-11-is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-f--962ff4a46a
 type: post
 title: Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed
-summary: An aggregator for Business Central blogs, videos and GitHub commits was rebuilt entirely on GitHub Actions, replacing third-party services. It now fetches 130+ feeds every 10 minutes, publishes to three RSS feeds and WhatsApp groups, and powers a public stats site, all with improved reliability and no service costs.
+summary: The BC WhatsApp Community feed used to run on Feed Informer and Make. It was rebuilt as one GitHub Actions workflow in a public repo that runs every 10 minutes, fetches about 130 Business Central sources and handles duplicates. It publishes three RSS feeds and a stats site on GitHub Pages, and posts new items to three WhatsApp groups through the 360Messenger API, now within about 10 minutes instead of up to three hours.
 tier: community
 language: en
 tags:
@@ -13,18 +13,17 @@ tags:
   - deduplication
   - community
   - open source
-system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-01T01:07:01.907Z"
   flags: []
 generated:
-  at: "2026-12-01T00:18:33.165Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: bc09628b800257bfee375858a0ad17b807eff79d8086a6b8f4f8dd600a57e35d
+  input_hash: dc4e99de93b267b5ef9c0ee00183d2fcb9372f848345146ba141dd6529eba856
 evidence:
   - kind: blog
     url: https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html
@@ -79,10 +78,7 @@ quotes:
   - text: Everything about it is visible to anyone who wants to look.
     why_it_matters: Highlights the transparency and open-source nature of the solution built entirely in a public repo
 code_objects_mentioned: []
-systems:
-  - integration
-  - reporting
-  - platform
+systems: []
 versions_mentioned: []
 preview:
   embeddable: true
@@ -91,16 +87,16 @@ preview:
   image_alt: null
   image_w: null
   image_h: null
-  site_name: null
-  favicon: null
-  probed_at: "2026-11-30T11:08:29.340Z"
+  site_name: Wingate365
+  favicon: https://blog.wingate365.com/favicon.svg
+  probed_at: "2026-12-01T01:04:20.644Z"
 ---
 
 # Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed
 
-[Read the post](https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html) · Wingate365 (Andy Wingate) · 2026-11-30 · 1584 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html) · Wingate365 (Andy Wingate) · 2026-11-30 · 1584 words · tier community · reviewed (checked by Opus)
 
-> An aggregator for Business Central blogs, videos and GitHub commits was rebuilt entirely on GitHub Actions, replacing third-party services. It now fetches 130+ feeds every 10 minutes, publishes to three RSS feeds and WhatsApp groups, and powers a public stats site, all with improved reliability and no service costs.
+> The BC WhatsApp Community feed used to run on Feed Informer and Make. It was rebuilt as one GitHub Actions workflow in a public repo that runs every 10 minutes, fetches about 130 Business Central sources and handles duplicates. It publishes three RSS feeds and a stats site on GitHub Pages, and posts new items to three WhatsApp groups through the 360Messenger API, now within about 10 minutes instead of up to three hours.
 
 ## Key points
 

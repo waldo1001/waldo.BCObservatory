@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.732Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -362,7 +362,9 @@ links:
   videos:
     - video/_ynMUzh956w
     - video/2_yYu3RgYwo
+    - video/bHXEbtsx0JY
     - video/i-MTLNYwA9o
+    - video/JBGuaqk5nXk
     - video/JoGW2xlIq0I
     - video/kD8kX14VVZE
     - video/lqVWc-Yuots
@@ -394,7 +396,7 @@ children:
 coverage:
   learn: 37
   code: 64
-  video: 14
+  video: 16
   blog: 0
   guideline: 0
 bc_forms:
@@ -522,7 +524,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9613 [Master] - Sustainability: Specific Carbon Tracking, Item Charge emissions & setup fixes (Bugs 641051, 641486, 641487, 641049, 641222, 641055, 641289, 641224, 641309)](../../../changes/bcapps/9613.md) (code change): "Sustainability module fixes for carbon tracking with item charges"
 - [Introducing: Sustainability in Business Central (2024 release wave 1)](../../../videos/_ynMUzh956w.md) (video): "Sustainability journal; Chart of sustainability accounts; Emissions calculation formulas"
 - [What's New: Default Sustainability Information (2025 release wave 1)](../../../videos/2_yYu3RgYwo.md) (video): "Default Sustainability Information; sustainability setup; emissions; carbon equivalent"
+- [What's New: Sustainability Copilot (2025 release wave 2)](../../../videos/bHXEbtsx0JY.md) (video): "Calculate CO2 in Sustainability Journal; Emission Factor Lookup"
 - [What's New in Sustainability: Track Your Energy Consumption (2025 release wave 2)](../../../videos/i-MTLNYwA9o.md) (video): "Track Your Energy Consumption emissions reporting energy sources kilowatt hours"
+- [What's New: Copilot for Sustainability (2025 release wave 1)](../../../videos/JBGuaqk5nXk.md) (video): "Calculate CO2 copilot action; Emission factor file uploads"
 - [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../videos/JoGW2xlIq0I.md) (video): "emissions tracking; sustainability setup; Sustainability Value Entry"
 - [What's New in Sustainability: Reporting for CBAM and EPR](../../../videos/kD8kX14VVZE.md) (video): "Reporting for CBAM and EPR carbon pricing emissions tracking compliance reporting"
 - [What's New: Sustainability (2026 release wave 1)](../../../videos/lqVWc-Yuots.md) (video): "ESG-reporting carbon-footprint sustainability-apis csrd-compliance carbon-costing item-tracking value-chain"

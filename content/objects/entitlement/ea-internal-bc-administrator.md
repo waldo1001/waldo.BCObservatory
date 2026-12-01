@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 54832a9a24e445e1a4a210fa215dd3045cfa63745deb054faaec4304a77c8d4f
+  input_hash: e0ba47edd547bee25c7a61c6665ff9dd219b2e14687de1863973d3b1d5e543fd
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalBCAdministrator.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalBCAdministrator.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalBCAdministrator.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -45,12 +45,12 @@ links:
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview
       title: Entitlements and permission sets overview
       label: possibly related
-      why: Entitlements and permissions overview explains administrator entitlements in Business Central.
+      why: Explains entitlements and permission sets overview.
       by: model
     - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
       title: Set Up Expense Agent in Business Central
       label: possibly related
-      why: Expense Agent setup guide covers BC administrator configuration responsibilities.
+      why: Setup and configuration of Expense Agent for administrators.
       by: model
 object_type: entitlement
 object_id: null
@@ -88,7 +88,7 @@ relations:
 
 > Entitlement "EA - Internal BC Administrator" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalBCAdministrator.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalBCAdministrator.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -103,8 +103,8 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Entitlements and permission sets overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview) — possibly related: Entitlements and permissions overview explains administrator entitlements in Business Central. (model-linked)
-- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Expense Agent setup guide covers BC administrator configuration responsibilities. (model-linked)
+- [Entitlements and permission sets overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview) — possibly related: Explains entitlements and permission sets overview. (model-linked)
+- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Setup and configuration of Expense Agent for administrators. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/inventory/inventory-analytics
 type: topic
 title: Inventory analytics
-summary: Inventory analytics in Business Central covers Power BI apps, built-in inventory and warehouse reports, legacy reports and ad-hoc analysis of item ledger entries. It answers which tool or report shows which inventory data, what measures the apps contain, and which reports are being removed.
+summary: Inventory analytics in Business Central covers Power BI apps, built-in reports, legacy reports and ad-hoc analysis of item ledger entries. It answers which tool or report shows which inventory data, how inventory value is analyzed, and which reports are obsolete or being removed.
 tier: official
 language: en
 system: inventory
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-29T00:47:15.819Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 77a87ae5d12797d1ef6d70dbb7632205c8c850ce22a05dfd8f928636861a2d6f
+  input_hash: ec639668a1642767ba4a943466be10c4df717cad8a76a06af0535be1a1188ffd
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-abc-analysis
@@ -453,27 +453,27 @@ narrative: generated
 
 # Inventory analytics
 
-> Inventory analytics in Business Central covers Power BI apps, built-in inventory and warehouse reports, legacy reports and ad-hoc analysis of item ledger entries. It answers which tool or report shows which inventory data, what measures the apps contain, and which reports are being removed.
+> Inventory analytics in Business Central covers Power BI apps, built-in reports, legacy reports and ad-hoc analysis of item ledger entries. It answers which tool or report shows which inventory data, how inventory value is analyzed, and which reports are obsolete or being removed.
 
-Path: [Business functionality](../../business-functionality.md) > [Inventory](../inventory.md) > Inventory analytics · tier official · system inventory · narrative reviewed (checked by Opus)
+Path: [Business functionality](../../business-functionality.md) > [Inventory](../inventory.md) > Inventory analytics · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Inventory analytics groups the ways to analyze inventory data in Business Central so that different roles can monitor KPIs and trends. The options are the Power BI Inventory app, the Power BI Inventory Valuation app, financial reporting with dimensions, ad-hoc analysis, and the built-in reports.
+Inventory analytics groups the ways to analyze inventory data in Business Central. The options are Power BI reports, financial reporting with dimensions, ad-hoc analysis, and built-in reports. Different roles use them to monitor KPIs and trends.
 
-The landing page gives the overall picture. The Power BI inventory app pages describe each report, its audience, its measures and its semantic model. The valuation app pages cover inventory value: beginning, net change and ending balances, comparison with general ledger cost, variance, and breakdowns by item and location.
+Two Power BI apps are described in subtopics. The Power BI inventory app covers reports, KPIs and the semantic model. The Power BI inventory valuation app covers inventory value: beginning, net change and ending balances, comparison with general ledger cost, variance, and breakdowns by item and location.
 
-The built-in reports subtopic is the largest. It lists availability, valuation, cost and price, order, dimension, expiration, aging, warehouse and label reports, and notes which are obsolete. Two legacy reports, Inventory Availability Plan and Item Age Composition - Quantity, are marked for removal. For quick questions without a report, the ad-hoc analysis page shows how to use the Data Analysis feature directly on list pages. Start with the landing page, then pick the subtopic that matches the task.
+For direct work in the client, the ad-hoc analysis page explains how to use Data Analysis on list pages to analyze item ledger entries without running a report. The built-in inventory and warehouse reports subtopic is the reference for which report shows what, and which are obsolete. The legacy reports subtopic lists reports marked for removal. Start with the Inventory analytics overview page, then pick the subtopic that matches your need.
 
 ## Key points
 
-- The landing page names the main options: Power BI Inventory app, Power BI Inventory Valuation app, financial reporting, dimensions, ad-hoc analysis and built-in reports.
-- Ad-hoc analysis uses the Data Analysis feature on list pages to analyze item ledger entries without running reports.
-- Ad-hoc scenarios include on-hand inventory, expiring stock, returned items, throughput and movements.
-- The Power BI inventory app pages cover reports, KPIs, intended users, measures and the semantic model (16 pages).
-- The Power BI inventory valuation app covers beginning, net change and ending balance values, comparison with general ledger cost, variance, and breakdown by item and location (5 pages).
-- Built-in reports (31 pages) include availability, valuation, cost and price, sales and purchase order, dimension, expiration, aging, warehouse bin, shipment, and barcode and QR label reports.
-- Inventory Availability Plan and Item Age Composition - Quantity are legacy reports that will be removed.
+- The Inventory analytics overview lists the options: Power BI Inventory app, Power BI Inventory Valuation app, financial reporting, dimensions, ad-hoc analysis and built-in reports.
+- The Power BI inventory app section (16 pages) describes each report, who uses it, its measures and the semantic model structure.
+- The Power BI inventory valuation app section (5 pages) covers beginning, net change and ending balance values, comparison with general ledger cost, variance, and breakdowns by item and location.
+- Ad-hoc analysis uses the Data Analysis feature and analysis mode on list pages to analyze item ledger entries without running reports.
+- Ad-hoc scenarios include on-hand inventory, expiring stock, returned items, throughput and movements. The page also mentions KPIs, Item Statistics, Copilot summaries and Sales Growth Rate.
+- Built-in inventory and warehouse reports (31 pages) include availability, valuation, cost and price, order, dimension, expiration, aging, warehouse bin and shipment reports, plus barcode and QR label reports.
+- Legacy reports marked for removal are Inventory Availability Plan and Item Age Composition - Quantity. Inventory Availability Plan points to an Excel replacement.
 
 ## Subtopics
 

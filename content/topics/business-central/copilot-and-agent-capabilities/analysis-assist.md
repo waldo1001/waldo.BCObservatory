@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -71,6 +71,7 @@ links:
     - video/mHrY_OI0qNo
     - video/ofq4OBTuPvE
     - video/OvI9jaA1mJY
+    - video/YL50nOTAPIY
   posts:
     - post/yzhums-com/67542
     - post/yzhums-com/68492
@@ -84,7 +85,7 @@ children: []
 coverage:
   learn: 2
   code: 24
-  video: 5
+  video: 6
   blog: 2
   guideline: 0
 bc_forms:
@@ -156,6 +157,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "AI-Powered Analysis with Copilot; analysis assist; natural language"
 - [AI-Powered Analysis with Copilot in Dynamics 365 Business Central (2024)](../../../videos/ofq4OBTuPvE.md) (video): "AI-Powered Analysis with Copilot; data exploration; insights; trends and outliers"
 - [What's New: Payables Agent (2026 release wave 1)](../../../videos/OvI9jaA1mJY.md) (video): "Analysis Assist for cost projection; Agent discovery improvements"
+- [Introducing: Copilot for Finance: Why Is This a Game Changer (2024 release wave 2)](../../../videos/YL50nOTAPIY.md) (video): "Copilot for Finance; role-based agents; accounts receivable; collections"
 
 ## Business Central pages and reports
 

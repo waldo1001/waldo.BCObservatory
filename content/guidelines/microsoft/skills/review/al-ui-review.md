@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a346bd0dfe7d152f40ef19b1d901316066018b3b
@@ -23,7 +23,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-ui-review.md
     title: "microsoft/BCQuality: AL UI and accessibility review"
     date: "2026-11-19"
-    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
+    commit: 58071eb12e62e689492d155fa88afcbf0246a689
     t: null
     quote: null
 links:
@@ -273,4 +273,4 @@ Output conforms to the DO output contract. Every finding this skill emits MUST s
 
 ---
 
-From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 58071eb, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

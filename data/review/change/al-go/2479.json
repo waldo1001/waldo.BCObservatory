@@ -1,0 +1,26 @@
+{
+  "item_id": "change/al-go-prs/2479",
+  "input_hash": "12403aa6ab058e8a1d49d50a83f69d4f06692a3347be8131133b7b3857594119",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-01T01:07:31.009Z",
+  "issues": [
+    "The PR did not add 25 tests. 25 targeted tests passed during validation, and the test file grew by 48 lines.",
+    "The PowerShell version and analyzer points describe self-reported validation, not changes.",
+    "Tighter PR file validation can reject changes that were accepted before, so behavior_change is true. Hardening reads more like a fix than a feature."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "kind fix",
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025521,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-11-29T00:47:16.359Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -313,6 +313,7 @@ links:
   localizations: []
   videos:
     - video/7SSNcUMFtCw
+    - video/q9Q1fOA0818
   posts: []
   guidelines: []
 learn_toc_path:
@@ -327,7 +328,7 @@ children:
 coverage:
   learn: 56
   code: 3
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -375,6 +376,7 @@ Start with the developer tools pages if you are building a Copilot feature. Star
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "Business Central AI Resources; copilot; azure openai; content safety; data privacy"
+- [Microsoft Dynamics 365 Business Central](../../videos/q9Q1fOA0818.md) (video): "ai integration; Dynamics 365 Copilot; Automated workflows; Real-time insights"
 
 ## Business Central pages and reports
 

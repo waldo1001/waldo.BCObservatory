@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:18:31.893Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e0d984e7f82b18384bd76bba363986662c4f414a
@@ -40,7 +40,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/291
 repo_path: microsoft/knowledge/events/external-business-events-require-commit-for-notification.md
 layer: microsoft
 kind: rule
@@ -97,6 +98,10 @@ See sample: [`external-business-events-require-commit-for-notification.bad.al`](
 
 - [Good: external-business-events-require-commit-for-notification.good.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/events/external-business-events-require-commit-for-notification.good.al)
 - [Bad: external-business-events-require-commit-for-notification.bad.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/events/external-business-events-require-commit-for-notification.bad.al)
+
+## Changed by
+
+- [#291 Document external business event transaction behavior](../../../../changes/bcquality/291.md), 2026-11-30
 
 ---
 

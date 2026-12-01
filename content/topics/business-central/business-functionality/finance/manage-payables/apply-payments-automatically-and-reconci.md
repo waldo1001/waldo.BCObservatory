@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.111Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,6 +83,7 @@ links:
     - change/bcapps/13294
     - change/bcapps/13717
     - change/bcapps/14420
+    - change/bcapps/14574
     - change/bcapps/9051
     - change/bcapps/9356
     - change/bcapps/9674
@@ -159,6 +160,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13294 [29.x]-Exporting vendor remittance gets stuck when a payment jour nal is sorted by Document No.](../../../../../changes/bcapps/13294.md) (code change): "Exporting vendor remittance gets stuck when a payment journal is sorted"
 - [#13717 [Main]- Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../../../../../changes/bcapps/13717.md) (code change): "Export Electronic Payments: one vendor's missing email can clear another vendor's Document No"
 - [#14420 [Main]-Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../../../../../changes/bcapps/14420.md) (code change): "exporting electronic payments could incorrectly clear one vendor's Document No."
+- [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../../../../../changes/bcapps/14574.md) (code change): "payments with different vendor posting groups than invoices failed to clear unrealized"
 - [#9051 [639592][ALAppExtensions #30277][Event Request] Codeunit 426 "Payment Tolerance Management" OnPmtTolGenJnlOnAfterCheckConditions](../../../../../changes/bcapps/9051.md) (code change): "Codeunit 426 Payment Tolerance Management exposes event allowing subscribers to modify general journal lines"
 - [#9356 [Main]-Payment XML file generated from EB Payment Journal upon selecting "FCY Symbol" includes currency text](../../../../../changes/bcapps/9356.md) (code change): "Payment XML files exported from EB Payment Journal now correctly exclude currency text"
 - [#9674 Fix missing table permissions on Stale Check action in Check Management Subscriber](../../../../../changes/bcapps/9674.md) (code change): "Stale Check action was failing due to missing Modify permissions"

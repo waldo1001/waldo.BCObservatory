@@ -4266,123 +4266,128 @@
     "573355": {
       "docs/learn-smb-docs/business-central/contoso-coffee/warehousing/warehouse-basic-flow-putaway-pick.md@d1b678be6153cbc8": {
         "verdict": "drop",
-        "reason": "This is a general basic-warehouse walkthrough and doesn't mention subcontracting.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Generic basic warehouse walkthrough with no subcontracting content.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/design-details-internal-warehouse-flows.md@c412faa6a2d32b89": {
         "verdict": "drop",
-        "reason": "It covers general internal warehouse flows for production and doesn't mention subcontracting.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "General internal warehouse flows for production, not subcontracting inventory activities.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/India/Subcontracting-001-Basic-Setup.md@ddda647782044ca6": {
         "verdict": "drop",
-        "reason": "It covers India subcontracting setup with delivery challans, a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "India subcontracting setup via delivery challans is a different capability.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/India/Subcontracting-Transactions.md@bf41dd65c488058c": {
         "verdict": "drop",
-        "reason": "It covers India subcontracting order creation, with no inventory put-away or pick.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "India localization subcontracting order creation, not inventory put-aways/picks.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/projects-assemble-to-project.md@c358aa8d5760d294": {
         "verdict": "drop",
-        "reason": "Assemble to project is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Assemble to project is unrelated.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/quality-inspect-subcontracted-output.md@4f858839e58b56c6": {
         "verdict": "drop",
-        "reason": "It covers quality inspection of subcontracted output, not inventory put-aways or picks.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Quality inspection of subcontracted operations is a different capability.",
+        "at": "2026-12-01T01:04:45.800Z"
+      },
+      "docs/learn-smb-docs/business-central/subcontract-wip-transfers.md@bb0504f850b7c050": {
+        "verdict": "keep",
+        "reason": "Documents inventory pick and put-away for WIP transfers, part of this feature.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/walkthrough-picking-and-shipping-in-basic-warehousing.md@991db4828147de6b": {
         "verdict": "drop",
-        "reason": "It covers generic inventory picks without subcontracting.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Generic inventory pick walkthrough without subcontracting.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/walkthrough-receiving-and-putting-away-in-basic-warehousing.md@2acfb14d3d0f0b6e": {
         "verdict": "drop",
-        "reason": "It covers generic inventory put-away without subcontracting.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Generic inventory put-away walkthrough without subcontracting.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "docs/learn-smb-docs/business-central/warehouse-how-to-assign-default-bins-to-items.md@aa7a85c345cebe25": {
         "verdict": "drop",
-        "reason": "Default bins are unrelated to the subcontracting feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Default bins topic is too general.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/8KMcu4B_eTk#14@3343297810912637": {
         "verdict": "drop",
-        "reason": "It covers older basic-warehouse enhancements that aren't about subcontracting.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Older 2023 basic warehouse enhancements unrelated to subcontracting.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/8KMcu4B_eTk#2@3343297810912637": {
         "verdict": "drop",
-        "reason": "It covers bin policy features for basic warehouse, a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Bin policy features for basic warehouse, a different capability.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/8KMcu4B_eTk#4@3343297810912637": {
         "verdict": "drop",
         "reason": "Picking by bin ranking is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/pEXl-POet_4#0@5c03a39aba154132": {
         "verdict": "drop",
-        "reason": "Directed put-away and pick for projects is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Directed put-away and pick for projects is unrelated.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/QdWPlIV3Avk#13@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "It covers WIP items in routing but not inventory activities.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "WIP item in routing setup, not inventory activities.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/QdWPlIV3Avk#14@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "It covers transfer orders to the subcontractor without inventory picks or put-aways.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Transfer order creation to subcontractor, not inventory pick/put-away.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/QdWPlIV3Avk#19@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "Warehouse receipts for subcontracting are a different receiving method.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Warehouse receipts for subcontracting is a different receiving method.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/QdWPlIV3Avk#20@0e5828006312b06c": {
         "verdict": "keep",
-        "reason": "It directly shows creating an inventory put-away from subcontracting orders at basic warehouse locations, with serial numbers.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows creating inventory put-aways from subcontracting orders at basic warehouse locations.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/QdWPlIV3Avk#22@0e5828006312b06c": {
         "verdict": "keep",
-        "reason": "It names inventory put-away as a receiving method for subcontracting, with serial number support.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Names inventory put-away as a subcontracting receiving method with serial number support.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/QdWPlIV3Avk#3@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "It's a general statement about warehouse integration and too general to tie to inventory activities.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "General warehouse integration statement, too broad to tell.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/sqjb_gsXqM8#14@937f145bc7fbdda4": {
         "verdict": "drop",
-        "reason": "It covers earlier subcontracting features, including warehouse receipts, not inventory put-aways.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Mentions subcontracting warehouse receipts, not inventory put-aways.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/vnaySMIKnp8#0@a7e146f44890ab03": {
         "verdict": "drop",
-        "reason": "Warehouse put-away for production output is an older, different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Warehouse put-away for production output is a different capability.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/vnaySMIKnp8#2@a7e146f44890ab03": {
         "verdict": "drop",
-        "reason": "Put-away creation for production orders isn't related to subcontracting.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Put-away worksheet for production orders is a different capability.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/WACQbAEVOJg#1@c2f396c7fd85751d": {
         "verdict": "keep",
-        "reason": "It announces inventory put-away for subcontracted operations, covering both last and non-last operations.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Announces inventory put-away for subcontracted operations for last and non-last operations.",
+        "at": "2026-12-01T01:04:45.800Z"
       },
       "video/WACQbAEVOJg#9@c2f396c7fd85751d": {
         "verdict": "drop",
-        "reason": "It covers inventory activities for generic partial transfers, not subcontracting WIP transfers.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Inventory activities for general partial transfers, not specific to WIP subcontracting transfers.",
+        "at": "2026-12-01T01:04:45.800Z"
       }
     },
     "573356": {

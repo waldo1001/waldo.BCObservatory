@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:53.515Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -221,6 +221,7 @@ links:
     - change/bcapps/14186
     - change/bcapps/14332
     - change/bcapps/14450
+    - change/bcapps/14638
     - change/bcapps/9062
     - change/bcapps/9212
     - change/bcapps/9398
@@ -327,6 +328,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../changes/bcapps/14186.md) (code change): "Fixed the WIP calculation in report 5802 Inventory Valuation - WIP"
 - [#14332 Bug 660000: [64bit] Overflow in item application entry](../../../../changes/bcapps/14332.md) (code change): "Some variables in the Item Application Entry table were declared as Integer instead of BigInteger"
 - [#14450 [29.x] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14450.md) (code change): "Reversed output entry stays uninvoiced causing quantity discrepancy in Inventory Valuation"
+- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/14638.md) (code change): "Adjust Cost incorrectly created variance value entries with Expected Cost"
 - [#9062 [Master]-Production Order - WIP shows incorrect consumption amount.](../../../../changes/bcapps/9062.md) (code change): "incorrect consumption amount shown for production orders in the Inventory Valuation - WIP report"
 - [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Manufacturing-enabled installations route to production data XMLPorts"
 - [#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit](../../../../changes/bcapps/9398.md) (code change): "Fixes wrong Cost Amount (Actual) in value entries for assembly orders after Calc. Assembly Std. Cost"

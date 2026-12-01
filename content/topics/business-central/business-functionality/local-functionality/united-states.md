@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/local-functionality/united-states
 type: topic
 title: United States
-summary: "United States local functionality in Business Central: tax (sales tax, use and purchase tax, unrealized sales tax, IRS 1099 and 1096 forms), banking and payments (deposits, bank reconciliation, vendor payments), and printing troubleshooting reports. It answers setup and compliance questions for US companies."
+summary: "United States local functionality in Business Central: tax setup and reporting (sales tax, use and purchase tax, unrealized sales tax, IRS 1099 and 1096 forms), banking and payments (deposits, bank reconciliation, vendor payment file export), and printing troubleshooting reports. It answers US setup and compliance questions."
 tier: official
 language: en
 system: localization
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.866Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f3073c5424b692fe836e92df82dc04b216d5b908915c6446b94615d7fb25ad7d
+  input_hash: bd1050d3b31d723b0cbecf618fe985803207fe75e4738f900ead033462838ac5
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/us-tax-setup
@@ -243,28 +243,28 @@ narrative: generated
 
 # United States
 
-> United States local functionality in Business Central: tax (sales tax, use and purchase tax, unrealized sales tax, IRS 1099 and 1096 forms), banking and payments (deposits, bank reconciliation, vendor payments), and printing troubleshooting reports. It answers setup and compliance questions for US companies.
+> United States local functionality in Business Central: tax setup and reporting (sales tax, use and purchase tax, unrealized sales tax, IRS 1099 and 1096 forms), banking and payments (deposits, bank reconciliation, vendor payment file export), and printing troubleshooting reports. It answers US setup and compliance questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > United States · tier official · system localization · narrative reviewed (checked by Opus)
+Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > United States · tier official · system localization · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers features specific to the US version of Business Central. The landing page, "United States local functionality", lists the main areas: basic tax setup, sales tax reporting, use tax and purchase tax, unrealized sales tax, sales payment discounts and IRS 1099 forms. It mentions the 2027 release wave 1.
+This section covers features specific to the US version of Business Central. The main page, "United States local functionality", introduces the areas: basic tax setup, sales tax reporting, use tax and purchase tax, unrealized sales tax, sales payment discounts and IRS 1099 forms. It lists 2027 release wave 1 as a version.
 
-Two subtopics hold the detailed pages. Tax (11 pages) covers sales tax setup with tax groups, jurisdictions, areas and details, use and purchase tax, unrealized sales tax, and the setup, tracking, reporting and submission of IRS 1099 and 1096 forms. Banking & payments (3 pages) covers creating deposits, reconciling bank accounts with the Bank Rec. Worksheet, and paying vendors through AMC Banking 365 Fundamentals or SEPA credit transfer.
+Two subtopics hold the detailed guidance. Tax covers sales tax setup (tax groups, jurisdictions, areas, details), use and purchase tax, unrealized sales tax, and setup, tracking, reporting and submission of IRS 1099 and 1096 forms. Banking & payments covers deposits that consolidate customer payments, bank reconciliation with the Bank Rec. Worksheet, and exporting vendor payment files.
 
-A separate page explains how to print troubleshooting reports for the US localization, which is useful when diagnosing issues. Start with the landing page for orientation, go to Tax for compliance setup, and go to Banking & payments for bank tasks.
+Start with the main page for orientation. Then go to Tax for compliance setup or Banking & payments for bank tasks. The page on printing troubleshooting reports is a separate US-specific aid for diagnosing issues in the US localization.
 
 ## Key points
 
 - Sales tax setup uses tax groups, jurisdictions, areas and tax details.
-- Use tax, purchase tax and unrealized sales tax are covered under Tax.
-- IRS 1099 and 1096 forms: setup, tracking, reporting and submission.
-- Landing page also lists sales payment discounts and sales tax reporting.
-- Deposits can be created in the US localization.
-- Bank accounts are reconciled with the Bank Rec. Worksheet.
-- Vendor payments can be made through AMC Banking 365 Fundamentals or SEPA credit transfer.
-- A dedicated page explains how to print troubleshooting reports for the US.
+- Use tax and purchase tax, and unrealized sales tax, are covered under Tax.
+- IRS 1099 and 1096 forms: setup, tracking, reporting and submission are documented.
+- Deposits consolidate customer payments into one bank deposit.
+- The Bank Rec. Worksheet is used to reconcile bank accounts.
+- Vendor payment files can be exported through AMC Banking 365 Fundamentals (US) or SEPA Credit Transfer (EU).
+- The main page also lists sales payment discounts and names 2027 release wave 1.
+- A dedicated page explains how to print troubleshooting reports for the US version.
 
 ## Subtopics
 

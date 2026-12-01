@@ -5,7 +5,7 @@
   "source": "wingate365-com",
   "published_at": "2026-11-30T09:00:00.000Z",
   "words": 1584,
-  "summary": "An aggregator for Business Central blogs, videos and GitHub commits was rebuilt entirely on GitHub Actions, replacing third-party services. It now fetches 130+ feeds every 10 minutes, publishes to three RSS feeds and WhatsApp groups, and powers a public stats site, all with improved reliability and no service costs.",
+  "summary": "The BC WhatsApp Community feed used to run on Feed Informer and Make. It was rebuilt as one GitHub Actions workflow in a public repo that runs every 10 minutes, fetches about 130 Business Central sources and handles duplicates. It publishes three RSS feeds and a stats site on GitHub Pages, and posts new items to three WhatsApp groups through the 360Messenger API, now within about 10 minutes instead of up to three hours.",
   "key_points": [
     "GitHub Actions replaced Feed Informer and Make to handle scheduling, feed fetching, deduplication, posting and storage in a single workflow",
     "Stable post IDs, date handling and a sent log ensure posts appear exactly once and nothing silently drops",
@@ -13,11 +13,7 @@
     "Blog suggestions flow through GitHub issues where a bot validates feeds and prevents duplicates before merging new sources",
     "A monthly JSON Lines history log preserves all posts ever seen for duplicate detection and powering stats pages"
   ],
-  "systems": [
-    "integration",
-    "reporting",
-    "platform"
-  ],
+  "systems": [],
   "topics": [
     "github actions",
     "feed aggregation",

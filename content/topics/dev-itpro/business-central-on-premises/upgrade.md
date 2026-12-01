@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade
 type: topic
 title: Upgrade
-summary: "Upgrade documentation for Business Central on-premises: supported upgrade paths, known issues, and per-release upgrade guidance from version 14 through version 29 (2026 release wave 2). It answers which path applies to a source version, which steps to follow, and which problems to expect."
+summary: "Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade and update procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. It answers which path applies from a given source version and which steps to follow."
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-23T00:57:44.194Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-23T00:57:44.197Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: e15b0a503ad158cd714df1ddee934b2b5e44a0ee84ffeb5ef4f5aceb8b7e180a
+  input_hash: 403b43033a936f61b290e4f03b77b0635ec6dcca795fddc5c6ef4014bea2b146
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
@@ -323,6 +323,7 @@ links:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b
     - post/yzhums-com/63887
     - post/yzhums-com/69394
+    - post/yzhums-com/77153
   guidelines: []
   changes:
     - change/bcapps/12307
@@ -344,7 +345,7 @@ coverage:
   learn: 113
   code: 0
   video: 0
-  blog: 6
+  blog: 7
   guideline: 0
 bc_forms:
   - 19010
@@ -354,28 +355,28 @@ narrative: generated
 
 # Upgrade
 
-> Upgrade documentation for Business Central on-premises: supported upgrade paths, known issues, and per-release upgrade guidance from version 14 through version 29 (2026 release wave 2). It answers which path applies to a source version, which steps to follow, and which problems to expect.
+> Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade and update procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. It answers which path applies from a given source version and which steps to follow.
 
-Path: [Business Central on-premises](../business-central-on-premises.md) > Upgrade · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../business-central-on-premises.md) > Upgrade · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers upgrading Business Central on-premises. Three pages sit at the top level: an overview of upgrading to Business Central online or on-premises, a matrix of supported upgrade paths, and a list of known issues. The overview also touches on help migration and multitenancy migration.
+This section covers moving a Business Central on-premises deployment to a newer version. Three pages sit at the top level: an overview of upgrading to Business Central (online or on-premises, including help migration and multitenancy migration), a matrix of supported upgrade paths, and a list of known issues for on-premises installation, upgrade and operations.
 
-Each release has its own subtopic. The subtopics for v29, v28, v27 and v26 cover upgrade paths, pre-upgrade considerations, installing an update for that version, and upgrading from earlier versions. The v29 steps cover upgrading from versions 25 to 28. The v28 steps include database conversion, extension publishing, sync and data upgrade. The v27 and v26 subtopics describe upgrading the System and Base Application. The v25 subtopic covers upgrade paths, installing a version 25 update, report and permission changes, and application and data upgrade steps. Releases from spring 2019 (v14) through 2024 release wave 1 (v24) are grouped under Earlier versions. Related articles cover converting version 14 C/AL code to AL with Txt2Al and moving tables between extensions with migration.json.
+Release-specific guidance is grouped in one subtopic per release: v29, v28, v27, v26 and v25, each with its own upgrade overview, pre-upgrade considerations and step-by-step procedures. Releases from spring 2019 (v14) to 2024 release wave 1 (v24) are in Earlier versions. Related articles cover converting version 14 C/AL code to AL with Txt2Al and moving tables and fields between extensions with migration.json.
 
-Start with the supported upgrade paths page to find whether your source version can go directly to the target or needs an intermediate version. Then open the subtopic for the target release, read its pre-upgrade considerations where present, and follow the upgrade or update steps. Check the known issues page for your version before you begin.
+Start with the supported upgrade paths page to find whether your source version can go directly to the target or needs intermediate versions. Then open the subtopic for the target release, read the pre-upgrade considerations, and follow the upgrade or update steps. Check the known issues page before you begin.
 
 ## Key points
 
-- The supported upgrade paths page is a matrix from v14 (Spring 2019) through v29 (2026 wave 2), showing direct and indirect routes.
-- Direct upgrade from v14 to the latest version is not supported from v26 onwards. v14 must be routed through v25.
-- Indirect paths use intermediate versions, and C/AL to AL conversion applies to older source versions.
-- The v29 upgrade guidance covers upgrading from versions 25-28, plus pre-upgrade considerations for v26 and later.
+- The supported upgrade paths page lists direct and indirect routes to releases from v14 (Spring 2019) through v29 (2026 wave 2).
+- Direct upgrade from v14 to the latest release is not supported from v26 onwards. v14 must be routed through v25.
+- Upgrading from v14 involves C/AL to AL conversion. The Related articles subtopic covers this with the Txt2Al tool.
+- The v29 subtopic covers upgrade from versions 25-28, pre-upgrade considerations for v26 and later, and installing a cumulative update.
 - The v28 steps include database conversion, extension publishing, sync and data upgrade.
 - The v27 and v26 subtopics cover installing a version update and upgrading the System and Base Application from earlier versions.
-- The known issues page covers PowerShell module failures, evaluation company creation, web server installation, extension sync errors, NavUserPassword authentication and permission sets. It lists versions from 23 to 28.
-- Related articles cover Txt2Al for converting version 14 C/AL code, migration.json for moving tables and fields between extensions, and the India Data Migration Toolkit.
+- The v25 subtopic also covers report and permission changes. Earlier versions cover 92 pages from v14 to v24.
+- The known issues page covers PowerShell module failures, evaluation company creation, web server installation, extension sync errors, NavUserPassword authentication and permission sets, across versions 23 to 28.
 
 ## Subtopics
 
@@ -406,6 +407,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central is transitioning to .NET 10](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b.md) (community post): "Business Central is transitioning from .NET 8 to .NET 10"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (May, 2025)](../../../posts/yzhums-com/63887.md) (community post): "cumulative updates released in May 2025 for Business Central versions BC26, BC25, BC24, and BC23"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2025)](../../../posts/yzhums-com/69394.md) (community post): "Cumulative Update Summary for Microsoft Dynamics 365 Business Central"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)](../../../posts/yzhums-com/77153.md) (community post): "BC29 CU01 ships for SaaS and on-premises on platform 29.0.57431"
 
 ## Business Central pages and reports
 

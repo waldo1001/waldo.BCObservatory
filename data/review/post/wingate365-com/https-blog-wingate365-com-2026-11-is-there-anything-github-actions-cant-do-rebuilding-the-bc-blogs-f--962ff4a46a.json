@@ -1,0 +1,27 @@
+{
+  "item_id": "blog/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
+  "input_hash": "2e67f812a31fdd3f489e1341c6a98a5c05b3de1b0032a370cd346259521f9439",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-01T01:07:01.907Z",
+  "issues": [
+    "The post is about community tooling that collects Business Central content, not about the product itself. It is still BC-related enough to keep.",
+    "The summary says there are no service costs, which the post does not support. The pipeline still calls the paid 360Messenger API and a Claude API for translations, and the post only says GitHub Actions is free for public repos.",
+    "The summary says 130+ feeds, but the post says about 130 live sources.",
+    "The summary says third-party services were replaced, but 360Messenger is still used. Only Feed Informer and Make were removed.",
+    "The systems integration, reporting and platform refer to Business Central areas the post never covers, so they are dropped.",
+    "The key points, quotes and features are supported by the post."
+  ],
+  "applied": [
+    "summary rewritten",
+    "dropped 3 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.067156,
+    "posts_in_call": 1
+  }
+}

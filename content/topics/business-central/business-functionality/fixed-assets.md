@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/fixed-assets
 type: topic
 title: Fixed assets
-summary: "Fixed assets in Business Central: setup, acquisition, depreciation and amortization, depreciation methods, revaluation, and lifecycle management, plus a subtopic on analytics. It answers how to set up, post, and analyze capital assets."
+summary: "Fixed assets in Business Central: setting up, acquiring, depreciating, revaluing and managing capital assets across their lifecycle, plus depreciation methods, a rounding troubleshooting extension, and analytics. It answers how-to and which-tool questions for fixed asset accounting."
 tier: official
 language: en
 system: fixed-assets
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.716Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f8ca05b326945e881bcd2e27b02d7ca6eea762165531450fb320203c22317cd5
+  input_hash: 5e2f9a4008507f247b62951374181e99d7c0b9efce580ba6a7c25ea81995552c
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/fa-how-acquire
@@ -488,30 +488,28 @@ narrative: generated
 
 # Fixed assets
 
-> Fixed assets in Business Central: setup, acquisition, depreciation and amortization, depreciation methods, revaluation, and lifecycle management, plus a subtopic on analytics. It answers how to set up, post, and analyze capital assets.
+> Fixed assets in Business Central: setting up, acquiring, depreciating, revaluing and managing capital assets across their lifecycle, plus depreciation methods, a rounding troubleshooting extension, and analytics. It answers how-to and which-tool questions for fixed asset accounting.
 
-Path: [Business functionality](../business-functionality.md) > Fixed assets · tier official · system fixed-assets · narrative reviewed (checked by Opus)
+Path: [Business functionality](../business-functionality.md) > Fixed assets · tier official · system fixed-assets · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the lifecycle of fixed assets in Business Central. It starts with setup (depreciation configuration, G/L account mappings, optional insurance and maintenance setup, user-defined depreciation methods), then moves to acquiring assets, depreciating or amortizing them, and revaluing them. The Manage fixed assets page gives the overall picture, including maintenance, insurance, impairment, and disposal.
+Fixed assets covers the full lifecycle of a capital asset in Business Central: acquisition, depreciation or amortization, revaluation, maintenance, insurance and disposal. The "Manage fixed assets" page gives the lifecycle overview, and "Set up fixed assets" lists what must be configured first, such as depreciation settings and G/L account mappings. Insurance and maintenance setup are optional.
 
-Acquisition and depreciation pages are task-based. Acquisition costs can be recorded through fixed asset cards, journals, or purchase orders, and main assets can have component lists. Depreciation runs through batch jobs or journals and can use multiple depreciation books. A separate page describes the available depreciation methods. Revaluation covers appreciation, write-down, and indexation.
+The task pages follow the lifecycle. "Acquire fixed assets" covers recording acquisition costs and setting up depreciation books and component lists. "Depreciate or amortize FA" covers batch and manual depreciation. "Depreciation methods for fixed assets" describes the available methods. "Revalue Fixed Assets" covers appreciation, write-down and indexation. The troubleshooting extension page covers a fix for rounding issues in FA ledger entries.
 
-A troubleshooting page describes an extension that fixes rounding in FA ledger entries. The Fixed assets analytics subtopic (33 pages) covers reports, KPIs, Data Analysis, and tools for disposal, insurance, maintenance, budgeting, and reclassification.
-
-Start with Set up fixed assets, then Acquire fixed assets and Depreciate or amortize FA.
+The Fixed assets analytics subtopic (33 pages) covers ad-hoc analysis, financial reports, KPIs, on-screen tools and standard reports. It also covers legacy reports being removed. Start with Set up fixed assets, then follow the lifecycle pages. Use analytics when you need to choose a report or tool.
 
 ## Key points
 
-- Setup requires depreciation configuration and G/L account mappings. Insurance and maintenance setup are optional.
-- Acquisition costs can be posted from fixed asset cards, journals, or purchase orders. Multiple assets can be created from a purchase order, and Edit in Excel supports bulk creation.
-- Main assets can be grouped with components. An assisted acquisition workflow is available.
-- Depreciation runs automatically through batch jobs or manually through journals. It supports department allocation, duplication lists, multiple depreciation books, and ending book value management.
-- Eight depreciation methods are described, including straight-line, declining balance, DB1/SL, half-year convention, manual, and user-defined.
-- Revaluation handles appreciation, write-down, and indexation using the FA G/L Journal or batch jobs, with an FA posting type and balancing accounts.
+- Acquisition costs can be recorded through fixed asset cards, journals or purchase orders, with an assisted acquisition workflow.
+- Edit in Excel supports bulk asset creation, and multiple fixed assets can be created from purchase orders.
+- Main assets can be grouped with component lists, and each asset is assigned to depreciation books.
+- Depreciation runs automatically through batch jobs or manually through journals, with allocation across departments and support for multiple depreciation books.
+- Eight depreciation methods are available, including straight-line, declining balance, DB1/SL, half-year convention, manual and user-defined.
+- Revaluation (appreciation, write-down, indexation) is posted with the FA G/L Journal or batch jobs, using an FA posting type and balancing accounts.
+- Setup requires depreciation configuration and G/L account mappings. Insurance, maintenance and user-defined depreciation setup are optional.
 - The Troubleshooting FA Ledger Entries extension rounds depreciation and acquisition amounts to whole numbers to resolve rounding issues.
-- The Fixed assets analytics subtopic helps you choose the right report or tool, and covers KPIs and financial reports.
 
 ## Subtopics
 

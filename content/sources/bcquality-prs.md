@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 126 code changes in the knowledge base, 2026-07-09 to 2026-11-30, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 127 code changes in the knowledge base, 2026-07-09 to 2026-11-30, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9ee94f52f4b5cced132b93887c6e6abb4df7fdf644a89093e8e63aa1796e8483
+  input_hash: c16ceec411cd2d5321a823bec80f8c4df38e46c81a22ee020ad23868eee3053f
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -161,17 +161,18 @@ links:
     - change/bcquality/289
     - change/bcquality/290
     - change/bcquality/279
+    - change/bcquality/291
 source_id: bcquality-prs
 kind: github-pr
 url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 126
+item_count: 127
 footprint:
   systems:
     - id: development
-      weight: 226
+      weight: 228
     - id: platform
       weight: 30
     - id: copilot
@@ -184,13 +185,13 @@ footprint:
       weight: 7
   topics:
     - id: main
-      weight: 126
+      weight: 127
     - id: feature
       weight: 74
     - id: fix
       weight: 30
     - id: other
-      weight: 16
+      weight: 17
     - id: refactor
       weight: 6
   objects: []
@@ -201,7 +202,7 @@ last_item: "2026-11-30"
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 126 code changes in the knowledge base, 2026-07-09 to 2026-11-30, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 127 code changes in the knowledge base, 2026-07-09 to 2026-11-30, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -209,10 +210,10 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (226) | main (126) |  |
+| development (228) | main (127) |  |
 | platform (30) | feature (74) |  |
 | copilot (17) | fix (30) |  |
-| integration (9) | other (16) |  |
+| integration (9) | other (17) |  |
 | administration (8) | refactor (6) |  |
 | reporting (7) |  |  |
 
@@ -221,10 +222,11 @@ last_item: "2026-11-30"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 49
+- 2026-Q4: **************************************** 50
 
 ## Most recent
 
+- [#291 Document external business event transaction behavior](../changes/bcquality/291.md) (2026-11-30)
 - [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../changes/bcquality/279.md) (2026-11-30)
 - [#290 Attachment cleanup by document type](../changes/bcquality/290.md) (2026-11-30)
 - [#289 workflow-library-registration](../changes/bcquality/289.md) (2026-11-30)
@@ -244,6 +246,5 @@ Items per quarter, oldest first:
 - [#262 Trim two articles to the 10-keyword limit](../changes/bcquality/262.md) (2026-11-04)
 - [#260 Fix al-knowledge follow-ups and document the skill](../changes/bcquality/260.md) (2026-11-04)
 - [#255 Correct CurrReport.Skip guidance and retire false fixture expectations](../changes/bcquality/255.md) (2026-11-04)
-- [#233 knowledge(web-services): describe API objects intended for MCP tools](../changes/bcquality/233.md) (2026-11-04)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

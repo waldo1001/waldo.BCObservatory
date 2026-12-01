@@ -2,20 +2,20 @@
 id: topic/business-central/integrate-with-other-applications
 type: topic
 title: Integrate with other applications
-summary: "Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric, and Shopify. It answers questions about which integrations exist, what they do, and where to find setup and sync details."
+summary: "Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify. It answers questions about which integrations exist, what they do, and how to set up and synchronize data with them."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T00:47:21.521Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 9eb725a7ae503621e45ff0bb3feaace406b8836428f088ca538a202e9658c4bb
+  input_hash: 31c15e735505b1445c72e21e3fb7ea48a33de56b40a021d6f3642bb8a073a101
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/teams-access-with-m365-license
@@ -361,27 +361,27 @@ narrative: generated
 
 # Integrate with other applications
 
-> Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric, and Shopify. It answers questions about which integrations exist, what they do, and where to find setup and sync details.
+> Integration of Business Central with other applications: Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify. It answers questions about which integrations exist, what they do, and how to set up and synchronize data with them.
 
-Path: Integrate with other applications · tier official · system none · narrative reviewed (checked by Opus)
+Path: Integrate with other applications · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how Business Central connects to other Microsoft and third-party applications. The integration overview page is the best starting point. It describes the business scenarios and benefits for Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify, including Dataverse virtual tables, webhooks and Fabric data mirroring.
+This section covers how Business Central connects to other products. The integration overview page is the best starting point. It describes the scenarios at business level: Office apps, Power Platform, Dataverse data synchronization and virtual tables, Microsoft Fabric data mirroring, webhooks, and the Sales, Field Service and Shopify integrations.
 
-The subtopics go into detail. Office apps and Microsoft 365 covers Excel, OneDrive, Outlook, Teams and Word. Power Platform covers the connector, Power Apps, Power Automate, Power BI and Power Pages. Dataverse covers connection setup, user accounts, ownership, table and field mappings, synchronization and troubleshooting. Dynamics 365 Field Service has its own subtopic.
+Subtopics go into detail. Microsoft Office apps and Microsoft 365 covers Excel, OneDrive, Outlook, Teams and Word. Power Platform covers the connector, Power Apps, Power Automate, Power BI and Power Pages. Microsoft Dataverse covers connection, user accounts, mappings, synchronization and error troubleshooting. Dynamics 365 Field Service covers work order integration.
 
-Two pages sit directly in this section. Integrating with Dynamics 365 Sales explains how to synchronize data through Dataverse, process sales orders and view inventory availability. The Shopify Connector overview describes synchronization of products, inventory, customers, orders, fulfillments, transactions and payouts with one or more Shopify stores.
+Two own pages cover specific integrations. Integrating with Dynamics 365 Sales explains how to connect through Dataverse and set up synchronization. The Shopify Connector overview describes syncing between Shopify stores and Business Central. For Sales or Field Service, read the Dataverse pages first, because both integrations run through Dataverse.
 
 ## Key points
 
-- The integration overview lists the available scenarios: Office apps, Power Platform, Dataverse, Sales, Field Service, Fabric mirroring, Shopify and webhooks.
-- Microsoft 365 integration covers editing data in Excel, saving files to OneDrive, syncing contacts with Outlook, sharing records in Teams and designing Word layouts.
-- Power Platform integration includes the connector, Power Apps, Power Automate, Power BI, and Power Pages on Dataverse virtual tables for external users.
-- Dataverse integration covers connecting, user accounts, ownership models, table and field mappings, manual and scheduled sync, change notifications and troubleshooting.
-- Dynamics 365 Sales integration runs through Dataverse and needs connection settings, security roles, unit group mapping and table synchronization. It supports bidirectional sync, sales order processing, item availability and record coupling.
-- Dynamics 365 Field Service integration comes in Project-only and Project and Service types. It syncs work orders and handles consumption posting, inventory availability, resource bookings and sales invoices.
-- The Shopify Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts. It supports multiple stores and two-way data flow.
+- The integration overview lists scenarios for Microsoft 365, Power Platform, Dataverse, Dynamics 365 Sales and Field Service, Microsoft Fabric and Shopify.
+- Microsoft 365 integration covers editing data in Excel, saving files to OneDrive, syncing contacts with Outlook, sharing records in Teams, and designing Word layouts.
+- Power Platform integration covers the connector, Power Apps, Power Automate, Power BI, and Power Pages on Dataverse virtual tables for external users.
+- Dataverse integration covers connecting, user accounts, ownership models, table and field mappings, manual and scheduled sync, virtual tables, and sync error troubleshooting.
+- Dynamics 365 Sales integration uses Dataverse and involves connection settings, security roles, unit group mapping, table synchronization, record coupling, sales order processing and item availability.
+- Field Service integration syncs work orders with project journals, project tasks or service orders, and comes as Project-only or Project and Service types.
+- The Shopify Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts, supports multiple stores, and exports posted sales invoices.
 
 ## Subtopics
 

@@ -2,7 +2,7 @@
 id: source/al-go-prs
 type: source
 title: microsoft/AL-Go pull requests
-summary: "microsoft/AL-Go pull requests: 42 code changes in the knowledge base, 2026-07-10 to 2026-11-19, mostly about platform, development, copilot."
+summary: "microsoft/AL-Go pull requests: 43 code changes in the knowledge base, 2026-07-10 to 2026-11-30, mostly about platform, development, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-20T00:15:45.369Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 25ff38ee43cca7513ac2509bb4351a6989048b2e972952427dba4c60e00ae999
+  input_hash: 9e13667d66ec636551f0e7f234859d54122e87f53656d05dffad46927f893af3
 evidence:
   - kind: code
     url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
@@ -77,28 +77,29 @@ links:
     - change/al-go/2433
     - change/al-go/2457
     - change/al-go/2444
+    - change/al-go/2479
 source_id: al-go-prs
 kind: github-pr
 url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 42
+item_count: 43
 footprint:
   systems:
     - id: platform
-      weight: 63
+      weight: 64
     - id: development
-      weight: 37
+      weight: 39
     - id: copilot
       weight: 4
     - id: integration
       weight: 2
   topics:
     - id: main
-      weight: 42
+      weight: 43
     - id: fix
-      weight: 28
+      weight: 29
     - id: feature
       weight: 12
     - id: other
@@ -108,12 +109,12 @@ footprint:
   objects: []
   features: []
 first_item: "2026-07-10"
-last_item: "2026-11-19"
+last_item: "2026-11-30"
 ---
 
 # microsoft/AL-Go pull requests
 
-> microsoft/AL-Go pull requests: 42 code changes in the knowledge base, 2026-07-10 to 2026-11-19, mostly about platform, development, copilot.
+> microsoft/AL-Go pull requests: 43 code changes in the knowledge base, 2026-07-10 to 2026-11-30, mostly about platform, development, copilot.
 
 [https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -121,8 +122,8 @@ last_item: "2026-11-19"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| platform (63) | main (42) |  |
-| development (37) | fix (28) |  |
+| platform (64) | main (43) |  |
+| development (39) | fix (29) |  |
 | copilot (4) | feature (12) |  |
 | integration (2) | other (1) |  |
 |  | refactor (1) |  |
@@ -132,10 +133,11 @@ last_item: "2026-11-19"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************************** 26
-- 2026-Q4: **************** 16
+- 2026-Q4: ***************** 17
 
 ## Most recent
 
+- [#2479 Harden PR file validation and refresh E2E coverage](../changes/al-go/2479.md) (2026-11-30)
 - [#2444 Implement retry logic for GitHub App token requests to handle transient errors](../changes/al-go/2444.md) (2026-11-19)
 - [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../changes/al-go/2457.md) (2026-11-12)
 - [#2433 Fix workspace compilation with versioning strategy 3](../changes/al-go/2433.md) (2026-11-06)
@@ -155,6 +157,5 @@ Items per quarter, oldest first:
 - [#2367 Enhance NuGet feed selection to support pre-release packages](../changes/al-go/2367.md) (2026-09-30)
 - [#2382 Fix dependency artifact pattern for branch names with glob-special characters](../changes/al-go/2382.md) (2026-09-30)
 - [#2379 Avoid CI/CD runs for template SHA-only system updates](../changes/al-go/2379.md) (2026-09-30)
-- [#2378 Retry CI/CD baseline discovery when no eligible run is found](../changes/al-go/2378.md) (2026-09-29)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

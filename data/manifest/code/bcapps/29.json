@@ -6,7 +6,7 @@
   "title": "microsoft/BCApps releases/29.x (BC29)",
   "url": "https://github.com/microsoft/BCApps/tree/releases/29.x",
   "published_at": null,
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -137,19 +137,19 @@
       }
     },
     "linked": {
-      "at": "2026-11-30T14:13:10.271Z",
+      "at": "2026-12-01T00:58:37.327Z",
       "graph": {
         "major": "29",
         "written": true,
-        "edges": 15908,
+        "edges": 15909,
         "unresolved": 1363,
         "key": "1:8ee3d6ba8dd0:apps:7ef7110d",
-        "ms": 2109720
+        "ms": 2159660
       },
       "graph_key": "1:8ee3d6ba8dd0:apps:7ef7110d"
     },
     "published": {
-      "at": "2026-11-30T14:13:10.282Z"
+      "at": "2026-12-01T00:58:37.330Z"
     }
   },
   "input_hash": "7fdeaaa541293b7b9150daff7313541622ddd9be:x5:cb1a23f6b",
@@ -162,5 +162,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7fdeaaa541293b7b9150daff7313541622ddd9be"
+  "output_hash": "417fbc3c75b50fcc3336969fa9bd6bbd171a6138706ff93f5946c710c716d5dc"
 }

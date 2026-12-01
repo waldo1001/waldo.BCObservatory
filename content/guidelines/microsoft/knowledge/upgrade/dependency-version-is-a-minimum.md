@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-01T00:17:57.990Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ee45808ea9abda23cd90aef4b176d75dedaa2d65
@@ -29,7 +29,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/upgrade/dependency-version-is-a-minimum.md
     title: "microsoft/BCQuality: The `version` of a dependency in `app.json` is a minimum"
     date: "2026-11-19"
-    commit: 7fcef386fd6471f114a9106b746b2e512ed840dc
+    commit: 58071eb12e62e689492d155fa88afcbf0246a689
     t: null
     quote: null
 links:
@@ -93,4 +93,4 @@ The `dependencies`, `application`, and `platform` settings in [JSON files](https
 
 ---
 
-From microsoft/BCQuality at 7fcef38, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 58071eb, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

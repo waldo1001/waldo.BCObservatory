@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:27:15.277Z"
   flags: []
 generated:
-  at: "2026-10-30T01:11:59.976Z"
+  at: "2026-12-01T01:09:04.891Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -54,6 +54,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13220
+    - change/bcapps/14638
 learn_toc_path:
   - Business functionality
   - Design details
@@ -111,5 +112,6 @@ Start with the value entries page for the rule. Go to the error page if the job 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13220 Fix average cost adjustment overflow on same-period transfers](../../../../../changes/bcapps/13220.md) (code change): "Prevents cost amplification from repeated transfer repricings when cumulative item quantity is zero"
+- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../../changes/bcapps/14638.md) (code change): "variance value entries with Expected Cost set to Yes instead of No"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

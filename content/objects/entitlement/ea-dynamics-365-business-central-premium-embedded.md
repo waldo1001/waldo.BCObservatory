@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-01T01:00:51.425Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8f6479d7f3ff44b0d8b9249fd52b5caf4b83cf6d15d6b60d7800fffd60bfe766
+  input_hash: af3fe07ee33b766d95a0ac173de84d20b2a12afc58031665216b45c36b29e3b7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralPremiumEmbedded.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralPremiumEmbedded.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralPremiumEmbedded.Entitlement.al (releases/29.x)
     date: null
-    commit: 0cf83209e19c2e1b5cab4c1333c4066bff9557c3
+    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
     t: null
     quote: null
 links:
@@ -41,17 +41,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/9859
-  related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
-      title: Expense Agent Overview in Business Central
-      label: possibly related
-      why: Expense Agent overview documents the AI-powered expense automation that Premium users access.
-      by: model
-    - to: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
-      title: Set Up Expense Agent in Business Central
-      label: possibly related
-      why: Setup guide covers configuring Expense Agent features available to Premium license holders.
-      by: model
 object_type: entitlement
 object_id: null
 name: EA - Dynamics 365 Business Central Premium - Embedded
@@ -88,7 +77,7 @@ relations:
 
 > Entitlement "EA - Dynamics 365 Business Central Premium - Embedded" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https://github.com/microsoft/BCApps/blob/0cf83209e19c2e1b5cab4c1333c4066bff9557c3/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralPremiumEmbedded.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralPremiumEmbedded.Entitlement.al) · facts from BC29
 
 ## Recent changes
 
@@ -98,13 +87,6 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0cf83209](https:
 
 - Present in: BC29-30
 - Changed (declaration) in: none
-
-## Possibly related
-
-No source states these links: they share an object, a model read them, or a person found the same subject.
-
-- [Expense Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent) — possibly related: Expense Agent overview documents the AI-powered expense automation that Premium users access. (model-linked)
-- [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page) — possibly related: Setup guide covers configuring Expense Agent features available to Premium license holders. (model-linked)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 
