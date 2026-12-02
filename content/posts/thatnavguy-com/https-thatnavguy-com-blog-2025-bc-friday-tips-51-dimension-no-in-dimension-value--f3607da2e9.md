@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:58:57.907Z"
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -97,13 +97,13 @@ links:
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
+      title: Extending Shopify
+      label: possibly related
+      why: names Table 349 "Dimension Value"
+      by: code
     - to: video/lcu53ikOk7s
       title: Safeguard G/L Accounts From Deletion
-      label: possibly related
-      why: both name Page 118 "General Ledger Setup"
-      by: code
-    - to: video/yLKISB83KW8
-      title: Set Up Your Local Currency (2024)
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
@@ -176,8 +176,8 @@ No source states these links: they share an object, a model read them, or a pers
 - [Design details - Searching for dimension combinations](https://learn.microsoft.com/dynamics365/business-central/design-details-searching-for-dimension-combinations) — possibly related: names Table 349 "Dimension Value"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../../posts/thedynamicsexplorer-com/37202.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Ensure Consistency in Journals With Journal Check](../../videos/kuKwjRyNcoE.md) — possibly related: both name Page 118 "General Ledger Setup"
+- [Extending Shopify](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify) — possibly related: names Table 349 "Dimension Value"
 - [Safeguard G/L Accounts From Deletion](../../videos/lcu53ikOk7s.md) — possibly related: both name Page 118 "General Ledger Setup"
-- [Set Up Your Local Currency (2024)](../../videos/yLKISB83KW8.md) — possibly related: both name Page 118 "General Ledger Setup"
 
 ## Context
 

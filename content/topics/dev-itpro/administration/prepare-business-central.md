@@ -2,21 +2,21 @@
 id: topic/dev-itpro/administration/prepare-business-central
 type: topic
 title: Prepare Business Central
-summary: "Prepare Business Central covers the administrator and partner tasks for getting an environment ready: setup overview, configuration packages, deploying Excel and Outlook add-ins, deploying and upgrading extensions, app key vaults, and managing upcoming and newly mandatory features. It answers how-to and deployment questions."
+summary: "Prepare Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and feature management. It answers how-to questions about preparing an environment or a new customer."
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.944Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: e8a899151da0e6fa9e63a47bd714745c6657e430142a1ea52061fb126988ba29
+  input_hash: c34f66ecd7e66d0bb4bbc1d657f507c9de88cc4d423e44ee987fb3a6cfdb182e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
@@ -98,7 +98,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
     title: Upgrading Marketplace Apps in Production
-    date: "2021-08-19"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -181,28 +181,28 @@ narrative: generated
 
 # Prepare Business Central
 
-> Prepare Business Central covers the administrator and partner tasks for getting an environment ready: setup overview, configuration packages, deploying Excel and Outlook add-ins, deploying and upgrading extensions, app key vaults, and managing upcoming and newly mandatory features. It answers how-to and deployment questions.
+> Prepare Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and feature management. It answers how-to questions about preparing an environment or a new customer.
 
-Path: [Administration](../administration.md) > Prepare Business Central · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Administration](../administration.md) > Prepare Business Central · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section gathers the preparation work done before and during rollout of Business Central, for both online and on-premises. It starts with an overview of setup tasks (assisted setup guides, base calendars, number series, email, printers) and continues with configuration packages and questionnaires. These let partners build reusable company templates and apply them to new customers, including data migration from Excel.
+This section collects the tasks needed to get a Business Central environment ready for use. It starts with an overview of setup tasks (assisted setup guides, company configuration, number series, base calendars, email, printers). It then covers configuration packages and questionnaires, which partners use to set up new customers and migrate data.
 
-Further pages cover deploying client add-ins and extensions. The Excel add-in has a deployment page (Centralized Deployment or manual install) and a network preparation page. The Outlook add-ins (Contact Insights and Document Links) have their own deployment page. For extensions, there are pages on deploying per-tenant extensions, upgrading Marketplace apps in production, resolving conflicts when upgrading per-tenant extensions, setting up app key vaults, and recommending apps to customers.
+Several pages cover deployment. The Excel add-in has a deployment page (Centralized Deployment or manual installation) and a network preparation page. The Outlook add-ins (Contact Insights and Document Links) have their own page. Extension pages explain how to deploy per-tenant extensions, upgrade Marketplace apps by uninstalling and reinstalling, and resolve naming conflicts between extensions. Other pages cover app key vaults and the Recommended Apps extension.
 
-Feature Management is covered by two pages: one on enabling upcoming features early, and one listing optional features that have become mandatory by release wave. A good starting point is the setup tasks overview. Go to the deployment pages that match the task at hand after that.
+Feature Management is covered in two pages. One explains how to enable upcoming features early. The other lists optional features that became mandatory from 2023 release wave 1 through 2026 release wave 2. A good starting point is the setup tasks overview. After that, go to the page for the specific task.
 
 ## Key points
 
-- Configuration packages and questionnaires set up new companies and migrate data, with import from Excel, table and field mapping, journal creation and opening balance posting.
-- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually per user. A separate page covers configuring network endpoints and device settings for the add-in.
-- The Outlook add-ins Contact Insights and Document Links support online, on-premises and individual-user deployment.
-- Per-tenant extension .app files are uploaded and installation is scheduled through the Admin Center or the Extension Management page. App uniqueness and version rules apply.
-- Marketplace apps are upgraded manually in production through the Extension Management page or the Admin Center.
-- Per-tenant extensions that conflict on object or field names must be uninstalled, cleaned up and reinstalled to avoid schema errors.
+- The setup overview lists assisted setup guides, configuration packages, base calendars, number series, email and printer setup.
+- Configuration packages and questionnaires let partners set up new customers and import data, including from Excel, for online and on-premises. Packages can be reused as templates and exported as RapidStart files.
+- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or manually per user. A separate page covers the network endpoints it needs.
+- The Outlook add-ins (Contact Insights, Document Links) have deployment methods for online, on-premises and individual users.
+- Per-tenant extension .app files are uploaded and scheduled for installation through the Admin Center or the Extension Management page. App uniqueness and version management are required.
+- Marketplace app upgrades in production use an uninstall and reinstall workflow, with data retention options and dependency considerations.
 - App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and granted permissions.
-- Feature Management lets admins enable upcoming features early on sandbox and production environments, and optional features eventually become mandatory. A separate page tracks optional features that became mandatory from 2023 release wave 1 to 2026 release wave 2.
+- Feature Management enables upcoming features early on sandbox and production. Some features are irreversible or dependent, and optional features eventually become mandatory.
 
 ## Learn pages
 
@@ -272,7 +272,7 @@ Feature Management is covered by two pages: one on enabling upcoming features ea
   - Configuration questionnaires gather setup information from customers by converting setup table fields into formatted questions.
   - Configuration templates provide default settings for master data import like customers, vendors, contacts, or items.
   - In the observatory: [Page 8611 "Config. Question Area"](../../../objects/page/8611.md), [Page 8624 "Config. Package Fields"](../../../objects/page/8624.md)
-- [Upgrading Marketplace Apps in Production](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod): Describes how to upgrade apps available on Marketplace that are already in running in production.
+- [Upgrading Marketplace Apps in Production](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod): Review options for updating Marketplace apps installed in Business Central production environments and find the administration center guidance.
 - [Upgrading Per-Tenant Extensions that conflicts with other extensions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict): This article describes how to upgrade a Per-Tenant Extension that contains table or a table field that conflicts with another extension in Dynamics 365 Business Central.
   - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md)
 

@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing",
-  "input_hash": "7300eb9602601083f458a3c8a59e0a6e2268441e1e719bd19150d319b11672ec",
-  "summary": "Updating and hotfixing covers how Business Central apps and extensions are maintained after release: lifecycle behavior through service updates, writing upgrade code, submitting updated or hotfixed Marketplace apps, and validation rules. It answers questions on versioning, upgrade triggers and tags, breaking changes, and submission FAQs.",
-  "overview": "This section explains what happens to an app or extension over time and what a partner must do to keep it working. The lifecycle page describes how apps behave through Business Central service updates, app updates, bug fixes, critical bugs and breaking changes, including partner responsibilities and Microsoft's compatibility testing.\n\nFor the technical side, the Upgrading Extensions page covers writing upgrade code with the OnCheckPreconditions, OnUpgrade and OnValidate triggers, controlling execution with version data or upgrade tags, and running data migration. The hotfix page covers validation of submissions that target a version other than the latest, including breaking change detection.\n\nTwo FAQ pages cover submitting and publishing updated Marketplace apps: validation, versioning, availability, dependencies, and how to avoid submission delays. Start with the lifecycle page for the overall picture, then go to upgrading or hotfixing depending on the task.",
+  "input_hash": "1dace4ec07d49e7968238a8361051ec910b8661b4acb57cc3f99cba5a2ae4ca7",
+  "summary": "Updating and hotfixing covers how Business Central apps and extensions are updated, hotfixed and upgraded over their lifecycle. It answers questions on Marketplace app submissions, validation, versioning, breaking changes, upgrade code and partner maintenance duties.",
+  "overview": "This section explains what happens to an app or extension after its first release. It covers how apps behave through Business Central service updates, app updates, bug fixes and breaking changes, and what partners must do to maintain them. Microsoft's compatibility testing process is also described.\n\nTwo pages deal with Marketplace apps in practice: one on submitting and validating hotfix versions, and two FAQs on updating apps, covering validation, versioning, availability, dependencies and update cadence. A separate page covers upgrade code, meaning the codeunits and triggers that move data from a previous version of an extension.\n\nStart with Lifecycle of Apps and Extensions for the overall model. Then use the FAQs for Marketplace submission questions, the hotfix page when you must ship a fix, and Upgrading Extensions when you need to write upgrade code.",
   "key_points": [
-    "Lifecycle page explains app behavior through service updates, app updates, bug fixes, critical bugs and breaking changes, plus extension data retention.",
-    "Upgrade code uses the OnCheckPreconditions, OnUpgrade and OnValidate triggers.",
-    "Upgrade execution can be controlled with version data or upgrade tags; data migration is part of the process.",
-    "Hotfixing a Marketplace app applies to submissions that are not the latest version and involves validation release ranges.",
-    "Hotfix validation includes breaking change detection with AppSourceCop, obsolete pending handling and public API restrictions.",
-    "FAQs cover technical validation, preview installation, app identity, dependency versioning and update cadence.",
-    "FAQs also mention force update, per-tenant extensions, code signing and upgrade testing.",
-    "The Upgrading Extensions page is tagged with 2021 release wave 1."
+    "Lifecycle of Apps and Extensions explains service updates, app updates, bug fixes, critical bugs, breaking changes and extension data retention.",
+    "Partners are responsible for maintaining their apps. Microsoft runs compatibility testing.",
+    "The hotfix page covers submitting and validating hotfix versions of Marketplace apps. It lists rules for breaking changes, new objects, object accessibility, obsolete pending markers and public API constraints. It references versions 21.0, 22.0 and 23.0.",
+    "The FAQs cover technical validation, preview installation, app identity, dependency versioning and update cadence.",
+    "The lifecycle FAQ also covers Partner Center submissions, automated app updates, Schema Sync Mode, AppSourceCop checks and handling critical bugs.",
+    "Upgrading extensions uses upgrade codeunits with the triggers OnCheckPreconditionsPerCompany, OnUpgradePerCompany and OnValidateUpgradePerCompany.",
+    "Upgrade tags prevent duplicate execution of upgrade code. ExecutionContext checks guard sensitive code.",
+    "Extension version data (AppVersion, DataVersion) and the Publish-NAVApp and Sync-NAVApp cmdlets are part of the upgrade process."
   ],
   "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:45.275Z",
+  "at": "2026-12-02T01:08:19.550Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012937
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.096Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the key point that the Upgrading Extensions page is tagged 2021 release wave 1 is accurate but gives agents little to act on.",
-      "Minor: the advice to start with the lifecycle page is the writer's own suggestion rather than something the pages say, but it is reasonable."
-    ],
-    "input_hash": "7300eb9602601083f458a3c8a59e0a6e2268441e1e719bd19150d319b11672ec",
-    "cost_usd": null
+    "cost_usd": 0.014443000000000001
   }
 }

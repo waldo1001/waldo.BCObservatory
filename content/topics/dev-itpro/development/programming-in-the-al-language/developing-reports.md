@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/developing-reports
 type: topic
 title: Developing reports
-summary: "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, discoverability, report extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, run and diagnose reports."
+summary: "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, report extensions, substitution, obsoleting, testing, telemetry and performance. It answers how to design, extend, format, expose, run, test and troubleshoot reports."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.699Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 86c10cceb9524093abae928cc6d01369487973d1457b0b7b96942e883e3a8230
+  input_hash: f7a90118cb3c86c65101000a2cf9b0a441aaae65c18df0832c9ca2d3f7762609
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-how-create-custom-report-layout
@@ -409,28 +409,28 @@ narrative: generated
 
 # Developing reports
 
-> Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, discoverability, report extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, run and diagnose reports.
+> Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, report extensions, substitution, obsoleting, testing, telemetry and performance. It answers how to design, extend, format, expose, run, test and troubleshoot reports.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the full life of an AL report. The Reports overview, Report Design Overview and Report object pages introduce the building blocks: a dataset of data items and columns, one or more layouts (Excel, Word, RDL), a request page, and triggers. Report dataset and Using request pages with reports go deeper on those parts, and the walkthrough builds an RDL report from multiple tables.
+This section covers building reports in AL from end to end. A report is defined by a report object with a dataset (data items and columns), one or more layouts (Excel, Word, RDL), and an optional request page where users set options and filters. The Reports overview, Report Design Overview and Report object pages give the basics, and the walkthrough on designing a report from multiple tables shows an RDL report with filtering and totaling.
 
-Subtopics handle specific areas: formatting report data, report layouts, discoverability, triggers and events, and how users run reports. Changing existing reports is covered by the Report extension object, the Report Extension Example and Substituting Reports. Obsoleting reports explains how to deprecate them.
+Existing reports can be changed with report extension objects, which add columns, data items, triggers, request page elements and layouts. Substitution through the OnAfterSubstituteReport event is the older alternative. Subtopics cover formatting report data, layouts, discoverability, triggers and events, and how users work with reports.
 
-For operations, Report Generation Telemetry, Report performance and Troubleshooting reports help analyze slow or failing runs. Test reports shows how to check output in automated tests. Start with Reports overview, then the Report object page, and go to the subtopic that matches your task.
+For operations and quality, the section includes pages on obsoleting reports, testing datasets with AL test codeunits, report generation telemetry, performance and troubleshooting. Start with Reports overview, then the Report dataset and Report object pages, and use the subtopics for layouts and formatting details.
 
 ## Key points
 
-- A report is built from a dataset (data items and columns), layouts (Excel, Word, RDL), a request page and triggers.
-- Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports.
-- Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement. Since 2021 release wave 1, report extensions are the alternative.
-- Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState. Layout-level obsolescence is available from 2025 release wave 1.
-- Request pages use properties such as RequestFilterFields and SaveValues to let users set options and filters before a run.
-- Report telemetry tracks successful, failed and canceled runs, with dataset time, rendering time, SQL execution and output format.
-- Report performance guidance includes read scale-out, background scheduling and query optimization.
-- Test reports uses Codeunit 131007 Library - Report Dataset, with methods like RunReportAndLoad and AssertElementWithValueExists.
+- A report object combines a dataset (data items and columns), layouts (RDL, Word, Excel) and a request page.
+- Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports; the extensible property is involved.
+- Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement; from 2021 release wave 1, report extensions are an alternative.
+- Request pages use properties such as RequestFilterFields and SaveValues; teaching tips and help links are covered (2023 release wave 1).
+- Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState; layout-level obsolescence is available from 2025 release wave 1.
+- Report datasets can be tested with the Library - Report Dataset codeunit, using RunReportAndLoad and AssertElementWithValueExists without server file access.
+- Report generation telemetry tracks successful, failed and canceled runs, dataset time, rendering time, SQL execution and output formats, and supports performance analysis.
+- Subtopics cover formatting data (AutoFormatType, DecimalPlaces), layouts, discoverability (UsageCategory), triggers and events, and user tasks like printing and scheduling.
 
 ## Subtopics
 
@@ -463,7 +463,7 @@ For operations, Report Generation Telemetry, Report performance and Troubleshoot
 - [Reports overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-reports): Use reports to display information from database to structure and summarize information and print documents, such as invoices.
 - [Substituting Reports in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-substituting-reports): Learn how to substitute one report for another in Business Central by handling the OnAfterSubstituteReport event, and how report extensions compare.
   - In the observatory: [Codeunit 44 "ReportManagement"](../../../../objects/codeunit/44.md)
-- [Test reports](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-reports): How to validate if a report produces correct data
+- [Test Report Datasets with AL Test Codeunits](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-reports): Test report datasets with AL test codeunits, load report output into memory, and verify values with the Library - Report Dataset codeunit.
 - [Troubleshooting reports](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-reports-troubleshooting): Learn about how to troubleshoot Business Central reports
 - [Using request pages with reports](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-request-pages-for-reports): Introducing how to work with request pages with Business Central reports.
 - [Walkthrough - Designing a report from multiple tables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walktrough-designing-reports-multiple-tables): This walkthrough shows you how to design a report from multiple tables.

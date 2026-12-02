@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance
 type: topic
 title: Performance
-summary: "Performance best practices for Business Central development: how to troubleshoot a performance problem (measure, locate the bottleneck, eliminate it) and which diagnostic tools to use, plus performance guidance for AL developers on pages, web services, reports, AL code, data access and testing."
+summary: "Performance best practices for Business Central development: how to troubleshoot a performance problem by measuring and locating bottlenecks, and how AL developers can tune pages, web services, AL code, and data access. It answers questions about diagnostic tools and tuning techniques."
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T05:23:21.103Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 96dedaea327617142e33a2bd70a4837313687fe12178cb0fa9c5db729cc55657
+  input_hash: 73ad178388cadc4e2285030daa4d8622e5b8ee6b8b311a1fa90674333361db86
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-work-perf-problem
@@ -104,33 +104,34 @@ narrative: generated
 
 # Performance
 
-> Performance best practices for Business Central development: how to troubleshoot a performance problem (measure, locate the bottleneck, eliminate it) and which diagnostic tools to use, plus performance guidance for AL developers on pages, web services, reports, AL code, data access and testing.
+> Performance best practices for Business Central development: how to troubleshoot a performance problem by measuring and locating bottlenecks, and how AL developers can tune pages, web services, AL code, and data access. It answers questions about diagnostic tools and tuning techniques.
 
-Path: [Development](../../../development.md) > [Rules, guidelines, and best practices](../../rules-guidelines-and-best-practices.md) > [Best practices](../best-practices.md) > Performance · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Rules, guidelines, and best practices](../../rules-guidelines-and-best-practices.md) > [Best practices](../best-practices.md) > Performance · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is about finding and fixing performance problems in Business Central and about writing AL code that performs well from the start. It has two pages and no subtopics.
+This section covers performance work for Business Central in two pages. One is a troubleshooting guide. The other is a tuning guide for AL developers.
 
-"How to work with a performance problem" describes the troubleshooting process: measure, locate the bottleneck, eliminate it. It also lists the diagnostic tools: the scheduled performance profiler, the in-client Performance Profiler, the AL Profiler, telemetry with Azure Application Insights, database missing indexes and database wait statistics.
+"How to work with a performance problem" describes a process of measuring, locating bottlenecks, and eliminating them. It lists the tools to use at each step: the scheduled performance profiler, the in-client Performance Profiler, the AL Profiler, telemetry with Azure Application Insights, and database analysis through Missing Indexes and Wait Statistics.
 
-"Performance Articles for AL Developers" collects guidance for developers on efficient page design, web services, reports, AL coding patterns, data access optimization and testing. Start with the troubleshooting page when you have a slow scenario to analyze. Use the AL developer articles when designing or reviewing code.
+"Performance Articles for AL Developers" is for building efficient solutions. It covers page and web service design, AL patterns, data access optimization, and testing strategies. Start with the troubleshooting page when you have a slow scenario to diagnose. Use the AL developer page when you design or review code and want to avoid performance problems.
 
 ## Key points
 
-- The recommended approach to a performance problem is to measure, locate the bottleneck, then eliminate it.
-- Profiling tools covered: scheduled performance profiler, in-client Performance Profiler and AL Profiler.
-- Telemetry with Azure Application Insights is one of the diagnostic sources.
-- Database-level analysis uses Database Missing Indexes and Database Wait Statistics.
-- AL developer guidance covers page background tasks, Edit-in-Excel performance, query object optimization and partial records.
-- Developers can also find guidance on table extension impact analysis and event subscription performance.
-- The AL developer articles reference 2021 release wave 2, 2023 release wave 1 and 2023 release wave 2.
-- Topics span pages, web services, reports, AL coding patterns, data access and testing strategies.
+- Troubleshooting follows three steps: measure, locate the bottleneck, and eliminate it.
+- Diagnostic tools include the scheduled performance profiler, the in-client Performance Profiler, and the AL Profiler.
+- Telemetry with Azure Application Insights helps find performance problems.
+- Database analysis uses Missing Indexes and Wait Statistics.
+- AL developer guidance covers page background tasks, partial records, and set-based methods.
+- Data access topics include columnstore indexes, SIFT indexes, and Read Scale-Out.
+- The AL developer articles reference 2019 release wave 1, 2021 release wave 2, 2023 release wave 1, and 2023 release wave 2.
+- Guidance also covers efficient page and web service design and testing strategies.
 
 ## Learn pages
 
 - [How to work with a performance problem](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-work-perf-problem): Troubleshooting process that can help to guide you to find the root cause slow performance.
 - [Performance Articles for AL Developers](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer): Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.
+  - In the observatory: [Page 2610 "Feature Management"](../../../../../objects/page/2610.md), [Page 9511 "Database Locks"](../../../../../objects/page/9511.md)
 
 ## Videos, posts and code changes
 

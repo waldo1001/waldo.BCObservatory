@@ -2,41 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/configure-server-instance-archived.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived",
   "title": "Configuring Business Central Server for outdated versions",
-  "blob": "c0446c075ceca7ec7d3fe8593570fd9df58241fa",
+  "blob": "4c3f6b2d25d31c03f1145d0746017d26519aa8b8",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "status",
-      "text": "Page applies to version 20 (2022 release wave 1) and earlier, which are no longer supported."
+      "text": "Applies to version 20 and earlier, which are no longer supported."
     },
     {
       "kind": "fact",
-      "text": "Server configuration is stored in a CustomSettings.config file located at [installation path]\\Service by default."
-    },
-    {
-      "kind": "prerequisite",
-      "text": "Each server instance has its own CustomSettings.config file."
+      "text": "Setup provides configuration parameters for the default server instance during installation."
     },
     {
       "kind": "step",
-      "text": "Configure the server during setup by selecting Demo, Server, Developer option or customizing the Customize Server component."
-    },
-    {
-      "kind": "step",
-      "text": "Modify settings after installation using the admin tool, Set-NAVServerConfiguration PowerShell cmdlet, or by directly editing CustomSettings.config with a text editor."
+      "text": "After installation, change settings in CustomSettings.config using the administration tool, PowerShell cmdlets, or direct text editing."
     },
     {
       "kind": "fact",
-      "text": "Some settings are dynamically updatable, meaning the server does not require restart after modification through the PowerShell cmdlet."
+      "text": "Using the administration tool or direct editing requires restarting the server instance for changes to take effect."
+    },
+    {
+      "kind": "fact",
+      "text": "Some settings marked as dynamically updatable don't require a server restart after the Set-NAVServerConfiguration cmdlet modifies them."
     },
     {
       "kind": "limit",
-      "text": "Direct editing of CustomSettings.config is not recommended because typing errors may prevent the server instance from starting."
+      "text": "Direct editing of CustomSettings.config is not recommended as typing errors may prevent the server from starting."
     },
     {
       "kind": "fact",
-      "text": "Management services provide PowerShell commands like Invoke-NAVCodeunit with configurable idle timeout and TCP port."
+      "text": "Settings are grouped by tabs: General, Database, Client Services, SOAP Services, OData Services, and NAS Services."
+    },
+    {
+      "kind": "status",
+      "text": "Generally available for Version 21 and earlier; ManagementServicesEnabled setting deleted and replaced by ManagementAPIServicesEnabled in later versions."
     }
   ],
   "dropped": 0,
@@ -44,14 +44,14 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.045511,
+      "cost_usd": 0.045435,
       "pages_in_call": 1
     },
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00836,
-      "pages_in_call": 6
+      "cost_usd": 0.033681,
+      "pages_in_call": 1
     }
   ]
 }

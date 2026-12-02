@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.016Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -158,6 +158,7 @@ The Performance Articles for AL Developers page covers tuning pages, web service
 - [Analyze Data in Business Intelligence Tools](https://learn.microsoft.com/dynamics365/business-central/reports-external-analysis): Provides an overview of how external Business Intelligence tools can interact with Business Central data.
 - [API (v2.0) for Dynamics 365 Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v2.0/): Reference content for the API (v2.0) endpoint for integration with Dynamics 365 Business Central.
 - [Performance Articles for AL Developers](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer): Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.
+  - In the observatory: [Page 2610 "Feature Management"](../../../objects/page/2610.md), [Page 9511 "Database Locks"](../../../objects/page/9511.md)
 
 ## Videos and posts
 

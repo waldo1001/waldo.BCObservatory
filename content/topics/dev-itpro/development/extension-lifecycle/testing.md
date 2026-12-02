@@ -2,26 +2,33 @@
 id: topic/dev-itpro/development/extension-lifecycle/testing
 type: topic
 title: Testing
-summary: "Testing in Business Central covers writing automated tests in AL: test codeunits, test methods, test pages, handler methods and test runner codeunits. It also covers the Performance Toolkit, an application testing example, and an FAQ on testing apps before validation."
+summary: "Testing for Business Central extensions: writing automated tests in AL with test codeunits, test methods, test pages, handler methods and test runners. It also covers the Performance Toolkit and Marketplace testing expectations. It answers how to build, run and structure tests."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.033Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5b6f257cab4a075b04127433e205f8caadca97e2c2e71aa84f20e50f8c1649ba
+  input_hash: 9fd743d96f5401828b5844fbb58c59c076fc1ad5dbd968c41f0b8c9f29790784
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-test-application-example-purchase-invoice-discounts
     title: Application Testing Example to Test Purchase Invoice Discounts
     date: "2026-08-24"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
+    title: Business Central App Testing FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -36,13 +43,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testrunner-codeunits
     title: Create Test Runner Codeunits in AL
     date: "2026-08-24"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
-    title: FAQ about Testing your Business Central App
-    date: "2022-08-15"
     commit: null
     t: null
     quote: null
@@ -62,8 +62,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages
-    title: Test pages
-    date: "2022-08-12"
+    title: Test Pages for Automated Business Central Tests
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -77,9 +77,9 @@ evidence:
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-test-application-example-purchase-invoice-discounts
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-handler-methods
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testrunner-codeunits
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-performance-toolkit
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-test-codeunits-and-test-methods
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages
@@ -158,39 +158,38 @@ narrative: generated
 
 # Testing
 
-> Testing in Business Central covers writing automated tests in AL: test codeunits, test methods, test pages, handler methods and test runner codeunits. It also covers the Performance Toolkit, an application testing example, and an FAQ on testing apps before validation.
+> Testing for Business Central extensions: writing automated tests in AL with test codeunits, test methods, test pages, handler methods and test runners. It also covers the Performance Toolkit and Marketplace testing expectations. It answers how to build, run and structure tests.
 
-Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Testing · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Testing · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how to build and run automated tests for Business Central code. It starts with an overview of application testing, then goes into the building blocks: test codeunits and test methods, test pages that simulate user interaction, handler methods that intercept UI such as messages, confirmations, pages and reports, and test runner codeunits that control unattended execution.
+This section explains how to test Business Central extensions. It starts with an overview of application testing (test codeunits, test methods, test runner codeunits, test pages, UI handlers and the ASSERTERROR keyword), then goes into each building block in its own page.
 
-A worked example shows how to test purchase invoice discount calculations, using test libraries, the Assert codeunit and GIVEN-WHEN-THEN notation. The Performance Toolkit extension covers a different need: simulating realistic workloads to find performance regressions. The FAQ answers questions about testing an app before validation submission.
+Test codeunits and test methods are the core. Handler methods intercept UI interactions such as messages, confirmations, pages and reports so tests run without a user. Test pages simulate user actions on pages. Test runner codeunits run test codeunits unattended, with pre- and postprocessing and result logging. A worked example for purchase invoice discounts shows these pieces together with test libraries and GIVEN-WHEN-THEN notation.
 
-Start with the testing overview, then read the test codeunits and test methods page. Use the purchase invoice example to see the pieces together, and the FAQ if you are preparing an app for validation.
+Two pages cover wider concerns. The App Testing FAQ describes what to test before Marketplace submission (functional, version and region compatibility, upgrades). The Performance Toolkit extension helps ISVs and VARs simulate workloads and check performance regressions. Start with the overview, then the test codeunits page, and use the example as a template.
 
 ## Key points
 
-- Test codeunits and test methods use attributes such as TransactionModel and TestDataSource, plus the TestIsolation and TestHandlers properties; the page mentions runtime 16 and runtime 18.
-- Handler methods (MessageHandler, ConfirmHandler, StrMenuHandler, PageHandler, ModalPageHandler, ReportHandler) let tests run without user interaction.
-- Test runner codeunits use the TestRunner subtype with OnRun, OnBeforeTestRun and OnAfterTestRun triggers for preprocessing, postprocessing and result logging.
-- Test pages simulate user actions: read and change fields, access subpages, filter data, invoke actions and navigate records.
-- The purchase invoice discount example uses Library - Random, Library - Purchase, the Assert codeunit and GIVEN-WHEN-THEN notation.
-- The ASSERTERROR keyword is part of the best practices for repeatable automated tests.
-- The Performance Toolkit lets ISVs and VARs define test suites and scenarios, simulate concurrent sessions, compare to a baseline, and use telemetry and Power BI reporting.
-- The FAQ covers testing environments, versions, coverage, upgrades and multi-country testing before validation submission.
+- Test codeunits and test methods in AL use attributes such as TransactionModel and TestDataSource, and properties such as TestIsolation and TestHandlers. The page mentions runtime 16 and runtime 18.
+- Handler methods (MessageHandler, ConfirmHandler, StrMenuHandler, PageHandler, ModalPageHandler, ReportHandler) replace user interaction in automated tests.
+- Test pages simulate users: read or change fields, reach subpages, filter data, invoke actions and navigate records.
+- Test runner codeunits use the TestRunner subtype with OnRun, OnBeforeTestRun and OnAfterTestRun triggers to run tests unattended and log results.
+- The purchase invoice discount example uses Library - Random, Library - Purchase, the Assert codeunit and GIVEN-WHEN-THEN structure.
+- The App Testing FAQ covers pre-Marketplace testing: functional tests, code coverage guidance, version and region compatibility, upgrade tests and Docker container testing.
+- The Performance Toolkit supports test suite configuration, scenario definition, concurrent session simulation, baseline comparison, telemetry integration and Power BI reporting.
 
 ## Learn pages
 
 - [Application Testing Example to Test Purchase Invoice Discounts](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-test-application-example-purchase-invoice-discounts): Example to demonstrate the application testing scenario.
   - In the observatory: [Codeunit 70 "Purch.-Calc.Discount"](../../../../objects/codeunit/70.md)
+- [Business Central App Testing FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test): Learn how to test Business Central Marketplace apps across releases and countries/regions, verify upgrade paths, and distinguish testing from validation.
 - [Create Handler Methods for Automated Tests](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-handler-methods): Create test codeunits, test methods, and test pages to test your application. To automate tests, create special handler methods for UI interactions.
 - [Create Test Runner Codeunits in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testrunner-codeunits): Learn how to create test runner codeunits in AL to manage the execution of test codeunits and integrate with test management or test reporting frameworks.
-- [FAQ about Testing your Business Central App](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test): Get answers to some of your questions about testing when you build an app for Dynamics 365 Business Central
 - [Performance Toolkit extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-performance-toolkit): Test your extensions for performance regressions during the development process for Business Central apps.
 - [Test Codeunits and Test Methods in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-test-codeunits-and-test-methods): Learn how to create test codeunits and test methods in AL, set the SubType property to Test, and use the different test method attributes in Business Central.
-- [Test pages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages): This article explains the Test pages, their purpose and use.
+- [Test Pages for Automated Business Central Tests](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages): Use test pages in AL to automate Business Central page interactions, access fields and parts, filter records, invoke actions, and navigate data.
 - [Testing the application overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-application): Learn about how to use automated tests in Business Central
 
 ## Videos, posts and code changes
@@ -200,7 +199,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2342 Fix incremental builds poisoning buildMode-specific artifacts (#2337)](../../../../changes/al-go/2342.md) (code change): "Fixed incremental builds in AL-Go that were corrupting buildMode-specific artifacts"
 - [#2343 RunTests action](../../../../changes/al-go/2343.md) (code change): "new RunTests action that runs tests with AlTool"
 - [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../../../../changes/al-go/2457.md) (code change): "Fixed codeunit discovery in the RunTests action"
-- [#2479 Harden PR file validation and refresh E2E coverage](../../../../changes/al-go/2479.md) (code change): "E2E upgrade testing now starts at version 9.0. Tests pass on both PowerShell"
+- [#2479 Harden PR file validation and refresh E2E coverage](../../../../changes/al-go/2479.md) (code change): "PR file validation in VerifyPRChanges.ps1 is tightened"
 - [#10055 Fix: migrating a document attachment deletes shared Tenant Media](../../../../changes/bcapps/10055.md) (code change): "Introduces three new unit tests verifying shared media protection"
 - [#10065 [Quality Management] Quality Inspection User assignment fixes](../../../../changes/bcapps/10065.md) (code change): "Tests for user assignment added to the misc test codeunit"
 - [#11637 [Master]- Create Documents on Recurring Billing ignores the Partner filter and fails when a vendor billing proposal exists](../../../../changes/bcapps/11637.md) (code change): "Create Documents on Recurring Billing now respects the Partner filter. New tests added"

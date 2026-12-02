@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14685",
+  "input_hash": "ce8f55cd845abcf017b3835d307bbe8f1c881412592918a8a7e93fa36adb8114",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-02T01:06:00.421Z",
+  "issues": [
+    "Summary, key points and flags match the description of the existing-record save path fix."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025821,
+    "changes_in_call": 6
+  }
+}

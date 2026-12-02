@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/get-started
 type: topic
 title: Get started
-summary: "Getting started with Business Central AL development: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools, adding telemetry and translations, creating runtime packages, and the ALTool, Ready to Go and Marketplace validation subtopics. It answers how-to and setup questions for new AL developers."
+summary: "Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (Explorer, Outline, formatter, code actions, snippets, shortcuts), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.770Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: fe476070b09d8922d25e36ae1f2a6e2bb8c9bdc9d80e40e50ee8e1099af8511d
+  input_hash: 309019c04345096fe5d5797eef7b65d8f17c6660ea56f561e9ef9e3c54d3f94a
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-instrument-application-for-telemetry
@@ -96,6 +96,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
+    title: Business Central Technical Validation FAQ
+    date: "2026-11-10"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-adding-help-links-from-pages-tables-xmlports
     title: Context-Sensitive Help Links for AL Objects
     date: "2026-10-06"
@@ -104,8 +111,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-runtime-packages
-    title: Create runtime packages for Business Central on-premises
-    date: "2025-05-21"
+    title: Create Runtime Packages for Business Central On-Premises
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -181,15 +188,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission
-    title: Technical validation checklist
-    date: "2025-01-30"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
-    title: Technical validation FAQ
-    date: "2025-02-19"
+    title: Technical Validation Checklist
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -275,28 +275,28 @@ narrative: generated
 
 # Get started
 
-> Getting started with Business Central AL development: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools, adding telemetry and translations, creating runtime packages, and the ALTool, Ready to Go and Marketplace validation subtopics. It answers how-to and setup questions for new AL developers.
+> Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (Explorer, Outline, formatter, code actions, snippets, shortcuts), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation.
 
-Path: [Development](../development.md) > Get started · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../development.md) > Get started · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is the entry point for AL development. It starts with setting up a sandbox, installing Visual Studio Code and the AL Language extension, and creating a first project with the AL:Go! command. A walkthrough then builds a sample extension with new objects and extension objects, including install and upgrade code. A page on differences from C/SIDE helps developers coming from Dynamics NAV.
+This section is the entry point for developers who write AL extensions for Business Central. It starts with environment setup (sandbox, Visual Studio Code, the AL Language extension, the AL:Go! command) and a step-by-step first extension with tables, pages, extension objects, and install and upgrade code. It also explains differences from C/SIDE development in Dynamics NAV.
 
-Most other pages cover day-to-day tooling in Visual Studio Code: code actions, code navigation, AL Explorer, the Outline view, the formatter, snippets, keyboard shortcuts, AL Home and productivity tips. Designer lets you change page layouts in the sandbox client without writing AL code. Further pages cover telemetry, context-sensitive Help links, XLIFF translation files and runtime packages for on-premises.
+Most other pages cover tooling that makes daily work faster: AL Explorer, Outline View, code navigation, AL Formatter, code actions, snippets, keyboard shortcuts, AL Home, and the in-client Designer for sandbox page changes. Further pages cover product concerns: telemetry, XLIFF translations, context-sensitive Help links, and runtime packages for on-premises distribution.
 
-Three subtopics extend this: ALTool for command-line compile, package and test in CI/CD, Ready to Go for publishing apps to the commercial marketplace, and Marketplace validation for AppSource preparation. Begin with Get started with AL, then the first sample extension.
+Three subtopics extend this. ALTool covers command-line compiling, packaging, and testing for CI/CD. Ready to Go covers registering as a partner and publishing to the Microsoft commercial marketplace. Marketplace validation covers the checks applied to apps submitted to AppSource. Start with "Get started with AL", then the first-extension walkthrough.
 
 ## Key points
 
-- Get started with AL covers sandbox setup, Visual Studio Code, the AL Language extension, the AL:Go! command, launch.json and app.json, and Copilot project templates.
-- The first sample extension walkthrough builds tables, pages, extension objects, and install and upgrade code, and uses Designer.
-- Editor tools include code actions (quick fixes at instance, document, project or workspace scope), Go To Definition navigation, AL Explorer, the Outline view, the formatter, snippets and keyboard shortcuts.
-- Designer is an in-client tool in the sandbox for changing page layouts by drag and drop without AL code.
-- Telemetry can be added with LogMessage and SendTraceTag, with signals going to Application Insights and the Event Log.
-- XLIFF translation uses the TranslationFile feature, GenerateCaptions, and namespace-aware IDs (TranslationsWithNamespaces, runtime 18).
-- On-premises runtime packages distribute only runtime artifacts to protect source code, with showMyCode and allowDebugging flags and no developer license needed on target servers.
-- Context-sensitive Help links are added to pages, reports, XMLports and queries with the ContextSensitiveHelpPage property plus app.json settings.
+- Get started with AL covers sandbox setup, installing Visual Studio Code and the AL Language extension, creating a project with AL:Go!, and configuring launch.json and app.json.
+- The first-extension walkthrough builds tables, pages, extension objects, and install and upgrade code, and uses Designer.
+- Editor tools include AL Explorer, Outline View, Go To Definition navigation, AL Formatter, code actions, snippets, AL Home, and keyboard shortcuts.
+- Designer lets developers change page layouts by drag-and-drop in a sandbox without writing AL.
+- Telemetry can be added with LogMessage and SendTraceTag, with Application Insights integration and a feature usage module.
+- XLIFF translation files support multiple languages, with namespace-aware IDs (runtime 18).
+- Runtime packages distribute on-premises extensions without source by default, and a developer license is needed only on the generating server.
+- ALTool supports compiling, packaging, and testing in CI/CD; Ready to Go and Marketplace validation cover partner registration, Partner Center submission, and AppSource checks.
 
 ## Subtopics
 
@@ -314,7 +314,7 @@ Three subtopics extend this: ALTool for command-line compile, package and test i
 - [AL Home](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-home): Get an overview of the AL Home view for Business Central which shares news, best practices, events, status and learn content.
 - [Build your first sample extension that uses new objects and extension objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-example): Includes code for an example extension, complete with new objects, extension objects, and install and upgrade code.
 - [Context-Sensitive Help Links for AL Objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-adding-help-links-from-pages-tables-xmlports): Learn how to use the ContextSensitiveHelpPage property in AL to connect pages, queries, and request pages to context-sensitive Help.
-- [Create runtime packages for Business Central on-premises](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-runtime-packages): Describes how you can create runtime packages used for distribution of extensions for Business Central.
+- [Create Runtime Packages for Business Central On-Premises](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-runtime-packages): Create runtime packages for Business Central on-premises, control source inclusion, and review package upgrades, debugging settings, and limitations.
 - [Developer productivity tips](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dev-productivity-tips): Learn about productivity tips when programming in AL for Business Central.
 - [Differences in the development environments](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-differences): Describes the various differences between the C/SIDE and AL for Business Central.
 - [Get started with AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-get-started): Description of how to get started with the AL development environment.

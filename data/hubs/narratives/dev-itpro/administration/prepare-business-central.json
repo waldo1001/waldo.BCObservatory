@@ -1,39 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/administration/prepare-business-central",
-  "input_hash": "e8a899151da0e6fa9e63a47bd714745c6657e430142a1ea52061fb126988ba29",
-  "summary": "Prepare Business Central covers the administrator and partner tasks for getting an environment ready: setup overview, configuration packages, deploying Excel and Outlook add-ins, deploying and upgrading extensions, app key vaults, and managing upcoming and newly mandatory features. It answers how-to and deployment questions.",
-  "overview": "This section gathers the preparation work done before and during rollout of Business Central, for both online and on-premises. It starts with an overview of setup tasks (assisted setup guides, base calendars, number series, email, printers) and continues with configuration packages and questionnaires. These let partners build reusable company templates and apply them to new customers, including data migration from Excel.\n\nFurther pages cover deploying client add-ins and extensions. The Excel add-in has a deployment page (Centralized Deployment or manual install) and a network preparation page. The Outlook add-ins (Contact Insights and Document Links) have their own deployment page. For extensions, there are pages on deploying per-tenant extensions, upgrading Marketplace apps in production, resolving conflicts when upgrading per-tenant extensions, setting up app key vaults, and recommending apps to customers.\n\nFeature Management is covered by two pages: one on enabling upcoming features early, and one listing optional features that have become mandatory by release wave. A good starting point is the setup tasks overview. Go to the deployment pages that match the task at hand after that.",
+  "input_hash": "c34f66ecd7e66d0bb4bbc1d657f507c9de88cc4d423e44ee987fb3a6cfdb182e",
+  "summary": "Prepare Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and feature management. It answers how-to questions about preparing an environment or a new customer.",
+  "overview": "This section collects the tasks needed to get a Business Central environment ready for use. It starts with an overview of setup tasks (assisted setup guides, company configuration, number series, base calendars, email, printers). It then covers configuration packages and questionnaires, which partners use to set up new customers and migrate data.\n\nSeveral pages cover deployment. The Excel add-in has a deployment page (Centralized Deployment or manual installation) and a network preparation page. The Outlook add-ins (Contact Insights and Document Links) have their own page. Extension pages explain how to deploy per-tenant extensions, upgrade Marketplace apps by uninstalling and reinstalling, and resolve naming conflicts between extensions. Other pages cover app key vaults and the Recommended Apps extension.\n\nFeature Management is covered in two pages. One explains how to enable upcoming features early. The other lists optional features that became mandatory from 2023 release wave 1 through 2026 release wave 2. A good starting point is the setup tasks overview. After that, go to the page for the specific task.",
   "key_points": [
-    "Configuration packages and questionnaires set up new companies and migrate data, with import from Excel, table and field mapping, journal creation and opening balance posting.",
-    "The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually per user. A separate page covers configuring network endpoints and device settings for the add-in.",
-    "The Outlook add-ins Contact Insights and Document Links support online, on-premises and individual-user deployment.",
-    "Per-tenant extension .app files are uploaded and installation is scheduled through the Admin Center or the Extension Management page. App uniqueness and version rules apply.",
-    "Marketplace apps are upgraded manually in production through the Extension Management page or the Admin Center.",
-    "Per-tenant extensions that conflict on object or field names must be uninstalled, cleaned up and reinstalled to avoid schema errors.",
+    "The setup overview lists assisted setup guides, configuration packages, base calendars, number series, email and printer setup.",
+    "Configuration packages and questionnaires let partners set up new customers and import data, including from Excel, for online and on-premises. Packages can be reused as templates and exported as RapidStart files.",
+    "The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or manually per user. A separate page covers the network endpoints it needs.",
+    "The Outlook add-ins (Contact Insights, Document Links) have deployment methods for online, on-premises and individual users.",
+    "Per-tenant extension .app files are uploaded and scheduled for installation through the Admin Center or the Extension Management page. App uniqueness and version management are required.",
+    "Marketplace app upgrades in production use an uninstall and reinstall workflow, with data retention options and dependency considerations.",
     "App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and granted permissions.",
-    "Feature Management lets admins enable upcoming features early on sandbox and production environments, and optional features eventually become mandatory. A separate page tracks optional features that became mandatory from 2023 release wave 1 to 2026 release wave 2."
+    "Feature Management enables upcoming features early on sandbox and production. Some features are irreversible or dependent, and optional features eventually become mandatory."
   ],
   "members_used": 13,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-21T01:00:30.767Z",
+  "at": "2026-12-02T01:08:44.430Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.020461
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.944Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point 8 includes the meta remark '(version 18.1 and 19.1 are mentioned)'. It doesn't help an agent and could suggest that early feature access is tied to those versions, so I removed it. The supported sandbox/production and eventually-mandatory details replace it.",
-      "Key point 2 said network endpoints 'must be configured'. The source only describes configuring endpoints and device settings so users can work with the add-in in Excel desktop, so I softened the wording.",
-      "Minor: the overview's 'for both online and on-premises' is backed only by the configuration package and Outlook add-in pages, but it is acceptable at hub level.",
-      "Minor: the Recommend Apps page is in the overview but not in the summary or key points. That's acceptable."
-    ],
-    "input_hash": "e8a899151da0e6fa9e63a47bd714745c6657e430142a1ea52061fb126988ba29",
-    "cost_usd": null
+    "cost_usd": 0.034116600000000004
   }
 }

@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/troubleshooting/troubleshooting-in-al
 type: topic
 title: Troubleshooting in AL
-summary: "Troubleshooting in AL covers the tools and guidance for finding and fixing problems in Business Central extensions: the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance articles, and printing troubleshooting. It answers questions about slow code, runtime errors, page structure and printer or report payload errors."
+summary: "Troubleshooting in AL covers tools and guidance for finding and fixing problems in Business Central extensions: the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance tuning for AL developers, and printing errors. It answers questions on diagnosing slow code, debugging errors, and inspecting pages."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-24T00:55:56.195Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-09T00:45:18.475Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4dbf96b39631a70ab40f870ef8e30beeeb18e86c148cb90156154bafda56446b
+  input_hash: b2cf50c5525c6d2407ce6a56f849448a359bc5c523dcd846e68cd6986f9260f0
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-profiler-overview
@@ -99,27 +99,27 @@ narrative: generated
 
 # Troubleshooting in AL
 
-> Troubleshooting in AL covers the tools and guidance for finding and fixing problems in Business Central extensions: the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance articles, and printing troubleshooting. It answers questions about slow code, runtime errors, page structure and printer or report payload errors.
+> Troubleshooting in AL covers tools and guidance for finding and fixing problems in Business Central extensions: the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance tuning for AL developers, and printing errors. It answers questions on diagnosing slow code, debugging errors, and inspecting pages.
 
-Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting in AL · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting in AL · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section gathers the diagnostic tools an AL developer uses when an extension is slow, wrong or misbehaving. Debugging in Visual Studio Code handles functional errors with breakpoints and related features. The AL Profiler handles performance hot spots. Page Inspection helps you understand a page in the web client without reading code.
+This section collects the tools an AL developer uses when something is slow, wrong, or not printing. Debugging in Visual Studio Code is the base skill. It covers breakpoints, conditional breakpoints, breaking on errors or record changes, and attaching to a session. Snapshot debugging builds on it by recording execution on the server and replaying it offline.
 
-Snapshot debugging records AL execution on a server and lets you inspect it offline, including through an AI agent via the MCP server interface. The performance articles give broader guidance on page design, web services, reports, AL patterns and data access. A separate page covers printing problems.
+For performance, the AL Profiler records where time is spent, using instrumentation or sampling, and shows call stacks, timings and SQL activity. The performance articles give design guidance on pages, web services, AL patterns, data access and testing. Page Inspection is a web client pane that shows page structure, source table fields, extensions and filters without reading code. A separate page covers printing problems.
 
-Start with Debug AL Code in Visual Studio Code for general errors, or with the AL Profiler if the problem is speed. Use Snapshot debugging when you want to record execution on a server and debug it offline later, and Page Inspection when you need to know where a page's data and extensions come from.
+Start with debugging in VS Code for functional errors. Use the AL Profiler and the performance articles for slow code. Use Page Inspection to understand what a page is built from.
 
 ## Key points
 
-- The AL Profiler records execution in instrumentation or sampling mode, configured in launch.json, and shows results in VS Code.
-- Profiler results include call stack views (top-down and bottom-up), timings, SQL call activity, the Performance Profiler page and CodeLens inline timings.
-- VS Code debugging supports breakpoints, conditional breakpoints, break on errors, break on record changes, snapshot debugging, and attach and debug next.
-- Snapshot debugging records execution on the server using snappoints and lets you inspect it offline; an AI agent can also debug a snapshot through the MCP server.
+- The AL Profiler offers instrumentation and sampling modes, set up in launch.json and viewed in VS Code. It has top-down and bottom-up call stack views, SQL call tracking, a Performance Profiler page and CodeLens inline timings.
+- VS Code debugging supports breakpoints, conditional breakpoints, break on errors, break on record changes, and attach and debug next.
+- Snapshot debugging records AL execution on a server and lets you debug the recording offline in VS Code using snappoints.
+- Snapshot debugging can also be driven by an AI agent through the MCP server interface.
 - Page Inspection in the web client shows page structure, source table and fields, extensions and filters.
-- Performance articles cover page background tasks, Edit-in-Excel, query objects, partial records, table extension impact and event subscriptions.
-- Troubleshooting Printing explains how to use the Windows Event Log, check payload formats, and test printers with the Printers system table.
+- The performance articles cover page background tasks, partial records, set-based methods, columnstore indexes, SIFT indexes and Read Scale-Out.
+- Troubleshooting Printing explains how to check printer payloads and read the Windows Event Log. It also explains how to test printer setups with the Printers system table.
 
 ## Learn pages
 
@@ -127,6 +127,7 @@ Start with Debug AL Code in Visual Studio Code for general errors, or with the A
 - [Debug AL Code in Visual Studio Code](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debugging): Debug AL code in Visual Studio Code by using breakpoints, attach sessions, record-write breaks, SQL statistics, and debugger settings.
 - [Inspecting pages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-inspecting-pages): Learn about the structure of a page and its' underlying data.
 - [Performance Articles for AL Developers](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer): Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.
+  - In the observatory: [Page 2610 "Feature Management"](../../../../objects/page/2610.md), [Page 9511 "Database Locks"](../../../../objects/page/9511.md)
 - [Snapshot debugging](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging): Overview of how snapshot debugging allows recording running AL code for Business Central.
   - In the observatory: [Codeunit 80 "Sales-Post"](../../../../objects/codeunit/80.md)
 - [Troubleshooting Printing](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-reports-troubleshoot-printing): Dynamics 365 Business Central supports different types of events including BusinessEvent, IntegrationEvent, Global, and trigger events.

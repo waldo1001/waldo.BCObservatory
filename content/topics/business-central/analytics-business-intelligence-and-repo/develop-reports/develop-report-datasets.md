@@ -2,21 +2,21 @@
 id: topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-datasets
 type: topic
 title: Develop report datasets
-summary: "Report dataset development in Business Central: an overview of building reports with datasets, layouts (Excel, Word, RDL) and request pages, plus performance guidance for AL developers. It answers questions about report structure, layout choices, and tuning AL code, pages, and web services."
+summary: "Report dataset development in Business Central: the reports overview (datasets, layouts, request pages, report extensions) and a performance guide for AL developers. It answers questions about how reports are built and how to keep AL code, pages and data access fast."
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T05:21:28.466Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-10-29T21:38:16.952Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 06a4da56f5e28a0f3da6586f5abbc1ca15696cf616374c888462262a51586d60
+  input_hash: 2ee964cf8e3e2d58f90469d563be8f7cd10401b455356157c815d94f4607f94a
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer
@@ -67,31 +67,32 @@ narrative: generated
 
 # Develop report datasets
 
-> Report dataset development in Business Central: an overview of building reports with datasets, layouts (Excel, Word, RDL) and request pages, plus performance guidance for AL developers. It answers questions about report structure, layout choices, and tuning AL code, pages, and web services.
+> Report dataset development in Business Central: the reports overview (datasets, layouts, request pages, report extensions) and a performance guide for AL developers. It answers questions about how reports are built and how to keep AL code, pages and data access fast.
 
-Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Develop reports](../develop-reports.md) > Develop report datasets · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: [Analytics, business intelligence, and reporting](../../analytics-business-intelligence-and-repo.md) > [Develop reports](../develop-reports.md) > Develop report datasets · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for AL developers who build reports and need their datasets to perform well. It has two pages: a reports overview and a collection of performance articles for AL developers.
+This section is for AL developers who build reports and need them to perform well. It has two pages and no subtopics.
 
-Start with Reports overview. It explains how reports print, display, and process data, and how the dataset, the layout, and the request page work together. It also covers report extensions and discoverability. Layout options are Excel, Word, and RDL, and you can design them visually.
+Reports overview is the starting point. It explains how to create reports for printing, displaying, and processing data. A report combines a dataset, a layout and a request page. Layouts can be Excel, Word or RDL. The page also covers report extensions and discoverability.
 
-Then read Performance Articles for AL Developers. It covers efficient page design, web services, reports, AL coding patterns, data access optimization, and testing. Use it to tune the datasets and code behind your reports and the rest of the application.
+Performance Articles for AL Developers is the follow-up. It covers efficient page and web service design, AL patterns, data access optimization and testing. Read the overview first to understand how a report is built. Then use the performance guide to tune the dataset and the data access behind it.
 
 ## Key points
 
-- Reports can be used for printing, displaying, and processing data.
-- Reports are built using datasets, layouts, and request pages.
-- Layout options include Excel, Word, and RDL, with visual layout design.
-- Report extensions and discoverability are covered in the overview.
-- Performance guidance covers pages, web services, reports, AL coding patterns, data access, and testing.
-- Specific performance topics include page background tasks, Edit-in-Excel, query objects, partial records, table extension impact, and event subscriptions.
-- The performance articles reference 2021 release wave 2, 2023 release wave 1, and 2023 release wave 2.
+- Reports can print, display or process data, and are built from a dataset, a layout and a request page.
+- Layout options named are visual layout design, Excel layouts, Word layouts and RDL layouts.
+- Report extensions and discoverability are covered in the reports overview.
+- The performance guide covers efficient page and web service design, AL patterns, data access optimization and testing strategies.
+- Data access techniques named include partial records, set-based methods, columnstore indexes, SIFT indexes and Read Scale-Out.
+- Page background tasks are listed as a performance technique.
+- The performance guide references changes from 2019 release wave 1, 2021 release wave 2, 2023 release wave 1 and 2023 release wave 2.
 
 ## Learn pages
 
 - [Performance Articles for AL Developers](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer): Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.
+  - In the observatory: [Page 2610 "Feature Management"](../../../../objects/page/2610.md), [Page 9511 "Database Locks"](../../../../objects/page/9511.md)
 - [Reports overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-reports): Use reports to display information from database to structure and summarize information and print documents, such as invoices.
 
 ## Videos, posts and code changes

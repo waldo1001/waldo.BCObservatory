@@ -2,39 +2,46 @@
 id: topic/dev-itpro/get-started/develop/marketplace-validation/marketplace-technical-validation-faq
 type: topic
 title: Marketplace technical validation FAQ
-summary: Marketplace technical validation FAQ pages for Business Central apps. They answer questions on submission validation, app identity, code-signing, affixes and ID ranges, Application Insights, previews, offer types, dependencies and licensing, and support channels.
+summary: Marketplace technical validation FAQ pages for Business Central extensions. They answer questions on app identity, names, affixes and ID ranges, code-signing, Application Insights telemetry, app previews, offer types, the validation process, and support channels.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.992Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f3b0c91fd60f36a5b50d1f2f85d2a89217165152df13304898ce49c366dd7e6d
+  input_hash: 5ceed59b05fa5eeaf7978914f93ddd054e079df8d1738c8c79c0f34807073b02
 evidence:
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain
-    title: Develop and Maintain Marketplace Apps FAQ
-    date: "2025-02-19"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity
-    title: Marketplace App Identity FAQ
-    date: "2025-10-08"
+    title: Business Central Marketplace App Identity FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview
-    title: Marketplace App Previews FAQ
-    date: "2025-10-08"
+    title: Business Central Marketplace App Previews FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
+    title: Business Central Technical Validation FAQ
+    date: "2026-11-10"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain
+    title: Develop and Maintain Marketplace Apps FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -48,7 +55,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer
     title: Marketplace Business Central Offer FAQ
-    date: "2025-10-08"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -61,44 +68,37 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign
-    title: Marketplace Code-signing Validation FAQ
-    date: "2025-10-08"
+    title: Marketplace Code-Signing Validation FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range
     title: Marketplace Names, Affixes, and ID Ranges FAQ
-    date: "2025-10-08"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process
-    title: Marketplace Technical validation process FAQ
-    date: "2026-11-23"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
-    title: Technical validation FAQ
-    date: "2025-02-19"
+    title: Marketplace Technical Validation Process FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
 links:
   learn:
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-insights
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-channels
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
   objects: []
   features: []
   topics:
@@ -128,40 +128,40 @@ narrative: generated
 
 # Marketplace technical validation FAQ
 
-> Marketplace technical validation FAQ pages for Business Central apps. They answer questions on submission validation, app identity, code-signing, affixes and ID ranges, Application Insights, previews, offer types, dependencies and licensing, and support channels.
+> Marketplace technical validation FAQ pages for Business Central extensions. They answer questions on app identity, names, affixes and ID ranges, code-signing, Application Insights telemetry, app previews, offer types, the validation process, and support channels.
 
-Path: [Get started](../../../get-started.md) > [Develop](../../develop.md) > [Marketplace validation](../marketplace-validation.md) > Marketplace technical validation FAQ · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../../../get-started.md) > [Develop](../../develop.md) > [Marketplace validation](../marketplace-validation.md) > Marketplace technical validation FAQ · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects FAQs for partners who submit apps to the Business Central Marketplace. Each page covers one topic that often causes trouble during submission or maintenance: the validation process, app identity, code-signing, naming, telemetry, previews, offers, and development issues.
+This section is a set of FAQ pages for developers and publishers who submit Business Central apps to Marketplace. Each page covers one topic that often causes questions or failed validation: app identity, names and affixes, code-signing, Application Insights, previews, offers, and the validation process itself.
 
-The Technical validation FAQ page is the entry point. It gives a broad list of common questions and points to the specific topics. For failed validations, go to the technical validation process FAQ. It covers releases, countries/regions, baselines, and breaking changes.
+A good starting point is the general Technical Validation FAQ, which gives an overview and points to the specific areas. For a failed submission, go to the Technical Validation Process FAQ. For setup issues, use the pages on code-signing, names, affixes and ID ranges, or Application Insights. The Channels page tells you who to contact for registration, submission, customer, or tooling problems.
 
-For preparation work, use the pages on names, affixes and ID ranges, code-signing, and Application Insights. Use the offer, previews, and identity pages when you plan a listing or a change to an existing app. The support channels page tells you whom to contact when a question is not answered.
+The other pages cover narrower tasks. The app identity FAQ covers changes to names, publishers and app IDs. The previews FAQ covers sharing preview versions in sandboxes. The offer FAQ covers package types and conversion. The develop and maintain FAQ covers Docker and sandbox development.
 
 ## Key points
 
-- The technical validation process FAQ covers validation against releases, countries/regions, and baselines, plus breaking change detection and common failures.
-- The app identity FAQ explains when an extension can change its name, publisher, or App ID. It lists version requirements (2021 release wave 2, version 19.0) and migration implications.
-- The code-signing FAQ covers certificate requirements, the .pfx certificate format, signing procedures, and reusing code-signing.
-- The names, affixes, and ID ranges FAQ explains how to register affixes and ID ranges and reuse them across multiple apps.
-- The Application Insights FAQ helps with enabling telemetry for submissions, validating connection strings, and reading validation signals.
-- The previews FAQ covers limiting a preview to selected customers with a hide key, the preview installation URL, and how previews interact with upgrades and public releases (2023 release wave 2).
-- The offer FAQ covers connect and add-on app types, converting offer types, keeping offer URLs, and using the Partner Center API for automated submissions.
-- The development FAQ covers dependency range conflicts and license validation in Docker or SaaS environments.
+- App identity FAQ covers rules for changing app names, publishers and app IDs, plus versioning, data migration and moving tables between extensions.
+- App previews use hide keys configured in Partner Center, are installed in sandbox environments through specific URLs, and support telemetry through Azure Application Insights.
+- Code-signing FAQ covers PFX and Azure Key Vault signing, rejection of self-signed certificates, certificate reuse, and hardware-protected private keys.
+- Names, affixes and ID ranges FAQ explains how publishers register object affixes and ID ranges, with naming conventions, namespace usage and character limits.
+- Technical Validation Process FAQ covers automated validation, breaking change validation, release and country/region targeting, library dependencies, and what to do when validation fails.
+- Offer FAQ covers Connect and Add-on apps, offer conversion, the Partner Center submission API and Product Ingestion API, Contact Me listings, and keeping the app ID to preserve reviews and offer URLs.
+- Application Insights FAQ helps with enabling telemetry for submissions, validating connection strings, and interpreting validation signals.
+- Channels FAQ: d365val@microsoft.com for publisher affix registration, Partner Center for submission issues, Business Central support for customer problems, GitHub for BcContainerHelper, and Viva Engage for community discussion.
 
 ## Learn pages
 
+- [Business Central Marketplace App Identity FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity): Learn how to rename Marketplace apps, change publishers, and manage app IDs and dependencies when submitting extensions for Business Central.
+- [Business Central Marketplace App Previews FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview): Learn how to install and publish preview versions of Business Central Marketplace apps, manage preview keys, and validate preview dependencies.
+- [Business Central Technical Validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq): Find answers about technical validation, app identity, previews, offers, and support channels when submitting Business Central apps to Marketplace.
 - [Develop and Maintain Marketplace Apps FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain): Describes the most common questions you might have when developing and maintaining Marketplace apps for Business Central.
-- [Marketplace App Identity FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity): Describes the most common questions about app identity in your Marketplace app for Business Central.
-- [Marketplace App Previews FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview): Describes the most common questions about Marketplace previews for Business Central.
 - [Marketplace Azure Application Insights and Submission FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-insights): Describes the most common questions about Azure Application Insights when submitting your app to Marketplace for Business Central.
-- [Marketplace Business Central Offer FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer): Describes the most common questions about Marketplace app offers for Business Central.
-- [Marketplace Channels for Questions and Issues FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-channels): Describes the most common questions about channels that you can use for questions and issues you might have when submitting your app to Marketplace for Business Central.
-- [Marketplace Code-signing Validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign): Describes the most common questions when about code-signing your Marketplace app for Business Central.
-- [Marketplace Names, Affixes, and ID Ranges FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range): Describes the most common questions about names, affixes, and ID ranges in your Marketplace app for Business Central.
-- [Marketplace Technical validation process FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process): Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.
-- [Technical validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq): Describes the most common questions when submitting your app to Marketplace for Business Central.
+- [Marketplace Business Central Offer FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer): Find answers about Business Central Marketplace package types, app identity, automated submissions, and installation for Contact me listings.
+- [Marketplace Channels for Questions and Issues FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-channels): Find the right support channel for Business Central Marketplace submissions, validation failures, app installation issues, and BcContainerHelper questions.
+- [Marketplace Code-Signing Validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign): Find answers about signing Business Central apps for Marketplace, including certificate requirements, Azure Key Vault, and PFX signing.
+- [Marketplace Names, Affixes, and ID Ranges FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range): Find answers about publisher affixes, object ID ranges, namespaces, and object name limits when preparing Business Central apps for Marketplace.
+- [Marketplace Technical Validation Process FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process): Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14575",
+  "input_hash": "98e0a358e1659f9ba69671ba22920abfdb15afd18dd8b1cf53ba50e89167a489",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-02T01:05:54.515Z",
+  "issues": [
+    "The page matches the description of the conditional VAT conversion in Create Billing Documents. The claim about test coverage is supported by the changed test codeunit."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.017733,
+    "changes_in_call": 5
+  }
+}

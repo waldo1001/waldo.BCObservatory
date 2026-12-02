@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:00:51.425Z"
+  at: "2026-12-02T00:59:16.983Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a5a86615de4ecb823b610d559fb0b45eab547f468c617099a4bce19ba17ee2c5
+  input_hash: b9b205d5dcc639c8de3467f48cd58abd80e25ba73427d1e340d3f78895478cde
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ErrorMessagesWithRecommendations/app/src/Interface/ErrorMessageFix.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Apps/W1/ErrorMessagesWithRecommendations/app/src/Interface/ErrorMessageFix.Interface.al
     title: src/Apps/W1/ErrorMessagesWithRecommendations/app/src/Interface/ErrorMessageFix.Interface.al (releases/29.x)
     date: null
-    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
+    commit: 3bad7a4e5349ac903962ce5df2d7321e00742313
     t: null
     quote: null
 links:
@@ -77,7 +77,7 @@ relations:
 
 > Interface "ErrorMessageFix" in ErrorMessagesWithRecommendations (Microsoft.Shared.Error). 3 public procedures. Introduced in BC29, still in BC30.
 
-ErrorMessagesWithRecommendations · Microsoft.Shared.Error · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/ErrorMessagesWithRecommendations/app/src/Interface/ErrorMessageFix.Interface.al) · facts from BC29
+ErrorMessagesWithRecommendations · Microsoft.Shared.Error · BC29-30 · [source at 3bad7a4e](https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Apps/W1/ErrorMessagesWithRecommendations/app/src/Interface/ErrorMessageFix.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -92,7 +92,7 @@ ErrorMessagesWithRecommendations · Microsoft.Shared.Error · BC29-30 · [source
 
 ## Documented on Microsoft Learn
 
-- [Extending error messages with recommendations](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-errors-recommendations) (names this object)
+- [Extending Error Messages with Recommendations](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-errors-recommendations) (names this object)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

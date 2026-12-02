@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011911000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-02T01:08:53.319Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'follow the lifecycle of an installation' is an editorial framing not stated in the sources, but it is consistent with the subtopic scopes.",
+      "Minor: 'tooltip support' is drawn only from the own page's feature tags, not its summary text; acceptable."
+    ],
+    "input_hash": "6283063f3e97dc3a4d49ecff2a7b091019f40d9f95887383162eac281e02be51",
+    "cost_usd": 0.03714
   }
 }

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-26T06:43:56.210Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 01907d05d59c07b0c7c47d78e0af9b157d9cafeed447f76cfa64b3bce7ef312c
@@ -99,15 +99,13 @@ Path: [Business Central on-premises](../../business-central-on-premises.md) > [A
 
 - [Authentication and credential types](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/users-credential-types): This article explains how the credential authorization mechanism works for users of Business Central and how to configure credential types for on-premises.
 - [User Authentication with NavUserPassword](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-navuserpassword): Learn how to set up NAVUserPassword for authenticating users.
-  - Status: NavUserPassword is generally available as an authentication method
-  - NavUserPassword is authentication handled by server using usernames and passwords configured within Business Central only
-  - Prerequisite: Security certificates are required to secure client connections over wide area networks for NavUserPassword
-  - Prerequisite: Production environments require certificate from certification authority; test environments can use self-signed certificates
-  - Step: Set up your user account with password by opening Users page, selecting your account, and entering password under Business Central Password Authentication
-  - Step: Configure server by setting ClientServicesCredentialType to NavUserPassword using Set-NAVServerConfiguration cmdlet or Administration Tool, then restart server instance
-  - Step: Configure web server by opening navsettings.json and setting ClientServicesCredentialType key value to NavUserPassword, then save file
-  - Web service accounts can optionally be set up using Access Key for SOAP and OData Web Service Authentication
-  - In the observatory: [Page 9800 "Users"](../../../../objects/page/9800.md)
+  - NavUserPassword is an authentication method handled by the server where user names and passwords are configured inside Business Central only, not based on Windows users or Active Directory.
+  - Prerequisite: Security certificates must be obtained and set up on the Business Central deployment to secure client connections over a wide area network.
+  - Step: Open the Business Central client and go to the Users page to open your user account.
+  - Step: Use the Administration Shell or Administration Tool to set the ClientServicesCredentialType parameter to NavUserPassword on the server instance.
+  - Step: Restart the server instance after changing the credential type configuration.
+  - Step: Open the navsettings.json file for the web server and set the ClientServicesCredentialType key value to NavUserPassword.
+  - After switching to NavUserPassword authentication, set up other Business Central users with a Business Central password to allow them to sign in.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 

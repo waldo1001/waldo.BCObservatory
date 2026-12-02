@@ -5,13 +5,13 @@
   "source": "yzhums-com",
   "published_at": "2025-11-19T00:49:43.000Z",
   "words": 490,
-  "summary": "A series of guides covering Role Center customization techniques in AL, including customizing layouts, managing cues to display full numbers instead of 999+, skipping the Role Center on launch, adding custom pages to Role Explorer, hiding agent icons, and adding custom menus.",
+  "summary": "Index page for a yzhums series on customizing the Business Central Role Center. It links articles on AL Role Center customization, the error caused by OnAction triggers on Role Center pages, showing full cue counts instead of 999+, opening another page at launch, extending Role Explorer, hiding the Sales Order Agent and Payables Agent icons, and adding a Role Center menu.",
   "key_points": [
-    "Role Center pages cannot have OnAction triggers and require workarounds for event handling",
-    "Cues on Role Centers display 999+ for large numbers, but customization allows showing actual counts",
-    "Users can configure Business Central to bypass the Role Center and open a different page on startup",
-    "Role Explorer can be extended with custom pages, reports, and queries beyond defaults",
-    "Copilot agent icons (Sales Order Agent and Payables Agent) in the upper right corner can be hidden through configuration"
+    "The post is a list of linked articles with short teasers. It explains no implementation details.",
+    "One linked article covers the error raised when an OnAction trigger is added to a Role Center page.",
+    "One linked article covers showing actual numbers in Role Center cues instead of 999+.",
+    "Other linked articles cover opening a different page instead of the Role Center at launch and adding custom pages, reports, and queries to Role Explorer.",
+    "Two short tips cover hiding the Sales Order Agent and Payables Agent icons in the upper right corner and adding a new menu to the Role Center."
   ],
   "systems": [
     "development",

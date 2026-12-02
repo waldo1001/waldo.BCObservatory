@@ -2,29 +2,22 @@
 id: topic/dev-itpro/development/extension-lifecycle/deploying-and-installing
 type: topic
 title: Deploying and installing
-summary: Deploying and installing covers how Business Central extensions are published, installed, upgraded, unpublished and uninstalled, and how Marketplace offers are managed in Partner Center. It answers questions about the cmdlet workflow, install code, keeping apps compatible with releases, and offer validation.
+summary: Deploying and installing covers how Business Central extensions are published, synchronized, installed, upgraded, unpublished and uninstalled, and how to write install code. It also covers keeping Marketplace apps and per-tenant extensions current and submitting offers in Partner Center. Use it for extension lifecycle and deployment questions.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.096Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7afcae1a838ccafccf59a812dfb7293d3e7b8b4df4c367112ce060461dd44d28
+  input_hash: 02743105586d2443f1379c2eb99c15c8735c0294d38e790728bd2401d8ffe6a9
 evidence:
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
-    title: FAQ about managing and submitting your Business Central offer
-    date: "2023-12-27"
-    commit: null
-    t: null
-    quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-unpublish-and-uninstall-extension-v2
     title: How to Unpublish and Uninstall an Extension
@@ -40,6 +33,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
+    title: Manage and Submit Business Central Offers FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-how-publish-and-install-an-extension-v2
     title: Publishing and Installing an Extension
     date: "2025-02-05"
@@ -49,22 +49,22 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
     title: Upgrading Marketplace Apps in Production
-    date: "2021-08-19"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-install-code
-    title: Writing extensions installation code
-    date: "2022-02-04"
+    title: Writing Extension Installation Code
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
 links:
   learn:
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-unpublish-and-uninstall-extension-v2
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-maintain
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-how-publish-and-install-an-extension-v2
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-install-code
@@ -86,6 +86,7 @@ links:
   guidelines: []
   changes:
     - change/al-go/2376
+    - change/al-go/2465
     - change/bcapps/10046
     - change/bcapps/11065
     - change/bcapps/12626
@@ -111,40 +112,43 @@ narrative: generated
 
 # Deploying and installing
 
-> Deploying and installing covers how Business Central extensions are published, installed, upgraded, unpublished and uninstalled, and how Marketplace offers are managed in Partner Center. It answers questions about the cmdlet workflow, install code, keeping apps compatible with releases, and offer validation.
+> Deploying and installing covers how Business Central extensions are published, synchronized, installed, upgraded, unpublished and uninstalled, and how to write install code. It also covers keeping Marketplace apps and per-tenant extensions current and submitting offers in Partner Center. Use it for extension lifecycle and deployment questions.
 
-Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Deploying and installing · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Deploying and installing · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the lifecycle steps that follow building an extension. It explains how to publish a package to a server, synchronize it with the tenant database, and install it. It also covers how to remove an extension again and how to upgrade apps that are already in production.
+This section covers the practical steps of moving an extension through its lifecycle on a Business Central server. The core flow is to publish the package to the server, synchronize it with the tenant database, and install it for users. The pages describe this with the publish-navapp, sync-navapp and install-navapp cmdlets and the extension management page.
 
-The pages fit together in the order of an app's life. Start with "Publishing and Installing an Extension" for the basic cmdlet flow, then "Writing extensions installation code" for logic that runs on install or reinstall. "Upgrading Marketplace Apps in Production" and "Maintain Marketplace apps and per-tenant extensions" cover updates and release compatibility. "How to Unpublish and Uninstall an Extension" covers removal. The FAQ on managing and submitting your offer addresses the Partner Center side for publishers.
+Related pages cover what happens around install. One explains how to write install code with install codeunits. Others explain upgrading Marketplace apps in production by uninstalling and reinstalling, and the three levels of removal: uninstall, unpublish and clean-mode synchronization.
+
+For publishers and resellers, one page covers maintaining Marketplace apps and per-tenant extensions across major and minor releases, and an FAQ covers submitting and publishing offers in Partner Center. Start with Publishing and Installing an Extension for the basic flow, then go to the page that fits your task.
 
 ## Key points
 
-- Publishing and installing uses the publish-navapp, sync-navapp and install-navapp cmdlets, and extensions can also be managed on the Extension Management page.
-- Install code is written in install codeunits with the OnInstallAppPerCompany and OnInstallAppPerDatabase triggers. It can detect a fresh install versus a reinstall.
+- Deploying an extension means publishing the package to the server (publish-navapp), synchronizing it with the tenant database (sync-navapp), and installing it (install-navapp) or using the extension management page.
+- Install code uses an install codeunit with the OnInstallAppPerCompany and OnInstallAppPerDatabase triggers for company-related and database-related operations.
+- Install code can populate data, call services, send telemetry and check versions, using the ModuleInfo data type, DataVersion property and NAVApp.GetCurrentModuleInfo method.
 - Removal has three levels: uninstall disables the extension on tenants, unpublish removes it from the server instance, and clean-mode synchronization deletes the database schema and orphaned data.
-- Marketplace apps in production can be upgraded manually through the Extension Management page or the Admin Center.
-- Publishers and resellers must keep Marketplace apps and per-tenant extensions updated for major and minor releases. Preview versions are available for testing, and there are enforcement periods.
-- Maintenance guidance mentions automated extension validation, the AppSourceCop analyzer and detection of technical incompatibility.
-- The offer FAQ covers Partner Center topics: the Go Live and Review and publish buttons, the validation queue, technical validation and marketing changes.
+- Upgrading Marketplace apps in production uses an uninstall and reinstall workflow, with attention to dependencies and data retention options.
+- Publishers and resellers must keep Marketplace apps and per-tenant extensions compatible with major and minor releases, using preview versions, enforcement periods, automated validation and the AppSourceCop analyzer.
+- The Partner Center FAQ covers the Go Live button, publisher signoff, Review and publish, technical validation, preview version publication and marketing changes.
 
 ## Learn pages
 
-- [FAQ about managing and submitting your Business Central offer](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer): Get answers to some of your questions about managing an offer in Partner Center when you build an app for Dynamics 365 Business Central
 - [How to Unpublish and Uninstall an Extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-unpublish-and-uninstall-extension-v2): Description of the process of upublishing and uninstalling an extension
 - [Maintain Marketplace apps and per-tenant extensions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-maintain): Learn about resources available to you as the publisher of an app or per-tenant extension for keeping your code in compliance with the base product.
+- [Manage and Submit Business Central Offers FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer): Learn how to submit and publish Business Central offers in Partner Center, update Marketplace listings, and monitor technical validation results.
 - [Publishing and Installing an Extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-how-publish-and-install-an-extension-v2): Description of the process of publishing and installing an extension.
-- [Upgrading Marketplace Apps in Production](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod): Describes how to upgrade apps available on Marketplace that are already in running in production.
-- [Writing extensions installation code](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-install-code): Describes how to add code to run to initialize data when an extension is installed.
+- [Upgrading Marketplace Apps in Production](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod): Review options for updating Marketplace apps installed in Business Central production environments and find the administration center guidance.
+- [Writing Extension Installation Code](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-install-code): Write extension install code in AL to initialize Business Central data, distinguish first installation from reinstallation, and use install triggers.
 
 ## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#2376 fix: modified files with umlauts](../../../../changes/al-go/2376.md) (code change): "Incremental build detection now finds project and app paths that contain umlauts"
+- [#2465 De-duplicate library app dependencies when delivering app source apps.](../../../../changes/al-go/2465.md) (code change): "AL-Go now removes duplicate library app dependencies when delivering app source apps"
 - [#10046 Obsolete objects and add deprecation notices for PTE upload/install in Extension Management](../../../../changes/bcapps/10046.md) (code change): "Legacy SaaS PTE upload actions, pages, public codeunit methods are marked pending obsolete"
 - [#11065 Open installation status after AppSource install failure](../../../../changes/bcapps/11065.md) (code change): "Failed AppSource installations now display a prompt to open installation status"
 - [#12626 Fix AppSource product details opening in write transactions](../../../../changes/bcapps/12626.md) (code change): "Changed from Page.RunModal() to Page.Run() to avoid write transaction conflicts"

@@ -24,7 +24,7 @@ review:
   at: "2026-10-07T23:19:03.382Z"
   flags: []
 generated:
-  at: "2026-11-12T00:52:34.188Z"
+  at: "2026-12-02T01:03:25.931Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -178,10 +178,12 @@ features:
     roadmap_ids:
       - "573316"
   - name: Index Management page
-    status: preview
+    status: ga
     t: 487
     verified: true
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573316"
   - name: Index type classification
     status: ga
     t: 639
@@ -273,7 +275,7 @@ It demos the Index Management page, which shows index type, whether an index is 
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | Turn SIFT indexes on or off from Business Central client | generally available (roadmap [Administrators can turn SIFT indexes on/off](../features/573316.md)), demoed | [0:11](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=11s) | "So get into your preview environment if you have and search for table information." ([8:20](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=500s)) |
-| Index Management page | preview, demoed | [8:07](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=487s) | "So get into your preview environment if you have and search for table information." ([8:20](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=500s)) |
+| Index Management page | generally available (roadmap [Administrators can turn SIFT indexes on/off](../features/573316.md)), demoed | [8:07](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=487s) | "So get into your preview environment if you have and search for table information." ([8:20](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=500s)) |
 | Index type classification | generally available (roadmap [Administrators can turn SIFT indexes on/off](../features/573316.md)), demoed | [10:39](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=639s) |  |
 | Company-level index control | generally available (roadmap [Administrators can turn SIFT indexes on/off](../features/573316.md)), demoed | [12:07](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=727s) |  |
 | Database index management at application level | status not stated | [5:48](https://www.youtube.com/watch?v=bVPFIhkvZEA&t=348s) |  |

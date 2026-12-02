@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/extensibility/extending-al-objects
 type: topic
 title: Extending AL objects
-summary: Extending AL objects covers how extensions change existing Business Central objects without modifying base code. It answers questions about page, table, report, enum and permission set extensions, event types, and application areas.
+summary: "Extending AL objects covers how Business Central extensions add to existing objects without changing base code: table, page, report, enum and permission set extensions, application areas, and event types. It answers questions about extension syntax, keywords, and events."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:22:28.884Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-10-26T08:22:02.554Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 19dcc93eca7fac792136d6f2b120e4c721d8e97ddbd72d94291837096c604be8
+  input_hash: e5e9f1b97b3aab752be7e5edda5ce9889b55972649f6bc922044181e33b409a0
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-event-types
@@ -49,7 +49,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object
     title: Permission Set Extension Object
-    date: "2025-06-02"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -115,24 +115,26 @@ narrative: generated
 
 # Extending AL objects
 
-> Extending AL objects covers how extensions change existing Business Central objects without modifying base code. It answers questions about page, table, report, enum and permission set extensions, event types, and application areas.
+> Extending AL objects covers how Business Central extensions add to existing objects without changing base code: table, page, report, enum and permission set extensions, application areas, and event types. It answers questions about extension syntax, keywords, and events.
 
-Path: [Development](../../development.md) > [Extensibility](../extensibility.md) > Extending AL objects · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Extensibility](../extensibility.md) > Extending AL objects · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains the AL extension objects used to customize Business Central. Each page covers one kind of object: page extensions, table extensions, report extensions, extensible enums with enumextension, and permission set extensions. Further pages cover event types and extending application areas.
+This section describes the AL object types and mechanisms used to extend the base application. Each extension object page covers one object type: table extensions add fields, keys and trigger code, page extensions add or move controls and actions, report extensions add columns, data items, request page elements and layouts, and permission set extensions add permissions to existing sets. Extensible enums let other extensions add values through enumextension objects.
 
-Start with the object type you want to change. Page extension, table extension and report extension describe syntax and what can be added, such as controls, actions, fields, keys, triggers, data items and layouts. Event types is the place to learn how to publish, raise and subscribe to events when behavior must change through code. Extensible enums and permission set extensions cover adding enum values and adding permissions to existing sets. Extending Application Areas covers how to show or hide functionality for different experience tiers.
+Two pages cover wider mechanisms. Event types explain business, integration, global and trigger events and how to publish, raise and subscribe to them. Extending Application Areas explains how to add features that show or hide controls for different experience tiers.
+
+Start with Event types to understand how extensions react to application behavior. Then read the page for the object you want to extend. The Extensible property appears in several pages, so check it when you want your own objects to be extended.
 
 ## Key points
 
-- Page extensions add or change layout controls and actions with addfirst, addlast, addafter, addbefore, modify, and the move keywords (movefirst, movelast, moveafter, movebefore).
-- Table extensions add fields, define keys and write trigger code without changing the base table.
-- Report extensions add columns, data items, triggers, request page elements and multiple report layouts.
-- Extensible enums use the Extensible property and the enumextension object so other extensions can add values. Display order follows declaration.
-- Permission set extensions add permissions to existing sets, and the permissions are assigned automatically when the extension is installed.
 - Event types include business events, integration events, global events, and database and page trigger events. The page explains how to publish, raise and subscribe to them.
+- Table extensions add fields, keys and trigger code without modifying the base table. The page also covers field tooltips and the Extensible property.
+- Page extensions use addfirst, addlast, addafter, addbefore, modify, movefirst, movelast, moveafter and movebefore to change layout and actions.
+- Report extensions add columns, data items, triggers, request page elements and multiple report layouts. The page is tied to 2022 release wave 1.
+- Extensible enums use the Extensible property and enumextension objects to add values. The page covers ordinal values, caption formatting, enum conversion and assignment compatibility.
+- Permission set extensions add permissions to existing sets. Permissions are assigned when the extension is installed and removed when it is uninstalled.
 - Application areas are extended by adding fields to the Application Area Setup table and subscribing to the OnGetExperienceAppArea and OnValidateApplicationAreas events.
 
 ## Learn pages
@@ -143,7 +145,7 @@ Start with the object type you want to change. Page extension, table extension a
   - In the observatory: [Table 9178 "Application Area Setup"](../../../../objects/table/9178.md)
 - [Extensible Enums](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extensible-enums): Overview of the enumeration type and the concept of extending them.
 - [Page extension object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-ext-object): Extend page objects with page extension objects in AL for Business Central.
-- [Permission Set Extension Object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object): Description of the permission set extension object in AL for Business Central.
+- [Permission Set Extension Object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object): Use AL permission set extension objects in Business Central to add permissions to existing sets and design targeted changes that avoid excess access.
 - [Report extension object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-report-ext-object): The report extension object in AL for Business Central allows you to create an extension of an existing report.
   - In the observatory: [Report 111 "Customer - Top 10 List"](../../../../objects/report/111.md)
 - [Table extension object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-table-ext-object): This article describes the table extension object in AL for Business Central.

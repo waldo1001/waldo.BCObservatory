@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -130,6 +130,7 @@ Path: Performance · tier official · system platform · no narrative yet
   - In the observatory: [Page 118 "General Ledger Setup"](../../objects/page/118.md), [Page 2610 "Feature Management"](../../objects/page/2610.md), [Page 30 "Item Card"](../../objects/page/30.md), [Page 459 "Sales & Receivables Setup"](../../objects/page/459.md)
 - [How to work with a performance problem](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-work-perf-problem): Troubleshooting process that can help to guide you to find the root cause slow performance.
 - [Performance Articles for AL Developers](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer): Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.
+  - In the observatory: [Page 2610 "Feature Management"](../../objects/page/2610.md), [Page 9511 "Database Locks"](../../objects/page/9511.md)
 - [Performance in Business Central Online Environments](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-online): Learn how sandbox environment configuration, service scalability, and operational limits affect performance in Business Central online.
 - [Performance of Business Central On-Premises Installations](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-onprem): Learn how to tune the technology stack, scale components, and measure performance for Business Central on-premises installations.
 - [Performance Overview for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-overview): Learn different ways to improve the performance of Business Central as a functional consultant, a developer, or an administrator.

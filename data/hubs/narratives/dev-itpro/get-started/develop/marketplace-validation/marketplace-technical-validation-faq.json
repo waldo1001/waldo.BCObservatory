@@ -1,38 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/get-started/develop/marketplace-validation/marketplace-technical-validation-faq",
-  "input_hash": "f3b0c91fd60f36a5b50d1f2f85d2a89217165152df13304898ce49c366dd7e6d",
-  "summary": "Marketplace technical validation FAQ pages for Business Central apps. They answer questions on submission validation, app identity, code-signing, affixes and ID ranges, Application Insights, previews, offer types, dependencies and licensing, and support channels.",
-  "overview": "This section collects FAQs for partners who submit apps to the Business Central Marketplace. Each page covers one topic that often causes trouble during submission or maintenance: the validation process, app identity, code-signing, naming, telemetry, previews, offers, and development issues.\n\nThe Technical validation FAQ page is the entry point. It gives a broad list of common questions and points to the specific topics. For failed validations, go to the technical validation process FAQ. It covers releases, countries/regions, baselines, and breaking changes.\n\nFor preparation work, use the pages on names, affixes and ID ranges, code-signing, and Application Insights. Use the offer, previews, and identity pages when you plan a listing or a change to an existing app. The support channels page tells you whom to contact when a question is not answered.",
+  "input_hash": "5ceed59b05fa5eeaf7978914f93ddd054e079df8d1738c8c79c0f34807073b02",
+  "summary": "Marketplace technical validation FAQ pages for Business Central extensions. They answer questions on app identity, names, affixes and ID ranges, code-signing, Application Insights telemetry, app previews, offer types, the validation process, and support channels.",
+  "overview": "This section is a set of FAQ pages for developers and publishers who submit Business Central apps to Marketplace. Each page covers one topic that often causes questions or failed validation: app identity, names and affixes, code-signing, Application Insights, previews, offers, and the validation process itself.\n\nA good starting point is the general Technical Validation FAQ, which gives an overview and points to the specific areas. For a failed submission, go to the Technical Validation Process FAQ. For setup issues, use the pages on code-signing, names, affixes and ID ranges, or Application Insights. The Channels page tells you who to contact for registration, submission, customer, or tooling problems.\n\nThe other pages cover narrower tasks. The app identity FAQ covers changes to names, publishers and app IDs. The previews FAQ covers sharing preview versions in sandboxes. The offer FAQ covers package types and conversion. The develop and maintain FAQ covers Docker and sandbox development.",
   "key_points": [
-    "The technical validation process FAQ covers validation against releases, countries/regions, and baselines, plus breaking change detection and common failures.",
-    "The app identity FAQ explains when an extension can change its name, publisher, or App ID. It lists version requirements (2021 release wave 2, version 19.0) and migration implications.",
-    "The code-signing FAQ covers certificate requirements, the .pfx certificate format, signing procedures, and reusing code-signing.",
-    "The names, affixes, and ID ranges FAQ explains how to register affixes and ID ranges and reuse them across multiple apps.",
-    "The Application Insights FAQ helps with enabling telemetry for submissions, validating connection strings, and reading validation signals.",
-    "The previews FAQ covers limiting a preview to selected customers with a hide key, the preview installation URL, and how previews interact with upgrades and public releases (2023 release wave 2).",
-    "The offer FAQ covers connect and add-on app types, converting offer types, keeping offer URLs, and using the Partner Center API for automated submissions.",
-    "The development FAQ covers dependency range conflicts and license validation in Docker or SaaS environments."
+    "App identity FAQ covers rules for changing app names, publishers and app IDs, plus versioning, data migration and moving tables between extensions.",
+    "App previews use hide keys configured in Partner Center, are installed in sandbox environments through specific URLs, and support telemetry through Azure Application Insights.",
+    "Code-signing FAQ covers PFX and Azure Key Vault signing, rejection of self-signed certificates, certificate reuse, and hardware-protected private keys.",
+    "Names, affixes and ID ranges FAQ explains how publishers register object affixes and ID ranges, with naming conventions, namespace usage and character limits.",
+    "Technical Validation Process FAQ covers automated validation, breaking change validation, release and country/region targeting, library dependencies, and what to do when validation fails.",
+    "Offer FAQ covers Connect and Add-on apps, offer conversion, the Partner Center submission API and Product Ingestion API, Contact Me listings, and keeping the app ID to preserve reviews and offer URLs.",
+    "Application Insights FAQ helps with enabling telemetry for submissions, validating connection strings, and interpreting validation signals.",
+    "Channels FAQ: d365val@microsoft.com for publisher affix registration, Partner Center for submission issues, Business Central support for customer problems, GitHub for BcContainerHelper, and Viva Engage for community discussion."
   ],
   "members_used": 10,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-26T01:04:45.412Z",
+  "at": "2026-12-02T01:07:52.084Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.019752
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.992Z",
-    "verdict": "approve",
-    "issues": [
-      "The overview says each page covers a topic that 'often causes trouble'. The sources don't say how often these topics cause problems, but the wording is harmless.",
-      "The previews key point puts '(2023 release wave 2)' right after the part about upgrades and public releases. The source lists that version but doesn't say which part of the page it applies to.",
-      "The key points don't mention the support channels page. It could add the specific contacts: d365val@microsoft.com, Partner Center support, Business Central support and Viva Engage. The overview does cover this page, so this is optional."
-    ],
-    "input_hash": "f3b0c91fd60f36a5b50d1f2f85d2a89217165152df13304898ce49c366dd7e6d",
-    "cost_usd": null
+    "cost_usd": 0.021952
   }
 }

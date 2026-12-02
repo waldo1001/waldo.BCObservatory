@@ -2,7 +2,7 @@
 id: source/al-go-prs
 type: source
 title: microsoft/AL-Go pull requests
-summary: "microsoft/AL-Go pull requests: 43 code changes in the knowledge base, 2026-07-10 to 2026-11-30, mostly about platform, development, copilot."
+summary: "microsoft/AL-Go pull requests: 44 code changes in the knowledge base, 2026-07-10 to 2026-12-01, mostly about platform, development, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9e13667d66ec636551f0e7f234859d54122e87f53656d05dffad46927f893af3
+  input_hash: 9177068f8d6772cd1321a680a2b17873f46df797c31b8c741b87e6e4a7d9321f
 evidence:
   - kind: code
     url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
@@ -78,30 +78,31 @@ links:
     - change/al-go/2457
     - change/al-go/2444
     - change/al-go/2479
+    - change/al-go/2465
 source_id: al-go-prs
 kind: github-pr
 url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 43
+item_count: 44
 footprint:
   systems:
     - id: platform
-      weight: 64
+      weight: 65
     - id: development
-      weight: 39
+      weight: 41
     - id: copilot
       weight: 4
     - id: integration
       weight: 2
   topics:
     - id: main
-      weight: 43
+      weight: 44
     - id: fix
       weight: 29
     - id: feature
-      weight: 12
+      weight: 13
     - id: other
       weight: 1
     - id: refactor
@@ -109,12 +110,12 @@ footprint:
   objects: []
   features: []
 first_item: "2026-07-10"
-last_item: "2026-11-30"
+last_item: "2026-12-01"
 ---
 
 # microsoft/AL-Go pull requests
 
-> microsoft/AL-Go pull requests: 43 code changes in the knowledge base, 2026-07-10 to 2026-11-30, mostly about platform, development, copilot.
+> microsoft/AL-Go pull requests: 44 code changes in the knowledge base, 2026-07-10 to 2026-12-01, mostly about platform, development, copilot.
 
 [https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -122,9 +123,9 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| platform (64) | main (43) |  |
-| development (39) | fix (29) |  |
-| copilot (4) | feature (12) |  |
+| platform (65) | main (44) |  |
+| development (41) | fix (29) |  |
+| copilot (4) | feature (13) |  |
 | integration (2) | other (1) |  |
 |  | refactor (1) |  |
 
@@ -133,10 +134,11 @@ last_item: "2026-11-30"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************************** 26
-- 2026-Q4: ***************** 17
+- 2026-Q4: ****************** 18
 
 ## Most recent
 
+- [#2465 De-duplicate library app dependencies when delivering app source apps.](../changes/al-go/2465.md) (2026-12-01)
 - [#2479 Harden PR file validation and refresh E2E coverage](../changes/al-go/2479.md) (2026-11-30)
 - [#2444 Implement retry logic for GitHub App token requests to handle transient errors](../changes/al-go/2444.md) (2026-11-19)
 - [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../changes/al-go/2457.md) (2026-11-12)
@@ -156,6 +158,5 @@ Items per quarter, oldest first:
 - [#2395 Prevent workflow telemetry failures from failing the workflow](../changes/al-go/2395.md) (2026-10-06)
 - [#2367 Enhance NuGet feed selection to support pre-release packages](../changes/al-go/2367.md) (2026-09-30)
 - [#2382 Fix dependency artifact pattern for branch names with glob-special characters](../changes/al-go/2382.md) (2026-09-30)
-- [#2379 Avoid CI/CD runs for template SHA-only system updates](../changes/al-go/2379.md) (2026-09-30)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

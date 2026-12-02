@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/objects",
-  "input_hash": "f5b31d539efdbbb956b7b3d639602327c0a546a3afa33140b53ec4639b32101e",
-  "summary": "AL object types in Business Central: codeunits, tables, pages, reports, queries, XMLports, control add-ins, permission sets, profiles, entitlements, and their extension objects. It answers questions about what each object does, its key properties and triggers, and how to extend or test it.",
-  "overview": "This section documents the AL object types used to build Business Central apps. Each page covers one object type: its purpose, syntax, main properties and triggers. Data objects include tables, table extensions and table keys. Logic and testing objects include codeunits, test codeunits and test runner codeunits. The UI objects are pages, page extensions, page customizations and control add-ins. Output and exchange objects are reports, queries and XMLports.\n\nSecurity and user experience objects are covered too. Permission sets and permission set extensions define access. Profiles and profile extensions define role centers and page customizations. Entitlements define which objects customers can use based on licenses or Microsoft Entra roles. The AL Properties Overview explains how properties are set on objects and their elements.\n\nStart with the AL Properties Overview for the general model. Then go to the page for the object type you are working with. For extending existing objects, read the table extension, page extension or permission set extension pages. For automated testing, read the test codeunit page, then the test runner page.",
+  "input_hash": "531948a881caf709709f95bbbd255071b9d8bde2dd0ca1111108146aeb89bda0",
+  "summary": "AL object types in Business Central: tables, pages, codeunits, reports, queries, XMLports, extension objects, permission sets, profiles, entitlements, control add-ins, and test codeunits. It answers questions about what each object is for, its key properties and triggers, and how to extend it.",
+  "overview": "This section is the reference for the object types you write in AL. It covers data objects (table, table extension, table keys), UI objects (page, page extension, page customization, control add-in, profile, profile extension), logic and output objects (codeunit, query, report, XMLport), and security and licensing objects (permission set, permission set extension, entitlement).\n\nExtension-oriented pages show how to change existing objects without editing them. Table extensions add fields, keys and trigger code. Page extensions add or move controls and actions. Page customizations are a more limited option tied to specific profiles. Permission set extensions add permissions to existing sets. Profile extensions change existing profiles.\n\nTesting has two pages: one on test codeunits and test methods, and one on test runner codeunits. The AL Properties Overview explains how properties work across all objects. Start there for general concepts, then go to the page for the object type you need.",
   "key_points": [
-    "Properties control the behavior of objects and elements such as fields, actions, data items and columns.",
-    "Codeunits hold reusable business logic and procedures, and have an OnRun trigger.",
-    "Test codeunits use test methods, handler methods, TransactionModel and TestIsolation. Test runner codeunits use the TestRunner subtype with OnBeforeTestRun and OnAfterTestRun triggers.",
-    "Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords. Page customizations are more limited: no variables, procedures or triggers, and they apply only to specified profiles.",
-    "Table keys cover primary, secondary, unique and clustered keys, plus IncludedFields for query performance. Table extensions add fields, keys and trigger code without changing the base table.",
-    "Permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets and can be nonassignable. Permission set extensions add permissions to existing sets when an extension is installed.",
-    "Profiles set a RoleCenter and optional page customizations. Profile extensions customize existing profiles.",
-    "Reports support RDL, Word and Excel layouts and request pages. XMLports import and export XML data. Entitlements support Marketplace app transactability."
+    "Codeunits hold reusable business logic as procedures, with an OnRun trigger.",
+    "Table objects define fields, keys, triggers and metadata. Table keys cover primary, secondary, unique, clustered and IncludedFields keys.",
+    "Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords. Page customizations are more limited: no variables, procedures or triggers, and they apply only to specified profiles (runtime 16).",
+    "Reports support RDL, Word and Excel layouts and request pages. XMLports import and export XML data. Queries join tables through dataitems and columns.",
+    "Permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets. Permission set extensions add permissions automatically on install and remove them on uninstall.",
+    "Entitlements define which objects customers can use based on licenses or Microsoft Entra roles, and support Marketplace app transactability.",
+    "Profile objects set a role center and optional page customizations.",
+    "Test codeunits use test methods, handler methods and attributes such as TransactionModel and TestDataSource. Test runner codeunits use the TestRunner subtype with OnBeforeTestRun and OnAfterTestRun triggers."
   ],
   "members_used": 19,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-03T01:01:13.108Z",
+  "at": "2026-12-02T01:07:53.454Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.026236
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.847Z",
-    "verdict": "approve",
-    "issues": [
-      "Overview says each page covers one object type with its purpose, syntax, main properties and triggers. That overstates it: the AL Properties Overview is a general page, not an object type, and triggers are not documented for every page. Minor.",
-      "The permission set extension and page customization points are close paraphrases of the sources ('automatic permission assignment when extensions are installed'; 'specified role centers'/'specific profiles'). Both are acceptable."
-    ],
-    "input_hash": "f5b31d539efdbbb956b7b3d639602327c0a546a3afa33140b53ec4639b32101e",
-    "cost_usd": null
+    "cost_usd": 0.026166000000000002
   }
 }

@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance",
-  "input_hash": "4a82fb1b0a33de92f7e01f4a32958dd5d0928b4d46704e1b4575908aacccaf16",
-  "summary": "Analyzing database performance for Business Central on-premises covers how to find slow SQL queries using the Windows event log, Application Insights thresholds, and the SQL Server Query Store. It answers questions about configuring long-running query thresholds, reading the logged events, and comparing query plans.",
-  "overview": "This section helps administrators of Business Central on-premises find and investigate slow database queries. It has three pages and no subtopics. Two pages deal with long-running query logging on Business Central Server, and one deals with the SQL Server Query Store.\n\nStart with the pages on long-running SQL queries. They explain how the SqlLongRunningThreshold setting makes the server log queries that exceed a threshold. You can read these entries in Windows Event Viewer, under Windows Logs or Applications and Services Logs. The entries include AL call stack information, which helps you find the code behind a slow query. A separate setting, SqlLongRunningThresholdForApplicationInsights, sets the threshold for sending the same kind of data to Application Insights telemetry. You change both with the Set-NAVServerConfiguration cmdlet.\n\nUse the Query Store page when you need to look at SQL Server itself. Query Store keeps query history, plans, and runtime statistics. You can use it to spot query plan changes and compare performance between periods.",
+  "input_hash": "e7c8d14da93d31efb7e1fef0f4a88673925aafbc69b216a6254718ea3494fbbf",
+  "summary": "Analyzing database performance for Business Central on-premises covers how to find slow SQL queries using the Windows Event Log, Application Insights telemetry, and SQL Server Query Store. It answers questions about thresholds, where long-running queries are logged, and how to compare query plans.",
+  "overview": "This section is for administrators who need to find and troubleshoot slow database operations in an on-premises Business Central deployment. It has three pages and no subtopics. Two pages deal with long-running SQL queries reported by the server, and one deals with the SQL Server Query Store.\n\nStart with the Event Log pages. They explain how the server writes queries that exceed the SqlLongRunningThreshold setting (default 750 milliseconds) to the Application log in Event Viewer, with the AL call stack to show what triggered the query. The monitoring page adds how to set thresholds with Set-NAVServerConfiguration, including a separate threshold for Application Insights telemetry, and mentions version 29.\n\nUse the Query Store page when you need history rather than single events. It captures query plans and runtime statistics, so you can spot plan changes and compare performance over time.",
   "key_points": [
-    "SqlLongRunningThreshold sets the threshold above which Business Central Server logs a SQL query as long-running.",
-    "SqlLongRunningThresholdForApplicationInsights sets the threshold for sending long-running query data to Application Insights.",
-    "Both settings are configured with the Set-NAVServerConfiguration cmdlet. The page that covers them mentions version 29.",
-    "Logged long-running queries can be read in Windows Event Viewer, under Windows Logs or Applications and Services Logs.",
-    "Event entries include AL call stack information, which helps identify queries that are candidates for optimization.",
-    "Query Store is a SQL Server feature that captures query history, plans, and runtime statistics.",
-    "Query Store helps find query plan changes and compare performance differences when troubleshooting."
+    "Long-running SQL queries are logged to the Windows Event Log Application log when they exceed SqlLongRunningThreshold (default 750 ms).",
+    "Event entries include the SQL statement and the AL call stack, which helps find what caused the delay.",
+    "SqlLongRunningThresholdForApplicationInsights sets the threshold for sending long-running query telemetry to Application Insights.",
+    "Thresholds are changed with the Set-NAVServerConfiguration cmdlet.",
+    "The monitoring page references version 29.",
+    "Query Store is a SQL Server feature that keeps query history, plans, and runtime statistics.",
+    "Query Store helps identify query plan changes and compare performance between periods.",
+    "Use Event Log for spotting individual slow queries and Query Store for plan and trend analysis."
   ],
   "members_used": 3,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-20T01:00:45.297Z",
+  "at": "2026-12-02T01:08:30.380Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011887
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.225Z",
-    "verdict": "approve",
-    "issues": [
-      "Overview says Query Store helps 'compare performance between periods'. The source only says it identifies query plan changes and performance differences, so 'between periods' is a slight embellishment.",
-      "The key point saying the page 'mentions version 29' is vague. It is supported by the version tag, but it tells an agent little about what changed in version 29.",
-      "Saying that both thresholds are changed with Set-NAVServerConfiguration is a small inference from the features list, which pairs the cmdlet with those settings. It is plausible and consistent with the sources."
-    ],
-    "input_hash": "4a82fb1b0a33de92f7e01f4a32958dd5d0928b4d46704e1b4575908aacccaf16",
-    "cost_usd": null
+    "cost_usd": 0.011279
   }
 }

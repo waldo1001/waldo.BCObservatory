@@ -11,7 +11,7 @@ review:
   at: "2026-11-30T15:08:41.733Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -53,6 +53,27 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity
+    title: Business Central Marketplace App Identity FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview
+    title: Business Central Marketplace App Previews FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
+    title: Business Central Technical Validation FAQ
+    date: "2026-11-10"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/app-components
     title: Components and capabilities
     date: "2026-10-23"
@@ -69,7 +90,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain
     title: Develop and Maintain Marketplace Apps FAQ
-    date: "2025-02-19"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -165,20 +186,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity
-    title: Marketplace App Identity FAQ
-    date: "2025-10-08"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview
-    title: Marketplace App Previews FAQ
-    date: "2025-10-08"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-insights
     title: Marketplace Azure Application Insights and Submission FAQ
     date: "2026-01-23"
@@ -188,7 +195,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer
     title: Marketplace Business Central Offer FAQ
-    date: "2025-10-08"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -201,22 +208,22 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign
-    title: Marketplace Code-signing Validation FAQ
-    date: "2025-10-08"
+    title: Marketplace Code-Signing Validation FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range
     title: Marketplace Names, Affixes, and ID Ranges FAQ
-    date: "2025-10-08"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process
-    title: Marketplace Technical validation process FAQ
-    date: "2026-11-23"
+    title: Marketplace Technical Validation Process FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -229,15 +236,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission
-    title: Technical validation checklist
-    date: "2025-01-30"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
-    title: Technical validation FAQ
-    date: "2025-02-19"
+    title: Technical Validation Checklist
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null

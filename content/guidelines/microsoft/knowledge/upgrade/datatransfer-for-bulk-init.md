@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a56f85f7e993a09248d364c89a3d3f0d05f6383a
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/upgrade/datatransfer-for-bulk-init.md
     title: "microsoft/BCQuality: Prefer `DataTransfer` for set-based upgrade field updates"
     date: "2026-11-05"
-    commit: 58071eb12e62e689492d155fa88afcbf0246a689
+    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
     t: null
     quote: null
 links:
@@ -132,4 +132,4 @@ See sample: [`datatransfer-for-bulk-init.bad.al`](https://github.com/microsoft/B
 
 ---
 
-From microsoft/BCQuality at 58071eb, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

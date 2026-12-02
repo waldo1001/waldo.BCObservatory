@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:44:40.311Z"
   flags: []
 generated:
-  at: "2026-11-30T14:55:02.403Z"
+  at: "2026-12-02T01:03:25.931Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -102,6 +102,11 @@ links:
       title: "Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field"
       label: possibly related
       why: both name Table 23 "Vendor"
+      by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
+      title: Extending Shopify
+      label: possibly related
+      why: names Table 348 "Dimension"
       by: code
     - to: post/aardvarklabs-blog/2866
       title: Importing XML into Business Central with AL
@@ -350,6 +355,7 @@ No source states these links: they share an object, a model read them, or a pers
 
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../posts/yzhums-com/65762.md) — possibly related: both name Table 23 "Vendor"
 - [Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field](../posts/yzhums-com/68658.md) — possibly related: both name Table 23 "Vendor"
+- [Extending Shopify](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify) — possibly related: names Table 348 "Dimension"
 - [Importing XML into Business Central with AL](../posts/aardvarklabs-blog/2866.md) — possibly related: both name Table 23 "Vendor"
 - [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../posts/aardvarklabs-blog/3348.md) — possibly related: both name Table 23 "Vendor"
 - [Trying out GitHub Copilot Agent for a Functional Task?](../posts/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838.md) — possibly related: both name Table 23 "Vendor"

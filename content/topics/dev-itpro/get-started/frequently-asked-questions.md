@@ -11,23 +11,23 @@ review:
   at: "2026-11-30T15:08:42.007Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
   input_hash: f3f6740b6a0308757ec4f8db76eb667e72a9837429d53e29156bf9dd1d6289c4
 evidence:
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries
-    title: FAQ about Library & Dependency Apps in Business Central
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
+    title: Business Central App Testing FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
-    title: FAQ about managing and submitting your Business Central offer
-    date: "2023-12-27"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries
+    title: FAQ about Library & Dependency Apps in Business Central
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -35,13 +35,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data
     title: FAQ about Migrating to Business Central Online
     date: "2026-05-27"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
-    title: FAQ about Testing your Business Central App
-    date: "2022-08-15"
     commit: null
     t: null
     quote: null
@@ -68,8 +61,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq
-    title: Lifecycle of apps and extensions FAQ
-    date: "2021-08-01"
+    title: Lifecycle of Apps and Extensions FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
+    title: Manage and Submit Business Central Offers FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -82,14 +82,14 @@ evidence:
     quote: null
 links:
   learn:
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/faq-win-cli
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dev-faq
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-marketing-validation-faq
   objects: []
   features: []
@@ -143,8 +143,8 @@ Two pages are aimed at customers and administrators. One answers questions about
 
 ## Learn pages
 
-- [FAQ about Library & Dependency Apps in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries): Get answers to some of your questions about library apps and dependency apps in Dynamics 365 Business Central
-- [FAQ about managing and submitting your Business Central offer](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer): Get answers to some of your questions about managing an offer in Partner Center when you build an app for Dynamics 365 Business Central
+- [Business Central App Testing FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test): Learn how to test Business Central Marketplace apps across releases and countries/regions, verify upgrade paths, and distinguish testing from validation.
+- [FAQ about Library & Dependency Apps in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries): Learn how Business Central library and dependency apps are installed, validated, and updated, including manifest requirements and Marketplace offers.
 - [FAQ about Migrating to Business Central Online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data): Get answers to frequently asked questions about migrating to Business Central online from on-premises solutions, including supported versions and data limits.
   - Prerequisite: On-premises solution must use SQL Server 2016 or later with database compatibility level 130 or higher.
   - Data migrates using Azure Data Factory service with self-hosted integration runtime managing communication between cloud and on-premises SQL Server.
@@ -154,12 +154,11 @@ Two pages are aimed at customers and administrators. One answers questions about
   - On-premises users are added to Intelligent Cloud user group; online environment is read-only during migration.
   - Data replication is one way only from on-premises to Business Central online; must stop using on-premises after going live.
   - Limit: On-premises users and permissions do not replicate; users must be manually added and permissions granted in cloud tenant.
-- [FAQ about Testing your Business Central App](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test): Get answers to some of your questions about testing when you build an app for Dynamics 365 Business Central
 - [FAQ About Updating Your Business Central App](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update): Find answers about updating Business Central apps, including validation, version compatibility, environment updates, dependencies, and critical hotfixes.
 - [FAQ about Windows Client and Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/faq-win-cli): Get answers to why the Windows client is no longer supported with Business Central.
 - [FAQ for Developing in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dev-faq): Overview of frequently asked questions for development using the AL language.
-- [Lifecycle of apps and extensions FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq): Overview of the frequently asked questions about updating an app on Marketplace.
-  - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md)
+- [Lifecycle of Apps and Extensions FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq): Learn how to submit Marketplace app updates for Business Central, manage compatible versions, test upgrades, and handle critical customer hotfixes.
+- [Manage and Submit Business Central Offers FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer): Learn how to submit and publish Business Central offers in Partner Center, update Marketplace listings, and monitor technical validation results.
 - [Marketing validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-marketing-validation-faq): The marketing validation FAQ for Business Central apps
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.

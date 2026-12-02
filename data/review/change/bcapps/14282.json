@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14282",
+  "input_hash": "4516108e93d677d28ffea7f52023ec2f307f4ea7e56bfe2b737b81fdad7db5f8",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-02T01:06:00.421Z",
+  "issues": [
+    "The PR fixes a bug work item where order import failed with ACCESS_DENIED; change_kind should be fix rather than feature."
+  ],
+  "applied": [
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025821,
+    "changes_in_call": 6
+  }
+}

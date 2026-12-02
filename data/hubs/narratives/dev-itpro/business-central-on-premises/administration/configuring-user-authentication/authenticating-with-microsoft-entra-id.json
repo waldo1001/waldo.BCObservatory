@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/administration/configuring-user-authentication/authenticating-with-microsoft-entra-id",
-  "input_hash": "b196cf64bce03955116ed020b90d3076c6eb52b6a20572c53a7f113dfe3d4e4c",
-  "summary": "Microsoft Entra ID authentication for Business Central on-premises. It covers the available protocols (OpenID Connect and WS-Federation), how to configure each, and how they relate across versions. Use it to choose a method, set up single sign-on, or plan a migration.",
-  "overview": "This section explains how Business Central on-premises users can sign in through Microsoft Entra ID. It starts with an overview page that compares the two protocols, OpenID Connect and WS-Federation, and describes migration paths. It also notes the effect on Excel add-in, Power BI, Outlook add-in and service-to-service scenarios.\n\nTwo configuration pages follow. One covers OpenID Connect setup, which includes the Entra tenant, application, security certificates, single sign-on, multitenant deployment and OData web services. The other covers WS-Federation, which applies to version 21 and earlier and is replaced by OpenID Connect in version 22 and later.\n\nStart with the overview page to choose a protocol for your version. Then follow the matching configuration page.",
+  "input_hash": "a5632477566c150b2bbd923ec985a489672dbef44ba940425cc8359302ba22b6",
+  "summary": "Microsoft Entra ID authentication for on-premises Business Central users. It covers OpenID Connect setup, the older WS-Federation setup for version 21 and earlier, and the move between the two. Use it for questions on single sign-on, certificates, app registration and user association.",
+  "overview": "This section explains how to let Business Central on-premises users sign in with Microsoft Entra ID. Doing so gives cloud-based identity and access management and single sign-on with Microsoft 365 services. The summaries name Excel add-in authentication and Power BI integration as examples.\n\nThere are three pages. The first is an introduction. It lists the setup tasks, explains the migration from WS-Federation to OpenID Connect, and gives version-specific details. The second is the configuration guide for OpenID Connect. The third covers WS-Federation, which applies to version 21 (2022 release wave 2) and earlier.\n\nStart with the introduction to see which protocol fits your version. Then follow the OpenID Connect page for version 22 (2023 release wave 1) and later. Use the WS-Federation page only if you run version 21 or earlier.",
   "key_points": [
-    "Two protocols are described: OpenID Connect and WS-Federation.",
-    "WS-Federation applies to version 21 and earlier and is replaced by OpenID Connect in version 22 and later.",
-    "The OpenID Connect page covers versions 20 to 22 and the 2022 release wave 1.",
-    "OpenID Connect setup involves the Entra tenant and application, security certificates, single sign-on, multitenant deployment and OData web services.",
-    "WS-Federation setup steps: create an Entra tenant, register an application, associate users, configure the server instance, then set up web clients and tenants.",
-    "WS-Federation setup also covers web service accounts.",
-    "The overview covers migration paths and effects on Excel, Power BI, Outlook add-in and service-to-service authentication."
+    "OpenID Connect replaced WS-Federation as the Microsoft Entra protocol in version 22 (2023 release wave 1).",
+    "The WS-Federation article applies to version 21 (2022 release wave 2) and earlier.",
+    "The OpenID Connect setup covers security certificates, application registration, user association, and server and web server configuration.",
+    "OpenID Connect setup supports single-tenant and multitenant deployments.",
+    "The OpenID Connect page also covers OAuth web services authentication and web service access keys.",
+    "Both protocols use the AccessControlService credential type.",
+    "The WS-Federation page covers token lifetime configuration and host name tenant resolution.",
+    "The introduction page covers migrating from WS-Federation to OpenID Connect and includes version-specific notes."
   ],
   "members_used": 3,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-07T02:05:15.496Z",
+  "at": "2026-12-02T01:07:59.891Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011455
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T05:21:08.949Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 3 (OpenID Connect page covers versions 20 to 22 and 2022 release wave 1) repeats the page's version tags as given, but it adds little. 2022 release wave 1 is probably the same release as version 20. Consider dropping it or making it clearer.",
-      "The overview says the overview page 'compares' the protocols and notes the 'effect' on Excel add-in, Power BI, Outlook add-in and service-to-service scenarios. The source only lists these as features, so 'covers' would be more exact. This is a small point.",
-      "Last key point says 'Excel'. The source says 'Excel add-in'."
-    ],
-    "input_hash": "b196cf64bce03955116ed020b90d3076c6eb52b6a20572c53a7f113dfe3d4e4c",
-    "cost_usd": 0.0311712
+    "cost_usd": 0.011917
   }
 }

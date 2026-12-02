@@ -2,50 +2,46 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/authenticating-users-with-azure-active-directory.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-active-directory",
   "title": "User Authentication with Microsoft Entra ID for Single Sign-on",
-  "blob": "d7f29cff88b53cf4ffead1c7d9163fc3bc4f5297",
+  "blob": "3d0179f10cbaefb9259b67af24cd69e4214b3a24",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
-      "kind": "status",
-      "text": "WS-Federation support deprecated; removed in 2023 release wave 1 (version 22) and later"
-    },
-    {
-      "kind": "status",
-      "text": "OpenID Connect introduced in 2022 release wave 1 (version 20); recommended replacement"
-    },
-    {
       "kind": "prerequisite",
-      "text": "Security certificates required on server and client computers to secure connections"
+      "text": "Security certificates must be obtained and installed on the server and client computers for the WAN connection"
     },
     {
       "kind": "step",
-      "text": "Create or obtain Microsoft Entra tenant for managing user accounts and app registration"
+      "text": "Create a Microsoft Entra tenant by signing up for a Microsoft 365 plan or Azure subscription"
     },
     {
       "kind": "step",
-      "text": "Register Business Central application in Microsoft Entra tenant with redirect URI and application ID"
+      "text": "Register the Business Central solution as an application in the Microsoft Entra tenant"
     },
     {
       "kind": "step",
-      "text": "Associate each Business Central user with their Microsoft Entra user principal name as authentication email"
+      "text": "Associate Microsoft Entra ID users with Business Central user accounts by setting the authentication email"
     },
     {
       "kind": "step",
-      "text": "Configure server instance with WS-Federation login endpoint and metadata location parameters"
+      "text": "Configure the Business Central server instance with WS-Federation login endpoint and federation metadata location"
     },
     {
-      "kind": "limit",
-      "text": "WS-Federation no longer supported in version 22 and later; must migrate to OpenID Connect"
+      "kind": "step",
+      "text": "Configure the web server and Windows client to use AccessControlService credential type"
+    },
+    {
+      "kind": "fact",
+      "text": "Access token lifetime should be limited to 10 minutes for security reasons"
     }
   ],
-  "dropped": 0,
+  "dropped": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005294,
-      "pages_in_call": 10
+      "cost_usd": 0.012097,
+      "pages_in_call": 3
     }
   ]
 }

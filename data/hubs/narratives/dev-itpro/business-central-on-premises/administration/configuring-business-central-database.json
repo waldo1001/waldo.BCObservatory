@@ -1,36 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-database",
-  "input_hash": "90af627c90e253ac752a18a0b71c2e1e91c02473b48ae28f79d07e3347a96e6a",
-  "summary": "Configuring the Business Central database for on-premises deployments: SQL Server installation considerations, compatibility level, performance tuning, index management, table partitioning, data compression, and read scale-out. It answers setup and tuning questions about the SQL database behind Business Central.",
-  "overview": "This section covers how to prepare and tune the SQL Server or Azure SQL database that Business Central uses on-premises. It starts with installation considerations such as disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP settings, statistics management and high availability, for both on-premises and Azure deployments.\n\nThe remaining pages cover tuning. One sets the SQL compatibility level to match the server version. The performance guide covers data access, table keys, bulk inserts, queries and monitoring tools. Other pages cover managing index usage per company, using table partitioning and data compression, and configuring read scale-out with read-only replicas.\n\nA good starting point is the installation considerations page, then the compatibility level page. The performance guide is the overview for tuning, and the other pages go deeper on single techniques.",
+  "input_hash": "8a6ba4bd8718efdf6afdeedf3d4baa610bb7f65f885f471014bb27f0f2344cde",
+  "summary": "Configuring the Business Central database for on-premises deployments: SQL Server installation considerations, performance tuning, compatibility level, index management, table partitioning and compression, and read scale-out. It answers questions about how to set up and tune the SQL database behind Business Central.",
+  "overview": "This section covers the SQL Server side of an on-premises Business Central deployment. It starts with installation considerations such as disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP, statistics and high availability, for both on-premises and Azure setups.\n\nThe remaining pages deal with tuning and scaling. One page gives an overview of SQL Server performance techniques, including data access patterns, table keys, bulk inserts, AL database methods, query objects, query hints, FlowFields troubleshooting and Query Store monitoring. Separate pages go deeper on setting the compatibility level, table partitioning and data compression, managing index usage per company, and configuring read scale-out with read-only replicas.\n\nA sensible reading order is the installation considerations page, then the compatibility level page, then the performance overview. Move to indexes, partitioning and compression, or read scale-out when a specific performance or storage need arises.",
   "key_points": [
-    "Installation considerations cover disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP, statistics and high availability.",
-    "Set the database compatibility level to match the server: 140 for SQL Server 2017, 130 for SQL Server 2016, to enable the latest optimization features.",
-    "Index usage can be managed per company: view usage statistics and storage size, and turn indexes on or off, including off for all companies.",
-    "Disabling nonessential indexes can improve write performance and reduce storage costs. Unique indexes and primary keys cannot be disabled.",
-    "Table partitioning and data compression are supported for on-premises databases to improve manageability, query performance and storage use. The CompressionType property is involved.",
-    "Read scale-out uses read-only replicas. Enabling it needs support checks on Azure SQL Database or SQL Server and server instance configuration.",
-    "The performance guide covers compatibility level, data access, table keys, bulk inserts, query hints and monitoring tools."
+    "Installation guidance covers disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP settings, statistics management and high availability.",
+    "Set the SQL database compatibility level to match the server version (140 for SQL Server 2017, 130 for SQL Server 2016) to get the latest optimization features.",
+    "The performance overview covers table keys, bulk inserts, AL database methods, query objects, query hints, FlowFields troubleshooting and Query Store monitoring.",
+    "Index usage can be managed per company: view usage statistics and storage size, and turn nonessential indexes off to improve write performance.",
+    "Unique indexes and primary keys are protected and cannot be disabled.",
+    "Table partitioning and data compression are supported for on-premises databases to improve manageability and query performance and reduce storage; the CompressionType property is involved.",
+    "Read scale-out uses read-only replicas and needs checks for Azure SQL Database or SQL Server support plus server instance configuration."
   ],
   "members_used": 6,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-07T02:08:09.585Z",
+  "at": "2026-12-02T01:08:30.709Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013238999999999999
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T02:23:19.662Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point on table partitioning ends with the vague phrase 'The CompressionType property is involved'. It is supported, but saying that data compression is configured through the CompressionType property would be clearer.",
-      "The performance guide also lists read scale-out among its features. The narrative could mention this cross-link, but leaving it out is not an error."
-    ],
-    "input_hash": "90af627c90e253ac752a18a0b71c2e1e91c02473b48ae28f79d07e3347a96e6a",
-    "cost_usd": 0.0331472
+    "cost_usd": 0.013851
   }
 }

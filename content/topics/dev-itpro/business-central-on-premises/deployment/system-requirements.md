@@ -11,7 +11,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-08T00:04:31.553Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dbc8819ba693025386f199532ab29a99991e5d5c14956ddfa16ac7a7eebdc412
@@ -110,21 +110,21 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v27
     title: System requirements for Business Central 2025 release wave 2
-    date: "2026-08-25"
+    date: "2026-11-25"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v28
     title: System requirements for Business Central 2026 release wave 1
-    date: "2026-08-25"
+    date: "2026-11-25"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v29
     title: System requirements for Business Central 2026 release wave 2
-    date: "2025-08-27"
+    date: "2026-11-25"
     commit: null
     t: null
     quote: null

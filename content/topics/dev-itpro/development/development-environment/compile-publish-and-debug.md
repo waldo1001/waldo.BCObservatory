@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/development-environment/compile-publish-and-debug
 type: topic
 title: Compile, publish, and debug
-summary: Compiling, publishing, debugging and profiling AL extensions for Business Central in Visual Studio Code. It answers questions on breakpoints, attach and snapshot debugging, the AL Profiler, compilation scope, package signing, Entra authentication for on-premises, and RAD publishing.
+summary: Compiling, publishing, debugging and profiling AL extensions for Business Central in Visual Studio Code. It answers questions about breakpoints, attach and snapshot debugging, the AL Profiler, compilation scope, app signing, Entra authentication on-premises and RAD publishing.
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-28T11:02:03.556Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a536e7dbe447c8901426e64fab63c678fc6cfd12f42b70286eb57fb934054cf0
+  input_hash: 9c6201ba9eefe26ba77ab4b13013eefcc255a1cbff588decb02ada3fe722c0ae
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-profiler-overview
@@ -62,8 +62,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sign-extension
-    title: Sign an app package file
-    date: "2025-04-11"
+    title: Sign an App Package File for Business Central
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -147,28 +147,28 @@ narrative: generated
 
 # Compile, publish, and debug
 
-> Compiling, publishing, debugging and profiling AL extensions for Business Central in Visual Studio Code. It answers questions on breakpoints, attach and snapshot debugging, the AL Profiler, compilation scope, package signing, Entra authentication for on-premises, and RAD publishing.
+> Compiling, publishing, debugging and profiling AL extensions for Business Central in Visual Studio Code. It answers questions about breakpoints, attach and snapshot debugging, the AL Profiler, compilation scope, app signing, Entra authentication on-premises and RAD publishing.
 
-Path: [Development](../../development.md) > [Development environment](../development-environment.md) > Compile, publish, and debug · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Development environment](../development-environment.md) > Compile, publish, and debug · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the developer inner loop for AL extensions: building and publishing, finding errors, and measuring performance. Debugging pages cover the basics in Visual Studio Code (breakpoints, conditional breakpoints, break on errors and record changes), attaching to existing or next sessions, debugging install and upgrade codeunits, and troubleshooting straight from the web client.
+This section covers the daily build and troubleshoot loop for AL developers. It includes compile settings (compilation scope with OnPrem or Cloud target levels, and Rapid Application Development publishing with delta compilation), debugging tools, performance analysis, and packaging.
 
-More advanced pages cover snapshot debugging, which records execution on a server for offline inspection, including by an AI agent through the MCP server with GitHub Copilot. The AL Profiler records instrumentation or sampling data to find performance hot spots. Rapid Application Development (RAD) publishing uses delta compilation to shorten build and publish times in large projects.
+The debugging pages build on each other. Start with "Debug AL Code in Visual Studio Code" for breakpoints, break on errors and record changes. Then go to conditional breakpoints, attach and debug next (for sessions not launched from VS Code), debugging install and upgrade code, and snapshot debugging for recording on a server and inspecting offline. The MCP Server for AL page covers AI-assisted analysis of call stacks and variables with GitHub Copilot. Another page covers starting a VS Code debugging session directly from the web client.
 
-Other pages cover build and deployment settings: compilation scope (OnPrem or Cloud target levels), Microsoft Entra authentication for on-premises and container servers, and signing app package files. Start with "Debug AL Code in Visual Studio Code" for debugging, or "Compilation scope overview" for build target questions.
+Other pages cover the AL Profiler for finding performance hot spots, signing app package files with Azure Key Vault or PFX certificates, and using Microsoft Entra authentication for on-premises and container servers from VS Code.
 
 ## Key points
 
-- Debug AL in Visual Studio Code with breakpoints, conditional breakpoints, break on errors, break on record changes and SQL behavior inspection; conditional breakpoints support simple and complex data types with comparison and logical operators (page tagged version 26).
-- Attach to an existing or next session (breakOnNext) for web client, web service, background or agent sessions, targeting by sessionId or userId, in sandbox and on-premises.
-- Install and upgrade codeunits can be debugged using attach debugging and publishing without building.
-- Snapshot debugging records AL execution on the server at snappoints so you can inspect it offline in Visual Studio Code; an AI agent can also do this through the MCP server.
-- The AL Profiler offers instrumentation and sampling modes configured in launch.json, with call stack views, timings, SQL call activity and CodeLens timings.
-- Compilation scope is set by ExtensionAllowedTargetLevel at server level and the target property in the manifest (OnPrem or Cloud), controlling accessible APIs and .NET types.
-- App packages can be signed with Azure Key Vault (certificates issued after June 1, 2023) or PFX files using the dotnet sign tool; self-signed certificates are for local testing.
-- RAD publishing uses delta compilation, a .rad file and rad.json to cut build and publish times for large projects.
+- The AL Profiler records in instrumentation or sampling mode, set in launch.json, and shows call stacks, timings and SQL calls in VS Code, with CodeLens timings.
+- Attach and debug next uses breakOnNext to attach to web client, web service, background or agent sessions, and can target a sessionId or userId.
+- Conditional breakpoints pause only when a condition is true, with comparison and logical operators (version 26).
+- Snapshot debugging records execution on the server using snappoints and replays it offline in VS Code. An AI agent can do this through the MCP server.
+- Install and upgrade codeunits can be debugged with attach debugging and by publishing without building.
+- Compilation scope is set with ExtensionAllowedTargetLevel on the server and the target property in the manifest (OnPrem or Cloud). It controls which APIs and .NET types are available.
+- App packages are signed with Azure Key Vault or a PFX file, using managed identity or service principal authentication. Self-signed certificates are for testing only, and Marketplace submission has certificate requirements.
+- RAD publishing uses delta compilation, a .rad file and rad.json to shorten build and publish times for large projects.
 
 ## Learn pages
 
@@ -178,7 +178,7 @@ Other pages cover build and deployment settings: compilation scope (OnPrem or Cl
 - [Debug AL Code in Visual Studio Code](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debugging): Debug AL code in Visual Studio Code by using breakpoints, attach sessions, record-write breaks, SQL statistics, and debugger settings.
 - [Debug Upgrade and Install Code in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debug-upgrade-install-code): Debug AL install and upgrade codeunits by attaching to Business Central before you publish an extension from Visual Studio Code.
 - [Set Conditional Breakpoints in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debugging-conditional-breakpoints): Set conditional breakpoints in Visual Studio Code to pause AL code only when variables, fields, or supported expressions meet a condition.
-- [Sign an app package file](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sign-extension): This article explains how to sign an AL app package file with a pfx file or with Azure Key Vault.
+- [Sign an App Package File for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sign-extension): Sign Business Central AL app packages with Azure Key Vault or a PFX certificate, review signing prerequisites, and check package signatures.
 - [Snapshot debugging](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging): Overview of how snapshot debugging allows recording running AL code for Business Central.
   - In the observatory: [Codeunit 80 "Sales-Post"](../../../../objects/codeunit/80.md)
 - [Troubleshoot in Visual Studio Code directly from the web client](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshoot-vscode-webclient): Opening Visual Studio Code directly from the Business Central web client to perform troubleshooting.

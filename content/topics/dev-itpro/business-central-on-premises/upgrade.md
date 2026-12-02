@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-02T01:09:01.077Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -357,15 +357,15 @@ narrative: generated
 
 > Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade and update procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. It answers which path applies from a given source version and which steps to follow.
 
-Path: [Business Central on-premises](../business-central-on-premises.md) > Upgrade · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../business-central-on-premises.md) > Upgrade · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section covers moving a Business Central on-premises deployment to a newer version. Three pages sit at the top level: an overview of upgrading to Business Central (online or on-premises, including help migration and multitenancy migration), a matrix of supported upgrade paths, and a list of known issues for on-premises installation, upgrade and operations.
 
-Release-specific guidance is grouped in one subtopic per release: v29, v28, v27, v26 and v25, each with its own upgrade overview, pre-upgrade considerations and step-by-step procedures. Releases from spring 2019 (v14) to 2024 release wave 1 (v24) are in Earlier versions. Related articles cover converting version 14 C/AL code to AL with Txt2Al and moving tables and fields between extensions with migration.json.
+Release-specific guidance is grouped in one subtopic per release: v29, v28, v27, v26 and v25. Each one covers upgrade paths and step-by-step procedures for upgrading or installing an update. The v26 to v29 subtopics also cover pre-upgrade considerations, and v25 covers report and permission changes. Releases from spring 2019 (v14) to 2024 release wave 1 (v24) are in Earlier versions. Related articles cover converting version 14 C/AL code to AL with Txt2Al and moving tables and fields between extensions with migration.json.
 
-Start with the supported upgrade paths page to find whether your source version can go directly to the target or needs intermediate versions. Then open the subtopic for the target release, read the pre-upgrade considerations, and follow the upgrade or update steps. Check the known issues page before you begin.
+Start with the supported upgrade paths page to find whether your source version can go directly to the target or needs intermediate versions. Then open the subtopic for the target release, read any pre-upgrade considerations, and follow the upgrade or update steps. Check the known issues page before you begin.
 
 ## Key points
 

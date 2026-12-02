@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:29.802Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -122,7 +122,9 @@ links:
     - change/bcapps/12691
     - change/bcapps/13883
     - change/bcapps/13899
+    - change/bcapps/14060
     - change/bcapps/14123
+    - change/bcapps/14282
     - change/bcapps/14390
     - change/bcapps/8554
     - change/bcapps/8577
@@ -252,7 +254,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12691 Support customer registration number as e-document party identifier for DE](../../../changes/bcapps/12691.md) (code change): "German customers can now use their registration number as the buyer identifier"
 - [#13883 [Shopify] Initialize return processing for existing shops on upgrade](../../../changes/bcapps/13883.md) (code change): "Initialize return processing for existing shops on upgrade"
 - [#13899 Bugfix/issue 13425 shopify wrong curr amount refund](../../../changes/bcapps/13899.md) (code change): "Fixed Shopify refund sales line creation to use the correct amount"
+- [#14060 [Shopify] Automatically move negative exchange lines](../../../changes/bcapps/14060.md) (code change): "Shopify shop configurations now offer an option to automatically move negative exchange lines"
 - [#14123 [Shopify] Keep gift cards from unverified POS returns on the sales invoice](../../../changes/bcapps/14123.md) (code change): "Shopify gift card handling on POS unverified returns so they remain on sales invoices"
+- [#14282 [Shopify] Check staff access independently of plan detection](../../../changes/bcapps/14282.md) (code change): "Shopify connector now checks staff member access independently through API queries"
 - [#14390 [main] [E-Documents][PEPPOL] V1 import fails for UBL invoices using alternate cac/cbc namespace prefixes](../../../changes/bcapps/14390.md) (code change): "PEPPOL import for UBL invoices now handles alternate"
 - [#8554 [Shopify] Fix incorrect G/L line on credit memo for refund with exchange item](../../../changes/bcapps/8554.md) (code change): "Shopify connector now correctly handles credit memos for refunds"
 - [#8577 [Shopify] Fix #7724: Resolve Option 1 Name from existing Shopify Variant records](../../../changes/bcapps/8577.md) (code change): "Fix #7724: Resolve Option 1 Name from existing Shopify Variant records"

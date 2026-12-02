@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T00:47:18.437Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,6 +82,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
+    title: Business Central App Testing FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-choosing-runtime
     title: Choose an AL Runtime Version for Business Central
     date: "2026-10-16"
@@ -147,14 +154,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries
     title: FAQ about Library & Dependency Apps in Business Central
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
-    title: FAQ about Testing your Business Central App
-    date: "2022-08-15"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -258,8 +258,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sign-extension
-    title: Sign an app package file
-    date: "2025-04-11"
+    title: Sign an App Package File for Business Central
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -279,8 +279,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages
-    title: Test pages
-    date: "2022-08-12"
+    title: Test Pages for Automated Business Central Tests
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null

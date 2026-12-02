@@ -2,41 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/authenticating-users-with-azure-ad-openid-connect.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-openid-connect",
   "title": "Configure Microsoft Entra authentication with OpenID Connect",
-  "blob": "725f6bf617401791abe8fc6cc2a1e2673a192a13",
+  "blob": "cdd09e34450c00e276aa27ff3f95d587bd2cc21f",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "prerequisite",
-      "text": "Obtain and set up security certificates on Business Central deployment for secure WAN connections"
+      "text": "Security certificates must be obtained and installed on Business Central server and client computers for HTTPS connections."
     },
     {
       "kind": "step",
-      "text": "Create Microsoft Entra tenant by signing up for Microsoft 365 plan or Azure subscription"
+      "text": "Create a Microsoft Entra tenant by signing up for Microsoft 365 or Azure subscription and creating a directory."
     },
     {
       "kind": "step",
-      "text": "Register Business Central application in Microsoft Entra tenant specifying name, account types, and redirect URI"
+      "text": "Register Business Central as an application in the Microsoft Entra tenant via the Microsoft Entra admin center."
     },
     {
       "kind": "step",
-      "text": "Set ID tokens for implicit grant and hybrid flows in application authentication settings"
+      "text": "Set each Business Central user's authentication email to match their Microsoft Entra user principal name."
     },
     {
       "kind": "step",
-      "text": "Associate each Microsoft Entra user accessing Business Central with account having authentication email"
+      "text": "Configure server instance with ClientServicesCredentialType set to AccessControlService and OpenID metadata location configured."
     },
     {
       "kind": "step",
-      "text": "Configure server instance credential type to AccessControlService and set Microsoft Entra settings"
-    },
-    {
-      "kind": "step",
-      "text": "Configure web server components with AAD application ID and authority URI"
+      "text": "Configure web server instance with AadApplicationId, AadAuthorityUri, and ClientServicesCredentialType set to AccessControlService."
     },
     {
       "kind": "fact",
-      "text": "For multitenant deployments using different Azure tenants, register app on one tenant and make it multitenant"
+      "text": "Access token lifetime should be limited to 10 minutes for security using Microsoft Entra PowerShell Module."
+    },
+    {
+      "kind": "fact",
+      "text": "Users accessing Business Central through Excel add-in must have ValidAudiences parameter set to https://api.businesscentral.dynamics.com."
     }
   ],
   "dropped": 0,
@@ -44,8 +44,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.007005,
-      "pages_in_call": 8
+      "cost_usd": 0.024234,
+      "pages_in_call": 2
     }
   ]
 }

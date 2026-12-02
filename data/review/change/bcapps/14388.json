@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14388",
+  "input_hash": "3b0eecfc9a2867057f60b4198a227ddcdd3438090969e170e47a8195b5dfdc16",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-02T01:06:00.421Z",
+  "issues": [
+    "Key point calls the tests comprehensive; the description says the existing focused regression tests are included."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025821,
+    "changes_in_call": 6
+  }
+}

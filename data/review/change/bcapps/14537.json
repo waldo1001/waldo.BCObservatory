@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14537",
+  "input_hash": "1a3543abbe8324e0e45fbcbe5086d89348c1c389798dd81cc9ff1ef1e266ebfa",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-02T01:05:54.515Z",
+  "issues": [
+    "The page matches the description. The fix to the PEPPOL30 Impl unit-code resolver and the added tests are supported."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.017733,
+    "changes_in_call": 5
+  }
+}

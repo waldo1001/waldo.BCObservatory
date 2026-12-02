@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:16:28.342Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 980900759d4483c690f5c0fb6de7a3cd39f9f2e9
@@ -39,6 +39,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/292
     - change/bcquality/290
     - change/bcquality/237
     - change/bcquality/228
@@ -423,6 +424,7 @@ The empty-corpus case produces:
 
 ## Changed by
 
+- [#292 Refactor review fixtures into article-local registrations](../../../../changes/bcquality/292.md), 2026-12-01
 - [#290 Attachment cleanup by document type](../../../../changes/bcquality/290.md), 2026-11-30
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../changes/bcquality/237.md), 2026-10-20
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md), 2026-10-20

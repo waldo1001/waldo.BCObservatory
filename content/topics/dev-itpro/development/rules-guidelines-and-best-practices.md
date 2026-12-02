@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.848Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,7 +56,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example
     title: Building an Advanced Sample Extension
-    date: "2022-12-29"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null

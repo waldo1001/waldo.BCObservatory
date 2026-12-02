@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:54:08.766Z"
   flags: []
 generated:
-  at: "2026-11-08T00:19:04.246Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -56,17 +56,6 @@ links:
   videos: []
   posts: []
   guidelines: []
-  related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/types-of-events-for-extensibility
-      title: Types of events for extensibility
-      label: possibly related
-      why: names Table 36 "Sales Header"
-      by: code
-    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walktrough-designing-reports-multiple-tables
-      title: Walkthrough - Designing a report from multiple tables
-      label: possibly related
-      why: names Table 36 "Sales Header"
-      by: code
 post_id: https://thatnavguy.com/blog/2026/bc-friday-tips-77-testfield-show-record-action/
 source_id: thatnavguy-com
 source_name: That NAV Guy
@@ -131,13 +120,6 @@ As named in the post. A name that matches one object page by exact type and name
 
 - [table 18 "Customer"](../../objects/table/18.md)
 - [table 36 "Sales Header"](../../objects/table/36.md)
-
-## Possibly related
-
-No source states these links: they share an object, a model read them, or a person found the same subject.
-
-- [Types of events for extensibility](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/types-of-events-for-extensibility) — possibly related: names Table 36 "Sales Header"
-- [Walkthrough - Designing a report from multiple tables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walktrough-designing-reports-multiple-tables) — possibly related: names Table 36 "Sales Header"
 
 ## Heads up
 

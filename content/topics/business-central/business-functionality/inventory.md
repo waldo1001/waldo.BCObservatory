@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -429,7 +429,6 @@ links:
   videos:
     - video/198d9piIoE0
     - video/64_cQzp8BP4
-    - video/q9Q1fOA0818
     - video/sqjb_gsXqM8
   posts:
     - post/duiliotacconi-com/1457
@@ -474,7 +473,7 @@ children:
 coverage:
   learn: 75
   code: 101
-  video: 4
+  video: 3
   blog: 12
   guideline: 0
 bc_forms:
@@ -589,7 +588,7 @@ narrative: generated
 
 > Inventory in Business Central covers item setup, categories and attributes, variants, item tracking, counting and adjusting stock, reservations, transfers, availability, bills of material and responsibility centers. It answers how-to questions on registering and maintaining items and controlling stock. A subtopic covers inventory analytics.
 
-Path: [Business functionality](../business-functionality.md) > Inventory · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Inventory · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -685,7 +684,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish between positive and negative adjustments created from Item Journals"
 - [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../videos/198d9piIoE0.md) (video): "Reservation Worksheet and Fulfillment Suggestions"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
-- [Microsoft Dynamics 365 Business Central](../../../videos/q9Q1fOA0818.md) (video): "inventory management; power platform; microsoft 365 integration; compliance"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Item Variants with Pictures and Attributes"
 
 ## Business Central pages and reports

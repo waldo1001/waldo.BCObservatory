@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:00:51.425Z"
+  at: "2026-12-02T00:59:16.983Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ee313c92ec4fe3832105ede7c8262c2ef7a3955d4bb3e805da9dce0500b6b6d0
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/Shopify/app/src/Document%20Links/Interfaces/ShpfyIOpenBCDocument.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Apps/W1/Shopify/app/src/Document%20Links/Interfaces/ShpfyIOpenBCDocument.Interface.al
     title: src/Apps/W1/Shopify/app/src/Document Links/Interfaces/ShpfyIOpenBCDocument.Interface.al (releases/29.x)
     date: null
-    commit: 7fdeaaa541293b7b9150daff7313541622ddd9be
+    commit: 3bad7a4e5349ac903962ce5df2d7321e00742313
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "Shpfy IOpenBCDocument" in Shopify (Microsoft.Integration.Shopify). 1 public procedures. Introduced in BC29, still in BC30.
 
-Shopify · Microsoft.Integration.Shopify · BC29-30 · [source at 7fdeaaa5](https://github.com/microsoft/BCApps/blob/7fdeaaa541293b7b9150daff7313541622ddd9be/src/Apps/W1/Shopify/app/src/Document%20Links/Interfaces/ShpfyIOpenBCDocument.Interface.al) · facts from BC29
+Shopify · Microsoft.Integration.Shopify · BC29-30 · [source at 3bad7a4e](https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Apps/W1/Shopify/app/src/Document%20Links/Interfaces/ShpfyIOpenBCDocument.Interface.al) · facts from BC29
 
 ## Procedures
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-22T01:00:28.230Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -403,6 +403,7 @@ links:
     - change/bcapps/13507
     - change/bcapps/13508
     - change/bcapps/14471
+    - change/bcapps/14537
     - change/bcapps/8698
     - change/bcapps/8874
     - change/bcapps/9401
@@ -567,6 +568,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13507 [E-Document] Add AKV switch for PA-related LLM calls](../../changes/bcapps/13507.md) (code change): "E-Document AI processing now supports switching between LLM models for PA-related calls"
 - [#13508 [E-Document] Add AKV switch for PA LLM calls (29.x)](../../changes/bcapps/13508.md) (code change): "E-Document AI processing now supports switching between different LLM models for PA-related calls"
 - [#14471 Fix incoming document attachment overview Line No. type](../../changes/bcapps/14471.md) (code change): "incoming document attachment overview table is changed"
+- [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../../changes/bcapps/14537.md) (code change): "Fixed a unit code resolution error in PEPPOL e-invoicing when posting subscription"
 - [#8698 [E-Documents Core] [Peppol] - Enabling EDI capabilities with E-Documents. PEPPOL Order Response Message Handling](../../changes/bcapps/8698.md) (code change): "Enabling EDI capabilities with E-Documents. PEPPOL Order Response"
 - [#8874 [Field Service Integration] Rounding error on Service Line quantity write-back for Item-type service lines with non-divisible durations](../../changes/bcapps/8874.md) (code change): "Field Service are now properly rounded before validation"
 - [#9401 Fix Incoming Documents default processed filter](../../changes/bcapps/9401.md) (code change): "Incoming Documents page now defaults to showing only unprocessed records"

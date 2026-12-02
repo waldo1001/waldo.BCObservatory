@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance
 type: topic
 title: Indexing data for performance
-summary: Indexing data for performance in AL covers SumIndexField Technology (SIFT) and Nonclustered Columnstore Indexes (NCCI) for fast sums over numeric columns. It answers questions about how each works with SQL Server, performance and maintenance trade-offs, tuning and tracing, and migrating from SIFT to NCCI.
+summary: Indexing data for performance covers SumIndexField Technology (SIFT) and Nonclustered Columnstore Indexes (NCCI) in Business Central. It answers questions about fast sum calculations on numeric columns, FlowField optimization, SIFT maintenance costs, NCCI evaluation, tuning and tracing in SQL Server, and migrating from SIFT to NCCI.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:20:50.803Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 79fcdfd77273e7182b617c5fdda03b436274953bd0a83b78ce3c1d11f89cac6a
+  input_hash: 53690057a4e5507f9059c6fc0f8c63dc2a99bdaa42ef7a893d647f573684871c
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-migrating-from-sift-to-ncci
@@ -42,7 +42,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance
     title: Nonclustered Columnstore Indexes (NCCI) and Performance
-    date: "2022-01-28"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -54,16 +54,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance
-    title: SIFT and Performance
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server
+    title: SIFT and SQL Server
     date: "2021-04-01"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server
-    title: SIFT and SQL Server
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance
+    title: SIFT Index Performance and Maintenance
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -88,8 +88,8 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-overview
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-and-sql-server
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-technology
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-tuning-and-tracing
   objects: []
@@ -136,34 +136,38 @@ narrative: generated
 
 # Indexing data for performance
 
-> Indexing data for performance in AL covers SumIndexField Technology (SIFT) and Nonclustered Columnstore Indexes (NCCI) for fast sums over numeric columns. It answers questions about how each works with SQL Server, performance and maintenance trade-offs, tuning and tracing, and migrating from SIFT to NCCI.
+> Indexing data for performance covers SumIndexField Technology (SIFT) and Nonclustered Columnstore Indexes (NCCI) in Business Central. It answers questions about fast sum calculations on numeric columns, FlowField optimization, SIFT maintenance costs, NCCI evaluation, tuning and tracing in SQL Server, and migrating from SIFT to NCCI.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Indexing data for performance · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Indexing data for performance · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section deals with two ways to speed up sum calculations on large tables, which matter for FlowFields and queries. SIFT uses SumIndexFields tied to keys and implemented as indexed views in SQL Server. NCCI uses the SQL Server nonclustered columnstore index feature, for analytical queries, with lower maintenance overhead and less database locking than SIFT keys.
+This section describes two ways to speed up aggregate calculations, such as sums behind FlowFields, on large tables. SIFT uses SumIndexFields tied to keys, which SQL Server implements as indexed views. NCCI uses the SQL Server nonclustered columnstore feature for analytical queries and is presented as having lower maintenance overhead and less database locking than SIFT keys.
+
+The pages fit together in two tracks. The SIFT track includes the SIFT overview, SIFT and SQL Server, SIFT Index Performance and Maintenance, and Tuning and Tracing. The NCCI track includes the NCCI overview, NCCI and SQL Server, NCCI and Performance, NCCI Tuning and Tracing, and the migration guide.
+
+Start with the SIFT and NCCI overview pages to understand the two approaches. Then read the performance pages to weigh costs and benefits. Use the migration page when you want to replace SIFT indexes on custom tables with NCCI.
 
 ## Key points
 
-- SIFT keys create indexed views in SQL Server that use GROUP BY to speed up aggregates on numeric columns.
-- SIFT has a maintenance cost, and the MaintainSIFTIndex property is a factor in managing that cost.
-- SIFT performance depends on index design and field positioning, and should be tested.
-- For tuning and tracing, SQL Server tools such as the profiler help measure SIFT overhead and decide whether to combine SIFT keys. NCCI has its own tuning and tracing guidance with SQL Server tracing and columnstore index maintenance.
-- NCCI supports fast sums on decimal, integer and biginteger columns, and helps FlowFields and query performance.
-- NCCI in Business Central excludes BLOB fields and reduces database locking compared to SIFT keys.
-- Assess whether an NCCI is needed and choose its fields carefully. Consider disabling SIFT indexes, and test performance after any change to the NCCI structure.
-- A migration page explains when and how to replace SIFT indexes with NCCI on custom tables to reduce maintenance overhead and improve query performance.
+- SIFT uses SumIndexFields on keys, backed by SQL Server indexed views with GROUP BY, to speed up sums on numeric columns and FlowFields.
+- Each maintained SIFT index adds update costs and can cause locking conflicts, so design keys and fields around actual query filters.
+- The MaintainSIFTIndex property controls whether a SIFT index is maintained, and it is part of the SIFT tuning guidance.
+- SIFT indexes also help Count and Average FlowField calculations.
+- NCCIs speed up sums on decimal, integer, and biginteger columns in large tables.
+- NCCI in Business Central uses the SQL Server feature for analytical queries, excludes BLOBs, and reduces locking and maintenance compared with SIFT keys.
+- Evaluate NCCI effectiveness and test the workload for performance regressions before changing configuration.
+- SQL Server tools such as the profiler support tuning and tracing for both SIFT and NCCI.
 
 ## Learn pages
 
 - [Migrating from SIFT to Nonclustered Columnstore Indexes (NCCIs)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-migrating-from-sift-to-ncci): Explains how you can change from using SIFT keys to nonclustered columnstore indexes in Business Central tables.
 - [NCCI Tuning and Tracing](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-tuning-and-tracing): Explains how to tune and trace nonclustered columnstore indexes in Business Central.
 - [Nonclustered Columnstore Indexes (NCCI)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-overview): Provides an introduction to nonclustered columnstore indexes in Business Central.
-- [Nonclustered Columnstore Indexes (NCCI) and Performance](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance): This article looks at the factors you must take into consideration when you deal with nonclustered columnstore indexes and performance.
+- [Nonclustered Columnstore Indexes (NCCI) and Performance](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance): Evaluate nonclustered columnstore index performance in Business Central, choose indexed fields, and test the tradeoffs before replacing SIFT indexes.
 - [Nonclustered Columnstore Indexes (NCCIs) and SQL Server](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-and-sql-server): Explains how nonclustered columnstore indexes in Business Central tables work with SQL Server.
-- [SIFT and Performance](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance): This article looks at the factors you must take into consideration when you deal with SIFT and performance.
 - [SIFT and SQL Server](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server): Explains how SIFT in Business Central tables work with SQL Server.
+- [SIFT Index Performance and Maintenance](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance): Plan SIFT indexes to balance fast FlowField calculations against write costs, choose useful key fields, and test the performance of your changes.
 - [SumIndexField Technology (SIFT)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-technology): Provides an introduction to SIFT indexes in Business Central.
 - [Tuning and Tracing](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-tuning-and-tracing): Explains how to tune and trace SIFT indexes in Business Central.
 

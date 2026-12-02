@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.022091
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-02T01:08:55.426Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: key points do not mention item references or the availability views (by event, period, location, BOM level, variant), though the overview names them.",
+      "Minor: blocking can also apply to all transactions and supports return orders; general ledger reconciliation from 'Managing inventory' is not mentioned. Omissions only, no errors."
+    ],
+    "input_hash": "5630ed2be8624893a9e843bcc50a74c852e2ae001458699a5efdb767588ea551",
+    "cost_usd": 0.0544392
   }
 }

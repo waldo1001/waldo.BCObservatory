@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/get-started/marketplace-validation
 type: topic
 title: Marketplace validation
-summary: Marketplace validation covers how partners prepare, validate and market Business Central apps for AppSource. It answers questions about the technical validation checklist, validation telemetry in Application Insights, breaking changes validation, and landing page and video guidance.
+summary: Marketplace validation covers how Business Central apps are checked before and after submission to AppSource. It answers questions about the technical validation checklist, validation FAQs, Application Insights telemetry for submission and breaking-changes validation, and marketing guidance (landing pages, videos).
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.062Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: d9aa52bd88c818699dc79ee5ad96bfff7e33dcaa3378a4ad56a5b90ce4bdd9d2
+  input_hash: d123eb7ddd70917b66730b1b49ccf962006474cc3122a5d5665e726d82e3cccc
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-app-validation-trace
@@ -29,6 +29,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace
     title: Analyzing Marketplace Submission Validation Telemetry
     date: "2026-11-23"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
+    title: Business Central Technical Validation FAQ
+    date: "2026-11-10"
     commit: null
     t: null
     quote: null
@@ -55,15 +62,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission
-    title: Technical validation checklist
-    date: "2025-01-30"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
-    title: Technical validation FAQ
-    date: "2025-02-19"
+    title: Technical Validation Checklist
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -71,11 +71,11 @@ links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-app-validation-trace
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-how-to-create-sales-landing-page
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-how-to-make-compelling-videos
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-checklist-marketing
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
   objects: []
   features: []
   topics:
@@ -108,28 +108,25 @@ narrative: generated
 
 # Marketplace validation
 
-> Marketplace validation covers how partners prepare, validate and market Business Central apps for AppSource. It answers questions about the technical validation checklist, validation telemetry in Application Insights, breaking changes validation, and landing page and video guidance.
+> Marketplace validation covers how Business Central apps are checked before and after submission to AppSource. It answers questions about the technical validation checklist, validation FAQs, Application Insights telemetry for submission and breaking-changes validation, and marketing guidance (landing pages, videos).
 
-Path: [Development](../../development.md) > [Get started](../get-started.md) > Marketplace validation · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Get started](../get-started.md) > Marketplace validation · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for partners who publish Business Central extensions on AppSource. It combines the technical side of getting an app through validation with guidance on presenting the app to customers.
+This section is for partners who publish Business Central apps on Microsoft Marketplace. It explains what technical validation expects from an extension, how to find out why a validation failed, and how to present the app to buyers.
 
-For validation, start with the technical validation checklist. It lists the mandatory requirements before submission and explains self-validation with BcContainerHelper and AppSourceCop analysis. The technical validation FAQ answers common questions on the process, app identity, code-signing and Application Insights. Two telemetry pages then help you monitor and troubleshoot: one for submission validation and one for breaking changes validation against upcoming Business Central releases.
-
-The remaining two pages are about marketing. They give best practices for building a sales landing page and for making videos aimed at different personas.
+Start with the Technical Validation Checklist to confirm the extension meets requirements before submission, then use the Technical Validation FAQ for questions on app identity, code signing, naming, previews and support channels. Two telemetry pages explain how to read Application Insights traces: one for submission validation and one for breaking-changes validation against upcoming Business Central releases. Two further pages give best practices for sales landing pages and marketing videos.
 
 ## Key points
 
-- The technical validation checklist sets mandatory requirements before Marketplace submission, including manifest validation, affix registration, digital code signing, permission sets and extension publishing.
-- Partners can self-validate using BcContainerHelper and AppSourceCop analysis before submitting.
-- Submission validation telemetry uses Application Insights traces to show validation phases, diagnostic events and submission failures. The page mentions 2021 release wave 1 and version 18.4.
-- Validation covers version and country-region checks, extension validation and AL compiler integration.
-- Breaking changes validation telemetry shows when an AppSource app fails validation against upcoming Business Central releases.
-- The technical validation FAQ covers app identity, code-signing, Azure Application Insights, app previews and marketplace offers.
-- The landing page guide covers layout, headline copy, pain-based messaging, benefits, testimonials and video demonstrations.
-- The video guide describes why, how and what videos and customer testimony, with a structure built around benefits, pain points and call to action.
+- The Technical Validation Checklist covers app.json mandatory properties, digital signing, ApplicationArea requirements, permission set export, upgrade code and AppSourceCop compliance (2022 release wave 2).
+- The Technical Validation FAQ answers questions on the validation process, app identity, code-signing, Azure Application Insights, app previews, naming and affixes, and support.
+- Submission validation telemetry uses Application Insights traces to show validation phases and diagnostic events, including version and country-region validation, extension validation, AL compiler integration and the AppSourceCop analyzer (2021 release wave 1, version 18.4).
+- Breaking changes validation telemetry helps partners detect when their AppSource apps fail validation against upcoming Business Central releases.
+- Telemetry traces support debugging of failed submissions and tracking of the validation flow.
+- The landing page guidance covers layout, headline copy, pain-based messaging, benefits, testimonials, video and call to action.
+- The video guidance describes why, how and what videos plus customer testimony, with a structure built around benefits, pain points and call to action for different personas.
 
 ## Learn pages
 
@@ -148,11 +145,11 @@ The remaining two pages are about marketing. They give best practices for buildi
   - Validation results can be reused across versions or regions to reduce validation time
   - Prerequisite: Extensions must be set up to emit telemetry to Application Insights for analysis
   - Review technical validation checklist before submitting to reduce Marketplace validation failure risk
+- [Business Central Technical Validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq): Find answers about technical validation, app identity, previews, offers, and support channels when submitting Business Central apps to Marketplace.
 - [How to create an effective sales landing page](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-how-to-create-sales-landing-page): Guideline on creating an effective Sales Landing page for your app
 - [How to make compelling videos](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-how-to-make-compelling-videos): How to make compelling videos to market your app
 - [Marketing Validation Checklist](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-checklist-marketing): The marketing checklist for validation of Business Central apps
-- [Technical validation checklist](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission): Describes the steps you must go through to successfully submit your app to Marketplace using AppSourceCop for Business Central.
-- [Technical validation FAQ](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq): Describes the most common questions when submitting your app to Marketplace for Business Central.
+- [Technical Validation Checklist](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission): Check technical requirements and validate your Business Central extension with AppSourceCop and BcContainerHelper before submitting it to Marketplace.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-02T01:08:56.664Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -353,7 +353,7 @@ narrative: generated
 
 > Earlier-version upgrade documentation for Business Central on-premises, with one subtopic per release from spring 2019 (v.14) to 2024 release wave 1 (version 24). It answers which upgrade path applies from a given source version, how to install updates, and how to convert C/AL to AL, move tables between extensions and handle permission and report changes.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Earlier versions · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Earlier versions · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -537,7 +537,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13228 [Master]-Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13228.md) (code change): "Fixes inconsistent syncing of On Hold and document dispute status"
 - [#13396 [main] Purchase invoice fails with "quantity larger than item ledger entry" after partial invoicing of multiple receipts with non-base UoM and Qty. Rounding Precision = 1](../../../../changes/bcapps/13396.md) (code change): "partial purchase invoices with non-base units of measure and quantity rounding"
 - [#13467 [29.x[All-e]Payment Discount with Prices Incl. VAT provides unexpected results in the Spanish version](../../../../changes/bcapps/13467.md) (code change): "Payment discounts now correctly reflected in sales and purchase totals"
-- [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../../../../changes/bcapps/13479.md) (code change): "canceling a posted purchase invoice could fail or reverse item charges incorrectly"
+- [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../../../../changes/bcapps/13479.md) (code change): "Canceling a posted purchase invoice fails or misallocates item charges"
 - [#13613 [main] Incorrect Additional Currency Base and Additional Currency Amount calculation in VAT/GST Entries when Line Discount is applied on Sales Invoice in the Australian version](../../../../changes/bcapps/13613.md) (code change): "Corrects Additional Currency Base and Additional Currency Amount calculations when line discounts are applied"
 - [#13676 [29.X]-Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13676.md) (code change): "Fixes inconsistent On Hold and document synchronization behaviour tied to the dispute status on vendor ledger entries"
 - [#9133 [Master]-Project consumption: partial invoicing of non-inventory items posts negative adjustment value entry to wrong Item Ledger Entry](../../../../changes/bcapps/9133.md) (code change): "Partial invoicing of non-inventory items consumed on a project"

@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2ff4b72a6440b21490208d925994d38631dad674
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/reporting/currreport-skip-current-trigger-and-later-triggers.md
     title: "microsoft/BCQuality: CurrReport.Skip: separate current-trigger exit from later triggers"
     date: "2026-11-04"
-    commit: 58071eb12e62e689492d155fa88afcbf0246a689
+    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
     t: null
     quote: null
 links:
@@ -100,4 +100,4 @@ Claiming that an increment after a direct `Skip()` must run for the skipped reco
 
 ---
 
-From microsoft/BCQuality at 58071eb, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

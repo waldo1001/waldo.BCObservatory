@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
 type: topic
 title: Tables and data
-summary: Tables and data in AL covers how to define Business Central tables, read and modify records, use queries, FlowFields, indexing (SIFT and NCCI), streaming, and XMLport or Excel import and export. It also covers number sequences and DataTransfer for bulk moves. It answers syntax, performance, and how-to questions.
+summary: Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields, indexing (SIFT and NCCI), streaming, and import/export with XMLports and Excel. It also covers number sequences and DataTransfer for bulk data moves. It answers syntax, property, and performance questions.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T21:13:11.932Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 85a14c8be6ab10dcd427003a46989f74a71a7257891bb7859bac91699e53a874
+  input_hash: 0ed0e71200fca2acb1e8f8df279468d815f51895b7e675190aa0ebbd6d83ceab
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns
@@ -189,7 +189,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance
     title: Nonclustered Columnstore Indexes (NCCI) and Performance
-    date: "2022-01-28"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -250,16 +250,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance
-    title: SIFT and Performance
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server
+    title: SIFT and SQL Server
     date: "2021-04-01"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server
-    title: SIFT and SQL Server
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance
+    title: SIFT Index Performance and Maintenance
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -416,28 +416,28 @@ narrative: generated
 
 # Tables and data
 
-> Tables and data in AL covers how to define Business Central tables, read and modify records, use queries, FlowFields, indexing (SIFT and NCCI), streaming, and XMLport or Excel import and export. It also covers number sequences and DataTransfer for bulk moves. It answers syntax, performance, and how-to questions.
+> Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields, indexing (SIFT and NCCI), streaming, and import/export with XMLports and Excel. It also covers number sequences and DataTransfer for bulk data moves. It answers syntax, property, and performance questions.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is the AL reference for working with data in Business Central. It starts with table structure (objects, fields, keys, triggers, extensions, relationships) and moves through reading and modifying records, Query objects, and FlowFields and FlowFilters for calculated values that are not stored.
+This section is the AL reference for working with data in Business Central. It starts with table structure (table objects, fields, keys, triggers, table extensions, relationships) and then moves to the operations on records: reading (Get, Find, FindSet, partial records, isolation levels) and modifying (Insert, Modify, Delete, Truncate, temporary and virtual tables).
 
-Performance topics sit in their own subtopics. Reading data covers Get, Find, FindSet, partial records, isolation levels, and read scale-out. Indexing covers SIFT and NCCI, including tuning, tracing, and migrating from SIFT to NCCI. Importing and exporting covers XMLport objects and Excel Buffer exports. A Streaming data subtopic is also listed.
+Further subtopics cover Query objects, FlowFields and FlowFilters for calculated values, and indexing for performance with SIFT and NCCI. Other subtopics cover streaming data and importing or exporting data with XMLports and the Excel Buffer table.
 
-The section's own two pages cover number sequences and DataTransfer. Number sequences use SQL Server sequences and allow gaps without blocking, unlike number series. DataTransfer does bulk copying between tables during upgrade and install. To begin, read Defining table structures, then Reading data and Modifying data. Go to the indexing and DataTransfer pages when performance matters.
+Two pages sit directly in this hub. Number sequences use SQL Server sequences to generate numeric identifiers, and they allow gaps and avoid blocking, unlike number series. DataTransfer does bulk copying between SQL-based tables during upgrade and install, and it is much faster than row-by-row record operations. Start with Defining table structures, then Reading data and Modifying data.
 
 ## Key points
 
-- Defining table structures covers the table object, fields, keys, triggers, system fields, table extensions, relationships, tooltips, and optimized text search.
-- Modifying data covers Insert, Modify, Delete and Truncate, temporary tables, virtual tables (Date, Integer), media on records, filter pages, Dataverse table properties, and keeping test data between publishes.
+- Defining table structures covers table objects, fields, keys, triggers, system fields, table extensions, relationships, tooltips, and optimized text search.
 - Reading data covers Get, Find, FindSet and Next, partial records, record isolation levels, SQL performance of database methods, and read scale-out.
-- Query objects define dataitems and columns, joins, filters, aggregates, and date parts, and their results can be read in code.
-- FlowFields and FlowFilters are virtual fields that calculate values at runtime using CalcFormula, with no data stored.
-- SIFT and NCCI speed up sums over numeric columns, with trade-offs in performance and maintenance, and a migration path from SIFT to NCCI.
-- Number sequences use SQL Server sequences (NumberSequence type with Insert, Delete, Next, Current, Exists). They allow gaps and are non-blocking, unlike number series.
-- DataTransfer bulk-copies data between SQL-based tables during upgrade and install (CopyRows, CopyFields, AddJoin, and others), and is faster than row-by-row record operations. It is listed under 2022 release wave 2.
+- Modifying data covers Insert, Modify, Delete, Truncate, temporary tables, virtual tables (Date, Integer), media on records, filter pages, and Dataverse table properties.
+- Query objects define dataitems and columns, joins, filters, aggregates, and date parts, and can be read in code instead of using record variables.
+- FlowFields and FlowFilters calculate values dynamically without storing data, using CalcFormula and runtime filters.
+- SIFT speeds up sums on numeric columns and FlowFields but has maintenance costs. NCCI can be evaluated and tuned, and there is guidance on migrating from SIFT to NCCI.
+- Number sequences use the NumberSequence data type (Insert, Delete, Next, Current, Exists) and suit non-continuous numbering where performance matters.
+- DataTransfer (CopyRows, CopyFields, SetTables, AddFieldValue, AddConstantValue, AddJoin) does bulk transfers during upgrade and install, listed under 2022 release wave 2.
 
 ## Subtopics
 

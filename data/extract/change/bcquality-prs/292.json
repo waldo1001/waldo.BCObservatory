@@ -4,13 +4,13 @@
   "title": "Refactor review fixtures into article-local registrations",
   "repo": "microsoft/BCQuality",
   "systems_joined": [],
-  "summary": "Review fixtures are now registered locally within article markdown files instead of centrally, reducing maintenance of a single shared array while preserving all existing cases, contexts, and scoring behavior.",
+  "summary": "Review fixtures can now be registered in article-local JSON files next to the central manifest, so independent pairs and deployment contexts no longer need edits to one shared array. One existing workflow pair moves to the new format, and all 345 cases, IDs, contexts and scoring stay the same.",
   "key_points": [
-    "Review fixture registrations moved from central JSON array to article-local markdown registrations",
-    "All 345 existing test cases and 172 covered pairs preserved with stable case IDs",
-    "Scoring, context isolation, and strict control checks remain unchanged",
-    "One existing workflow pair moved to exercise new registration format",
-    "PowerShell tooling updated to read and validate fixture manifests from article sources"
+    "Adds article-local JSON fixture registrations alongside the legacy central manifest",
+    "Moves one existing workflow pair to the new format without adding coverage",
+    "Keeps all 345 cases, stable case IDs, ordering, strict scoring and context isolation",
+    "New Read-ReviewFixtureManifest.ps1 builds the effective manifest; changed-path checks also cover renamed registration paths",
+    "Data-modeling review routing scope is soft-wrapped without changing its wording"
   ],
   "change_kind": "refactor",
   "behavior_change": false,

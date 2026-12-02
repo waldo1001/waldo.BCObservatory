@@ -1,45 +1,45 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 30893,
+  "pages": 30904,
   "shards": [
     {
-      "file": "pages-hubs-7d96285e3c23.json",
+      "file": "pages-hubs-1d2a893216cf.json",
       "count": 1470,
-      "sha256": "7d96285e3c230d6e7c230ef678a70902ac0128a7e7cfc787d5086dd67628489f",
+      "sha256": "1d2a893216cfd638b20ab416f2e8f4cdd17d08d519bcc3b827865506883ba6ce",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-8741fb836dcc.json",
-      "count": 3466,
-      "sha256": "8741fb836dccecf3d89c500d0611dd873d144f2b08bf8530bf391a70745339ae",
+      "file": "pages-media-f23bbfaaa6c7.json",
+      "count": 3477,
+      "sha256": "f23bbfaaa6c71a800f44eb5486331c19735fb64219b94a4ae487312bd1dad1c5",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-2877e5de98b9.json",
+      "file": "pages-objects-1-e55e6e64a499.json",
       "count": 14434,
-      "sha256": "2877e5de98b9356359d5b62e4387dedae1b0655ff11825acf06d0d48f343d707",
+      "sha256": "e55e6e64a499ffefcd66f781494329c84120fa0eea2a1e08146a842b98e38863",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-13bba53e834c.json",
+      "file": "pages-objects-2-f0e2a575824e.json",
       "count": 11523,
-      "sha256": "13bba53e834c88d1e55eb5aef56cc01796fe7983212b75f409ea1b32bb659338",
+      "sha256": "f0e2a575824e2a561ea5ce0feef1dcda18ed4f79a8c2e6e9d0423ff3bc482688",
       "kind": "objects"
     }
   ],
   "learn": {
-    "file": "learn-117eb66de181.json",
+    "file": "learn-0b7ed33f4c9e.json",
     "count": 8057,
-    "sha256": "117eb66de181fc389f69ff81d3f91c0111bac233600617f4ae23c90944b4b217"
+    "sha256": "0b7ed33f4c9e588ed4bc88e3411611c79a6a624fcdc83e5d97026173f9f411d7"
   },
   "learn_facts": {
-    "file": "learn-facts-0479aa02e252.json",
+    "file": "learn-facts-06f782695b57.json",
     "count": 265,
-    "sha256": "0479aa02e25261267aface9f0445038c6633dacfb5668ea09721db7a15827fec"
+    "sha256": "06f782695b57b9e1859c6e5159610d5ad83b86acd38be05cb3cac4975f259242"
   },
   "by_type": {
     "app": 98,
-    "change": 1656,
+    "change": 1667,
     "digest": 12,
     "feature": 134,
     "guideline": 488,

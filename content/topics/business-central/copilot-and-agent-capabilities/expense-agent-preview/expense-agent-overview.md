@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.171Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,6 +92,7 @@ links:
     - change/bcapps/14492
     - change/bcapps/14541
     - change/bcapps/14598
+    - change/bcapps/14706
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -167,6 +168,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14492 [Main] Expense Agent: register the Copilot capability as generally available](../../../../changes/bcapps/14492.md) (code change): "Expense Agent Copilot capability is now registered as Generally Available"
 - [#14541 [Expense Agent] Send company scope header on company-bound requests](../../../../changes/bcapps/14541.md) (code change): "Expense Agent now sends an X-ERP-Scope header on company-bound requests"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../../changes/bcapps/14598.md) (code change): "receipts can be matched, attached, and their extracted data applied to expenses"
+- [#14706 [main] Clarify Expense Agent evaluation wording](../../../../changes/bcapps/14706.md) (code change): "Expense Agent setup wizard now clarifies that the evaluation is experimental"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../../videos/4TE8uwIi91k.md) (video): "Receipt scanning with auto capture; Bulk receipt upload; Mileage expense creation"

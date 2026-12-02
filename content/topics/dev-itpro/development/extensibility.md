@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.715Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -125,8 +125,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-errors-recommendations
-    title: Extending error messages with recommendations
-    date: "2025-11-17"
+    title: Extending Error Messages with Recommendations
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -154,7 +154,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
     title: Extending Shopify
-    date: "2026-09-03"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
@@ -188,8 +188,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-object-overview
-    title: Extension objects overview
-    date: "2024-03-11"
+    title: Extension Objects Overview in AL
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -238,14 +238,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object
     title: Permission Set Extension Object
-    date: "2025-06-02"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publish-code-customization
-    title: Publishing a code-customized Base Application
-    date: "2021-04-01"
+    title: Publishing a Code-Customized Base Application
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -406,7 +406,7 @@ Start with the Extensibility overview, then the extension objects overview. Move
 ## More Learn pages
 
 - [Extensibility overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extensibility-overview): How you can extend functionality in Dynamics 365 Business Central.
-- [Extension objects overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-object-overview): Get an overview of the extension objects you can create in AL for Business Central.
+- [Extension Objects Overview in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-object-overview): Explore AL extension objects for Business Central, choose how to extend existing objects, and understand extensibility defaults and requirements.
 - [Get started with modules](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-getting-started): Provides an overview of what you need to work with modules in the System Application.
 
 ## Videos, posts and code changes

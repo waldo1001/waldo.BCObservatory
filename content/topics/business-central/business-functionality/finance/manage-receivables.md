@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -255,6 +255,8 @@ links:
     - change/bcapps/13336
     - change/bcapps/13601
     - change/bcapps/13861
+    - change/bcapps/14575
+    - change/bcapps/14676
     - change/bcapps/9089
     - change/bcapps/9195
     - change/bcapps/9282
@@ -421,6 +423,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13336 [master] Create Reminders fails with "There is no Reminder Line within the filter" when all overdue entries are On Hold (new communication texts)](../../../../changes/bcapps/13336.md) (code change): "Create Reminders fails with "There is no Reminder Line within the filter" when all overdue entries are On Hold"
 - [#13601 Fixes #8840: Fix TryGetDictionaryValueFromKey in Customer Statistics FactBox](../../../../changes/bcapps/13601.md) (code change): "Fixed TryGetDictionaryValueFromKey method in the Customer Statistics FactBox"
 - [#13861 [Master]- Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13861.md) (code change): "Adds missing dispute status code for on hold and document synchronization"
+- [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../../../../changes/bcapps/14575.md) (code change): "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT"
+- [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "Customer, vendor, ledger entry and General Ledger Setup tables change"
 - [#9195 Fix Aged Accounts Receivable (Report 120) performance on large ledger history](../../../../changes/bcapps/9195.md) (code change): "Aged Accounts Receivable report (Report 120) now reads only the four columns"
 - [#9282 [Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.](../../../../changes/bcapps/9282.md) (code change): "Contact history descriptions in reminder automation now display the registered reminder number"

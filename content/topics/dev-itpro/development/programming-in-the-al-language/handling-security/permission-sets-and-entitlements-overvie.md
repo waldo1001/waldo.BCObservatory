@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie
 type: topic
 title: Permission sets and entitlements overview
-summary: "Permission sets and entitlements in Business Central AL development: how to define, compose, extend, export and upgrade permission sets, how entitlements tie licenses to objects, and how to use inherent permissions. It also covers permission-related telemetry. Use it for questions on AL permission objects and on diagnosing permission errors."
+summary: "Permission sets and entitlements in Business Central AL development: defining permission set and entitlement objects, composing and extending permission sets, setting object permissions, inherent permissions, exporting to XML, upgrading to AL-based permissions, and monitoring permission telemetry. It answers how-to and troubleshooting questions on access control."
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.928Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a0139fde23bbbda7f1f192751153a6f88d0811dd65daee4eae9f720d0ce30e41
+  input_hash: ab41fdfc8f56d677bc434fdf0d9a3740b6d99bd32a438d05288099e5fbfdcbd8
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/api/dynamics_permissionset_get
@@ -49,7 +49,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-composing
     title: Composing Permission Sets from Other Permission Sets
-    date: "2024-11-21"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -69,8 +69,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-permission-sets
-    title: Export Permission Sets to XML
-    date: "2025-01-10"
+    title: Export Permission Sets to XML Files
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -84,7 +84,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object
     title: Permission Set Extension Object
-    date: "2025-06-02"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -169,28 +169,28 @@ narrative: generated
 
 # Permission sets and entitlements overview
 
-> Permission sets and entitlements in Business Central AL development: how to define, compose, extend, export and upgrade permission sets, how entitlements tie licenses to objects, and how to use inherent permissions. It also covers permission-related telemetry. Use it for questions on AL permission objects and on diagnosing permission errors.
+> Permission sets and entitlements in Business Central AL development: defining permission set and entitlement objects, composing and extending permission sets, setting object permissions, inherent permissions, exporting to XML, upgrading to AL-based permissions, and monitoring permission telemetry. It answers how-to and troubleshooting questions on access control.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Handling security](../handling-security.md) > Permission sets and entitlements overview · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Handling security](../handling-security.md) > Permission sets and entitlements overview · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the AL-based security model. Entitlements define which objects a customer can use based on purchased licenses or Microsoft Entra roles. Permissions are assigned by administrators, and permission sets group them logically. The pages explain the concepts and the AL objects: permission set, permission set extension and entitlement.
+This section covers how access is controlled in Business Central from the AL developer's side. Entitlements give access based on purchased licenses or Microsoft Entra roles. Permissions are assigned by administrators. Permission sets group permissions logically. The "Entitlements and permission sets overview" page explains these terms and is the best starting point.
 
-Several pages cover how to build permissions. You assign read, insert, modify, delete and execute permissions on objects, directly or indirectly. You can compose sets from other sets with included and excluded permission sets. Extensions can add permissions to existing sets. Inherent permissions give specific AL methods temporary elevated access without changing user permission sets. Other pages cover exporting permission sets to XML and upgrading from legacy data-based permissions to AL object-based permissions.
+Next come the building blocks. The Permission set object and the page on composing permission sets cover the Permissions, Assignable, IncludedPermissionSets and ExcludedPermissionSets properties. The Permission Set Extension object adds permissions to existing sets from an extension. The Permissions on Objects page explains direct and indirect permissions and the abbreviations. The Entitlement object page covers entitlements for licensing and Marketplace apps. Inherent Permissions lets specific AL methods run with temporary elevated rights.
 
-Three telemetry pages cover monitoring: permission changes, permission errors and dependency cycles. Start with "Entitlements and permission sets overview" for the concepts, then "Permission set object" and "Permissions on Objects" for practical authoring.
+Operational pages cover moving and monitoring permissions. These are exporting permission sets to XML, upgrading from legacy data-based permissions to AL object-based permissions, and three telemetry pages. The telemetry pages cover permission changes, permission errors (RT0031) and dependency cycles (RT0032).
 
 ## Key points
 
 - Entitlements are license-based access, permissions are assigned by administrators, and permission sets are logical groups of permissions.
-- The permission set object has Assignable, Permissions, IncludedPermissionSets and ExcludedPermissionSets properties. Nonassignable sets can be used as building blocks.
-- Permission set extension objects add permissions to existing sets and apply automatically when the extension is installed.
-- Entitlement objects (documented for 2023 release wave 2) support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and support transactability for Marketplace apps.
-- Permissions on objects can be direct or indirect, and the page lists permission abbreviations and wildcards.
-- The inherentpermissions attribute grants temporary read, write or execute rights to specific AL methods or events without changing user permission sets.
-- Upgrading from legacy data-based permissions to AL object-based permissions relates to versions 18 and 19 and to upgrades from versions before 18.0. It involves identifying customizations and creating new AL objects.
-- Telemetry covers permission changes (version 17.2), permission errors (RT0031) and permission dependency cycles (RT0032). The changes and errors pages include KQL samples for analysis.
+- AL permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets, with the Assignable property controlling whether they can be assigned.
+- Permission set extension objects add permissions to existing sets and apply automatically on install and removal on uninstall.
+- Permissions on objects use read, insert, modify, delete and execute levels, with direct and indirect permissions and wildcard support.
+- The inherentpermissions attribute grants temporary permissions to specific AL methods or events without changing user permission sets.
+- Entitlement objects (2023 release wave 2) support role-based, per-user plan, unlicensed, Entra group and application scope entitlements, and Marketplace app monetization.
+- Permission sets can be exported to XML from the Permission Sets page or with the VS Code command AL: Generate permission set as XML file.
+- Upgrading from versions before 18.0 means moving legacy data-based permissions to AL object-based permission set and extension objects.
 
 ## Learn pages
 
@@ -212,12 +212,12 @@ Three telemetry pages cover monitoring: permission changes, permission errors an
   - Permission error events capture object ID and name, permission area (System, Entitlement, Company, Object), and permission type required.
   - Error messages include affected AL object type (page, table, etc.), client type, and AL stack trace for investigation.
   - Permission error dimension permissionArea indicates whether error is related to system, entitlement, company, or specific object.
-- [Composing Permission Sets from Other Permission Sets](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-composing): Learn how to create a permission set from one or more existing permission sets in AL code for Business Central.
+- [Composing Permission Sets from Other Permission Sets](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-composing): Compose AL permission sets in Business Central, include or exclude existing permission sets, and understand how direct and indirect permissions combine.
 - [Entitlement object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlement-object): Discover how to define and use entitlement objects in AL for Business Central.
 - [Entitlements and permission sets overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview): Learn about the different built-in methods to control which users can do what so that you can design the Business Central permission sets more precisely.
-- [Export Permission Sets to XML](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-permission-sets): Learn more about exporting permission sets to XML in Business Central.
+- [Export Permission Sets to XML Files](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-permission-sets): Export Business Central permission sets from the client or generate XML in Visual Studio Code, and understand permission values and object type mappings.
 - [Inherent Permissions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-inherent-permissions): Description of how inherent permissions work and the InherentPermissions attribute in AL for Business Central.
-- [Permission Set Extension Object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object): Description of the permission set extension object in AL for Business Central.
+- [Permission Set Extension Object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object): Use AL permission set extension objects in Business Central to add permissions to existing sets and design targeted changes that avoid excess access.
 - [Permission set object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-object): Describes the permission set object, which sets permissions on objects in AL for Business Central.
 - [Permissions on Objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissions-on-database-objects): This article provides an overview of permissions on objects in Business Central.
 - [permissionSet resource type](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/resources/dynamics_permissionset): A permission set object in Dynamics 365 Business Central.

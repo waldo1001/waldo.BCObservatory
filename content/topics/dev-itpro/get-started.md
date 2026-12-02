@@ -11,7 +11,7 @@ review:
   at: "2026-11-26T01:05:31.203Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,6 +63,34 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/help/writing-guide
     title: Authoring guide for Business Central
     date: "2024-06-10"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
+    title: Business Central App Testing FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity
+    title: Business Central Marketplace App Identity FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview
+    title: Business Central Marketplace App Previews FAQ
+    date: "2026-11-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq
+    title: Business Central Technical Validation FAQ
+    date: "2026-11-10"
     commit: null
     t: null
     quote: null
@@ -125,7 +153,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain
     title: Develop and Maintain Marketplace Apps FAQ
-    date: "2025-02-19"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -167,14 +195,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries
     title: FAQ about Library & Dependency Apps in Business Central
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
-    title: FAQ about managing and submitting your Business Central offer
-    date: "2023-12-27"
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -182,13 +203,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data
     title: FAQ about Migrating to Business Central Online
     date: "2026-05-27"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
-    title: FAQ about Testing your Business Central App
-    date: "2022-08-15"
     commit: null
     t: null
     quote: null
@@ -264,8 +278,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq
-    title: Lifecycle of apps and extensions FAQ
-    date: "2021-08-01"
+    title: Lifecycle of Apps and Extensions FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -280,20 +294,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-maintain
     title: Maintain Marketplace apps and per-tenant extensions
     date: "2026-10-23"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-checklist-marketing
-    title: Marketing Validation Checklist
-    date: "2023-09-26"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-marketing-validation-faq
-    title: Marketing validation FAQ
-    date: "2023-09-26"
     commit: null
     t: null
     quote: null

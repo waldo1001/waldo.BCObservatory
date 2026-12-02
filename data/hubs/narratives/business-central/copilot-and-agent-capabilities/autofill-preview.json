@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
-  "input_hash": "d599e4b86c4ea50d5d2bf0d890a2006e021e494045182b10ab567fa5c3718922",
-  "summary": "Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. It answers questions about how autofill works, where suggestions come from, how to accept or reject them, and the responsible AI details such as limitations, data residency and security.",
-  "overview": "Autofill is a Copilot capability, in preview, that proposes values for empty editable fields on card and document pages. Suggestions can come from Business Central data, from AI, or from a web search. Users stay in control and can accept or reject what is suggested.\n\nThe section has two pages. \"Autofill fields with Copilot (preview)\" is the functional guide: it covers how autofill behaves, auto paste from the clipboard, web search suggestions, showing details for a suggestion, and the Keep all button. \"Responsible AI FAQ for Autofill (preview)\" covers capabilities, evaluation methodology, limitations, data residency, security, content filtering, and best practices for reviewing suggestions.\n\nStart with the first page to learn how to use the feature, then read the FAQ before enabling it for users. Both pages refer to version 26.4.",
+  "input_hash": "0160f8539591794e6118ee65c63eb20b14090bcb4ab5fbcbe1bb12f0bee74b0d",
+  "summary": "Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. This section answers how autofill works, where suggestions come from (business data, AI, web search), and how to review them responsibly.",
+  "overview": "Autofill is a Copilot preview feature that proposes values for editable blank fields when you create or change records on card and document pages. Suggestions are based on business data, AI, or web searches, and you decide which ones to accept or discard.\n\nThe section has two pages. The first, \"Autofill fields with Copilot (preview)\", is the how-to: it covers the suggestion experience, auto paste from the clipboard, Bing web search, suggestion details and feedback, FastTab support, and the Keep all button. The second, \"Responsible AI FAQ for Autofill (preview)\", explains capabilities, evaluation, limitations, data residency, security, content filtering, and best practices for reviewing suggestions.\n\nStart with the how-to page to learn the behavior, then read the FAQ before enabling it for users, especially if data handling or web search matters in your organization.",
   "key_points": [
     "Autofill suggests values for editable blank fields on card and document pages.",
-    "Suggestions can come from Business Central data, AI, or web search.",
-    "Users can accept or reject suggestions, use Show details to see more about a suggestion, and use Keep all to accept all of them.",
-    "Auto paste can use clipboard content to suggest values.",
-    "Web search suggestions use Bing Search, as named in the FAQ.",
-    "The feature is in preview and the pages reference version 26.4.",
-    "The Responsible AI FAQ covers evaluation, limitations, data residency, security, and content filtering.",
-    "Review suggestions before keeping them, as the FAQ recommends."
+    "Suggestions can come from business data, AI, or web searches (Bing).",
+    "Users stay in control: accept or discard individual suggestions, or use Keep all to accept them in one step.",
+    "Auto paste can generate suggestions from clipboard content.",
+    "Suggestion details and feedback options are available, and FastTabs are supported.",
+    "The how-to page mentions update 26.4 and update 29; the FAQ refers to version 26.4.",
+    "The Responsible AI FAQ covers limitations, data residency, security, content filtering, and review best practices.",
+    "The feature is in preview."
   ],
   "members_used": 2,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-27T01:04:41.053Z",
+  "at": "2026-12-02T01:08:37.402Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.010003
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.240Z",
-    "verdict": "approve",
-    "issues": [
-      "The key point saying Keep all accepts all suggestions is a reasonable reading of the button name. The source only lists 'Keep all button' and doesn't say what it does.",
-      "The overview tells readers to 'read the FAQ before enabling it for users'. This is editorial advice that the sources don't state, but it does no harm."
-    ],
-    "input_hash": "d599e4b86c4ea50d5d2bf0d890a2006e021e494045182b10ab567fa5c3718922",
-    "cost_usd": null
+    "cost_usd": 0.010027
   }
 }

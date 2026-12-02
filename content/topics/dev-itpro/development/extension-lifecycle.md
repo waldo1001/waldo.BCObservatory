@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.734Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -29,6 +29,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deprecation-guidelines
     title: Best Practices for Deprecation of AL Code
     date: "2024-04-30"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
+    title: Business Central App Testing FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -75,20 +82,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
-    title: FAQ about managing and submitting your Business Central offer
-    date: "2023-12-27"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
-    title: FAQ about Testing your Business Central App
-    date: "2022-08-15"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update
     title: FAQ About Updating Your Business Central App
     date: "2026-11-09"
@@ -104,7 +97,7 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app
-    title: Hotfix a Marketplace app
+    title: Hotfix a Marketplace App in Business Central
     date: "2023-11-14"
     commit: null
     t: null
@@ -125,8 +118,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq
-    title: Lifecycle of apps and extensions FAQ
-    date: "2021-08-01"
+    title: Lifecycle of Apps and Extensions FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -134,6 +127,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-maintain
     title: Maintain Marketplace apps and per-tenant extensions
     date: "2026-10-23"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer
+    title: Manage and Submit Business Central Offers FAQ
+    date: "2026-11-27"
     commit: null
     t: null
     quote: null
@@ -209,8 +209,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages
-    title: Test pages
-    date: "2022-08-12"
+    title: Test Pages for Automated Business Central Tests
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -237,15 +237,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions
-    title: Upgrading Extensions
-    date: "2021-09-17"
+    title: Upgrading Extensions in Business Central
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
     title: Upgrading Marketplace Apps in Production
-    date: "2021-08-19"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -258,8 +258,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-install-code
-    title: Writing extensions installation code
-    date: "2022-02-04"
+    title: Writing Extension Installation Code
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null

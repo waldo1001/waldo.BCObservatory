@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:55:36.135Z"
   flags: []
 generated:
-  at: "2026-11-10T00:14:28.203Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -92,6 +92,11 @@ links:
       label: possibly related
       why: both name Table 27 "Item"
       by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
+      title: Extending Shopify
+      label: possibly related
+      why: names Table 5401 "Item Variant"
+      by: code
     - to: video/mHrY_OI0qNo
       title: "Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)"
       label: possibly related
@@ -99,11 +104,6 @@ links:
       by: code
     - to: video/cZCSi6khZFo
       title: "Introducing: Sales Lines Suggestions with Copilot ( 2024 release wave 1)"
-      label: possibly related
-      why: both name Table 27 "Item"
-      by: code
-    - to: post/aardvarklabs-blog/3118
-      title: Leveraging RecordRef and FieldRef for Dynamic Coding
       label: possibly related
       why: both name Table 27 "Item"
       by: code
@@ -192,9 +192,9 @@ No source states these links: they share an object, a model read them, or a pers
 - [Dynamics 365 Business Central: How to bulk import marketing text to items – Customization](../../posts/yzhums-com/65326.md) — possibly related: both name Table 27 "Item"
 - [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../posts/yzhums-com/65156.md) — possibly related: both name Table 27 "Item"
 - [Dynamics 365 Business Central: Why are the newly added fields in drop-down not displayed? (e.g., adding item Search Description to DropDown fieldgroup)](../../posts/yzhums-com/57334.md) — possibly related: both name Table 27 "Item"
+- [Extending Shopify](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify) — possibly related: names Table 5401 "Item Variant"
 - [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../videos/mHrY_OI0qNo.md) — possibly related: both name Table 27 "Item"
 - [Introducing: Sales Lines Suggestions with Copilot ( 2024 release wave 1)](../../videos/cZCSi6khZFo.md) — possibly related: both name Table 27 "Item"
-- [Leveraging RecordRef and FieldRef for Dynamic Coding](../../posts/aardvarklabs-blog/3118.md) — possibly related: both name Table 27 "Item"
 
 ## Heads up
 

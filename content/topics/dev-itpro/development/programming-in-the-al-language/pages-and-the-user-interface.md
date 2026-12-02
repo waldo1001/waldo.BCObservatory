@@ -12,7 +12,7 @@ review:
   at: "2026-11-12T00:57:39.316Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -331,6 +331,7 @@ links:
     - post/yzhums-com/63942
     - post/yzhums-com/67310
     - post/yzhums-com/68077
+    - post/yzhums-com/69067
     - post/yzhums-com/74975
   guidelines: []
   changes:
@@ -359,7 +360,7 @@ coverage:
   learn: 69
   code: 0
   video: 2
-  blog: 12
+  blog: 13
   guideline: 0
 bc_forms: []
 member_hash: 4b85c5a961bfa013683b351bf15cdd48537c4ed457c3eb55957b8da3fe6729b7
@@ -428,6 +429,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to preview Word (.docx) in web client without downloading (No control add-in and APIs)](../../../../posts/yzhums-com/63942.md) (community post): "preview Word (.docx) files in Business Central 2025 wave 1 without downloading"
 - [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../../posts/yzhums-com/67310.md) (community post): "modify(DefaultSummaryPart) in a page extension or declare it explicitly as a systempart"
 - [Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)](../../../../posts/yzhums-com/68077.md) (community post): "Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs"
+- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../../posts/yzhums-com/69067.md) (community post): "Role Center pages cannot have OnAction triggers and require workarounds"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "Control add-ins are inserted into pages using the usercontrol keyword"
 - [Business Central Under the Hood episode 7: Designing Business Central's UI, From Concept To Code](../../../../videos/ugHFHtSxTlw.md) (video): "ui design; user experience; ux; design process; fluent design language; figma"
 - [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "ToolTip property on page objects; Action tooltip inheritance; Page-level tooltip consistency"

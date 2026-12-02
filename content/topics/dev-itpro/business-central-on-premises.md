@@ -6,12 +6,12 @@ summary: Business Central on-premises covers planning and installing an on-premi
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-02T01:08:53.319Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -340,7 +340,7 @@ narrative: generated
 
 > Business Central on-premises covers planning and installing an on-premises environment, administering servers and integrations, and upgrading from version 14 through version 29. It also has a page on migrating legacy help content to the Business Central format. It answers how-to, upgrade-path and configuration questions.
 
-Path: Business Central on-premises · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Business Central on-premises · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

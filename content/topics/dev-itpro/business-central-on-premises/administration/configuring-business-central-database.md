@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-database
 type: topic
 title: Configuring Business Central database
-summary: "Configuring the Business Central database for on-premises deployments: SQL Server installation considerations, compatibility level, performance tuning, index management, table partitioning, data compression, and read scale-out. It answers setup and tuning questions about the SQL database behind Business Central."
+summary: "Configuring the Business Central database for on-premises deployments: SQL Server installation considerations, performance tuning, compatibility level, index management, table partitioning and compression, and read scale-out. It answers questions about how to set up and tune the SQL database behind Business Central."
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:23:19.662Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-10-26T08:22:02.554Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 90af627c90e253ac752a18a0b71c2e1e91c02473b48ae28f79d07e3347a96e6a
+  input_hash: 8a6ba4bd8718efdf6afdeedf3d4baa610bb7f65f885f471014bb27f0f2344cde
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/database-read-scale-out-configuration
@@ -104,27 +104,27 @@ narrative: generated
 
 # Configuring Business Central database
 
-> Configuring the Business Central database for on-premises deployments: SQL Server installation considerations, compatibility level, performance tuning, index management, table partitioning, data compression, and read scale-out. It answers setup and tuning questions about the SQL database behind Business Central.
+> Configuring the Business Central database for on-premises deployments: SQL Server installation considerations, performance tuning, compatibility level, index management, table partitioning and compression, and read scale-out. It answers questions about how to set up and tune the SQL database behind Business Central.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Configuring Business Central database · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Configuring Business Central database · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how to prepare and tune the SQL Server or Azure SQL database that Business Central uses on-premises. It starts with installation considerations such as disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP settings, statistics management and high availability, for both on-premises and Azure deployments.
+This section covers the SQL Server side of an on-premises Business Central deployment. It starts with installation considerations such as disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP, statistics and high availability, for both on-premises and Azure setups.
 
-The remaining pages cover tuning. One sets the SQL compatibility level to match the server version. The performance guide covers data access, table keys, bulk inserts, queries and monitoring tools. Other pages cover managing index usage per company, using table partitioning and data compression, and configuring read scale-out with read-only replicas.
+The remaining pages deal with tuning and scaling. One page gives an overview of SQL Server performance techniques, including data access patterns, table keys, bulk inserts, AL database methods, query objects, query hints, FlowFields troubleshooting and Query Store monitoring. Separate pages go deeper on setting the compatibility level, table partitioning and data compression, managing index usage per company, and configuring read scale-out with read-only replicas.
 
-A good starting point is the installation considerations page, then the compatibility level page. The performance guide is the overview for tuning, and the other pages go deeper on single techniques.
+A sensible reading order is the installation considerations page, then the compatibility level page, then the performance overview. Move to indexes, partitioning and compression, or read scale-out when a specific performance or storage need arises.
 
 ## Key points
 
-- Installation considerations cover disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP, statistics and high availability.
-- Set the database compatibility level to match the server: 140 for SQL Server 2017, 130 for SQL Server 2016, to enable the latest optimization features.
-- Index usage can be managed per company: view usage statistics and storage size, and turn indexes on or off, including off for all companies.
-- Disabling nonessential indexes can improve write performance and reduce storage costs. Unique indexes and primary keys cannot be disabled.
-- Table partitioning and data compression are supported for on-premises databases to improve manageability, query performance and storage use. The CompressionType property is involved.
-- Read scale-out uses read-only replicas. Enabling it needs support checks on Azure SQL Database or SQL Server and server instance configuration.
-- The performance guide covers compatibility level, data access, table keys, bulk inserts, query hints and monitoring tools.
+- Installation guidance covers disk partitioning, virus scanning, memory, TempDB, full-text search, MAXDOP settings, statistics management and high availability.
+- Set the SQL database compatibility level to match the server version (140 for SQL Server 2017, 130 for SQL Server 2016) to get the latest optimization features.
+- The performance overview covers table keys, bulk inserts, AL database methods, query objects, query hints, FlowFields troubleshooting and Query Store monitoring.
+- Index usage can be managed per company: view usage statistics and storage size, and turn nonessential indexes off to improve write performance.
+- Unique indexes and primary keys are protected and cannot be disabled.
+- Table partitioning and data compression are supported for on-premises databases to improve manageability and query performance and reduce storage; the CompressionType property is involved.
+- Read scale-out uses read-only replicas and needs checks for Azure SQL Database or SQL Server support plus server instance configuration.
 
 ## Learn pages
 
@@ -137,10 +137,12 @@ A good starting point is the installation considerations page, then the compatib
 - [Installation considerations for Microsoft SQL Server and Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/installation-considerations-for-microsoft-sql-server): Learn about the requirements for installing and configuring Microsoft SQL Server to work with Business Central.
 - [Manage database index usage](https://learn.microsoft.com/dynamics365/business-central/manage-indexes): Learn how to manage database indexes in Business Central to optimize performance, reduce storage costs, and improve write operations with enhanced tools.
 - [Optimizing SQL Server Performance with Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-server-performance): Describes how to optimize performance when accessing data from the SQL Server database.
-  - SQL optimization covers compatibility level, data access, table keys, bulk inserts, and query hints
-  - Performance tuning options available for Azure SQL Database and Azure SQL Managed Instance
-  - Read Scale-Out available for better performance in suitable deployments
-  - Query Store and event log tools available for analyzing long-running SQL queries
+  - Article provides guidance on optimizing SQL Server performance for Business Central data access
+  - Topics covered include SQL compatibility level, data access patterns, table keys, bulk inserts, and query optimization
+  - Azure SQL Database and Azure SQL Managed Instance offer monitoring tools and performance tuning capabilities
+  - Query Store and Event Log can be used to monitor and troubleshoot long-running SQL queries
+  - Read Scale-Out feature improves performance by distributing read operations across replicas
+  - SmartSQL can be disabled to troubleshoot performance issues with queries involving FlowFields
 - [Setting SQL Compatibility Level to Optimize Database Performance](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-set-compatibility-level): Enable query optimizer features in a database by setting the compatibility level
   - Database running on Azure SQL Database or SQL Server 2016 and later should have compatibility level set to match database server.
   - Setting compatibility level equips database with latest optimization features; demo databases default to SQL Server 2014 compatibility.

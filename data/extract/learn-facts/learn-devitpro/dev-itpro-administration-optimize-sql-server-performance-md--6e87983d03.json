@@ -2,25 +2,33 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/optimize-sql-server-performance.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-server-performance",
   "title": "Optimizing SQL Server Performance with Business Central",
-  "blob": "165440fb57eeb82c71fbb3573834d16663768667",
+  "blob": "9d3a4aa4575d1aa60a84fd30e48bdffbaf222ef7",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "fact",
-      "text": "SQL optimization covers compatibility level, data access, table keys, bulk inserts, and query hints"
+      "text": "Article provides guidance on optimizing SQL Server performance for Business Central data access"
     },
     {
       "kind": "fact",
-      "text": "Performance tuning options available for Azure SQL Database and Azure SQL Managed Instance"
+      "text": "Topics covered include SQL compatibility level, data access patterns, table keys, bulk inserts, and query optimization"
     },
     {
       "kind": "fact",
-      "text": "Read Scale-Out available for better performance in suitable deployments"
+      "text": "Azure SQL Database and Azure SQL Managed Instance offer monitoring tools and performance tuning capabilities"
     },
     {
       "kind": "fact",
-      "text": "Query Store and event log tools available for analyzing long-running SQL queries"
+      "text": "Query Store and Event Log can be used to monitor and troubleshoot long-running SQL queries"
+    },
+    {
+      "kind": "fact",
+      "text": "Read Scale-Out feature improves performance by distributing read operations across replicas"
+    },
+    {
+      "kind": "fact",
+      "text": "SmartSQL can be disabled to troubleshoot performance issues with queries involving FlowFields"
     }
   ],
   "dropped": 0,
@@ -28,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005294,
-      "pages_in_call": 10
+      "cost_usd": 0.012097,
+      "pages_in_call": 3
     }
   ]
 }

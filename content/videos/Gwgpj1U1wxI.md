@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:15:51.320Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-02T01:03:25.931Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -266,7 +266,7 @@ links:
       why: both name Table 405 "Change Log Entry"
       by: code
     - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions
-      title: Upgrading Extensions
+      title: Upgrading Extensions in Business Central
       label: possibly related
       why: names Table 9999 "Upgrade Tags"
       by: code
@@ -927,7 +927,7 @@ No source states these links: they share an object, a model read them, or a pers
 
 - [Microsoft presents: Cloud Migration from any SQL](../videos/f_i4_BRz-oA.md) — possibly related: both name Page 40063 "Cloud Migration Management"
 - [Microsoft presents: Index management](../videos/1x3QyBX3swg.md) — possibly related: both name Table 405 "Change Log Entry"
-- [Upgrading Extensions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions) — possibly related: names Table 9999 "Upgrade Tags"
+- [Upgrading Extensions in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions) — possibly related: names Table 9999 "Upgrade Tags"
 - [What's New: Cloud Migration and Upgrade (2023)](../videos/O921cRqXdiw.md) — possibly related: both name Table 405 "Change Log Entry"
 
 Presenters (as heard): Nicola, Ricardo, Nicolas.

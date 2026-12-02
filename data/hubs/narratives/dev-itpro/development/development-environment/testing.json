@@ -1,38 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/development-environment/testing",
-  "input_hash": "ab37f4f7145a501576f100083f1740b60be12cd9e024681b607ab32953eb44ab",
-  "summary": "Testing in Business Central development covers writing AL test codeunits, test methods, handlers, test pages and test runners, running tests in Visual Studio Code, mocking HttpClient calls, performance testing, page scripting for acceptance tests, and app validation testing FAQs. It answers how-to and setup questions for automated testing.",
-  "overview": "This section explains how to build and run automated tests for Business Central code in AL. It starts with an overview of application testing, then covers the building blocks: test codeunits and test methods, handler methods that intercept UI such as messages and confirmations, test pages that simulate user interaction, and test runner codeunits that control execution and logging.\n\nPractical pages show how to apply these. One example walks through testing purchase invoice discounts with test libraries and GIVEN-WHEN-THEN notation. Others cover running tests in Visual Studio Code with Test Explorer and code coverage, and mocking outbound HttpClient calls (on-premises only).\n\nBeyond code-level tests, the page scripting tool records and replays web client interactions for acceptance testing, and the Performance Toolkit extension simulates workloads to find performance regressions. The FAQ covers testing expectations before submitting an app for validation. Start with the overview, then the test codeunits page.",
+  "input_hash": "657bc3da637524890f494dac761d9d3e65791219319fc90c8a712f2c02f038f6",
+  "summary": "Testing in Business Central development covers writing AL test codeunits, test methods, handlers, test pages and test runners, plus running tests in VS Code, mocking HttpClient calls, performance testing, and page scripting for acceptance tests. It answers how to build, run and structure automated tests and what Marketplace apps should test.",
+  "overview": "This section explains how to test Business Central code and apps. It starts with an overview of application testing: test codeunits, test methods, test pages, UI handlers, test runner codeunits and the ASSERTERROR keyword. The overview is the best starting point.\n\nDetailed pages cover each building block. Test codeunits and methods define attributes and isolation. Handler methods intercept messages, confirmations, pages and reports. Test pages simulate user interaction. Test runner codeunits manage unattended runs. An example page shows purchase invoice discount tests using test libraries and GIVEN-WHEN-THEN notation.\n\nOther pages cover running and extending tests. These include running AL tests in Visual Studio Code with Test Explorer, mocking outbound HttpClient calls (on-premises only), the Performance Toolkit extension for workload and regression testing, and the page scripting tool for recorded acceptance tests. The App Testing FAQ describes what to test before Marketplace submission.",
   "key_points": [
-    "Test codeunits and test methods use attributes such as TransactionModel and TestDataSource, plus properties TestIsolation and TestHandlers.",
-    "Handler methods (MessageHandler, ConfirmHandler, StrMenuHandler, PageHandler, ModalPageHandler, ReportHandler) let tests run without user interaction.",
+    "Test codeunits and test methods use attributes such as TransactionModel and TestDataSource, and properties such as TestIsolation and TestHandlers.",
+    "Handler methods (MessageHandler, ConfirmHandler, StrMenuHandler, PageHandler, ModalPageHandler, ReportHandler) replace user interaction in automated tests.",
+    "Test pages let tests open pages, read or set fields, filter data, invoke actions and navigate records.",
     "Test runner codeunits use the TestRunner subtype with OnRun, OnBeforeTestRun and OnAfterTestRun triggers for unattended runs and result logging.",
-    "Test pages simulate user actions: read and change fields, filter data, invoke actions, navigate records, and access subpages.",
-    "Mocking outbound HttpClient calls uses HttpClientHandler and HandlerFunctions attributes and is available on-premises only.",
-    "Run AL Tests in VS Code uses Test Explorer with run profiles, code coverage and debugger integration (2026 release wave 1, version 28.0).",
-    "The page scripting tool records and replays web client interactions, and the bc-replay script player runs them in pipelines.",
-    "The Performance Toolkit lets ISVs and VARs simulate concurrent sessions, compare to baselines, and report through telemetry and Power BI."
+    "Test Explorer in VS Code discovers and runs AL tests with run profiles, code coverage and debugger integration (version 28.0, 2026 release wave 1).",
+    "HttpClient mocking uses HttpClientHandler and HandlerFunctions attributes and TestHttpRequestPolicy, and is available on-premises only.",
+    "The Performance Toolkit extension lets ISVs and VARs simulate concurrent sessions, compare to baselines, and report through telemetry and Power BI.",
+    "The page scripting tool records and replays web client interactions for acceptance testing, and bc-replay runs them in pipelines."
   ],
   "members_used": 11,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:46.061Z",
+  "at": "2026-12-02T01:08:11.327Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.018071
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.977Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 6 adds '(2026 release wave 1, version 28.0)' to the Run AL Tests page. Those versions do appear in the page summary, but the summary doesn't say what they refer to. The wording could make readers think Test Explorer support first shipped in that release. That's a small ambiguity, not an error.",
-      "The test codeunits page also lists runtime 16 and runtime 18, and the narrative leaves these out. That's acceptable but means some detail is lost.",
-      "Handler methods also cover notifications, according to the source summary. The narrative doesn't mention this, but nothing it says is wrong."
-    ],
-    "input_hash": "ab37f4f7145a501576f100083f1740b60be12cd9e024681b607ab32953eb44ab",
-    "cost_usd": null
+    "cost_usd": 0.019075
   }
 }

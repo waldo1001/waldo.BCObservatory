@@ -1800,53 +1800,63 @@
     "573316": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-table-index-trace.md@575e7e33bd95bba1": {
         "verdict": "drop",
-        "reason": "Telemetry for index lifecycle events, not the in-app SIFT on/off capability.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Telemetry page about index lifecycle events in general; it does not describe turning SIFT indexes on/off in the client.",
+        "at": "2026-12-02T01:03:25.926Z"
+      },
+      "docs/learn-devitpro/dev-itpro/developer/devenv-ncci-performance.md@8a71ccefd6e44dce": {
+        "verdict": "drop",
+        "reason": "NCCI performance guidance only mentions SIFT configuration generally, not the admin on/off capability.",
+        "at": "2026-12-02T01:03:25.926Z"
+      },
+      "docs/learn-devitpro/dev-itpro/developer/devenv-sift-performance.md@c01166c049c1ec99": {
+        "verdict": "drop",
+        "reason": "Covers SIFT design and the developer MaintainSIFTIndex property, an older capability, not the in-app toggle.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/1x3QyBX3swg#0@a139808ee668f539": {
         "verdict": "drop",
-        "reason": "Describes the earlier general index management page, not SIFT toggling.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Describes the earlier index management page for regular indexes, not SIFT toggling.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/1x3QyBX3swg#1@a139808ee668f539": {
         "verdict": "drop",
-        "reason": "Covers the earlier enable/disable of regular indexes, not SIFT indexes.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Enable/disable of regular indexes from the earlier index management release, a different capability.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/2u5_F9Ztt7U#4@2ee38684e0681185": {
         "verdict": "drop",
-        "reason": "Index usage insights is a different capability.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Index usage insights from 2026 release wave 1, with no SIFT on/off control.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/bVPFIhkvZEA#0@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Directly announces turning SIFT indexes on or off from the Business Central client.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Directly announces that administrators can turn SIFT indexes on or off from the Business Central client.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/bVPFIhkvZEA#1@842f3879d1936592": {
-        "verdict": "drop",
-        "reason": "Describes viewing index statistics on the existing page, not the SIFT toggle itself.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "verdict": "keep",
+        "reason": "Shows the Index Management page in the SIFT video where admins see indexes and their enabled state, which is part of the feature.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/bVPFIhkvZEA#2@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Shows the new SIFT vs secondary key classification that is part of the SIFT management feature.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Shows the page now classifying indexes as SIFT or secondary key, which is part of the SIFT toggle experience.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/bVPFIhkvZEA#3@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Demonstrates company-level enable/disable control within the SIFT toggle feature video.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Explains company-level enable/disable control, a behavior of the SIFT on/off feature.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/bVPFIhkvZEA#5@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Explains the behavior of disabling/enabling a SIFT index (immediate disable, deferred enable).",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Explains that disabling a SIFT is immediate and enabling is deferred, a behavior of the feature.",
+        "at": "2026-12-02T01:03:25.926Z"
       },
       "video/IAacWsvav1E#2@5e0f4b69e6d247f1": {
         "verdict": "drop",
-        "reason": "Describes the earlier 2026 wave 1 general index toggle, not SIFT indexes specifically.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Describes the 2026 release wave 1 runtime toggle for regular indexes, which this SIFT feature extends; an older capability.",
+        "at": "2026-12-02T01:03:25.926Z"
       }
     },
     "573317": {
@@ -2779,153 +2789,153 @@
     "573333": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-extension-advanced-example-test.md@44f1ee1f60180bbe": {
         "verdict": "drop",
-        "reason": "This is a general guide to testing with the Application Test Toolkit; it doesn't describe data-driven tests or test handlers.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers general test codeunits and UI handlers, not data-driven tests or test handlers.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-httpclient-mock-outbound-calls.md@99838c799bf0b9a8": {
         "verdict": "drop",
-        "reason": "Mocking HttpClient calls is a different testing capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers HttpClient mocking, which is a different testing capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
-      "docs/learn-devitpro/dev-itpro/developer/devenv-testing-reports.md@c4e838637afe798c": {
+      "docs/learn-devitpro/dev-itpro/developer/devenv-testing-reports.md@9a02b3e8012a25b4": {
         "verdict": "drop",
-        "reason": "Testing report output is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers report dataset testing, which is a different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testrunner-codeunits.md@65278af81d435d78": {
         "verdict": "drop",
-        "reason": "Test runner codeunits with OnBefore/OnAfterTestRun are an existing, older mechanism, not the new test handlers.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes the existing test runner triggers, not the new test handlers or data sources.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/9CW5mydS9Vs#9@613563b1d4191fc3": {
         "verdict": "keep",
-        "reason": "It announces native data-driven tests in AL using test data source attributes.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Announces native data-driven tests that use test data source attributes.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#11@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML setup data for agent evals is a separate capability, not native data-driven AL tests.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers a YAML setup keyword in the agent eval library, not native AL data-driven tests.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#12@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Field defaulting in test libraries is unrelated to this feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers field defaulting in the test library, which is unrelated.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#13@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Caching suite setup in agent evals is not the new test handler mechanism.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers suite setup caching in agent evals, not the new lifecycle handlers.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#19@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "The agent test library methods are a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers public methods of the agent test library, which is unrelated.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#2@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML-driven agent eval tests are a separate framework from native data-driven AL tests.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes YAML-driven agent evals, an existing and different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#3@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Describes the extensibility of the agent eval framework in general terms, not this feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes the agent eval framework in general terms.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/aNRzlbxVPWE#4@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "The YAML syntax for agent tests is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes the YAML agent test syntax, a different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/D_Lur52IrIg#12@1d309b6a70eb87de": {
         "verdict": "keep",
-        "reason": "It shows the new test source pattern, where one test method runs over reusable data rows.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Demonstrates the new test source pattern that runs one test method over reusable data rows.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/D_Lur52IrIg#13@1d309b6a70eb87de": {
         "verdict": "keep",
-        "reason": "It shows the test handler lifecycle hooks at codeunit, procedure and test case level.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Explains the test handler lifecycle hooks at codeunit, procedure and test case level.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/EurgqGU1jG0#0@57e74b9e3ccf7b82": {
         "verdict": "drop",
-        "reason": "This is a general coding pattern for code coverage, not this feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes a general code coverage pattern, not this feature.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/EurgqGU1jG0#16@57e74b9e3ccf7b82": {
         "verdict": "drop",
-        "reason": "Pure functions for testability is general advice, not this feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Gives general testability advice on pure functions.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#0@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It announces data-driven testing in AL, where one method runs with multiple data sets.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Announces data-driven testing in AL, where one test method runs with multiple data sets.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#2@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It shows data-driven tests integrated with the VS Code test explorer, which is part of the feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows data-driven tests in the VS Code test explorer, which is part of this feature.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#4@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It explains test handlers for setup and teardown at several levels.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Explains how test handlers provide setup and teardown at several levels.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#5@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It explains opt-in test handlers declared through a codeunit property.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Explains opt-in test handlers, which is one behavior of the feature.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#6@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It explains default global test handlers, for example for telemetry.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Explains default global test handlers, which is one behavior of the feature.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#7@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It documents the ITestHandler interface hooks.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Documents the ITestHandler interface and its lifecycle hooks.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#8@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It documents the test handlers property on test codeunits.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Documents the TestHandlers property that registers handlers on test codeunits.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/hNom9ZZuca0#9@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It shows a test handler behavior: skipping test cases.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows test handlers skipping test cases, which is a behavior of the handlers.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/MNwTt06ZxwY#32@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The data-driven agent test approach uses YAML data sets, a separate framework.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes the agent test data set approach, not native AL data-driven tests.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/MNwTt06ZxwY#34@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The AI test type codeunit is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers the AI test type codeunit, a different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/MNwTt06ZxwY#35@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The AI test type property is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers the AI test type property, a different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/MNwTt06ZxwY#36@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The agent test context library is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers the agent test context library, a different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/MNwTt06ZxwY#39@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The agent test framework with data sets is separate from native data-driven AL tests.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes the agent eval data set framework, not the new AL test data sources and handlers.",
+        "at": "2026-12-02T01:03:25.265Z"
       },
       "video/V4zCPAsYi_Y#3@ec76ded076c19424": {
         "verdict": "drop",
-        "reason": "The YAML and XML agent test configuration is a separate framework.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Describes YAML and XML configuration for agent tests, a different capability.",
+        "at": "2026-12-02T01:03:25.265Z"
       }
     },
     "573334": {
@@ -4222,45 +4232,45 @@
       }
     },
     "573354": {
-      "docs/learn-devitpro/dev-itpro/developer/devenv-extension-install-code.md@e0d43e9f99e1f57e": {
+      "docs/learn-devitpro/dev-itpro/developer/devenv-extension-advanced-example.md@910544607054113b": {
         "verdict": "drop",
-        "reason": "Covers install codeunits and general module information, not the new ModuleInfo link properties.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "A general extension walkthrough that mentions context-sensitive help but says nothing about reading links through ModuleInfo.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "docs/learn-devitpro/dev-itpro/embedapps/embed-app-deployment-package.md@869b2aec291f73b1": {
         "verdict": "drop",
-        "reason": "About embed app deployment package manifests, unrelated to reading app links via ModuleInfo.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Covers manifest setup for embed app deployment packages, not reading app links at runtime through ModuleInfo.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "docs/learn-devitpro/dev-itpro/help/context-sensitive-help.md@5e655f0247fb4328": {
         "verdict": "drop",
-        "reason": "Explains how to configure help URLs in the manifest, not how to read them at runtime through ModuleInfo.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Explains the existing way to set help properties in the manifest, not the new ModuleInfo properties for reading them at runtime.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "video/-vCiEloR61U#0@eddf8f79f870076d": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo help link property.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Shows the new ModuleInfo help property, which returns an app's help link from code.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "video/-vCiEloR61U#1@eddf8f79f870076d": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo EULA link property.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Shows the new ModuleInfo property that returns the app's EULA link.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "video/-vCiEloR61U#2@eddf8f79f870076d": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo privacy statement link property.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Shows the new ModuleInfo property that returns the app's privacy statement link.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "video/-vCiEloR61U#3@eddf8f79f870076d": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo locale-aware context-sensitive help URL property.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Shows the new ModuleInfo property that returns the context-sensitive help URL in the user's locale.",
+        "at": "2026-12-02T01:03:17.686Z"
       },
       "video/-vCiEloR61U#4@eddf8f79f870076d": {
         "verdict": "keep",
-        "reason": "Announces ModuleInfo gaining four new properties for reading manifest metadata, which is this feature.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Introduces the four new ModuleInfo properties for reading app manifest metadata from code, which is this feature.",
+        "at": "2026-12-02T01:03:17.686Z"
       }
     },
     "573355": {
@@ -4487,35 +4497,40 @@
       }
     },
     "573359": {
+      "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-name-affix-range.md@f5a7c2e48329cb58": {
+        "verdict": "drop",
+        "reason": "Covers affixes, ID ranges and namespace naming in general, not namespace-aware translation identifiers.",
+        "at": "2026-12-02T01:03:16.397Z"
+      },
       "docs/learn-devitpro/dev-itpro/developer/devenv-namespaces-structure.md@80f539158f5e715a": {
         "verdict": "drop",
-        "reason": "General namespace adoption guidance with no mention of namespace-aware translation identifiers.",
-        "at": "2026-11-30T14:55:02.381Z"
+        "reason": "Covers adopting namespaces and fully qualified names in general, with nothing on translation identifiers.",
+        "at": "2026-12-02T01:03:16.397Z"
       },
       "video/D_Lur52IrIg#7@1d309b6a70eb87de": {
         "verdict": "keep",
-        "reason": "Directly announces namespace-based translation keys that prevent collisions between objects with the same name in different namespaces.",
-        "at": "2026-11-30T14:55:02.381Z"
+        "reason": "Directly demonstrates namespace-based translation keys that prevent collisions between objects with the same name.",
+        "at": "2026-12-02T01:03:16.397Z"
       },
       "video/KmuTVkodRXM#0@b19cec27fe86df7c": {
         "verdict": "drop",
-        "reason": "Covers a namespace field in the All Objects with Captions table, which is a different capability from translation.",
-        "at": "2026-11-30T14:55:02.381Z"
+        "reason": "About a new namespace field in the All Objects with Captions table, a different capability.",
+        "at": "2026-12-02T01:03:16.397Z"
       },
       "video/KmuTVkodRXM#1@b19cec27fe86df7c": {
         "verdict": "drop",
-        "reason": "Covers Record ID formatting with namespaces, which has nothing to do with translation identifiers.",
-        "at": "2026-11-30T14:55:02.381Z"
+        "reason": "About formatting Record IDs with namespaces, a different capability.",
+        "at": "2026-12-02T01:03:16.397Z"
       },
       "video/KmuTVkodRXM#2@b19cec27fe86df7c": {
         "verdict": "drop",
-        "reason": "Covers Record ID evaluation against namespaces, a different capability from translation.",
-        "at": "2026-11-30T14:55:02.381Z"
+        "reason": "About evaluating Record IDs against namespaces, a different capability.",
+        "at": "2026-12-02T01:03:16.397Z"
       },
       "video/TY82NR2hGEg#3@f5a6fc287029df94": {
         "verdict": "drop",
-        "reason": "Covers the original 2023 introduction of namespaces, an older and more general capability.",
-        "at": "2026-11-30T14:55:02.381Z"
+        "reason": "The original 2023 introduction of namespaces is an older, general capability.",
+        "at": "2026-12-02T01:03:16.397Z"
       }
     },
     "573360": {
@@ -7687,103 +7702,103 @@
     "579980": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-3.md@ebbe721b34d39987": {
         "verdict": "drop",
-        "reason": "Only lists Autofill with Copilot in 26.3 and says nothing about Auto paste from the clipboard.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Release note lists Autofill with Copilot generally, with no mention of Auto paste from the clipboard.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-4.md@29a223ba45d9b2d2": {
         "verdict": "drop",
-        "reason": "Covers Autofill web search, which is a different capability from Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Covers Autofill web search, a different capability from Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
-      "docs/learn-smb-docs/business-central/autofill-fields-with-copilot.md@c125dc7c06bbe48c": {
+      "docs/learn-smb-docs/business-central/autofill-fields-with-copilot.md@279fc2691b4b613c": {
         "verdict": "keep",
-        "reason": "The Autofill Learn page lists Auto paste from clipboard among its features.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Learn page explicitly documents Auto paste from clipboard as part of Autofill.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/_JkZCp64jNw#10@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Describes the base Autofill suggestions, not mapping copied clipboard content to fields.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Describes base Autofill suggestions, not mapping clipboard content to fields.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/H5EuObmeF4o#3@81bcc46a2071446e": {
         "verdict": "drop",
-        "reason": "General Autofill field suggestions with no mention of Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "General Autofill field suggestions via sparkle icon, no clipboard paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#0@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Introduces base Autofill on card and document pages, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Base Autofill overview without Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#1@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Covers recent and frequent value suggestions, a different Autofill behavior.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Recently/frequently used suggestions are an older Autofill behavior, not Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#2@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Covers smart picks from lookup fields, not pasting copied content.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Context-based lookup selection is not Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#3@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Covers web search suggestions, not pasting from the clipboard.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Web search fill is a different capability.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#4@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Shows the Alt+I Autofill shortcut, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Alt+I autofill shortcut is not the clipboard paste feature.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#5@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Shows Autofill working with quick entry, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Quick entry integration of Autofill, not Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#6@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Shows explanation tooltips for Autofill suggestions, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Suggestion explanation tooltips belong to base Autofill.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#7@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Shows suggestions from the AI model's general knowledge, not clipboard content.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Foundational model suggestions are not clipboard mapping.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#8@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Shows the reminder about unreviewed suggestions, an older Autofill behavior.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Unsaved suggestion reminder is general Autofill behavior.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/PB2ZG8fM3EE#9@dcf32523f1087a9e": {
         "verdict": "drop",
-        "reason": "Shows Autofill support for custom fields and pages, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Custom field support of Autofill, no Auto paste mention.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/SH4Ffukj3P4#0@4f5f39fa64d344f5": {
         "verdict": "drop",
-        "reason": "Shows web search for contact details, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Web search contact details fill, a different capability.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/SH4Ffukj3P4#1@4f5f39fa64d344f5": {
         "verdict": "drop",
-        "reason": "Shows info tips for web search suggestions, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Info tips for web search suggestions, not Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/SH4Ffukj3P4#2@4f5f39fa64d344f5": {
         "verdict": "drop",
-        "reason": "Shows the Keep All button for web search suggestions, with no tie to Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Keep All button is general Autofill, not clipboard paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/SH4Ffukj3P4#3@4f5f39fa64d344f5": {
         "verdict": "drop",
-        "reason": "Shows suggestions from internal Business Central data, not clipboard content.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Internal data suggestions, not Auto paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       },
       "video/SH4Ffukj3P4#5@4f5f39fa64d344f5": {
         "verdict": "drop",
-        "reason": "Shows Autofill keyboard shortcuts, not Auto paste.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "reason": "Autofill keyboard shortcuts, no clipboard paste.",
+        "at": "2026-12-02T01:03:21.609Z"
       }
     }
   }

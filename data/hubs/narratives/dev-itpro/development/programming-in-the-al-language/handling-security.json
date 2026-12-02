@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
-  "input_hash": "cf703b9600d1bb71837436ea608c7bb9ab4d9a4d9b638925741944c2d884f0b7",
-  "summary": "Security for AL development in Business Central: the layered security model, permission sets and entitlements, Azure Key Vault app secrets, Isolated Storage, and the SecretText data type. It answers questions on authentication, authorization, protecting credentials and diagnosing permission errors.",
-  "overview": "This section covers how AL developers secure Business Central apps. It starts with a general page on security best practices, which describes the security development lifecycle, a layered security model, authentication for user sessions and web services, and the roles of entitlements and permission sets.\n\nTwo subtopics go deeper. The permission sets and entitlements subtopic covers defining, composing, extending, exporting and upgrading permission sets, tying licenses to objects with entitlements, inherent permissions, and permission-related telemetry. The Azure Key Vault subtopic covers setting up app key vaults for online and on-premises, reading secrets from AL, and monitoring retrieval with telemetry.\n\nTwo own pages cover handling sensitive data in code. Isolated Storage keeps keys and values private to an extension. The SecretText data type stops credentials from being exposed during debugging. Start with the security overview, then go to the page that fits your task.",
+  "input_hash": "fd39c35f68df82c3512f534eb47f98838a19a8355fd55600a50275843b4f40ec",
+  "summary": "Security handling in AL for Business Central: security best practices, permission sets and entitlements, Azure Key Vault for app secrets, Isolated Storage, and the SecretText data type. It answers questions on access control, secrets management, and protecting credentials in extensions.",
+  "overview": "This section covers how AL developers secure Business Central apps. It starts with a general guide on security best practices, which describes a layered security model and covers authentication, authorization, auditing, encryption, and secrets management.\n\nThe rest of the pages go deeper on two areas. Access control is covered by the permission sets and entitlements subtopic, which explains how to define and compose permission objects. Secrets handling is covered by Azure Key Vault for app secrets, Isolated Storage, and the SecretText data type. These protect values such as credentials in storage, at retrieval, and during debugging.\n\nStart with the security overview for the big picture. Then go to permission sets and entitlements for authorization work, or to Key Vault, Isolated Storage, and SecretText when your extension handles secrets.",
   "key_points": [
-    "The overview page covers authentication, authorization, auditing, encryption and secrets management for AL developers.",
-    "Permission sets can be defined, composed, extended, exported and upgraded in AL, and permission telemetry helps diagnose permission errors.",
-    "Entitlements tie licenses to objects, and inherent permissions are also covered.",
-    "Azure Key Vault app secrets can be set up for online and on-premises, read from AL code, and monitored with telemetry.",
-    "Key Vault setup involves permissions and app.json settings, and the subtopic includes troubleshooting.",
-    "Isolated Storage keeps data private to an extension, using Set, Get, Contains, Delete and SetEncrypted with the DataScope option type.",
-    "SecretText restricts assignments to debuggable types, so credentials are not exposed while debugging.",
-    "SecretText works with HttpClient and SecretStrSubstNo, and Unwrap and NonDebuggable are part of its handling."
+    "The security overview for AL developers covers the security development lifecycle, a layered security model, user session and web service authentication, entitlements, and permission sets.",
+    "Permission sets and entitlements are defined as AL objects. They can be composed and extended, given object permissions and inherent permissions, exported to XML, and upgraded to AL-based permissions.",
+    "Permission telemetry can be monitored to troubleshoot access control.",
+    "Azure Key Vault for app secrets can be set up for both online and on-premises. Secrets are read from AL code, and the setup involves app.json and permissions.",
+    "Key retrieval from Azure Key Vault can be monitored with telemetry.",
+    "Isolated Storage keeps keys and values private to an extension. It offers the Set, Get, Contains, Delete, and SetEncrypted methods and uses the DataScope option type.",
+    "The SecretText data type prevents credentials from being exposed while debugging in AL. It restricts assignments to debuggable types.",
+    "SecretText works with HttpClient and SecretStrSubstNo, and the Unwrap method and NonDebuggable attribute are part of the topic."
   ],
   "members_used": 3,
   "subtopics_used": 2,
   "prompt_version": 1,
-  "at": "2026-11-20T01:00:36.669Z",
+  "at": "2026-12-02T01:08:08.454Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015668
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.815Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: 'Key Vault setup involves permissions and app.json settings' slightly rephrases the subtopic summary, which only says it answers setup, permission, app.json and troubleshooting questions. The inference is reasonable.",
-      "Minor: 'Unwrap and NonDebuggable are part of its handling' is vague but consistent with the SecretText page's feature list."
-    ],
-    "input_hash": "cf703b9600d1bb71837436ea608c7bb9ab4d9a4d9b638925741944c2d884f0b7",
-    "cost_usd": null
+    "cost_usd": 0.012657
   }
 }

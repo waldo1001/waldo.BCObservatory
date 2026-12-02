@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.975Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -171,6 +171,7 @@ links:
     - change/bcapps/14405
     - change/bcapps/14528
     - change/bcapps/14598
+    - change/bcapps/14706
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -276,6 +277,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered from 6913-6915 to 6923-6925"
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
+- [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "clarified that evaluation processing is subject to change"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "expense agent; mobile app; receipt scanning; mileage tracking; offline mode"

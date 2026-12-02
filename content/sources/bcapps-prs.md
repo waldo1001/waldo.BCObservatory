@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1486 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1495 code changes in the knowledge base, 2026-07-07 to 2026-12-01, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fc5358961966b71f216861c673fb3ccd07862ee3e628a47422ed7276262c2fd6
+  input_hash: b1cac5bcb4b12f6b239f8eeaa67e69dd3e3ef752f6ea89083deed9d1fd4fccad
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1521,40 +1521,49 @@ links:
     - change/bcapps/14638
     - change/bcapps/13479
     - change/bcapps/14574
+    - change/bcapps/14706
+    - change/bcapps/14676
+    - change/bcapps/14537
+    - change/bcapps/14575
+    - change/bcapps/14060
+    - change/bcapps/14282
+    - change/bcapps/14665
+    - change/bcapps/14388
+    - change/bcapps/14685
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1486
+item_count: 1495
 footprint:
   systems:
     - id: development
       weight: 665
     - id: finance
-      weight: 580
+      weight: 582
     - id: integration
-      weight: 449
+      weight: 455
     - id: inventory
       weight: 290
     - id: sales
-      weight: 265
-    - id: manufacturing
+      weight: 269
+    - id: copilot
       weight: 214
   topics:
     - id: bc30
-      weight: 1345
+      weight: 1353
     - id: main
-      weight: 1345
+      weight: 1353
     - id: fix
-      weight: 934
+      weight: 939
     - id: feature
-      weight: 413
+      weight: 415
     - id: bc29
-      weight: 141
+      weight: 142
     - id: releases/29.x
-      weight: 141
+      weight: 142
     - id: refactor
       weight: 58
     - id: performance
@@ -1562,12 +1571,12 @@ footprint:
     - id: codeunit gen. jnl.-post line
       weight: 31
     - id: other
-      weight: 24
+      weight: 26
   objects:
     - id: codeunit Gen. Jnl.-Post Line
       weight: 37
     - id: page Expense Agent Setup Wizard
-      weight: 27
+      weight: 28
     - id: table Expense Report Header
       weight: 24
     - id: table Expense Report Line
@@ -1590,12 +1599,12 @@ footprint:
       weight: 18
   features: []
 first_item: "2026-07-07"
-last_item: "2026-11-30"
+last_item: "2026-12-01"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1486 code changes in the knowledge base, 2026-07-07 to 2026-11-30, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1495 code changes in the knowledge base, 2026-07-07 to 2026-12-01, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1603,16 +1612,16 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (665) | bc30 (1345) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (580) | main (1345) | page Expense Agent Setup Wizard (27) |
-| integration (449) | fix (934) | table Expense Report Header (24) |
-| inventory (290) | feature (413) | table Expense Report Line (22) |
-| sales (265) | bc29 (141) | codeunit Expense Report-Post (20) |
-| manufacturing (214) | releases/29.x (141) | permissionset Expense Agent - Objects (20) |
+| development (665) | bc30 (1353) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (582) | main (1353) | page Expense Agent Setup Wizard (28) |
+| integration (455) | fix (939) | table Expense Report Header (24) |
+| inventory (290) | feature (415) | table Expense Report Line (22) |
+| sales (269) | bc29 (142) | codeunit Expense Report-Post (20) |
+| copilot (214) | releases/29.x (142) | permissionset Expense Agent - Objects (20) |
 |  | refactor (58) | permissionset Expense Management - Objects (20) |
 |  | performance (39) | table Expense Agent Setup (20) |
 |  | codeunit gen. jnl.-post line (31) | table Expense (19) |
-|  | other (24) | table Purchase Line (19) |
+|  | other (26) | table Purchase Line (19) |
 |  |  | page Expense Agent Setup (18) |
 |  |  | table Sales Line (18) |
 
@@ -1621,10 +1630,19 @@ last_item: "2026-11-30"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 604
+- 2026-Q4: **************************************** 613
 
 ## Most recent
 
+- [#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active](../changes/bcapps/14685.md) (2026-12-01)
+- [#14388 [IRS Forms] Prepare IRIS for tax year 2026](../changes/bcapps/14388.md) (2026-12-01)
+- [#14665 Group Business Skill content actions under Actions](../changes/bcapps/14665.md) (2026-12-01)
+- [#14282 [Shopify] Check staff access independently of plan detection](../changes/bcapps/14282.md) (2026-12-01)
+- [#14060 [Shopify] Automatically move negative exchange lines](../changes/bcapps/14060.md) (2026-12-01)
+- [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../changes/bcapps/14575.md) (2026-12-01)
+- [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../changes/bcapps/14537.md) (2026-12-01)
+- [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../changes/bcapps/14676.md) (2026-12-01)
+- [#14706 [main] Clarify Expense Agent evaluation wording](../changes/bcapps/14706.md) (2026-12-01)
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../changes/bcapps/14574.md) (2026-11-30)
 - [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../changes/bcapps/13479.md) (2026-11-30)
 - [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../changes/bcapps/14638.md) (2026-11-30)
@@ -1636,14 +1654,5 @@ Items per quarter, oldest first:
 - [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../changes/bcapps/14508.md) (2026-11-30)
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../changes/bcapps/14598.md) (2026-11-29)
 - [#13200 [Backport 29.x] Batch SCM extensibility requests](../changes/bcapps/13200.md) (2026-11-27)
-- [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../changes/bcapps/14650.md) (2026-11-27)
-- [#14437 Bugs/659500 NO SAF-T: ExchangeRate is inverted and calculated CurrencyAmount is wrong for customer/vendor transactions](../changes/bcapps/14437.md) (2026-11-27)
-- [#14651 Polish Business Skill Card guidance and activation visibility](../changes/bcapps/14651.md) (2026-11-27)
-- [#14541 [Expense Agent] Send company scope header on company-bound requests](../changes/bcapps/14541.md) (2026-11-27)
-- [#14619 [Fabric] Fix installation with an existing upgrade tag](../changes/bcapps/14619.md) (2026-11-27)
-- [#13674 Add expense interim approval controls, approval outcomes, and approver lookup](../changes/bcapps/13674.md) (2026-11-27)
-- [#14500 Adding "Description 2" when available under ram:Description](../changes/bcapps/14500.md) (2026-11-27)
-- [#13885 [Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line](../changes/bcapps/13885.md) (2026-11-27)
-- [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../changes/bcapps/14579.md) (2026-11-27)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

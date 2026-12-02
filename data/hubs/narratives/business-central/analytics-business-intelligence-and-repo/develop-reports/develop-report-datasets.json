@@ -1,37 +1,24 @@
 {
   "hub_id": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-datasets",
-  "input_hash": "06a4da56f5e28a0f3da6586f5abbc1ca15696cf616374c888462262a51586d60",
-  "summary": "Report dataset development in Business Central: an overview of building reports with datasets, layouts (Excel, Word, RDL) and request pages, plus performance guidance for AL developers. It answers questions about report structure, layout choices, and tuning AL code, pages, and web services.",
-  "overview": "This section is for AL developers who build reports and need their datasets to perform well. It has two pages: a reports overview and a collection of performance articles for AL developers.\n\nStart with Reports overview. It explains how reports print, display, and process data, and how the dataset, the layout, and the request page work together. It also covers report extensions and discoverability. Layout options are Excel, Word, and RDL, and you can design them visually.\n\nThen read Performance Articles for AL Developers. It covers efficient page design, web services, reports, AL coding patterns, data access optimization, and testing. Use it to tune the datasets and code behind your reports and the rest of the application.",
+  "input_hash": "2ee964cf8e3e2d58f90469d563be8f7cd10401b455356157c815d94f4607f94a",
+  "summary": "Report dataset development in Business Central: the reports overview (datasets, layouts, request pages, report extensions) and a performance guide for AL developers. It answers questions about how reports are built and how to keep AL code, pages and data access fast.",
+  "overview": "This section is for AL developers who build reports and need them to perform well. It has two pages and no subtopics.\n\nReports overview is the starting point. It explains how to create reports for printing, displaying, and processing data. A report combines a dataset, a layout and a request page. Layouts can be Excel, Word or RDL. The page also covers report extensions and discoverability.\n\nPerformance Articles for AL Developers is the follow-up. It covers efficient page and web service design, AL patterns, data access optimization and testing. Read the overview first to understand how a report is built. Then use the performance guide to tune the dataset and the data access behind it.",
   "key_points": [
-    "Reports can be used for printing, displaying, and processing data.",
-    "Reports are built using datasets, layouts, and request pages.",
-    "Layout options include Excel, Word, and RDL, with visual layout design.",
-    "Report extensions and discoverability are covered in the overview.",
-    "Performance guidance covers pages, web services, reports, AL coding patterns, data access, and testing.",
-    "Specific performance topics include page background tasks, Edit-in-Excel, query objects, partial records, table extension impact, and event subscriptions.",
-    "The performance articles reference 2021 release wave 2, 2023 release wave 1, and 2023 release wave 2."
+    "Reports can print, display or process data, and are built from a dataset, a layout and a request page.",
+    "Layout options named are visual layout design, Excel layouts, Word layouts and RDL layouts.",
+    "Report extensions and discoverability are covered in the reports overview.",
+    "The performance guide covers efficient page and web service design, AL patterns, data access optimization and testing strategies.",
+    "Data access techniques named include partial records, set-based methods, columnstore indexes, SIFT indexes and Read Scale-Out.",
+    "Page background tasks are listed as a performance technique.",
+    "The performance guide references changes from 2019 release wave 1, 2021 release wave 2, 2023 release wave 1 and 2023 release wave 2."
   ],
   "members_used": 2,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-07T02:07:06.119Z",
+  "at": "2026-12-02T01:08:18.135Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.009137
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T05:21:28.466Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point 2 says a report has \"one or more layouts\". The source only says reports use datasets, layouts, and request pages, so the count is not supported. Changed it to say only what the source supports.",
-      "The overview says the page explains how the dataset, layout, and request page \"work together\". This is a slightly stronger framing than the source gives, but it stays close and is acceptable.",
-      "The key point listing the release waves is supported, but it does not help an agent much. It is kept because it is accurate."
-    ],
-    "input_hash": "06a4da56f5e28a0f3da6586f5abbc1ca15696cf616374c888462262a51586d60",
-    "cost_usd": 0.0296912
+    "cost_usd": 0.009205
   }
 }

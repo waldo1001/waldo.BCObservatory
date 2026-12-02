@@ -2,29 +2,33 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/monitor-long-running-sql-queries-event-log.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log",
   "title": "Monitoring Long-Running SQL Queries in the Event Log",
-  "blob": "c305493ceeb5670943b5929e78ef21941bfaf2b6",
+  "blob": "af57e21e3fbb42b3f632b34eff86ec6c11a39acc",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "fact",
-      "text": "Long-running SQL query time is measured as time spent on the database as seen from the server"
+      "text": "SqlLongRunningThreshold setting controls when successful SQL queries are logged as long-running in Windows event log."
+    },
+    {
+      "kind": "status",
+      "text": "In Business Central version 29, the default value of SqlLongRunningThreshold is 750 milliseconds."
     },
     {
       "kind": "fact",
-      "text": "SqlLongRunningThreshold configuration setting controls when successful SQL queries are logged as long-running"
+      "text": "SqlLongRunningThresholdForApplicationInsights controls the threshold for Application Insights telemetry, also defaulting to 750 ms."
     },
     {
       "kind": "fact",
-      "text": "In version 29, the default SqlLongRunningThreshold value is 750 milliseconds"
-    },
-    {
-      "kind": "fact",
-      "text": "SqlLongRunningThresholdForApplicationInsights separately controls the Application Insights telemetry threshold"
+      "text": "Queries meeting or exceeding the threshold are logged with a warning in the event log."
     },
     {
       "kind": "step",
-      "text": "Change SqlLongRunningThreshold setting dynamically without server restart using Set-NAVServerConfiguration with ApplyTo Memory parameter"
+      "text": "Use Set-NAVServerConfiguration cmdlet with -ApplyTo Memory parameter to change the threshold without restarting the server."
+    },
+    {
+      "kind": "fact",
+      "text": "Long-running query delays can result from database locks or missing indexes."
     }
   ],
   "dropped": 0,
@@ -32,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005233,
-      "pages_in_call": 9
+      "cost_usd": 0.00481,
+      "pages_in_call": 4
     }
   ]
 }

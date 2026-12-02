@@ -20,7 +20,7 @@ review:
   at: "2026-10-08T01:56:09.637Z"
   flags: []
 generated:
-  at: "2026-11-16T00:19:27.268Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -60,6 +60,11 @@ links:
       title: "Dynamics 365 Business Central: Regarding the issue where the Source Currency Amount in G/L Entry differs from the pre-posting Amount in BC27"
       label: possibly related
       why: both name Table 330 "Currency Exchange Rate"
+      by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
+      title: Extending Shopify
+      label: possibly related
+      why: names Table 330 "Currency Exchange Rate"
       by: code
     - to: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Switzerland/swiss-value-added-tax
       title: Swiss Value Added Tax [CH]
@@ -137,6 +142,7 @@ No source states these links: they share an object, a model read them, or a pers
 
 - [🌍 Amount Conversion to Favorite Currencies in Business Central](../../posts/gerardorenteria-blog/15515.md) — possibly related: both name Table 330 "Currency Exchange Rate"
 - [Dynamics 365 Business Central: Regarding the issue where the Source Currency Amount in G/L Entry differs from the pre-posting Amount in BC27](../../posts/yzhums-com/69290.md) — possibly related: both name Table 330 "Currency Exchange Rate"
+- [Extending Shopify](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify) — possibly related: names Table 330 "Currency Exchange Rate"
 - [Swiss Value Added Tax \[CH\]](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Switzerland/swiss-value-added-tax) — possibly related: names Table 330 "Currency Exchange Rate"
 
 ## Heads up

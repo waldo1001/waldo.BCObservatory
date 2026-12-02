@@ -516,17 +516,31 @@
         }
       ]
     },
+    "change/al-go/2465": {
+      "kind": "change",
+      "key": "change/al-go/2465",
+      "hash": "5ebada5a775cd2bedb318fad43cb34442eb7f42582d7c85b4854d86bef15d1ee",
+      "title": "#2465 De-duplicate library app dependencies when delivering app source apps.",
+      "source": "al-go-prs",
+      "at": "2026-12-02T01:04:00.604Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "AL-Go now removes duplicate library app dependencies when delivering app source apps"
+        }
+      ]
+    },
     "change/al-go/2479": {
       "kind": "change",
       "key": "change/al-go/2479",
-      "hash": "b48e6159161de78d343f679ce0db284324ae0c18ae40ef04b361c337b9276b54",
+      "hash": "a9eb367ab61ca3dbbfba79a18e2c2a84a8a320ed6b83c350a35aa13461d930cc",
       "title": "#2479 Harden PR file validation and refresh E2E coverage",
       "source": "al-go-prs",
-      "at": "2026-12-01T01:05:24.176Z",
+      "at": "2026-12-02T01:04:00.604Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "E2E upgrade testing now starts at version 9.0. Tests pass on both PowerShell"
+          "quote": "PR file validation in VerifyPRChanges.ps1 is tightened"
         }
       ]
     },
@@ -12222,18 +12236,14 @@
     "change/bcapps/13479": {
       "kind": "change",
       "key": "change/bcapps/13479",
-      "hash": "8ff9fe61a506dbda9be797cb450c8f7f99639a9c8de60433cf772c4980e7e9a3",
+      "hash": "c4e1f7db5f9e1be3c7564dd4c7f3153526ea110b6c07a8d8feeb2ef912314f2b",
       "title": "#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts",
       "source": "bcapps-prs",
-      "at": "2026-12-01T01:05:21.034Z",
+      "at": "2026-12-02T01:03:59.958Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-payables",
-          "quote": "canceling a posted purchase invoice could fail or reverse item charges incorrectly"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "Item charge assignments are now recreated for all supported document types"
+          "quote": "Canceling a posted purchase invoice fails or misallocates item charges"
         }
       ]
     },
@@ -13931,6 +13941,20 @@
       "at": "2026-11-17T00:55:36.879Z",
       "matches": []
     },
+    "change/bcapps/14060": {
+      "kind": "change",
+      "key": "change/bcapps/14060",
+      "hash": "d2867d35d89b00c10d80a5b85b5362dfa429713bd722a5af877fe7e29b4f7099",
+      "title": "#14060 [Shopify] Automatically move negative exchange lines",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:03:59.976Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Shopify shop configurations now offer an option to automatically move negative exchange lines"
+        }
+      ]
+    },
     "change/bcapps/14061": {
       "kind": "change",
       "key": "change/bcapps/14061",
@@ -14488,6 +14512,20 @@
         }
       ]
     },
+    "change/bcapps/14282": {
+      "kind": "change",
+      "key": "change/bcapps/14282",
+      "hash": "e51960901906a17bc6687eb07470f77b38aed7196840d47ac2862ba4b8bdd264",
+      "title": "#14282 [Shopify] Check staff access independently of plan detection",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:03:59.976Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Shopify connector now checks staff member access independently through API queries"
+        }
+      ]
+    },
     "change/bcapps/14283": {
       "kind": "change",
       "key": "change/bcapps/14283",
@@ -14737,6 +14775,15 @@
           "quote": "Integration events are added to subcontracting receipt posting in the India GST application"
         }
       ]
+    },
+    "change/bcapps/14388": {
+      "kind": "change",
+      "key": "change/bcapps/14388",
+      "hash": "777e1a02bc497e5d8cd9ae5151faa2b8d6c0e700a7eff69e046bd03478448307",
+      "title": "#14388 [IRS Forms] Prepare IRIS for tax year 2026",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:04:01.679Z",
+      "matches": []
     },
     "change/bcapps/14390": {
       "kind": "change",
@@ -15178,6 +15225,20 @@
         }
       ]
     },
+    "change/bcapps/14537": {
+      "kind": "change",
+      "key": "change/bcapps/14537",
+      "hash": "1ad83d35ca37046ec5be906c3dd60d7c866c91489de16927c0e89273899d1e48",
+      "title": "#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with \"International Standard Code\" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:03:59.976Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration",
+          "quote": "Fixed a unit code resolution error in PEPPOL e-invoicing when posting subscription"
+        }
+      ]
+    },
     "change/bcapps/14540": {
       "kind": "change",
       "key": "change/bcapps/14540",
@@ -15213,14 +15274,36 @@
     "change/bcapps/14574": {
       "kind": "change",
       "key": "change/bcapps/14574",
-      "hash": "95af55d9c63ca9f0afc3645610fdf4eeba5d5b60895bec1e3ab3cca7e3782bb7",
+      "hash": "6ac5d09c5b48bfab281ad9d3b1a166f0949c7186c011a449de28bf855c1b843a",
       "title": "#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241",
       "source": "bcapps-prs",
-      "at": "2026-12-01T01:05:20.106Z",
+      "at": "2026-12-02T01:04:01.679Z",
       "matches": [
         {
+          "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
+          "quote": "unbalanced G/L account when a payment used a different vendor posting group"
+        },
+        {
           "topic": "topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci",
-          "quote": "payments with different vendor posting groups than invoices failed to clear unrealized"
+          "quote": "payment and invoice used different vendor posting groups"
+        }
+      ]
+    },
+    "change/bcapps/14575": {
+      "kind": "change",
+      "key": "change/bcapps/14575",
+      "hash": "fe9d2d5f7c6b4e956f75966539b4dd8f9415e4ba72ad9d977bdfa67d52311282",
+      "title": "#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:04:00.833Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT"
         }
       ]
     },
@@ -15280,10 +15363,10 @@
     "change/bcapps/14614": {
       "kind": "change",
       "key": "change/bcapps/14614",
-      "hash": "135925ea15599ac3460d85747e3c697a1f7ded0d0de51327b3024f5f6be92100",
+      "hash": "78582dbdc1bf91bf31f3652ae4548d201e6e37875a9fc92b876571544d218e91",
       "title": "#14614 Honor subscriber-provided vendor email body report selections",
       "source": "bcapps-prs",
-      "at": "2026-12-01T01:05:21.034Z",
+      "at": "2026-12-02T01:03:59.958Z",
       "matches": []
     },
     "change/bcapps/14619": {
@@ -15375,6 +15458,60 @@
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "Copilot and agents use name and description to find matching skills"
+        }
+      ]
+    },
+    "change/bcapps/14665": {
+      "kind": "change",
+      "key": "change/bcapps/14665",
+      "hash": "54112b864415c692b83a0b1dfaf8683342c2926db73ef45ae85b218534559c52",
+      "title": "#14665 Group Business Skill content actions under Actions",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:04:00.228Z",
+      "matches": []
+    },
+    "change/bcapps/14676": {
+      "kind": "change",
+      "key": "change/bcapps/14676",
+      "hash": "aed14395266a33dc810533a5da83a100eeb05c2e8cab19190bef7173672cf7d3",
+      "title": "#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:04:00.833Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
+        }
+      ]
+    },
+    "change/bcapps/14685": {
+      "kind": "change",
+      "key": "change/bcapps/14685",
+      "hash": "f39d7df73bc978ba436f50b88975954e73db5f60ad1b7f56971156a84c4b0611",
+      "title": "#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:04:00.228Z",
+      "matches": []
+    },
+    "change/bcapps/14706": {
+      "kind": "change",
+      "key": "change/bcapps/14706",
+      "hash": "a2d60e62b9f640338bebbad6e7175a9ef5eac08d258cba8c164080ebbc8eca49",
+      "title": "#14706 [main] Clarify Expense Agent evaluation wording",
+      "source": "bcapps-prs",
+      "at": "2026-12-02T01:04:00.228Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Expense Agent setup wizard now clarifies that the evaluation is experimental"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "clarified that evaluation processing is subject to change"
         }
       ]
     },
@@ -22671,14 +22808,28 @@
     "change/bcquality/291": {
       "kind": "change",
       "key": "change/bcquality/291",
-      "hash": "0ef9267b230fa6f1089f09d02aac076264d7165cdda176d81a33011739dbf402",
+      "hash": "d7cd48c611093c44b4b7ac91f79d693ec5557890291fd103f831c01700d9c217",
       "title": "#291 Document external business event transaction behavior",
       "source": "bcquality-prs",
-      "at": "2026-12-01T01:05:24.176Z",
+      "at": "2026-12-02T01:04:00.604Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
           "quote": "external business event notifications are sent only after commit and are lost on rollback"
+        }
+      ]
+    },
+    "change/bcquality/292": {
+      "kind": "change",
+      "key": "change/bcquality/292",
+      "hash": "d693797d891b4bf3c0a9e90e874b1078074b1bfda108671308f2334dc2e9abf2",
+      "title": "#292 Refactor review fixtures into article-local registrations",
+      "source": "bcquality-prs",
+      "at": "2026-12-02T01:04:00.604Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "Review fixtures are now registered locally within article markdown files"
         }
       ]
     },
@@ -37122,15 +37273,6 @@
         ]
       }
     },
-    "post/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html": {
-      "kind": "post",
-      "key": "post/wingate365-com/https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html",
-      "hash": "6a238461cb697133d46fff0436cfa4f452c56fbd76c6edba28dc610b14ad9533",
-      "title": "Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed",
-      "source": "wingate365-com",
-      "at": "2026-12-01T01:05:20.888Z",
-      "matches": []
-    },
     "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html",
@@ -40000,14 +40142,22 @@
     "post/yzhums-com/69067": {
       "kind": "post",
       "key": "post/yzhums-com/69067",
-      "hash": "80a46f00316bcd3c82ae52ba5b40d8cdf957ca0ef26c33a11b54f6f32874521b",
+      "hash": "cca0da4c879428fbcc8bebe0bbdbe2ed0b1ac24ee3fe0c529e22e462a5671587",
       "title": "Dynamics 365 Business Central Blog Series: Customize the Role Center",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:29.454Z",
+      "at": "2026-12-02T01:04:06.619Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/role-centers",
-          "quote": "Covers the error you get when adding an OnAction trigger to a Role Center page"
+          "quote": "Role Center customization techniques in AL, including customizing layouts, managing cues"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
+          "quote": "Role Center pages cannot have OnAction triggers and require workarounds"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Copilot agent icons in the upper right corner can be hidden through configuration"
         }
       ],
       "second": {

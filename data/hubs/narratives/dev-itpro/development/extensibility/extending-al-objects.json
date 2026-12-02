@@ -1,37 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/extensibility/extending-al-objects",
-  "input_hash": "19dcc93eca7fac792136d6f2b120e4c721d8e97ddbd72d94291837096c604be8",
-  "summary": "Extending AL objects covers how extensions change existing Business Central objects without modifying base code. It answers questions about page, table, report, enum and permission set extensions, event types, and application areas.",
-  "overview": "This section explains the AL extension objects used to customize Business Central. Each page covers one kind of object: page extensions, table extensions, report extensions, extensible enums with enumextension, and permission set extensions. Further pages cover event types and extending application areas.\n\nStart with the object type you want to change. Page extension, table extension and report extension describe syntax and what can be added, such as controls, actions, fields, keys, triggers, data items and layouts. Event types is the place to learn how to publish, raise and subscribe to events when behavior must change through code. Extensible enums and permission set extensions cover adding enum values and adding permissions to existing sets. Extending Application Areas covers how to show or hide functionality for different experience tiers.",
+  "input_hash": "e5e9f1b97b3aab752be7e5edda5ce9889b55972649f6bc922044181e33b409a0",
+  "summary": "Extending AL objects covers how Business Central extensions add to existing objects without changing base code: table, page, report, enum and permission set extensions, application areas, and event types. It answers questions about extension syntax, keywords, and events.",
+  "overview": "This section describes the AL object types and mechanisms used to extend the base application. Each extension object page covers one object type: table extensions add fields, keys and trigger code, page extensions add or move controls and actions, report extensions add columns, data items, request page elements and layouts, and permission set extensions add permissions to existing sets. Extensible enums let other extensions add values through enumextension objects.\n\nTwo pages cover wider mechanisms. Event types explain business, integration, global and trigger events and how to publish, raise and subscribe to them. Extending Application Areas explains how to add features that show or hide controls for different experience tiers.\n\nStart with Event types to understand how extensions react to application behavior. Then read the page for the object you want to extend. The Extensible property appears in several pages, so check it when you want your own objects to be extended.",
   "key_points": [
-    "Page extensions add or change layout controls and actions with addfirst, addlast, addafter, addbefore, modify, and the move keywords (movefirst, movelast, moveafter, movebefore).",
-    "Table extensions add fields, define keys and write trigger code without changing the base table.",
-    "Report extensions add columns, data items, triggers, request page elements and multiple report layouts.",
-    "Extensible enums use the Extensible property and the enumextension object so other extensions can add values. Display order follows declaration.",
-    "Permission set extensions add permissions to existing sets, and the permissions are assigned automatically when the extension is installed.",
     "Event types include business events, integration events, global events, and database and page trigger events. The page explains how to publish, raise and subscribe to them.",
+    "Table extensions add fields, keys and trigger code without modifying the base table. The page also covers field tooltips and the Extensible property.",
+    "Page extensions use addfirst, addlast, addafter, addbefore, modify, movefirst, movelast, moveafter and movebefore to change layout and actions.",
+    "Report extensions add columns, data items, triggers, request page elements and multiple report layouts. The page is tied to 2022 release wave 1.",
+    "Extensible enums use the Extensible property and enumextension objects to add values. The page covers ordinal values, caption formatting, enum conversion and assignment compatibility.",
+    "Permission set extensions add permissions to existing sets. Permissions are assigned when the extension is installed and removed when it is uninstalled.",
     "Application areas are extended by adding fields to the Application Area Setup table and subscribing to the OnGetExperienceAppArea and OnValidateApplicationAreas events."
   ],
   "members_used": 7,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-07T02:09:54.686Z",
+  "at": "2026-12-02T01:08:15.409Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012971
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T02:22:28.884Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the application area key point names OnGetExperienceAppArea and OnValidateApplicationAreas as the events to subscribe to. The page summary only says 'experience tier events'; the names come from its features list. This is acceptable.",
-      "Minor: 'without modifying base code' in the summary generalizes the table extension page's 'without modifying base table definitions'. This is a reasonable reading.",
-      "Optional: listed features such as field tooltips, enum conversion and assignment compatibility, the Advanced application area, and elevated privileges for permission set extensions are not mentioned. Adding them is not required."
-    ],
-    "input_hash": "19dcc93eca7fac792136d6f2b120e4c721d8e97ddbd72d94291837096c604be8",
-    "cost_usd": 0.0383912
+    "cost_usd": 0.013961
   }
 }

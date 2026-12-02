@@ -1,39 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-  "input_hash": "a0139fde23bbbda7f1f192751153a6f88d0811dd65daee4eae9f720d0ce30e41",
-  "summary": "Permission sets and entitlements in Business Central AL development: how to define, compose, extend, export and upgrade permission sets, how entitlements tie licenses to objects, and how to use inherent permissions. It also covers permission-related telemetry. Use it for questions on AL permission objects and on diagnosing permission errors.",
-  "overview": "This section covers the AL-based security model. Entitlements define which objects a customer can use based on purchased licenses or Microsoft Entra roles. Permissions are assigned by administrators, and permission sets group them logically. The pages explain the concepts and the AL objects: permission set, permission set extension and entitlement.\n\nSeveral pages cover how to build permissions. You assign read, insert, modify, delete and execute permissions on objects, directly or indirectly. You can compose sets from other sets with included and excluded permission sets. Extensions can add permissions to existing sets. Inherent permissions give specific AL methods temporary elevated access without changing user permission sets. Other pages cover exporting permission sets to XML and upgrading from legacy data-based permissions to AL object-based permissions.\n\nThree telemetry pages cover monitoring: permission changes, permission errors and dependency cycles. Start with \"Entitlements and permission sets overview\" for the concepts, then \"Permission set object\" and \"Permissions on Objects\" for practical authoring.",
+  "input_hash": "ab41fdfc8f56d677bc434fdf0d9a3740b6d99bd32a438d05288099e5fbfdcbd8",
+  "summary": "Permission sets and entitlements in Business Central AL development: defining permission set and entitlement objects, composing and extending permission sets, setting object permissions, inherent permissions, exporting to XML, upgrading to AL-based permissions, and monitoring permission telemetry. It answers how-to and troubleshooting questions on access control.",
+  "overview": "This section covers how access is controlled in Business Central from the AL developer's side. Entitlements give access based on purchased licenses or Microsoft Entra roles. Permissions are assigned by administrators. Permission sets group permissions logically. The \"Entitlements and permission sets overview\" page explains these terms and is the best starting point.\n\nNext come the building blocks. The Permission set object and the page on composing permission sets cover the Permissions, Assignable, IncludedPermissionSets and ExcludedPermissionSets properties. The Permission Set Extension object adds permissions to existing sets from an extension. The Permissions on Objects page explains direct and indirect permissions and the abbreviations. The Entitlement object page covers entitlements for licensing and Marketplace apps. Inherent Permissions lets specific AL methods run with temporary elevated rights.\n\nOperational pages cover moving and monitoring permissions. These are exporting permission sets to XML, upgrading from legacy data-based permissions to AL object-based permissions, and three telemetry pages. The telemetry pages cover permission changes, permission errors (RT0031) and dependency cycles (RT0032).",
   "key_points": [
     "Entitlements are license-based access, permissions are assigned by administrators, and permission sets are logical groups of permissions.",
-    "The permission set object has Assignable, Permissions, IncludedPermissionSets and ExcludedPermissionSets properties. Nonassignable sets can be used as building blocks.",
-    "Permission set extension objects add permissions to existing sets and apply automatically when the extension is installed.",
-    "Entitlement objects (documented for 2023 release wave 2) support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and support transactability for Marketplace apps.",
-    "Permissions on objects can be direct or indirect, and the page lists permission abbreviations and wildcards.",
-    "The inherentpermissions attribute grants temporary read, write or execute rights to specific AL methods or events without changing user permission sets.",
-    "Upgrading from legacy data-based permissions to AL object-based permissions relates to versions 18 and 19 and to upgrades from versions before 18.0. It involves identifying customizations and creating new AL objects.",
-    "Telemetry covers permission changes (version 17.2), permission errors (RT0031) and permission dependency cycles (RT0032). The changes and errors pages include KQL samples for analysis."
+    "AL permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets, with the Assignable property controlling whether they can be assigned.",
+    "Permission set extension objects add permissions to existing sets and apply automatically on install and removal on uninstall.",
+    "Permissions on objects use read, insert, modify, delete and execute levels, with direct and indirect permissions and wildcard support.",
+    "The inherentpermissions attribute grants temporary permissions to specific AL methods or events without changing user permission sets.",
+    "Entitlement objects (2023 release wave 2) support role-based, per-user plan, unlicensed, Entra group and application scope entitlements, and Marketplace app monetization.",
+    "Permission sets can be exported to XML from the Permission Sets page or with the VS Code command AL: Generate permission set as XML file.",
+    "Upgrading from versions before 18.0 means moving legacy data-based permissions to AL object-based permission set and extension objects."
   ],
   "members_used": 12,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-19T01:00:42.916Z",
+  "at": "2026-12-02T01:07:52.787Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.019295
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.928Z",
-    "verdict": "fix",
-    "issues": [
-      "The entitlement key point says '(2023 release wave 2)' as if that is when entitlement objects were introduced. The source only lists that release as a version on the page, so it is now worded as 'documented for 2023 release wave 2'.",
-      "The upgrade key point says the upgrade 'applies to versions 18 and 19', but the sources only list those versions on the page. The overview page talks about upgrading from versions before 18.0. It is now worded as relating to versions 18 and 19 and to upgrades from versions before 18.0.",
-      "The telemetry key point says all three telemetry pages have KQL samples. The sources only mention KQL for the permission changes page and the permission error page, so the wording is narrowed to those two.",
-      "Small point: inherent permissions apply to AL methods or events. The overview only says methods, which is acceptable."
-    ],
-    "input_hash": "a0139fde23bbbda7f1f192751153a6f88d0811dd65daee4eae9f720d0ce30e41",
-    "cost_usd": null
+    "cost_usd": 0.023124
   }
 }

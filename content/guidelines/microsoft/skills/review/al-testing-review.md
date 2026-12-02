@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7caa76e944588e0f2b6f83b2e1a850f2639d5ead
@@ -23,7 +23,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-testing-review.md
     title: "microsoft/BCQuality: AL testing review"
     date: "2026-11-30"
-    commit: 58071eb12e62e689492d155fa88afcbf0246a689
+    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
     t: null
     quote: null
 links:
@@ -276,4 +276,4 @@ The empty-corpus case produces:
 
 ---
 
-From microsoft/BCQuality at 58071eb, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

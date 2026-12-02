@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:58:16.843Z"
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -62,6 +62,11 @@ links:
       label: possibly related
       why: names Table 110 "Sales Shipment Header"
       by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/ad-hoc-analysis-sales
+      title: Ad-Hoc Analysis of Sales Data in Business Central
+      label: possibly related
+      why: names Table 110 "Sales Shipment Header"
+      by: code
     - to: post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
       title: BC 29 lets a single index span base table and table extension fields
       label: possibly related
@@ -96,11 +101,6 @@ links:
       title: "Dynamics 365 Business Central: Add a Scan Barcode action and scan multiple/Continious scanning (Invoke barcode scanning programmatically from AL)"
       label: possibly related
       why: both name Table 37 "Sales Line"
-      by: code
-    - to: post/yzhums-com/75131
-      title: "Dynamics 365 Business Central: Displaying Sales/Purchase Order No. in Item Ledger Entries (Source Order No. and Source Description)"
-      label: possibly related
-      why: both name Table 112 "Sales Invoice Header"
       by: code
 post_id: https://thatnavguy.com/blog/2025/bc-friday-tips-56-understand-missing-fields-in-copy-documents/
 source_id: thatnavguy-com
@@ -186,6 +186,7 @@ No source states these links: they share an object, a model read them, or a pers
 
 - [🧩 Deriving dimensions in Business Central beyond Default Dimensions](../../posts/gerardorenteria-blog/15143.md) — possibly related: both name Table 112 "Sales Invoice Header"
 - [Ad-hoc analysis of inventory data](https://learn.microsoft.com/dynamics365/business-central/ad-hoc-analysis-inventory) — possibly related: names Table 110 "Sales Shipment Header"
+- [Ad-Hoc Analysis of Sales Data in Business Central](https://learn.microsoft.com/dynamics365/business-central/ad-hoc-analysis-sales) — possibly related: names Table 110 "Sales Shipment Header"
 - [BC 29 lets a single index span base table and table extension fields](../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) — possibly related: both name Table 112 "Sales Invoice Header"
 - [BC Friday Tips #74 Copy Document and Custom Field](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-74-copy-document--70de705561.md) — possibly related: both name Table 112 "Sales Invoice Header"
 - [BC Friday Tips #84 Why Is Your Item Missing from the Sales Line Lookup?](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-84-item-missing-from-sales-line-lookup--ac89a8fbc6.md) — possibly related: both name Table 37 "Sales Line"
@@ -193,7 +194,6 @@ No source states these links: they share an object, a model read them, or a pers
 - [D365 Business Central: How to Fix Missing Sales Invoices in the API](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-missing-sales-invoices-in-the-api--9b9a0831d9.md) — possibly related: both name Table 112 "Sales Invoice Header"
 - [Dynamics 365 Business Central: “Hide Company Bank Account” setup in General Ledger Setup (Update Company Bank Account on posted documents)](../../posts/yzhums-com/64609.md) — possibly related: both name Table 112 "Sales Invoice Header"
 - [Dynamics 365 Business Central: Add a Scan Barcode action and scan multiple/Continious scanning (Invoke barcode scanning programmatically from AL)](../../posts/yzhums-com/70008.md) — possibly related: both name Table 37 "Sales Line"
-- [Dynamics 365 Business Central: Displaying Sales/Purchase Order No. in Item Ledger Entries (Source Order No. and Source Description)](../../posts/yzhums-com/75131.md) — possibly related: both name Table 112 "Sales Invoice Header"
 
 ## Heads up
 

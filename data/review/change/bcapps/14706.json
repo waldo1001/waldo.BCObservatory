@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14706",
+  "input_hash": "27043a7d66459b821d71c4a56752d8b2763024229350530cc082a58ad302fffc",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-02T01:05:54.515Z",
+  "issues": [
+    "The change only rewords UI text in the setup wizard. Kind other with no behaviour change is reasonable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.017733,
+    "changes_in_call": 5
+  }
+}

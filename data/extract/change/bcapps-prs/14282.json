@@ -14,7 +14,7 @@
     "Plan type flag and B2B catalog behavior remain unchanged for backward compatibility",
     "Upgrade seeds the new field from existing plan flag; no network calls during upgrade process"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

@@ -1,23 +1,25 @@
 {
   "week": "2026-W49",
-  "input_hash": "f76d306aba0206c6c7141c146dc3c8f7fe6a0c0d2720912a777fe5443e16d237",
-  "text": "Most of the week's behaviour changes in BCApps are fixes in inventory, warehouse and posting code. In costing, #14638 stops Adjust Cost from creating variance output entries with Expected Cost set to Yes after a finished production order is reversed, which had caused G/L posting failures. #14508 corrects warehouse pick creation under FEFO without breakbulk, so lot availability counts only bins with the requested unit of measure. #14427 lets direct transfers with Shipment and Receipt posting succeed when an In-Transit Code is set. #13479 fixes cancelling a posted purchase invoice when item charges were assigned to documents other than Purchase Receipts. In subcontracting, #14645 filters return orders by purchase order number so unrelated lines no longer appear. Two smaller fixes touch integration points: #14614 makes GetEmailBodyForVend honor a subscriber-supplied report selection, and #14358 stops Edit in Excel inserts on price list lines from failing when a Unit of Measure Code is present. #14540 adds read-only troubleshooting session pages to the System Application. #14574 repairs a failing test around multiple vendor posting groups, and #2479 tightens AL-Go's pull request file validation. BCQuality gained guidance in #291, #290, #289 and #279, covering business event commit behaviour, attachment cleanup by document type, workflow library registration and permission set tests.",
-  "changes": 14,
+  "input_hash": "1a250450c4493d543983868ae3159a90a62dc3c9bea19cebbe9ea0c946c20435",
+  "text": "Most of the week's behaviour changes in BCApps are fixes. In subscription billing, #14676 and #14575 stop invoices from adding VAT on top of contract amounts for customers with prices including VAT, and #14537 resolves a unit code error in PEPPOL posting of renewal orders. In inventory and warehousing, #14638 corrects Adjust Cost variance entries after reversing a finished production order, #14508 fixes pick line splitting with FEFO, #14427 lets direct transfers post with an In-Transit Code, and #14645 filters subcontracting return orders by purchase order. #13479 repairs item charge handling when cancelling a posted purchase invoice, #14358 fixes Edit in Excel inserts on price list lines, and #14614 makes vendor email body selections from subscribers count. #14685 saves Sales Order Agent email settings when monitoring is off. Shopify gets #14282, which checks staff access independently of plan detection, and #14060, which can move negative exchange lines automatically. #14388 prepares IRS 1099 IRIS for tax year 2026, #14540 adds read-only troubleshooting session pages, and #14665 groups Business Skill content actions. AL-Go changes are #2465, which de-duplicates library app dependencies, and #2479, which hardens PR file validation. Without behaviour change: #14706 reword Expense Agent text, #14574 fixes a test, and BCQuality adds guidance and refactoring in #292, #291, #290, #289 and #279.",
+  "changes": 25,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.021806,
-  "at": "2026-12-01T00:17:57.990Z",
+  "cost_usd": 0.03233,
+  "at": "2026-12-02T00:15:44.908Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-01T01:07:49.378Z",
+    "at": "2026-12-02T01:06:23.820Z",
     "verdict": "approve",
     "issues": [
-      "#14645 creates return transfer orders. Calling them 'return orders' is a bit loose but not wrong.",
-      "The #14638 summary mentions reopened production orders as well as reversed ones. The paragraph only mentions reversal.",
-      "#14574 is flagged as not changing behaviour. It also changes Gen. Jnl.-Post Line across localization layers, which 'repairs a failing test' leaves out. That is acceptable for a test fix."
+      "Grammar slip: '#14706 reword Expense Agent text' should read 'rewords'.",
+      "#14574 is flagged as having no behaviour change, but its summary says Gen. Jnl.-Post Line was also modified across localization layers. Calling it a test fix is acceptable, but it simplifies the change.",
+      "#14645 reads as if return orders are filtered. The summary says the return transfer orders created for subcontracting are now filtered by purchase order number. The paragraph is close enough to be accurate.",
+      "All 25 pull request numbers are from this week, and each is described correctly. The 16 behaviour changes and 9 non-behaviour changes are grouped correctly, and no breaking change is claimed, which matches the flags. The opening claim that most BCApps behaviour changes are fixes is supported: 12 of 16 are fixes.",
+      "The paragraph is about 208 words, inside the 120 to 220 limit."
     ],
-    "input_hash": "f76d306aba0206c6c7141c146dc3c8f7fe6a0c0d2720912a777fe5443e16d237",
-    "cost_usd": 0.063136,
+    "input_hash": "1a250450c4493d543983868ae3159a90a62dc3c9bea19cebbe9ea0c946c20435",
+    "cost_usd": 0.097076,
     "applied": [],
     "rejected_edits": []
   }

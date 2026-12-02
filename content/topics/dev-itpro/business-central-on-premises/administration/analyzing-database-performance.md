@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance
 type: topic
 title: Analyzing database performance
-summary: Analyzing database performance for Business Central on-premises covers how to find slow SQL queries using the Windows event log, Application Insights thresholds, and the SQL Server Query Store. It answers questions about configuring long-running query thresholds, reading the logged events, and comparing query plans.
+summary: Analyzing database performance for Business Central on-premises covers how to find slow SQL queries using the Windows Event Log, Application Insights telemetry, and SQL Server Query Store. It answers questions about thresholds, where long-running queries are logged, and how to compare query plans.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.225Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4a82fb1b0a33de92f7e01f4a32958dd5d0928b4d46704e1b4575908aacccaf16
+  input_hash: e7c8d14da93d31efb7e1fef0f4a88673925aafbc69b216a6254718ea3494fbbf
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log
@@ -78,47 +78,50 @@ narrative: generated
 
 # Analyzing database performance
 
-> Analyzing database performance for Business Central on-premises covers how to find slow SQL queries using the Windows event log, Application Insights thresholds, and the SQL Server Query Store. It answers questions about configuring long-running query thresholds, reading the logged events, and comparing query plans.
+> Analyzing database performance for Business Central on-premises covers how to find slow SQL queries using the Windows Event Log, Application Insights telemetry, and SQL Server Query Store. It answers questions about thresholds, where long-running queries are logged, and how to compare query plans.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Analyzing database performance · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Analyzing database performance · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section helps administrators of Business Central on-premises find and investigate slow database queries. It has three pages and no subtopics. Two pages deal with long-running query logging on Business Central Server, and one deals with the SQL Server Query Store.
+This section is for administrators who need to find and troubleshoot slow database operations in an on-premises Business Central deployment. It has three pages and no subtopics. Two pages deal with long-running SQL queries reported by the server, and one deals with the SQL Server Query Store.
 
-Start with the pages on long-running SQL queries. They explain how the SqlLongRunningThreshold setting makes the server log queries that exceed a threshold. You can read these entries in Windows Event Viewer, under Windows Logs or Applications and Services Logs. The entries include AL call stack information, which helps you find the code behind a slow query. A separate setting, SqlLongRunningThresholdForApplicationInsights, sets the threshold for sending the same kind of data to Application Insights telemetry. You change both with the Set-NAVServerConfiguration cmdlet.
+Start with the Event Log pages. They explain how the server writes queries that exceed the SqlLongRunningThreshold setting (default 750 milliseconds) to the Application log in Event Viewer, with the AL call stack to show what triggered the query. The monitoring page adds how to set thresholds with Set-NAVServerConfiguration, including a separate threshold for Application Insights telemetry, and mentions version 29.
 
-Use the Query Store page when you need to look at SQL Server itself. Query Store keeps query history, plans, and runtime statistics. You can use it to spot query plan changes and compare performance between periods.
+Use the Query Store page when you need history rather than single events. It captures query plans and runtime statistics, so you can spot plan changes and compare performance over time.
 
 ## Key points
 
-- SqlLongRunningThreshold sets the threshold above which Business Central Server logs a SQL query as long-running.
-- SqlLongRunningThresholdForApplicationInsights sets the threshold for sending long-running query data to Application Insights.
-- Both settings are configured with the Set-NAVServerConfiguration cmdlet. The page that covers them mentions version 29.
-- Logged long-running queries can be read in Windows Event Viewer, under Windows Logs or Applications and Services Logs.
-- Event entries include AL call stack information, which helps identify queries that are candidates for optimization.
-- Query Store is a SQL Server feature that captures query history, plans, and runtime statistics.
-- Query Store helps find query plan changes and compare performance differences when troubleshooting.
+- Long-running SQL queries are logged to the Windows Event Log Application log when they exceed SqlLongRunningThreshold (default 750 ms).
+- Event entries include the SQL statement and the AL call stack, which helps find what caused the delay.
+- SqlLongRunningThresholdForApplicationInsights sets the threshold for sending long-running query telemetry to Application Insights.
+- Thresholds are changed with the Set-NAVServerConfiguration cmdlet.
+- The monitoring page references version 29.
+- Query Store is a SQL Server feature that keeps query history, plans, and runtime statistics.
+- Query Store helps identify query plan changes and compare performance between periods.
+- Use Event Log for spotting individual slow queries and Query Store for plan and trend analysis.
 
 ## Learn pages
 
 - [Monitoring Long-Running SQL Queries in the Event Log](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log): Monitor long-running SQL queries from Business Central Server in the Windows event log and Application Insights to investigate slow database operations.
-  - Long-running SQL query time is measured as time spent on the database as seen from the server
-  - SqlLongRunningThreshold configuration setting controls when successful SQL queries are logged as long-running
-  - In version 29, the default SqlLongRunningThreshold value is 750 milliseconds
-  - SqlLongRunningThresholdForApplicationInsights separately controls the Application Insights telemetry threshold
-  - Step: Change SqlLongRunningThreshold setting dynamically without server restart using Set-NAVServerConfiguration with ApplyTo Memory parameter
+  - SqlLongRunningThreshold setting controls when successful SQL queries are logged as long-running in Windows event log.
+  - Status: In Business Central version 29, the default value of SqlLongRunningThreshold is 750 milliseconds.
+  - SqlLongRunningThresholdForApplicationInsights controls the threshold for Application Insights telemetry, also defaulting to 750 ms.
+  - Queries meeting or exceeding the threshold are logged with a warning in the event log.
+  - Step: Use Set-NAVServerConfiguration cmdlet with -ApplyTo Memory parameter to change the threshold without restarting the server.
+  - Long-running query delays can result from database locks or missing indexes.
 - [Troubleshooting: Using Query Store to Monitor Query Performance](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-query-performance-using-query-store): Use SQL Server Query Store to troubleshoot query performance. The SQL Server Query Store feature provides insight on database query plan choice and performance.
   - SQL Server Query Store captures query history, compilation metrics, and runtime statistics aggregated over time intervals.
   - Status: Query Store available in SQL Server starting with version 2016 and Azure SQL Database.
   - Query Store helps identify queries with longest execution time, biggest IO reads, and other performance metrics.
   - Limit: Query Store retains history of aggregated metrics, not individual query execution logs.
 - [Using Event Log to Monitor Long-Running SQL Queries](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-long-running-queries-using-event-log): Use Windows Event Viewer to investigate long-running SQL queries in Business Central and inspect SQL statements and AL call stacks for optimization.
-  - Long-running SQL queries meeting or exceeding SqlLongRunningThreshold are logged as warnings in Event Viewer.
-  - Default SqlLongRunningThreshold is 750 milliseconds; can be changed without restarting server instance.
-  - AL call stack in event log shows which AL method generated slow-running SQL queries from explicit AL code.
-  - Queries from GetPage calls or empty triggers may not include AL call stack due to no explicit AL code execution.
-  - Generated SQL statement appears in Statement field; AL call stack shown in AL CallStack field of event log entry.
+  - Step: Open Event Viewer and navigate to Windows Logs > Application to view long-running SQL queries.
+  - Default SqlLongRunningThreshold is 750 milliseconds; successful queries meeting or exceeding it appear as warnings.
+  - Long-running queries involving explicit AL code execution include an AL call stack in the event log showing which method generated the query.
+  - Long-running queries from GetPage calls or empty triggers may not include AL call stack since no explicit AL code is executed.
+  - Event log includes Statement field with SQL statement and AL CallStack field showing the AL method call sequence.
+  - In the observatory: [Table 2160 "Calendar Event"](../../../../objects/table/2160.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 

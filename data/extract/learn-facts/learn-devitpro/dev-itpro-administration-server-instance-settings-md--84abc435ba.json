@@ -2,41 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/server-instance-settings.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings",
   "title": "Business Central Server instance settings",
-  "blob": "323703d3976042cde69c844b11dc6e863e1a1e58",
+  "blob": "69d7f15a153bfba7c95e6fc3f9ebe5041232603a",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "fact",
-      "text": "Configure server instance topology, database connection, service defaults, sessions, browsing behavior, security, certificates, OAuth, file uploads, data sharing, HTTP calls, extension deployment…"
+      "text": "Settings control client build restrictions, database connections, language and regional defaults, session management, authentication, certificates, encryption, file access, and web service endpoints."
     },
     {
       "kind": "fact",
-      "text": "ClientBuildRestriction controls whether clients with different build versions can connect: AlwaysConnect, WarnClient, or DoNotAllow. Default is WarnClient."
+      "text": "ClientBuildRestriction can warn users, block connections, or allow connections when client and server build versions differ."
     },
     {
       "kind": "fact",
-      "text": "Multitenant setting enables the server instance to work in multitenant environments where tenant databases mount on it."
+      "text": "Multitenant setting must be enabled before tenant databases can be mounted on the server instance."
     },
     {
       "kind": "fact",
-      "text": "Session Event table retains interactive sessions for 90 days by default and non-interactive sessions for 5 days, with purges occurring at least once daily."
+      "text": "SessionEventTable stores session records for 90 days by default before automatic deletion."
+    },
+    {
+      "kind": "prerequisite",
+      "text": "To change settings, use Set-NAVServerConfiguration cmdlet or edit the server instance's CustomSettings.config file."
     },
     {
       "kind": "fact",
-      "text": "ClientServicesCredentialType sets authentication to Windows, Username, NavUserPassword, AccessControlService, or None. Default is Windows."
+      "text": "ClientServicesCredentialType options are Windows, Username, NavUserPassword, AccessControlService, and None for authentication mechanisms."
     },
     {
       "kind": "fact",
-      "text": "File upload restrictions: ClientServicesProhibitedFileTypes defaults to blocking executable, script, and system files; ClientServicesAllowedFileTypes can whitelist specific types."
+      "text": "Many settings like DefaultLanguage, DatabaseName, and SecurityProtocol cannot be updated dynamically and require server restart."
     },
     {
-      "kind": "fact",
-      "text": "OData requests default to 20,000 entities per page with 8-minute timeout; API and OData throttling limits per tenant and user prevent 429 errors."
-    },
-    {
-      "kind": "fact",
-      "text": "Extension publishing requires DeveloperServicesEnabled; extensions target OnPrem or Cloud levels; RequiredExtensions cannot be uninstalled via UI."
+      "kind": "limit",
+      "text": "Some file types are prohibited by default via ClientServicesProhibitedFileTypes including exe, bat, cmd, and other executable formats."
     }
   ],
   "dropped": 0,
@@ -44,14 +44,14 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.042355,
+      "cost_usd": 0.042025,
       "pages_in_call": 1
     },
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013012,
-      "pages_in_call": 4
+      "cost_usd": 0.024234,
+      "pages_in_call": 2
     }
   ]
 }

@@ -807,86 +807,80 @@
     "topic/business-central/business-functionality/finance": {
       "post/gerardorenteria-blog/14099@2a8be659fe886ebe": {
         "verdict": "drop",
-        "reason": "A product-wide roundup of community ideas, not an explanation of finance functionality.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "A list of community feature ideas across every area that doesn't document or explain any finance functionality.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14103@78c36a7a4a3f5f8d": {
         "verdict": "drop",
-        "reason": "A monthly ideas list covering every area; finance is only a small slice of its subject.",
-        "at": "2026-11-30T15:05:50.807Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14595@d578ce4454e6a906": {
-        "verdict": "drop",
-        "reason": "A cross-module list of feature requests; its subject is not finance.",
-        "at": "2026-11-30T15:05:50.807Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/15508@9c3779aa7c8babd2": {
-        "verdict": "drop",
-        "reason": "A product-wide roundup of community ideas, not finance documentation content.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "A monthly roundup of community ideas across all areas, not an explanation of finance capabilities.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "post/miljan-rs/908@10fa24e1f939962e": {
-        "verdict": "keep",
-        "reason": "Explains reversing G/L transactions, which the general ledger part of Finance documents.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "verdict": "drop",
+        "reason": "Reversing G/L transactions belongs in the chart of accounts and general ledger subtopic, which documents it more exactly.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/10122@34c0240bd9485c2b": {
-        "verdict": "keep",
-        "reason": "Covers month-end accruals through recurring general journals, part of closing periods and payables.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "verdict": "drop",
+        "reason": "Month-end accruals belong in the more specific subtopic on closing years and periods (or payables), not this parent overview.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "post/yzhums-com/73165@f96003c29511601d": {
         "verdict": "keep",
-        "reason": "Expense management covers posting and reimbursing employee expenses, a finance process (placement uncertain, kept when in doubt).",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "Covers the native expense management module for posting and paying back employee expenses, a finance capability no subtopic covers.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/d4mYltz4Zwg@d029e04825f9fdfb": {
         "verdict": "keep",
-        "reason": "Withholding tax setup and posting on vendor payments is finance tax functionality.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "Withholding tax setup and posting on vendor payments is finance tax functionality that no listed subtopic covers more exactly.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/e5Dr3jzCLM8@97ceb8510ea4d10a": {
         "verdict": "drop",
-        "reason": "About the Shopify integration, which the Online store with Shopify section beside Finance documents.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "Shopify integration is documented by the sibling section Online store with Shopify.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/HI7VcPzR2OE@d14678e2375608c4": {
         "verdict": "keep",
-        "reason": "An overview of new financial management features: revaluation, consolidation, reminders and journals.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "An overview of what's new in financial management, covering several finance subtopics, which fits this parent section.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/kDixaZFPYE8@070570a075401a46": {
         "verdict": "keep",
-        "reason": "The Expense Agent handles receipts for expense management, a finance process (placement uncertain, kept when in doubt).",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "Covers the Expense Agent's country and language availability, which relates to the finance expense capability (kept because unsure).",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/lcpk-gPfGQU@4a422d3e180c1146": {
         "verdict": "keep",
-        "reason": "The excise tax framework and journal are finance tax functionality.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "The excise tax framework and excise journal are finance tax features that no more specific subtopic covers.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/N_J1HB_fUCM@7f41ce674768fbbc": {
         "verdict": "keep",
-        "reason": "An overview of what's new in Finance: taxes, self-billing and e-invoicing.",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "An overview of what's new in Finance (excise, withholding and e-invoicing), which fits this parent section.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       },
       "video/pE19K17wpgI@62cd06e8ce323480": {
         "verdict": "keep",
-        "reason": "Digital vouchers attached to journal and general ledger postings are finance bookkeeping functionality (placement uncertain, kept when in doubt).",
-        "at": "2026-11-30T15:05:50.807Z",
+        "reason": "Enforced digital vouchers attached to G/L entries and journals are a finance bookkeeping feature.",
+        "at": "2026-12-02T01:05:21.880Z",
+        "v": 2
+      },
+      "video/q9Q1fOA0818@a24c913db54a68d0": {
+        "verdict": "drop",
+        "reason": "General Business Central product marketing that isn't specifically about finance functionality.",
+        "at": "2026-12-02T01:05:21.880Z",
         "v": 2
       }
     },
@@ -1996,100 +1990,106 @@
       }
     },
     "topic/business-central/business-functionality/inventory": {
-      "post/yzhums-com/70986@f100908a0b4797e2": {
-        "verdict": "keep",
-        "reason": "Item variants and item attributes are Inventory topics, and this post covers assigning attributes to variants.",
-        "at": "2026-11-30T15:05:51.233Z",
-        "v": 2
-      },
       "post/yzhums-com/74476@1d1d9d3ffd383e7c": {
         "verdict": "keep",
-        "reason": "It extends the item attributes factbox to the Item Ledger Entries page, and both are Inventory features.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "Item attributes and item ledger entries are inventory features, and this post extends them.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "post/yzhums-com/74523@1f23e2ab4b6c37bf": {
         "verdict": "keep",
-        "reason": "A blog series on item attributes, which the Inventory section documents.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "The series covers item attributes: displaying them, filtering by them and setting them on variants, all part of item management in Inventory.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "post/yzhums-com/75131@8ddeff9a666235ee": {
         "verdict": "keep",
-        "reason": "It explains the Source Order No. and Source Description fields on Item Ledger Entries, which belong to Inventory.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "It shows how to see the source sales or purchase order in item ledger entries, which belong to Inventory.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "post/yzhums-com/75164@7ad3ad432de59596": {
         "verdict": "keep",
-        "reason": "Item journals, physical inventory journals and item ledger entries are all Inventory topics.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "It explains how item journal adjustments differ from physical inventory journal adjustments in item ledger entries, both inventory topics.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "video/198d9piIoE0@e59f87526703757f": {
         "verdict": "keep",
-        "reason": "Reserving items from stock and the reservation worksheet relate to Inventory, so it's kept although Warehouse management or Planning might also fit.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "Reserving items from stock and allocating that stock to orders is inventory functionality.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "video/64_cQzp8BP4@ae858eae69dd01f8": {
         "verdict": "keep",
-        "reason": "Concurrent posting of item ledger and value entries is an Inventory posting capability.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "Concurrent inventory posting changes how item ledger and value entries are posted, which is core Inventory content.",
+        "at": "2026-12-02T01:05:12.510Z",
+        "v": 2
+      },
+      "video/q9Q1fOA0818@a24c913db54a68d0": {
+        "verdict": "drop",
+        "reason": "This is a generic marketing overview of Business Central with no specific inventory content.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "video/sqjb_gsXqM8@b1ef9ef0494bf80c": {
         "verdict": "keep",
-        "reason": "The overview includes Inventory features such as variant pictures and attributes, item journal approvals and item statistics.",
-        "at": "2026-11-30T15:05:51.233Z",
+        "reason": "It covers inventory items such as item variants with attributes, approvals for item journals and item statistics.",
+        "at": "2026-12-02T01:05:12.510Z",
         "v": 2
       },
       "post/duiliotacconi-com/1457@4876ff8966589696": {
         "verdict": "keep",
-        "reason": "Discusses the new less-locking inventory posting engine and its effect on item ledger entry posting.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Discusses the new less-locking inventory posting engine and its effect on Item Ledger Entry posting.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7926273720702299683@cac1b276acebbeaf": {
         "verdict": "keep",
-        "reason": "Covers item attributes on item variants, part of item setup documented under Inventory.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Covers item attributes for item variants, an inventory item-setup feature.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/olofsimren-com/3585@15ba5b5a0e881166": {
         "verdict": "keep",
-        "reason": "Extension that answers inventory questions from item ledger data, which fits the inventory analytics subtopic.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Extension that queries inventory data such as item ledger entries to answer inventory questions.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-84-item-missing-from-sales-line-lookup/@a6b9f52e5b49d7a0": {
         "verdict": "keep",
-        "reason": "Explains the Blocked and Sales Blocked fields on the Item card, part of item management.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Explains the Blocked and Sales Blocked fields on the Item card, which are part of item management.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/yzhums-com/65522@cba93950b4d41729": {
         "verdict": "drop",
-        "reason": "Its subject is generating QR codes in AL; the item picture is only the demo target.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Subject is generating QR codes in AL with the barcode module; the item picture is just the example.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/yzhums-com/68852@54d88e615fee3023": {
         "verdict": "keep",
-        "reason": "Shows how to move inventory between item variants with item journals, which are inventory tasks.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Covers item variants and inventory adjustments through item journals.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/yzhums-com/70554@7dfc81cb4462e63f": {
         "verdict": "keep",
-        "reason": "Covers the extended text setup for items and SKUs on the Item Card.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Covers extended text set up on items and SKUs from the Item Card.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       },
       "post/yzhums-com/70952@eb467cc930145e9c": {
         "verdict": "keep",
-        "reason": "Covers adding pictures to item variants, an item setup feature.",
-        "at": "2026-11-30T15:05:52.649Z",
+        "reason": "Covers adding pictures to item variants, part of item setup.",
+        "at": "2026-12-02T01:05:18.113Z",
+        "v": 2
+      },
+      "post/yzhums-com/70986@f100908a0b4797e2": {
+        "verdict": "keep",
+        "reason": "Covers defining item attributes at the item variant level.",
+        "at": "2026-12-02T01:05:18.113Z",
         "v": 2
       }
     },
@@ -2859,218 +2859,74 @@
     "topic/business-central/business-functionality/sales": {
       "post/aardvarklabs-blog/2965@a38109fce595bda0": {
         "verdict": "drop",
-        "reason": "Subject is AI agents and grounded search; adding samples to sales orders is just the demo scenario.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "The lesson is building AI agents with grounded search; adding samples to sales orders is just the demo scenario.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3704@03d714dcce8ca13f": {
         "verdict": "drop",
-        "reason": "Subject is a Power Automate/SFTP integration pattern; the sales invoice is only the example document.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It's about an integration pattern using Power Automate, business events and SFTP; the sales invoice is only the example document.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/@99482879dddcf915": {
         "verdict": "drop",
-        "reason": "Subject is Word report layout design with an MCP tool, not sales functionality.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It's about designing Word report layouts with an MCP tool; the sales quote is only the sample report.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/duiliotacconi-com/1667@446c0b74fa2f32e9": {
         "verdict": "keep",
-        "reason": "Explains a change in how lines are ordered when sales documents are posted.",
-        "at": "2026-11-28T01:06:15.091Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14595@d578ce4454e6a906": {
-        "verdict": "drop",
-        "reason": "Roundup of community ideas across many modules, not about what the sales section documents.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It explains a change in how sales document posting processes lines, which affects posting sales documents.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3905080819923012785@52156de09484cd22": {
         "verdict": "keep",
-        "reason": "Covers emailing and attaching PDFs to posted sales shipments and return receipts.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It covers emailing and attaching PDFs for posted sales shipments and return receipts, which are sales documents.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-56-understand-missing-fields-in-copy-documents/@3fac2d74cc67c469": {
         "verdict": "keep",
-        "reason": "Explains which fields carry over when copying sales documents.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It explains which fields carry over when copying sales documents from posted or archived orders.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-74-copy-document/@0309219f187e1607": {
         "verdict": "keep",
-        "reason": "Explains how Copy Document handles custom fields on sales documents, which extends the sales copy feature.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It discusses how the sales Copy Document feature handles custom fields, which extends a documented sales capability.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-84-item-missing-from-sales-line-lookup/@a6b9f52e5b49d7a0": {
         "verdict": "keep",
-        "reason": "Troubleshoots item selection on sales lines using the Sales Blocked setting.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It explains why items are hidden from the sales line lookup (Blocked and Sales Blocked), which comes up when entering sales lines.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/10326@0d51c1a7b7e06f52": {
         "verdict": "keep",
-        "reason": "Shows how to post a sales credit memo using item charges.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It shows how to post a sales credit memo with an item charge, which is a sales returns and credit scenario.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/yzhums-com/63644@bd6456dccce2f10b": {
         "verdict": "keep",
-        "reason": "Covers the Stockout Warning setting in Sales & Receivables Setup and how to extend it.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It covers the Stockout Warning setting in Sales & Receivables Setup that applies on sales documents.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/yzhums-com/64277@596d600886ad9237": {
         "verdict": "keep",
-        "reason": "Covers editing sales price lists in Excel under the new sales pricing experience.",
-        "at": "2026-11-28T01:06:15.091Z",
+        "reason": "It covers editing sales price lists in Excel under the new sales pricing experience.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       },
       "post/yzhums-com/64609@8e88925380585b0d": {
         "verdict": "keep",
-        "reason": "Explains a setting that controls which fields users can edit when updating posted sales invoices.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/65326@48449cb68de280af": {
-        "verdict": "drop",
-        "reason": "Marketing text is item data, which the Inventory section documents, not sales processes.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/66212@382f4116ce153e4c": {
-        "verdict": "keep",
-        "reason": "Customizes the default quantity on sales document lines, which extends how sales documents work.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/68428@c44da8ee6d1716d6": {
-        "verdict": "keep",
-        "reason": "Adds a posting-date check before sales documents are posted, extending sales posting.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/69356@c565a140cb20a251": {
-        "verdict": "keep",
-        "reason": "Extends the archiving of sales documents with a new automatic trigger.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/70137@7549225fc5208ecc": {
-        "verdict": "keep",
-        "reason": "Shows sales order comments in FactBoxes and reports, which builds on sales document comments.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/71137@3215568ca222ff1b": {
-        "verdict": "keep",
-        "reason": "Covers sending posted sales shipments and return receipts by email.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/71304@d5f72bf352306d07": {
-        "verdict": "keep",
-        "reason": "Covers creating purchase orders for sales orders set up for drop shipment, part of the drop shipment process the Sales section documents.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/71489@30bede6bfb81030a": {
-        "verdict": "keep",
-        "reason": "Covers undoing posted sales shipments from drop shipments.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/71648@56f0ac64fad920dc": {
-        "verdict": "keep",
-        "reason": "Covers new filters on Get Shipment Lines, used when combining sales shipments into one invoice.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/74091@fbfc95b1f88a1f72": {
-        "verdict": "drop",
-        "reason": "Creating production orders from sales orders is documented more exactly in the Manufacturing section.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/74172@68298266e334ae55": {
-        "verdict": "drop",
-        "reason": "Passing custom field values into production orders is a Manufacturing customization, not sales functionality.",
-        "at": "2026-11-28T01:06:16.327Z",
-        "v": 2
-      },
-      "post/yzhums-com/74940@0a04d2158fa0cf45": {
-        "verdict": "keep",
-        "reason": "Covers the standard check for duplicate external document numbers on sales documents and posted sales documents.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "post/yzhums-com/75073@8cf1463c91b41f54": {
-        "verdict": "keep",
-        "reason": "Extends the Sales Order page with customer signature capture, so it builds on what the Sales section documents.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/07G7aC14Y_w@68740331617169f0": {
-        "verdict": "drop",
-        "reason": "Its subject is E-Documents and EDI, which is documented outside the Sales section; sales orders appear only as one of the EDI document types.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/3tmaVpPTQLw@b7e25b47b50e4453": {
-        "verdict": "drop",
-        "reason": "Shopify Connector B2B features are documented in the sibling Online store with Shopify section.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/fatcqVFrTXI@5b8350204a49289f": {
-        "verdict": "keep",
-        "reason": "Shows how to enter sales invoices and credit memos in Business Central.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/fdP1HKBEDjA@6af3635966f0e3d7": {
-        "verdict": "keep",
-        "reason": "Shows sales invoice documents and sales journals for customer receivables in Business Central.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/PB2ZG8fM3EE@5e64bc0343800835": {
-        "verdict": "drop",
-        "reason": "Copilot autofill is a general data-entry feature, not a sales capability.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/PIWxU93eCT4@dd35816b55e7e608": {
-        "verdict": "keep",
-        "reason": "Covers editing sales price lists, which is part of sales pricing.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/TSLXzbeyE7Y@115b88135d2b7633": {
-        "verdict": "drop",
-        "reason": "Its subject is the general Copilot Chat feature; analysing sales data is only one of its examples.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/VjYMhjjc3uw@4ff4b045d8ad390f": {
-        "verdict": "drop",
-        "reason": "Shopify B2B companies and locations are documented in the sibling Online store with Shopify section.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/YSDfDjrMUb0@a662c19382da2ba6": {
-        "verdict": "drop",
-        "reason": "Shopify Connector updates belong to the sibling Online store with Shopify section.",
-        "at": "2026-11-28T01:06:24.836Z",
-        "v": 2
-      },
-      "video/zE6uElxwSMQ@b4fb21ce2f759bbe": {
-        "verdict": "drop",
-        "reason": "A customer story about booking and cloud migration that does not cover any sales functionality.",
-        "at": "2026-11-28T01:06:24.836Z",
+        "reason": "It concerns updating fields on posted sales invoices through the Posted Sales Inv. - Update page.",
+        "at": "2026-12-02T01:05:26.662Z",
         "v": 2
       }
     },
@@ -11177,230 +11033,242 @@
     "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c": {
       "post/aardvarklabs-blog/1609@3fcb11f9f743c240": {
         "verdict": "keep",
-        "reason": "Builds a Copilot capability in AL with Azure OpenAI, registration and prompts - core developer-tools content.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "Builds a Copilot capability in AL with Azure OpenAI, registering it and storing secrets, which is what this section documents.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1891@acd02c808815148e": {
         "verdict": "keep",
-        "reason": "Shows AL code that uses Azure OpenAI in a multi-step process inside Business Central.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "Shows an AL feature that calls Azure OpenAI for product recommendations, built with the Copilot developer tools.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2467@3ca0dd88204c02f4": {
         "verdict": "keep",
-        "reason": "An AL extension that uses Azure OpenAI system prompts for address matching in Business Central.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "Shows an AL integration with Azure OpenAI that uses a system prompt to match addresses, an example of extending Copilot.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2663@8922993c3a103e02": {
         "verdict": "keep",
-        "reason": "Compares the SetAuthorization and SetManagedResourceAuthorization methods of the System.AI toolkit this section documents.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "Compares the two System.AI authorization methods, SetAuthorization and SetManagedResourceAuthorization, which this section's toolkit covers.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2759@9372b0a4a18dc232": {
         "verdict": "keep",
-        "reason": "Builds a PromptDialog Copilot page with Azure OpenAI chat completion in AL.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "Builds a PromptDialog page with chat completion in AL, a core part of the Copilot developer tools.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3564@6e75b1d333dd4bae": {
         "verdict": "drop",
-        "reason": "About VS Code skills for GitHub Copilot-assisted coding, not building Copilot features in Business Central.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "About VS Code skills for AI-assisted coding, not about building Copilot features in Business Central.",
+        "at": "2026-12-02T01:05:18.054Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/4198@8067f01978c6a5b9": {
+        "verdict": "drop",
+        "reason": "About managing GitHub Copilot agents for developer productivity, not the Business Central Copilot toolkit.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/demiliani-com/13611@e3c49892fed21054": {
         "verdict": "keep",
-        "reason": "Discusses the System.AI namespace that wraps Chat Completions, and how it could evolve.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "Discusses how the Business Central System.AI namespace wraps Chat Completions and how it could evolve.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/demiliani-com/17508@9452654ce2671c30": {
         "verdict": "drop",
-        "reason": "Session preview on local LLM fine-tuning and agent monitoring, neither of which this section covers.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "About fine-tuning local LLMs and monitoring agents with telemetry, which are not part of the Copilot developer tools this section documents.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14522@bad4b76377204575": {
         "verdict": "drop",
-        "reason": "About VS Code agent hooks for GitHub Copilot, not the Business Central Copilot developer toolkit.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "About VS Code agent hooks for GitHub Copilot, not about extending Copilot in Business Central.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14663@1b6ca2e438286ef2": {
         "verdict": "drop",
-        "reason": "About memory for VS Code coding agents, unrelated to building Copilot features in Business Central.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "About memory settings for a VS Code coding agent, unrelated to Business Central Copilot development.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14730@291342724016cef4": {
         "verdict": "drop",
-        "reason": "About GitHub Copilot billing and prompt size, not Business Central Copilot development.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "About cutting GitHub Copilot credit usage, not about the Business Central Copilot toolkit.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/gerardorenteria-blog/15298@fd9dd06bc5970be6": {
         "verdict": "drop",
-        "reason": "A GitHub Copilot chat skill for labelling claims, not about extending Copilot in Business Central.",
-        "at": "2026-11-30T15:02:44.383Z",
+        "reason": "About a GitHub Copilot chat skill for labeling claims, not about building Business Central Copilot features.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/olofsimren-com/3585@15ba5b5a0e881166": {
         "verdict": "keep",
-        "reason": "An extension built with Microsoft's AL Copilot capability tools and Azure OpenAI.",
-        "at": "2026-11-30T15:02:44.383Z",
-        "v": 2
-      },
-      "video/jdevJbGgB-k@3b95c296c2040e38": {
-        "verdict": "keep",
-        "reason": "Covers building Copilot features in Business Central with the AI developer toolkit, prompting techniques and function calling.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/jfvUkNa4gyg@e5db3db2dfaaae41": {
-        "verdict": "drop",
-        "reason": "About using Claude Code to write AL code, not about building Copilot features with the developer tools.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/juUBVPfIp8A@f0534b54c2a95d2f": {
-        "verdict": "keep",
-        "reason": "What's new in the AI Development Toolkit: content filtering, Azure OpenAI policy codeunit and evaluations for Copilot features.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
-        "verdict": "drop",
-        "reason": "A personal approach to learning AI tools, not about developing Copilot features in Business Central.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/NE7NIjpkX3c@2e5bec9bf8a81635": {
-        "verdict": "keep",
-        "reason": "Practical guidance on building and deploying Copilot extensions, including models, prompting, validation and function calling.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/nMiLzdfidos@bc64d3b6b0e36a5a": {
-        "verdict": "drop",
-        "reason": "Mainly about the AL language and GitHub Copilot/MCP tooling for developers, not the Copilot developer toolkit.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/Q-oazDEucLE@0be41d0d668352fe": {
-        "verdict": "drop",
-        "reason": "About using AI coding agents to refactor legacy AL, not about building Copilot features.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/QCo-uIfPs9g@59b1a32b0a63b532": {
-        "verdict": "keep",
-        "reason": "Covers extending Copilot in Business Central: prompt dialogs, capability registration, managed AI resources and function calling.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/qFGTq40UinE@d9a497a64fa23b3b": {
-        "verdict": "drop",
-        "reason": "About using GitHub Copilot in VS Code as a coding assistant, not the Business Central Copilot developer tools.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/RfHVHa_Qiqk@cc0c8bf13e8f1e08": {
-        "verdict": "keep",
-        "reason": "Discusses the AI test toolkit, test data generation and prompt engineering for Business Central AI features.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/sycmF3cJa_s@0055d7202fe4643d": {
-        "verdict": "drop",
-        "reason": "A demo of a partner product's scheduling feature, with no development using the Copilot toolkit.",
-        "at": "2026-11-30T15:02:49.476Z",
-        "v": 2
-      },
-      "video/T63y0F_38SI@0220f004afa416c0": {
-        "verdict": "drop",
-        "reason": "An end-user Copilot feature for creating Power Automate flows, not developer tools for building Copilot features.",
-        "at": "2026-11-30T15:02:49.476Z",
+        "reason": "An extension built with the AL Copilot capability tools and Azure OpenAI, which is what this section documents.",
+        "at": "2026-12-02T01:05:18.054Z",
         "v": 2
       },
       "post/olofsimren-com/3630@6b0fd3846f4092a2": {
         "verdict": "keep",
-        "reason": "Custom extension that builds a Copilot feature on Azure OpenAI, which is what this section teaches.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "Custom extension that builds a Copilot feature on Azure OpenAI inside Business Central, which is what this section documents.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
         "verdict": "drop",
-        "reason": "About using GitHub Copilot to write AL code, not about building Copilot features in Business Central.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "About using GitHub Copilot to write AL code, not about building Copilot features with the AI developer toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
         "verdict": "drop",
-        "reason": "About GitHub Copilot modes in VS Code for AL coding, not the Copilot developer toolkit.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "Covers the GitHub Copilot modes in VS Code for AL coding, a different subject from extending Copilot in Business Central.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
         "verdict": "drop",
-        "reason": "About GitHub Copilot Agent mode for writing code, which this section does not document.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "About GitHub Copilot Agent mode as a coding assistant, not the Business Central Copilot developer toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "post/thinkaboutit-be/8132@38977d3cd41e7df5": {
         "verdict": "drop",
-        "reason": "AL code-quality rules for coding agents, not about extending Copilot in Business Central.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "A code-quality knowledge repository for AI coding agents; it does not cover building Copilot capabilities.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "post/thinkaboutit-be/8331@9aace12bc41bce82": {
         "verdict": "drop",
-        "reason": "Benchmark for AI coding agents, not the Copilot developer tools.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "A benchmark for AI coding agents doing AL tasks, unrelated to the Copilot developer toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "post/vondervoort-be/84@76d6c845b8b82118": {
         "verdict": "drop",
-        "reason": "Covers building agents (a sibling section) and AI pair programming, not this section's Copilot toolkit.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "Covers agent creation, which the sibling agents section documents, plus AI pair programming; neither is the toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "video/9zQZHfXK-PQ@b7f21fd4306dffe6": {
         "verdict": "drop",
-        "reason": "Uses GitHub Copilot to automate documentation, which is unrelated to building Copilot features.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "About using GitHub Copilot to generate documentation, not about developing Copilot features.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "video/c91E6IykUnk@f6e298ea60c4a4dc": {
         "verdict": "drop",
-        "reason": "Covers AI-assisted AL development and report layouts, not the Copilot developer toolkit.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "Discusses AI-assisted development and agents, but nothing on building Copilot capabilities with the toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "video/D56EVy3JgHA@473f5b06e3eab033": {
         "verdict": "drop",
-        "reason": "End-user Copilot feature for matching purchase orders, not developer tools for building Copilot.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "Shows an end-user Copilot feature for purchase order matching, not the developer tools for building Copilot features.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "video/e4S2LXKAARs@01444c363f837e78": {
         "verdict": "drop",
-        "reason": "AI-assisted test planning in VS Code, not about extending Copilot in Business Central.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "About AI-assisted test plan generation in VS Code, not the Copilot developer toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "video/FUtePZVZLKs@0e26e74618fa30f5": {
         "verdict": "drop",
-        "reason": "Vague AI documentation-generation topic with no link to the Copilot developer toolkit.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "A vague short on AI-generated documentation with no link to the Copilot developer toolkit.",
+        "at": "2026-12-02T01:05:19.595Z",
         "v": 2
       },
       "video/gd2TycVywv4@c13d27e23ba440b2": {
         "verdict": "drop",
-        "reason": "About agentic coding habits with GitHub Copilot, not building Copilot features in extensions.",
-        "at": "2026-11-30T15:02:50.947Z",
+        "reason": "About an agentic coding mindset with GitHub Copilot, not about building Copilot features in Business Central.",
+        "at": "2026-12-02T01:05:19.595Z",
+        "v": 2
+      },
+      "video/jdevJbGgB-k@3b95c296c2040e38": {
+        "verdict": "keep",
+        "reason": "Microsoft walkthrough of developing AI in Business Central with the AI developer toolkit, prompting and function calling.",
+        "at": "2026-12-02T01:05:19.595Z",
+        "v": 2
+      },
+      "video/jfvUkNa4gyg@e5db3db2dfaaae41": {
+        "verdict": "drop",
+        "reason": "About using Claude Code agents to write AL code, not about building Copilot features with the Business Central AI developer tools.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/juUBVPfIp8A@f0534b54c2a95d2f": {
+        "verdict": "keep",
+        "reason": "Covers the AI Development Toolkit: Azure OpenAI policy settings, content filtering, prompt injection protection and evaluations for Copilot features.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
+        "verdict": "drop",
+        "reason": "A personal approach to learning and using AI tools, not about developing Copilot features in Business Central.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/NE7NIjpkX3c@2e5bec9bf8a81635": {
+        "verdict": "keep",
+        "reason": "Practical guidance on building Copilot extensions: the Azure OpenAI abstraction layer, prompt engineering, validation and function calling.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/nMiLzdfidos@bc64d3b6b0e36a5a": {
+        "verdict": "drop",
+        "reason": "About AL language changes and GitHub Copilot as a coding assistant, not about extending Copilot in Business Central.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/Q-oazDEucLE@0be41d0d668352fe": {
+        "verdict": "drop",
+        "reason": "About AI-assisted refactoring and testing of legacy AL code, not about Copilot developer tools.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/QCo-uIfPs9g@59b1a32b0a63b532": {
+        "verdict": "keep",
+        "reason": "Directly covers extending Copilot: prompt dialogs, function calling, managed AI resources and capability registration.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/qFGTq40UinE@d9a497a64fa23b3b": {
+        "verdict": "drop",
+        "reason": "About GitHub Copilot as a coding assistant in VS Code, not about building Copilot features in Business Central.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/RfHVHa_Qiqk@cc0c8bf13e8f1e08": {
+        "verdict": "keep",
+        "reason": "Covers the AI test toolkit, test data generation and prompt engineering for Business Central AI features, which relates to Copilot development.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/sycmF3cJa_s@0055d7202fe4643d": {
+        "verdict": "drop",
+        "reason": "A demo of a partner's scheduling feature, with nothing on the Copilot developer tools.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/T63y0F_38SI@0220f004afa416c0": {
+        "verdict": "drop",
+        "reason": "An end-user feature for creating Power Automate flows, not about developing Copilot extensions.",
+        "at": "2026-12-02T01:05:21.260Z",
+        "v": 2
+      },
+      "video/YL50nOTAPIY@5d246f0ff26b5690": {
+        "verdict": "drop",
+        "reason": "About Microsoft 365 Copilot for Finance and its extensibility, not the Business Central Copilot developer tools.",
+        "at": "2026-12-02T01:05:21.260Z",
         "v": 2
       }
     },

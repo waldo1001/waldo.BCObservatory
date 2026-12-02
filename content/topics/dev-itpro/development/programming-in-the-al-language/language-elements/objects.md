@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/language-elements/objects
 type: topic
 title: Objects
-summary: "AL object types in Business Central: codeunits, tables, pages, reports, queries, XMLports, control add-ins, permission sets, profiles, entitlements, and their extension objects. It answers questions about what each object does, its key properties and triggers, and how to extend or test it."
+summary: "AL object types in Business Central: tables, pages, codeunits, reports, queries, XMLports, extension objects, permission sets, profiles, entitlements, control add-ins, and test codeunits. It answers questions about what each object is for, its key properties and triggers, and how to extend it."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.847Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f5b31d539efdbbb956b7b3d639602327c0a546a3afa33140b53ec4639b32101e
+  input_hash: 531948a881caf709709f95bbbd255071b9d8bde2dd0ca1111108146aeb89bda0
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/properties/devenv-properties
@@ -77,7 +77,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object
     title: Permission Set Extension Object
-    date: "2025-06-02"
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -204,28 +204,28 @@ narrative: generated
 
 # Objects
 
-> AL object types in Business Central: codeunits, tables, pages, reports, queries, XMLports, control add-ins, permission sets, profiles, entitlements, and their extension objects. It answers questions about what each object does, its key properties and triggers, and how to extend or test it.
+> AL object types in Business Central: tables, pages, codeunits, reports, queries, XMLports, extension objects, permission sets, profiles, entitlements, control add-ins, and test codeunits. It answers questions about what each object is for, its key properties and triggers, and how to extend it.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Language elements](../language-elements.md) > Objects · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Language elements](../language-elements.md) > Objects · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section documents the AL object types used to build Business Central apps. Each page covers one object type: its purpose, syntax, main properties and triggers. Data objects include tables, table extensions and table keys. Logic and testing objects include codeunits, test codeunits and test runner codeunits. The UI objects are pages, page extensions, page customizations and control add-ins. Output and exchange objects are reports, queries and XMLports.
+This section is the reference for the object types you write in AL. It covers data objects (table, table extension, table keys), UI objects (page, page extension, page customization, control add-in, profile, profile extension), logic and output objects (codeunit, query, report, XMLport), and security and licensing objects (permission set, permission set extension, entitlement).
 
-Security and user experience objects are covered too. Permission sets and permission set extensions define access. Profiles and profile extensions define role centers and page customizations. Entitlements define which objects customers can use based on licenses or Microsoft Entra roles. The AL Properties Overview explains how properties are set on objects and their elements.
+Extension-oriented pages show how to change existing objects without editing them. Table extensions add fields, keys and trigger code. Page extensions add or move controls and actions. Page customizations are a more limited option tied to specific profiles. Permission set extensions add permissions to existing sets. Profile extensions change existing profiles.
 
-Start with the AL Properties Overview for the general model. Then go to the page for the object type you are working with. For extending existing objects, read the table extension, page extension or permission set extension pages. For automated testing, read the test codeunit page, then the test runner page.
+Testing has two pages: one on test codeunits and test methods, and one on test runner codeunits. The AL Properties Overview explains how properties work across all objects. Start there for general concepts, then go to the page for the object type you need.
 
 ## Key points
 
-- Properties control the behavior of objects and elements such as fields, actions, data items and columns.
-- Codeunits hold reusable business logic and procedures, and have an OnRun trigger.
-- Test codeunits use test methods, handler methods, TransactionModel and TestIsolation. Test runner codeunits use the TestRunner subtype with OnBeforeTestRun and OnAfterTestRun triggers.
-- Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords. Page customizations are more limited: no variables, procedures or triggers, and they apply only to specified profiles.
-- Table keys cover primary, secondary, unique and clustered keys, plus IncludedFields for query performance. Table extensions add fields, keys and trigger code without changing the base table.
-- Permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets and can be nonassignable. Permission set extensions add permissions to existing sets when an extension is installed.
-- Profiles set a RoleCenter and optional page customizations. Profile extensions customize existing profiles.
-- Reports support RDL, Word and Excel layouts and request pages. XMLports import and export XML data. Entitlements support Marketplace app transactability.
+- Codeunits hold reusable business logic as procedures, with an OnRun trigger.
+- Table objects define fields, keys, triggers and metadata. Table keys cover primary, secondary, unique, clustered and IncludedFields keys.
+- Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords. Page customizations are more limited: no variables, procedures or triggers, and they apply only to specified profiles (runtime 16).
+- Reports support RDL, Word and Excel layouts and request pages. XMLports import and export XML data. Queries join tables through dataitems and columns.
+- Permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets. Permission set extensions add permissions automatically on install and remove them on uninstall.
+- Entitlements define which objects customers can use based on licenses or Microsoft Entra roles, and support Marketplace app transactability.
+- Profile objects set a role center and optional page customizations.
+- Test codeunits use test methods, handler methods and attributes such as TransactionModel and TestDataSource. Test runner codeunits use the TestRunner subtype with OnBeforeTestRun and OnAfterTestRun triggers.
 
 ## Learn pages
 
@@ -237,7 +237,7 @@ Start with the AL Properties Overview for the general model. Then go to the page
 - [Page customization object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-customization-object): The page customization object in Business Central allows you to add changes to the layout and actions on page that are accessible for a profile.
 - [Page extension object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-ext-object): Extend page objects with page extension objects in AL for Business Central.
 - [Page object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-object): Description of the page object and its syntax in AL for Business Central.
-- [Permission Set Extension Object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object): Description of the permission set extension object in AL for Business Central.
+- [Permission Set Extension Object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object): Use AL permission set extension objects in Business Central to add permissions to existing sets and design targeted changes that avoid excess access.
 - [Permission set object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-object): Describes the permission set object, which sets permissions on objects in AL for Business Central.
 - [Profile extension object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-profile-ext-object): Description of the profile extension object, which allows you to modify an individual experience for each user profile.
 - [Profile object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-profile-object): Description of the profile object, which allows you to build an individual experience for each user profile.

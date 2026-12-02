@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T08:08:51.459Z"
+  at: "2026-12-02T00:15:44.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dade941cddffb995008cb5450f7c2dc5dcb031e3100e1673daf7b64f30c8ef5a
@@ -455,9 +455,9 @@ footprint:
     - id: development
       weight: 293
     - id: administration
-      weight: 218
+      weight: 219
     - id: platform
-      weight: 204
+      weight: 203
     - id: sales
       weight: 89
     - id: integration
@@ -526,8 +526,8 @@ last_item: "2026-11-30"
 | Systems | Topics | AL objects named |
 |---|---|---|
 | development (293) | al development (67) | table Customer (14) |
-| administration (218) | bc28 (27) | table Sales Header (12) |
-| platform (204) | bc27 (23) | page Customer Card (10) |
+| administration (219) | bc28 (27) | table Sales Header (12) |
+| platform (203) | bc27 (23) | page Customer Card (10) |
 | sales (89) | customization (23) | page Item Card (9) |
 | integration (79) | bc29 (21) | page Item List (9) |
 | reporting (77) | release wave 2 (20) | page Customer List (7) |

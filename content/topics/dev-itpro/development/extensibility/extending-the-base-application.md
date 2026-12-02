@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8c438475be31a82b5ecc70dd46ca9a719ca65424fa05e1169543a2730c6789d0
@@ -61,8 +61,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-errors-recommendations
-    title: Extending error messages with recommendations
-    date: "2025-11-17"
+    title: Extending Error Messages with Recommendations
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -90,7 +90,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
     title: Extending Shopify
-    date: "2026-09-03"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
@@ -110,8 +110,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publish-code-customization
-    title: Publishing a code-customized Base Application
-    date: "2021-04-01"
+    title: Publishing a Code-Customized Base Application
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -187,7 +187,8 @@ Path: [Development](../../development.md) > [Extensibility](../extensibility.md)
 
 - [Extending Application Areas](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-application-areas): Learn about extending application areas in Business Central.
   - In the observatory: [Table 9178 "Application Area Setup"](../../../../objects/table/9178.md)
-- [Publishing a code-customized Base Application](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publish-code-customization): Description of the process of publishing a code customization for Dynamics 365 Business Central on-prem.
+- [Publishing a Code-Customized Base Application](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publish-code-customization): Publish a code-customized Base Application for Business Central on-premises, configure development settings, and manage dependent extensions.
+  - In the observatory: [Page 21 "Customer Card"](../../../../objects/page/21.md)
 - [The Microsoft_Application.app File](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-application-app-file): Learn how the Application app groups Business Central solution dependencies and how to reference it from extensions or a code-customized base application.
 
 ## Videos and posts

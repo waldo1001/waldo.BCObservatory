@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-server
 type: topic
 title: Configuring Business Central server
-summary: Configuring Business Central Server (on-premises) covers how to change server instance settings after installation and a full reference of those settings. It answers questions about how to apply configuration (Setup, PowerShell, config file) and what each setting controls, such as database, security, web services and debugging.
+summary: Configuring Business Central Server covers how to change settings on an on-premises server instance and a reference of every instance setting. It answers questions about how to apply configuration changes (Setup, PowerShell, config file) and what individual settings such as authentication, security, web services, timeouts, caching and telemetry do.
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T05:22:56.619Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-12-02T01:09:01.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: bfd5d13784868da86f87d30cc09d41191bdddf1d8fde5ebe6cc6e7d7207cfd83
+  input_hash: 89c2810dc51ae1029463f325548f23015f66b3692b3e83ee3966fe6c7d53bcab
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings
@@ -66,40 +66,40 @@ narrative: generated
 
 # Configuring Business Central server
 
-> Configuring Business Central Server (on-premises) covers how to change server instance settings after installation and a full reference of those settings. It answers questions about how to apply configuration (Setup, PowerShell, config file) and what each setting controls, such as database, security, web services and debugging.
+> Configuring Business Central Server covers how to change settings on an on-premises server instance and a reference of every instance setting. It answers questions about how to apply configuration changes (Setup, PowerShell, config file) and what individual settings such as authentication, security, web services, timeouts, caching and telemetry do.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Configuring Business Central server · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Configuring Business Central server · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for administrators of Business Central on-premises. It has two pages: a how-to page that explains the ways to change server configuration, and a reference page that lists the settings themselves.
+This section is for administrators of on-premises Business Central. It has two pages: one explains how to change server configuration, and the other is a reference of the settings you can change.
 
-Start with "Configure Business Central Server". It describes configuring an instance after installation using Setup, the Set-NAVServerConfiguration PowerShell cmdlet, or by editing the CustomSettings.config file. It also covers restarting the instance and managing settings that can be updated dynamically. It applies to 2022 release wave 2 (version 21) and later.
+Start with "Configure Business Central Server". It describes the three ways to set parameters after installation: the Setup tool, PowerShell cmdlets such as Set-NAVServerConfiguration, and direct edits to the CustomSettings.config file. It also explains when a server instance must be restarted and which settings update dynamically.
 
-Then use "Business Central Server instance settings" to look up individual settings. It covers server topology, database connections, multitenant deployment, service defaults, sign-in security, certificates, encryption, Azure Key Vault and Microsoft Entra integration. It also covers file access, code execution, data sharing, HTTP client behavior, database writes, file operations, client endpoints, web services (SOAP, OData, API), API subscriptions, throttling, administration services, extension deployment and debugging. The page refers to specific versions, from version 20 through 27.4.
+Then use "Business Central Server instance settings" to look up a specific setting. The reference is organized by administrative task, including sign-in, security, file access, web service endpoints, extension deployment, debugging, background sessions, database connectivity, reporting, and upgrade preparation. It notes the versions in which settings apply.
 
 ## Key points
 
-- Three ways to configure an instance after installation: Setup, the Set-NAVServerConfiguration cmdlet, or editing CustomSettings.config.
-- Configuration covers restarting the server instance and managing dynamically updatable settings.
-- The how-to page applies to 2022 release wave 2 (version 21) and later.
-- The settings reference covers topology, database configuration, multitenant deployment, and service defaults.
-- Security-related settings include ClientServicesCredentialType, security certificates, encryption, Azure Key Vault integration and Microsoft Entra integration.
-- Settings also control file access, code execution, data sharing, HTTP client behavior, database writes and file operations.
-- Further settings cover client endpoints, web services (SOAP, OData, API), API subscriptions, throttling, administration services, extension deployment and debugging.
-- ClientBuildRestriction is among the documented settings, and the reference mentions versions from 20 through 27.4.
+- Server instances can be configured after installation through Setup, PowerShell cmdlets, or by editing configuration files.
+- Set-NAVServerConfiguration and the CustomSettings.config file are the main tools for changing parameters.
+- Some settings are dynamically updatable, while others need a server instance restart.
+- The settings reference is grouped by task: sign-in, security, file access, web service endpoints, extension deployment and debugging.
+- It also covers operations settings: scheduled tasks, background sessions, NAS automation, event delivery, server capacity, timeouts, caching and deadlock monitoring.
+- Further settings cover telemetry, AL tracing, report execution and rendering, printing, data exports and upgrade preparation.
+- Specific features include client authentication, multitenant deployment, SSL/TLS, file upload restrictions, malware scanning and OData services.
+- The settings reference mentions versions from 20 through 27, so check the version listed for a given setting.
 
 ## Learn pages
 
 - [Business Central Server instance settings](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings): Configure Business Central Server instance settings for security, extensions, APIs, and performance. Find keys fast and apply changes with PowerShell.
-  - Configure server instance topology, database connection, service defaults, sessions, browsing behavior, security, certificates, OAuth, file uploads, data sharing, HTTP calls, extension deployment…
-  - ClientBuildRestriction controls whether clients with different build versions can connect: AlwaysConnect, WarnClient, or DoNotAllow. Default is WarnClient.
-  - Multitenant setting enables the server instance to work in multitenant environments where tenant databases mount on it.
-  - Session Event table retains interactive sessions for 90 days by default and non-interactive sessions for 5 days, with purges occurring at least once daily.
-  - ClientServicesCredentialType sets authentication to Windows, Username, NavUserPassword, AccessControlService, or None. Default is Windows.
-  - File upload restrictions: ClientServicesProhibitedFileTypes defaults to blocking executable, script, and system files; ClientServicesAllowedFileTypes can whitelist specific types.
-  - OData requests default to 20,000 entities per page with 8-minute timeout; API and OData throttling limits per tenant and user prevent 429 errors.
-  - Extension publishing requires DeveloperServicesEnabled; extensions target OnPrem or Cloud levels; RequiredExtensions cannot be uninstalled via UI.
+  - Settings control client build restrictions, database connections, language and regional defaults, session management, authentication, certificates, encryption, file access, and web service endpoints.
+  - ClientBuildRestriction can warn users, block connections, or allow connections when client and server build versions differ.
+  - Multitenant setting must be enabled before tenant databases can be mounted on the server instance.
+  - SessionEventTable stores session records for 90 days by default before automatic deletion.
+  - Prerequisite: To change settings, use Set-NAVServerConfiguration cmdlet or edit the server instance's CustomSettings.config file.
+  - ClientServicesCredentialType options are Windows, Username, NavUserPassword, AccessControlService, and None for authentication mechanisms.
+  - Many settings like DefaultLanguage, DatabaseName, and SecurityProtocol cannot be updated dynamically and require server restart.
+  - Limit: Some file types are prohibited by default via ClientServicesProhibitedFileTypes including exe, bat, cmd, and other executable formats.
 - [Configure Business Central Server](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configure-server-instance): Configure and modify settings in the Setup or Installed Business Central Server using PowerShell Cmdlets.
   - Status: Available from Business Central 2022 release wave 2 (version 21) and later
   - Configuration is stored in CustomSettings.config file located at the service directory

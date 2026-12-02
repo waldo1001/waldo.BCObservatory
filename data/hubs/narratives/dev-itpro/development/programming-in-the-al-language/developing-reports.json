@@ -1,38 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
-  "input_hash": "86c10cceb9524093abae928cc6d01369487973d1457b0b7b96942e883e3a8230",
-  "summary": "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, discoverability, report extensions, substitution, obsoleting, telemetry, performance, testing and troubleshooting. It answers how to design, extend, format, run and diagnose reports.",
-  "overview": "This section covers the full life of an AL report. The Reports overview, Report Design Overview and Report object pages introduce the building blocks: a dataset of data items and columns, one or more layouts (Excel, Word, RDL), a request page, and triggers. Report dataset and Using request pages with reports go deeper on those parts, and the walkthrough builds an RDL report from multiple tables.\n\nSubtopics handle specific areas: formatting report data, report layouts, discoverability, triggers and events, and how users run reports. Changing existing reports is covered by the Report extension object, the Report Extension Example and Substituting Reports. Obsoleting reports explains how to deprecate them.\n\nFor operations, Report Generation Telemetry, Report performance and Troubleshooting reports help analyze slow or failing runs. Test reports shows how to check output in automated tests. Start with Reports overview, then the Report object page, and go to the subtopic that matches your task.",
+  "input_hash": "f7a90118cb3c86c65101000a2cf9b0a441aaae65c18df0832c9ca2d3f7762609",
+  "summary": "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, report extensions, substitution, obsoleting, testing, telemetry and performance. It answers how to design, extend, format, expose, run, test and troubleshoot reports.",
+  "overview": "This section covers building reports in AL from end to end. A report is defined by a report object with a dataset (data items and columns), one or more layouts (Excel, Word, RDL), and an optional request page where users set options and filters. The Reports overview, Report Design Overview and Report object pages give the basics, and the walkthrough on designing a report from multiple tables shows an RDL report with filtering and totaling.\n\nExisting reports can be changed with report extension objects, which add columns, data items, triggers, request page elements and layouts. Substitution through the OnAfterSubstituteReport event is the older alternative. Subtopics cover formatting report data, layouts, discoverability, triggers and events, and how users work with reports.\n\nFor operations and quality, the section includes pages on obsoleting reports, testing datasets with AL test codeunits, report generation telemetry, performance and troubleshooting. Start with Reports overview, then the Report dataset and Report object pages, and use the subtopics for layouts and formatting details.",
   "key_points": [
-    "A report is built from a dataset (data items and columns), layouts (Excel, Word, RDL), a request page and triggers.",
-    "Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports.",
-    "Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement. Since 2021 release wave 1, report extensions are the alternative.",
-    "Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState. Layout-level obsolescence is available from 2025 release wave 1.",
-    "Request pages use properties such as RequestFilterFields and SaveValues to let users set options and filters before a run.",
-    "Report telemetry tracks successful, failed and canceled runs, with dataset time, rendering time, SQL execution and output format.",
-    "Report performance guidance includes read scale-out, background scheduling and query optimization.",
-    "Test reports uses Codeunit 131007 Library - Report Dataset, with methods like RunReportAndLoad and AssertElementWithValueExists."
+    "A report object combines a dataset (data items and columns), layouts (RDL, Word, Excel) and a request page.",
+    "Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports; the extensible property is involved.",
+    "Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement; from 2021 release wave 1, report extensions are an alternative.",
+    "Request pages use properties such as RequestFilterFields and SaveValues; teaching tips and help links are covered (2023 release wave 1).",
+    "Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState; layout-level obsolescence is available from 2025 release wave 1.",
+    "Report datasets can be tested with the Library - Report Dataset codeunit, using RunReportAndLoad and AssertElementWithValueExists without server file access.",
+    "Report generation telemetry tracks successful, failed and canceled runs, dataset time, rendering time, SQL execution and output formats, and supports performance analysis.",
+    "Subtopics cover formatting data (AutoFormatType, DecimalPlaces), layouts, discoverability (UsageCategory), triggers and events, and user tasks like printing and scheduling."
   ],
   "members_used": 14,
   "subtopics_used": 5,
   "prompt_version": 1,
-  "at": "2026-11-20T01:00:59.740Z",
+  "at": "2026-12-02T01:08:11.597Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.022221
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.699Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point 2 tags report extension objects with '(2022 release wave 1)'. That conflicts with the Substituting Reports page, which says report extensions are available from 2021 release wave 1. The summaries don't say which feature the 2022 version applies to, so the version was removed.",
-      "The summary says the section explains how to 'publish' reports. No page or subtopic covers publishing, so it was changed to 'run', which the 'How users work with reports' subtopic supports.",
-      "Minor: the summary now mentions discoverability, which has its own subtopic."
-    ],
-    "input_hash": "86c10cceb9524093abae928cc6d01369487973d1457b0b7b96942e883e3a8230",
-    "cost_usd": null
+    "cost_usd": 0.022677000000000003
   }
 }

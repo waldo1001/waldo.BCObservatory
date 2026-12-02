@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14676",
+  "input_hash": "e009707b8ffe03f987ed23b0897d8582ecb2d3a1a52e7b3f4bb93664362d6cb7",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-02T01:05:54.515Z",
+  "issues": [
+    "This is the 29.x backport of the same VAT fix. The page is supported by the description and the release branch."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.017733,
+    "changes_in_call": 5
+  }
+}
