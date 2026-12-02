@@ -2,12 +2,12 @@
   "item_id": "docs/learn-devitpro/dev-itpro/deployment/system-requirements-business-central-v28.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v28",
   "title": "System requirements for Business Central 2026 release wave 1",
-  "blob": "8efead3b9926c04688004364736f98a7191cac9d",
-  "summary": "System requirements for Business Central 2026 release wave 1 (version 28) on-premises, including minimum hardware and software requirements for web client, mobile app, desktop app, server components, database, and integrations.",
+  "blob": "9b0813162f29366a7a85159a180a0961e046f109",
+  "summary": "System requirements for Business Central 2026 release wave 1 on-premises, covering minimum hardware and software specifications for client components (web, mobile, desktop apps, Office integration), AL development, and server components (application server, web server, database).",
   "systems": [
     "administration",
-    "platform",
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
     "system requirements",
@@ -15,19 +15,25 @@
     "software",
     "deployment",
     "on-premises",
-    "version 28"
+    "web client",
+    "mobile app",
+    "al development",
+    "database",
+    "server"
   ],
   "objects": [],
   "features": [
-    "Web client browser support",
-    "Mobile app (iOS and Android)",
-    "Desktop app",
-    "Office integration (Excel, Word, Outlook)",
-    "AL development environment",
+    "web client",
+    "mobile app (iOS/Android)",
+    "desktop app",
+    "Excel integration",
+    "Word integration",
+    "Outlook integration",
+    "AL development",
     "SQL Server database",
-    "Automated Data Capture System (ADCS)",
-    "Business inbox in Outlook",
-    "Dataverse and Dynamics 365 Sales integration"
+    "CRM integration",
+    "ADCS",
+    "business inbox"
   ],
   "versions": [
     "2026 release wave 1",
@@ -39,7 +45,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013109,
+      "cost_usd": 0.013121,
       "pages_in_call": 1
     }
   ]

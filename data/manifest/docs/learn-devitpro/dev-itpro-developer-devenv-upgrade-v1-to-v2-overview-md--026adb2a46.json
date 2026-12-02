@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-v1-to-v2-overview",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:25.585Z",
-      "blob": "c3251a97799fca00e3b6043cd89f53d91b0d62dc",
-      "words": 1075,
+      "at": "2026-12-02T00:17:56.475Z",
+      "blob": "6d7c1b73e298138fc3e258e9566f5ef1e38680b0",
+      "words": 1103,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:29:31.095Z",
+      "at": "2026-12-02T00:18:05.618Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 1,
-      "cost_usd": 0.007525
+      "objects": 0,
+      "cost_usd": 0.005464
     },
     "summarized": {
-      "at": "2026-10-06T18:29:32.948Z",
+      "at": "2026-12-02T00:18:05.619Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:29:32.949Z",
+      "at": "2026-12-02T00:18:05.621Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:29:32.950Z",
+      "at": "2026-12-02T00:18:05.622Z",
       "page": false
     }
   },
@@ -44,17 +44,19 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-upgrade-v1-to-v2-overview.md",
-    "description": "Overview of the converting of extensions.",
-    "ms_date": "2021-04-01",
+    "description": "Review the legacy process for converting V1 extensions to AL-based V2 extensions, including archived data migration on historical versions.",
+    "ms_date": "2026-11-30",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1075,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 1103,
+    "identifiers": [
+      "NAVApp"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "0fed196a5f992160393bedd80a21a44aba0081948d6b6863250afdbf6f7c1d3b"
+  "output_hash": "89ecd44306f9f1dea0ca22511ce4087087bf92914e3929ed939a1be781797ca1"
 }

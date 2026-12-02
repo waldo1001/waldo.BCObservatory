@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v28",
   "published_at": "2026-12-01T10:08:59.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-27T00:13:46.966Z",
-      "blob": "8efead3b9926c04688004364736f98a7191cac9d",
-      "words": 1486,
+      "at": "2026-12-02T00:18:38.482Z",
+      "blob": "9b0813162f29366a7a85159a180a0961e046f109",
+      "words": 1518,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-27T00:13:55.547Z",
+      "at": "2026-12-02T00:18:57.079Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.013109
+      "cost_usd": 0.013121
     },
     "summarized": {
-      "at": "2026-11-27T00:13:55.548Z",
+      "at": "2026-12-02T00:18:57.080Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-27T00:13:55.548Z",
+      "at": "2026-12-02T00:18:57.081Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-27T00:13:55.549Z",
+      "at": "2026-12-02T00:19:02.714Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/deployment/system-requirements-business-central-v28.md",
     "description": "This article provides the specifications of minimum hardware and software requirements to install and run Business Central version 28 on-premises.",
-    "ms_date": "2026-08-25",
+    "ms_date": "2026-11-25",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1486,
+    "words": 1518,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6cae0ff3a9b72f3404e4c8744ff1b43418f1efd3970eeff8005ef13181d867d2"
+  "output_hash": "9ac2cc668d945578528e0f8ea3962f798d8fc926bebc8734dc98984b7ca4addb"
 }

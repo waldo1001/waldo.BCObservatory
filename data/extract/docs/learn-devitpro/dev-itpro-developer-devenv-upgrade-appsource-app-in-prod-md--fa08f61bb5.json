@@ -2,23 +2,25 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod",
   "title": "Upgrading Marketplace Apps in Production",
-  "blob": "0fb8c54d205bc50ba12d5314f7585673000c3388",
-  "summary": "Upgrading Marketplace apps in production provides step-by-step instructions for manually updating tenant apps to the latest Marketplace version.",
+  "blob": "7b2cd1d56bda9eb9b76a332f287b357ee300cfec",
+  "summary": "Upgrading Marketplace apps in production explains how to uninstall and reinstall marketplace apps in Business Central, including considerations for dependencies and data retention before updating in production environments.",
   "systems": [
-    "administration"
+    "administration",
+    "integration"
   ],
   "topics": [
     "marketplace apps",
-    "app upgrade",
+    "app upgrades",
     "extension management",
-    "production deployment"
+    "production environment",
+    "app updates"
   ],
   "objects": [],
   "features": [
-    "Extension Management page",
-    "manual upgrade process",
-    "Marketplace installation",
-    "Admin Center upgrade"
+    "uninstall and reinstall workflow",
+    "extension management",
+    "marketplace app updates",
+    "data retention options"
   ],
   "versions": [],
   "parts": 1,
@@ -27,8 +29,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003157,
-      "pages_in_call": 8
+      "cost_usd": 0.003063,
+      "pages_in_call": 1
     }
   ]
 }

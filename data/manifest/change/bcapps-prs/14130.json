@@ -6,7 +6,7 @@
   "title": "[main] bug - Cashdesk document statistics do not create expected rounding line",
   "url": "https://github.com/microsoft/BCApps/pull/14130",
   "published_at": "2026-12-01T08:50:05Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
@@ -28,5 +28,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug cashdesk document statistics do not create expected rounding line"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-02T00:18:04.479Z",
+  "retry_after": null
 }

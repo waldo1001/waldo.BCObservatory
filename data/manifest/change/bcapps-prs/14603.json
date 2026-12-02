@@ -6,7 +6,7 @@
   "title": "Advertise Business skills in Early Access Preview",
   "url": "https://github.com/microsoft/BCApps/pull/14603",
   "published_at": "2026-12-01T09:46:09Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
@@ -29,5 +29,8 @@
     ],
     "community_contribution": false,
     "title_key": "advertise business skills in early access preview"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-02T00:17:57.162Z",
+  "retry_after": null
 }

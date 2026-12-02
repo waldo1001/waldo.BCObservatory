@@ -1,32 +1,44 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-testing-reports.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-reports",
-  "title": "Test reports",
-  "blob": "712387e48a9ce9430446e3f352979da33c87b394",
-  "summary": "Test reports describes methods for running and testing report output using Codeunit 131007 Library - Report Dataset, which provides APIs for verifying report data without file system access.",
+  "title": "Test Report Datasets with AL Test Codeunits",
+  "blob": "ffd9a1c9fb43dcb2971d6223245ee79f94004d8a",
+  "summary": "Testing report datasets in Business Central using AL test codeunits to verify data output accuracy. Use the Library - Report Dataset codeunit with stream-based APIs like RunReportAndLoad to test reports without server file system access.",
   "systems": [
-    "development"
+    "development",
+    "reporting"
   ],
   "topics": [
     "testing",
     "reports",
-    "test codeunits",
-    "report dataset",
-    "data verification",
-    "request page"
+    "dataset",
+    "codeunits",
+    "al",
+    "quality assurance"
   ],
   "objects": [
     {
       "type": "codeunit",
       "name": "Library - Report Dataset"
+    },
+    {
+      "type": "codeunit",
+      "name": "ERM Remittance Report UT"
+    },
+    {
+      "type": "codeunit",
+      "name": "ERM Bank Reconciliation"
     }
   ],
   "features": [
-    "RunReportAndLoad method",
-    "AssertElementWithValueExists method",
-    "LoadDataFromInstream method",
-    "request page handler",
-    "XML parameter handling"
+    "RunReportAndLoad",
+    "AssertElementWithValueExists",
+    "AssertElementWithValueNotExist",
+    "SaveAsXML",
+    "SaveAs",
+    "RequestPageHandler",
+    "Stream-based API",
+    "XML dataset format"
   ],
   "versions": [],
   "parts": 1,
@@ -35,8 +47,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005312,
-      "pages_in_call": 8
+      "cost_usd": 0.004727,
+      "pages_in_call": 1
     }
   ]
 }

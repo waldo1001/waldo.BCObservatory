@@ -6,7 +6,7 @@
   "title": "[main][ALL-E] Report 4412 Fixed Asset Analysis (Excel) shows malformed Period dates in Swedish ExcelInitila commit",
   "url": "https://github.com/microsoft/BCApps/pull/14476",
   "published_at": "2026-12-01T03:58:46Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
@@ -29,5 +29,8 @@
     ],
     "community_contribution": false,
     "title_key": "all e report 4412 fixed asset analysis excel shows malformed period dates in swedish excelinitila commit"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-02T00:18:09.099Z",
+  "retry_after": null
 }

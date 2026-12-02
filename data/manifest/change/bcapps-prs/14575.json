@@ -6,10 +6,35 @@
   "title": "[Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version",
   "url": "https://github.com/microsoft/BCApps/pull/14575",
   "published_at": "2026-12-01T03:58:46Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:18:32.826Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-02T00:18:45.045Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004044
+    },
+    "linked": {
+      "at": "2026-12-02T00:18:45.273Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-02T00:18:45.281Z",
+      "path": "content/changes/bcapps/14575.md"
     }
   },
   "input_hash": "f274895cc35bdbaafd8177fc80b9617be501e639:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "all e sales invoice created from customer subscription contract adds vat gst on top of the contract amount if customer has prices incl vat selected in version"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8f4a58ebfaf98fe433c70089e53e332581312260ffcb318333a17d9882fc5666"
 }

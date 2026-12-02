@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/deployment/system-requirements-business-central-v27.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v27",
   "title": "System requirements for Business Central 2025 release wave 2",
-  "blob": "54434cb2feacd26b897164aa4e613f0f76fc017a",
-  "summary": "System requirements for Business Central on-premises version 27, covering minimum hardware and software requirements for client components (web client, mobile app, desktop app), server components, database, and additional features.",
+  "blob": "15aaec01b3fb856996edd61a123524c438275e6e",
+  "summary": "Minimum hardware and software requirements for installing and running Business Central 2025 release wave 2 on-premises, including client components (web, mobile, desktop apps), server infrastructure, database, and additional features.",
   "systems": [
     "platform",
     "administration",
@@ -11,24 +11,24 @@
   ],
   "topics": [
     "system requirements",
-    "hardware requirements",
-    "software requirements",
-    "web client",
-    "server components",
-    "database",
+    "hardware",
+    "software",
     "deployment",
-    "al development"
+    "on-premises",
+    "client components",
+    "server infrastructure"
   ],
   "objects": [],
   "features": [
-    "web client",
-    "mobile app",
-    "desktop app",
-    "excel integration",
-    "outlook integration",
-    "al development",
-    "automated data capture system",
-    "crm integration"
+    "Web client",
+    "Business Central mobile app",
+    "Business Central desktop app",
+    "Microsoft Office integration",
+    "AL development",
+    "SQL Server database",
+    "Automated Data Capture System",
+    "Business inbox in Outlook",
+    "Dataverse and Dynamics 365 for Sales integration"
   ],
   "versions": [
     "2025 release wave 2",
@@ -40,7 +40,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.012809,
+      "cost_usd": 0.012944,
       "pages_in_call": 1
     }
   ]

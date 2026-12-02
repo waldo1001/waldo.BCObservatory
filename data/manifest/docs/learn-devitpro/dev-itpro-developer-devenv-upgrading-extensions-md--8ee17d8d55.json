@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Upgrading Extensions",
+  "title": "Upgrading Extensions in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.548Z",
-      "blob": "8a6864d4dd7cd41b6b9216b44960c8e2a66c77dc",
-      "words": 2087,
+      "at": "2026-12-02T00:18:04.996Z",
+      "blob": "412c696014c95dbe4d8ce38180672adad19d240b",
+      "words": 2200,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:51.803Z",
+      "at": "2026-12-02T00:18:22.248Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 2,
-      "cost_usd": 0.005417
+      "cost_usd": 0.016001
     },
     "summarized": {
-      "at": "2026-10-06T19:38:51.836Z",
+      "at": "2026-12-02T00:18:22.249Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:51.837Z",
+      "at": "2026-12-02T00:18:22.250Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:51.838Z",
+      "at": "2026-12-02T00:18:22.251Z",
       "page": false
     }
   },
@@ -44,20 +44,22 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-upgrading-extensions.md",
-    "description": "Describes how to add code to upgrade data in a new extension version.",
-    "ms_date": "2021-09-17",
+    "description": "Write Business Central extension upgrade code, use version checks and upgrade tags, and run data upgrades for an on-premises deployment.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 2087,
+    "ai_usage": "ai-assisted",
+    "words": 2200,
     "identifiers": [
       "PerCompany",
       "PerDatabase",
       "AppVersion",
       "DataVersion",
       "ModuleInfo",
+      "TableName",
       "TagCompanyName",
+      "CopyUpgradeTags",
       "PerCompanyUpgradeTags",
       "PerDatabaseUpgradeTags",
       "OnGetPerCompanyUpgradeTags",
@@ -66,11 +68,13 @@
       "SetUpgradeTag",
       "OnInstallAppPerCompany",
       "OnInstallAppPerDatabase",
-      "ExecutionContext"
+      "ExecutionContext",
+      "EnqueuePrintingCheck",
+      "CallWebServiceToPrintCheck"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "bd905274d150e24ec952e1c4b8a24b4e07796f0929f1dd4061f0c2606f719206"
+  "output_hash": "d6642fb7ace8501792bb63d3e23bb250bfaae885edb008625c8953a5d8e11a49"
 }

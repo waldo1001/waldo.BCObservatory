@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14476,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14476",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-01T03:58:46Z",
+  "merge_commit_sha": "a55eb69e91d27f8e138843279b05f1b4120bd204",
+  "author": "sanjmaurya",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main][ALL-E] Report 4412 Fixed Asset Analysis (Excel) shows malformed Period dates in Swedish ExcelInitila commit",
+  "body_hash": "678ae4428ff4f29d3493ccbff85f09c166108f3f9ee360cb9576adbe47942505",
+  "fixes_issues": [],
+  "work_items": [
+    660457
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 3,
+    "additions": 0,
+    "deletions": 0,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

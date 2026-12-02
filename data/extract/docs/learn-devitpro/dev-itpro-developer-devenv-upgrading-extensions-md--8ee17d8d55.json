@@ -1,9 +1,9 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-upgrading-extensions.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrading-extensions",
-  "title": "Upgrading Extensions",
-  "blob": "8a6864d4dd7cd41b6b9216b44960c8e2a66c77dc",
-  "summary": "Extension upgrade process includes writing upgrade code with triggers (OnCheckPreconditions, OnUpgrade, OnValidate), controlling execution via version data or upgrade tags, and running data migration.",
+  "title": "Upgrading Extensions in Business Central",
+  "blob": "412c696014c95dbe4d8ce38180672adad19d240b",
+  "summary": "Upgrading extensions involves developing upgrade code to handle data migration from previous versions, using upgrade codeunits with specific triggers and optional upgrade tags to manage the upgrade process safely and prevent duplicate execution.",
   "systems": [
     "development",
     "administration"
@@ -11,10 +11,11 @@
   "topics": [
     "extension upgrade",
     "upgrade codeunit",
+    "data migration",
     "upgrade triggers",
     "upgrade tags",
-    "data migration",
-    "powershell"
+    "version control",
+    "al development"
   ],
   "objects": [
     {
@@ -27,16 +28,16 @@
     }
   ],
   "features": [
-    "upgrade triggers",
-    "upgrade tags",
-    "version control",
-    "data upgrade",
-    "precondition checking",
-    "upgrade validation",
-    "execution context"
+    "Upgrade triggers (OnCheckPreconditionsPerCompany, OnUpgradePerCompany, OnValidateUpgradePerCompany)",
+    "Upgrade codeunit syntax",
+    "Extension version data (AppVersion, DataVersion)",
+    "Upgrade tags for controlling upgrade execution",
+    "ExecutionContext checking for sensitive code",
+    "Publish-NAVApp and Sync-NAVApp cmdlets",
+    "Start-NAVAppDataUpgrade cmdlet"
   ],
   "versions": [
-    "2021 release wave 1"
+    "Business Central 2021 release wave 1"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -44,8 +45,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005417,
-      "pages_in_call": 8
+      "cost_usd": 0.016001,
+      "pages_in_call": 1
     }
   ]
 }

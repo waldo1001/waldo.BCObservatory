@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v27",
   "published_at": "2026-12-01T10:08:59.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-27T00:13:58.175Z",
-      "blob": "54434cb2feacd26b897164aa4e613f0f76fc017a",
-      "words": 1485,
+      "at": "2026-12-02T00:18:04.985Z",
+      "blob": "15aaec01b3fb856996edd61a123524c438275e6e",
+      "words": 1518,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-27T00:14:11.251Z",
+      "at": "2026-12-02T00:18:22.259Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.012809
+      "cost_usd": 0.012944
     },
     "summarized": {
-      "at": "2026-11-27T00:14:11.251Z",
+      "at": "2026-12-02T00:18:22.261Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-27T00:14:11.252Z",
+      "at": "2026-12-02T00:18:22.262Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-27T00:14:11.252Z",
+      "at": "2026-12-02T00:18:22.263Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/deployment/system-requirements-business-central-v27.md",
     "description": "This article provides the specifications of minimum hardware and software requirements to install and run Business Central version 27 on-premises.",
-    "ms_date": "2026-08-25",
+    "ms_date": "2026-11-25",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1485,
+    "words": 1518,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8cc5bd859e5f1fa1f6f56b08b1b88ebc11e3f3a37ae242568572b478ee0b7491"
+  "output_hash": "582ef6941a715e9ed7c50647009c1178077d5e22c914decbc478999f9b8e9fef"
 }

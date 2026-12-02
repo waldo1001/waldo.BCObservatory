@@ -1,18 +1,20 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-testing-pages.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages",
-  "title": "Test pages",
-  "blob": "38469745f599e559d1beb65b9b063bfb454dfc12",
-  "summary": "Test pages in AL allow developers to simulate user interactions for testing, with methods to view/change field values, filter data, invoke actions, and navigate records.",
+  "title": "Test Pages for Automated Business Central Tests",
+  "blob": "c81d2a37d028dd7cc723735dcb71a6ef53bc156a",
+  "summary": "Test pages in AL enable automated testing of Business Central by simulating user interactions with fields, page parts, filters, and actions. Use TestPage variables or handler methods to open pages, access fields with dot notation, filter data, invoke actions, and navigate records.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
+    "automated testing",
     "test pages",
-    "testing",
     "al development",
-    "automation",
-    "debugging"
+    "testing",
+    "handler methods",
+    "test framework"
   ],
   "objects": [
     {
@@ -37,13 +39,14 @@
     }
   ],
   "features": [
-    "page simulation",
-    "field access",
-    "subpage access",
-    "data filtering",
-    "action invocation",
-    "record navigation",
-    "page handler"
+    "View or change field values",
+    "Access page parts and subpages",
+    "Filter data on test pages",
+    "Invoke page actions",
+    "Navigate records",
+    "PageHandler and ModalPageHandler methods",
+    "TransactionModel attribute",
+    "Test-runner isolation"
   ],
   "versions": [],
   "parts": 1,
@@ -52,8 +55,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005417,
-      "pages_in_call": 8
+      "cost_usd": 0.005174,
+      "pages_in_call": 1
     }
   ]
 }

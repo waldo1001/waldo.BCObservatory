@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14130,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14130",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-01T08:50:05Z",
+  "merge_commit_sha": "f3d2ea054d316eaca582d7ce1f66fbc130ae2973",
+  "author": "v-janpopr",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug - Cashdesk document statistics do not create expected rounding line",
+  "body_hash": "d610d11b3dce10911e7eac9fea74b8ff844e226787fdd46be5d080fcd5364e67",
+  "fixes_issues": [],
+  "work_items": [
+    659095
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 17,
+    "deletions": 3,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

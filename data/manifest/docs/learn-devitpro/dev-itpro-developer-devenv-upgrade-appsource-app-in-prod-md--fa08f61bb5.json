@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:27.862Z",
-      "blob": "0fb8c54d205bc50ba12d5314f7585673000c3388",
-      "words": 157,
+      "at": "2026-12-02T00:17:55.705Z",
+      "blob": "7b2cd1d56bda9eb9b76a332f287b357ee300cfec",
+      "words": 167,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:47:52.340Z",
+      "at": "2026-12-02T00:18:02.783Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003157
+      "cost_usd": 0.003063
     },
     "summarized": {
-      "at": "2026-10-06T18:47:54.325Z",
+      "at": "2026-12-02T00:18:02.784Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:47:54.325Z",
+      "at": "2026-12-02T00:18:02.785Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:47:54.326Z",
+      "at": "2026-12-02T00:18:02.786Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
-    "description": "Describes how to upgrade apps available on Marketplace that are already in running in production.",
-    "ms_date": "2021-08-19",
+    "description": "Review options for updating Marketplace apps installed in Business Central production environments and find the administration center guidance.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 157,
+    "ai_usage": "ai-assisted",
+    "words": 167,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "da84b91a15ed99080e775c6b1f4a8530d27760e35ae93ab6749e86d5239f822a"
+  "output_hash": "b89ea8a169a24173399faeb903e8e5dfbad20b265d4675399884ce9d8e39cc3d"
 }

@@ -6,10 +6,35 @@
   "title": "Refactor review fixtures into article-local registrations",
   "url": "https://github.com/microsoft/BCQuality/pull/292",
   "published_at": "2026-12-01T09:02:35Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:18:05.013Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-02T00:18:11.317Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003985
+    },
+    "linked": {
+      "at": "2026-12-02T00:18:11.319Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-02T00:18:12.403Z",
+      "path": "content/changes/bcquality/292.md"
     }
   },
   "input_hash": "863acaa2bcbd27d73e72d02527c65c8dc5af5d01:c1",
@@ -26,5 +51,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "refactor review fixtures into article local registrations"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "83944043aa510512e7362b3cc01067a7aecbd4c0591036f86c6aefe8eb3939be"
 }

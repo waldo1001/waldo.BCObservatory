@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v29",
   "published_at": "2026-12-01T10:08:59.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-27T00:13:48.317Z",
-      "blob": "405c3b292418c553a99dacf4f7523c1db9486b6f",
-      "words": 1468,
+      "at": "2026-12-02T00:18:38.470Z",
+      "blob": "6dddce6b4fe202aaf2e5149a7f53e70f243dafc6",
+      "words": 1500,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-27T00:13:56.584Z",
+      "at": "2026-12-02T00:19:02.722Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.012898
+      "cost_usd": 0.012965
     },
     "summarized": {
-      "at": "2026-11-27T00:13:56.584Z",
+      "at": "2026-12-02T00:19:02.723Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-27T00:13:56.585Z",
+      "at": "2026-12-02T00:19:02.725Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-27T00:13:56.585Z",
+      "at": "2026-12-02T00:19:02.726Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/deployment/system-requirements-business-central-v29.md",
     "description": "This article provides the specifications of minimum hardware and software requirements to install and run Business Central version 29 on-premises.",
-    "ms_date": "2025-08-27",
+    "ms_date": "2026-11-25",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1468,
+    "words": 1500,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d6d09919ac39ebccbca837be051c604c34c2474c0e8809fc7c5224a921524d69"
+  "output_hash": "324c7f235e939f5ae6003d3c9cf70f7068a766394b9a1287266f4a88dd9aa64d"
 }

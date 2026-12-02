@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14575",
+  "number": 14575,
+  "title": "[Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT on top of the contract amount when the customer had prices including VAT enabled. The fix ensures VAT conversion is only applied to subscriptions originating from sales orders, not manually entered contract prices.",
+  "key_points": [
+    "Invoices from manually entered subscription contracts now correctly treat VAT-inclusive prices as final amounts",
+    "Sales-order-created subscriptions continue to convert net prices to VAT-inclusive as before",
+    "The fix applies VAT conversion logic only when both Prices Including VAT is enabled and the subscription came from a sales order",
+    "Addresses a regression that occurred between versions 28.5 and 29.1",
+    "Test coverage expanded to verify correct VAT handling for both subscription types"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004044,
+    "changes_in_call": 1
+  }
+}
