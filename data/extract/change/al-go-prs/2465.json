@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2465",
+  "number": 2465,
+  "title": "De-duplicate library app dependencies when delivering app source apps.",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "AL-Go now removes duplicate library app dependencies when delivering app source apps, keeping only the highest version when the same dependency appears multiple times.",
+  "key_points": [
+    "Detects when multiple apps depend on the same library with different versions",
+    "Retains only the latest version in the dependencies package",
+    "Adds helper functions to identify and de-duplicate dependencies",
+    "Includes new unit and module tests for the de-duplication logic",
+    "Prevents redundant dependencies in delivery artifacts"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": "X should be de-duplicated such that only the latest version remains.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003324,
+    "changes_in_call": 1
+  }
+}

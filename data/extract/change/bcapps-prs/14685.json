@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14685",
+  "number": 14685,
+  "title": "Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Sales Order Agent now saves email configuration changes even when email monitoring is disabled, ensuring folder and account selections persist regardless of the monitoring flag state.",
+  "key_points": [
+    "Email account, connector, address, folder, and folder ID are now saved independently of monitoring status",
+    "Previously, these settings were discarded if monitoring was turned off during configuration",
+    "Applies only to the existing-record update path; insert path already worked correctly",
+    "No schema, API, permissions, or scheduling changes",
+    "Validation and cancel behavior remain unchanged"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00356,
+    "changes_in_call": 1
+  }
+}

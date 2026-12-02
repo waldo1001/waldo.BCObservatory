@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14685",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active",
+  "url": "https://github.com/microsoft/BCApps/pull/14685",
+  "published_at": "2026-12-01T17:19:26Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:16:29.806Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-02T00:16:38.737Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00356
+    },
+    "linked": {
+      "at": "2026-12-02T00:16:38.958Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-02T00:16:38.971Z",
+      "path": "content/changes/bcapps/14685.md"
+    }
+  },
+  "input_hash": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14685,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 660019 soa email configuration change is not saved if monitor emails is not active"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "26c56cb41d65316aa4f060e34f0148c03fc478948b70bf6bc8acfee6c455cfdb"
+}

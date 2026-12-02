@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14060",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Automatically move negative exchange lines",
+  "url": "https://github.com/microsoft/BCApps/pull/14060",
+  "published_at": "2026-12-01T12:08:29Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "35435ef894cd6336bad48f4be792102f21f7a50a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14060,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "35435ef894cd6336bad48f4be792102f21f7a50a",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify automatically move negative exchange lines"
+  }
+}

@@ -1,18 +1,19 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-extension-errors-recommendations.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-errors-recommendations",
-  "title": "Extending error messages with recommendations",
-  "blob": "1d7b03037e9b719566707794a6dc3efc0a1a3f51",
-  "summary": "Extending error messages with recommendations in Business Central enables actionable error messages on the Error Messages page by implementing the ErrorMessageFix interface and subscribing to error events.",
+  "title": "Extending Error Messages with Recommendations",
+  "blob": "688bb63c985642fbf61fcbccda2c9258fb75842a",
+  "summary": "Extending error messages with recommended actions improves user experience by allowing users to resolve errors through actionable messages on the Error Messages page. This page documents the technical framework using the ErrorMessageManagement codeunit, ErrorMessageFix interface, and related codeunits to create actionable error messages.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
     "error handling",
-    "user experience",
     "error messages",
-    "recommendations"
+    "recommended actions",
+    "user experience",
+    "actionable errors"
   ],
   "objects": [
     {
@@ -28,24 +29,29 @@
       "name": "Execute Error Action"
     },
     {
+      "type": "codeunit",
+      "name": "Dimension Code Same Error"
+    },
+    {
+      "type": "codeunit",
+      "name": "Dimension Code Must Be Blank"
+    },
+    {
       "type": "interface",
       "name": "ErrorMessageFix"
     },
     {
       "type": "enum",
       "name": "Error Msg. Fix Implementation"
-    },
-    {
-      "type": "page",
-      "name": "Error Messages"
     }
   ],
   "features": [
-    "Error message recommendations",
-    "Actionable error messages",
-    "Error message actions",
-    "Sub-contextual information",
-    "Error drill-down"
+    "actionable error messages",
+    "error message recommendations",
+    "OnAddSubContextToLastErrorMessage event",
+    "error message drill-down",
+    "bulk action processing",
+    "ErrorMessageFix interface implementation"
   ],
   "versions": [],
   "parts": 1,
@@ -54,8 +60,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004408,
-      "pages_in_call": 8
+      "cost_usd": 0.004839,
+      "pages_in_call": 1
     }
   ]
 }

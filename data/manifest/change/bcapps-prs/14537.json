@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14537",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with \"International Standard Code\" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy",
+  "url": "https://github.com/microsoft/BCApps/pull/14537",
+  "published_at": "2026-12-01T03:58:46Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "f7eddb18341068b99dafb74e5b136c1b25f1aa94:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14537,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f7eddb18341068b99dafb74e5b136c1b25f1aa94",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "all e subscription billing posting or previewing a contract renewal sales order fails with international standard code error when e invoicing peppol xrechnung is active in the german version copy"
+  }
+}

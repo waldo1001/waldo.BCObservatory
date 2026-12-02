@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14575",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version",
+  "url": "https://github.com/microsoft/BCApps/pull/14575",
+  "published_at": "2026-12-01T03:58:46Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "f274895cc35bdbaafd8177fc80b9617be501e639:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14575,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f274895cc35bdbaafd8177fc80b9617be501e639",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "all e sales invoice created from customer subscription contract adds vat gst on top of the contract amount if customer has prices incl vat selected in version"
+  }
+}

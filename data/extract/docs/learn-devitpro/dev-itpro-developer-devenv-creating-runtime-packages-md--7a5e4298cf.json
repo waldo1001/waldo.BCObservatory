@@ -1,27 +1,30 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-creating-runtime-packages.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-runtime-packages",
-  "title": "Create runtime packages for Business Central on-premises",
-  "blob": "f79d6c4fa8310c689f79ffd58e02ed620b689c3c",
-  "summary": "Creating runtime packages for on-premises Business Central that protect AL source code by distributing only runtime artifacts without requiring developer licenses on target servers.",
+  "title": "Create Runtime Packages for Business Central On-Premises",
+  "blob": "aa4be1e0e533158b11d4f18bb65a246c42404d8d",
+  "summary": "Runtime packages allow distributing Business Central extensions on-premises while protecting AL source code. They omit source by default but can include it, and require a developer license only on the generation server, not on consuming servers.",
   "systems": [
     "development",
+    "platform",
     "administration"
   ],
   "topics": [
     "runtime packages",
-    "on-premises",
+    "al extensions",
     "intellectual property protection",
-    "extension distribution"
+    "on-premises",
+    "deployment",
+    "licensing"
   ],
   "objects": [],
   "features": [
-    "runtime package generation",
-    "source code protection",
-    "license validation",
-    "package upgrade",
-    "showMyCode flag",
-    "allowDebugging flag"
+    "Runtime package generation",
+    "Source code inclusion",
+    "Source code exposure",
+    "Debugging configuration",
+    "Extension upgrade",
+    "Package recompilation"
   ],
   "versions": [],
   "parts": 1,
@@ -30,8 +33,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00341,
-      "pages_in_call": 8
+      "cost_usd": 0.003766,
+      "pages_in_call": 1
     }
   ]
 }

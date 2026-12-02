@@ -1,0 +1,1101 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14388,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14388",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-01T16:50:19Z",
+  "merge_commit_sha": "c071fcab365459ce9998e910469adf72a23e9e56",
+  "author": "AleksanderGladkov",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[IRS Forms] Prepare IRIS for tax year 2026",
+  "body_hash": "baeaee239316c74c7bf6fb20db2895f600bfcef4fb1589503c531fd0884533e1",
+  "fixes_issues": [],
+  "work_items": [
+    660220
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/US/IRSForms/app/.resources/AmountXmlElementsIRIS2026.json",
+      "status": "added",
+      "additions": 201,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsEdit.PermissionSet.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsObjects.PermissionSet.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsRead.PermissionSet.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocSupplAPI.Page.al",
+      "status": "added",
+      "additions": 71,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocumentsAPI.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLine.Table.al",
+      "status": "added",
+      "additions": 141,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLines.Page.al",
+      "status": "added",
+      "additions": 117,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocHeader.Table.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocLine.Table.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocsImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 36,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocument.Codeunit.al",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocument.Page.al",
+      "status": "modified",
+      "additions": 59,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocuments.Page.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099Supplemental.Codeunit.al",
+      "status": "added",
+      "additions": 530,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099SupplementalType.Enum.al",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Emailing/IRS1099ProcessEmailQueue.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Extensions/IRS1099VendorLedgerEntries.PageExt.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/DataCheckIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/GenerateXmlFileIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 229,
+      "deletions": 143,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/HelperIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 212,
+      "deletions": 14,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema203.Codeunit.al",
+      "status": "added",
+      "additions": 97,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema507.Codeunit.al",
+      "status": "added",
+      "additions": 215,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/IRS1099FormDocUpdate.Page.al",
+      "status": "modified",
+      "additions": 51,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/IRS1099IRISImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/KeyVaultClientIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 47,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/OAuthClientIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 15,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/ProcessResponseIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/ProcessTransmissionIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 1035,
+      "deletions": 152,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionIRIS.Page.al",
+      "status": "modified",
+      "additions": 127,
+      "deletions": 59,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionIRIS.Table.al",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionIRISUpdate.Page.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionLogIRIS.Table.al",
+      "status": "modified",
+      "additions": 89,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionLogLineIRIS.Table.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionLogsIRIS.Page.al",
+      "status": "modified",
+      "additions": 45,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/UnsupportedIRISSchema.Codeunit.al",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/XmlSchemaVersionIRIS.Enum.al",
+      "status": "added",
+      "additions": 27,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Interface/IRISXmlSchema.Interface.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Printing/IRS 1099 Print.docx",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099Dataset.Codeunit.al",
+      "status": "modified",
+      "additions": 47,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099FormStatement.Page.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099FormStatementLine.Table.al",
+      "status": "modified",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099StatementSource.Enum.al",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Reporting/IRS1099VendorOverview.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Form.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099FormBox.Table.al",
+      "status": "modified",
+      "additions": 47,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Forms.Page.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBox.Table.al",
+      "status": "added",
+      "additions": 111,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBoxes.Page.al",
+      "status": "added",
+      "additions": 72,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Upgrade.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRSFormsData.Codeunit.al",
+      "status": "modified",
+      "additions": 490,
+      "deletions": 16,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRSFormsSetup.Page.al",
+      "status": "modified",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriod.Codeunit.al",
+      "status": "modified",
+      "additions": 289,
+      "deletions": 27,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriod.Table.al",
+      "status": "modified",
+      "additions": 48,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriods.Page.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/VendorFormBox/IRS1099FormBoxCalcImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test library/src/IRSFormsImplTest.EnumExt.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test library/src/LibraryIRS1099Document.Codeunit.al",
+      "status": "modified",
+      "additions": 154,
+      "deletions": 25,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test library/src/LibraryIRS1099FormBox.Codeunit.al",
+      "status": "modified",
+      "additions": 41,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test library/src/LibraryIRS1099IRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 184,
+      "deletions": 6,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test library/src/LibraryIRSReportingPeriod.Codeunit.al",
+      "status": "modified",
+      "additions": 133,
+      "deletions": 6,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test library/src/MockIRISXml.Codeunit.al",
+      "status": "added",
+      "additions": 35,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRISSchemaVersionTest.EnumExt.al",
+      "status": "added",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099APITests.Codeunit.al",
+      "status": "modified",
+      "additions": 106,
+      "deletions": 30,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099DocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 2989,
+      "deletions": 84,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099E2ETests.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099EmailingTests.Codeunit.al",
+      "status": "modified",
+      "additions": 504,
+      "deletions": 32,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099FIRETests.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099FormCalcTests.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099IRISTests.Codeunit.al",
+      "status": "modified",
+      "additions": 5628,
+      "deletions": 112,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099NotificationTests.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 8,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099PrintingTests.Codeunit.al",
+      "status": "modified",
+      "additions": 366,
+      "deletions": 14,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099ReverseTests.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRS1099VendorTests.Codeunit.al",
+      "status": "modified",
+      "additions": 82,
+      "deletions": 59,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRSFormsAssistedSetupTests.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/test/src/IRSReportingPeriodTests.Codeunit.al",
+      "status": "modified",
+      "additions": 2419,
+      "deletions": 20,
+      "class": "al-test"
+    },
+    {
+      "path": "src/DisabledTests/IRS_Forms_Tests/IRS_Forms_Tests.DisabledTest.json",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 77,
+    "additions": 17536,
+    "deletions": 888,
+    "al": 54
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsEdit.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/10031",
+        "type": "permissionset",
+        "id": 10031,
+        "name": "IRS Forms - Edit",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "permissionset/10031-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsObjects.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/10032",
+        "type": "permissionset",
+        "id": 10032,
+        "name": "IRS Forms - Objects",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "permissionset/10032-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsRead.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/10030",
+        "type": "permissionset",
+        "id": 10030,
+        "name": "IRS Forms - Read",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "permissionset/10030-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocumentsAPI.Page.al",
+        "status": "modified",
+        "key": "page/10062",
+        "type": "page",
+        "id": 10062,
+        "name": "IRS 1099 Documents API",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10062-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocHeader.Table.al",
+        "status": "modified",
+        "key": "table/10035",
+        "type": "table",
+        "id": 10035,
+        "name": "IRS 1099 Form Doc. Header",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10035-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocLine.Table.al",
+        "status": "modified",
+        "key": "table/10036",
+        "type": "table",
+        "id": 10036,
+        "name": "IRS 1099 Form Doc. Line",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10036-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocsImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10036",
+        "type": "codeunit",
+        "id": 10036,
+        "name": "IRS 1099 Form Docs Impl.",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10036-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocument.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10031",
+        "type": "codeunit",
+        "id": 10031,
+        "name": "IRS 1099 Form Document",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10031-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocument.Page.al",
+        "status": "modified",
+        "key": "page/10037",
+        "type": "page",
+        "id": 10037,
+        "name": "IRS 1099 Form Document",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10037-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocuments.Page.al",
+        "status": "modified",
+        "key": "page/10036",
+        "type": "page",
+        "id": 10036,
+        "name": "IRS 1099 Form Documents",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10036-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Emailing/IRS1099ProcessEmailQueue.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10052",
+        "type": "codeunit",
+        "id": 10052,
+        "name": "IRS 1099 Process Email Queue",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10052-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Extensions/IRS1099VendorLedgerEntries.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/10048",
+        "type": "pageextension",
+        "id": 10048,
+        "name": "IRS 1099 Vendor Ledger Entries",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "pageextension/10048-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/DataCheckIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10044",
+        "type": "codeunit",
+        "id": 10044,
+        "name": "Data Check IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10044-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/GenerateXmlFileIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10033",
+        "type": "codeunit",
+        "id": 10033,
+        "name": "Generate Xml File IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10033-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/HelperIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10035",
+        "type": "codeunit",
+        "id": 10035,
+        "name": "Helper IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10035-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRS1099FormDocUpdate.Page.al",
+        "status": "modified",
+        "key": "page/10067",
+        "type": "page",
+        "id": 10067,
+        "name": "IRS 1099 Form Doc. Update",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10067-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRS1099IRISImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10045",
+        "type": "codeunit",
+        "id": 10045,
+        "name": "IRS 1099 IRIS Impl.",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10045-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/KeyVaultClientIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10057",
+        "type": "codeunit",
+        "id": 10057,
+        "name": "Key Vault Client IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10057-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/OAuthClientIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10046",
+        "type": "codeunit",
+        "id": 10046,
+        "name": "OAuth Client IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10046-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/ProcessResponseIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10047",
+        "type": "codeunit",
+        "id": 10047,
+        "name": "Process Response IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10047-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/ProcessTransmissionIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10056",
+        "type": "codeunit",
+        "id": 10056,
+        "name": "Process Transmission IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10056-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionIRIS.Page.al",
+        "status": "modified",
+        "key": "page/10058",
+        "type": "page",
+        "id": 10058,
+        "name": "Transmission IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10058-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionIRIS.Table.al",
+        "status": "modified",
+        "key": "table/10050",
+        "type": "table",
+        "id": 10050,
+        "name": "Transmission IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10050-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionIRISUpdate.Page.al",
+        "status": "modified",
+        "key": "page/10066",
+        "type": "page",
+        "id": 10066,
+        "name": "Transmission IRIS Update",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10066-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionLogIRIS.Table.al",
+        "status": "modified",
+        "key": "table/10047",
+        "type": "table",
+        "id": 10047,
+        "name": "Transmission Log IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10047-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionLogLineIRIS.Table.al",
+        "status": "modified",
+        "key": "table/10053",
+        "type": "table",
+        "id": 10053,
+        "name": "Transmission Log Line IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10053-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/TransmissionLogsIRIS.Page.al",
+        "status": "modified",
+        "key": "page/10065",
+        "type": "page",
+        "id": 10065,
+        "name": "Transmission Logs IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10065-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099Dataset.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10055",
+        "type": "codeunit",
+        "id": 10055,
+        "name": "IRS 1099 Dataset",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10055-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099FormStatement.Page.al",
+        "status": "modified",
+        "key": "page/10051",
+        "type": "page",
+        "id": 10051,
+        "name": "IRS 1099 Form Statement",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10051-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099FormStatementLine.Table.al",
+        "status": "modified",
+        "key": "table/10041",
+        "type": "table",
+        "id": 10041,
+        "name": "IRS 1099 Form Statement Line",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10041-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Reporting/IRS1099VendorOverview.Page.al",
+        "status": "modified",
+        "key": "page/10072",
+        "type": "page",
+        "id": 10072,
+        "name": "IRS 1099 Vendor Overview",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10072-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Form.Table.al",
+        "status": "modified",
+        "key": "table/10032",
+        "type": "table",
+        "id": 10032,
+        "name": "IRS 1099 Form",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10032-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099FormBox.Table.al",
+        "status": "modified",
+        "key": "table/10033",
+        "type": "table",
+        "id": 10033,
+        "name": "IRS 1099 Form Box",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10033-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Forms.Page.al",
+        "status": "modified",
+        "key": "page/10033",
+        "type": "page",
+        "id": 10033,
+        "name": "IRS 1099 Forms",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10033-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Upgrade.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10058",
+        "type": "codeunit",
+        "id": 10058,
+        "name": "IRS 1099 Upgrade",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10058-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRSFormsData.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10039",
+        "type": "codeunit",
+        "id": 10039,
+        "name": "IRS Forms Data",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10039-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRSFormsSetup.Page.al",
+        "status": "modified",
+        "key": "page/10030",
+        "type": "page",
+        "id": 10030,
+        "name": "IRS Forms Setup",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10030-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriod.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10042",
+        "type": "codeunit",
+        "id": 10042,
+        "name": "IRS Reporting Period",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10042-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriod.Table.al",
+        "status": "modified",
+        "key": "table/10031",
+        "type": "table",
+        "id": 10031,
+        "name": "IRS Reporting Period",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10031-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriods.Page.al",
+        "status": "modified",
+        "key": "page/10031",
+        "type": "page",
+        "id": 10031,
+        "name": "IRS Reporting Periods",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10031-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/VendorFormBox/IRS1099FormBoxCalcImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10041",
+        "type": "codeunit",
+        "id": 10041,
+        "name": "IRS 1099 Form Box Calc. Impl.",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10041-us"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocSupplAPI.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLine.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLines.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099Supplemental.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099SupplementalType.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema203.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema507.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/UnsupportedIRISSchema.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/XmlSchemaVersionIRIS.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Interface/IRISXmlSchema.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099StatementSource.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBox.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBoxes.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "IRSForms"
+  ]
+}

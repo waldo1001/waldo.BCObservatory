@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-02T00:16:28.342Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 31316b407b1759bcd378f5b182eb11b79cce3427
+  input_hash: 980900759d4483c690f5c0fb6de7a3cd39f9f2e9
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-data-modeling-review.md
     title: "microsoft/BCQuality: AL data-modeling review"
-    date: "2026-11-30"
-    commit: 58071eb12e62e689492d155fa88afcbf0246a689
+    date: "2026-12-01"
+    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
     t: null
     quote: null
 links:
@@ -212,9 +212,33 @@ identifiers:
 
 Reviews AL source changes against the `data-modeling` knowledge domain in BCQuality and emits a findings report. This is a leaf action skill: it invokes no sub-skills. It is one of the skills composed by `al-code-review`.
 
-An orchestrator invokes this skill with a `pr-diff`, `file-path`, or `folder-path`. Data-modeling findings are narrow by design — they apply when the review scope contains setup or master tables, their card pages, primary keys, number-series assignment, block enforcement, audit fields, document print/email/Post-and-Send actions, `Navigate` page subscribers, Report Selection registration or dispatch, price-calculation/price-source extensibility, code that reads or writes sales/purchase/service line price and amount fields, `TransferFields`-based posting-cascade field mirroring, `TableRelation` field-length design, barcode/report-layout font-provider usage, dimension wiring, journal-based posting-routine structure, Item Ledger Entry document-number lookups after a combined sales post, code that reads a `Blob` field's stream, or code that inserts or deletes master/reference records.
+An orchestrator invokes this skill with a `pr-diff`, `file-path`, or `folder-path`.
+Data-modeling findings are narrow by design — they apply when the review scope contains
+setup or master tables,
+their card pages,
+primary keys,
+number-series assignment,
+block enforcement,
+audit fields,
+document print/email/Post-and-Send actions,
+`Navigate` page subscribers,
+Report Selection registration or dispatch,
+price-calculation/price-source extensibility,
+code that reads or writes sales/purchase/service line price and amount fields,
+`TransferFields`-based posting-cascade field mirroring,
+`TableRelation` field-length design,
+barcode/report-layout font-provider usage,
+dimension wiring,
+journal-based posting-routine structure,
+Item Ledger Entry document-number lookups after a combined sales post,
+code that reads a `Blob` field's stream,
+or code that inserts or deletes master/reference records.
 
-It also applies when a business-facing field or consumer derives unresolved-work or completion status from the existence or absence of queue, log, staging, or buffer records, when a changed cleanup path deletes records used by such a consumer, or when custom code cleans up sales header document attachments. This includes consumer-only changes without schema edits. The skill returns `not-applicable` when none of those apply.
+It also applies when a business-facing field or consumer derives unresolved-work or completion status from the existence or absence of queue, log, staging, or buffer records,
+when a changed cleanup path deletes records used by such a consumer,
+or when custom code cleans up sales header document attachments.
+This includes consumer-only changes without schema edits.
+The skill returns `not-applicable` when none of those apply.
 
 ## Source
 
@@ -306,7 +330,22 @@ Outcome selection:
 
 - `completed` — the skill evaluated every worklist item.
 - `no-knowledge` — no applicable data-modeling knowledge survived filtering.
-- `not-applicable` — the diff touches no setup/master table, page, key, numbering, block-check, or audit-field surface, and no document print/email/Post-and-Send action, `Navigate` subscriber, Report Selection registration/dispatch, price-calculation/price-source extensibility point, sales/purchase/service line price or amount read/write, posting-cascade `TransferFields` mirroring, `TableRelation` field length, barcode/report-font-provider usage, dimension wiring, posting-routine structure, Item-Ledger-Entry-document-number surface, `Blob` stream read, master/reference-record insert/delete call, sales-header attachment cleanup, or the technical-record existence/cleanup dependency described in the opening scope (including consumer-only changes).
+- `not-applicable` — the diff touches no setup/master table, page, key, numbering, block-check, or audit-field surface,
+  and no document print/email/Post-and-Send action,
+  `Navigate` subscriber,
+  Report Selection registration/dispatch,
+  price-calculation/price-source extensibility point,
+  sales/purchase/service line price or amount read/write,
+  posting-cascade `TransferFields` mirroring,
+  `TableRelation` field length,
+  barcode/report-font-provider usage,
+  dimension wiring,
+  posting-routine structure,
+  Item-Ledger-Entry-document-number surface,
+  `Blob` stream read,
+  master/reference-record insert/delete call,
+  sales-header attachment cleanup,
+  or the technical-record existence/cleanup dependency described in the opening scope (including consumer-only changes).
 - `partial` — a budget was hit before the worklist was exhausted.
 - `failed` — an unrecoverable error occurred.
 
@@ -405,4 +444,4 @@ The empty-corpus case produces:
 
 ---
 
-From microsoft/BCQuality at 58071eb, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

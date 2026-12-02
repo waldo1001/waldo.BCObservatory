@@ -3,9 +3,9 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Export Permission Sets to XML",
+  "title": "Export Permission Sets to XML Files",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-permission-sets",
-  "published_at": "2025-05-06T19:27:10.000Z",
+  "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,50 +13,51 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.733Z",
-      "blob": "ae9acd402aa9f63d101c66871e9e61dee1ae06ee",
-      "words": 442,
+      "at": "2026-12-02T00:16:29.842Z",
+      "blob": "7290b2aef5d4636492573d6b2051d5ad771f2a50",
+      "words": 540,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:35:25.353Z",
+      "at": "2026-12-02T00:16:38.977Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003305
+      "cost_usd": 0.003947
     },
     "summarized": {
-      "at": "2026-10-06T19:35:25.378Z",
+      "at": "2026-12-02T00:16:38.978Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:35:25.379Z",
+      "at": "2026-12-02T00:16:38.980Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:35:25.380Z",
+      "at": "2026-12-02T00:16:38.981Z",
       "page": false
     }
   },
-  "input_hash": "ae9acd402aa9f63d101c66871e9e61dee1ae06ee",
+  "input_hash": "7290b2aef5d4636492573d6b2051d5ad771f2a50",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-export-permission-sets.md",
-    "description": "Learn more about exporting permission sets to XML in Business Central.",
-    "ms_date": "2025-01-10",
+    "description": "Export Business Central permission sets from the client or generate XML in Visual Studio Code, and understand permission values and object type mappings.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 442,
+    "ai_usage": "ai-assisted",
+    "words": 540,
     "identifiers": [
-      "TableData"
+      "TableData",
+      "RoleID"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3c6ae02dd785ce46ed331090fb37cda67c8e36bdd4e9b4929c860a8ecaa18e7b"
+  "output_hash": "e05180fa081ac248aa831792e2179a40c0d047cd95ed04273c1a6963a56aa457"
 }

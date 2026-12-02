@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/autofill-fields-with-copilot.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/autofill-fields-with-copilot",
   "title": "Autofill fields with Copilot (preview)",
-  "blob": "0b5b2069c6e3367b51c1faa68191bec6ef6ee82e",
-  "summary": "Copilot's autofill feature automatically suggests values for editable blank fields on card and document pages, including suggestions from Business Central data, AI, or web search, with user control over acceptance or rejection.",
+  "blob": "495eeb9258995620744674098c8bf1cb9423a85e",
+  "summary": "Copilot's autofill feature automatically suggests values for editable blank fields on card and document pages in Business Central, with suggestions based on business data, AI, or web searches. Use this to streamline record creation and modification while maintaining control over which suggestions to accept or discard.",
   "systems": [
     "copilot",
     "platform",
@@ -13,23 +13,22 @@
     "autofill",
     "copilot",
     "ai suggestions",
-    "field suggestions",
     "auto paste",
-    "web search",
-    "data entry"
+    "field completion",
+    "web search"
   ],
   "objects": [],
   "features": [
-    "Autofill on card and document pages",
+    "Autofill for editable fields",
     "Auto paste from clipboard",
-    "Web search suggestions",
-    "AI-generated suggestions",
-    "Show details for suggestions",
-    "Keep all button",
-    "Keyboard shortcuts"
+    "Web search integration with Bing",
+    "Suggestion details and feedback",
+    "FastTab support",
+    "Keep all button for batch acceptance"
   ],
   "versions": [
-    "update 26.4"
+    "update 26.4",
+    "update 29"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -37,7 +36,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005319,
+      "cost_usd": 0.005526,
       "pages_in_call": 1
     }
   ]

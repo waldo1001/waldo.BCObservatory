@@ -3,9 +3,9 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Create runtime packages for Business Central on-premises",
+  "title": "Create Runtime Packages for Business Central On-Premises",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-creating-runtime-packages",
-  "published_at": "2026-02-20T12:07:44.000Z",
+  "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,44 +13,44 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.098Z",
-      "blob": "f79d6c4fa8310c689f79ffd58e02ed620b689c3c",
-      "words": 536,
+      "at": "2026-12-02T00:16:28.319Z",
+      "blob": "aa4be1e0e533158b11d4f18bb65a246c42404d8d",
+      "words": 558,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.708Z",
+      "at": "2026-12-02T00:16:33.608Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00341
+      "cost_usd": 0.003766
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.740Z",
+      "at": "2026-12-02T00:16:33.609Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.744Z",
+      "at": "2026-12-02T00:16:33.610Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.746Z",
+      "at": "2026-12-02T00:16:33.611Z",
       "page": false
     }
   },
-  "input_hash": "f79d6c4fa8310c689f79ffd58e02ed620b689c3c",
+  "input_hash": "aa4be1e0e533158b11d4f18bb65a246c42404d8d",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-creating-runtime-packages.md",
-    "description": "Describes how you can create runtime packages used for distribution of extensions for Business Central.",
-    "ms_date": "2025-05-21",
+    "description": "Create runtime packages for Business Central on-premises, control source inclusion, and review package upgrades, debugging settings, and limitations.",
+    "ms_date": "2026-11-30",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 536,
+    "ai_usage": "ai-assisted",
+    "words": 558,
     "identifiers": [
       "showMyCode",
       "allowDebugging"
@@ -59,5 +59,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d387e410cf06a7d46a8ccd6d9177b87181493a8867096c2b88350cb0b769b152"
+  "output_hash": "f1507294b22111cfa816d3212d4796e493d5daddb329308a629a649c06f23d53"
 }

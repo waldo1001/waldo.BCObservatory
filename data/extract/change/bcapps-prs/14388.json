@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14388",
+  "number": 14388,
+  "title": "[IRS Forms] Prepare IRIS for tax year 2026",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "IRS 1099 IRIS reporting has been enhanced to support tax year 2026 while keeping support for 2025, including schema-specific implementations, supplemental MISC/NEC document handling, updated configuration workflows and improved transmission diagnostics.",
+  "key_points": [
+    "New schema-specific IRIS implementations with enum and interface-based dispatch for different tax years",
+    "Added supplemental MISC and NEC form support with dedicated document lines, printing and API endpoints",
+    "Enhanced year-specific identity and schema configuration, selected-document handling and correction acknowledgment processing",
+    "Improved transmission logging and diagnostic history capabilities",
+    "Comprehensive regression tests covering reporting, configuration, setup and document lifecycle"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Prepare IRS 1099 IRIS reporting for tax year 2026 while retaining the supported 2025 paths.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011798,
+    "changes_in_call": 1
+  }
+}

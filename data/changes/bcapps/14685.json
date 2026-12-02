@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14685,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14685",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-01T17:19:26Z",
+  "merge_commit_sha": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active",
+  "body_hash": "adc6e0ae27923953c70760d7fe927c08269d8404638cbd8ff648776fc0bf937c",
+  "fixes_issues": [],
+  "work_items": [
+    660019
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/SalesOrderAgent/app/src/Setup/SOASetup.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 7,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 5,
+    "deletions": 7,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/SalesOrderAgent/app/src/Setup/SOASetup.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4400",
+        "type": "codeunit",
+        "id": 4400,
+        "name": "SOA Setup",
+        "app": "SalesOrderAgent",
+        "cc": "w1",
+        "page": "codeunit/4400"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "SalesOrderAgent"
+  ]
+}

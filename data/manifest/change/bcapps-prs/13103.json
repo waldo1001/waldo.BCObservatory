@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/13103",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit",
+  "url": "https://github.com/microsoft/BCApps/pull/13103",
+  "published_at": "2026-12-01T03:56:05Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "07fd93762944319816f72ea89cd05b9d304a0205:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13103,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "07fd93762944319816f72ea89cd05b9d304a0205",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "main all e vendor supplied component purchase lines use incorrect requirement and order datesinitial commit"
+  }
+}

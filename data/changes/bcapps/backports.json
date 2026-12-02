@@ -1304,6 +1304,15 @@
       "title_key": "only skip draft preparation for the payables agent s own e documents with agent driven line matching"
     }
   ],
+  "14186": [
+    {
+      "number": 14582,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-01T09:35:43Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14582",
+      "title_key": "production order wip shows different wip depending on starting date after revaluing reversed consumption"
+    }
+  ],
   "14215": [
     {
       "number": 14564,
@@ -1376,6 +1385,15 @@
       "title_key": "offer the payables agent again in a company recreated with the same name"
     }
   ],
+  "14490": [
+    {
+      "number": 14700,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-01T06:22:05Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14700",
+      "title_key": "repeated partial return posting reuses first credit memo and corrupts original order quantities"
+    }
+  ],
   "14527": [
     {
       "number": 14673,
@@ -1392,6 +1410,15 @@
       "merged_at": "2026-11-27T13:33:26Z",
       "url": "https://github.com/microsoft/BCApps/pull/14634",
       "title_key": "bug 660666 verifactu report exempt operations e1 e6 and foreign recipients idotro"
+    }
+  ],
+  "14649": [
+    {
+      "number": 14763,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-01T12:12:58Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14763",
+      "title_key": "backport process isolation for country test containers"
     }
   ],
   "14706": [

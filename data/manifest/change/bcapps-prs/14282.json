@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14282",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Check staff access independently of plan detection",
+  "url": "https://github.com/microsoft/BCApps/pull/14282",
+  "published_at": "2026-12-01T12:16:45Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "bdb06928d5d32a2804280ff75e57ec9143bbc8f4:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14282,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "bdb06928d5d32a2804280ff75e57ec9143bbc8f4",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify check staff access independently of plan detection"
+  }
+}

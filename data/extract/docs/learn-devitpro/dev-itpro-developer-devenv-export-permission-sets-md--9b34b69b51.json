@@ -1,26 +1,27 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-export-permission-sets.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-permission-sets",
-  "title": "Export Permission Sets to XML",
-  "blob": "ae9acd402aa9f63d101c66871e9e61dee1ae06ee",
-  "summary": "Permission sets from Business Central can be exported as XML and packaged into extensions. Visual Studio Code can generate permission set XML files containing default permissions for all extension objects.",
+  "title": "Export Permission Sets to XML Files",
+  "blob": "7290b2aef5d4636492573d6b2051d5ad771f2a50",
+  "summary": "Export permission sets from Business Central to XML files for packaging in extensions, either through the client UI or Visual Studio Code command. Use this when you need to convert user-defined or generated permission sets into extension-ready XML format.",
   "systems": [
-    "development",
-    "administration"
+    "administration",
+    "development"
   ],
   "topics": [
-    "permissions",
     "permission sets",
     "xml export",
-    "security"
+    "extensions",
+    "al development",
+    "access control"
   ],
   "objects": [],
   "features": [
-    "permission export",
-    "permission sets",
-    "XML generation",
-    "tenant permissions",
-    "system permissions"
+    "Export Permission Sets",
+    "Permission Sets page",
+    "AL: Generate permission set as XML file",
+    "RoleID",
+    "object type mapping"
   ],
   "versions": [],
   "parts": 1,
@@ -29,8 +30,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003305,
-      "pages_in_call": 8
+      "cost_usd": 0.003947,
+      "pages_in_call": 1
     }
   ]
 }

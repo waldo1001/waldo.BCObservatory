@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Autofill fields with Copilot (preview)",
   "url": "https://learn.microsoft.com/dynamics365/business-central/autofill-fields-with-copilot",
-  "published_at": "2026-11-26T14:15:13.000Z",
+  "published_at": "2026-12-01T12:07:29.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,32 +13,32 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-27T00:13:36.496Z",
-      "blob": "0b5b2069c6e3367b51c1faa68191bec6ef6ee82e",
-      "words": 1637,
+      "at": "2026-12-02T00:16:20.889Z",
+      "blob": "495eeb9258995620744674098c8bf1cb9423a85e",
+      "words": 1652,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-27T00:13:43.511Z",
+      "at": "2026-12-02T00:16:28.302Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005319
+      "cost_usd": 0.005526
     },
     "summarized": {
-      "at": "2026-11-27T00:13:43.512Z",
+      "at": "2026-12-02T00:16:28.304Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-27T00:13:43.513Z",
+      "at": "2026-12-02T00:16:28.305Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-27T00:13:43.513Z",
+      "at": "2026-12-02T00:16:28.313Z",
       "page": false
     }
   },
-  "input_hash": "0b5b2069c6e3367b51c1faa68191bec6ef6ee82e",
+  "input_hash": "495eeb9258995620744674098c8bf1cb9423a85e",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1637,
+    "words": 1652,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "632041130dd058415c4fa2083b51067feebbef80dd8a91acd0a565bff26c0e57"
+  "output_hash": "3f18b6a98929e2c3cd4d982f2e887deabda0fc3d77a603156df54d99d2505e04"
 }

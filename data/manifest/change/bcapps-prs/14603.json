@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14603",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Advertise Business skills in Early Access Preview",
+  "url": "https://github.com/microsoft/BCApps/pull/14603",
+  "published_at": "2026-12-01T09:46:09Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "531e8d790510015eb55c463ba88091325bbb5527:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14603,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "531e8d790510015eb55c463ba88091325bbb5527",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "advertise business skills in early access preview"
+  }
+}

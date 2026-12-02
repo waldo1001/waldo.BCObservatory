@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14706",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Clarify Expense Agent evaluation wording",
+  "url": "https://github.com/microsoft/BCApps/pull/14706",
+  "published_at": "2026-12-01T00:51:25Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "8decaa4ce4bea0908ba1e8b36e43fc5e286cbeda:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14706,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "8decaa4ce4bea0908ba1e8b36e43fc5e286cbeda",
+    "author": "encimita",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "clarify expense agent evaluation wording"
+  }
+}

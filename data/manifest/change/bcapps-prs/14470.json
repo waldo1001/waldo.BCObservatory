@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14470",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Master Data Management] Bug bash fixes for cross-environment synchronization",
+  "url": "https://github.com/microsoft/BCApps/pull/14470",
+  "published_at": "2026-12-01T16:27:39Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "0e02eba5e01899b27379c42714528bb95361ed5f:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14470,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0e02eba5e01899b27379c42714528bb95361ed5f",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "master data management bug bash fixes for cross environment synchronization"
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-02T02:17:07.586Z"
+}

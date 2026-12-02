@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14668",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Repair Custom Agent fixtures and restore Incoming Documents test coverage",
+  "url": "https://github.com/microsoft/BCApps/pull/14668",
+  "published_at": "2026-12-01T11:02:51Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "cff78a2e0a6b57b26c86b262bcad5ea99236c702:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14668,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "cff78a2e0a6b57b26c86b262bcad5ea99236c702",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "repair custom agent fixtures and restore incoming documents test coverage"
+  }
+}

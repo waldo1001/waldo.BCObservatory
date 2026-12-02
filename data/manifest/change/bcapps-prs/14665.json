@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14665",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Group Business Skill content actions under Actions",
+  "url": "https://github.com/microsoft/BCApps/pull/14665",
+  "published_at": "2026-12-01T14:35:57Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "a9670b603ea9016985ac8f94af4a4c7bb44f3d7f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14665,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a9670b603ea9016985ac8f94af4a4c7bb44f3d7f",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "group business skill content actions under actions"
+  }
+}

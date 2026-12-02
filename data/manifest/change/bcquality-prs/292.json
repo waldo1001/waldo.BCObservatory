@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/292",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Refactor review fixtures into article-local registrations",
+  "url": "https://github.com/microsoft/BCQuality/pull/292",
+  "published_at": "2026-12-01T09:02:35Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    }
+  },
+  "input_hash": "863acaa2bcbd27d73e72d02527c65c8dc5af5d01:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 292,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "863acaa2bcbd27d73e72d02527c65c8dc5af5d01",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "refactor review fixtures into article local registrations"
+  }
+}

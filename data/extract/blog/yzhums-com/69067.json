@@ -4,45 +4,57 @@
   "title": "Dynamics 365 Business Central Blog Series: Customize the Role Center",
   "source": "yzhums-com",
   "published_at": "2025-11-19T00:49:43.000Z",
-  "words": 431,
-  "summary": "A blog series covering multiple aspects of customizing Role Centers in Business Central, including AL development techniques, cue display optimization, and agent customization for tailored user experiences.",
+  "words": 490,
+  "summary": "A series of guides covering Role Center customization techniques in AL, including customizing layouts, managing cues to display full numbers instead of 999+, skipping the Role Center on launch, adding custom pages to Role Explorer, hiding agent icons, and adding custom menus.",
   "key_points": [
-    "Index of linked articles on customizing Role Centers in AL",
-    "Covers the error you get when adding an OnAction trigger to a Role Center page",
-    "Shows how to display real Cue counts instead of the 999+ cap",
-    "Explains opening another page instead of the Role Center at launch, and adding custom pages, reports and queries to Role Explorer",
-    "Includes a tip for hiding the Sales Order Agent and Payables Agent icons"
+    "Role Center pages cannot have OnAction triggers and require workarounds for event handling",
+    "Cues on Role Centers display 999+ for large numbers, but customization allows showing actual counts",
+    "Users can configure Business Central to bypass the Role Center and open a different page on startup",
+    "Role Explorer can be extended with custom pages, reports, and queries beyond defaults",
+    "Copilot agent icons (Sales Order Agent and Payables Agent) in the upper right corner can be hidden through configuration"
   ],
   "systems": [
     "development",
-    "platform"
+    "administration",
+    "copilot"
   ],
   "topics": [
     "role center",
     "customization",
     "al development",
     "user interface",
-    "cues",
     "agents",
+    "cues",
     "role explorer"
   ],
   "objects": [],
   "features": [
     "Role Center customization",
-    "Role Explorer customization",
     "Cue display",
-    "Page navigation",
-    "AL development for Role Centers"
+    "Role Explorer extension",
+    "Agent icons",
+    "Role Center menus",
+    "Page redirection",
+    "OnAction triggers"
   ],
   "versions": [],
   "language": "en",
-  "quotes": [],
+  "quotes": [
+    {
+      "text": "A page of type Role Center cannot have triggers",
+      "why_it_matters": "This is a critical constraint developers must understand when customizing Role Centers in AL"
+    },
+    {
+      "text": "Show actual numbers instead of 999+",
+      "why_it_matters": "Addresses a common UX issue where cues hide the true count of items, with available solutions"
+    }
+  ],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
-    "cached": true,
-    "cost_usd": null,
+    "cached": false,
+    "cost_usd": 0.00498,
     "posts_in_call": 1
   }
 }

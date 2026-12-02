@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/14388",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[IRS Forms] Prepare IRIS for tax year 2026",
+  "url": "https://github.com/microsoft/BCApps/pull/14388",
+  "published_at": "2026-12-01T16:50:19Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:16:30.359Z",
+      "change_class": "code",
+      "files": 77,
+      "al": 54,
+      "objects": 41,
+      "unjoined": 13
+    },
+    "extracted": {
+      "at": "2026-12-02T00:16:38.307Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.011798
+    },
+    "linked": {
+      "at": "2026-12-02T00:16:38.567Z",
+      "objects": 41,
+      "unjoined": 13,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-02T00:16:38.728Z",
+      "path": "content/changes/bcapps/14388.md"
+    }
+  },
+  "input_hash": "c071fcab365459ce9998e910469adf72a23e9e56:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14388,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c071fcab365459ce9998e910469adf72a23e9e56",
+    "author": "AleksanderGladkov",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "irs forms prepare iris for tax year 2026"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "026f47e61ec7e4946e0ce06a1dbbe5bead03d1c1d10fa850909240101dff4313"
+}

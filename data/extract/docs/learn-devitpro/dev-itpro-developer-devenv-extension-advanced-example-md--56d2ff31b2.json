@@ -2,21 +2,22 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-extension-advanced-example.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example",
   "title": "Building an Advanced Sample Extension",
-  "blob": "5048c23322f1cc8ab26fe41d9ec98e99127d4306",
-  "summary": "Building an advanced sample extension creates a Customer Rewards extension demonstrating tables, table extensions, pages, page extensions, codeunits, events, and testing. This walkthrough shows how to develop, test, and publish an extension that adds reward level tracking to customers.",
+  "blob": "7a713b89eed88fc87ad23d784ae5f4b64db6c4b0",
+  "summary": "Building an Advanced Sample Extension walkthrough demonstrates how to create a Customer Rewards extension using codeunits, tables, pages, events, and Assisted Setup for Dynamics 365 Business Central. Use this to learn advanced extension development patterns including testing hooks via event publishers.",
   "systems": [
     "development",
+    "sales",
     "platform"
   ],
   "topics": [
     "extensions",
-    "al",
-    "tables",
-    "pages",
-    "codeunits",
+    "al development",
+    "assisted setup",
     "events",
-    "testing",
-    "sample extension"
+    "table extension",
+    "page extension",
+    "codeunit",
+    "testing"
   ],
   "objects": [
     {
@@ -33,7 +34,7 @@
     },
     {
       "type": "table",
-      "name": "Customer (extension)"
+      "name": "Customer"
     },
     {
       "type": "page",
@@ -45,11 +46,11 @@
     },
     {
       "type": "page",
-      "name": "Customer Card (extension)"
+      "name": "Customer Card"
     },
     {
       "type": "page",
-      "name": "Customer List (extension)"
+      "name": "Customer List"
     },
     {
       "type": "codeunit",
@@ -58,17 +59,21 @@
     {
       "type": "codeunit",
       "name": "Customer Rewards Ext. Mgt."
+    },
+    {
+      "type": "codeunit",
+      "name": "Release Sales Document"
     }
   ],
   "features": [
+    "Assisted Setup Wizard",
+    "event publishers",
+    "event subscribers",
     "table extensions",
     "page extensions",
-    "events",
-    "assisted setup",
-    "activation codes",
-    "reward levels",
+    "installation logic",
     "context-sensitive help",
-    "testing"
+    "external service integration"
   ],
   "versions": [],
   "parts": 1,
@@ -77,8 +82,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.006308,
-      "pages_in_call": 8
+      "cost_usd": 0.023496,
+      "pages_in_call": 1
     }
   ]
 }

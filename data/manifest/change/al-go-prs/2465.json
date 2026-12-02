@@ -1,0 +1,58 @@
+{
+  "id": "change/al-go-prs/2465",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "De-duplicate library app dependencies when delivering app source apps.",
+  "url": "https://github.com/microsoft/AL-Go/pull/2465",
+  "published_at": "2026-12-01T16:23:10Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:16:54.031Z",
+      "change_class": "code",
+      "files": 7,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
+    },
+    "extracted": {
+      "at": "2026-12-02T00:17:01.361Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003324
+    },
+    "linked": {
+      "at": "2026-12-02T00:17:07.570Z",
+      "objects": 0,
+      "unjoined": 3,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-02T00:17:07.577Z",
+      "path": "content/changes/al-go/2465.md"
+    }
+  },
+  "input_hash": "b3fdc14b8e5582bed73b0e3bcd65c5b3dfeccebf:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2465,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "b3fdc14b8e5582bed73b0e3bcd65c5b3dfeccebf",
+    "author": "spetersenms",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "de duplicate library app dependencies when delivering app source apps"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f644825c9274c8d07b2f4a9ed779a8396eb405db8b7db809fa28b393ad38ac8c"
+}

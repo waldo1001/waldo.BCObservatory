@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Building an Advanced Sample Extension",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example",
-  "published_at": "2026-03-16T13:44:24.000Z",
+  "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,50 +13,56 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:26.749Z",
-      "blob": "5048c23322f1cc8ab26fe41d9ec98e99127d4306",
-      "words": 1317,
+      "at": "2026-12-02T00:16:42.450Z",
+      "blob": "7a713b89eed88fc87ad23d784ae5f4b64db6c4b0",
+      "words": 1382,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:45:29.157Z",
+      "at": "2026-12-02T00:16:54.008Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 10,
-      "cost_usd": 0.006308
+      "objects": 11,
+      "cost_usd": 0.023496
     },
     "summarized": {
-      "at": "2026-10-06T18:45:30.250Z",
+      "at": "2026-12-02T00:16:54.010Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:45:30.251Z",
+      "at": "2026-12-02T00:16:54.011Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:45:30.252Z",
+      "at": "2026-12-02T00:16:54.012Z",
       "page": false
     }
   },
-  "input_hash": "5048c23322f1cc8ab26fe41d9ec98e99127d4306",
+  "input_hash": "7a713b89eed88fc87ad23d784ae5f4b64db6c4b0",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-extension-advanced-example.md",
-    "description": "Includes code for an advanced example extension using Business Central and AL in Visual Studio Code.",
-    "ms_date": "2022-12-29",
+    "description": "Build an advanced Customer Rewards extension in AL for Business Central, using tables, pages, events, and installation code to prepare for tests.",
+    "ms_date": "2026-11-30",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1317,
+    "ai_usage": "ai-assisted",
+    "words": 1382,
     "identifiers": [
-      "ContextSensitiveHelpPage"
+      "ContextSensitiveHelpPage",
+      "contextSensitiveHelpUrl",
+      "OnGetActivationCodeStatusFromServer",
+      "OnGetActivationCodeStatusFromServerSubscriber",
+      "ActivateCustomerRewards",
+      "EventSubscriberInstance",
+      "GetHttpResponse"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7588a52b388e607acb0a62af2b6a9d88efad34b290fe946aed94f5a1c033be7c"
+  "output_hash": "58acbf8ad57f5bb7ac0a281b30ac2ef4d62ac87f150b422d8f404184ec0002b9"
 }
