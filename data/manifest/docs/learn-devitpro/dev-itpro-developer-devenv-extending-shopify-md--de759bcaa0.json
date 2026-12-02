@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
   "published_at": "2026-12-01T10:08:59.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T14:21:38.444Z",
+      "at": "2026-12-02T00:19:04.086Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 15,
-      "cost_usd": 0.007413
+      "objects": 33,
+      "cost_usd": 0.024983
     },
     "summarized": {
-      "at": "2026-10-06T14:21:38.450Z",
+      "at": "2026-12-02T00:19:04.088Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T14:21:38.450Z",
+      "at": "2026-12-02T00:19:04.089Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T14:21:38.450Z",
+      "at": "2026-12-02T00:19:04.090Z",
       "page": false
     }
   },
@@ -58,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7400ac70e61f7e0d4957e03a20e3fbd6aa87242f"
+  "output_hash": "5c61b518db677126b94b4beccb7e1abd68e8edb95ae6fa2d7db61aabb2039e98"
 }

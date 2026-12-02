@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14706",
+  "number": 14706,
+  "title": "[main] Clarify Expense Agent evaluation wording",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Agent setup wizard now clarifies that the evaluation is experimental and subject to change, with a shared allowance across the environment and no automatic posting.",
+  "key_points": [
+    "Updated UI wording to describe an experimental evaluation rather than free expenses",
+    "Clarified that evaluation processing is subject to change",
+    "Noted that the allowance is shared across the environment",
+    "Confirmed that nothing is posted automatically",
+    "No executable logic or API changes"
+  ],
+  "change_kind": "other",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "finance"
+  ],
+  "quote": "Clarify that evaluation processing is subject to change, the allowance is shared across the environment, and nothing is posted automatically.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003315,
+    "changes_in_call": 1
+  }
+}

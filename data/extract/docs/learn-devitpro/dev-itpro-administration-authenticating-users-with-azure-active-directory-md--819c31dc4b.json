@@ -2,32 +2,36 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/authenticating-users-with-azure-active-directory.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-active-directory",
   "title": "User Authentication with Microsoft Entra ID for Single Sign-on",
-  "blob": "d7f29cff88b53cf4ffead1c7d9163fc3bc4f5297",
-  "summary": "Configuring Microsoft Entra authentication with WS-Federation for Business Central on-premises involves creating a Microsoft Entra tenant, registering an application, associating users, configuring the server instance, and setting up web clients and tenants (applies to version 21 and earlier; replaced by OpenID Connect in version 22+).",
+  "blob": "3d0179f10cbaefb9259b67af24cd69e4214b3a24",
+  "summary": "Configure Microsoft Entra authentication with WS-Federation protocol for Business Central single sign-on. This article applies to Business Central 2022 release wave 2 (version 21) and earlier; WS-Federation was replaced by OpenID Connect in version 22.",
   "systems": [
     "administration",
-    "integration"
+    "platform"
   ],
   "topics": [
-    "microsoft entra id",
     "authentication",
-    "ws-federation",
+    "microsoft entra id",
     "single sign-on",
+    "ws-federation",
     "user management",
-    "security"
+    "security certificates",
+    "multitenant"
   ],
   "objects": [],
   "features": [
-    "WS-Federation authentication",
-    "Microsoft Entra tenant setup",
-    "application registration",
-    "user association",
-    "server configuration",
-    "web service accounts",
-    "host name resolution"
+    "Microsoft Entra ID authentication",
+    "WS-Federation protocol",
+    "Single sign-on",
+    "AccessControlService credential type",
+    "Token lifetime configuration",
+    "Host name tenant resolution",
+    "Alternate tenant IDs",
+    "Web service access keys and OAuth"
   ],
   "versions": [
-    "2022 release wave 2 (version 21)"
+    "2022 release wave 2 (version 21)",
+    "2022 release wave 1 (version 20)",
+    "2023 release wave 1 (version 22)"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -35,8 +39,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.011886,
-      "pages_in_call": 3
+      "cost_usd": 0.029239,
+      "pages_in_call": 1
     }
   ]
 }

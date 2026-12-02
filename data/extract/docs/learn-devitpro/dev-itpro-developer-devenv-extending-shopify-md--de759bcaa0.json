@@ -2,19 +2,22 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-extending-shopify.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
   "title": "Extending Shopify",
-  "blob": "3716c683e4fb62f78f6e492fe096a26f9c124563",
-  "summary": "Extend the Shopify Connector through per-tenant extensions, hybrid approaches, or co-development to customize order processing, price management, inventory calculations, product properties, and customer information handling.",
+  "blob": "7400ac70e61f7e0d4957e03a20e3fbd6aa87242f",
+  "summary": "Extending Shopify Connector explains how to extend the Shopify integration in Business Central through per-tenant extensions, hybrid approaches, or co-development, with code examples for order processing, stock calculation, pricing, products, and customers.",
   "systems": [
     "integration",
     "sales",
-    "development"
+    "inventory"
   ],
   "topics": [
-    "shopify connector",
-    "extension",
-    "ecommerce",
+    "shopify",
+    "connector",
+    "extensibility",
+    "events",
+    "al development",
     "order processing",
-    "inventory sync"
+    "inventory sync",
+    "pricing"
   ],
   "objects": [
     {
@@ -39,7 +42,23 @@
     },
     {
       "type": "table",
+      "name": "Shpfy Shop"
+    },
+    {
+      "type": "table",
+      "name": "Sales Header"
+    },
+    {
+      "type": "table",
+      "name": "Sales Line"
+    },
+    {
+      "type": "table",
       "name": "Shpfy Order Line"
+    },
+    {
+      "type": "table",
+      "name": "Item"
     },
     {
       "type": "table",
@@ -51,23 +70,79 @@
     },
     {
       "type": "table",
+      "name": "Shpfy Tag"
+    },
+    {
+      "type": "table",
+      "name": "Item Variant"
+    },
+    {
+      "type": "table",
+      "name": "Shpfy Catalog"
+    },
+    {
+      "type": "table",
       "name": "Shpfy Customer Address"
     },
     {
       "type": "table",
-      "name": "Shpfy Shop"
-    },
-    {
-      "type": "table",
-      "name": "Shpfy Tag"
+      "name": "Customer"
     },
     {
       "type": "table",
       "name": "Shpfy Metafield"
     },
     {
+      "type": "table",
+      "name": "Item Substitution"
+    },
+    {
+      "type": "table",
+      "name": "Dimension Set Entry"
+    },
+    {
+      "type": "table",
+      "name": "Dimension"
+    },
+    {
+      "type": "table",
+      "name": "Dimension Value"
+    },
+    {
+      "type": "table",
+      "name": "Country/Region"
+    },
+    {
+      "type": "table",
+      "name": "Company Information"
+    },
+    {
+      "type": "table",
+      "name": "Manufacturer"
+    },
+    {
+      "type": "table",
+      "name": "Currency Exchange Rate"
+    },
+    {
+      "type": "table",
+      "name": "Item Unit of Measure"
+    },
+    {
+      "type": "table",
+      "name": "Location"
+    },
+    {
+      "type": "table",
+      "name": "Whse. Worksheet Line"
+    },
+    {
       "type": "enum",
       "name": "Shpfy Stock Calculation"
+    },
+    {
+      "type": "enum",
+      "name": "Shpfy Mapping Direction"
     },
     {
       "type": "interface",
@@ -79,18 +154,20 @@
     }
   ],
   "features": [
-    "order processing",
+    "per-tenant extensions",
+    "hybrid approach",
+    "co-development",
+    "order events",
+    "stock calculation",
     "price management",
-    "inventory synchronization",
-    "stock calculations",
-    "product mapping",
-    "customer information",
-    "metafield handling",
-    "dimensions",
-    "variant descriptions"
+    "product properties",
+    "customer properties",
+    "OAuth redirect URL",
+    "Shopify API scopes"
   ],
   "versions": [
-    "version 22"
+    "version 22",
+    "version 25"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -98,8 +175,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.007413,
-      "pages_in_call": 8
+      "cost_usd": 0.024983,
+      "pages_in_call": 1
     }
   ]
 }

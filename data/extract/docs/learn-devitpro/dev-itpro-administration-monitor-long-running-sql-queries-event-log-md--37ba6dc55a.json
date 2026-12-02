@@ -2,26 +2,26 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/monitor-long-running-sql-queries-event-log.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log",
   "title": "Monitoring Long-Running SQL Queries in the Event Log",
-  "blob": "c305493ceeb5670943b5929e78ef21941bfaf2b6",
-  "summary": "Monitoring long-running SQL queries using Event Log and Application Insights thresholds in Business Central Server. Configure SqlLongRunningThreshold and SqlLongRunningThresholdForApplicationInsights to log queries that exceed performance baselines.",
+  "blob": "af57e21e3fbb42b3f632b34eff86ec6c11a39acc",
+  "summary": "Monitoring long-running SQL queries in Business Central by configuring thresholds and analyzing data through Windows Event Log and Application Insights telemetry.",
   "systems": [
     "administration",
     "platform"
   ],
   "topics": [
+    "monitoring",
+    "performance",
     "sql queries",
-    "performance monitoring",
     "event log",
-    "application insights",
-    "server configuration",
-    "troubleshooting"
+    "telemetry",
+    "application insights"
   ],
   "objects": [],
   "features": [
     "SqlLongRunningThreshold",
     "SqlLongRunningThresholdForApplicationInsights",
     "Set-NAVServerConfiguration cmdlet",
-    "Windows event log",
+    "Windows Event Log monitoring",
     "Application Insights telemetry"
   ],
   "versions": [
@@ -33,7 +33,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003533,
+      "cost_usd": 0.003483,
       "pages_in_call": 1
     }
   ]

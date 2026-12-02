@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-openid-connect",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:30.905Z",
-      "blob": "725f6bf617401791abe8fc6cc2a1e2673a192a13",
-      "words": 2824,
+      "at": "2026-12-02T00:19:05.817Z",
+      "blob": "cdd09e34450c00e276aa27ff3f95d587bd2cc21f",
+      "words": 2826,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:02:53.468Z",
+      "at": "2026-12-02T00:19:21.020Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 4,
-      "cost_usd": 0.009306
+      "objects": 0,
+      "cost_usd": 0.019935
     },
     "summarized": {
-      "at": "2026-10-06T19:03:03.304Z",
+      "at": "2026-12-02T00:19:21.021Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:03:03.306Z",
+      "at": "2026-12-02T00:19:21.023Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:03:03.307Z",
+      "at": "2026-12-02T00:19:21.024Z",
       "page": false
     }
   },
@@ -49,8 +49,8 @@
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 2824,
+    "ai_usage": "ai-assisted",
+    "words": 2826,
     "identifiers": [
       "ClientServicesCredentialType",
       "AccessControlService",
@@ -68,5 +68,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7e58c7c2696c506ada054cb55cdfb126f385557b89761e41ff81677d3dcd8e04"
+  "output_hash": "6abedd3aee1c57d0a2232c104c1c7c79f2d09f51a8a06ba31e2eafb7f08b4e73"
 }

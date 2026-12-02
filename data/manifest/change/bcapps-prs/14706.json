@@ -6,10 +6,35 @@
   "title": "[main] Clarify Expense Agent evaluation wording",
   "url": "https://github.com/microsoft/BCApps/pull/14706",
   "published_at": "2026-12-01T00:51:25Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:19:42.303Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-02T00:19:50.343Z",
+      "prompt": "extract-change@1",
+      "kind": "other",
+      "behavior": false,
+      "cost_usd": 0.003315
+    },
+    "linked": {
+      "at": "2026-12-02T00:19:50.608Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-02T00:19:50.615Z",
+      "path": "content/changes/bcapps/14706.md"
     }
   },
   "input_hash": "8decaa4ce4bea0908ba1e8b36e43fc5e286cbeda:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "clarify expense agent evaluation wording"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d6cffb008c2c3cccc0ac7977c41b1245cbcfc32a8e3d8f77c6923e4c2588365a"
 }

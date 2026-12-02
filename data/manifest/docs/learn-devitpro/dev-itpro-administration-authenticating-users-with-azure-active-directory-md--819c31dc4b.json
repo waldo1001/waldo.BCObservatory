@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-active-directory",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:30.901Z",
-      "blob": "d7f29cff88b53cf4ffead1c7d9163fc3bc4f5297",
-      "words": 4610,
+      "at": "2026-12-02T00:19:04.877Z",
+      "blob": "3d0179f10cbaefb9259b67af24cd69e4214b3a24",
+      "words": 4612,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:02:53.467Z",
+      "at": "2026-12-02T00:19:16.812Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.011886
+      "cost_usd": 0.029239
     },
     "summarized": {
-      "at": "2026-10-06T19:03:03.301Z",
+      "at": "2026-12-02T00:19:16.813Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:03:03.302Z",
+      "at": "2026-12-02T00:19:16.814Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:03:03.303Z",
+      "at": "2026-12-02T00:19:16.815Z",
       "page": false
     }
   },
@@ -49,8 +49,8 @@
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 4610,
+    "ai_usage": "ai-assisted",
+    "words": 4612,
     "identifiers": [
       "ExtendedSecurityTokenLifetime",
       "ClientServicesCredentialType",
@@ -67,5 +67,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d70a04d50a29ff78ff320a57cae0ae6d4f0e19431521757d67b069864a74eb61"
+  "output_hash": "15d7bcf8ff60d2f0acf1446693ccdc5c7f7c06562636c1f1d710720c77b22142"
 }

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-server-performance",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.724Z",
-      "blob": "165440fb57eeb82c71fbb3573834d16663768667",
-      "words": 177,
+      "at": "2026-12-02T00:19:50.621Z",
+      "blob": "9d3a4aa4575d1aa60a84fd30e48bdffbaf222ef7",
+      "words": 176,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:39:20.685Z",
+      "at": "2026-12-02T00:20:06.806Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003097
+      "cost_usd": 0.003522
     },
     "summarized": {
-      "at": "2026-10-06T19:39:20.705Z",
+      "at": "2026-12-02T00:20:06.808Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:39:20.706Z",
+      "at": "2026-12-02T00:20:06.809Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:39:20.707Z",
+      "at": "2026-12-02T00:20:06.810Z",
       "page": false
     }
   },
@@ -49,12 +49,12 @@
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 177,
+    "ai_usage": "ai-assisted",
+    "words": 176,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "51126a19f01e0203db2f54788d50afcc3cfbbe014ed9ba629ababf45dcd31f00"
+  "output_hash": "3ffc770ea2f564ee42b27abbb011ffe46e4f7b08c844e2a66f380c4b077b561b"
 }

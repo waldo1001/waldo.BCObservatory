@@ -2,29 +2,31 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/optimize-sql-server-performance.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-server-performance",
   "title": "Optimizing SQL Server Performance with Business Central",
-  "blob": "165440fb57eeb82c71fbb3573834d16663768667",
-  "summary": "Guide to optimizing SQL Server performance in Business Central through compatibility levels, data access strategies, table keys, bulk inserts, queries, and monitoring tools.",
+  "blob": "9d3a4aa4575d1aa60a84fd30e48bdffbaf222ef7",
+  "summary": "Optimizing SQL Server Performance with Business Central covers techniques for improving database performance including SQL compatibility levels, data access patterns, table keys, bulk inserts, AL database methods, query objects, query hints, read scale-out, FlowFields troubleshooting, and Query Store monitoring.",
   "systems": [
     "platform",
-    "administration"
+    "administration",
+    "development"
   ],
   "topics": [
     "sql server",
-    "performance optimization",
-    "database tuning",
-    "monitoring"
+    "performance tuning",
+    "database optimization",
+    "query performance",
+    "monitoring",
+    "troubleshooting"
   ],
   "objects": [],
   "features": [
-    "compatibility level",
-    "data access",
-    "table keys",
-    "bulk inserts",
-    "query hints",
-    "read scale-out",
-    "FlowFields",
-    "query store",
-    "event log"
+    "SQL Compatibility Level optimization",
+    "Data Access patterns",
+    "Table Keys and Performance",
+    "Bulk Inserts",
+    "AL Database Methods",
+    "Query Objects",
+    "Query Hints",
+    "Read Scale-Out"
   ],
   "versions": [],
   "parts": 1,
@@ -33,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003097,
-      "pages_in_call": 8
+      "cost_usd": 0.003522,
+      "pages_in_call": 1
     }
   ]
 }
