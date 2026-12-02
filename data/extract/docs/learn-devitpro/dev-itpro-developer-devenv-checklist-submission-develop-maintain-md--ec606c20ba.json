@@ -2,23 +2,32 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-develop-maintain.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain",
   "title": "Develop and Maintain Marketplace Apps FAQ",
-  "blob": "73625ad7f2881ed51fa68f4c02bf513f0241a5f3",
-  "summary": "FAQ addressing dependency and licensing issues when developing Marketplace apps in Docker or SaaS environments, including workarounds for dependency range conflicts.",
+  "blob": "34f3a17d25d47d33aec0d8a730786c1e64dbcbb0",
+  "summary": "Develop and maintain Marketplace apps in Docker containers or online sandboxes. Answers common questions about handling app dependencies, developer licenses, and object ID ranges when publishing apps.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
-    "marketplace",
-    "app development",
-    "licensing",
-    "dependencies"
+    "marketplace apps",
+    "docker containers",
+    "online sandboxes",
+    "developer license",
+    "app dependencies",
+    "object id range",
+    "runtime packages"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "dependency codeunits"
+    }
+  ],
   "features": [
-    "dependency management",
-    "license validation",
+    "Docker container development",
+    "online sandbox development",
     "runtime packages",
-    "sandbox environments"
+    "developer license object-range check"
   ],
   "versions": [],
   "parts": 1,
@@ -27,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00341,
-      "pages_in_call": 8
+      "cost_usd": 0.003071,
+      "pages_in_call": 1
     }
   ]
 }

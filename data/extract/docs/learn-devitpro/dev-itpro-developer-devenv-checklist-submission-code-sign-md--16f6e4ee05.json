@@ -1,24 +1,31 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-code-sign.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign",
-  "title": "Marketplace Code-signing Validation FAQ",
-  "blob": "34dc78fcbc76506bf1cf9cb0a564695634d11795",
-  "summary": "FAQ on code-signing requirements for Marketplace app submissions, covering certificate types, signing procedures, and approved certificate formats for Business Central extensions.",
+  "title": "Marketplace Code-Signing Validation FAQ",
+  "blob": "ff7fa6cb8cc9a2003c1673cf08f53977cde2d309",
+  "summary": "Marketplace code-signing validation for Business Central app packages covers certificate requirements, signing methods, and FAQ for Marketplace submission. Use this for understanding code-signing prerequisites and certificate options.",
   "systems": [
-    "development"
+    "integration",
+    "development",
+    "administration"
   ],
   "topics": [
+    "code-signing",
     "marketplace",
-    "code signing",
-    "certificates",
-    "app validation"
+    "app package",
+    "certificate",
+    "app submission",
+    "validation"
   ],
   "objects": [],
   "features": [
     "code-signing validation",
-    "certificate requirements",
-    ".pfx certificate format",
-    "code-signing reuse"
+    "PFX certificate signing",
+    "Azure Key Vault signing",
+    "self-signed certificate rejection",
+    "code-signing certificate reuse",
+    "hardware-protected private keys",
+    "EV certificate requirement waiver"
   ],
   "versions": [],
   "parts": 1,
@@ -27,8 +34,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00341,
-      "pages_in_call": 8
+      "cost_usd": 0.003296,
+      "pages_in_call": 1
     }
   ]
 }

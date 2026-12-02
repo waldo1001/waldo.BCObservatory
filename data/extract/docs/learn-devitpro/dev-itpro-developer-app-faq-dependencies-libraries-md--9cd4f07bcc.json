@@ -2,29 +2,32 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/app-faq-dependencies-libraries.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries",
   "title": "FAQ about Library & Dependency Apps in Business Central",
-  "blob": "5b0086db1c2e57e7fe08692f53ed24148f5999ff",
-  "summary": "Library and dependency apps in Business Central allow developers to share common code across multiple marketplace apps, with automatic installation managed behind the scenes based on app manifest dependencies.",
+  "blob": "db42ebba7356316c0d52ea404639da3845c90ea8",
+  "summary": "FAQ about library and dependency apps in Business Central covers packaging, installing, validating, and updating shared code apps that other apps depend on. Use this to understand how library apps work as dependencies, manifest configuration, and app update behavior.",
   "systems": [
     "development",
     "integration",
-    "platform"
+    "administration"
   ],
   "topics": [
     "library apps",
     "dependency apps",
-    "app dependencies",
+    "app packaging",
     "marketplace",
-    "app distribution",
-    "app validation"
+    "app.json manifest",
+    "app updates",
+    "validation"
   ],
   "objects": [],
   "features": [
-    "library app installation",
-    "dependency chain resolution",
-    "automatic library app deployment",
-    "marketplace manifest dependencies",
-    "library app versioning",
-    "technical validation for library apps"
+    "library app distribution",
+    "dependency resolution",
+    "marketplace offers",
+    "app.json manifest settings",
+    "version requirements",
+    "technical validation",
+    "app installation",
+    "app updates"
   ],
   "versions": [],
   "parts": 1,
@@ -33,7 +36,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003374,
+      "cost_usd": 0.003629,
       "pages_in_call": 1
     }
   ]

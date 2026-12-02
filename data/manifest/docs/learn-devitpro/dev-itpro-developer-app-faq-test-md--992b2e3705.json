@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "FAQ about Testing your Business Central App",
+  "title": "Business Central App Testing FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:16:14.877Z",
-      "blob": "6661e00e0d2c77ec9f7b8dbaed75fd09f40d9696",
-      "words": 796,
+      "at": "2026-12-02T00:20:57.641Z",
+      "blob": "67a35d15398ffa20cc4e1ff28e9de94e6747d62b",
+      "words": 811,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:16:18.896Z",
+      "at": "2026-12-02T00:21:16.402Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003725
+      "cost_usd": 0.004076
     },
     "summarized": {
-      "at": "2026-11-10T00:16:18.906Z",
+      "at": "2026-12-02T00:21:16.403Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:16:18.911Z",
+      "at": "2026-12-02T00:21:16.405Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:16:18.913Z",
+      "at": "2026-12-02T00:21:16.406Z",
       "page": false
     }
   },
@@ -44,17 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/app-faq-test.md",
-    "description": "Get answers to some of your questions about testing when you build an app for Dynamics 365 Business Central",
-    "ms_date": "2022-08-15",
+    "description": "Learn how to test Business Central Marketplace apps across releases and countries/regions, verify upgrade paths, and distinguish testing from validation.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 796,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 811,
+    "identifiers": [
+      "BCContainerHelper",
+      "NextMinor"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "bd21593cc474b44091d9b7f985aec31bd67b73e7fbb91b935d53e48bcb12b182"
+  "output_hash": "4e37e90eaa1db6b086ccda3d0d11e19ebc096b3218ffc2961e3d4564d8fceb67"
 }

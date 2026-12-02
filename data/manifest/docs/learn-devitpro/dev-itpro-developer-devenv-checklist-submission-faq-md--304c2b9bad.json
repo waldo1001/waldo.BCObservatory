@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Technical validation FAQ",
+  "title": "Business Central Technical Validation FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-15T00:26:12.164Z",
-      "blob": "330a7d8196c32d48021e7333b4ebea6b1271616a",
-      "words": 6175,
+      "at": "2026-12-02T00:21:19.216Z",
+      "blob": "d292f6c94e9e05c8dd592314034603a54417383d",
+      "words": 6107,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-15T00:26:19.896Z",
+      "at": "2026-12-02T00:21:26.643Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003216
+      "cost_usd": 0.006569
     },
     "summarized": {
-      "at": "2026-10-15T00:26:19.898Z",
+      "at": "2026-12-02T00:21:26.645Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-15T00:26:19.899Z",
+      "at": "2026-12-02T00:21:26.646Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-15T00:26:19.900Z",
+      "at": "2026-12-02T00:21:26.648Z",
       "page": false
     }
   },
@@ -44,13 +44,13 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-faq.md",
-    "description": "Describes the most common questions when submitting your app to Marketplace for Business Central.",
-    "ms_date": "2025-02-19",
+    "description": "Find answers about technical validation, app identity, previews, offers, and support channels when submitting Business Central apps to Marketplace.",
+    "ms_date": "2026-11-10",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 6175,
+    "ai_usage": "ai-assisted",
+    "words": 6107,
     "identifiers": [
       "AVS0005",
       "AVS0101",
@@ -68,5 +68,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "b6de06439def2843c89c5a68cfab0b9732527c76577a2a1760083c65dd6c9c3a"
+  "output_hash": "770f601228668d802015e52f4e019bbab4462dc127fbd26011ba9c6178456aff"
 }

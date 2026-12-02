@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:16:02.040Z",
-      "blob": "5b0086db1c2e57e7fe08692f53ed24148f5999ff",
-      "words": 473,
+      "at": "2026-12-02T00:20:37.286Z",
+      "blob": "db42ebba7356316c0d52ea404639da3845c90ea8",
+      "words": 500,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:16:13.036Z",
+      "at": "2026-12-02T00:21:00.627Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003374
+      "cost_usd": 0.003629
     },
     "summarized": {
-      "at": "2026-11-10T00:16:13.037Z",
+      "at": "2026-12-02T00:21:00.628Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:16:13.037Z",
+      "at": "2026-12-02T00:21:00.628Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:16:13.038Z",
+      "at": "2026-12-02T00:21:00.629Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/app-faq-dependencies-libraries.md",
-    "description": "Get answers to some of your questions about library apps and dependency apps in Dynamics 365 Business Central",
-    "ms_date": "2021-04-01",
+    "description": "Learn how Business Central library and dependency apps are installed, validated, and updated, including manifest requirements and Marketplace offers.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 473,
+    "ai_usage": "ai-assisted",
+    "words": 500,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ee6a6ffbc442713b2c04608745780b74f9d8bad7d6f9a420af053499179e23fb"
+  "output_hash": "0a91a0cc5b7189a7cef18843dd54961b82c204029ab63e4d928fe8b644f2fa12"
 }

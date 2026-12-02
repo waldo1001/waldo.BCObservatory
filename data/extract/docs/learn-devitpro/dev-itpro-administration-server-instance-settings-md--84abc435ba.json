@@ -2,78 +2,79 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/server-instance-settings.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings",
   "title": "Business Central Server instance settings",
-  "blob": "323703d3976042cde69c844b11dc6e863e1a1e58",
-  "summary": "Business Central Server instance settings provides a complete reference for configuration settings to manage server instance topology, database connections, service defaults, sign-in security, certificates, encryption, and Microsoft Entra integration. Business Central Server instance settings control file access, code execution, data sharing, HTTP client behavior, database writes, file operations, client endpoints, web services (SOAP, OData, API), API subscriptions, throttling, administration services, extension deployment, and debugging.",
+  "blob": "69d7f15a153bfba7c95e6fc3f9ebe5041232603a",
+  "summary": "Complete reference for Business Central server instance configuration settings organized by administrative task, including sign-in, security, file access, web service endpoints, extension deployment, and debugging options. Business Central Server instance settings configuration guide covering scheduled tasks, background sessions, page tasks, NAS automation, event delivery, server capacity, database connectivity, query execution, timeouts, caching, telemetry, AL tracing, deadlock monitoring, report execution and rendering, printing, queries, data exports, and upgrade preparation.",
   "systems": [
     "administration",
     "platform",
-    "integration"
+    "development"
   ],
   "topics": [
     "server configuration",
+    "settings reference",
+    "instance setup",
     "authentication",
     "security certificates",
-    "encryption",
-    "azure keyvault",
-    "multitenant deployment",
-    "session management",
-    "security settings",
     "web services",
-    "api management"
+    "extensions",
+    "debugging",
+    "task scheduling",
+    "background processing"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "table",
+      "name": "External Event Activity Log"
+    },
+    {
+      "type": "table",
+      "name": "Intelligent Cloud Status"
+    },
+    {
+      "type": "table",
+      "name": "Integration Records"
+    }
+  ],
   "features": [
-    "ClientBuildRestriction",
-    "Multitenant deployment",
-    "Database configuration",
-    "ClientServicesCredentialType",
-    "Security certificates",
-    "Azure Key Vault integration",
-    "Session retention",
-    "Microsoft Entra authentication",
-    "Client services and web client access",
-    "SOAP web services configuration",
-    "OData and API services endpoints",
-    "API subscriptions and notifications"
+    "client authentication",
+    "multitenant deployment",
+    "SSL/TLS security",
+    "file upload restrictions",
+    "malware scanning",
+    "OData services",
+    "SOAP web services",
+    "API subscriptions",
+    "extension publishing",
+    "snapshot debugging",
+    "Microsoft Entra integration",
+    "Azure Key Vault encryption"
   ],
   "versions": [
-    "Version 21",
-    "Version 22",
-    "Version 25.11",
-    "Version 26.5",
-    "Version 27.4",
     "version 20",
     "version 21",
     "version 22",
+    "version 25",
     "version 25.0",
-    "version 26"
+    "version 26",
+    "version 26.5",
+    "version 26.11",
+    "version 27",
+    "version 27.4"
   ],
-  "parts": 4,
+  "parts": 2,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.035844,
+      "cost_usd": 0.042317,
       "pages_in_call": 1
     },
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.034748,
+      "cost_usd": 0.031327,
       "pages_in_call": 1
-    },
-    {
-      "model": "claude-haiku-4-5-20251001",
-      "cached": false,
-      "cost_usd": 0.032922,
-      "pages_in_call": 1
-    },
-    {
-      "model": "claude-haiku-4-5-20251001",
-      "cached": false,
-      "cost_usd": 0.010059,
-      "pages_in_call": 4
     }
   ]
 }

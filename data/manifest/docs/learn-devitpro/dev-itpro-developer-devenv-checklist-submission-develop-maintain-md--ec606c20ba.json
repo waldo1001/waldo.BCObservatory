@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.084Z",
-      "blob": "73625ad7f2881ed51fa68f4c02bf513f0241a5f3",
-      "words": 137,
+      "at": "2026-12-02T00:21:19.197Z",
+      "blob": "34f3a17d25d47d33aec0d8a730786c1e64dbcbb0",
+      "words": 166,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.701Z",
+      "at": "2026-12-02T00:21:25.806Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.00341
+      "objects": 1,
+      "cost_usd": 0.003071
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.728Z",
+      "at": "2026-12-02T00:21:25.807Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.729Z",
+      "at": "2026-12-02T00:21:25.809Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.730Z",
+      "at": "2026-12-02T00:21:25.810Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-develop-maintain.md",
     "description": "Describes the most common questions you might have when developing and maintaining Marketplace apps for Business Central.",
-    "ms_date": "2025-02-19",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 137,
+    "ai_usage": "ai-assisted",
+    "words": 166,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6520910fa6c8c964f8efa1de70cf99e1aeb2ae928e131e30f9da6b6509e139c9"
+  "output_hash": "24379f5ff9306e830af09dd09d95f55aff2a763141e6756d05ca00890f89fae4"
 }

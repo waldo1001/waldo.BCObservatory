@@ -1,30 +1,37 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-app-preview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview",
-  "title": "Marketplace App Previews FAQ",
-  "blob": "13751fb81130f74bf7b990e5343856d675ca077f",
-  "summary": "Marketplace app previews FAQ covers enabling preview versions for selected customers, installation requirements, and how preview versions interact with environment upgrades and public releases.",
+  "title": "Business Central Marketplace App Previews FAQ",
+  "blob": "a0c07e7c7c5b648dd96a11a590bbb7fc98578de3",
+  "summary": "Marketplace app previews allow developers to share preview versions of extensions with selected customers in sandbox environments before going live. The preview system uses hide keys configured in Partner Center and supports installation via specific URLs with telemetry tracking.",
   "systems": [
-    "administration",
-    "development"
+    "integration",
+    "development",
+    "administration"
   ],
   "topics": [
     "marketplace",
-    "preview versions",
-    "app deployment",
-    "customer installation",
-    "release management"
+    "app previews",
+    "preview keys",
+    "sandbox environments",
+    "extension deployment",
+    "partner center",
+    "preview installation"
   ],
   "objects": [],
   "features": [
-    "Preview audience control",
-    "Hide key",
-    "Preview installation URL",
-    "Preview listing",
-    "Azure Application Insights tracking"
+    "Preview key management",
+    "Sandbox environment support",
+    "Preview installation URLs",
+    "Library app dependencies",
+    "Azure Application Insights telemetry",
+    "Breaking change validation",
+    "Environment upgrade handling",
+    "Go Live workflow"
   ],
   "versions": [
-    "2023 release wave 2"
+    "2023 release wave 2",
+    "version 23.0"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -32,8 +39,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005051,
-      "pages_in_call": 8
+      "cost_usd": 0.00453,
+      "pages_in_call": 1
     }
   ]
 }

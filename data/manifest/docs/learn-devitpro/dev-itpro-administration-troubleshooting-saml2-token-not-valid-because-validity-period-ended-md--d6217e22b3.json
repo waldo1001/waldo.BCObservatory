@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "The SAML2 token is not valid because its validity period has ended.",
+  "title": "Troubleshoot SAML2 Token Errors in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/Troubleshooting-saml2-token-not-valid-because-validity-period-ended",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:30.992Z",
-      "blob": "202e127feccc4f6a166fb794ec59d38ad65fcbb7",
-      "words": 275,
+      "at": "2026-12-02T00:20:24.515Z",
+      "blob": "eaffb2a6e2d80817907a425ae9bb0df69ad33f16",
+      "words": 410,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:03:09.380Z",
+      "at": "2026-12-02T00:20:52.010Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003456
+      "cost_usd": 0.003601
     },
     "summarized": {
-      "at": "2026-10-06T19:03:09.404Z",
+      "at": "2026-12-02T00:20:52.011Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:03:09.405Z",
+      "at": "2026-12-02T00:20:52.012Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:03:09.406Z",
+      "at": "2026-12-02T00:20:52.013Z",
       "page": false
     }
   },
@@ -44,13 +44,13 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/Troubleshooting-saml2-token-not-valid-because-validity-period-ended.md",
-    "description": "Troubleshooting guidelines for SAML2 token errors that can occur when using Microsoft Entra ID or Office authentication",
-    "ms_date": "2021-04-01",
-    "ms_topic": "troubleshooting-general",
+    "description": "Troubleshoot expired SAML2 tokens in legacy Business Central deployments that use Microsoft Entra ID, and identify guidance for the Windows client.",
+    "ms_date": "2026-11-27",
+    "ms_topic": "troubleshooting",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 275,
+    "ai_usage": "ai-assisted",
+    "words": 410,
     "identifiers": [
       "ExtendedSecurityTokenLifetime"
     ],
@@ -58,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e3c747b4f89a9caa09c9efc93c76f4465e914a8bd47a8714a87dee3e60b0b467"
+  "output_hash": "eac13f8837d8f013dcf3e8d151c97c92eb8e87e663640139a6cbe8ff2108bbea"
 }

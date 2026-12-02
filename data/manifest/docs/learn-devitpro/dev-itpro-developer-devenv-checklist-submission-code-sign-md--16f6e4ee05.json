@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Marketplace Code-signing Validation FAQ",
+  "title": "Marketplace Code-Signing Validation FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.080Z",
-      "blob": "34dc78fcbc76506bf1cf9cb0a564695634d11795",
-      "words": 257,
+      "at": "2026-12-02T00:21:19.206Z",
+      "blob": "ff7fa6cb8cc9a2003c1673cf08f53977cde2d309",
+      "words": 306,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.699Z",
+      "at": "2026-12-02T00:21:25.824Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00341
+      "cost_usd": 0.003296
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.723Z",
+      "at": "2026-12-02T00:21:25.826Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.725Z",
+      "at": "2026-12-02T00:21:25.835Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.726Z",
+      "at": "2026-12-02T00:21:25.844Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-code-sign.md",
-    "description": "Describes the most common questions when about code-signing your Marketplace app for Business Central.",
-    "ms_date": "2025-10-08",
+    "description": "Find answers about signing Business Central apps for Marketplace, including certificate requirements, Azure Key Vault, and PFX signing.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 257,
+    "ai_usage": "ai-assisted",
+    "words": 306,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7a5a2f15f2b965786a3a8e3da4a1810e2b1fef878bfe3b8a6efb2e5a15715d77"
+  "output_hash": "80e5531408e6fcd0e1c60a3753a3ee494f83daa54a37f59d45a1ffb218d3d396"
 }

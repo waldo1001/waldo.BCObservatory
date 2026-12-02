@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-channels",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.075Z",
-      "blob": "546d67bd4a21214eb02d03e1fd4a9d6dea11544a",
-      "words": 326,
+      "at": "2026-12-02T00:21:15.195Z",
+      "blob": "e5e1eacc8e9cc624e76eadfeb07f600ca2e65159",
+      "words": 315,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.698Z",
+      "at": "2026-12-02T00:21:25.793Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00341
+      "cost_usd": 0.003438
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.714Z",
+      "at": "2026-12-02T00:21:25.794Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.718Z",
+      "at": "2026-12-02T00:21:25.796Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.721Z",
+      "at": "2026-12-02T00:21:25.797Z",
       "page": false
     }
   },
@@ -44,17 +44,19 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-channels.md",
-    "description": "Describes the most common questions about channels that you can use for questions and issues you might have when submitting your app to Marketplace for Business Central.",
+    "description": "Find the right support channel for Business Central Marketplace submissions, validation failures, app installation issues, and BcContainerHelper questions.",
     "ms_date": "2025-10-08",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 326,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 315,
+    "identifiers": [
+      "BcContainerHelper"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c6a965a53ce7a8ba1bb509f36e7f988b861291139f21a8a3250a4f1b8aa8596c"
+  "output_hash": "a6a1dbdc7eb02ad32b0a7d1f9db878ee9f45ffc9c144f2fd1202b5bb38a0d37a"
 }

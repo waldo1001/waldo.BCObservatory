@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-long-running-queries-using-event-log",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:25:01.451Z",
-      "blob": "32186a76e57a3076c64c4458deb3a17119243991",
-      "words": 358,
+      "at": "2026-12-02T00:20:18.098Z",
+      "blob": "3465165d0a4011d05e7b46450ba35f4f13317bf8",
+      "words": 357,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-19T00:25:06.429Z",
+      "at": "2026-12-02T00:20:44.407Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.003948
+      "objects": 3,
+      "cost_usd": 0.004433
     },
     "summarized": {
-      "at": "2026-11-19T00:25:06.431Z",
+      "at": "2026-12-02T00:20:44.408Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:25:06.432Z",
+      "at": "2026-12-02T00:20:44.409Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:25:06.433Z",
+      "at": "2026-12-02T00:20:44.410Z",
       "page": false
     }
   },
@@ -50,7 +50,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 358,
+    "words": 357,
     "identifiers": [
       "SqlLongRunningThreshold"
     ],
@@ -58,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "343f675c5c61909a4b663fef47544cbfe0a3beb772e16a3ba40a2d226d77995f"
+  "output_hash": "c96998b7190dccd80f2e3009376be669e0c28014bc48c29c973b8c30fb84745b"
 }

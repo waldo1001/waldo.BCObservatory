@@ -1,29 +1,32 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-app-identity.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity",
-  "title": "Marketplace App Identity FAQ",
-  "blob": "d852731541b3bfd4972948295b4b23b76985de49",
-  "summary": "Marketplace app identity FAQ covers when extensions can safely change their name, publisher, or App ID in Business Central, with specific version requirements and migration implications for Marketplace apps.",
+  "title": "Business Central Marketplace App Identity FAQ",
+  "blob": "b8c26370ab5f7009a17d09204cb390ff353749e4",
+  "summary": "This FAQ covers rules for changing app names, publishers, and app IDs when submitting extensions to Business Central Marketplace, including version requirements and data migration considerations.",
   "systems": [
     "development",
+    "integration",
     "administration"
   ],
   "topics": [
     "marketplace",
     "app identity",
-    "app submission",
     "extensions",
+    "app id",
+    "publisher",
     "versioning",
-    "publisher"
+    "dependencies"
   ],
   "objects": [],
   "features": [
     "app name changes",
     "publisher changes",
     "app ID management",
-    "extension dependencies",
-    "Marketplace submission",
-    "data migration"
+    "extension versioning",
+    "data migration",
+    "table movement between extensions",
+    "MovedTo and MovedFrom directives"
   ],
   "versions": [
     "2021 release wave 2",
@@ -35,7 +38,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003432,
+      "cost_usd": 0.00357,
       "pages_in_call": 1
     }
   ]

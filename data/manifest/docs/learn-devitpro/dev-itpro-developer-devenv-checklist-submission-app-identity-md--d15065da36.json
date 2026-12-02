@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Marketplace App Identity FAQ",
+  "title": "Business Central Marketplace App Identity FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-15T00:26:10.738Z",
-      "blob": "d852731541b3bfd4972948295b4b23b76985de49",
-      "words": 532,
+      "at": "2026-12-02T00:20:59.610Z",
+      "blob": "b8c26370ab5f7009a17d09204cb390ff353749e4",
+      "words": 550,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-15T00:26:14.861Z",
+      "at": "2026-12-02T00:21:17.355Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003432
+      "cost_usd": 0.00357
     },
     "summarized": {
-      "at": "2026-10-15T00:26:14.863Z",
+      "at": "2026-12-02T00:21:17.357Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-15T00:26:14.865Z",
+      "at": "2026-12-02T00:21:17.358Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-15T00:26:14.866Z",
+      "at": "2026-12-02T00:21:17.359Z",
       "page": false
     }
   },
@@ -44,17 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-app-identity.md",
-    "description": "Describes the most common questions about app identity in your Marketplace app for Business Central.",
-    "ms_date": "2025-10-08",
+    "description": "Learn how to rename Marketplace apps, change publishers, and manage app IDs and dependencies when submitting extensions for Business Central.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 532,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 550,
+    "identifiers": [
+      "MovedTo",
+      "MovedFrom"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c15b23d4a2c22f49c06dc3a7f0cc296ebce7e7af36d9c60eddfcf6d85df83b6d"
+  "output_hash": "4b07d3eb47e0c7c3569b86370b34ff573c8ebfe63d1126c60c04d4f42ede5547"
 }

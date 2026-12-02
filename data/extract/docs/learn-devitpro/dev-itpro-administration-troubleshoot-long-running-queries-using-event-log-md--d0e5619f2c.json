@@ -2,29 +2,42 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/troubleshoot-long-running-queries-using-event-log.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-long-running-queries-using-event-log",
   "title": "Using Event Log to Monitor Long-Running SQL Queries",
-  "blob": "32186a76e57a3076c64c4458deb3a17119243991",
-  "summary": "Using Event Log to monitor long-running SQL queries in Business Central by checking Windows Event Viewer or Application and Services Logs, with configurable threshold settings and AL call stack information to identify optimization candidates.",
+  "blob": "3465165d0a4011d05e7b46450ba35f4f13317bf8",
+  "summary": "Using Event Viewer to monitor and identify long-running SQL queries in Business Central by examining the Application log for queries exceeding the SqlLongRunningThreshold setting (default 750 milliseconds). Includes AL call stack information to help determine what caused performance delays.",
   "systems": [
-    "platform",
     "administration",
+    "platform",
     "development"
   ],
   "topics": [
+    "performance",
+    "troubleshooting",
     "sql queries",
     "event log",
-    "performance monitoring",
-    "troubleshooting",
-    "long-running queries",
-    "event viewer"
+    "al call stack",
+    "monitoring"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Calendar Event Mangement"
+    },
+    {
+      "type": "table",
+      "name": "Calendar Event"
+    },
+    {
+      "type": "codeunit",
+      "name": "Create Telemetry Cal. Events"
+    }
+  ],
   "features": [
     "Event Viewer logging",
+    "long-running query detection",
     "SqlLongRunningThreshold setting",
-    "AL call stack",
-    "Windows Logs",
-    "Applications and Services Logs",
-    "query execution monitoring"
+    "AL call stack tracing",
+    "performance analysis",
+    "SQL statement identification"
   ],
   "versions": [],
   "parts": 1,
@@ -33,7 +46,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003948,
+      "cost_usd": 0.004433,
       "pages_in_call": 1
     }
   ]

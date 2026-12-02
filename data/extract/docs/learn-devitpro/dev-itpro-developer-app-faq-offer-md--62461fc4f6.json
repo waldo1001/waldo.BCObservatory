@@ -1,29 +1,30 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/app-faq-offer.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer",
-  "title": "FAQ about managing and submitting your Business Central offer",
-  "blob": "ec85d5a63de294f42e186c522114ae1e8837ecde",
-  "summary": "FAQ addressing common questions about managing Business Central app offers in Partner Center, including the validation process, review and publish workflows, and technical validation requirements.",
+  "title": "Manage and Submit Business Central Offers FAQ",
+  "blob": "ac84566208d88e14a0c7de7cfc90a357f3b55598",
+  "summary": "FAQ covering Business Central app submission and publication in Partner Center, including Go Live approval, Review and Publish workflows, and validation requirements for marketplace offers.",
   "systems": [
     "development",
-    "administration"
+    "platform"
   ],
   "topics": [
-    "faq",
     "app submission",
     "partner center",
     "marketplace",
+    "publishing",
     "validation",
-    "app lifecycle",
     "offer management"
   ],
   "objects": [],
   "features": [
     "Go Live button",
-    "Review and publish button",
-    "technical validation",
-    "validation queue",
-    "marketing changes"
+    "Publisher signoff",
+    "Review and publish",
+    "Technical validation",
+    "Preview version publication",
+    "Marketing changes",
+    "Target countries/regions"
   ],
   "versions": [],
   "parts": 1,
@@ -32,7 +33,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.002872,
+      "cost_usd": 0.003094,
       "pages_in_call": 1
     }
   ]

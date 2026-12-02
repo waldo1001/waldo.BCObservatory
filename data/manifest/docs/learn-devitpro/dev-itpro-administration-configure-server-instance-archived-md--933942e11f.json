@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T14:22:46.836Z",
+      "at": "2026-12-02T00:20:24.524Z",
       "prompt": "extract-docs@1",
       "parts": 2,
       "objects": 0,
-      "cost_usd": 0.067206
+      "cost_usd": 0.079995
     },
     "summarized": {
-      "at": "2026-10-06T14:22:46.840Z",
+      "at": "2026-12-02T00:20:24.526Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T14:22:46.840Z",
+      "at": "2026-12-02T00:20:24.527Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T14:22:46.840Z",
+      "at": "2026-12-02T00:20:24.528Z",
       "page": false
     }
   },
@@ -72,5 +72,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4c3f6b2d25d31c03f1145d0746017d26519aa8b8"
+  "output_hash": "381cbe86a2a374b383ec1ef76d2192fc4014c6504bcb361437593332efdb3ea0"
 }

@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:31:27.842Z",
+      "at": "2026-12-02T00:20:44.418Z",
       "prompt": "extract-docs@1",
-      "parts": 4,
-      "objects": 0,
-      "cost_usd": 0.113573
+      "parts": 2,
+      "objects": 3,
+      "cost_usd": 0.073644
     },
     "summarized": {
-      "at": "2026-10-06T13:31:27.862Z",
+      "at": "2026-12-02T00:20:44.420Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:31:27.862Z",
+      "at": "2026-12-02T00:20:44.421Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:31:27.862Z",
+      "at": "2026-12-02T00:20:44.422Z",
       "page": false
     }
   },
@@ -75,5 +75,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "69d7f15a153bfba7c95e6fc3f9ebe5041232603a"
+  "output_hash": "c325872e76a94a2ab12af60bc991b5a2d43ade0c2aef666af845b1942d4e8e9c"
 }

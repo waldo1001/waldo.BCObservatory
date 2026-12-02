@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "FAQ about managing and submitting your Business Central offer",
+  "title": "Manage and Submit Business Central Offers FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-offer",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:16:13.065Z",
-      "blob": "ec85d5a63de294f42e186c522114ae1e8837ecde",
-      "words": 215,
+      "at": "2026-12-02T00:20:57.646Z",
+      "blob": "ac84566208d88e14a0c7de7cfc90a357f3b55598",
+      "words": 282,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:16:16.453Z",
+      "at": "2026-12-02T00:21:16.391Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.002872
+      "cost_usd": 0.003094
     },
     "summarized": {
-      "at": "2026-11-10T00:16:16.454Z",
+      "at": "2026-12-02T00:21:16.393Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:16:16.455Z",
+      "at": "2026-12-02T00:21:16.394Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:16:16.456Z",
+      "at": "2026-12-02T00:21:16.395Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/app-faq-offer.md",
-    "description": "Get answers to some of your questions about managing an offer in Partner Center when you build an app for Dynamics 365 Business Central",
-    "ms_date": "2023-12-27",
+    "description": "Learn how to submit and publish Business Central offers in Partner Center, update Marketplace listings, and monitor technical validation results.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 215,
+    "ai_usage": "ai-assisted",
+    "words": 282,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e0d377079ef25aa1aaed4ef83a73fadb6357a8e99b7abd6fe5e8e57458b5ba0c"
+  "output_hash": "8fc0bdae84235e276b6193e495caed67a7f86ca11a1ac8ff2aeadc4eb9a44d63"
 }
