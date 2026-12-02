@@ -6,10 +6,35 @@
   "title": "Group Business Skill content actions under Actions",
   "url": "https://github.com/microsoft/BCApps/pull/14665",
   "published_at": "2026-12-01T14:35:57Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:17:13.573Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-02T00:17:21.892Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003371
+    },
+    "linked": {
+      "at": "2026-12-02T00:17:22.114Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-02T00:17:22.122Z",
+      "path": "content/changes/bcapps/14665.md"
     }
   },
   "input_hash": "a9670b603ea9016985ac8f94af4a4c7bb44f3d7f:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "group business skill content actions under actions"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3de2d37bf56eb21548dc61b64a7cd09899b79a869795b546741aaf4390589171"
 }

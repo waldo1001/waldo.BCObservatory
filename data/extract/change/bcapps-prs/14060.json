@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14060",
+  "number": 14060,
+  "title": "[Shopify] Automatically move negative exchange lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration",
+    "platform"
+  ],
+  "summary": "Shopify shop configurations now offer an option to automatically move negative exchange lines from return orders into separate sales documents (orders or invoices) before release, with rollback protection and enhanced warning handling.",
+  "key_points": [
+    "New shop-level setting 'Move Negative Lines To' with options: Do Not Move (default), Sales Order, or Sales Invoice",
+    "Automatic movement applies when processing Shopify exchanges, reusing standard copy routines while preserving Shopify identifiers and links",
+    "Existing Auto Release toggle controls both the original return document and its auto-generated replacement",
+    "Enhanced error handling with rollback: blocked entities raise original errors to prevent partial completion",
+    "Overload added to Copy Document Mgt codeunit and propagated across all localization layers (ES, IT, NA, NL, RU, W1)"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "sales"
+  ],
+  "quote": "Automatic movement applies to sales return orders and reuses the standard move routine before release, preserving Shopify identifiers and document links.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004877,
+    "changes_in_call": 1
+  }
+}

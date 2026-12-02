@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.711Z",
+      "at": "2026-12-02T00:17:15.978Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00341
+      "cost_usd": 0.013164
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.753Z",
+      "at": "2026-12-02T00:17:15.979Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.754Z",
+      "at": "2026-12-02T00:17:15.980Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.755Z",
+      "at": "2026-12-02T00:17:15.981Z",
       "page": false
     }
   },
@@ -56,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "9d3a88b1358516350f1f6586410be2b0b57fe3cd"
+  "output_hash": "8a913e4417387d531b4ca8fb287c479b487573bd77ecd156a044b2d1c3ff7772"
 }

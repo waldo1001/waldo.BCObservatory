@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14665,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14665",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-01T14:35:57Z",
+  "merge_commit_sha": "a9670b603ea9016985ac8f94af4a4c7bb44f3d7f",
+  "author": "nikolakukrika",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Group Business Skill content actions under Actions",
+  "body_hash": "a180d62cbdec55b8639da40e480d72843961a2fcde0e773c5a8bc9c6cd927a05",
+  "fixes_issues": [],
+  "work_items": [
+    656445
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkillContentPart.Page.al",
+      "status": "modified",
+      "additions": 34,
+      "deletions": 29,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 34,
+    "deletions": 29,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkillContentPart.Page.al",
+        "status": "modified",
+        "key": "page/4163",
+        "type": "page",
+        "id": 4163,
+        "name": "Business Skill Content Part",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4163"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

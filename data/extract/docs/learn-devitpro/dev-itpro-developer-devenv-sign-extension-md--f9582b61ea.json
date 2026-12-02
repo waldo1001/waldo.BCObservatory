@@ -1,30 +1,33 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-sign-extension.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sign-extension",
-  "title": "Sign an app package file",
-  "blob": "c6fb2009af492f82aa43311a602defedd6a4bcb4",
-  "summary": "Sign an app package file explains code signing for Business Central extensions using Azure Key Vault (for certificates issued after June 1, 2023) or PFX files, including certificate requirements, signing procedures with the dotnet sign tool, and self-signed certificate creation for local testing.",
+  "title": "Sign an App Package File for Business Central",
+  "blob": "bae68ca05b7efd85617d241d79d272b8496fbbd3",
+  "summary": "Code signing for Business Central app packages verifies the author and file integrity. The page documents signing methods using Azure Key Vault or PFX files, certificate requirements for Marketplace submission, and self-signed certificate creation for testing.",
   "systems": [
     "development",
-    "platform"
+    "platform",
+    "integration"
   ],
   "topics": [
     "code signing",
-    "certificate management",
-    "azure key vault",
     "app package",
-    "authenticode",
-    "signtool"
+    "certificate",
+    "azure key vault",
+    "pfx file",
+    "marketplace",
+    "security"
   ],
   "objects": [],
   "features": [
     "Azure Key Vault signing",
     "PFX file signing",
-    "Hardware Security Modules",
-    "self-signed certificates",
-    "time stamping",
-    "managed identity",
-    "service principal"
+    "Self-signed certificates",
+    "Time stamping",
+    "Managed identity authentication",
+    "Service principal authentication",
+    "SignTool verification",
+    "Hardware-protected keys"
   ],
   "versions": [],
   "parts": 1,
@@ -33,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.007028,
-      "pages_in_call": 7
+      "cost_usd": 0.010072,
+      "pages_in_call": 1
     }
   ]
 }

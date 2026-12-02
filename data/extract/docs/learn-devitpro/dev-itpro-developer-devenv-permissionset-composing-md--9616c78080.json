@@ -2,23 +2,34 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-permissionset-composing.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-composing",
   "title": "Composing Permission Sets from Other Permission Sets",
-  "blob": "07a99254ca4dc60d5dcfc3deff260a2c8b9587bc",
-  "summary": "Composing permission sets allows developers to create hierarchical permission structures using included and excluded permission sets to efficiently manage permissions across Business Central objects.",
+  "blob": "3db136f07ae571c94a1d8fcc06285d45ddd9db08",
+  "summary": "Permission sets define access levels to data and objects in Business Central. AL-based permission sets can be composed hierarchically using IncludedPermissionSets and ExcludedPermissionSets properties for easier maintenance and reusability.",
   "systems": [
     "administration",
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
-    "permissions",
     "permission sets",
     "access control",
-    "al objects",
-    "permission hierarchy"
+    "al development",
+    "permissions",
+    "security",
+    "composing",
+    "hierarchical"
   ],
   "objects": [
     {
       "type": "permissionset",
       "name": "Sales Person"
+    },
+    {
+      "type": "permissionset",
+      "name": "MyPermissionSet"
+    },
+    {
+      "type": "permissionset",
+      "name": "MyPermissionSet2"
     }
   ],
   "features": [
@@ -26,8 +37,10 @@
     "ExcludedPermissionSets property",
     "Permissions property",
     "Assignable property",
-    "permission composition",
-    "hierarchical structure"
+    "RIMD access levels",
+    "Hierarchical permission structure",
+    "View all permissions action",
+    "Permission set extension object"
   ],
   "versions": [],
   "parts": 1,
@@ -36,8 +49,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.009091,
-      "pages_in_call": 5
+      "cost_usd": 0.005483,
+      "pages_in_call": 1
     }
   ]
 }

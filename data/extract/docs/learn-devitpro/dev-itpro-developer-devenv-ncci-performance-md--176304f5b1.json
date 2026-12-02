@@ -2,25 +2,27 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-ncci-performance.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance",
   "title": "Nonclustered Columnstore Indexes (NCCI) and Performance",
-  "blob": "7d014af163c30597b68d11c1ccf5b16cafd43438",
-  "summary": "Examines performance factors for nonclustered columnstore indexes (NCCIs) including necessity, field selection, and SIFT index comparison. Emphasizes testing after NCCI structure changes.",
+  "blob": "edd1fa3ca84b9636889bbb96c1d032986bfc9a03",
+  "summary": "Nonclustered columnstore indexes (NCCI) are index structures for optimizing query performance in Business Central. This page guides developers on evaluating NCCI effectiveness, considering performance trade-offs, and testing workload impacts before configuration changes.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
-    "nccis",
-    "performance",
+    "nonclustered columnstore indexes",
+    "ncci",
+    "query performance",
+    "index configuration",
     "sift indexes",
-    "field indexing",
-    "testing"
+    "performance tuning"
   ],
   "objects": [],
   "features": [
-    "NCCI necessity assessment",
-    "field selection",
-    "SIFT index disabling",
-    "performance testing"
+    "NCCI evaluation",
+    "SIFT index configuration",
+    "Query performance analysis",
+    "Aggregation optimization",
+    "Performance regression testing"
   ],
   "versions": [],
   "parts": 1,
@@ -29,8 +31,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003206,
-      "pages_in_call": 7
+      "cost_usd": 0.003167,
+      "pages_in_call": 1
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14665",
+  "number": 14665,
+  "title": "Group Business Skill content actions under Actions",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Business Skill Content Part page now groups View history and Download content actions under an Actions menu, keeping them available without appearing as separate prominent actions.",
+  "key_points": [
+    "View history and Download content actions grouped under Actions menu",
+    "Action identifiers, captions, visibility conditions, and handlers preserved",
+    "Presentation-only change with no schema or public API impact",
+    "Reduces visual clutter while maintaining functionality"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Group View history and Download content under an Actions menu in the Business Skill Content Part.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003371,
+    "changes_in_call": 1
+  }
+}

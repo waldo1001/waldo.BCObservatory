@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14282",
+  "number": 14282,
+  "title": "[Shopify] Check staff access independently of plan detection",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify connector now checks staff member access independently through API queries instead of relying solely on plan detection, preventing import failures when Shopify denies access despite showing Advanced plan status.",
+  "key_points": [
+    "New Boolean field 'Can Access Staff Members' tracks actual staff access permission separately from plan type",
+    "Staff access verified via GraphQL query whenever shop settings are refreshed, only for eligible plans",
+    "Order queries, salesperson mapping, and staff sync now use the new flag instead of plan-based detection",
+    "Plan type flag and B2B catalog behavior remain unchanged for backward compatibility",
+    "Upgrade seeds the new field from existing plan flag; no network calls during upgrade process"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004645,
+    "changes_in_call": 1
+  }
+}

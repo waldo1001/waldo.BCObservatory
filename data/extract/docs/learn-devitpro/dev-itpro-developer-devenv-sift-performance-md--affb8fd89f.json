@@ -1,27 +1,41 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-sift-performance.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance",
-  "title": "SIFT and Performance",
-  "blob": "93f393ffc154e7d9d777e219f8adb4a42d89a242",
-  "summary": "SIFT and Performance covers factors affecting performance when using SumIndexField indexes, including optimal design, field positioning, maintenance costs, and the MaintainSIFTIndex property.",
+  "title": "SIFT Index Performance and Maintenance",
+  "blob": "4b392c1e45eec38ec692da5ebc354aae20c21483",
+  "summary": "SIFT indexes speed up aggregate queries by calculating sums on demand, but each maintained index adds update costs and potential locking conflicts. Design SIFT keys and fields based on query filters and balance the benefits against maintenance costs for your table size and workload.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
-    "sift performance",
-    "index optimization",
-    "sumindexfield",
-    "database tuning",
-    "query optimization"
+    "sift",
+    "indexes",
+    "performance",
+    "aggregate queries",
+    "flowfields",
+    "maintenance",
+    "database optimization"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "other",
+      "name": "MaintainSIFTIndex property"
+    },
+    {
+      "type": "other",
+      "name": "Record.CalcFields method"
+    }
+  ],
   "features": [
+    "SIFT index design",
+    "Aggregate query optimization",
+    "Key field selection",
     "MaintainSIFTIndex property",
-    "index design",
-    "field positioning",
-    "SIFT maintenance",
-    "performance testing"
+    "Cost-benefit analysis",
+    "Count and Average FlowField calculations",
+    "Locking conflict management",
+    "Index maintenance tuning"
   ],
   "versions": [],
   "parts": 1,
@@ -30,8 +44,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.002967,
-      "pages_in_call": 8
+      "cost_usd": 0.003988,
+      "pages_in_call": 1
     }
   ]
 }

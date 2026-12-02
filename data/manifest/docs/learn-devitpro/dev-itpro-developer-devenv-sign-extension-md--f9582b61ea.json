@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Sign an app package file",
+  "title": "Sign an App Package File for Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sign-extension",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.138Z",
-      "blob": "c6fb2009af492f82aa43311a602defedd6a4bcb4",
-      "words": 1199,
+      "at": "2026-12-02T00:17:38.596Z",
+      "blob": "bae68ca05b7efd85617d241d79d272b8496fbbd3",
+      "words": 1156,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:48.534Z",
+      "at": "2026-12-02T00:17:47.891Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.007028
+      "cost_usd": 0.010072
     },
     "summarized": {
-      "at": "2026-10-06T18:48:48.555Z",
+      "at": "2026-12-02T00:17:53.357Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:48.556Z",
+      "at": "2026-12-02T00:17:53.359Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:48.557Z",
+      "at": "2026-12-02T00:17:53.360Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-sign-extension.md",
-    "description": "This article explains how to sign an AL app package file with a pfx file or with Azure Key Vault.",
-    "ms_date": "2025-04-11",
+    "description": "Sign Business Central AL app packages with Azure Key Vault or a PFX certificate, review signing prerequisites, and check package signatures.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1199,
+    "ai_usage": "ai-assisted",
+    "words": 1156,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "b81d978ce7c49b91461340335f40e1bb9ef3e130dcfe7a82459b16583af1ca71"
+  "output_hash": "64cf897fefc5f34387f816f17f7c70a94ddca4a4d6765ec2f8d1438d8359d3df"
 }

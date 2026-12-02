@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Publishing a code-customized Base Application",
+  "title": "Publishing a Code-Customized Base Application",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publish-code-customization",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.822Z",
-      "blob": "2340ef191c41b52d36d695576a4746a44a82f8c8",
-      "words": 743,
+      "at": "2026-12-02T00:17:26.814Z",
+      "blob": "b373c4012c5c990deac0f7d7c97966e8b2cb43c9",
+      "words": 786,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:36:25.043Z",
+      "at": "2026-12-02T00:17:36.452Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.006418
+      "objects": 1,
+      "cost_usd": 0.005122
     },
     "summarized": {
-      "at": "2026-10-06T19:36:25.053Z",
+      "at": "2026-12-02T00:17:36.453Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:36:25.054Z",
+      "at": "2026-12-02T00:17:36.454Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:36:25.055Z",
+      "at": "2026-12-02T00:17:36.456Z",
       "page": false
     }
   },
@@ -44,19 +44,21 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-publish-code-customization.md",
-    "description": "Description of the process of publishing a code customization for Dynamics 365 Business Central on-prem.",
-    "ms_date": "2021-04-01",
+    "description": "Publish a code-customized Base Application for Business Central on-premises, configure development settings, and manage dependent extensions.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 743,
+    "ai_usage": "ai-assisted",
+    "words": 786,
     "identifiers": [
-      "OnPrem"
+      "OnPrem",
+      "ExtensionAllowedTargetLevel",
+      "DeveloperServicesEnabled"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ca09e9cc4fdd965da0bc5e2197336cbc6e4b121e039c19b0a47b7be39a9a0dbd"
+  "output_hash": "088af8576f945b40e432f7fc0c248a6beb6f11038fd288f7d2c80a8dc0668fce"
 }

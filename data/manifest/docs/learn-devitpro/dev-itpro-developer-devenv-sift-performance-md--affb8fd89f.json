@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "SIFT and Performance",
+  "title": "SIFT Index Performance and Maintenance",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.512Z",
-      "blob": "93f393ffc154e7d9d777e219f8adb4a42d89a242",
-      "words": 422,
+      "at": "2026-12-02T00:17:37.481Z",
+      "blob": "4b392c1e45eec38ec692da5ebc354aae20c21483",
+      "words": 367,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:42.008Z",
+      "at": "2026-12-02T00:17:45.799Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.002967
+      "objects": 2,
+      "cost_usd": 0.003988
     },
     "summarized": {
-      "at": "2026-10-06T19:38:43.850Z",
+      "at": "2026-12-02T00:17:45.800Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:43.851Z",
+      "at": "2026-12-02T00:17:45.801Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:43.852Z",
+      "at": "2026-12-02T00:17:45.802Z",
       "page": false
     }
   },
@@ -44,17 +44,19 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-sift-performance.md",
-    "description": "This article looks at the factors you must take into consideration when you deal with SIFT and performance.",
-    "ms_date": "2021-04-01",
-    "ms_topic": "article",
+    "description": "Plan SIFT indexes to balance fast FlowField calculations against write costs, choose useful key fields, and test the performance of your changes.",
+    "ms_date": "2026-11-27",
+    "ms_topic": "conceptual",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 422,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 367,
+    "identifiers": [
+      "MaintainSIFTIndex"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ec610e6f70daee1a74c083c7c21debbce028c77a6b3883b9d4f30daf0ff7c609"
+  "output_hash": "235c3f673de9a464ebf8db96cea7d42b41aecff1b13d49954163fd36dc068a34"
 }

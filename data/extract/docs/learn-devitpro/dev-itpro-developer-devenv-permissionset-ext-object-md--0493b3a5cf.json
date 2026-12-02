@@ -2,29 +2,31 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-permissionset-ext-object.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-ext-object",
   "title": "Permission Set Extension Object",
-  "blob": "58e5db9231cbb70ddb3dedc8a47eb37c13bb2c0d",
-  "summary": "Permission set extension objects add permissions to existing permission sets in extensions, enabling automatic permission assignment when extensions are installed.",
+  "blob": "45e8bbd42798f93e8a9269bf3c5e5cce706d1a19",
+  "summary": "Permission set extension objects add permissions to existing permission sets in Business Central extensions. They enable automatic permission assignment when extensions are installed and removal when uninstalled.",
   "systems": [
     "development",
     "administration"
   ],
   "topics": [
-    "permissions",
+    "permission sets",
     "extensions",
-    "security",
-    "permission sets"
+    "al development",
+    "access control",
+    "security"
   ],
   "objects": [
     {
       "type": "permissionset",
-      "name": "Sales Person"
+      "name": "Extended Sales Doc"
     }
   ],
   "features": [
-    "permission set extensions",
+    "permission set extension object",
     "additive permissions",
     "elevated privileges",
-    "extension install"
+    "extension installation",
+    "permission assignment automation"
   ],
   "versions": [],
   "parts": 1,
@@ -33,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003046,
-      "pages_in_call": 8
+      "cost_usd": 0.003374,
+      "pages_in_call": 1
     }
   ]
 }

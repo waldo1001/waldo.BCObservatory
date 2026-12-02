@@ -1,11 +1,12 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-publish-code-customization.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publish-code-customization",
-  "title": "Publishing a code-customized Base Application",
-  "blob": "2340ef191c41b52d36d695576a4746a44a82f8c8",
-  "summary": "Describes how to customize and publish the Base Application code for Business Central on-premises, including configuration, licensing, and PowerShell commands to uninstall and unpublish extensions.",
+  "title": "Publishing a Code-Customized Base Application",
+  "blob": "b373c4012c5c990deac0f7d7c97966e8b2cb43c9",
+  "summary": "Publishing a code-customized Base Application describes the steps to customize and publish Base Application code for Business Central on-premises, including prerequisites, configuration, and uninstall procedures.",
   "systems": [
     "development",
+    "platform",
     "administration"
   ],
   "topics": [
@@ -13,24 +14,35 @@
     "code customization",
     "publishing",
     "on-premises",
-    "powershell"
+    "visual studio code",
+    "al language"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Customer Card"
+    }
+  ],
   "features": [
-    "code customization",
-    "extension publishing",
+    "Base Application source",
+    "AL Language extension",
     "launch.json configuration",
-    "symbol download"
+    "Symbol download",
+    "assembly probing paths",
+    "PowerShell deployment"
   ],
-  "versions": [],
+  "versions": [
+    "version 21",
+    "version 170"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.006418,
-      "pages_in_call": 7
+      "cost_usd": 0.005122,
+      "pages_in_call": 1
     }
   ]
 }

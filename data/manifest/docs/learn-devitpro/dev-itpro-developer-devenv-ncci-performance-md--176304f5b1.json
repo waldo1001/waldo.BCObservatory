@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-ncci-performance",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.407Z",
-      "blob": "7d014af163c30597b68d11c1ccf5b16cafd43438",
-      "words": 146,
+      "at": "2026-12-02T00:17:10.311Z",
+      "blob": "edd1fa3ca84b9636889bbb96c1d032986bfc9a03",
+      "words": 148,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:18.941Z",
+      "at": "2026-12-02T00:17:22.130Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003206
+      "cost_usd": 0.003167
     },
     "summarized": {
-      "at": "2026-10-06T19:38:20.714Z",
+      "at": "2026-12-02T00:17:22.131Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:20.715Z",
+      "at": "2026-12-02T00:17:22.132Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:20.716Z",
+      "at": "2026-12-02T00:17:22.133Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-ncci-performance.md",
-    "description": "This article looks at the factors you must take into consideration when you deal with nonclustered columnstore indexes and performance.",
-    "ms_date": "2022-01-28",
+    "description": "Evaluate nonclustered columnstore index performance in Business Central, choose indexed fields, and test the tradeoffs before replacing SIFT indexes.",
+    "ms_date": "2026-11-30",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 146,
+    "ai_usage": "ai-assisted",
+    "words": 148,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e1feeccaa33c2691c575118819e97069ab0b17e79bf7197e6806fe271b551c91"
+  "output_hash": "c727bdc855f89c84774374f5d2580267a97093b9a4f998a64906875b00bf961b"
 }

@@ -1,0 +1,43 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14668,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14668",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-01T11:02:51Z",
+  "merge_commit_sha": "cff78a2e0a6b57b26c86b262bcad5ea99236c702",
+  "author": "nikolakukrika",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Repair Custom Agent fixtures and restore Incoming Documents test coverage",
+  "body_hash": "084b5b8a40e98be46ac89efa1d30439ce548a2937a954c9bb1f5541217b72121",
+  "fixes_issues": [
+    14667
+  ],
+  "work_items": [
+    660454,
+    661134
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 6,
+    "additions": 74,
+    "deletions": 6,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

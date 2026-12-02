@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Test pages",
+  "title": "Test Pages for Automated Business Central Tests",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-pages",
   "published_at": "2026-12-01T10:12:43.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.539Z",
-      "blob": "38469745f599e559d1beb65b9b063bfb454dfc12",
-      "words": 621,
+      "at": "2026-12-02T00:17:38.608Z",
+      "blob": "c81d2a37d028dd7cc723735dcb71a6ef53bc156a",
+      "words": 645,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:50.069Z",
+      "at": "2026-12-02T00:17:54.098Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 5,
-      "cost_usd": 0.005417
+      "cost_usd": 0.005174
     },
     "summarized": {
-      "at": "2026-10-06T19:38:51.830Z",
+      "at": "2026-12-02T00:17:54.099Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:51.831Z",
+      "at": "2026-12-02T00:17:54.100Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:51.832Z",
+      "at": "2026-12-02T00:17:54.101Z",
       "page": false
     }
   },
@@ -44,20 +44,30 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-testing-pages.md",
-    "description": "This article explains the Test pages, their purpose and use.",
-    "ms_date": "2022-08-12",
+    "description": "Use test pages in AL to automate Business Central page interactions, access fields and parts, filter records, invoke actions, and navigate data.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 621,
+    "ai_usage": "ai-assisted",
+    "words": 645,
     "identifiers": [
+      "TestPage",
+      "PageHandler",
+      "ModalPageHandler",
+      "HandlerFunctions",
+      "AutoRollback",
+      "AutoCommit",
       "CustomerCard",
-      "CustNo"
+      "CustNo",
+      "SalesHistSelltoFactBox",
+      "CustomerList",
+      "GoToRecord",
+      "GoToKey"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "199296e881ca2d599244a19c9de71bcea2a9022b222105e0972842065b83904a"
+  "output_hash": "daffed95978aae2d2827a9a5082686b6c794d44b85a2f9fe269dcb03a198e53d"
 }

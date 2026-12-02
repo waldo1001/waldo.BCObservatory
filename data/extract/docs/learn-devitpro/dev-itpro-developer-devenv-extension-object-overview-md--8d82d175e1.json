@@ -1,56 +1,67 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-extension-object-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-object-overview",
-  "title": "Extension objects overview",
-  "blob": "17ce058971cf3e565aa9eea908e591447ada35e7",
-  "summary": "Extension objects provide ways to extend base application functionality by adding fields, actions, layout to existing tables, pages, reports, and enum values using table extension, page extension, report extension, enum extension, and permission set extension objects.",
+  "title": "Extension Objects Overview in AL",
+  "blob": "0ff9fac0fe8cfebaf55c69843e28cf345baf644d",
+  "summary": "Extension objects overview covers how to extend base application functionality in Business Central by adding fields, actions, layouts, and other properties to existing tables, pages, reports, enums, and permission sets.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
-    "extensions",
-    "extensibility",
-    "objects",
-    "al"
+    "extension objects",
+    "al development",
+    "table extension",
+    "page extension",
+    "report extension",
+    "enum extension",
+    "permission set extension"
   ],
   "objects": [
     {
       "type": "other",
-      "name": "Table extension"
+      "name": "table extension"
     },
     {
       "type": "other",
-      "name": "Page extension"
+      "name": "page extension"
     },
     {
       "type": "other",
-      "name": "Report extension"
+      "name": "report extension"
     },
     {
       "type": "other",
-      "name": "Enum extension"
+      "name": "enum extension"
     },
     {
-      "type": "permissionset",
-      "name": "Permission set extension"
+      "type": "other",
+      "name": "permission set extension"
+    },
+    {
+      "type": "other",
+      "name": "profile extension"
     }
   ],
   "features": [
-    "extensible property",
+    "extensible enums",
     "table extensions",
     "page extensions",
     "report extensions",
-    "enum extensions"
+    "permission set extensions",
+    "profile extensions"
   ],
-  "versions": [],
+  "versions": [
+    "runtime 14.0"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00538,
-      "pages_in_call": 8
+      "cost_usd": 0.003696,
+      "pages_in_call": 1
     }
   ]
 }

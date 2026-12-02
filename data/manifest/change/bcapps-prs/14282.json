@@ -6,10 +6,35 @@
   "title": "[Shopify] Check staff access independently of plan detection",
   "url": "https://github.com/microsoft/BCApps/pull/14282",
   "published_at": "2026-12-01T12:16:45Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-02T00:17:27.879Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 7,
+      "objects": 7,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-02T00:17:35.433Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004645
+    },
+    "linked": {
+      "at": "2026-12-02T00:17:35.701Z",
+      "objects": 7,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-02T00:17:35.711Z",
+      "path": "content/changes/bcapps/14282.md"
     }
   },
   "input_hash": "bdb06928d5d32a2804280ff75e57ec9143bbc8f4:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "shopify check staff access independently of plan detection"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3709c731c83e8a437b83dd71206e8ed77dc629ae842bbe4da508b584dedb237e"
 }
