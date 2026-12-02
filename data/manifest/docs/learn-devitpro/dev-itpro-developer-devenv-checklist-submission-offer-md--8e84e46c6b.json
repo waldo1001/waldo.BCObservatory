@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.093Z",
-      "blob": "77305988ca3cd2f33f073c00e2b230b7cf1ee2fd",
-      "words": 429,
+      "at": "2026-12-02T00:21:26.590Z",
+      "blob": "89205168f377dafa35ccf6c8cb5b6a912547e028",
+      "words": 481,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.704Z",
+      "at": "2026-12-02T00:21:32.632Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00341
+      "cost_usd": 0.003699
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.736Z",
+      "at": "2026-12-02T00:21:32.634Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.737Z",
+      "at": "2026-12-02T00:21:32.635Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.738Z",
+      "at": "2026-12-02T00:21:32.637Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-offer.md",
-    "description": "Describes the most common questions about Marketplace app offers for Business Central.",
-    "ms_date": "2025-10-08",
+    "description": "Find answers about Business Central Marketplace package types, app identity, automated submissions, and installation for Contact me listings.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 429,
+    "ai_usage": "ai-assisted",
+    "words": 481,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "69b00073244291d54c86c056b58de99051a203018f31f11a8b0c32d9784bf146"
+  "output_hash": "617fcf9b95d8dad5d8d777f8f2f6930fb052cbc575547e9eedc276684119bfa9"
 }

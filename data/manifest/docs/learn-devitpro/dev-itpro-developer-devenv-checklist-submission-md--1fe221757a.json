@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Technical validation checklist",
+  "title": "Technical Validation Checklist",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:22.591Z",
-      "blob": "ecd74c3c7442f9ad3c1f67d599241af2056736c2",
-      "words": 2441,
+      "at": "2026-12-02T00:21:26.634Z",
+      "blob": "e7300edb19c7d4e95599b7ff8b1ea3d3f0225074",
+      "words": 2486,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T16:15:00.222Z",
+      "at": "2026-12-02T00:21:33.393Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0
+      "objects": 3,
+      "cost_usd": 0.013372
     },
     "summarized": {
-      "at": "2026-10-06T16:15:00.235Z",
+      "at": "2026-12-02T00:21:33.394Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T16:15:00.236Z",
+      "at": "2026-12-02T00:21:33.395Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T16:15:00.237Z",
+      "at": "2026-12-02T00:21:33.397Z",
       "page": false
     }
   },
@@ -44,20 +44,25 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission.md",
-    "description": "Describes the steps you must go through to successfully submit your app to Marketplace using AppSourceCop for Business Central.",
-    "ms_date": "2025-01-30",
+    "description": "Check technical requirements and validate your Business Central extension with AppSourceCop and BcContainerHelper before submitting it to Marketplace.",
+    "ms_date": "2026-11-27",
     "ms_topic": "checklist",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 2441,
+    "ai_usage": "ai-assisted",
+    "words": 2486,
     "identifiers": [
+      "AppSourceCop",
       "yyyymmddD",
+      "HttpClient",
+      "ApplicationArea",
       "OnBeforeCompanyOpen",
       "OnAfterCompanyOpen",
+      "DataClassification",
       "ToBeClassified",
-      "AppId",
-      "ruleSetFile",
+      "SystemMetadata",
+      "rulesetFile",
+      "previousApps",
       "BcContainerHelper",
       "applicationInsightsConnectionString",
       "incompatibleFromRelease"
@@ -66,5 +71,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "2578c742bd734536cee99a24259f5e03c053141c80f299572f494f8c46f9ffae"
+  "output_hash": "9d3e16e31c3f10f2099b191d21f527d2859540b63c4f84773d8a7bb811e5f8ad"
 }

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.822Z",
-      "blob": "95f1f6eb4511fb4871a2a72a6d85d1f44428c7c3",
+      "at": "2026-12-02T00:21:33.078Z",
+      "blob": "91ac919575b6fa93af677d920881589aab5263b8",
       "words": 3594,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:34:46.168Z",
+      "at": "2026-12-02T00:21:38.609Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 4,
-      "cost_usd": 0.017669
+      "objects": 2,
+      "cost_usd": 0.01813
     },
     "summarized": {
-      "at": "2026-10-06T13:34:46.215Z",
+      "at": "2026-12-02T00:21:38.610Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:34:46.216Z",
+      "at": "2026-12-02T00:21:38.611Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:34:46.216Z",
+      "at": "2026-12-02T00:21:38.612Z",
       "page": false
     }
   },
@@ -49,7 +49,7 @@
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
+    "ai_usage": "ai-assisted",
     "words": 3594,
     "identifiers": [
       "TextBuilder",
@@ -71,5 +71,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5636e1d8c16b8c13f85becee1373cd802ffde5456ef89f3040cfb783ca56c56b"
+  "output_hash": "302de2add326af9b2358e1e1d1759dbd7c7428da46c7c8d3897019669e397d97"
 }

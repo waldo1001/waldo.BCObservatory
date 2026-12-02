@@ -1,41 +1,59 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission",
-  "title": "Technical validation checklist",
-  "blob": "ecd74c3c7442f9ad3c1f67d599241af2056736c2",
-  "summary": "Technical validation checklist outlines mandatory requirements for Business Central extensions before Marketplace submission and describes how validation is performed, including self-validation using BcContainerHelper and AppSourceCop analysis.",
+  "title": "Technical Validation Checklist",
+  "blob": "e7300edb19c7d4e95599b7ff8b1ea3d3f0225074",
+  "summary": "Technical validation checklist for Business Central extensions submitted to Marketplace. Use this to verify your extension meets all requirements before submission, including manifest properties, code signing, permissions, testing, and compliance with AppSourceCop rules.",
   "systems": [
-    "development"
+    "development",
+    "platform",
+    "integration"
   ],
   "topics": [
+    "extension validation",
     "marketplace submission",
-    "technical validation",
-    "extension development",
     "appsourcecop",
-    "validation pipeline"
+    "code analysis",
+    "app signing",
+    "manifest requirements",
+    "testing requirements",
+    "permission sets"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "AL Test Toolkit"
+    },
+    {
+      "type": "interface",
+      "name": "HttpClient"
+    },
+    {
+      "type": "other",
+      "name": "controladdin"
+    }
+  ],
   "features": [
-    "technical validation checklist",
-    "manifest validation",
-    "affix registration",
-    "digital code signing",
-    "permission sets",
-    "extension publishing",
-    "translation files",
     "AppSourceCop analyzer",
-    "application area guidance",
-    "app id uniqueness"
+    "app.json mandatory properties",
+    "digital signing",
+    "ApplicationArea requirements",
+    "permission sets export",
+    "upgrade code",
+    "translation files",
+    "runtime package detection"
   ],
-  "versions": [],
+  "versions": [
+    "2022 release wave 2"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
-      "cached": true,
-      "cost_usd": null,
-      "pages_in_call": 6
+      "cached": false,
+      "cost_usd": 0.013372,
+      "pages_in_call": 1
     }
   ]
 }

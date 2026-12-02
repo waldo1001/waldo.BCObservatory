@@ -2,55 +2,44 @@
   "item_id": "docs/learn-devitpro/dev-itpro/performance/performance-developer.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/performance/performance-developer",
   "title": "Performance Articles for AL Developers",
-  "blob": "95f1f6eb4511fb4871a2a72a6d85d1f44428c7c3",
-  "summary": "Performance guidance for AL developers covering efficient page design, web services, reports, AL coding patterns, data access optimization, and testing strategies to tune Business Central applications.",
+  "blob": "91ac919575b6fa93af677d920881589aab5263b8",
+  "summary": "Performance tuning guide for AL developers covering efficient page and web service design, AL patterns, data access optimization, and testing strategies to improve Business Central solution performance.",
   "systems": [
     "development",
     "platform",
     "reporting"
   ],
   "topics": [
-    "performance tuning",
-    "al patterns",
-    "efficient coding",
-    "data access",
-    "page optimization",
+    "performance",
+    "al development",
+    "query optimization",
+    "database tuning",
+    "page design",
     "web services",
-    "sql optimization"
+    "testing"
   ],
   "objects": [
     {
-      "type": "other",
-      "name": "TextBuilder data type"
+      "type": "page",
+      "name": "Feature Management"
     },
     {
-      "type": "other",
-      "name": "Dictionary data type"
-    },
-    {
-      "type": "other",
-      "name": "List data type"
-    },
-    {
-      "type": "other",
-      "name": "SessionInformation data type"
+      "type": "page",
+      "name": "Database Locks"
     }
   ],
   "features": [
     "Page background tasks",
-    "Edit-in-Excel performance",
-    "Query object optimization",
     "Partial records",
-    "Table extension impact analysis",
-    "Event subscription performance",
+    "Set-based methods",
+    "Columnstore indexes",
     "SIFT indexes",
     "Read Scale-Out",
-    "Database locking strategies",
-    "Performance telemetry",
-    "Number sequences",
-    "FlowField optimization"
+    "Edit in Excel performance",
+    "Performance Toolkit"
   ],
   "versions": [
+    "2019 release wave 1",
     "2021 release wave 2",
     "2023 release wave 1",
     "2023 release wave 2"
@@ -61,8 +50,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.017669,
-      "pages_in_call": 2
+      "cost_usd": 0.01813,
+      "pages_in_call": 1
     }
   ]
 }

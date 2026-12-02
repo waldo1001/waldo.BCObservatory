@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:28.089Z",
-      "blob": "60da1164fb99361a11afc14f611003ddc7d0731a",
-      "words": 365,
+      "at": "2026-12-02T00:21:26.538Z",
+      "blob": "c56c0cf4e4c39ea50e74c987eee7cbf98c88cd3a",
+      "words": 395,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:48:37.703Z",
+      "at": "2026-12-02T00:21:32.489Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00341
+      "cost_usd": 0.003477
     },
     "summarized": {
-      "at": "2026-10-06T18:48:37.731Z",
+      "at": "2026-12-02T00:21:32.491Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:48:37.732Z",
+      "at": "2026-12-02T00:21:32.492Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:48:37.734Z",
+      "at": "2026-12-02T00:21:32.493Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-name-affix-range.md",
-    "description": "Describes the most common questions about names, affixes, and ID ranges in your Marketplace app for Business Central.",
-    "ms_date": "2025-10-08",
+    "description": "Find answers about publisher affixes, object ID ranges, namespaces, and object name limits when preparing Business Central apps for Marketplace.",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 365,
+    "ai_usage": "ai-assisted",
+    "words": 395,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4857d4dce51322ea04ce8dd3726f8580357aabbf116d98501458fa5893be70a9"
+  "output_hash": "69959c7f12ee2fd53ea76b50a72297673a8b35250901e093da4631b3f4cf8fd5"
 }

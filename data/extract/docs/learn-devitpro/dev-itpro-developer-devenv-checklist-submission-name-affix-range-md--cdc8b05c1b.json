@@ -2,33 +2,42 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-name-affix-range.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range",
   "title": "Marketplace Names, Affixes, and ID Ranges FAQ",
-  "blob": "60da1164fb99361a11afc14f611003ddc7d0731a",
-  "summary": "FAQ on Marketplace naming conventions, object affixes, and ID ranges for extensions, explaining how to register and reuse affixes and ID ranges across multiple apps.",
+  "blob": "c56c0cf4e4c39ea50e74c987eee7cbf98c88cd3a",
+  "summary": "Marketplace names, affixes, and ID ranges FAQ explains how publishers register object affixes and ID ranges for Business Central extensions, including naming conventions, namespace usage, and character limits.",
   "systems": [
-    "development"
+    "development",
+    "administration"
   ],
   "topics": [
     "marketplace",
+    "extensions",
     "naming conventions",
-    "affixes",
-    "object id ranges"
+    "object affixes",
+    "id ranges",
+    "namespaces",
+    "app submission"
   ],
   "objects": [],
   "features": [
-    "affix registration",
-    "ID range management",
-    "prefix and suffix naming",
-    "object name limitations"
+    "object affixes",
+    "ID ranges",
+    "namespace support",
+    "naming requirements",
+    "prefix and suffix",
+    "automated validation",
+    "fully qualified names"
   ],
-  "versions": [],
+  "versions": [
+    "version 23"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00341,
-      "pages_in_call": 8
+      "cost_usd": 0.003477,
+      "pages_in_call": 1
     }
   ]
 }

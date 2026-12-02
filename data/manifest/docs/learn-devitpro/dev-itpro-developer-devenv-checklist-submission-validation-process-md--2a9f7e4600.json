@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Marketplace Technical validation process FAQ",
+  "title": "Marketplace Technical Validation Process FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process",
   "published_at": "2026-11-27T09:07:19.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-26T00:13:39.849Z",
-      "blob": "76a33c08f22d89b5dc5b08f45fb21c941e7dced1",
-      "words": 2622,
+      "at": "2026-12-02T00:21:26.616Z",
+      "blob": "3ae701527ba493febacdc7fe924ad77c985ba0c5",
+      "words": 2579,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-26T00:13:50.646Z",
+      "at": "2026-12-02T00:21:32.617Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.013051
+      "cost_usd": 0.013155
     },
     "summarized": {
-      "at": "2026-11-26T00:13:50.647Z",
+      "at": "2026-12-02T00:21:32.619Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-26T00:13:50.648Z",
+      "at": "2026-12-02T00:21:32.620Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-26T00:13:50.649Z",
+      "at": "2026-12-02T00:21:32.621Z",
       "page": false
     }
   },
@@ -45,12 +45,12 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-validation-process.md",
     "description": "Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.",
-    "ms_date": "2026-11-23",
+    "ms_date": "2026-11-27",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2622,
+    "words": 2579,
     "identifiers": [
       "AVS0005",
       "AVS0101",
@@ -60,5 +60,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8e76b12d0aa768dc344c59d4c6373163c3301fcd9d9d19a26b57c91d14ab0866"
+  "output_hash": "20c7d4d35635fbf30f2f9f30fbd5f71010526ff1642d46ea061a0384ca26c914"
 }

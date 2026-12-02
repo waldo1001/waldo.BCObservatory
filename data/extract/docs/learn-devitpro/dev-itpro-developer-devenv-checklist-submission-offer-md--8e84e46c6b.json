@@ -2,25 +2,31 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-offer.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer",
   "title": "Marketplace Business Central Offer FAQ",
-  "blob": "77305988ca3cd2f33f073c00e2b230b7cf1ee2fd",
-  "summary": "FAQ on Marketplace offer types including connect and add-on apps, offer URL preservation, and Partner Center API integration for automated submissions.",
+  "blob": "89205168f377dafa35ccf6c8cb5b6a912547e028",
+  "summary": "Marketplace Business Central offer FAQ covers package types (Connect and Add-on apps), offer conversion procedures, Partner Center submission API automation, Contact Me listing installations, and app ID preservation for maintaining customer reviews and offer URLs.",
   "systems": [
-    "development"
+    "integration",
+    "development",
+    "administration"
   ],
   "topics": [
     "marketplace",
+    "apps",
     "offers",
-    "app types",
-    "partner center"
+    "package types",
+    "partner center",
+    "installation",
+    "submission api"
   ],
   "objects": [],
   "features": [
-    "connect app type",
-    "add-on app type",
-    "offer type conversion",
-    "Partner Center API",
-    "Contact Me listing",
-    "app installation URL"
+    "Connect apps",
+    "Add-on apps",
+    "Contact Me listing type",
+    "Partner Center submission API",
+    "Product Ingestion API",
+    "app ID preservation",
+    "referrals workspace"
   ],
   "versions": [],
   "parts": 1,
@@ -29,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00341,
-      "pages_in_call": 8
+      "cost_usd": 0.003699,
+      "pages_in_call": 1
     }
   ]
 }

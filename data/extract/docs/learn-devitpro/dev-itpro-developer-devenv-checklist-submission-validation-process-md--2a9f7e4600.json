@@ -1,9 +1,9 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-validation-process.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process",
-  "title": "Marketplace Technical validation process FAQ",
-  "blob": "76a33c08f22d89b5dc5b08f45fb21c941e7dced1",
-  "summary": "Marketplace technical validation process FAQ covers submission validation against releases, countries/regions, baselines, breaking changes, and troubleshooting common validation failures during app submission.",
+  "title": "Marketplace Technical Validation Process FAQ",
+  "blob": "3ae701527ba493febacdc7fe924ad77c985ba0c5",
+  "summary": "Marketplace Technical Validation Process FAQ addresses common questions about how Business Central app submissions are validated across releases, countries/regions, and baselines, and what to do when validation fails.",
   "systems": [
     "integration",
     "development",
@@ -11,32 +11,34 @@
   ],
   "topics": [
     "marketplace",
+    "app validation",
     "technical validation",
-    "submission",
-    "app deployment",
-    "breaking changes",
+    "submission process",
+    "partner center",
     "code signing",
-    "troubleshooting"
+    "breaking changes"
   ],
   "objects": [],
   "features": [
-    "automated application validation",
-    "breaking change detection",
-    "country/region validation",
-    "release targeting",
-    "baseline comparison",
-    "code signing requirements",
-    "malware detection",
-    "preview audience support"
+    "Automated application validation",
+    "Breaking change validation",
+    "Release targeting",
+    "Country/region validation",
+    "Library dependency handling",
+    "Code signing requirement",
+    "Malware detection",
+    "Azure Application Insights logging"
   ],
-  "versions": [],
+  "versions": [
+    "23.0 and later"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013051,
+      "cost_usd": 0.013155,
       "pages_in_call": 1
     }
   ]
