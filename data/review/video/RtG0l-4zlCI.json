@@ -1,0 +1,22 @@
+{
+  "video_id": "RtG0l-4zlCI",
+  "item_id": "video/yt-microsoft/RtG0l-4zlCI",
+  "flags": [],
+  "verdict": "reject",
+  "issues": [
+    "The transcript has only two segments: the Korean word for 'yes' and a [music] tag. It says nothing about Business Central or Copilot data editing.",
+    "The summary and key points come from the video title and metadata, not the captions. The transcript does not support the preview status or the topics.",
+    "There are no quotes or features to check. The captions are not usable for a knowledge page."
+  ],
+  "input_hash": "01fe09f2221849353807392d3ea4f8ad1407e828ce58ea24bb7d824919eee0f6",
+  "by": "opus",
+  "at": "2026-12-03T00:19:55.043Z",
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.014549
+  }
+}

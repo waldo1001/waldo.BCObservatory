@@ -2,32 +2,29 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-update-app-life-cycle-faq.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq",
   "title": "Lifecycle of Apps and Extensions FAQ",
-  "blob": "69a00441c15f864df411deff89140b08f651d0af",
-  "summary": "App lifecycle and update management for Dynamics 365 Business Central Marketplace apps, covering submission processes, validation, automatic updates, and handling critical bugs.",
+  "blob": "520cae1056288a23a79727fb92dadd09a19986d3",
+  "summary": "Marketplace app update lifecycle covers submission processes, validation, automatic updates, and tips for handling app versions and critical hotfixes in Business Central.",
   "systems": [
     "development",
-    "platform",
-    "integration"
+    "integration",
+    "administration"
   ],
   "topics": [
     "app updates",
     "marketplace apps",
-    "version management",
-    "app validation",
-    "app submission",
-    "lifecycle management",
-    "critical hotfixes"
+    "version compatibility",
+    "technical validation",
+    "critical hotfixes",
+    "app lifecycle"
   ],
   "objects": [],
   "features": [
-    "Technical validation",
-    "Automated app updates",
+    "Automated technical validation",
+    "Marketplace app previews",
     "Apps Update Cadence",
-    "Partner Center submissions",
-    "Schema Sync Mode",
-    "AppSourceCop checks",
     "Publisher signoff",
-    "Extension Management"
+    "Schema Sync Mode",
+    "AppSourceCop checks"
   ],
   "versions": [],
   "parts": 1,
@@ -36,7 +33,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004531,
+      "cost_usd": 0.008503,
       "pages_in_call": 1
     }
   ]

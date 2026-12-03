@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq",
   "published_at": "2026-12-02T12:54:10.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-02T00:21:27.509Z",
-      "blob": "69a00441c15f864df411deff89140b08f651d0af",
-      "words": 1070,
+      "at": "2026-12-03T00:19:57.303Z",
+      "blob": "520cae1056288a23a79727fb92dadd09a19986d3",
+      "words": 1073,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-02T00:21:33.199Z",
+      "at": "2026-12-03T00:20:10.392Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004531
+      "cost_usd": 0.008503
     },
     "summarized": {
-      "at": "2026-12-02T00:21:33.201Z",
+      "at": "2026-12-03T00:20:10.393Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-02T00:21:33.203Z",
+      "at": "2026-12-03T00:20:10.394Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-02T00:21:33.204Z",
+      "at": "2026-12-03T00:20:10.395Z",
       "page": false
     }
   },
@@ -45,12 +45,12 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-update-app-life-cycle-faq.md",
     "description": "Learn how to submit Marketplace app updates for Business Central, manage compatible versions, test upgrades, and handle critical customer hotfixes.",
-    "ms_date": "2026-11-27",
+    "ms_date": "2026-12-01",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1070,
+    "words": 1073,
     "identifiers": [
       "ForceSync",
       "DataClassification"
@@ -59,5 +59,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6d9d6a9b408d664a739d16726f785368e81a9719b816f394cbe13626121ae46e"
+  "output_hash": "0b7ff752b34859020fc77ccf788bea3759544f85b95e27bd66776e4d72778389"
 }

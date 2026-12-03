@@ -2,42 +2,36 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-hotfixing-appsource-app.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app",
   "title": "Hotfix a Marketplace App in Business Central",
-  "blob": "9d3a88b1358516350f1f6586410be2b0b57fe3cd",
-  "summary": "How to submit and validate hotfix versions of Marketplace apps in Business Central, including rules for breaking changes and new objects across versions.",
+  "blob": "23971207a5a57aa38cb3720d4a64966debe60833",
+  "summary": "Hotfixing a Marketplace app involves submitting a non-latest version and understanding how the service validates it against existing versions and enforces breaking change restrictions.",
   "systems": [
     "development",
-    "platform",
     "integration"
   ],
   "topics": [
     "marketplace apps",
-    "hotfixes",
+    "hotfix submissions",
     "version management",
-    "technical validation",
     "breaking changes",
-    "appsource"
+    "appsource",
+    "validation"
   ],
   "objects": [],
   "features": [
-    "hotfix submissions",
-    "version validation",
+    "hotfix submission validation",
     "breaking change detection",
-    "object accessibility rules",
-    "obsolete pending markers",
-    "public API constraints"
+    "version targeting",
+    "public API constraints",
+    "obsolete marking"
   ],
-  "versions": [
-    "21.0",
-    "22.0",
-    "23.0"
-  ],
+  "versions": [],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013164,
+      "cost_usd": 0.012854,
       "pages_in_call": 1
     }
   ]

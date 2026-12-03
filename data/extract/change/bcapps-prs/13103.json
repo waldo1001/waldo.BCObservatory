@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13103",
+  "number": 13103,
+  "title": "Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Vendor-supplied component purchase lines in subcontracting now use correct requirement and order dates, matching production order component due dates while preserving routing operation ending dates for service lines.",
+  "key_points": [
+    "Subcontracting purchase-line dates now derive from requisition lines instead of overwriting with purchase header dates",
+    "Vendor-supplied component purchase-line dates synchronize with production order component due dates during creation and rescheduling",
+    "Purchase requisition worksheet order creation and rescheduling no longer miscalculate dates for subcontracting components",
+    "Routing operation ending dates are preserved for subcontracting service lines",
+    "New test assertions verify component receipt dates, scheduled order dates, and service line routing ending dates"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": "Purchase requisition worksheet orders for subcontracting could use incorrect dates for vendor-supplied component purchase lines.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00425,
+    "changes_in_call": 1
+  }
+}

@@ -2,18 +2,20 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-extension-advanced-example-test.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test",
   "title": "Test the advanced sample extension",
-  "blob": "4ac404b47d4bee073ae526f18b373b88e8e6ca9e",
-  "summary": "Testing an advanced sample extension with the Application Test Toolkit, including writing test methods, handling UI interactions, and validating business logic for a Customer Rewards extension.",
+  "blob": "c8fd3513ce5c662f0174bf08857dc09bcbf91d2d",
+  "summary": "Testing an advanced sample extension (CustomerRewards) for Dynamics 365 Business Central using the Application Test Toolkit with test codeunits, test pages, UI handlers, and mocking external service calls.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
+    "extension development",
     "testing",
-    "application test toolkit",
-    "test methods",
-    "ui handlers",
-    "sample extension"
+    "test toolkit",
+    "al language",
+    "automation",
+    "mock handlers",
+    "permissions"
   ],
   "objects": [
     {
@@ -23,42 +25,6 @@
     {
       "type": "codeunit",
       "name": "Customer Rewards Test"
-    },
-    {
-      "type": "page",
-      "name": "Test Tool"
-    },
-    {
-      "type": "page",
-      "name": "Customer Rewards Wizard"
-    },
-    {
-      "type": "page",
-      "name": "Rewards Level List"
-    },
-    {
-      "type": "page",
-      "name": "Customer List"
-    },
-    {
-      "type": "page",
-      "name": "Customer Card"
-    },
-    {
-      "type": "table",
-      "name": "Customer"
-    },
-    {
-      "type": "table",
-      "name": "Reward Level"
-    },
-    {
-      "type": "table",
-      "name": "Customer Rewards Mgt. Setup"
-    },
-    {
-      "type": "table",
-      "name": "Activation Code Information"
     },
     {
       "type": "codeunit",
@@ -81,19 +47,75 @@
       "name": "Library - Sales"
     },
     {
+      "type": "codeunit",
+      "name": "Library - Random"
+    },
+    {
+      "type": "page",
+      "name": "Customer Rewards Wizard"
+    },
+    {
+      "type": "page",
+      "name": "Rewards Level List"
+    },
+    {
+      "type": "page",
+      "name": "Customer List"
+    },
+    {
+      "type": "page",
+      "name": "Customer Card"
+    },
+    {
+      "type": "page",
+      "name": "Sales Order"
+    },
+    {
+      "type": "page",
+      "name": "Test Tool"
+    },
+    {
+      "type": "table",
+      "name": "Customer Rewards Mgt. Setup"
+    },
+    {
+      "type": "table",
+      "name": "Activation Code Information"
+    },
+    {
+      "type": "table",
+      "name": "Reward Level"
+    },
+    {
+      "type": "table",
+      "name": "Customer"
+    },
+    {
+      "type": "table",
+      "name": "Sales Header"
+    },
+    {
+      "type": "table",
+      "name": "Sales Line"
+    },
+    {
       "type": "report",
-      "name": "Project Calc. Remaining Usage"
+      "name": "Vendor List"
     }
   ],
   "features": [
-    "test codeunits",
-    "test methods",
-    "UI handlers",
+    "test automation",
     "test pages",
+    "UI handlers",
+    "MessageHandler",
+    "ConfirmHandler",
+    "StrMenuHandler",
+    "PageHandler",
+    "ModalPageHandler",
+    "ReportHandler",
+    "RequestPageHandler",
     "asserterror statement",
-    "mock event subscribers",
-    "Application Test Toolkit",
-    "event binding"
+    "mock subscribers"
   ],
   "versions": [],
   "parts": 1,
@@ -102,8 +124,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.017161,
-      "pages_in_call": 3
+      "cost_usd": 0.036489,
+      "pages_in_call": 1
     }
   ]
 }

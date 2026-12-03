@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app",
   "published_at": "2026-12-02T12:54:10.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-02T00:16:59.077Z",
-      "blob": "9d3a88b1358516350f1f6586410be2b0b57fe3cd",
-      "words": 1722,
+      "at": "2026-12-03T00:19:47.900Z",
+      "blob": "23971207a5a57aa38cb3720d4a64966debe60833",
+      "words": 1711,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-02T00:17:15.978Z",
+      "at": "2026-12-03T00:19:56.821Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.013164
+      "cost_usd": 0.012854
     },
     "summarized": {
-      "at": "2026-12-02T00:17:15.979Z",
+      "at": "2026-12-03T00:19:56.823Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-02T00:17:15.980Z",
+      "at": "2026-12-03T00:19:56.824Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-02T00:17:15.981Z",
+      "at": "2026-12-03T00:19:56.825Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-hotfixing-appsource-app.md",
     "description": "Understand hotfix submissions for Business Central Marketplace apps, including version selection, compatibility validation, and public API changes.",
-    "ms_date": "2023-11-14",
+    "ms_date": "2026-12-01",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1722,
+    "words": 1711,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8a913e4417387d531b4ca8fb287c479b487573bd77ecd156a044b2d1c3ff7772"
+  "output_hash": "7bcbc75ecb0ebbd224bfea39ea847e484ed9d8e89aaaa046721f095a2986b35c"
 }

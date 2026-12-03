@@ -6,14 +6,39 @@
   "title": "Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit",
   "url": "https://github.com/microsoft/BCApps/pull/13103",
   "published_at": "2026-12-01T03:56:05Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-03T00:20:13.945Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 6,
+      "objects": 6,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-03T00:20:19.511Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00425
+    },
+    "linked": {
+      "at": "2026-12-03T00:20:19.763Z",
+      "objects": 6,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-03T00:20:19.776Z",
+      "path": "content/changes/bcapps/13103.md"
     }
   },
   "input_hash": "07fd93762944319816f72ea89cd05b9d304a0205:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 13103,
@@ -30,6 +55,7 @@
     "community_contribution": false,
     "title_key": "main all e vendor supplied component purchase lines use incorrect requirement and order datesinitial commit"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-02T02:18:46.361Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e06c60c8e7a7e8f401338c090b2ef5d5102e0d18114b271cded30dbc48e5b526"
 }

@@ -7,7 +7,7 @@
   "url": "https://www.youtube.com/watch?v=RtG0l-4zlCI",
   "published_at": "2026-12-02T13:34:12.000Z",
   "language": "en",
-  "state": "extracted",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-03T00:18:19.990Z"
@@ -38,6 +38,21 @@
         "claude-haiku-4-5-20251001"
       ],
       "cost_usd": 0.007723
+    },
+    "summarized": {
+      "at": "2026-12-03T00:19:46.275Z",
+      "path": "data/summary/video/RtG0l-4zlCI.json",
+      "prompt": "summarize-video@2",
+      "model": "claude-sonnet-5-5",
+      "cost_usd": 0.0070124
+    },
+    "linked": {
+      "at": "2026-12-03T00:19:46.276Z",
+      "systems": [
+        "copilot"
+      ],
+      "topics": 3,
+      "objects_as_heard": 0
     }
   },
   "input_hash": null,
@@ -53,5 +68,7 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "82f0acbb9f2df2bd120075b732e6883073a7a274d98626bbe7d321f5bb016c01"
+  "output_hash": "291ef7d3e9951f247f17d3f0b018fefb16e5d2c460dd917bd57430e7283e37c4",
+  "skip": "review-rejected",
+  "skipped_at": "2026-12-03T00:19:55.044Z"
 }

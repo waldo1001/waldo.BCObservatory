@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-scenarios-moving-table-fields",
   "published_at": "2026-12-02T12:54:10.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:22.763Z",
-      "blob": "5ecfa7d106e179668fcb89e4c36a9a579c68f1fb",
+      "at": "2026-12-03T00:19:49.475Z",
+      "blob": "657e487e53d138a6b4f14725d4a7efb00a5c6a00",
       "words": 1661,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T16:16:05.689Z",
+      "at": "2026-12-03T00:19:59.013Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.017161
+      "cost_usd": 0.01127
     },
     "summarized": {
-      "at": "2026-10-06T16:16:05.712Z",
+      "at": "2026-12-03T00:19:59.015Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T16:16:05.713Z",
+      "at": "2026-12-03T00:19:59.016Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T16:16:05.714Z",
+      "at": "2026-12-03T00:19:59.017Z",
       "page": false
     }
   },
@@ -45,11 +45,11 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-scenarios-moving-table-fields.md",
     "description": "A step-by-step guide on how to implement different scenarios for moving tables or fields",
-    "ms_date": "2025-03-31",
+    "ms_date": "2026-12-01",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
+    "ai_usage": "ai-assisted",
     "words": 1661,
     "identifiers": [
       "MyTable",
@@ -63,5 +63,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d8e730a4414f523f1210d68a93b50669bc24eb6850f792dfeac6cbd4bde55425"
+  "output_hash": "ffcc055252d772fe1f1cacdceeb2b448762ed3be2f9d51dd015686d309dc8ee9"
 }
