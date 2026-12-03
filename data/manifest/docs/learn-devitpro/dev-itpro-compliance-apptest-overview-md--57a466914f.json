@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Rules and guidelines for AL code",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
-  "published_at": "2026-02-20T12:48:17.000Z",
+  "published_at": "2026-12-02T12:54:10.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:27.876Z",
-      "blob": "8a06fea46092a082a0c797aa53db11893858a85e",
-      "words": 851,
+      "at": "2026-12-03T00:18:47.487Z",
+      "blob": "1a022e2bc9a56ce8f6c942507c410d53b10d26fc",
+      "words": 786,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:47:52.565Z",
+      "at": "2026-12-03T00:18:53.714Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004167
+      "cost_usd": 0.004376
     },
     "summarized": {
-      "at": "2026-10-06T18:47:54.329Z",
+      "at": "2026-12-03T00:18:53.716Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:47:54.330Z",
+      "at": "2026-12-03T00:18:53.717Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:47:54.331Z",
+      "at": "2026-12-03T00:18:53.719Z",
       "page": false
     }
   },
-  "input_hash": "8a06fea46092a082a0c797aa53db11893858a85e",
+  "input_hash": "1a022e2bc9a56ce8f6c942507c410d53b10d26fc",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/compliance/apptest-overview.md",
     "description": "Describing the steps you must go through to successfully submit your Dynamics 365 Business Central app to Marketplace.",
-    "ms_date": "2023-04-11",
+    "ms_date": "2026-12-01",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 851,
+    "ai_usage": "ai-assisted",
+    "words": 786,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1832058e5e997bca95604f52cf53831c68f2e0dea9397d39e77dfcbb514e9a35"
+  "output_hash": "2673ff61f94958c235e529a02aae3957f84d25ebaf99d4eb5e957d4b3f8ccd80"
 }

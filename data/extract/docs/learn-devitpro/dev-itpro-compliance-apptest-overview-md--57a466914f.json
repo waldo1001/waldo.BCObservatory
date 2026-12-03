@@ -2,28 +2,31 @@
   "item_id": "docs/learn-devitpro/dev-itpro/compliance/apptest-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
   "title": "Rules and guidelines for AL code",
-  "blob": "8a06fea46092a082a0c797aa53db11893858a85e",
-  "summary": "Rules and guidelines for AL code outlines critical and important validation requirements and common pitfalls for Business Central extensions submitted to Marketplace.",
+  "blob": "1a022e2bc9a56ce8f6c942507c410d53b10d26fc",
+  "summary": "Rules and guidelines for writing AL code in Business Central extensions, covering critical errors (encryption, sensitive data), important errors, and 14 common pitfalls that cause app validation failures.",
   "systems": [
-    "development"
+    "development",
+    "platform",
+    "administration"
   ],
   "topics": [
     "al code",
+    "extensions",
     "validation",
-    "extension guidelines",
-    "security",
-    "permissions",
-    "best practices"
+    "compliance",
+    "best practices",
+    "app submission"
   ],
   "objects": [],
   "features": [
-    "encryption",
+    "encryption key functions restrictions",
+    "sensitive data protection",
+    "prefix/suffix requirements",
     "data classification",
+    "translation files",
     "permission sets",
-    "translation",
-    "application area",
-    "prefix/suffix",
-    "code analysis"
+    "application area tagging",
+    "usage category property"
   ],
   "versions": [],
   "parts": 1,
@@ -32,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004167,
-      "pages_in_call": 8
+      "cost_usd": 0.004376,
+      "pages_in_call": 1
     }
   ]
 }

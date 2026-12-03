@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-userscenario",
   "published_at": "2026-02-20T12:48:17.000Z",
   "language": "en",
-  "state": "published",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -56,5 +56,7 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f6e634571d9cdb8655bcb131f06c4a38580349fbdd3a34a36702fd5b872e3578"
+  "output_hash": "f6e634571d9cdb8655bcb131f06c4a38580349fbdd3a34a36702fd5b872e3578",
+  "skip": "removed-upstream",
+  "skipped_at": "2026-12-03T00:18:32.171Z"
 }

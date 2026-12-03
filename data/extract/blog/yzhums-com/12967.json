@@ -1,0 +1,93 @@
+{
+  "item_id": "blog/yzhums-com/12967",
+  "url": "https://yzhums.com/12967/",
+  "title": "Dynamics 365 Business Central: How to add a new menu to the Role Center",
+  "source": "yzhums-com",
+  "published_at": "2026-12-01T00:56:12.000Z",
+  "words": 639,
+  "summary": "Adding a new menu to a Role Center in Business Central is accomplished using a page extension with the Sections area and addfirst/addlast methods. The customization applies only to the specific Role Center extended and respects user profile assignments.",
+  "key_points": [
+    "Role Centers are extended using AL page extensions targeting the Sections area",
+    "New menus can include nested groups to create submenus and logical hierarchy",
+    "Menu items can target pages, reports, XMLports, and codeunits",
+    "Customizations are role-specific based on user profile assignments"
+  ],
+  "systems": [
+    "administration",
+    "platform"
+  ],
+  "topics": [
+    "role center",
+    "navigation",
+    "menu customization",
+    "al development",
+    "page extension",
+    "user experience"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Business Manager Role Center"
+    },
+    {
+      "type": "page",
+      "name": "Customer List"
+    },
+    {
+      "type": "page",
+      "name": "Vendor List"
+    },
+    {
+      "type": "page",
+      "name": "Item List"
+    },
+    {
+      "type": "page",
+      "name": "Sales Order List"
+    },
+    {
+      "type": "page",
+      "name": "Posted Sales Invoices"
+    },
+    {
+      "type": "page",
+      "name": "Sales Quote"
+    },
+    {
+      "type": "page",
+      "name": "Sales Order"
+    }
+  ],
+  "features": [
+    "page extensions",
+    "navigation menus",
+    "sections customization",
+    "nested groups",
+    "role center configuration",
+    "menu actions"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "The Role Center is the user's main entry point in Business Central.",
+      "why_it_matters": "Understanding the Role Center's purpose helps explain why customizing its navigation is valuable for user experience"
+    },
+    {
+      "text": "We can extend it, for example, by using addfirst/addlast(Sections).",
+      "why_it_matters": "Provides the specific AL syntax developers need to implement menu additions"
+    },
+    {
+      "text": "If users are assigned to another Role Center through their Profile (Role), they will not see this new menu there.",
+      "why_it_matters": "Critical caveat showing that menu customizations are profile-specific and not globally applied"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006308,
+    "posts_in_call": 1
+  }
+}

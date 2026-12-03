@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/14809",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Disable 70 API tests failing number-series date validation",
+  "url": "https://github.com/microsoft/BCApps/pull/14809",
+  "published_at": "2026-12-02T10:24:49Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-03T00:18:19.990Z"
+    }
+  },
+  "input_hash": "f7a275d15a1c7dbee2f7184b8d615df98a4668dc:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14809,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f7a275d15a1c7dbee2f7184b8d615df98a4668dc",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "disable 70 api tests failing number series date validation"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-03T00:19:25.381Z",
+  "retry_after": null
+}

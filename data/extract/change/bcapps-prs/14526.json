@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14526",
+  "number": 14526,
+  "title": "Warn when the Payables Agent setup is opened for another company's agent",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Payables Agent setup page now displays a warning when opened for another company's agent, explaining that changes won't be saved and directing users to open the setup in the agent's own company.",
+  "key_points": [
+    "Detects when the setup page is opened for a Payables Agent belonging to a different company",
+    "Displays a user-friendly message naming the agent and company involved",
+    "Prevents changes from being saved when accessed for another company's agent",
+    "Discards updates and trial uploads when the page closes in this scenario",
+    "Maintains existing behavior when opening the setup for the current company's own agent"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "finance"
+  ],
+  "quote": "If it isn't the current company's Payables Agent, the page still opens, but it shows a message that names the agent and the company.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00408,
+    "changes_in_call": 1
+  }
+}

@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Marketplace Technical Validation Process FAQ",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process",
-  "published_at": "2026-11-27T09:07:19.000Z",
+  "published_at": "2026-12-02T12:54:10.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,44 +13,44 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-02T00:21:26.616Z",
-      "blob": "3ae701527ba493febacdc7fe924ad77c985ba0c5",
-      "words": 2579,
+      "at": "2026-12-03T00:19:11.669Z",
+      "blob": "8c09c93d6f4ac37d52cccc7c2899bc4471bf400c",
+      "words": 2517,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-02T00:21:32.617Z",
+      "at": "2026-12-03T00:19:22.932Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.013155
+      "cost_usd": 0.013032
     },
     "summarized": {
-      "at": "2026-12-02T00:21:32.619Z",
+      "at": "2026-12-03T00:19:22.933Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-02T00:21:32.620Z",
+      "at": "2026-12-03T00:19:22.933Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-02T00:21:32.621Z",
+      "at": "2026-12-03T00:19:22.934Z",
       "page": false
     }
   },
-  "input_hash": "3ae701527ba493febacdc7fe924ad77c985ba0c5",
+  "input_hash": "8c09c93d6f4ac37d52cccc7c2899bc4471bf400c",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-checklist-submission-validation-process.md",
     "description": "Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.",
-    "ms_date": "2026-11-27",
+    "ms_date": "2026-12-01",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2579,
+    "words": 2517,
     "identifiers": [
       "AVS0005",
       "AVS0101",
@@ -60,5 +60,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "20c7d4d35635fbf30f2f9f30fbd5f71010526ff1642d46ea061a0384ca26c914"
+  "output_hash": "83f28f22f1267a39cade738810c86813c17def9bd1843cdd68c00a230733071b"
 }

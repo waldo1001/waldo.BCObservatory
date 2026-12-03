@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/telemetry-appsource-submission-validation-trace.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace",
   "title": "Analyzing Marketplace Submission Validation Telemetry",
-  "blob": "5872c75bd57d4f7090693edaa6935d0527b0816a",
-  "summary": "Analyzing Marketplace submission validation telemetry documents how to monitor and troubleshoot app validation in AppSource using Application Insights traces. Use this for understanding validation process phases, diagnostic events, and debugging submission failures.",
+  "blob": "a3cc93eb007edf6dfaa2a0c86061447b188a6ee7",
+  "summary": "Marketplace submission validation telemetry documents the automated validation process for apps submitted to Marketplace using Partner Center, including traces for each phase of validation across extensions, versions, and regions.",
   "systems": [
     "development",
     "integration",
@@ -11,24 +11,22 @@
   ],
   "topics": [
     "telemetry",
+    "marketplace",
     "appsource",
     "validation",
-    "marketplace",
-    "extensions",
-    "diagnostics",
     "application insights",
-    "submission"
+    "diagnostics",
+    "extensions"
   ],
   "objects": [],
   "features": [
-    "marketplace submission validation request",
-    "validation diagnostic reporting",
-    "version and country-region validation",
-    "extension validation",
-    "AL compiler integration",
-    "AppSourceCop analyzer",
-    "hotfix validation",
-    "telemetry schema"
+    "Marketplace submission validation traces",
+    "Application Insights telemetry",
+    "AL compiler validation",
+    "AppSourceCop code analyzer",
+    "Validation diagnostic reporting",
+    "Extension validation phases",
+    "Hotfix validation"
   ],
   "versions": [
     "2021 release wave 1",
@@ -40,7 +38,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.016339,
+      "cost_usd": 0.016463,
       "pages_in_call": 1
     }
   ]

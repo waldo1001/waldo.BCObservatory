@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-validation-process.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process",
   "title": "Marketplace Technical Validation Process FAQ",
-  "blob": "3ae701527ba493febacdc7fe924ad77c985ba0c5",
-  "summary": "Marketplace Technical Validation Process FAQ addresses common questions about how Business Central app submissions are validated across releases, countries/regions, and baselines, and what to do when validation fails.",
+  "blob": "8c09c93d6f4ac37d52cccc7c2899bc4471bf400c",
+  "summary": "FAQ addressing common questions about how Business Central Marketplace submissions are validated, including release coverage, country/region validation, baseline comparisons, and troubleshooting common validation failures.",
   "systems": [
     "integration",
     "development",
@@ -12,25 +12,25 @@
   "topics": [
     "marketplace",
     "app validation",
-    "technical validation",
     "submission process",
     "partner center",
+    "technical requirements",
     "code signing",
     "breaking changes"
   ],
   "objects": [],
   "features": [
     "Automated application validation",
-    "Breaking change validation",
-    "Release targeting",
-    "Country/region validation",
-    "Library dependency handling",
-    "Code signing requirement",
-    "Malware detection",
-    "Azure Application Insights logging"
+    "Breaking-change validation",
+    "Preview creation",
+    "Azure Application Insights integration",
+    "Library app dependencies",
+    "Per-Tenant-Extensions support",
+    "Code-signing requirement",
+    "Marketplace certification"
   ],
   "versions": [
-    "23.0 and later"
+    "version 23.0"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -38,7 +38,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013155,
+      "cost_usd": 0.013032,
       "pages_in_call": 1
     }
   ]

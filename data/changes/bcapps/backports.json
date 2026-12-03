@@ -1295,6 +1295,15 @@
       "title_key": "use gpt 5 6 ceres for no series copilot"
     }
   ],
+  "14138": [
+    {
+      "number": 14393,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T14:04:11Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14393",
+      "title_key": "fix undo of final subcontracting operation after earlier operation undo bug 653934"
+    }
+  ],
   "14148": [
     {
       "number": 14415,
@@ -1311,6 +1320,15 @@
       "merged_at": "2026-12-01T09:35:43Z",
       "url": "https://github.com/microsoft/BCApps/pull/14582",
       "title_key": "production order wip shows different wip depending on starting date after revaluing reversed consumption"
+    }
+  ],
+  "14203": [
+    {
+      "number": 14206,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T11:15:29Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14206",
+      "title_key": "dataverse use commercial endpoints in business central online"
     }
   ],
   "14215": [
@@ -1412,6 +1430,15 @@
       "title_key": "bug 660666 verifactu report exempt operations e1 e6 and foreign recipients idotro"
     }
   ],
+  "14598": [
+    {
+      "number": 14704,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T11:11:10Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14704",
+      "title_key": "expense agent corporate card transactions as expense report lines 14598"
+    }
+  ],
   "14649": [
     {
       "number": 14763,
@@ -1428,6 +1455,24 @@
       "merged_at": "2026-11-30T17:47:28Z",
       "url": "https://github.com/microsoft/BCApps/pull/14707",
       "title_key": "clarify expense agent evaluation wording"
+    }
+  ],
+  "14780": [
+    {
+      "number": 14815,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T16:05:21Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14815",
+      "title_key": "bug 661830 vendor balance to date is slow because it rescans the vendor s full application history"
+    }
+  ],
+  "14783": [
+    {
+      "number": 14816,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T17:29:25Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14816",
+      "title_key": "bug 661831 customer balance to date is slow because it checks every closed entry in the customer s history"
     }
   ],
   "unmatched": [
@@ -3096,6 +3141,34 @@
       "merged_at": "2026-11-27T11:59:03Z",
       "url": "https://github.com/microsoft/BCApps/pull/14538",
       "title_key": "bug 658242 it report 12135 fiscal inventory valuation shows prior year value for an item first posted in a later year"
+    },
+    {
+      "number": 14805,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T13:28:46Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14805",
+      "title_key": "bug 661806 expense agent remove preview badge from setup wizard"
+    },
+    {
+      "number": 12208,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T14:04:30Z",
+      "url": "https://github.com/microsoft/BCApps/pull/12208",
+      "title_key": "payables agent unrelated text to account mapping is applied to every unmatched invoice line"
+    },
+    {
+      "number": 14615,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T14:45:04Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14615",
+      "title_key": "expense agent send company scope header on company bound requests"
+    },
+    {
+      "number": 14828,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-02T18:53:46Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14828",
+      "title_key": "expense agent fix corporate card data integrity 14241"
     }
   ]
 }

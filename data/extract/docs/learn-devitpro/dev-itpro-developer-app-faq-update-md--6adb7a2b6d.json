@@ -2,32 +2,30 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/app-faq-update.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update",
   "title": "FAQ About Updating Your Business Central App",
-  "blob": "7a0eec5564fd21d77fbb52834998fa97f245c7d4",
-  "summary": "FAQ addressing common questions about submitting and publishing updated versions of Marketplace apps for Business Central, including validation, versioning, availability, and dependency management.",
+  "blob": "82d7d907dfac9e26bbe41903983fea652b0765ab",
+  "summary": "FAQ about submitting and managing updates to Marketplace apps for Business Central, covering version management, validation, compatibility, and customer availability.",
   "systems": [
     "development",
-    "integration",
-    "administration"
+    "integration"
   ],
   "topics": [
+    "marketplace apps",
     "app updates",
-    "marketplace",
+    "app versioning",
     "validation",
-    "versioning",
-    "publishing",
-    "app management",
-    "compatibility"
+    "app.json manifest",
+    "app identity",
+    "app lifecycle"
   ],
   "objects": [],
   "features": [
-    "app version management",
+    "app versioning",
+    "app identity management",
     "technical validation",
-    "preview installation",
-    "app identity",
-    "dependency versioning",
+    "marketplace app previews",
     "app update cadence",
-    "marketplace publication",
-    "library app updates"
+    "preview installation URLs",
+    "app dependency versioning"
   ],
   "versions": [],
   "parts": 1,
@@ -36,7 +34,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004652,
+      "cost_usd": 0.004544,
       "pages_in_call": 1
     }
   ]

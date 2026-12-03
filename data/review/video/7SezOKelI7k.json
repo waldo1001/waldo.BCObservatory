@@ -1,0 +1,22 @@
+{
+  "video_id": "7SezOKelI7k",
+  "item_id": "video/yt-microsoft/7SezOKelI7k",
+  "flags": [],
+  "verdict": "reject",
+  "issues": [
+    "Transcript has one segment with only '>> Oh >> [music]', so there is no spoken content about Business Central.",
+    "Summary and key points come from the title and metadata only. Nothing in the transcript supports them.",
+    "Summary says the video is about 1 minute long, but it is 32 seconds."
+  ],
+  "input_hash": "8ca261ce96f2b94804d558e04d7ea6343f9f01ab594aa8f2e0646750a5f543ce",
+  "by": "opus",
+  "at": "2026-12-03T00:19:21.923Z",
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025060000000000002
+  }
+}

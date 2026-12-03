@@ -1,0 +1,56 @@
+{
+  "item_id": "blog/yzhums-com/77717",
+  "url": "https://yzhums.com/77717/",
+  "title": "Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-02T01:43:37.000Z",
+  "words": 324,
+  "summary": "The Logo Position on Documents setting in Sales & Receivables Setup allows you to change where the company logo appears on sales documents without customizing report layouts. This feature supports four positioning options: No Logo, Left, Center, and Right, and applies only to RDLC layouts, not Word layouts.",
+  "key_points": [
+    "Logo positioning is controlled in Sales & Receivables Setup under Logo Position on Documents",
+    "Four position options are available: No Logo, Left, Center, and Right",
+    "This setting only affects RDLC layouts; Word layouts manage logo position directly in the layout itself",
+    "For complex design changes like logo size or multiple logos, report layout customization is still required"
+  ],
+  "systems": [
+    "sales",
+    "reporting"
+  ],
+  "topics": [
+    "logo position",
+    "sales documents",
+    "document setup",
+    "report layout",
+    "configuration"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Sales & Receivables Setup"
+    },
+    {
+      "type": "page",
+      "name": "Company Information"
+    }
+  ],
+  "features": [
+    "Logo Position on Documents setting",
+    "Sales Quote display",
+    "Sales Order display",
+    "Purchase Invoice display",
+    "Credit Memo display",
+    "RDLC layout support",
+    "Word layout support"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005123,
+    "posts_in_call": 1
+  }
+}

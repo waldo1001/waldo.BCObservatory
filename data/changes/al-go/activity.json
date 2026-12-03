@@ -1,16 +1,16 @@
 {
   "open": [
     {
-      "number": 2273,
-      "title": "Improve file handling in Update AL-Go System Files",
-      "url": "https://github.com/microsoft/AL-Go/pull/2273",
+      "number": 2385,
+      "title": "Issue 2336 - Option to fail deployment",
+      "url": "https://github.com/microsoft/AL-Go/pull/2385",
       "base": "main",
       "major": null,
-      "author": "OleWunschmann",
+      "author": "thomasroennTRM",
       "labels": [],
       "draft": false,
-      "created_at": "2026-06-03T15:24:31Z",
-      "updated_at": "2026-12-01T22:49:36Z",
+      "created_at": "2026-09-28T08:59:48Z",
+      "updated_at": "2026-12-02T20:52:00Z",
       "community_contribution": false
     },
     {
@@ -21,9 +21,61 @@
       "major": null,
       "author": "spetersenms",
       "labels": [],
-      "draft": true,
+      "draft": false,
       "created_at": "2026-12-01T16:33:31Z",
-      "updated_at": "2026-12-01T16:48:42Z",
+      "updated_at": "2026-12-02T15:55:27Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2451,
+      "title": "Add missing settings to JSON schema",
+      "url": "https://github.com/microsoft/AL-Go/pull/2451",
+      "base": "main",
+      "major": null,
+      "author": "ChrisBlankDe",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-11-11T13:21:05Z",
+      "updated_at": "2026-12-02T13:42:57Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2485,
+      "title": "Recognize Application Test Library dependencies",
+      "url": "https://github.com/microsoft/AL-Go/pull/2485",
+      "base": "main",
+      "major": null,
+      "author": "aholstrup1",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-02T12:49:54Z",
+      "updated_at": "2026-12-02T13:19:36Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2484,
+      "title": "Spike: opt-in merge-queue baselines for PR validation",
+      "url": "https://github.com/microsoft/AL-Go/pull/2484",
+      "base": "main",
+      "major": null,
+      "author": "aholstrup1",
+      "labels": [],
+      "draft": true,
+      "created_at": "2026-12-02T08:26:40Z",
+      "updated_at": "2026-12-02T08:31:00Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2273,
+      "title": "Improve file handling in Update AL-Go System Files",
+      "url": "https://github.com/microsoft/AL-Go/pull/2273",
+      "base": "main",
+      "major": null,
+      "author": "OleWunschmann",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-06-03T15:24:31Z",
+      "updated_at": "2026-12-01T22:49:36Z",
       "community_contribution": false
     },
     {
@@ -40,19 +92,6 @@
       "community_contribution": false
     },
     {
-      "number": 2385,
-      "title": "Issue 2336 - Option to fail deployment",
-      "url": "https://github.com/microsoft/AL-Go/pull/2385",
-      "base": "main",
-      "major": null,
-      "author": "thomasroennTRM",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-09-28T08:59:48Z",
-      "updated_at": "2026-12-01T08:36:49Z",
-      "community_contribution": false
-    },
-    {
       "number": 2384,
       "title": "Publish to AppSource failback to current version.",
       "url": "https://github.com/microsoft/AL-Go/pull/2384",
@@ -63,19 +102,6 @@
       "draft": false,
       "created_at": "2026-09-25T14:54:28Z",
       "updated_at": "2026-11-30T15:57:41Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2451,
-      "title": "Add missing settings to JSON schema",
-      "url": "https://github.com/microsoft/AL-Go/pull/2451",
-      "base": "main",
-      "major": null,
-      "author": "ChrisBlankDe",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-11T13:21:05Z",
-      "updated_at": "2026-11-27T16:51:18Z",
       "community_contribution": false
     },
     {
@@ -353,6 +379,17 @@
     }
   ],
   "issues": [
+    {
+      "number": 2487,
+      "title": "[Bug]: Deliver to Appsource - Hotfix version fails",
+      "url": "https://github.com/microsoft/AL-Go/issues/2487",
+      "labels": [
+        "bug"
+      ],
+      "author": "LorenzoVancoillie",
+      "created_at": "2026-12-02T16:03:49Z",
+      "comments": 0
+    },
     {
       "number": 2480,
       "title": "[Bug]: Test app depending only on \"Application Test Library\" is not detected as test app and installTestLibraries is not derived",

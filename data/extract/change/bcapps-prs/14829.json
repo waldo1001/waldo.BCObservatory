@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14829",
+  "number": 14829,
+  "title": "[SOA] Respect review settings and remove Business Skills setup notification",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Sales Order Agent now respects review settings and removes Business Skills activation notification. Quote and order review policies are explicitly scoped to prevent incorrect review inference, and the setup notification is removed while preserving configuration updates.",
+  "key_points": [
+    "Quote and order review policies are now explicit and scoped to prevent review requirements from being inferred incorrectly",
+    "Order review can no longer become a prerequisite for creating or sending quotes",
+    "Business Skills activation notification and callback are removed",
+    "Configuration updates and available-skills link functionality are preserved",
+    "Four SOA source files updated with no dataplane service changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": "Review quotes when created and updated was off and Send quotes for confirmation was on.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004173,
+    "changes_in_call": 1
+  }
+}

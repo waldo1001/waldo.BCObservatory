@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/13977",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Add opt-in Business Skills capability",
+  "url": "https://github.com/microsoft/BCApps/pull/13977",
+  "published_at": "2026-12-02T10:26:02Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-03T00:18:19.990Z"
+    }
+  },
+  "input_hash": "b432055d09b54a393140f2f3f00a71dbf943085a:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 13977,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "b432055d09b54a393140f2f3f00a71dbf943085a",
+    "author": "qasimikram",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa add opt in business skills capability"
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-03T02:19:43.167Z"
+}

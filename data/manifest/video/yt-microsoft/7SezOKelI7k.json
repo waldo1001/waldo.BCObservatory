@@ -1,0 +1,74 @@
+{
+  "id": "video/yt-microsoft/7SezOKelI7k",
+  "pillar": "video",
+  "source": "yt-microsoft",
+  "tier": "official",
+  "title": "Autofill - Auto paste in Business Central online update 29",
+  "url": "https://www.youtube.com/watch?v=7SezOKelI7k",
+  "published_at": "2026-12-02T13:37:58.000Z",
+  "language": "en",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-03T00:18:19.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-03T00:18:50.760Z",
+      "captions": "auto:en-orig",
+      "duration_s": 49
+    },
+    "captioned": {
+      "at": "2026-12-03T00:18:59.532Z",
+      "path": "data/captions/microsoft/7SezOKelI7k.vtt",
+      "vtt_sha256": "8d20a5c76d73f0c241961d7347dd6e0b478d3b2a4e89eeba7761fd7fe10c2d4f",
+      "segments": 1,
+      "words": 4,
+      "lang": "en-orig",
+      "kind": "auto"
+    },
+    "extracted": {
+      "at": "2026-12-03T00:19:06.795Z",
+      "path": "data/extract/video/7SezOKelI7k.json",
+      "prompt": "extract-video@1",
+      "windows": 1,
+      "features": 0,
+      "quotes": 0,
+      "quotes_dropped": 0,
+      "models": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "cost_usd": 0.004088
+    },
+    "summarized": {
+      "at": "2026-12-03T00:19:14.435Z",
+      "path": "data/summary/video/7SezOKelI7k.json",
+      "prompt": "summarize-video@2",
+      "model": "claude-sonnet-5-5",
+      "cost_usd": 0.010530000000000001
+    },
+    "linked": {
+      "at": "2026-12-03T00:19:14.437Z",
+      "systems": [
+        "administration"
+      ],
+      "topics": 4,
+      "objects_as_heard": 0
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCLErzd6kpQ0DAJSGsGjtxbA",
+    "duration_s": 49,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "62651b5e88c9e178ba051e0e3fa67bbfe85d523300b91008e5422458a3db7f22",
+  "skip": "review-rejected",
+  "skipped_at": "2026-12-03T00:19:21.924Z"
+}

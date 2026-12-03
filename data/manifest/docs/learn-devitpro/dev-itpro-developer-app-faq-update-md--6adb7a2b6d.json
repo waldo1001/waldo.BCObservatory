@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "FAQ About Updating Your Business Central App",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update",
-  "published_at": "2026-11-09T13:07:22.000Z",
+  "published_at": "2026-12-02T12:54:10.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:16:15.676Z",
-      "blob": "7a0eec5564fd21d77fbb52834998fa97f245c7d4",
-      "words": 1107,
+      "at": "2026-12-03T00:19:02.403Z",
+      "blob": "82d7d907dfac9e26bbe41903983fea652b0765ab",
+      "words": 1109,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:16:19.653Z",
+      "at": "2026-12-03T00:19:13.280Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004652
+      "cost_usd": 0.004544
     },
     "summarized": {
-      "at": "2026-11-10T00:16:19.654Z",
+      "at": "2026-12-03T00:19:13.282Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:16:19.655Z",
+      "at": "2026-12-03T00:19:13.283Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:16:19.655Z",
+      "at": "2026-12-03T00:19:13.283Z",
       "page": false
     }
   },
-  "input_hash": "7a0eec5564fd21d77fbb52834998fa97f245c7d4",
+  "input_hash": "82d7d907dfac9e26bbe41903983fea652b0765ab",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/app-faq-update.md",
     "description": "Find answers about updating Business Central apps, including validation, version compatibility, environment updates, dependencies, and critical hotfixes.",
-    "ms_date": "2026-11-09",
+    "ms_date": "2026-12-01",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1107,
+    "ai_usage": "ai-assisted",
+    "words": 1109,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "458e5adc8c6bba14e93c0979574744df9ceafaaadd4f7ca7b385a7d8a6b5a792"
+  "output_hash": "009dd6c1b38fd7304f67d88f6a38592ba13363ec9d7337f26cf6f8823fa90878"
 }

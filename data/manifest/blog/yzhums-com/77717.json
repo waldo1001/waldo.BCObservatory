@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/77717",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)",
+  "url": "https://yzhums.com/77717/",
+  "published_at": "2026-12-02T01:43:37.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-03T00:18:19.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-03T00:18:48.640Z",
+      "path": "vault:posts/yzhums-com/77717.md",
+      "words": 324
+    },
+    "extracted": {
+      "at": "2026-12-03T00:18:58.990Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.005123
+    },
+    "summarized": {
+      "at": "2026-12-03T00:18:58.992Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-03T00:18:58.993Z"
+    },
+    "published": {
+      "at": "2026-12-03T00:18:59.242Z",
+      "path": "content/posts/yzhums-com/77717.md"
+    }
+  },
+  "input_hash": "2026-12-02T01:43:39.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1456e590bdc7df79f4b9c611e840ad7874f951dbae2c9284ee5a4520e04acc40"
+}

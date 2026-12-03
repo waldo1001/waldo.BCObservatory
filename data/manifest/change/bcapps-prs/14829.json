@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14829",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Respect review settings and remove Business Skills setup notification",
+  "url": "https://github.com/microsoft/BCApps/pull/14829",
+  "published_at": "2026-12-02T22:32:01Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-03T00:18:19.990Z"
+    },
+    "fetched": {
+      "at": "2026-12-03T00:18:49.030Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-03T00:18:59.250Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004173
+    },
+    "linked": {
+      "at": "2026-12-03T00:18:59.468Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-03T00:18:59.523Z",
+      "path": "content/changes/bcapps/14829.md"
+    }
+  },
+  "input_hash": "f11bc2c3cc3af3709bc955c5fa7cae8b2b445d58:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14829,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f11bc2c3cc3af3709bc955c5fa7cae8b2b445d58",
+    "author": "qasimikram",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa respect review settings and remove business skills setup notification"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "cdceab56c9a24f745eb6e5eec88b385aefb541a7baacba2321a22a6b213ddd2c"
+}
