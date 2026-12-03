@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:19:30.893Z"
   flags: []
 generated:
-  at: "2026-10-26T06:21:45.768Z"
+  at: "2026-12-03T01:04:45.865Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -129,6 +129,11 @@ links:
       label: possibly related
       why: both name Page 31 "Item List"
       by: code
+    - to: post/yzhums-com/12967
+      title: "Dynamics 365 Business Central: How to add a new menu to the Role Center"
+      label: possibly related
+      why: both name Page 31 "Item List"
+      by: code
     - to: post/yzhums-com/74458
       title: "Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page"
       label: possibly related
@@ -146,11 +151,6 @@ links:
       by: code
     - to: post/yzhums-com/65326
       title: "Dynamics 365 Business Central: How to bulk import marketing text to items – Customization"
-      label: possibly related
-      why: both name Page 31 "Item List"
-      by: code
-    - to: post/yzhums-com/73895
-      title: "Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one"
       label: possibly related
       why: both name Page 31 "Item List"
       by: code
@@ -632,10 +632,10 @@ No source states these links: they share an object, a model read them, or a pers
 - [Business Central 2026 release wave 1 (BC28): Define item attributes for item variants](../posts/yzhums-com/70986.md) — possibly related: both name Page 31 "Item List"
 - [Deploy Analysis Views with AL Code in Business Central 2026 Wave 1 (No Manual Setup)](../videos/Fk6kWTe3f2Y.md) — possibly related: both name Page 31 "Item List"
 - [Dynamics 365 Business Central Blog Series: Item Attributes](../posts/yzhums-com/74523.md) — possibly related: both name Page 31 "Item List"
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) — possibly related: both name Page 31 "Item List"
 - [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../posts/yzhums-com/74458.md) — possibly related: both name Page 31 "Item List"
 - [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../posts/yzhums-com/74476.md) — possibly related: both name Page 31 "Item List"
 - [Dynamics 365 Business Central: How to add Marketing Text Factbox to Item List page](../posts/yzhums-com/72069.md) — possibly related: both name Page 31 "Item List"
 - [Dynamics 365 Business Central: How to bulk import marketing text to items – Customization](../posts/yzhums-com/65326.md) — possibly related: both name Page 31 "Item List"
-- [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../posts/yzhums-com/73895.md) — possibly related: both name Page 31 "Item List"
 
 Presenters (as heard): Tobias Fencler, Bat Fabake.

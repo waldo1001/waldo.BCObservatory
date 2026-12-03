@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:59:16.983Z"
+  at: "2026-12-03T01:00:55.314Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9ef57f530e60ce37729522e395650b5d353767092019b9ed202da7285108f720
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ShopSupervisor.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ShopSupervisor.Profile.al
     title: src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ShopSupervisor.Profile.al (releases/29.x)
     date: null
-    commit: 3bad7a4e5349ac903962ce5df2d7321e00742313
+    commit: 89c40e2c7d68aa3c2d423847e2974832c4cd9f87
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "SHOP SUPERVISOR" in Base Application (Microsoft.Manufacturing.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Manufacturing.RoleCenters · captioned "Shop Supervisor - Manufacturing Comprehensive" · BC23-30 · [source at 3bad7a4e](https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ShopSupervisor.Profile.al) · facts from BC29
+Base Application · Microsoft.Manufacturing.RoleCenters · captioned "Shop Supervisor - Manufacturing Comprehensive" · BC23-30 · [source at 89c40e2c](https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ShopSupervisor.Profile.al) · facts from BC29
 
 ## Properties
 

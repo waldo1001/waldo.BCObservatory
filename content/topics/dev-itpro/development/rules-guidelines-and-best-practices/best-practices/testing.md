@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing
 type: topic
 title: Testing
-summary: "Testing best practices for Business Central extensions: a Customer Rewards sample extension built and then tested with the Application Test Toolkit, plus the testing steps required before Marketplace validation. It answers questions about writing test codeunits and about pre-submission test requirements."
+summary: "Testing best practices for Business Central extensions: how to build and test a sample Customer Rewards extension with the Application Test Toolkit, and what testing is required before submitting an extension to Marketplace validation. It answers questions about test codeunits, UI handlers, mocking, and pre-submission checks."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f3314cd9818c8685643a107042c0288e98019559005dc1d961b193d524342040
+  input_hash: 423d724d3a8decb094bdceb932ccffa33a472bc5d74cedecc811e3c40f9607ea
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example
@@ -28,7 +28,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test
     title: Test the advanced sample extension
-    date: "2026-03-16"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -62,7 +62,6 @@ links:
     - change/bcquality/159
     - change/bcquality/202
     - change/bcquality/279
-    - change/bcquality/292
     - change/bcquality/96
 learn_toc_path:
   - Development
@@ -85,33 +84,34 @@ narrative: generated
 
 # Testing
 
-> Testing best practices for Business Central extensions: a Customer Rewards sample extension built and then tested with the Application Test Toolkit, plus the testing steps required before Marketplace validation. It answers questions about writing test codeunits and about pre-submission test requirements.
+> Testing best practices for Business Central extensions: how to build and test a sample Customer Rewards extension with the Application Test Toolkit, and what testing is required before submitting an extension to Marketplace validation. It answers questions about test codeunits, UI handlers, mocking, and pre-submission checks.
 
 Path: [Development](../../../development.md) > [Rules, guidelines, and best practices](../../rules-guidelines-and-best-practices.md) > [Best practices](../best-practices.md) > Testing · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers testing of Business Central extensions from two angles. One is hands-on: a walkthrough builds an advanced Customer Rewards sample extension (codeunits, tables, pages, events, Assisted Setup), and a companion page shows how to test it with the Application Test Toolkit. The other is procedural: a page lists what developers must verify before submitting an extension to Marketplace validation.
+This section covers testing for Business Central extensions from two angles. Two pages walk through a worked example: one builds an advanced sample extension called Customer Rewards, and the other tests it. The third page lists the testing requirements and procedures developers must follow before they submit an extension to Marketplace validation.
 
-Start with "Building an Advanced Sample Extension" to see the extension and the event publishers that act as testing hooks. Then read "Test the advanced sample extension" for test codeunits, test methods, UI handlers, test pages, asserterror and mock event subscribers. Finish with "Testing your extension" as a checklist before you submit to Marketplace.
+The build walkthrough uses codeunits, tables, pages, events and an Assisted Setup wizard. It includes testing hooks exposed through event publishers. The test page then uses the Application Test Toolkit. It covers test codeunits, test pages, UI handlers, and mocking of external service calls.
+
+Start with "Building an Advanced Sample Extension" and "Test the advanced sample extension" if you want to learn the patterns. Go to "Testing your extension" if you are preparing a submission and need the checklist.
 
 ## Key points
 
-- The Customer Rewards sample extension uses codeunits, tables, table and page extensions, event publishers and subscribers, installation logic and an Assisted Setup wizard.
-- Event publishers in the sample extension serve as testing hooks.
-- Tests use the Application Test Toolkit with test codeunits and test methods.
-- UI interactions are handled with UI handlers and test pages.
-- The asserterror statement is used to validate expected errors in business logic.
-- Mock event subscribers are used in the sample extension's tests.
-- Before Marketplace validation, test in an online environment and verify code signing and installation.
-- Pre-submission checks also include user permission testing, demo data import and republish testing.
+- Building an Advanced Sample Extension creates a Customer Rewards extension with codeunits, tables, pages, events and an Assisted Setup wizard.
+- The sample uses event publishers and subscribers, table extensions, page extensions and installation logic.
+- Event publishers in the sample provide testing hooks.
+- Testing the sample uses the Application Test Toolkit with test codeunits and test pages.
+- UI interactions in tests are handled with MessageHandler, ConfirmHandler and StrMenuHandler.
+- External service calls are mocked in the sample's tests.
+- Testing your extension lists the requirements before Marketplace validation: testing in an online environment, code signing, installation verification, user permission testing, demo data import and republish testing.
 
 ## Learn pages
 
 - [Building an Advanced Sample Extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example): Build an advanced Customer Rewards extension in AL for Business Central, using tables, pages, events, and installation code to prepare for tests.
   - In the observatory: [Codeunit 414 "Release Sales Document"](../../../../../objects/codeunit/414.md), [Page 21 "Customer Card"](../../../../../objects/page/21.md), [Page 22 "Customer List"](../../../../../objects/page/22.md), [Table 18 "Customer"](../../../../../objects/table/18.md)
 - [Test the advanced sample extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test): Includes test code for the advanced example extension.
-  - In the observatory: [Page 21 "Customer Card"](../../../../../objects/page/21.md), [Page 22 "Customer List"](../../../../../objects/page/22.md), [Table 18 "Customer"](../../../../../objects/table/18.md)
+  - In the observatory: [Page 21 "Customer Card"](../../../../../objects/page/21.md), [Page 22 "Customer List"](../../../../../objects/page/22.md), [Page 42 "Sales Order"](../../../../../objects/page/42.md), [Table 18 "Customer"](../../../../../objects/table/18.md), [Table 36 "Sales Header"](../../../../../objects/table/36.md), [Table 37 "Sales Line"](../../../../../objects/table/37.md)
 - [Testing your extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-testingyourextension): Describing the steps you must go through to successfully submit your app to Marketplace.
 
 ## Videos, posts and code changes
@@ -124,7 +124,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#159 3 AL/BC testing patterns from an external BC testing expert's blog (Luc van Vugt, fluxxus.nl)](../../../../../changes/bcquality/159.md) (code change): "Table Relation Test hook was checked against BCApps source"
 - [#202 Restore deterministic review fixture coverage](../../../../../changes/bcquality/202.md) (code change): "Registers 23 paired knowledge articles across data modeling, error handling, performance, security, style, testing, UI, upgrade and web services"
 - [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../../../../../changes/bcquality/279.md) (code change): "a test must lower the context to it, run an allowed operation and assert the result"
-- [#292 Refactor review fixtures into article-local registrations](../../../../../changes/bcquality/292.md) (code change): "Review fixtures are now registered locally within article markdown files"
 - [#96 Add missing AL review leaf skills](../../../../../changes/bcquality/96.md) (code change): "Four new AL code review leaf skills were added to cover testing, data modeling, AppSource, and telemetry"
 - [Weekly Review: Business Central AL Development – May 24–30, 2026](../../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa.md) (community post): "AL unit tests can run independently of the base app by structuring logic as a sub-extension"
 - [Your Tests All Pass. I Have Bad News.](../../../../../posts/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620.md) (community post): "mutation testing shows whether a test would notice that line breaking"

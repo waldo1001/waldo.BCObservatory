@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/get-started/develop/marketplace-validation/marketplace-technical-validation-faq",
-  "input_hash": "5ceed59b05fa5eeaf7978914f93ddd054e079df8d1738c8c79c0f34807073b02",
-  "summary": "Marketplace technical validation FAQ pages for Business Central extensions. They answer questions on app identity, names, affixes and ID ranges, code-signing, Application Insights telemetry, app previews, offer types, the validation process, and support channels.",
-  "overview": "This section is a set of FAQ pages for developers and publishers who submit Business Central apps to Marketplace. Each page covers one topic that often causes questions or failed validation: app identity, names and affixes, code-signing, Application Insights, previews, offers, and the validation process itself.\n\nA good starting point is the general Technical Validation FAQ, which gives an overview and points to the specific areas. For a failed submission, go to the Technical Validation Process FAQ. For setup issues, use the pages on code-signing, names, affixes and ID ranges, or Application Insights. The Channels page tells you who to contact for registration, submission, customer, or tooling problems.\n\nThe other pages cover narrower tasks. The app identity FAQ covers changes to names, publishers and app IDs. The previews FAQ covers sharing preview versions in sandboxes. The offer FAQ covers package types and conversion. The develop and maintain FAQ covers Docker and sandbox development.",
+  "input_hash": "f9cad6e40febb67b6e75716e3ed50a0f0c52d9c4afa30896b493ac37d0787a2b",
+  "summary": "Marketplace technical validation FAQ for Business Central covers how apps are validated before Marketplace submission. It answers questions on app identity, previews, code-signing, Application Insights telemetry, names, affixes and ID ranges, offer types, development setup, and support channels.",
+  "overview": "This section is a set of FAQ pages for partners who publish Business Central apps to Marketplace. Each page takes one part of the submission and validation path: the validation process itself, app identity, code-signing, telemetry, naming and ID ranges, previews, offer setup, and where to get help.\n\nStart with the Technical Validation FAQ, which gives an overview and points to the topic pages. Then use the page that matches your problem. The Validation Process FAQ covers release coverage, country/region checks, baseline comparisons, and common failures. The Names, Affixes, and ID Ranges FAQ and the App Identity FAQ cover what you must register and what you can change. The Channels FAQ tells you who to contact when something goes wrong.\n\nOther pages cover practical work: developing in Docker containers or online sandboxes, code-signing with PFX files or Azure Key Vault, configuring Application Insights connection strings, sharing preview versions with selected customers, and managing offers in Partner Center.",
   "key_points": [
-    "App identity FAQ covers rules for changing app names, publishers and app IDs, plus versioning, data migration and moving tables between extensions.",
-    "App previews use hide keys configured in Partner Center, are installed in sandbox environments through specific URLs, and support telemetry through Azure Application Insights.",
-    "Code-signing FAQ covers PFX and Azure Key Vault signing, rejection of self-signed certificates, certificate reuse, and hardware-protected private keys.",
-    "Names, affixes and ID ranges FAQ explains how publishers register object affixes and ID ranges, with naming conventions, namespace usage and character limits.",
-    "Technical Validation Process FAQ covers automated validation, breaking change validation, release and country/region targeting, library dependencies, and what to do when validation fails.",
-    "Offer FAQ covers Connect and Add-on apps, offer conversion, the Partner Center submission API and Product Ingestion API, Contact Me listings, and keeping the app ID to preserve reviews and offer URLs.",
-    "Application Insights FAQ helps with enabling telemetry for submissions, validating connection strings, and interpreting validation signals.",
-    "Channels FAQ: d365val@microsoft.com for publisher affix registration, Partner Center for submission issues, Business Central support for customer problems, GitHub for BcContainerHelper, and Viva Engage for community discussion."
+    "App Identity FAQ covers rules for changing app names, publishers, and app IDs, including version requirements, data migration, and moving tables between extensions.",
+    "Code-signing FAQ covers certificate requirements, signing with a PFX file or Azure Key Vault, and why self-signed certificates are rejected. It also covers certificate reuse and hardware-protected private keys.",
+    "Names, Affixes, and ID Ranges FAQ explains how publishers register object affixes (prefix and suffix) and ID ranges. It also covers namespace use, character limits, and automated validation.",
+    "App Previews FAQ describes sharing preview versions with selected customers in sandbox environments, using hide keys set in Partner Center and installation URLs, with telemetry and breaking-change validation.",
+    "Application Insights and Submission FAQ helps with enabling telemetry for submissions, validating connection strings, reading validation signals, and configuring data sampling.",
+    "Offer FAQ covers Connect and Add-on app package types, offer conversion, Partner Center submission automation (including the Product Ingestion API), Contact Me listings, and keeping the app ID to preserve reviews and offer URLs.",
+    "Validation Process FAQ covers automated application validation, breaking-change validation, preview creation, library app dependencies, and Per-Tenant-Extensions support.",
+    "Channels FAQ: d365val@microsoft.com for publisher affix registration, Partner Center for submission issues, Business Central support for customer problems, GitHub for BcContainerHelper questions, and Viva Engage for community discussion."
   ],
   "members_used": 10,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-02T01:07:52.084Z",
+  "at": "2026-12-03T01:08:22.013Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.021952
+    "cost_usd": 0.022761999999999998
   }
 }

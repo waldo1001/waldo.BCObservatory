@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:12:44.798Z"
   flags: []
 generated:
-  at: "2026-11-30T14:55:02.403Z"
+  at: "2026-12-03T01:04:45.865Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -281,6 +281,11 @@ links:
       label: possibly related
       why: both name Page 22 "Customer List"
       by: code
+    - to: post/yzhums-com/12967
+      title: "Dynamics 365 Business Central: How to add a new menu to the Role Center"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
     - to: post/yzhums-com/68731
       title: "Dynamics 365 Business Central: How to get current Profile (Role) info (Profile ID, Display Name, Source, Role Center ID, etc.) via AL"
       label: possibly related
@@ -298,11 +303,6 @@ links:
       by: code
     - to: post/yzhums-com/72040
       title: "Dynamics 365 Business Central: How to quickly identify the first transaction date and the number of days since the last sale with a customer"
-      label: possibly related
-      why: both name Page 22 "Customer List"
-      by: code
-    - to: post/yzhums-com/61818
-      title: "Dynamics 365 Business Central: How to substitute a page for another page via AL"
       label: possibly related
       why: both name Page 22 "Customer List"
       by: code
@@ -946,10 +946,10 @@ No source states these links: they share an object, a model read them, or a pers
 - [Business Central v29: System Audit Fields Now Available in Analysis Mode](../videos/H7R_m8Ue38g.md) — possibly related: both name Page 22 "Customer List"
 - [Creating Data Driven Text with AI in Business Central](../posts/aardvarklabs-blog/1816.md) — possibly related: both name Codeunit 457 "Environment Information"
 - [Dynamics 365 Business Central: Convert Word (.docx) To PDF (.pdf) within BC (No control add-in and APIs)](../posts/yzhums-com/63595.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) — possibly related: both name Page 22 "Customer List"
 - [Dynamics 365 Business Central: How to get current Profile (Role) info (Profile ID, Display Name, Source, Role Center ID, etc.) via AL](../posts/yzhums-com/68731.md) — possibly related: both name Page 22 "Customer List"
 - [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../posts/yzhums-com/56521.md) — possibly related: both name Page 22 "Customer List"
 - [Dynamics 365 Business Central: How to quickly get User Experience/Experience Tier (Essential or Premium) in AL](../posts/yzhums-com/67552.md) — possibly related: both name Page 22 "Customer List"
 - [Dynamics 365 Business Central: How to quickly identify the first transaction date and the number of days since the last sale with a customer](../posts/yzhums-com/72040.md) — possibly related: both name Page 22 "Customer List"
-- [Dynamics 365 Business Central: How to substitute a page for another page via AL](../posts/yzhums-com/61818.md) — possibly related: both name Page 22 "Customer List"
 
 Presenters (as heard): Peter Borring, Stephen Balslev, Espen Kristoffersen, Freddy Christensen, Asbjørn, Peter, Stefan, Esben, Kurt.

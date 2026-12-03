@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:59:16.983Z"
+  at: "2026-12-03T01:00:55.314Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c32ac57a0df53677fcf44d0e487c7ef7aa463fb402adfb75da87e4733267b6e9
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPartyInfoProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPartyInfoProvider.Interface.al
     title: src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPartyInfoProvider.Interface.al (releases/29.x)
     date: null
-    commit: 3bad7a4e5349ac903962ce5df2d7321e00742313
+    commit: 89c40e2c7d68aa3c2d423847e2974832c4cd9f87
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "PEPPOL Party Info Provider" in PEPPOL (Microsoft.Peppol). 20 public procedures. Introduced in BC29, still in BC30.
 
-PEPPOL · Microsoft.Peppol · BC29-30 · [source at 3bad7a4e](https://github.com/microsoft/BCApps/blob/3bad7a4e5349ac903962ce5df2d7321e00742313/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPartyInfoProvider.Interface.al) · facts from BC29
+PEPPOL · Microsoft.Peppol · BC29-30 · [source at 89c40e2c](https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPartyInfoProvider.Interface.al) · facts from BC29
 
 ## Procedures
 

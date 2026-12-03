@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/yzhums-com/12967",
+  "input_hash": "a3f11c69ffba36a2d366eb96eb5564e24eaddb4aef9ed3b5b248ea65605cfc2f",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-03T01:07:01.528Z",
+  "issues": [
+    "The summary and key points match the post: extend the Sections area with a page extension, nest groups for submenus, and the change applies only to the Role Center you extend.",
+    "Every listed object appears in the sample code.",
+    "All three quotes appear in the post, apart from small capitalization differences."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.031428,
+    "posts_in_call": 2
+  }
+}

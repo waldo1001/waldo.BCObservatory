@@ -2,20 +2,20 @@
 id: topic/dev-itpro/get-started/develop
 type: topic
 title: Develop
-summary: Develop covers building, customizing, publishing and maintaining Business Central apps and extensions. It answers questions on getting started as a partner, Marketplace submission and validation, embed apps, app lifecycle, localization, and Microsoft versus partner responsibilities online.
+summary: Develop covers building, customizing, publishing and maintaining Business Central apps. It answers questions on app components, tenant customization, localization, Marketplace submission and validation, app lifecycle, Microsoft versus partner responsibilities, and embed apps.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.733Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5cb33551398c6422551da18427cbb1339db2fc1d4c486d06c88f08bb74bb43b4
+  input_hash: edc2cdb04766245a41670e70b48051ae332f17154c23cbeaad925041e1aa21e6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/appsource
@@ -223,7 +223,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process
     title: Marketplace Technical Validation Process FAQ
-    date: "2026-11-27"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -237,7 +237,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission
     title: Technical Validation Checklist
-    date: "2026-11-27"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -313,28 +313,28 @@ narrative: generated
 
 # Develop
 
-> Develop covers building, customizing, publishing and maintaining Business Central apps and extensions. It answers questions on getting started as a partner, Marketplace submission and validation, embed apps, app lifecycle, localization, and Microsoft versus partner responsibilities online.
+> Develop covers building, customizing, publishing and maintaining Business Central apps. It answers questions on app components, tenant customization, localization, Marketplace submission and validation, app lifecycle, Microsoft versus partner responsibilities, and embed apps.
 
-Path: [Get started](../get-started.md) > Develop · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../get-started.md) > Develop · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The Develop section is for partners and developers who tailor Business Central or build apps for the Microsoft commercial marketplace. It ranges from customizing a tenant with the in-client Designer or AL extensions, to building Connect and Add-on apps, localization solutions, and embed apps.
+The Develop section is for partners and developers who build on Business Central. It starts with the business case (the SMB opportunity, Connect and Add-on app types) and the components and capabilities of an app, such as APIs, Power BI, Power Automate, Power Apps and Outlook Add-in. Customizing tenants explains the two routes: the in-client Designer for UI changes, and AL extensions in Visual Studio Code for deeper changes, tested in sandbox or Docker first.
 
-Start with "The SMB opportunity for app publishers" for the business context and app types, then "Get started building apps" for partner registration, publisher setup, object range and submission to Partner Center. "Components and capabilities" shows integration options such as APIs, Power BI, Power Automate and Power Apps.
+For publishing, start with "Get started building apps": become a partner, register as a publisher, get a unique object range, build the solution and submit it through Partner Center. "Add your App to Marketplace" describes the marketing and technical validation, with detail in the Marketplace validation subtopic. Embed apps, partner-branded solutions on the platform, have their own subtopic.
 
-For submission and upkeep, use "Add your App to Marketplace" and the Marketplace validation subtopic for the technical and marketing checklists. After release, the lifecycle, maintenance and Microsoft responsibilities pages explain updates, breaking changes and who runs what. "Discontinuing a Marketplace App" covers removal. The Embed apps subtopic covers partner-branded solutions.
+After release, the lifecycle, maintenance and responsibility pages explain how apps behave through service updates, bug fixes and breaking changes. They also cover how to keep Marketplace apps and per-tenant extensions compatible with major and minor releases, what Microsoft runs online, and how to discontinue a Marketplace app.
 
 ## Key points
 
-- Customize a tenant with the in-client Designer for UI changes, or with AL extensions (page and table extensions, business logic) in Visual Studio Code. Test in sandbox or Docker first.
-- Getting started on Marketplace involves becoming a partner, registering as a publisher, getting a unique object range, building the solution and submitting through Partner Center.
-- Marketplace submission needs both technical and marketing validation. The Marketplace validation subtopic has 15 pages, including checklists, landing page and video guidance, and a technical validation FAQ.
-- Apps can integrate through the Dynamics 365 API endpoint, Outlook Add-in, Power BI, Power Automate, Power Apps and Azure Machine Learning.
-- Lifecycle pages cover service updates, app updates, bug fixes, breaking changes and extension data retention. Publishers and resellers must keep Marketplace apps and per-tenant extensions compatible with major and minor releases. The AppSourceCop analyzer, preview testing and enforcement periods support this.
-- Microsoft handles infrastructure, storage, high availability, disaster recovery, platform security, diagnostics and patching, plus the base application. Partners maintain their own apps and extensions.
-- Localization apps address local regulatory requirements and national standards. They can use RapidStart data packages, translations and setup guides.
-- Embed apps are partner-branded solutions. Their pages cover partner qualification, application family name in URLs, LCS deployment, customer access management and the App Management API.
+- Two customization routes: in-client Designer for UI changes, or AL extensions (page and table extensions, business logic) in Visual Studio Code, tested on sandbox or Docker before production.
+- Getting started with Marketplace apps requires partner registration, a publisher account, a unique object range, a developer license file, prefix or suffix registration, and submission through Partner Center.
+- Marketplace submission needs both marketing validation and technical validation, with special handling for embed apps; details are in the Marketplace validation subtopic.
+- Localization apps address local regulatory requirements, national standards and market needs, using items like RapidStart data packages, translations and setup guides.
+- Maintaining apps means keeping up with major and minor releases using preview versions, enforcement periods and the AppSourceCop analyzer to detect technical incompatibility.
+- Microsoft handles infrastructure, capacity, high availability, disaster recovery, platform security and patching online; partners maintain their own apps and extensions.
+- Discontinuing a Marketplace app involves customer notification, stop distribution, and listing updates, including a Contact Me listing type.
+- Embed apps cover partner qualification, application family name use in URLs, LCS deployment, customer access management and the App Management API.
 
 ## Subtopics
 

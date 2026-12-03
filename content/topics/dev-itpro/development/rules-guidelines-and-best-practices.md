@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/rules-guidelines-and-best-practices
 type: topic
 title: Rules, guidelines, and best practices
-summary: "Rules, guidelines, and best practices for Business Central extension development: how to obsolete AL objects, methods, and symbols, how to deprecate external business events, and a best practices subtopic on coding, testing, security, performance, and Marketplace validation."
+summary: Rules, guidelines, and best practices for Business Central AL development. It covers deprecating objects, methods, symbols, and external business events, plus best practices for coding, testing, performance, security, telemetry, and Marketplace validation.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.848Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5e7fb1685fafbfd7f9a5c55cd6c5aaceb6188977b5dbef07a08c0d660c5b8d5f
+  input_hash: 16c90e5f9ef3a4ddcba8d0da430133a93c4b6bd076956abcaed4146a0df357d8
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-instrument-application-for-telemetry
@@ -126,27 +126,20 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-overview
     title: Rules and guidelines for AL code
-    date: "2023-04-11"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test
     title: Test the advanced sample extension
-    date: "2026-03-16"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-testingyourextension
     title: Testing your extension
-    date: "2023-04-11"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-userscenario
-    title: User scenario documentation
     date: "2023-04-11"
     commit: null
     t: null
@@ -181,43 +174,43 @@ parent: topic/dev-itpro/development
 children:
   - topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices
 coverage:
-  learn: 19
+  learn: 18
   code: 0
   video: 0
   blog: 0
   guideline: 0
 bc_forms: []
-member_hash: c1346913c56660145a86c78df755f50dc9b2260b080b9fdd9b7870929fed1757
+member_hash: 4979a3896af56c53fabbbd3034128fe2c3944b724b622cdae25f374405683066
 narrative: generated
 ---
 
 # Rules, guidelines, and best practices
 
-> Rules, guidelines, and best practices for Business Central extension development: how to obsolete AL objects, methods, and symbols, how to deprecate external business events, and a best practices subtopic on coding, testing, security, performance, and Marketplace validation.
+> Rules, guidelines, and best practices for Business Central AL development. It covers deprecating objects, methods, symbols, and external business events, plus best practices for coding, testing, performance, security, telemetry, and Marketplace validation.
 
-Path: [Development](../development.md) > Rules, guidelines, and best practices · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../development.md) > Rules, guidelines, and best practices · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects the rules developers follow when building and maintaining Business Central extensions. Two pages deal with lifecycle changes: how to mark AL objects, methods, and symbols as obsolete, and how to deprecate external business events so integrations can move to replacements.
+This section collects the rules a developer follows when building and maintaining Business Central extensions. Two pages on its own deal with obsoleting: one on marking objects, methods, and symbols as obsolete in AL, and one on deprecating external business events.
 
-The Best practices subtopic (17 pages) covers the wider craft: AL code conventions, restrictions, testing, performance, security, telemetry, connectivity app requirements, and user scenario documentation. It also helps prepare an extension for Marketplace validation.
+The obsoleting guide explains the ObsoleteState, ObsoleteReason, and ObsoleteTag properties, the [Obsolete] attribute, preprocessor directives, and the analyzer rules that enforce them. The external business events page builds on this. It shows how to mark an event as obsolete pending first, then remove it in a later version, so external integrations can move to a replacement event. It mentions version 27.0.
 
-Start with Best practices for general guidance on writing and shipping an extension. Use the obsolete and deprecation pages when you need to remove or replace something that other code or external systems may depend on.
+The Best practices subtopic (16 pages) covers the wider development lifecycle. Topics include AL code conventions, restrictions to avoid, testing, performance, security, telemetry, and connectivity app requirements. Start there for guidance on getting an app through Marketplace validation. Start with the obsoleting pages when you need to retire code without breaking dependent extensions or integrations.
 
 ## Key points
 
-- Obsoleting in AL uses the ObsoleteState, ObsoleteReason, and ObsoleteTag properties, or the [Obsolete] attribute.
-- Analyzer rules enforce obsolete handling, and preprocessor directives are part of the obsoleting guidance.
-- External business events are deprecated by first marking them obsolete pending, then removing them in a future version.
-- Deprecating an external business event involves the Obsolete and ExternalBusinessEvent attributes, a DisplayName prefix, and event versioning (listed for version 27.0).
-- The goal of deprecation is that external integrations are informed and can move to replacement events.
-- The Best practices subtopic covers AL code conventions, restrictions, testing, performance, and security.
-- Best practices also covers telemetry, connectivity app requirements, and user scenario documentation, and explains how to prepare extensions for Marketplace validation.
+- Obsolete AL objects, methods, and symbols with the ObsoleteState, ObsoleteReason, and ObsoleteTag properties or the [Obsolete] attribute.
+- Analyzer rules and preprocessor directives help enforce and manage obsolete code.
+- External business events are deprecated in two steps: mark them obsolete pending, then remove them in a future version.
+- The external business events deprecation page uses the Obsolete and ExternalBusinessEvent attributes, a DisplayName prefix, and event versioning. It refers to version 27.0.
+- Deprecating events this way lets external integrations move to replacement events.
+- The Best practices subtopic has 16 pages on AL code conventions, restrictions to avoid, testing, performance, security, and telemetry.
+- It also covers connectivity app requirements and how to publish apps that pass Marketplace validation.
 
 ## Subtopics
 
-- [Best practices](rules-guidelines-and-best-practices/best-practices.md) (17 pages)
+- [Best practices](rules-guidelines-and-best-practices/best-practices.md) (16 pages)
 
 ## More Learn pages
 

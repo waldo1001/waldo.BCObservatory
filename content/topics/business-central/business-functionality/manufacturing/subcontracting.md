@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -108,6 +108,7 @@ links:
     - change/bcapps/12783
     - change/bcapps/12986
     - change/bcapps/13012
+    - change/bcapps/13103
     - change/bcapps/13166
     - change/bcapps/13261
     - change/bcapps/13293
@@ -241,6 +242,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12783 [29.x] Subcontractor Price ignores Run Time when creating purchase cost for time-based subcontracting operations](../../../../changes/bcapps/12783.md) (code change): "Subcontractor price for Time-based operations ignored the routing line's operation time factor"
 - [#12986 Fix Work Center field persistence when auto-save is disabled](../../../../changes/bcapps/12986.md) (code change): "Validating Subcontractor No. on the Work Center Card now saves pending changes"
 - [#13012 [Subcontracting] Assign worksheet suggestions to existing purchase orders](../../../../changes/bcapps/13012.md) (code change): "Subcontracting worksheet users can now assign suggestions to existing open purchase orders"
+- [#13103 Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit](../../../../changes/bcapps/13103.md) (code change): "Vendor-supplied component purchase lines in subcontracting now use correct requirement and order dates"
 - [#13166 [Master]-WIP transfer warehouse shipment incorrectly requires Bin Code](../../../../changes/bcapps/13166.md) (code change): "WIP transfer warehouse shipment in Subcontracting no longer incorrectly requires"
 - [#13261 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../../../../changes/bcapps/13261.md) (code change): "Small change to the Subc. RequisitionLine table extension in Subcontracting"
 - [#13293 [29.X]-WIP transfer warehouse shipment incorrectly requires Bin Code](../../../../changes/bcapps/13293.md) (code change): "WIP transfer in Subcontracting no longer incorrectly requires a Bin Code"

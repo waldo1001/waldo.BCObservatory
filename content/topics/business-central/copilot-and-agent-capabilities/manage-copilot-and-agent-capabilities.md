@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.123Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -79,7 +79,6 @@ links:
     - post/yzhums-com/67462
     - post/yzhums-com/68482
     - post/yzhums-com/68484
-    - post/yzhums-com/69067
     - post/yzhums-com/69256
     - post/yzhums-com/72431
     - post/yzhums-com/74703
@@ -103,7 +102,7 @@ coverage:
   learn: 5
   code: 3
   video: 1
-  blog: 13
+  blog: 12
   guideline: 0
 bc_forms:
   - 7771
@@ -164,7 +163,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)](../../../posts/yzhums-com/67462.md) (community post): "Billing Type column on the Copilot and Agent Capabilities page"
 - [Dynamics 365 Business Central: How to hide the Sales Order Agent and Payables Agent icons in the upper right corner](../../../posts/yzhums-com/68482.md) (community post): "Deactivate agents through the Copilot & agent capabilities page"
 - [Dynamics 365 Business Central: Regarding the cost of the Copilot/Agent features (Manage consumption-based billing for agent capabilities)](../../../posts/yzhums-com/68484.md) (community post): "new agent capabilities like Sales Order Agent and Payables Agent use consumption-based billing"
-- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../posts/yzhums-com/69067.md) (community post): "Copilot agent icons in the upper right corner can be hidden through configuration"
 - [Dynamics 365 Business Central: Black Friday 1K AI Power-Up campaign (Free copilot credits)](../../../posts/yzhums-com/69256.md) (community post): "Agent features consume credits: Sales Order Agent actions cost 5 credits"
 - [Dynamics 365 Business Central: How to monitor User AI Consumption Data within BC (Agent consumption overview)](../../../posts/yzhums-com/72431.md) (community post): "track Copilot Credit consumption directly within the application through the Agent Consumption Overview page"
 - [Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies](../../../posts/yzhums-com/74703.md) (community post): "controls for managing Copilot and agent data movement across Azure geographies"

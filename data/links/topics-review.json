@@ -2857,76 +2857,214 @@
       }
     },
     "topic/business-central/business-functionality/sales": {
+      "post/yzhums-com/65326@48449cb68de280af": {
+        "verdict": "keep",
+        "reason": "Item marketing text is used in sales and customer-facing selling, so it is close enough to the Sales section to keep when in doubt.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/66212@382f4116ce153e4c": {
+        "verdict": "keep",
+        "reason": "It customizes default line quantities on sales documents, which this section documents.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/68428@c44da8ee6d1716d6": {
+        "verdict": "keep",
+        "reason": "It adds a check before posting sales documents, extending sales posting.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/69356@c565a140cb20a251": {
+        "verdict": "keep",
+        "reason": "It automates the sales order archiving that the Sales section documents.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/70137@7549225fc5208ecc": {
+        "verdict": "keep",
+        "reason": "It covers sales document comments and how they are shown in a FactBox and in reports.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/71137@3215568ca222ff1b": {
+        "verdict": "keep",
+        "reason": "It covers sending posted sales shipments and return receipts by email, which are sales documents.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/71304@d5f72bf352306d07": {
+        "verdict": "keep",
+        "reason": "Drop shipments from sales orders are part of the sales process this section documents.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/71489@30bede6bfb81030a": {
+        "verdict": "keep",
+        "reason": "It covers undoing posted sales shipments for drop shipments, a sales correction process.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/71648@56f0ac64fad920dc": {
+        "verdict": "keep",
+        "reason": "It covers Get Shipment Lines for combining sales shipments into one invoice, which this section documents.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/74091@fbfc95b1f88a1f72": {
+        "verdict": "drop",
+        "reason": "Creating production orders from sales orders is documented more exactly in the Manufacturing section beside this one.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/74172@68298266e334ae55": {
+        "verdict": "drop",
+        "reason": "Passing custom fields into production orders is a manufacturing development topic, not a sales feature.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
+      "post/yzhums-com/74940@0a04d2158fa0cf45": {
+        "verdict": "keep",
+        "reason": "It covers checking for duplicate external document numbers on sales documents.",
+        "at": "2026-12-03T01:06:41.980Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/2965@a38109fce595bda0": {
         "verdict": "drop",
-        "reason": "The lesson is building AI agents with grounded search; adding samples to sales orders is just the demo scenario.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Subject is building AI agents with grounded search; adding samples to sales orders is only the demo example.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3704@03d714dcce8ca13f": {
         "verdict": "drop",
-        "reason": "It's about an integration pattern using Power Automate, business events and SFTP; the sales invoice is only the example document.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Subject is a Power Automate/SFTP document-transfer pattern; the sales invoice is just the example file.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/@99482879dddcf915": {
         "verdict": "drop",
-        "reason": "It's about designing Word report layouts with an MCP tool; the sales quote is only the sample report.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Subject is an AI tool for designing Word report layouts; the sales quote is only the sample report.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/duiliotacconi-com/1667@446c0b74fa2f32e9": {
         "verdict": "keep",
-        "reason": "It explains a change in how sales document posting processes lines, which affects posting sales documents.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Covers how sales document posting processes lines, part of the sales posting this section documents.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3905080819923012785@52156de09484cd22": {
         "verdict": "keep",
-        "reason": "It covers emailing and attaching PDFs for posted sales shipments and return receipts, which are sales documents.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Covers emailing posted sales shipments and return receipts, which are sales documents.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-56-understand-missing-fields-in-copy-documents/@3fac2d74cc67c469": {
         "verdict": "keep",
-        "reason": "It explains which fields carry over when copying sales documents from posted or archived orders.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Explains which sales order fields carry over when copying sales documents.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-74-copy-document/@0309219f187e1607": {
         "verdict": "keep",
-        "reason": "It discusses how the sales Copy Document feature handles custom fields, which extends a documented sales capability.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Discusses how the Copy Document feature for sales documents handles custom fields.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-84-item-missing-from-sales-line-lookup/@a6b9f52e5b49d7a0": {
         "verdict": "keep",
-        "reason": "It explains why items are hidden from the sales line lookup (Blocked and Sales Blocked), which comes up when entering sales lines.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Troubleshoots item lookup on sales lines using the Sales Blocked setting.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/10326@0d51c1a7b7e06f52": {
         "verdict": "keep",
-        "reason": "It shows how to post a sales credit memo with an item charge, which is a sales returns and credit scenario.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Explains posting a sales credit memo with an item charge.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/yzhums-com/63644@bd6456dccce2f10b": {
         "verdict": "keep",
-        "reason": "It covers the Stockout Warning setting in Sales & Receivables Setup that applies on sales documents.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Covers the stockout warning on sales documents and how to extend it.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/yzhums-com/64277@596d600886ad9237": {
         "verdict": "keep",
-        "reason": "It covers editing sales price lists in Excel under the new sales pricing experience.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Covers editing sales price lists in Excel.",
+        "at": "2026-12-03T01:06:42.765Z",
         "v": 2
       },
       "post/yzhums-com/64609@8e88925380585b0d": {
         "verdict": "keep",
-        "reason": "It concerns updating fields on posted sales invoices through the Posted Sales Inv. - Update page.",
-        "at": "2026-12-02T01:05:26.662Z",
+        "reason": "Covers updating posted sales invoices, a sales document task.",
+        "at": "2026-12-03T01:06:42.765Z",
+        "v": 2
+      },
+      "post/yzhums-com/75073@8cf1463c91b41f54": {
+        "verdict": "keep",
+        "reason": "Adds customer signature capture to sales orders, which extends the sales documents this section covers.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/07G7aC14Y_w@68740331617169f0": {
+        "verdict": "drop",
+        "reason": "An overview of E-Documents and EDI, mostly purchase orders and French e-reporting; E-Documents is documented outside Sales.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/3tmaVpPTQLw@b7e25b47b50e4453": {
+        "verdict": "drop",
+        "reason": "Shopify Connector B2B features belong to the sibling section Online store with Shopify.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/DJ3LPRxn27g@b41fa844f8240e50": {
+        "verdict": "keep",
+        "reason": "Drop shipments are part of sales order processing, which this section documents.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/fatcqVFrTXI@5b8350204a49289f": {
+        "verdict": "keep",
+        "reason": "Demonstrates entering sales invoices and credit memos in Business Central.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/fdP1HKBEDjA@6af3635966f0e3d7": {
+        "verdict": "keep",
+        "reason": "Covers sales invoice documents and sales journals for receivables in Business Central.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/PB2ZG8fM3EE@5e64bc0343800835": {
+        "verdict": "drop",
+        "reason": "Copilot autofill is a general data-entry feature, not specific to sales.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/PIWxU93eCT4@dd35816b55e7e608": {
+        "verdict": "keep",
+        "reason": "Shows editing sales price lists in Excel, which is part of sales pricing.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/TSLXzbeyE7Y@115b88135d2b7633": {
+        "verdict": "drop",
+        "reason": "Mainly about Copilot Chat in general; the sales analysis is one example of its use.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/VjYMhjjc3uw@4ff4b045d8ad390f": {
+        "verdict": "drop",
+        "reason": "Shopify B2B companies and locations belong to the sibling section Online store with Shopify.",
+        "at": "2026-12-03T01:06:43.445Z",
+        "v": 2
+      },
+      "video/YSDfDjrMUb0@a662c19382da2ba6": {
+        "verdict": "drop",
+        "reason": "A Shopify Connector overview, which the sibling Shopify section documents more exactly.",
+        "at": "2026-12-03T01:06:43.445Z",
         "v": 2
       }
     },
@@ -3260,32 +3398,38 @@
     "topic/business-central/business-functionality/set-up-business-central/set-up-sales": {
       "post/yzhums-com/67489@fd4fda740b59691e": {
         "verdict": "drop",
-        "reason": "The post is about expanded page personalization across many pages, not about setting up sales.",
-        "at": "2026-10-26T08:18:36.263Z",
+        "reason": "Subject is page personalization of extra fields, not sales setup.",
+        "at": "2026-12-03T01:06:37.091Z",
         "v": 2
       },
       "post/yzhums-com/72984@1ca77364821acdfe": {
         "verdict": "drop",
-        "reason": "It covers country/region address format settings that control a Customer Card field, not sales setup.",
-        "at": "2026-10-26T08:18:36.263Z",
+        "reason": "About Countries/Regions address format settings controlling a Customer Card field, not sales setup.",
+        "at": "2026-12-03T01:06:37.091Z",
+        "v": 2
+      },
+      "post/yzhums-com/77717@21fcdd56f2d1fb50": {
+        "verdict": "keep",
+        "reason": "Explains the Logo Position on Documents setting in Sales & Receivables Setup.",
+        "at": "2026-12-03T01:06:37.091Z",
         "v": 2
       },
       "video/cc6rEVDhlzs@5913c29ec7aa62c2": {
         "verdict": "keep",
-        "reason": "It demonstrates creating and applying customer templates, which are part of setting up sales.",
-        "at": "2026-10-26T08:18:36.263Z",
+        "reason": "Demonstrates setting up and applying customer templates, part of sales setup.",
+        "at": "2026-12-03T01:06:37.091Z",
         "v": 2
       },
       "video/gBB0elWQWM8@d737550d34343482": {
         "verdict": "keep",
-        "reason": "It shows the stockout warning toggle in Sales & Receivables Setup and how it affects sales lines.",
-        "at": "2026-10-26T08:18:36.263Z",
+        "reason": "Shows the stock-out warning toggle configured in Sales & Receivables Setup.",
+        "at": "2026-12-03T01:06:37.091Z",
         "v": 2
       },
       "video/tP-0VcN7fcU@1b0bdf3af074f29a": {
         "verdict": "keep",
-        "reason": "It demonstrates customer templates with posting groups and dimension defaults, which are part of sales setup.",
-        "at": "2026-10-26T08:18:36.263Z",
+        "reason": "Covers customer template setup with posting groups and dimension defaults, part of sales setup.",
+        "at": "2026-12-03T01:06:37.091Z",
         "v": 2
       }
     },
@@ -3678,172 +3822,154 @@
     "topic/business-central/copilot-and-agent-capabilities": {
       "post/freddysblog/https://freddysblog.com/2026/08/17/which-tasks-should-you-delegate-to-ai-agents@f72e8594b3e110d4": {
         "verdict": "drop",
-        "reason": "Generic essay on delegating tasks to AI agents, not about Business Central Copilot or agent features.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "General advice on delegating tasks to AI agents, not about Business Central's Copilot or agent features.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/08/23/which-model-should-you-use-for-which-task@80c0cd1239080258": {
         "verdict": "drop",
-        "reason": "Generic AI model selection discussion, not about any Business Central Copilot capability.",
-        "at": "2026-11-30T15:03:07.923Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/15508@9c3779aa7c8babd2": {
-        "verdict": "drop",
-        "reason": "Community idea roundup across all areas; Copilot is only mentioned in passing.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "General guidance on choosing AI models, not about any capability this section documents.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "post/thinkaboutit-be/7169@710ebd95f4cc2a1c": {
-        "verdict": "drop",
-        "reason": "Launch-event video list covering every product area, not specifically about Copilot capabilities.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "verdict": "keep",
+        "reason": "A list of launch-event videos whose main focus includes Business Central Copilot and AI features.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "post/thinkaboutit-be/7797@7ee0656dce168aca": {
-        "verdict": "drop",
-        "reason": "Training-session list across all areas; Payables Agent is just one item in a general roundup.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "verdict": "keep",
+        "reason": "A list of launch sessions that covers the new Payables Agent and other Copilot and agent features.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "post/yzhums-com/69476@cf192735d838cb17": {
         "verdict": "keep",
-        "reason": "Directly covers the Copilot and agent capabilities listed in this section.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "Directly surveys the Copilot and agent capabilities listed in this section.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "video/94Lqd7Ap8YQ@0a1b2b9fe5077066": {
         "verdict": "drop",
-        "reason": "About partner AI upskilling and the BC Talent program, not Copilot features.",
-        "at": "2026-11-30T15:03:07.923Z",
-        "v": 2
-      },
-      "video/bHXEbtsx0JY@2ef279fa3b2b0c53": {
-        "verdict": "drop",
-        "reason": "Sustainability emissions Copilot isn't among this section's subtopics and is likely documented with sustainability.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "About partner AI upskilling and the BC Talent program, not about the product's Copilot features.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "video/GlY_e-jH0V0@247f507f5eedf235": {
         "verdict": "drop",
-        "reason": "Generic Copilot adoption advice, not Business Central Copilot capabilities.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "General advice on adopting AI and Copilot, not about Business Central's Copilot capabilities.",
+        "at": "2026-12-03T01:06:45.539Z",
+        "v": 2
+      },
+      "video/JBGuaqk5nXk@b9f8b39223f9c12c": {
+        "verdict": "drop",
+        "reason": "The Sustainability Copilot isn't one of this section's subtopics and is likely documented in the sustainability area.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "video/p460TIQL2zw@051ea811e09479f4": {
         "verdict": "drop",
-        "reason": "About mental load with AI tools, unrelated to documented capabilities.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "About mental load from AI tools in general, with nothing on Business Central features.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "video/q0TxpWfm9rc@05e46dc086a9b338": {
         "verdict": "keep",
-        "reason": "Covers enhancements to Copilot summaries, matching the Summarize subtopic.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "Covers improvements to Copilot summaries, which matches the Summarize subtopic.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
-      "video/q9Q1fOA0818@7f1d98f29b7e8e65": {
-        "verdict": "drop",
-        "reason": "General Business Central marketing overview that only mentions Copilot in passing.",
-        "at": "2026-11-30T15:03:07.923Z",
+      "video/RtG0l-4zlCI@a0f16b33a91ad6b3": {
+        "verdict": "keep",
+        "reason": "A Business Central Copilot data-editing preview; the closest match is Autofill or Copilot chat.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "video/WFAZLsUTk20@b5038b1844a7c226": {
-        "verdict": "drop",
-        "reason": "Agent instruction history is a custom-agent development tool, likely covered under Development rather than this section.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "verdict": "keep",
+        "reason": "Covers the history of instructions given to Business Central agents, which relates to managing agent capabilities.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       },
       "video/xJ8gYzvWnTI@c35c64bfa5d8707f": {
         "verdict": "keep",
-        "reason": "Shows Sales Order Agent, Payables Agent and agent task management covered in this section.",
-        "at": "2026-11-30T15:03:07.923Z",
+        "reason": "Covers the Sales Order Agent, the Payables Agent and the agent task pane.",
+        "at": "2026-12-03T01:06:45.539Z",
         "v": 2
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/analysis-assist": {
-      "post/gerardorenteria-blog/11616@b051282ea6140bc2": {
-        "verdict": "drop",
-        "reason": "General v27 release overview with no coverage of analysis assist.",
-        "at": "2026-11-20T00:56:35.727Z",
-        "v": 2
-      },
       "post/gerardorenteria-blog/14099@2a8be659fe886ebe": {
         "verdict": "drop",
-        "reason": "Community idea list that never addresses analysis assist.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Community feature-idea roundup with only generic Copilot mentions, nothing on analysis assist.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14103@78c36a7a4a3f5f8d": {
         "verdict": "drop",
-        "reason": "Monthly idea roundup with no analysis assist content.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Monthly idea list covering agents and Copilot credits, not analysis assist.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "post/thinkaboutit-be/7159@b61d95bb7517c237": {
         "verdict": "drop",
-        "reason": "Release announcement that only mentions Copilot and reporting in general, not analysis assist.",
-        "at": "2026-11-20T00:56:35.727Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7169@b169499ae9d3fdfc": {
-        "verdict": "drop",
-        "reason": "Compilation of launch videos that doesn't specifically cover analysis assist.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Release wave overview that does not discuss analysis assist specifically.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "post/thinkaboutit-be/7284@8672673b06d26f9a": {
         "verdict": "drop",
-        "reason": "Update summary about agents, e-documents and tax, not analysis assist.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Update summary focused on agents and e-documents, not analysis assist.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "post/yzhums-com/67542@63d1f73752e6bba5": {
-        "verdict": "keep",
-        "reason": "Shows Copilot chat grouping and summing records into an analysis tab, which is part of analysis assist.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "verdict": "drop",
+        "reason": "Mainly about Copilot chat, which the sibling Copilot in Business Central section documents more exactly.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "post/yzhums-com/68492@26ab671c96826527": {
         "verdict": "keep",
-        "reason": "Covers the BC27 analysis assist enhancements directly.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Directly covers BC27 enhancements to Copilot analysis assist.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "video/58yOwN3GY2Q@6cb9b447de2f52e5": {
         "verdict": "keep",
-        "reason": "Copilot overview that includes a demo of analysis views.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Copilot overview video that includes a segment on analysis views for data-driven decisions.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "video/GbMjcJurkFE@7fb2d5fc278dc739": {
         "verdict": "keep",
-        "reason": "Dedicated what's-new video on Analysis Assist with Copilot.",
-        "at": "2026-11-20T00:56:35.727Z",
-        "v": 2
-      },
-      "video/IDYhxt-8ImI@9411e3eae061bc8b": {
-        "verdict": "keep",
-        "reason": "Demonstrates analysis assist among the Business Central Copilot features shown to consultants.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "What's New video dedicated to Analysis Assist features.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "video/mHrY_OI0qNo@78421e111c7d83b8": {
         "verdict": "keep",
-        "reason": "Introduces AI-powered analysis assist, including the Analyze List action and the prompt guide.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Introduces AI-powered analysis with Copilot, i.e., analysis assist.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "video/ofq4OBTuPvE@7c3dcf015979e7e9": {
         "verdict": "keep",
-        "reason": "Demonstrates AI-powered analysis with Copilot for exploring data.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "reason": "Demonstrates Copilot AI-powered analysis for data exploration.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       },
       "video/OvI9jaA1mJY@68d5b1c58de62331": {
-        "verdict": "keep",
-        "reason": "Shows Analysis Assist being used to project Payables Agent costs.",
-        "at": "2026-11-20T00:56:35.727Z",
+        "verdict": "drop",
+        "reason": "Mainly about the Payables Agent, which the sibling section documents; analysis assist is only a minor mention.",
+        "at": "2026-12-03T01:06:49.021Z",
+        "v": 2
+      },
+      "video/YL50nOTAPIY@5d246f0ff26b5690": {
+        "verdict": "drop",
+        "reason": "About Copilot for Finance in Outlook/Excel/Teams, not analysis assist.",
+        "at": "2026-12-03T01:06:49.021Z",
         "v": 2
       }
     },
@@ -4974,62 +5100,80 @@
     "topic/business-central/development-and-administration/customize-business-central": {
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1316829649948552218@cc97fae0bf9b0c3b": {
         "verdict": "keep",
-        "reason": "Covers no-code customization through profiles and analysis mode instead of building extensions, which is part of customizing Business Central.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Covers no-code profile customization exposing audit fields, a customization option for roles.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/d365-business-central-why-is-my-job-queue-tasks-cue-in-red/@bd7ec74c69528731": {
         "verdict": "keep",
-        "reason": "Changing cue thresholds through Cue Setup is a settings-based customization of the role center.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Adjusting cue thresholds via Cue Setup is a UI configuration/customization task.",
+        "at": "2026-12-03T01:06:44.947Z",
+        "v": 2
+      },
+      "post/yzhums-com/12967@1f435a89ad53959c": {
+        "verdict": "keep",
+        "reason": "Extending a Role Center via AL page extension is customizing with extensions.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "post/yzhums-com/66714@49d3b9b3f89eb0fb": {
         "verdict": "keep",
-        "reason": "Covers customizing role centers and profile settings to change what Role Explorer shows.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Customizing role centers and profiles to extend Role Explorer is a customization task.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "post/yzhums-com/69023@e816badee66fc338": {
         "verdict": "keep",
-        "reason": "Shows how to customize Business Central with an AL page extension, which matches the 'Customize with extensions' subtopic.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Demonstrates an AL page extension adding a column to a standard page.",
+        "at": "2026-12-03T01:06:44.947Z",
+        "v": 2
+      },
+      "post/yzhums-com/69067@70942fb479014582": {
+        "verdict": "keep",
+        "reason": "Index of Role Center customization articles using AL extensions.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "post/yzhums-com/75960@750659456cd1ec62": {
         "verdict": "keep",
-        "reason": "Covers managing and clearing profile page customizations, which are part of customizing Business Central.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Managing and clearing profile page customizations is part of customizing Business Central.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "video/2Zz55J8rt8I@2b255acdd1c24684": {
         "verdict": "drop",
-        "reason": "Teaching tips and tours are a user-guidance feature, not something this section documents.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Teaching tips for user onboarding are not part of what this customization section documents.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "video/6SyNNeHQDUo@f0b8fb96da94959f": {
         "verdict": "drop",
-        "reason": "Covers the co-development programme and assorted new features, not how to customize Business Central.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Co-development initiative feature roundup is not about customizing Business Central.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "video/7muCHEF593Q@c2b60089d7e3cb02": {
         "verdict": "drop",
-        "reason": "Mainly about getting around the homepages and finding features, not customization.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Navigation and feature discovery overview, not customization.",
+        "at": "2026-12-03T01:06:44.947Z",
+        "v": 2
+      },
+      "video/7SezOKelI7k@1f9dc6e749457e17": {
+        "verdict": "drop",
+        "reason": "Autofill/paste data entry feature is not covered by this section.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "video/cwCZUHgDb9Q@fd4306fbd1d9a8b7": {
         "verdict": "drop",
-        "reason": "Magic Paste is a tool for entering data in bulk, not a way to customize Business Central.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Magic Paste data entry tips are unrelated to customization or extensions.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       },
       "video/iHgaNJucyvI@f42c45e529692370": {
         "verdict": "keep",
-        "reason": "Adding table fields to pages through role customization is a no-code customization this section covers.",
-        "at": "2026-11-30T15:03:15.143Z",
+        "reason": "Adding table fields to pages via role customization is directly a customization capability.",
+        "at": "2026-12-03T01:06:44.947Z",
         "v": 2
       }
     },

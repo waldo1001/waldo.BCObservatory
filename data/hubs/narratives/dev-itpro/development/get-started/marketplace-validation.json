@@ -1,24 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/get-started/marketplace-validation",
-  "input_hash": "d123eb7ddd70917b66730b1b49ccf962006474cc3122a5d5665e726d82e3cccc",
-  "summary": "Marketplace validation covers how Business Central apps are checked before and after submission to AppSource. It answers questions about the technical validation checklist, validation FAQs, Application Insights telemetry for submission and breaking-changes validation, and marketing guidance (landing pages, videos).",
-  "overview": "This section is for partners who publish Business Central apps on Microsoft Marketplace. It explains what technical validation expects from an extension, how to find out why a validation failed, and how to present the app to buyers.\n\nStart with the Technical Validation Checklist to confirm the extension meets requirements before submission, then use the Technical Validation FAQ for questions on app identity, code signing, naming, previews and support channels. Two telemetry pages explain how to read Application Insights traces: one for submission validation and one for breaking-changes validation against upcoming Business Central releases. Two further pages give best practices for sales landing pages and marketing videos.",
+  "input_hash": "ca6aa737ffbf6d96dd22f6b8be15dc08cb8058d11fe545671d24ee768b7ffe47",
+  "summary": "Marketplace validation covers how Business Central apps are checked before and after publishing on AppSource. It answers questions about the technical validation checklist, validation FAQs, submission and breaking-changes telemetry in Application Insights, and marketing guidance for landing pages and videos.",
+  "overview": "Marketplace validation is for partners who submit Business Central apps to Marketplace through Partner Center. The pages cover what an app must meet before submission, how to follow the automated validation once it runs, and how to present the app to buyers.\n\nStart with the Technical Validation Checklist, which lists requirements for app.json properties, coding standards, permissions, testing, and signing. The Technical Validation FAQ answers common questions on app identity, code-signing, naming and affixes, previews, Application Insights, and support channels.\n\nTwo telemetry pages cover diagnosis. One describes traces for each phase of submission validation. The other describes traces that show when an AppSource app fails validation against upcoming Business Central releases (breaking changes validation). Two further pages give best practices for sales landing pages and marketing videos.",
   "key_points": [
-    "The Technical Validation Checklist covers app.json mandatory properties, digital signing, ApplicationArea requirements, permission set export, upgrade code and AppSourceCop compliance (2022 release wave 2).",
-    "The Technical Validation FAQ answers questions on the validation process, app identity, code-signing, Azure Application Insights, app previews, naming and affixes, and support.",
-    "Submission validation telemetry uses Application Insights traces to show validation phases and diagnostic events, including version and country-region validation, extension validation, AL compiler integration and the AppSourceCop analyzer (2021 release wave 1, version 18.4).",
-    "Breaking changes validation telemetry helps partners detect when their AppSource apps fail validation against upcoming Business Central releases.",
-    "Telemetry traces support debugging of failed submissions and tracking of the validation flow.",
-    "The landing page guidance covers layout, headline copy, pain-based messaging, benefits, testimonials, video and call to action.",
-    "The video guidance describes why, how and what videos plus customer testimony, with a structure built around benefits, pain points and call to action for different personas."
+    "The Technical Validation Checklist covers app.json properties, coding standards, permissions, testing, and signing before submission. It mentions ApplicationArea, permission sets, data classification, profile objects, action placement, and translation files.",
+    "Submission validation telemetry gives traces for each validation phase across extensions, versions, and regions. These traces go to Application Insights.",
+    "Submission validation includes the AL compiler and the AppSourceCop code analyzer. The page references 2021 release wave 1 and version 18.4.",
+    "Breaking changes validation telemetry shows when an AppSource app fails validation against upcoming Business Central releases. Partners can use the traces to diagnose the failure.",
+    "The Technical Validation FAQ covers app identity, code-signing, Azure Application Insights, app naming and affixes, marketplace app previews, and support channels.",
+    "The landing page guidance covers layout, headline copy, pain-based messaging, product benefits, testimonials, and video demonstrations.",
+    "The video guidance describes why, how, and what videos and customer testimony. It covers video structure and persona targeting."
   ],
   "members_used": 6,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-02T01:08:25.868Z",
+  "at": "2026-12-03T01:08:30.043Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013643
+    "cost_usd": 0.013865000000000002
   }
 }

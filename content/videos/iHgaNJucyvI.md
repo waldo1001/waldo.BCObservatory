@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:12:37.245Z"
   flags: []
 generated:
-  at: "2026-10-26T06:21:45.768Z"
+  at: "2026-12-03T01:04:45.865Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -194,6 +194,11 @@ links:
       label: possibly related
       why: both name Page 143 "Posted Sales Invoices"
       by: code
+    - to: post/yzhums-com/12967
+      title: "Dynamics 365 Business Central: How to add a new menu to the Role Center"
+      label: possibly related
+      why: both name Page 27 "Vendor List"
+      by: code
     - to: post/yzhums-com/63315
       title: "Dynamics 365 Business Central: How to change Due Date of posted documents"
       label: possibly related
@@ -208,11 +213,6 @@ links:
       title: "Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL"
       label: possibly related
       why: both name Page 26 "Vendor Card"
-      by: code
-    - to: post/yzhums-com/70415
-      title: "Dynamics 365 Business Central: How to run a Report in Preview Mode without the Request Page (Hide Request Page)"
-      label: possibly related
-      why: both name Page 143 "Posted Sales Invoices"
       by: code
 video_id: iHgaNJucyvI
 channel: yt-microsoft
@@ -499,9 +499,9 @@ No source states these links: they share an object, a model read them, or a pers
 - [Business Central 2026 release wave 1 (BC28): Use self-billed invoices](../posts/yzhums-com/71666.md) — possibly related: both name Page 26 "Vendor Card"
 - [Comparing the Pay Vendor Process in Dynamics SL with Dynamics 365 Business Central](../videos/fpc_XlVEnWw.md) — possibly related: both name Page 26 "Vendor Card"
 - [Dynamics 365 Business Central: “Hide Company Bank Account” setup in General Ledger Setup (Update Company Bank Account on posted documents)](../posts/yzhums-com/64609.md) — possibly related: both name Page 143 "Posted Sales Invoices"
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) — possibly related: both name Page 27 "Vendor List"
 - [Dynamics 365 Business Central: How to change Due Date of posted documents](../posts/yzhums-com/63315.md) — possibly related: both name Page 143 "Posted Sales Invoices"
 - [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../posts/yzhums-com/56521.md) — possibly related: both name Page 26 "Vendor Card"
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../posts/yzhums-com/65762.md) — possibly related: both name Page 26 "Vendor Card"
-- [Dynamics 365 Business Central: How to run a Report in Preview Mode without the Request Page (Hide Request Page)](../posts/yzhums-com/70415.md) — possibly related: both name Page 143 "Posted Sales Invoices"
 
 Presenters (as heard): Peter, Mike.

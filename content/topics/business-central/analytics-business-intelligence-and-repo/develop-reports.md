@@ -2,21 +2,21 @@
 id: topic/business-central/analytics-business-intelligence-and-repo/develop-reports
 type: topic
 title: Develop reports
-summary: "Developing Business Central reports: how report objects combine datasets and layouts (Word, Excel, RDLC, external), plus layout setup, themes, fonts, and performance guidance for AL developers. It answers questions about report structure, layout choice, and customization."
+summary: "Developing Business Central reports: report objects with datasets and layouts (Word, Excel, RDLC, external). It answers questions about building and designing report layouts, setting which layout a report uses, themes, header/footer layouts, fonts, and dataset and AL performance."
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.957Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7fac47734333efc0d3d194acff4e52fe7f66593e033d3bb39e0ae2715da8c760
+  input_hash: c453a90e95a40685bb74653392266dc9526e9de126ae80b00797e25207953879
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-fonts
@@ -152,27 +152,28 @@ narrative: generated
 
 # Develop reports
 
-> Developing Business Central reports: how report objects combine datasets and layouts (Word, Excel, RDLC, external), plus layout setup, themes, fonts, and performance guidance for AL developers. It answers questions about report structure, layout choice, and customization.
+> Developing Business Central reports: report objects with datasets and layouts (Word, Excel, RDLC, external). It answers questions about building and designing report layouts, setting which layout a report uses, themes, header/footer layouts, fonts, and dataset and AL performance.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Develop reports · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Develop reports · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Report development in Business Central centers on the report object, which defines a dataset and one or more layouts. Layouts can be Word, Excel, or RDLC. Datasets need AL programming knowledge, while Word and Excel layouts can be customized in a self-service way.
+A report in Business Central is a report object that defines a dataset and one or more layouts. Layouts can be Word, Excel or RDLC. Dataset work needs AL programming knowledge. Word and Excel layouts can be customized self-service, without writing AL.
 
-The section's own page is an introduction to these layout types and datasets. Two subtopics go deeper. Develop report datasets gives an overview of building reports with datasets, layouts, and request pages, and adds performance guidance for AL code, pages, and web services. Develop report layouts covers choosing a layout type, designing and mapping it, setting which layout a report uses, configuring themes and header/footer layouts, and checking available fonts.
+The section has an overview page and two subtopics. Develop report layouts covers choosing a layout type, designing and mapping it, setting which layout a report uses, configuring themes and header/footer layouts, and checking available fonts. Develop report datasets covers the reports overview (datasets, layouts, request pages, report extensions) and a performance guide for AL developers.
 
-Start with the overview page to understand the layout types. Then use the datasets pages if you write AL, or the layouts pages if you adjust how a report looks.
+Start with the overview page to understand the layout types and how datasets relate to them. Then go to the layouts subtopic to change how a report looks, or to the datasets subtopic to change the data or tune performance.
 
 ## Key points
 
-- A report object defines both the dataset and the layouts.
-- Supported layout formats include Word, Excel, and RDLC; external layouts are also covered.
-- Datasets require AL programming knowledge.
+- Report objects define both the dataset and the layouts.
+- Supported layout formats are Word, Excel and RDLC. The layouts subtopic also mentions external layouts.
+- Changing datasets requires AL programming knowledge.
 - Word and Excel layouts can be customized self-service.
-- Report datasets pages cover request pages and performance tuning for AL code, pages, and web services.
-- Report layout pages cover designing and mapping layouts and setting which layout a report uses.
-- Layout pages also cover themes, header/footer layouts, and checking available fonts.
+- The layouts subtopic covers designing and mapping layouts, and choosing which layout a report uses.
+- It also covers themes, header/footer layouts and checking available fonts.
+- The datasets subtopic covers report extensions and request pages.
+- A performance guide for AL developers covers keeping AL code, pages and data access fast.
 
 ## Subtopics
 

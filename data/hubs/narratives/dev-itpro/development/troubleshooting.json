@@ -1,36 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/troubleshooting",
-  "input_hash": "d46a12efdd150ff027cf46d68ee84e8782c34381394cce2554abb0e969ce4555",
-  "summary": "Troubleshooting for Business Central development covers the tools used to find and fix problems: in-client diagnostics, AL debugging and profiling, telemetry in Azure Application Insights, and troubleshooting guides (TSGs). It answers questions about slow code, runtime errors, locks, missing indexes, report and web service failures, and cloud migration issues.",
-  "overview": "The Troubleshooting section is a toolbox for gathering information, identifying causes and applying solutions to Business Central issues. The overview page introduces the main tools: error dialog inspection, Page Inspector, Event Recorder, database lock views, the Performance Profiler and the AL Profiler.\n\nThe content is split into four subtopics. Troubleshooting in the client covers diagnostic tools available inside the client, plus customization, personalization, permissions and on-premises mobile app issues. Troubleshooting in AL covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance articles and printing problems. Troubleshooting with telemetry explains how to send telemetry to Application Insights, analyze it with KQL or Power BI, and set up alerts. The TSGs give guided diagnosis for cloud migration, reports and web services.\n\nStart with the overview page to pick a tool. Use the client tools for quick checks of a page or error, the AL pages when you work in code, and telemetry or the TSGs for recurring or production problems.",
+  "input_hash": "a1844e768b2902ed61d0167950aba1e966405babd6c5797e4aabeaee5844b213",
+  "summary": "Troubleshooting for Business Central development covers the tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow performance, locks, and web service or migration failures.",
+  "overview": "This section collects the resources for gathering information, identifying causes, and applying solutions when something goes wrong in Business Central. The overview page lists the main tools: error dialog inspection, Page Inspector, Event Recorder, database locks, the Performance Profiler, and the AL Profiler.\n\nThe content is split into four subtopics. Troubleshooting in the client covers diagnostic tools inside the web client, plus customization, personalization, permissions and on-premises mobile app issues. Troubleshooting in AL is for developers and covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance tuning and printing errors. Troubleshooting with telemetry explains how to send telemetry to Azure Application Insights and analyze it. The troubleshooting guides (TSGs) give targeted steps for specific problem areas.\n\nStart with the overview page to pick a tool. Use the client tools for quick checks on a page or error, AL tools when you can reproduce the problem in code, and telemetry when you need to see what happened in a running environment. Go to the TSGs when the problem is cloud migration, report errors or performance, or web service failures.",
   "key_points": [
-    "The overview page lists the main tools: error dialog inspection, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler.",
-    "Client troubleshooting (13 pages) includes page inspection, error dialogs, database locks, table information, missing indexes, event discovery and report dataset export.",
-    "Client pages also cover page customization, personalization, permissions and on-premises mobile app issues.",
-    "AL troubleshooting (6 pages) covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance articles and printing errors.",
-    "Telemetry troubleshooting (7 pages) covers sending telemetry to Azure Application Insights, enabling it, KQL and Power BI analysis, alerts and performance use.",
-    "TSGs (4 pages) cover cloud migration to Business Central online, report errors and performance, and web service failures in OData, API and SOAP.",
-    "Use the TSGs to find the right telemetry or debugging approach for a given symptom."
+    "Client tools include page inspection, error dialogs, database locks, table information, missing indexes, event discovery, report dataset export, and the Performance Profiler.",
+    "AL developers can use the AL Profiler, VS Code debugging, and snapshot debugging to diagnose slow code and errors.",
+    "Telemetry is sent to Azure Application Insights and can be analyzed with KQL or Power BI.",
+    "Telemetry pages cover turning it on, event lookup, setting up alerts, and using it for performance problems.",
+    "Troubleshooting guides (TSGs) cover cloud migration to Business Central online, report errors and performance, and web service (OData, API, SOAP) failures.",
+    "Client troubleshooting also covers page customization, personalization, permissions, and on-premises mobile app issues.",
+    "The overview page is the entry point and maps the tools to gathering information, finding causes, and fixing issues."
   ],
   "members_used": 1,
   "subtopics_used": 4,
   "prompt_version": 1,
-  "at": "2026-11-21T01:00:06.027Z",
+  "at": "2026-12-03T01:09:02.132Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.016618
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.767Z",
-    "verdict": "approve",
-    "issues": [
-      "Overview closing advice to use telemetry or the TSGs for 'recurring or production problems' is a reasonable inference, but no source summary states it directly.",
-      "The client key point leaves out the Performance Profiler, which the client subtopic summary lists. It does appear in the overview key point, so nothing is wrong, only incomplete."
-    ],
-    "input_hash": "d46a12efdd150ff027cf46d68ee84e8782c34381394cce2554abb0e969ce4555",
-    "cost_usd": null
+    "cost_usd": 0.013305
   }
 }

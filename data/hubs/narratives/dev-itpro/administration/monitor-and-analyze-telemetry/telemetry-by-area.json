@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/administration/monitor-and-analyze-telemetry/telemetry-by-area",
-  "input_hash": "0a879ea129d6ec686402da74c5a9fe0f8ab69f7fab1e9bae7c272cbcd43f0d52",
-  "summary": "Telemetry by area documents the Business Central telemetry events written to Application Insights, grouped by functional area. It answers which events exist, their event IDs and custom dimensions, and how to analyze them with KQL. Areas include security, performance, extensions, AI and MCP, web services, jobs, and environment lifecycle.",
-  "overview": "This section has one page per telemetry area, with no subtopics. Each page lists the trace events for that area (many with IDs such as RT0001-RT0004, RT0009, RT0018, RT0028, RT0031, RT0032, RT0052, RT0054, RT0055, RT0056), their custom dimensions, the versions where they were introduced, and often sample KQL queries.\n\nThe areas cover several groups. Security and audit: authorization, permission changes and errors, field monitoring, changelog configuration. Performance: long running AL methods and SQL queries, SQL query trace, database deadlocks, lock timeouts, wait statistics, and incoming and outgoing web service calls. Extension and environment operations: extension lifecycle, update and upload validation, Marketplace validation, environment lifecycle and validation, and cloud migration. Newer AI areas: agent lifecycle, MCP configuration, MCP server tool calls, and AI consumption.\n\nStart with \"Business Central Telemetry Area Overview\" to see how the areas and event IDs map to the Application Insights traces and pageViews tables. Then open the page for the area you are diagnosing. \"Feature telemetry\" is the page for developers who want to log their own app's usage, errors and uptake.",
+  "input_hash": "caecad3670224c2208ea745d95a0fb77b58bfbbf47886748c74d3b9b699fa217",
+  "summary": "Telemetry by area is a reference for the Business Central telemetry events sent to Application Insights, grouped by functional area. It answers questions about event IDs, custom dimensions, KQL analysis and the versions that introduced each event. Areas include performance, security, extensions, AI and MCP, and lifecycle operations.",
+  "overview": "This section has one page per telemetry area. Each page lists the trace events for that area (many have RT-prefixed event IDs), the custom dimensions they carry, and usually sample KQL queries. Pages also say which release wave or version introduced the events. The section has no subtopics.\n\nThe areas fall into several groups. Performance and database: long running SQL queries and AL methods, SQL query trace, deadlocks, lock timeouts, wait statistics, table index changes, and report generation. Security and access: authorization, permission errors, permission changes, permission dependency cycles, field monitoring, and web service access keys. Lifecycle and deployment: environments, companies, extensions, extension updates, validation of uploads and Marketplace submissions, cloud migration, and configuration packages. Newer areas cover AI and MCP: agent lifecycle, MCP configuration, MCP server tool calls, AI consumption, and metadata embeddings.\n\nStart with \"Business Central Telemetry Area Overview\" to see how events map to the Application Insights traces and pageViews tables. Then open the page for the area you are troubleshooting. \"Feature telemetry\" is the page for developers who want to log telemetry from their own apps with the Telemetry AL module.",
   "key_points": [
-    "Business Central Telemetry Area Overview is the entry point. It describes telemetry logged in the Application Insights traces and pageViews tables.",
-    "Performance pages cover long running AL methods (RT0018), long running SQL queries (over 750 ms), SQL query trace (RT0009), deadlocks (RT0028, including the EnableDeadlockMonitoring server setting), lock timeouts, and wait statistics.",
-    "Security and audit pages cover authorization (RT0001-RT0004), permission changes, permission errors (RT0031), permission dependency cycles (RT0032), sensitive field monitoring, and changelog configuration.",
-    "Web service pages cover incoming requests (SOAP, OData, REST), outgoing HttpClient requests, certificate validation errors (RT0052), access key authentication, Azure Function calls, and publish failures.",
-    "Extension and environment pages cover extension lifecycle, extension update and upgrade tags, PTE upload validation, AppSource submission and breaking changes validation, environment lifecycle, environment validation, and cloud migration.",
-    "Newer AI areas (2026 release wave 1, version 28.0) cover agent lifecycle (LC0066-LC0068), MCP configuration changes, and MCP server tool calls (RT0054). AI consumption of Copilot Credits is tracked by RT0055.",
-    "Other pages cover job queue and task scheduler events, report generation and layouts, financial report usage, retention policies, onboarding and user checklists, and Open in Excel (RT0056, 2026 release wave 2).",
-    "Developers can use the FeatureTelemetry codeunit (LogUsage, LogError, LogUptake) to emit custom feature telemetry."
+    "Business Central Telemetry Area Overview explains that events are logged in the Application Insights traces and pageViews tables.",
+    "Performance pages cover long running SQL queries (over 750 ms), long running AL methods (RT0018), SQL query trace (RT0009), deadlocks (RT0028), lock timeouts and wait statistics.",
+    "Security pages cover authorization (RT0001-RT0004), permission errors (RT0031), permission dependency cycles (RT0032), permission set changes, and sensitive field monitoring.",
+    "Web service pages cover incoming requests (SOAP, OData, REST), outgoing HttpClient requests, certificate validation errors (RT0052), publish failures and access key authentication.",
+    "Extension pages cover lifecycle, updates and upgrade tags, per-tenant extension upload validation, Marketplace submission validation and breaking changes validation.",
+    "Newer AI pages cover agent lifecycle (LC0066, LC0067, LC0068), MCP configuration, MCP server tool calls (RT0054), and AI consumption of Copilot Credits (RT0055). The agent and MCP pages are tied to 2026 release wave 1 (version 28.0).",
+    "Some pages need server settings or verbose logging. Examples are EnableDeadlockMonitoring, EnableLockTimeoutMonitoring and verbose logging for SQL query trace.",
+    "Feature telemetry describes the FeatureTelemetry codeunit (LogUsage, LogError, LogUptake) for logging custom app telemetry."
   ],
   "members_used": 61,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-26T01:04:55.276Z",
+  "at": "2026-12-03T01:08:32.668Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.061393
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-29T00:47:26.278Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point on deadlocks said RT0028 'needs EnableDeadlockMonitoring'; the source only lists the EnableDeadlockMonitoring server setting as a feature and doesn't say the telemetry depends on it. Reworded.",
-      "Minor: some pages (page views, error method/dialog telemetry, client actions, metadata embeddings, app resource exposure policy RT0022) are not mentioned; acceptable for a hub overview."
-    ],
-    "input_hash": "0a879ea129d6ec686402da74c5a9fe0f8ab69f7fab1e9bae7c272cbcd43f0d52",
-    "cost_usd": 0.161428
+    "cost_usd": 0.060745
   }
 }

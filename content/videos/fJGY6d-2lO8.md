@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:50:22.575Z"
   flags: []
 generated:
-  at: "2026-11-08T00:54:33.212Z"
+  at: "2026-12-03T01:04:45.865Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -96,6 +96,11 @@ links:
   posts: []
   guidelines: []
   related:
+    - to: post/yzhums-com/12967
+      title: "Dynamics 365 Business Central: How to add a new menu to the Role Center"
+      label: possibly related
+      why: both name Page 9305 "Sales Order List"
+      by: code
     - to: post/yzhums-com/62936
       title: "Dynamics 365 Business Central: How to show more than 999+ in Cue on Role Centers (Show actual numbers instead of 999+)"
       label: possibly related
@@ -278,6 +283,7 @@ Not found in BC28-30: report "Customer Retention Overview", report "ABC Analysis
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) — possibly related: both name Page 9305 "Sales Order List"
 - [Dynamics 365 Business Central: How to show more than 999+ in Cue on Role Centers (Show actual numbers instead of 999+)](../posts/yzhums-com/62936.md) — possibly related: both name Page 9305 "Sales Order List"
 - [How to open another page instead of Role Center when launching Business Central (Automatically skip the Role Center page)](../posts/yzhums-com/66410.md) — possibly related: both name Page 9305 "Sales Order List"
 - [Microsoft presents: Introducing M365 Copilot Chat in Business Central](../videos/YX9UfUF0EsA.md) — possibly related: both name Page 9305 "Sales Order List"

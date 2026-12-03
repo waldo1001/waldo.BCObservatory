@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/yzhums-com/12967",
+  "page_id": "post/yzhums-com/12967",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "If users are assigned to another Role Center through their Profile (Role), they will not see this new menu there.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.002561,
+    "posts_in_call": 2
+  }
+}

@@ -2,21 +2,21 @@
 id: topic/business-central/copilot-and-agent-capabilities
 type: topic
 title: Copilot and agent capabilities
-summary: "Copilot and agent capabilities in Business Central: an overview of AI features (chat, analysis assist, autofill, summarize, agents), admin controls, country/region and language availability, and per-feature setup, use and responsible AI details. It answers what each feature does, where it is available and how to manage it."
+summary: "Copilot and agent capabilities in Business Central: an overview of AI features (chat, analysis assist, autofill, summarize, agents), admin controls, country/region and language availability, and Copilot FAQs. It answers what each feature does, how to set it up, and what limits and responsible AI notes apply."
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T00:47:23.059Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: b27347a0c1fb0efc800a9ad69824c01189e2499e20494e3ef7d70f5375a8cbf0
+  input_hash: cbb3c9c0ff98782a8b15f216192318edca48ab38c60a963ec0a08bb10767d69f
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/item-marketing-text
@@ -359,10 +359,12 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/summarize-preview
   localizations: []
   videos:
-    - video/JBGuaqk5nXk
     - video/q0TxpWfm9rc
+    - video/WFAZLsUTk20
     - video/xJ8gYzvWnTI
   posts:
+    - post/thinkaboutit-be/7169
+    - post/thinkaboutit-be/7797
     - post/yzhums-com/69476
   guidelines: []
   changes:
@@ -395,7 +397,7 @@ coverage:
   learn: 55
   code: 35
   video: 3
-  blog: 1
+  blog: 3
   guideline: 0
 bc_forms:
   - 16
@@ -439,28 +441,28 @@ narrative: generated
 
 # Copilot and agent capabilities
 
-> Copilot and agent capabilities in Business Central: an overview of AI features (chat, analysis assist, autofill, summarize, agents), admin controls, country/region and language availability, and per-feature setup, use and responsible AI details. It answers what each feature does, where it is available and how to manage it.
+> Copilot and agent capabilities in Business Central: an overview of AI features (chat, analysis assist, autofill, summarize, agents), admin controls, country/region and language availability, and Copilot FAQs. It answers what each feature does, how to set it up, and what limits and responsible AI notes apply.
 
-Path: Copilot and agent capabilities · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the AI features in Business Central. Copilot features help users with tasks such as analysis, autofill, summaries, marketing text, bank reconciliation, number series and sales lines. Agents work more autonomously: Payables Agent processes vendor invoices from email, Sales Order Agent turns customer emails into quotes and orders, and Expense Agent handles receipts, expense reports and travel requests. Several features are marked preview, and a few are deprecated or retired.
+This section covers the AI features in Business Central: Copilot features that assist users inside pages, and agents that work on tasks such as email, invoices and expenses. The Business Central AI page gives the overview across finance, inventory, sales and company setup. The Copilot FAQ explains licensing, online-only availability, respect for user data permissions and web search.
 
-The hub's own pages give the broad picture. Business Central AI is an overview of the capabilities. The Copilot FAQ explains licensing, online-only availability and respect for user data permissions. The availability page lists which features run in which countries/region versions and languages. A responsible AI FAQ covers Advanced Tell Me, the semantic search enhancement to Tell Me.
+Each feature has its own subtopic. Assist features include analysis assist, autofill, summarize, bank account reconciliation assist, marketing text suggestions, sales line suggestion, number series suggestions, Shopify tax matching and the read-only Microsoft Copilot chat. Agents include Payables Agent, Sales Order Agent and Expense Agent. Several features are marked preview, and two are deprecated or retired: Map E-Documents and Suggest item substitutions.
 
-Start with the overview and the availability page to see what applies to your market. Then use Manage Copilot and agent capabilities for admin control, data movement and Azure OpenAI data handling. Finally, open the subtopic for the feature you want to set up or use.
+Start with the overview and the country/region and language availability page to check whether a feature is supported for your version and data location. Then use Manage Copilot and agent capabilities to activate features, set permissions and understand data handling, and open the feature subtopic for setup and daily use. The page on Advanced Tell Me covers the semantic search enhancement to Tell Me.
 
 ## Key points
 
-- Admins control features on the Copilot & agent capabilities page. The management pages also cover user permissions, Bing Search, cross-geography data movement, Azure OpenAI data handling and troubleshooting.
-- Copilot is included with Business Central licenses, is available only online, and respects user data permissions.
-- Availability differs by country/region version, data location and language. Check the availability page before rollout.
-- Agents: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders), Expense Agent (preview; receipts, expense reports, travel requests, mobile app).
-- Copilot features: analysis assist (preview), autofill (preview), summarize (preview), marketing text suggestions, bank account reconciliation assist (preview), sales line suggestion (preview), number series suggestion (preview) and Shopify tax matching (preview).
-- Microsoft Copilot in Business Central (preview) is the read-only chat experience for natural-language questions about company data.
-- Map E-Documents (preview) is deprecated and replaced by the Payables Agent. Suggest item substitutions (preview) is retired.
-- Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane.
+- Business Central AI is the overview page; it lists chat, analysis assist, summarize, autofill, Payables Agent, Expense Agent, bank reconciliation assist and Sales Order Agent (2025 release wave 2).
+- Copilot is included with Business Central licenses, works online only, respects user data permissions, supports web search and can be extended by developers.
+- Feature availability depends on country/region version, data location and language, so check the availability page before planning rollout.
+- Admins manage features on the Copilot & agent capabilities page: activation, user permissions, Bing Search, cross-geography data movement and Azure OpenAI data handling.
+- Agents: Payables Agent processes vendor invoices and credit notes from email; Sales Order Agent turns customer emails into quotes and orders; Expense Agent (preview) handles receipts, expense reports and travel requests.
+- Preview assist features include autofill, summarize, sales line suggestion, number series suggestions, bank reconciliation assist and Shopify tax matching for US orders.
+- Map E-Documents is deprecated and replaced by the Payables Agent; Suggest item substitutions is retired.
+- Advanced Tell Me adds semantic search with natural language, synonyms and acronyms in the Tell Me pane.
 
 ## Subtopics
 
@@ -496,9 +498,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13307 [SOA] Clear stale pricing notifications on item availability refresh](../../changes/bcapps/13307.md) (code change): "Sales Order Agent now clears stale pricing-error notifications when refreshing"
 - [#13469 [SOA] Do not show duplicate-contact notification on outgoing email](../../changes/bcapps/13469.md) (code change): "Sales Order Agent no longer displays the duplicate-contact notification"
 - [#13495 Migrate SOA auxiliary calls to GPT-5.6 and refine date-filter handling](../../changes/bcapps/13495.md) (code change): "Sales Order Agent now uses GPT-5.6 Ceres instead of GPT-4.1"
+- [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
+- [Quick Tip: Business Central Launch Edition 2026 Wave 1: 37 Sessions](../../posts/thinkaboutit-be/7797.md) (community post): "New Payables Agent and Business Central integration with Microsoft Copilot Studio"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
-- [What's New: Copilot for Sustainability (2025 release wave 1)](../../videos/JBGuaqk5nXk.md) (video): "Calculate CO2 copilot action; Automated emission factor suggestions"
 - [What's New: Enhancements to Copilot Summaries (2025 release wave 2)](../../videos/q0TxpWfm9rc.md) (video): "Developer Configuration for Summarization; Enhanced Fields for Richer Insights"
+- [What's New: Business Central Agent Instruction History](../../videos/WFAZLsUTk20.md) (video): "Business Central Agent Instruction History"
 - [What's New: Business Central User Experience and Productivity (2026 release wave 1)](../../videos/xJ8gYzvWnTI.md) (video): "agent task pane; sales order agent; payables agent; review bar"
 
 ## Business Central pages and reports

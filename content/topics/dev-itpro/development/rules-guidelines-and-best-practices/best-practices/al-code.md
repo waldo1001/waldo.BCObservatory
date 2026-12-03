@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code
 type: topic
 title: AL code
-summary: "AL code best practices for Business Central extensions: naming conventions, file structure, formatting, deprecation with obsolete attributes and CLEAN symbols, prefix and suffix rules, and validation rules for Marketplace submission. It answers how to write, name, and retire AL code consistently."
+summary: "AL code best practices for Business Central extensions: naming conventions, file structure, formatting, deprecation with obsolete attributes and CLEAN symbols, prefix and suffix rules, and rules that cause app validation failures. It answers questions about how to write, name, and retire AL code so it passes Marketplace submission."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:26:55.960Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 3df0f02aa7c283b6ee9b02663a2e408ccfc8f086aac593e65273869201ac3b27
+  input_hash: 80208c1e5159a27746862f3f2876f31f32c31883a0db937f0e2654603846b6e5
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-bestpracticesforalcode
@@ -42,7 +42,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-overview
     title: Rules and guidelines for AL code
-    date: "2023-04-11"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -104,27 +104,27 @@ narrative: generated
 
 # AL code
 
-> AL code best practices for Business Central extensions: naming conventions, file structure, formatting, deprecation with obsolete attributes and CLEAN symbols, prefix and suffix rules, and validation rules for Marketplace submission. It answers how to write, name, and retire AL code consistently.
+> AL code best practices for Business Central extensions: naming conventions, file structure, formatting, deprecation with obsolete attributes and CLEAN symbols, prefix and suffix rules, and rules that cause app validation failures. It answers questions about how to write, name, and retire AL code so it passes Marketplace submission.
 
-Path: [Development](../../../development.md) > [Rules, guidelines, and best practices](../../rules-guidelines-and-best-practices.md) > [Best practices](../best-practices.md) > AL code · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Rules, guidelines, and best practices](../../rules-guidelines-and-best-practices.md) > [Best practices](../best-practices.md) > AL code · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects guidance for developers writing AL code in extensions. It covers day-to-day style (file and object naming, method declarations, variable naming, formatting, line length) and the rules an extension must meet when submitted to Marketplace.
+This section collects the guidance for writing AL code in Business Central extensions. It has four pages and no subtopics. They cover general coding conventions, how to deprecate code, how to name objects with a prefix or suffix, and the rules that app validation enforces.
 
-The pages fit together by topic. The general best practices page sets the coding conventions. The prefix and suffix page explains how to register and use an affix so object names do not collide, and how AppSourceCop relates to it. The deprecation page shows how to retire code with obsolete properties and preprocessor directives, following the pattern Microsoft uses in the Base App. The rules and guidelines page lists critical and important validation requirements and common pitfalls.
+Start with "Best practices for AL code" for file naming, object naming, method declaration, variable naming, formatting, and line length. Then read "Prefix and suffix for naming in extensions" to see why an affix is needed to prevent name collisions and how it ties to Marketplace standards, affix registration, and AppSourceCop.
 
-Start with the general best practices page for conventions, then read the rules and guidelines page if you plan to submit to Marketplace. Use the prefix/suffix and deprecation pages when you name new objects or remove existing ones.
+Use "Rules and guidelines for AL code" before you submit an app. It lists critical errors, important errors, and 14 common pitfalls behind validation failures. Use "Best Practices for Deprecation of AL Code" when you retire objects or members. It explains how Microsoft obsoletes code in the Base App, and you can follow the same pattern.
 
 ## Key points
 
-- Best practices page covers file naming, object naming, method declaration, variable naming, code formatting, and line length.
-- Deprecation uses the ObsoleteState, ObsoleteTag, and ObsoleteReason properties together with preprocessor directives.
-- CLEAN version symbols (CLEAN15 to CLEAN18) are used in the deprecation guidance, matching how Microsoft obsoletes Base App code.
-- A prefix or suffix on extension objects prevents name collisions and is needed for Marketplace submission standards.
-- Affix registration and AppSourceCop are part of the prefix and suffix guidance.
-- Rules and guidelines page lists critical and important validation requirements for Marketplace submissions.
-- Rules topics include encryption, data classification, permission sets, translation, application area, and prefix/suffix.
+- General conventions cover file naming, object naming, method declaration, variable naming, code formatting, and line length.
+- A prefix or suffix on extension object names prevents name collisions and is part of the Marketplace submission standards.
+- The affix page covers affix registration, namespaces, and the AppSourceCop check.
+- The rules page separates critical errors (encryption key function restrictions, sensitive data protection) from important errors.
+- 14 common pitfalls that cause app validation failures are listed, including prefix/suffix requirements, data classification, translation files, and permission sets.
+- Deprecation uses preprocessor directives and the ObsoleteState, ObsoleteTag, and ObsoleteReason properties.
+- The deprecation page describes CLEAN version symbols (CLEAN15 to CLEAN18) as the pattern Microsoft uses in the Base App.
 
 ## Learn pages
 

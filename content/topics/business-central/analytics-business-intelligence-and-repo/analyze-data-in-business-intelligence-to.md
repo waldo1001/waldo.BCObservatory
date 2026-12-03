@@ -2,21 +2,21 @@
 id: topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to
 type: topic
 title: Analyze data in business intelligence tools
-summary: "Analyzing Business Central data in external BI tools: exporting data to Microsoft Fabric, Power BI, data warehouses and data lakes, using the API v2.0, mirroring to Fabric OneLake (preview), and performance guidance for AL developers. It answers questions about getting data out of Business Central for reporting."
+summary: "Analyzing Business Central data in external BI tools: exporting data to Microsoft Fabric, Power BI, data warehouses and data lakes, using the v2.0 API, and mirroring online data into Fabric OneLake (preview). It also covers AL performance guidance. It answers questions about choosing an export route, API use and tuning."
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.016Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: d7af4654d2104ca17ee54faf86229c000d5a4340fd4d409dc662aee510da6735
+  input_hash: e9b38fbeccbe61d1f7e25efe34c939be147e845c1e0107a11c3e5a60d9d21424
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/reports-external-analysis
@@ -126,28 +126,27 @@ narrative: generated
 
 # Analyze data in business intelligence tools
 
-> Analyzing Business Central data in external BI tools: exporting data to Microsoft Fabric, Power BI, data warehouses and data lakes, using the API v2.0, mirroring to Fabric OneLake (preview), and performance guidance for AL developers. It answers questions about getting data out of Business Central for reporting.
+> Analyzing Business Central data in external BI tools: exporting data to Microsoft Fabric, Power BI, data warehouses and data lakes, using the v2.0 API, and mirroring online data into Fabric OneLake (preview). It also covers AL performance guidance. It answers questions about choosing an export route, API use and tuning.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Analyze data in business intelligence tools · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Analyze data in business intelligence tools · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how to move Business Central data into external business intelligence tools. The entry page gives the options: mirror data to Microsoft Fabric, connect Power BI, or extract data to a data warehouse or data lake through the Business Central API.
+This section is about getting Business Central data out for analysis in other tools. The entry page describes the main routes: mirroring data to Microsoft Fabric, connecting Power BI, and extracting data to data warehouses or data lakes through the Business Central API. Start there to pick an approach.
 
-The API (v2.0) page is the reference for building connect apps with REST APIs, including API pages, operations, code examples and the transition from v1.0. The Microsoft Fabric (preview) subtopic covers mirroring online data into OneLake, from setup and service principal authentication to choosing companies and tables, managing synchronization, monitoring, troubleshooting, licensing and availability.
+The API (v2.0) page is the reference for building connect apps with REST APIs, including API operations, API pages, and the transition from v1.0. It supports the warehouse and lake extraction routes and integration with third-party services.
 
-The Performance Articles for AL Developers page covers tuning pages, web services, reports, AL coding patterns, data access and testing strategies. Start with the overview page to pick an approach, then go to the Fabric subtopic or the API reference.
+The Microsoft Fabric (preview) subtopic has five pages on mirroring Business Central online data into Fabric OneLake. It covers setup, service principal authentication, choosing companies and tables, managing synchronization, monitoring, troubleshooting, licensing and availability. The Performance Articles for AL Developers page covers efficient page and web service design, AL patterns, data access optimization and testing. It helps when API or page-based data access is slow.
 
 ## Key points
 
-- Export targets named: Microsoft Fabric, Power BI, data warehouses and data lakes.
-- Business Central online data can be mirrored into Microsoft Fabric OneLake (preview).
-- Fabric mirroring topics include service principal authentication, choosing companies and tables, managing synchronization, monitoring and troubleshooting.
-- The Fabric subtopic also covers licensing and availability.
-- API v2.0 supports connect apps built with REST APIs to integrate with third-party services.
-- The API page includes guidance on transitioning from v1.0 and code examples.
-- Performance guidance for AL developers covers page background tasks, Edit-in-Excel performance, query objects, partial records, table extension impact and event subscriptions.
-- Performance articles reference 2021 release wave 2, 2023 release wave 1 and 2023 release wave 2.
+- Three export routes are named: mirroring to Microsoft Fabric, Power BI integration, and extraction to data warehouses or data lakes through APIs.
+- API v2.0 is a REST API for building connect apps that integrate with third-party services, with a section on transitioning from v1.0.
+- Fabric mirroring (preview) copies Business Central online data into OneLake.
+- Fabric mirroring setup includes service principal authentication and choosing which companies and tables to mirror.
+- The Fabric pages also cover managing synchronization, monitoring, troubleshooting, licensing and availability.
+- Performance guidance for AL developers covers page background tasks, partial records, set-based methods, columnstore indexes, SIFT indexes and Read Scale-Out.
+- The performance articles reference release waves 2019 wave 1, 2021 wave 2, 2023 wave 1 and 2023 wave 2.
 
 ## Subtopics
 

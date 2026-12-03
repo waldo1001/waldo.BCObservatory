@@ -1,26 +1,26 @@
 {
   "week": "2026-W49",
-  "input_hash": "1a250450c4493d543983868ae3159a90a62dc3c9bea19cebbe9ea0c946c20435",
-  "text": "Most of the week's behaviour changes in BCApps are fixes. In subscription billing, #14676 and #14575 stop invoices from adding VAT on top of contract amounts for customers with prices including VAT, and #14537 resolves a unit code error in PEPPOL posting of renewal orders. In inventory and warehousing, #14638 corrects Adjust Cost variance entries after reversing a finished production order, #14508 fixes pick line splitting with FEFO, #14427 lets direct transfers post with an In-Transit Code, and #14645 filters subcontracting return orders by purchase order. #13479 repairs item charge handling when cancelling a posted purchase invoice, #14358 fixes Edit in Excel inserts on price list lines, and #14614 makes vendor email body selections from subscribers count. #14685 saves Sales Order Agent email settings when monitoring is off. Shopify gets #14282, which checks staff access independently of plan detection, and #14060, which can move negative exchange lines automatically. #14388 prepares IRS 1099 IRIS for tax year 2026, #14540 adds read-only troubleshooting session pages, and #14665 groups Business Skill content actions. AL-Go changes are #2465, which de-duplicates library app dependencies, and #2479, which hardens PR file validation. Without behaviour change: #14706 reword Expense Agent text, #14574 fixes a test, and BCQuality adds guidance and refactoring in #292, #291, #290, #289 and #279.",
-  "changes": 25,
+  "input_hash": "2584a10f2a6c67f51edb9a463c4db83a1a81f9f016c4681778cc1847606ba1a0",
+  "text": "Most of the week's 28 pull requests were behaviour-changing fixes in BCApps. In finance and supply chain, #13479 corrects cancelling a posted purchase invoice when item charges point to documents other than purchase receipts, #14638 stops Adjust Cost creating variance entries with Expected Cost set to Yes after a production order is reversed, #14508 fixes warehouse pick splitting under FEFO without breakbulk, and #14427 lets direct transfers with shipment and receipt post when an In-Transit Code is set. Subscription Billing gets #14575 and its 29.x backport #14676, which stop VAT being added on top of contract amounts for customers with prices including VAT, plus #14537 for a PEPPOL unit code error. Subcontracting changes are #13103 on component dates and #14645 on return orders. Agents see #14829 and #14685 for Sales Order Agent settings, and #14526 adds a Payables Agent warning. Shopify gets #14282 on staff access checks and #14060 on moving negative exchange lines. Other BCApps changes include #14388 for IRIS tax year 2026, #14358 for Edit in Excel price lines, #14614 for vendor email bodies, #14540 for troubleshooting session pages and #14665 for grouping Business Skill content actions. In AL-Go, #2465 de-duplicates library app dependencies and #2479 hardens PR file validation. #14706, #14574 and BCQuality #279, #289, #290, #291 and #292 do not change behaviour.",
+  "changes": 28,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.03233,
-  "at": "2026-12-02T00:15:44.908Z",
+  "cost_usd": 0.03501,
+  "at": "2026-12-03T00:18:19.990Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-02T01:06:23.820Z",
-    "verdict": "approve",
+    "at": "2026-12-03T01:07:43.500Z",
+    "verdict": "fix",
     "issues": [
-      "Grammar slip: '#14706 reword Expense Agent text' should read 'rewords'.",
-      "#14574 is flagged as having no behaviour change, but its summary says Gen. Jnl.-Post Line was also modified across localization layers. Calling it a test fix is acceptable, but it simplifies the change.",
-      "#14645 reads as if return orders are filtered. The summary says the return transfer orders created for subcontracting are now filtered by purchase order number. The paragraph is close enough to be accurate.",
-      "All 25 pull request numbers are from this week, and each is described correctly. The 16 behaviour changes and 9 non-behaviour changes are grouped correctly, and no breaking change is claimed, which matches the flags. The opening claim that most BCApps behaviour changes are fixes is supported: 12 of 16 are fixes.",
-      "The paragraph is about 208 words, inside the 120 to 220 limit."
+      "#14665 is in microsoft/BCApps, not AL-Go. It groups the View history and Download content actions under an Actions menu on the Business Skill Content Part page. The original text lists it with the AL-Go pull requests and doesn't say what it does.",
+      "#2465 and #2479 are named without saying what they do. #2465 removes duplicate library app dependencies when delivering AppSource apps. #2479 tightens pull request file validation in the VerifyPRChanges action.",
+      "Minor: the opening line is right but only just. 15 of the 28 pull requests are BCApps fixes that change behaviour. No pull request is flagged as breaking, and the paragraph correctly doesn't claim any breaks."
     ],
-    "input_hash": "1a250450c4493d543983868ae3159a90a62dc3c9bea19cebbe9ea0c946c20435",
-    "cost_usd": 0.097076,
-    "applied": [],
+    "input_hash": "2584a10f2a6c67f51edb9a463c4db83a1a81f9f016c4681778cc1847606ba1a0",
+    "cost_usd": 0.12387599999999999,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }

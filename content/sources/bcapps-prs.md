@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1495 code changes in the knowledge base, 2026-07-07 to 2026-12-01, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1498 code changes in the knowledge base, 2026-07-07 to 2026-12-02, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-03T00:18:19.990Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b1cac5bcb4b12f6b239f8eeaa67e69dd3e3ef752f6ea89083deed9d1fd4fccad
+  input_hash: 728e6fb6d9ab60b6b8ca52d3cf8d2c6b6fa7e07e7892af793ae9fe063b496d5d
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1523,6 +1523,7 @@ links:
     - change/bcapps/14574
     - change/bcapps/14706
     - change/bcapps/14676
+    - change/bcapps/13103
     - change/bcapps/14537
     - change/bcapps/14575
     - change/bcapps/14060
@@ -1530,13 +1531,15 @@ links:
     - change/bcapps/14665
     - change/bcapps/14388
     - change/bcapps/14685
+    - change/bcapps/14526
+    - change/bcapps/14829
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1495
+item_count: 1498
 footprint:
   systems:
     - id: development
@@ -1550,14 +1553,14 @@ footprint:
     - id: sales
       weight: 269
     - id: copilot
-      weight: 214
+      weight: 218
   topics:
     - id: bc30
-      weight: 1353
+      weight: 1356
     - id: main
-      weight: 1353
+      weight: 1356
     - id: fix
-      weight: 939
+      weight: 942
     - id: feature
       weight: 415
     - id: bc29
@@ -1599,12 +1602,12 @@ footprint:
       weight: 18
   features: []
 first_item: "2026-07-07"
-last_item: "2026-12-01"
+last_item: "2026-12-02"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1495 code changes in the knowledge base, 2026-07-07 to 2026-12-01, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1498 code changes in the knowledge base, 2026-07-07 to 2026-12-02, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1612,12 +1615,12 @@ last_item: "2026-12-01"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (665) | bc30 (1353) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (582) | main (1353) | page Expense Agent Setup Wizard (28) |
-| integration (455) | fix (939) | table Expense Report Header (24) |
+| development (665) | bc30 (1356) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (582) | main (1356) | page Expense Agent Setup Wizard (28) |
+| integration (455) | fix (942) | table Expense Report Header (24) |
 | inventory (290) | feature (415) | table Expense Report Line (22) |
 | sales (269) | bc29 (142) | codeunit Expense Report-Post (20) |
-| copilot (214) | releases/29.x (142) | permissionset Expense Agent - Objects (20) |
+| copilot (218) | releases/29.x (142) | permissionset Expense Agent - Objects (20) |
 |  | refactor (58) | permissionset Expense Management - Objects (20) |
 |  | performance (39) | table Expense Agent Setup (20) |
 |  | codeunit gen. jnl.-post line (31) | table Expense (19) |
@@ -1630,10 +1633,12 @@ last_item: "2026-12-01"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 613
+- 2026-Q4: **************************************** 616
 
 ## Most recent
 
+- [#14829 [SOA] Respect review settings and remove Business Skills setup notification](../changes/bcapps/14829.md) (2026-12-02)
+- [#14526 Warn when the Payables Agent setup is opened for another company's agent](../changes/bcapps/14526.md) (2026-12-02)
 - [#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active](../changes/bcapps/14685.md) (2026-12-01)
 - [#14388 [IRS Forms] Prepare IRIS for tax year 2026](../changes/bcapps/14388.md) (2026-12-01)
 - [#14665 Group Business Skill content actions under Actions](../changes/bcapps/14665.md) (2026-12-01)
@@ -1641,6 +1646,7 @@ Items per quarter, oldest first:
 - [#14060 [Shopify] Automatically move negative exchange lines](../changes/bcapps/14060.md) (2026-12-01)
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../changes/bcapps/14575.md) (2026-12-01)
 - [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../changes/bcapps/14537.md) (2026-12-01)
+- [#13103 Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit](../changes/bcapps/13103.md) (2026-12-01)
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../changes/bcapps/14676.md) (2026-12-01)
 - [#14706 [main] Clarify Expense Agent evaluation wording](../changes/bcapps/14706.md) (2026-12-01)
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../changes/bcapps/14574.md) (2026-11-30)
@@ -1651,8 +1657,5 @@ Items per quarter, oldest first:
 - [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](../changes/bcapps/14358.md) (2026-11-30)
 - [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../changes/bcapps/14427.md) (2026-11-30)
 - [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../changes/bcapps/14645.md) (2026-11-30)
-- [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../changes/bcapps/14508.md) (2026-11-30)
-- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../changes/bcapps/14598.md) (2026-11-29)
-- [#13200 [Backport 29.x] Batch SCM extensibility requests](../changes/bcapps/13200.md) (2026-11-27)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

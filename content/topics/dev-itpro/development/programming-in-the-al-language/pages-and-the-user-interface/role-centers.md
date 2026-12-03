@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.097Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -142,6 +142,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../../../posts/yzhums-com/69067.md) (community post): "Role Center customization techniques in AL, including customizing layouts, managing cues"
+- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../../../posts/yzhums-com/69067.md) (community post): "Customize the Role Center. Index page for a yzhums series on customizing"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

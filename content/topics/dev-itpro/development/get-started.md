@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/get-started
 type: topic
 title: Get started
-summary: "Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (Explorer, Outline, formatter, code actions, snippets, shortcuts), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation."
+summary: "Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (code actions, formatter, explorer, outline, shortcuts, Designer), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 309019c04345096fe5d5797eef7b65d8f17c6660ea56f561e9ef9e3c54d3f94a
+  input_hash: 7c94ca0a607dc68f28cc231ce8f423b30e8d6ce668407be300088bbf73662d4b
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-instrument-application-for-telemetry
@@ -84,7 +84,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace
     title: Analyzing Marketplace Submission Validation Telemetry
-    date: "2026-11-23"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -189,7 +189,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission
     title: Technical Validation Checklist
-    date: "2026-11-27"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -275,28 +275,28 @@ narrative: generated
 
 # Get started
 
-> Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (Explorer, Outline, formatter, code actions, snippets, shortcuts), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation.
+> Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (code actions, formatter, explorer, outline, shortcuts, Designer), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation.
 
 Path: [Development](../development.md) > Get started · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is the entry point for developers who write AL extensions for Business Central. It starts with environment setup (sandbox, Visual Studio Code, the AL Language extension, the AL:Go! command) and a step-by-step first extension with tables, pages, extension objects, and install and upgrade code. It also explains differences from C/SIDE development in Dynamics NAV.
+This section is the entry point for developers building extensions for Business Central. It starts with setting up a sandbox, installing Visual Studio Code and the AL Language extension, and creating a first project with the AL:Go! command. A walkthrough then builds a sample extension with new objects and extension objects, including install and upgrade code. A page on differences between C/SIDE (NAV) and AL helps developers coming from older environments.
 
-Most other pages cover tooling that makes daily work faster: AL Explorer, Outline View, code navigation, AL Formatter, code actions, snippets, keyboard shortcuts, AL Home, and the in-client Designer for sandbox page changes. Further pages cover product concerns: telemetry, XLIFF translations, context-sensitive Help links, and runtime packages for on-premises distribution.
+Many pages cover day-to-day tooling in Visual Studio Code: code actions, code navigation, AL Explorer, AL Formatter, AL Home, the Outline view, snippets, keyboard shortcuts, and productivity tips. The Designer lets you change page layouts in a sandbox without writing AL. Other pages cover adding telemetry, context-sensitive Help links, XLIFF translation files, and runtime packages for on-premises distribution.
 
-Three subtopics extend this. ALTool covers command-line compiling, packaging, and testing for CI/CD. Ready to Go covers registering as a partner and publishing to the Microsoft commercial marketplace. Marketplace validation covers the checks applied to apps submitted to AppSource. Start with "Get started with AL", then the first-extension walkthrough.
+Three subtopics extend this: ALTool for compiling, packaging, and testing in CI/CD pipelines; Ready to Go for starting to build and publish apps on the Microsoft commercial marketplace; and Marketplace validation for AppSource checks. Start with Get started with AL, then the first sample extension, and move to the tooling pages as needed.
 
 ## Key points
 
-- Get started with AL covers sandbox setup, installing Visual Studio Code and the AL Language extension, creating a project with AL:Go!, and configuring launch.json and app.json.
-- The first-extension walkthrough builds tables, pages, extension objects, and install and upgrade code, and uses Designer.
-- Editor tools include AL Explorer, Outline View, Go To Definition navigation, AL Formatter, code actions, snippets, AL Home, and keyboard shortcuts.
-- Designer lets developers change page layouts by drag-and-drop in a sandbox without writing AL.
-- Telemetry can be added with LogMessage and SendTraceTag, with Application Insights integration and a feature usage module.
-- XLIFF translation files support multiple languages, with namespace-aware IDs (runtime 18).
-- Runtime packages distribute on-premises extensions without source by default, and a developer license is needed only on the generating server.
-- ALTool supports compiling, packaging, and testing in CI/CD; Ready to Go and Marketplace validation cover partner registration, Partner Center submission, and AppSource checks.
+- Get started with AL covers sandbox setup, installing VS Code and the AL Language extension, creating a project with AL:Go!, configuring launch.json and app.json, and deploying to Business Central.
+- The first sample extension walkthrough builds table, page, and codeunit objects plus extension objects, with install and upgrade code, and uses the Designer.
+- Editor tooling pages: code actions (scoped to instance, document, project, or workspace), Go To Definition navigation, AL Explorer, AL Formatter, AL Home, Outline view, snippets, and keyboard shortcuts.
+- Designer is an in-client sandbox tool for changing page layouts by drag-and-drop without AL code.
+- Telemetry can be added with LogMessage and SendTraceTag, with Application Insights and Event Log integration.
+- XLIFF translation files support multi-language extensions, including namespace-aware translation IDs (runtime 18).
+- Runtime packages distribute extensions on-premises without source code by default; a developer license is needed only on the generating server.
+- Subtopics cover ALTool for CI/CD, marketplace onboarding (partner registration, object ranges, Partner Center), and AppSource technical validation.
 
 ## Subtopics
 

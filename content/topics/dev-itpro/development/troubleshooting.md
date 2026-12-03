@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/troubleshooting
 type: topic
 title: Troubleshooting
-summary: "Troubleshooting for Business Central development covers the tools used to find and fix problems: in-client diagnostics, AL debugging and profiling, telemetry in Azure Application Insights, and troubleshooting guides (TSGs). It answers questions about slow code, runtime errors, locks, missing indexes, report and web service failures, and cloud migration issues."
+summary: "Troubleshooting for Business Central development covers the tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow performance, locks, and web service or migration failures."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.767Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: d46a12efdd150ff027cf46d68ee84e8782c34381394cce2554abb0e969ce4555
+  input_hash: a1844e768b2902ed61d0167950aba1e966405babd6c5797e4aabeaee5844b213
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-profiler-overview
@@ -342,27 +342,27 @@ narrative: generated
 
 # Troubleshooting
 
-> Troubleshooting for Business Central development covers the tools used to find and fix problems: in-client diagnostics, AL debugging and profiling, telemetry in Azure Application Insights, and troubleshooting guides (TSGs). It answers questions about slow code, runtime errors, locks, missing indexes, report and web service failures, and cloud migration issues.
+> Troubleshooting for Business Central development covers the tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow performance, locks, and web service or migration failures.
 
-Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The Troubleshooting section is a toolbox for gathering information, identifying causes and applying solutions to Business Central issues. The overview page introduces the main tools: error dialog inspection, Page Inspector, Event Recorder, database lock views, the Performance Profiler and the AL Profiler.
+This section collects the resources for gathering information, identifying causes, and applying solutions when something goes wrong in Business Central. The overview page lists the main tools: error dialog inspection, Page Inspector, Event Recorder, database locks, the Performance Profiler, and the AL Profiler.
 
-The content is split into four subtopics. Troubleshooting in the client covers diagnostic tools available inside the client, plus customization, personalization, permissions and on-premises mobile app issues. Troubleshooting in AL covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance articles and printing problems. Troubleshooting with telemetry explains how to send telemetry to Application Insights, analyze it with KQL or Power BI, and set up alerts. The TSGs give guided diagnosis for cloud migration, reports and web services.
+The content is split into four subtopics. Troubleshooting in the client covers diagnostic tools inside the web client, plus customization, personalization, permissions and on-premises mobile app issues. Troubleshooting in AL is for developers and covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance tuning and printing errors. Troubleshooting with telemetry explains how to send telemetry to Azure Application Insights and analyze it. The troubleshooting guides (TSGs) give targeted steps for specific problem areas.
 
-Start with the overview page to pick a tool. Use the client tools for quick checks of a page or error, the AL pages when you work in code, and telemetry or the TSGs for recurring or production problems.
+Start with the overview page to pick a tool. Use the client tools for quick checks on a page or error, AL tools when you can reproduce the problem in code, and telemetry when you need to see what happened in a running environment. Go to the TSGs when the problem is cloud migration, report errors or performance, or web service failures.
 
 ## Key points
 
-- The overview page lists the main tools: error dialog inspection, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler.
-- Client troubleshooting (13 pages) includes page inspection, error dialogs, database locks, table information, missing indexes, event discovery and report dataset export.
-- Client pages also cover page customization, personalization, permissions and on-premises mobile app issues.
-- AL troubleshooting (6 pages) covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance articles and printing errors.
-- Telemetry troubleshooting (7 pages) covers sending telemetry to Azure Application Insights, enabling it, KQL and Power BI analysis, alerts and performance use.
-- TSGs (4 pages) cover cloud migration to Business Central online, report errors and performance, and web service failures in OData, API and SOAP.
-- Use the TSGs to find the right telemetry or debugging approach for a given symptom.
+- Client tools include page inspection, error dialogs, database locks, table information, missing indexes, event discovery, report dataset export, and the Performance Profiler.
+- AL developers can use the AL Profiler, VS Code debugging, and snapshot debugging to diagnose slow code and errors.
+- Telemetry is sent to Azure Application Insights and can be analyzed with KQL or Power BI.
+- Telemetry pages cover turning it on, event lookup, setting up alerts, and using it for performance problems.
+- Troubleshooting guides (TSGs) cover cloud migration to Business Central online, report errors and performance, and web service (OData, API, SOAP) failures.
+- Client troubleshooting also covers page customization, personalization, permissions, and on-premises mobile app issues.
+- The overview page is the entry point and maps the tools to gathering information, finding causes, and fixing issues.
 
 ## Subtopics
 

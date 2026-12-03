@@ -1,25 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
-  "input_hash": "2274b3dafa8fcddb613b4909be303cda1a44e7e1f0a60b154d0a779206211f94",
-  "summary": "Best practices for developing Business Central extensions: AL code conventions, restrictions, testing, performance, security, telemetry, connectivity app requirements, and user scenario documentation. It answers how to write, test, secure, tune and instrument extensions, and what Marketplace validation expects.",
-  "overview": "This section collects guidance for building Business Central extensions that are consistent, safe and ready for Marketplace. Most of it sits in five subtopics: AL code (naming, file structure, formatting, obsolete attributes and CLEAN symbols, prefix and suffix rules), Restrictions (what AL code should avoid), Testing, Performance and Security.\n\nThree pages sit directly in the hub. One covers adding telemetry to an application, one lists requirements for connectivity apps, and one defines user scenario documentation for Microsoft validation teams.\n\nStart with AL code to set conventions. Then read Restrictions and Testing before you prepare a Marketplace submission. Use Performance, Security and the telemetry page when you design and monitor an extension in production. If you build a banking or external service connector, read the connectivity app requirements as well.",
+  "input_hash": "807186b1af128294d1dd600cadf49b58fc77458d771f08fe795c6eb245eb70b6",
+  "summary": "Best practices for developing Business Central extensions: AL code conventions, restrictions to avoid, testing, performance, security, telemetry, and connectivity app requirements. It answers how to write, test, instrument, secure, tune, and publish apps so they pass Marketplace validation.",
+  "overview": "This section collects guidance for building Business Central extensions that are clean, fast, secure, and ready for Marketplace submission. Most of it sits in five subtopics: AL code, Restrictions, Testing, Performance, and Security. Two pages sit directly in the hub: one on adding telemetry and one on requirements for connectivity apps.\n\nStart with AL code for naming, file structure, formatting, prefix and suffix rules, and how to retire code with obsolete attributes. These rules can cause app validation failures. Then read Restrictions to avoid patterns such as UI in web service objects and the obsolete or deprecated company open events. Testing covers the Application Test Toolkit and the checks required before submission.\n\nPerformance and Security cover diagnosing bottlenecks, tuning, the layered security model, and Azure Key Vaults for secrets. The telemetry page explains how to add custom signals for production monitoring. The connectivity apps page applies only if you publish banking or external service connectivity apps.",
   "key_points": [
-    "AL code guidance covers naming conventions, file structure, formatting, prefix and suffix rules, and retiring code with obsolete attributes and CLEAN symbols, plus validation rules for Marketplace submission.",
-    "Restrictions: avoid UI in web service objects, the obsolete OnCompanyOpen event, and the deprecated OnBeforeCompanyOpen and OnAfterCompanyOpen events. This prevents sign-in errors, login slowdowns and web service exceptions.",
-    "Testing uses a Customer Rewards sample extension tested with the Application Test Toolkit, and lists the testing steps required before Marketplace validation.",
-    "Performance pages explain how to troubleshoot by measuring and locating bottlenecks, and how to tune pages, web services, AL code and data access.",
-    "Security describes the layered model (authentication, authorization, encryption, auditing, change logging) and using Azure Key Vaults to store extension secrets.",
-    "Telemetry can be added with custom signals, Application Insights integration, Event Log logging, the LogMessage and SendTraceTag methods, and the feature usage system module.",
-    "Connectivity apps listed in Business Central online need app compatibility, 85% test coverage, sales volume thresholds, an onboarding framework and regulatory compliance such as PSD2 licensing (2022 release wave 2).",
-    "User scenario documentation must give step-by-step guides with screenshots, prerequisite steps, demo data and rapid start packages so validation teams can test the extension."
+    "AL code guidance covers naming, file structure, formatting, prefix and suffix rules, and deprecation with obsolete attributes and CLEAN symbols.",
+    "Restrictions: avoid UI in web service objects, and avoid the obsolete OnCompanyOpen event and the deprecated OnBeforeCompanyOpen and OnAfterCompanyOpen events, to prevent sign-in errors, login slowdowns and web service exceptions.",
+    "Testing uses the Application Test Toolkit, with a sample Customer Rewards extension showing test codeunits, UI handlers and mocking, plus pre-submission checks.",
+    "Performance pages explain how to measure and locate bottlenecks, then tune pages, web services, AL code, and data access.",
+    "Security covers authentication, authorization, encryption, auditing, change logging, and Azure Key Vaults for extension secrets.",
+    "Telemetry: add custom signals with LogMessage and SendTraceTag, send them to Application Insights or the Event Log, and use the Feature usage system module.",
+    "Connectivity apps listed in Business Central online must meet requirements including app compatibility, 85% test coverage, sales volume thresholds, and regulatory compliance such as PSD2 licensing (2022 release wave 2)."
   ],
-  "members_used": 3,
+  "members_used": 2,
   "subtopics_used": 5,
   "prompt_version": 1,
-  "at": "2026-12-02T01:08:18.143Z",
+  "at": "2026-12-03T01:08:35.690Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015851
+    "cost_usd": 0.0250096
   }
 }

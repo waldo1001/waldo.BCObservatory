@@ -1,24 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/get-started/develop/marketplace-validation",
-  "input_hash": "d857554e9259a8ff4013f251b2aea01975c689ef3372ef9906a8a29cbb5b2766",
-  "summary": "Marketplace validation covers what Business Central apps need before and during publishing on the Microsoft marketplace. It answers questions on the technical checklist (app.json, code signing, AppSourceCop, permissions), marketing validation rules, and how to build landing pages and videos.",
-  "overview": "This section helps partners get a Business Central extension through marketplace validation. It has two sides: technical validation of the extension itself, and marketing validation of the offer listing and supporting material.\n\nFor the technical side, start with the Technical Validation Checklist and verify your extension against it before you submit. The Marketplace technical validation FAQ subtopic (10 pages) then answers detailed questions on app identity, names, affixes and ID ranges, code-signing, Application Insights telemetry, app previews, offer types, the validation process, and support channels.\n\nFor the marketing side, the Marketing validation FAQ sets out what the listing must state and how the manual validation works. Two guidance pages, on sales landing pages and on marketing videos, give best practices for presenting the app to different personas. They are advice and are not validation requirements.",
+  "input_hash": "4f3af71e059eaac9fd3d254f7d12db2ee8c49fb1df93f86346ab149cbf00fa4e",
+  "summary": "Marketplace validation covers what Business Central apps need before and during Microsoft Marketplace publishing. It answers questions on technical validation, the technical checklist, marketing validation rules, and best practices for landing pages and videos.",
+  "overview": "Marketplace validation is the set of checks a Business Central app goes through before it is published on the Microsoft marketplace. It has a technical side and a marketing side, and the pages here cover both, plus guidance on promoting the app.\n\nOn the technical side, the Technical Validation Checklist lists requirements for extensions before submission: app.json properties, coding standards, permissions, testing and signing. The Marketplace technical validation FAQ (10 pages) supports it with answers on app identity, previews, code-signing, Application Insights telemetry, names, affixes, ID ranges, offer types, development setup and support channels.\n\nOn the marketing side, the Marketing validation FAQ sets out what the offer must state and show, such as supported editions, countries or regions, and languages, plus branding, help pages and the manual validation process. Two guides, on sales landing pages and on videos, cover how to present the app to customers. A good starting point is the Technical Validation Checklist, then the FAQs for details.",
   "key_points": [
-    "The Technical Validation Checklist is meant to be used before submission. It covers app.json mandatory properties, digital signing, ApplicationArea requirements, permission set export, upgrade code, testing, and AppSourceCop rules. It mentions 2022 release wave 2.",
-    "The AppSourceCop analyzer is part of the technical compliance checks for extensions.",
-    "The Marketplace technical validation FAQ (10 pages) covers app identity, names, affixes, ID ranges, code-signing, Application Insights telemetry, app previews, offer types, the validation process, and support channels.",
-    "The Marketing validation FAQ requires the listing to state supported editions, countries/regions, and languages.",
-    "The Marketing validation FAQ also covers help and support pages, product naming conventions, marketplace badge usage, and the manual validation process.",
-    "The landing page guide covers layout, headline copy, pain-based messaging, product benefits, customer testimonials, video demonstrations, and calls to action.",
-    "The video guide covers why, how, and what videos and customer testimony. It also covers video structure and persona targeting, built around benefits, pain points, and a call to action."
+    "The Technical Validation Checklist covers app.json properties, coding standards, permissions, testing and signing for extensions before Marketplace submission (2022 release wave 2).",
+    "Checklist topics include ApplicationArea, permission sets, data classification, profile objects, action placement and translation files.",
+    "The technical validation FAQ (10 pages) answers questions on app identity, previews, code-signing, Application Insights telemetry, names, affixes and ID ranges.",
+    "The technical validation FAQ also covers offer types, development setup and support channels.",
+    "The Marketing validation FAQ requires statements on supported editions, countries or regions, and languages, and also covers help and support pages.",
+    "The Marketing validation FAQ covers product naming conventions, marketplace badge usage and the manual validation process.",
+    "The sales landing page guide covers layout, headline copy, pain-based messaging, benefits, customer testimonials and video demonstrations.",
+    "The video guide covers why, how and what videos, customer testimony, video structure and persona targeting."
   ],
   "members_used": 4,
   "subtopics_used": 1,
   "prompt_version": 1,
-  "at": "2026-12-02T01:08:23.051Z",
+  "at": "2026-12-03T01:08:30.817Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013081
+    "cost_usd": 0.012927
   }
 }

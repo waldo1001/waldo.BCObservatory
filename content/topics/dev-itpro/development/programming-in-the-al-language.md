@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language
 type: topic
 title: Programming in the AL language
-summary: "Programming in the AL language covers the fundamentals of writing Business Central code and the main areas around it: language elements, tables and data, pages, reports, events, security, background tasks, APIs, telemetry, error handling and external calls. It helps an agent find the right area for syntax, design, and how-to questions."
+summary: Programming in the AL language is the main section for writing Business Central extension code. It covers language fundamentals, data and tables, pages, reports, events, error handling, security, background tasks, APIs, telemetry, external calls, devices, printers and on-premises .NET. It helps agents find which topic answers a given AL development question.
 tier: official
 language: en
 system: development
 review:
   state: reviewed
   by: opus
-  at: "2026-12-01T01:08:58.999Z"
+  at: "2026-12-03T01:09:25.311Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 6d3fa9483c9a87894cfe0e8a8299feed8cc14a79499bfb309b282b949c063005
+  input_hash: 5e71fcd2f426e42961e85491de826630544998ab26e1c103ae23421c31dc6aaf
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins
@@ -449,28 +449,28 @@ narrative: generated
 
 # Programming in the AL language
 
-> Programming in the AL language covers the fundamentals of writing Business Central code and the main areas around it: language elements, tables and data, pages, reports, events, security, background tasks, APIs, telemetry, error handling and external calls. It helps an agent find the right area for syntax, design, and how-to questions.
+> Programming in the AL language is the main section for writing Business Central extension code. It covers language fundamentals, data and tables, pages, reports, events, error handling, security, background tasks, APIs, telemetry, external calls, devices, printers and on-premises .NET. It helps agents find which topic answers a given AL development question.
 
 Path: [Development](../development.md) > Programming in the AL language · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-AL is the language used to write Business Central code. The top page, Programming in AL, describes the fundamentals: manipulating data, controlling application objects, creating business rules, and writing code in triggers across tables, pages, reports and other objects. It touches on variable declarations, protected variables, trigger types, code reuse and security patterns.
+AL is the language used to write Business Central code. The section's own page introduces the fundamentals: manipulating data, controlling application objects, creating business rules, and writing code in triggers across tables, pages, reports and other objects. It also touches variable declarations, protected variables, trigger types, code reuse and security patterns.
 
-The subtopics split into core language material and object-focused areas. Program building blocks, Language elements, Error handling and Formatting values cover the language itself. Tables and data, Pages and the user interface, Developing reports and Developing APIs cover the main object types. Events, Handling security, Running things in the background, Instrumenting with telemetry and Calling external services cover extension and runtime concerns. Smaller sections cover device capabilities, printer extensions and .NET interoperability (on-premises only).
+The subtopics split the work by area. Core language material is in Program building blocks (operators, statements, system-defined variables, access modifiers, XML comments), Language elements (the largest language reference group) and Formatting values. Object-focused areas are Tables and data, Pages and the user interface, Developing reports, and Developing APIs. Cross-cutting concerns are Events, Error handling, Handling security, Instrumenting with telemetry and Running things in the background.
 
-Start with Programming in AL and Program building blocks for the basics. Then go to the section that matches the object or task you are working on, such as Tables and data for data access or Events for extending behavior without changing the original code.
+Specialized topics cover Calling external services, Accessing device capabilities (GPS and camera), Developing printer extensions, and Using .NET, which applies to on-premises only. Start with the Programming in AL page and Program building blocks, then go to the area that matches the object or task you are working on.
 
 ## Key points
 
-- Programming in AL explains language fundamentals: variable declarations, protected variables, trigger types, code reuse and security patterns.
+- Own page covers language fundamentals: variable declarations, protected variables, trigger types, code reuse and security patterns.
 - Program building blocks covers operators, statements, system-defined variables, access modifiers and XML comments.
+- Tables and data covers tables, records, queries, FlowFields, SIFT and NCCI indexing, XMLports, Excel import/export, number sequences and DataTransfer.
 - Error handling covers try methods, collectible errors, actionable errors with Fix-it and Show-it actions, and error telemetry.
-- Tables and data covers table definition, queries, FlowFields, SIFT and NCCI indexing, number sequences, DataTransfer, and XMLport or Excel import and export.
-- Developing reports covers Word, Excel and RDLC/RDL layouts, request pages, report extensions and troubleshooting.
-- Events covers publishing, raising and subscribing, isolated events and the Event Recorder for discovering events.
-- Handling security covers permission sets, entitlements, Azure Key Vault app secrets, Isolated Storage and SecretText.
-- Background processing options are page background tasks, Session.StartSession, the task scheduler and the job queue; .NET interoperability applies to on-premises only.
+- Events covers publishing, raising and subscribing, isolated events and the Event Recorder, so behavior can be extended without changing original code.
+- Security covers permission sets, entitlements, Azure Key Vault, Isolated Storage and the SecretText type.
+- Background processing covers page background tasks, Session.StartSession, the task scheduler and the job queue, including timeout and concurrency limits.
+- Developing APIs covers API pages and queries and custom REST/OData v4 endpoints. Using .NET is on-premises only.
 
 ## Subtopics
 

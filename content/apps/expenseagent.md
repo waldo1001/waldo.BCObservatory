@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-03T01:03:23.088Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 08e61bd1b42e2fe20b040ecf437887437f7c1975f2cf74347101ca401378f7f1
+  input_hash: 7ebb5c0b56c19c5617814ef2170daaaf8ad7fc235d2f5b21a07a9984b3504d8d
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app

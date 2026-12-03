@@ -2,20 +2,20 @@
 id: topic/dev-itpro/get-started/frequently-asked-questions
 type: topic
 title: Frequently asked questions
-summary: Frequently asked questions for Business Central cover AL development, app testing, submission, updating and marketing validation for the marketplace, library and dependency apps, migration to Business Central online, and the discontinued Windows client. Use it for short practical answers on these topics.
+summary: Frequently asked questions for Business Central covers AL development, app testing, Marketplace submission and updates, library apps, cloud migration, and the discontinued Windows client. It answers practical how-and-why questions for partners, developers and on-premises users.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.007Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f3f6740b6a0308757ec4f8db76eb667e72a9837429d53e29156bf9dd1d6289c4
+  input_hash: f2590a212ada90af5dc0f8f70bd2ce715ec9b5cf86a3b6df3f9145280a46eca3
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-test
@@ -41,7 +41,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update
     title: FAQ About Updating Your Business Central App
-    date: "2026-11-09"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -62,7 +62,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq
     title: Lifecycle of Apps and Extensions FAQ
-    date: "2026-11-27"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -118,28 +118,28 @@ narrative: generated
 
 # Frequently asked questions
 
-> Frequently asked questions for Business Central cover AL development, app testing, submission, updating and marketing validation for the marketplace, library and dependency apps, migration to Business Central online, and the discontinued Windows client. Use it for short practical answers on these topics.
+> Frequently asked questions for Business Central covers AL development, app testing, Marketplace submission and updates, library apps, cloud migration, and the discontinued Windows client. It answers practical how-and-why questions for partners, developers and on-premises users.
 
-Path: [Get started](../get-started.md) > Frequently asked questions · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../get-started.md) > Frequently asked questions · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is a set of FAQ pages with no subtopics. Most of them serve partners and developers who build and publish apps: developing in AL, testing an app, submitting and managing an offer in Partner Center, updating a published app, and the app lifecycle in general. Library and dependency apps have their own page.
+This section is a set of FAQ pages with no subtopics. Most of them serve partners who build and publish apps: developing in AL, testing before submission, managing offers in Partner Center, marketing validation, library and dependency apps, and updating apps after release.
 
-Marketing validation has a separate FAQ. It covers what an app listing must say about editions, countries/regions and languages, plus branding, help pages and the manual validation process.
+Two pages address other audiences. One covers migrating to Business Central online (requirements, data limits, SQL connection strings, integration runtime, permissions, replication). The other explains the Windows client discontinuation from 2019 release wave 2 and the alternative clients.
 
-Two pages are aimed at customers and administrators. One answers questions about migrating to Business Central online. The other explains that the Windows client was discontinued from 2019 release wave 2, and which clients replace it. Start with the page that matches your task. App publishers can read the AL, testing and submission pages in that order.
+Start with the page that matches your task. App publishers can read the AL development FAQ, then the testing FAQ, then the offer submission and marketing validation FAQs. After release, use the update and lifecycle FAQs. Migration and Windows client questions have their own pages.
 
 ## Key points
 
-- Library and dependency apps let developers share common code across marketplace apps. They are installed automatically, based on the dependencies in the app manifest.
-- The offer management FAQ covers the Go Live and Review and publish buttons, the validation queue, technical validation and marketing changes in Partner Center.
-- The testing FAQ covers testing before submission: online environments, the latest version, multi-country support, upgrade testing and 100% test coverage.
-- The update FAQ and the lifecycle FAQ cover submitting new app versions, app identity, versioning, dependency versioning, preview installation, force update and per-tenant extensions.
-- The migration FAQ covers the self-hosted integration runtime, Azure Data Factory, the SQL connection string, the intelligent cloud permission set, extension data migration and data compression.
-- The Windows client was discontinued starting with 2019 release wave 2. Alternatives are the web client, the Windows 10 desktop app, mobile apps, Open in Excel and Edit in Excel, and the Outlook add-in.
-- The AL FAQ covers the AL Extension for Visual Studio Code, debugging and snapshot debugging, symbol downloading, marketplace submission validation and app identity.
-- The marketing validation FAQ requires statements on supported editions, countries/regions and languages, and covers help and support pages, product naming and marketplace badge usage.
+- The AL development FAQ covers setup with the AL Extension for Visual Studio Code, debugging and snapshot debugging, symbol downloading, app identity, per-tenant extensions, and Marketplace submission validation.
+- The app testing FAQ covers functional testing, code coverage guidance, version and region compatibility, upgrade testing, and Docker container testing before Marketplace submission.
+- The offer management FAQ covers Partner Center steps: Go Live approval, Review and Publish, publisher signoff, technical validation, preview versions, and marketing changes.
+- The marketing validation FAQ lists requirements for stating supported editions, countries/regions and languages, plus branding, naming, help pages, marketplace badge use, and manual validation.
+- The update and lifecycle FAQs cover app versioning, app identity, automated technical validation, marketplace previews, the Apps Update Cadence, schema sync mode, AppSourceCop checks, and critical hotfixes.
+- The library and dependency apps FAQ covers distributing shared code apps, app.json manifest settings, version requirements, dependency resolution, and Marketplace offers.
+- The migration FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, the intelligent cloud permission set, extension data migration, and data compression.
+- The Windows client was discontinued starting with 2019 release wave 2. Alternatives are the web client, Windows 10 desktop app, mobile apps, Open in Excel and Edit in Excel, and the Outlook add-in.
 
 ## Learn pages
 

@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing
 type: topic
 title: Updating and hotfixing
-summary: Updating and hotfixing covers how Business Central apps and extensions are updated, hotfixed and upgraded over their lifecycle. It answers questions on Marketplace app submissions, validation, versioning, breaking changes, upgrade code and partner maintenance duties.
+summary: "Updating and hotfixing covers how Business Central apps and extensions are maintained after release: lifecycle behavior, upgrade code, Marketplace update submission, and hotfixes. It answers questions about versioning, validation, breaking changes, and data migration during upgrades."
 tier: official
 language: en
 system: development
@@ -12,23 +12,23 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 1dace4ec07d49e7968238a8361051ec910b8661b4acb57cc3f99cba5a2ae4ca7
+  input_hash: d0ef0483ed3cf142d6889270191a9717dedc1c2bd9dd584cd0b44f9f5fb821da
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-update
     title: FAQ About Updating Your Business Central App
-    date: "2026-11-09"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app
     title: Hotfix a Marketplace App in Business Central
-    date: "2023-11-14"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -42,7 +42,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq
     title: Lifecycle of Apps and Extensions FAQ
-    date: "2026-11-27"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -100,28 +100,28 @@ narrative: generated
 
 # Updating and hotfixing
 
-> Updating and hotfixing covers how Business Central apps and extensions are updated, hotfixed and upgraded over their lifecycle. It answers questions on Marketplace app submissions, validation, versioning, breaking changes, upgrade code and partner maintenance duties.
+> Updating and hotfixing covers how Business Central apps and extensions are maintained after release: lifecycle behavior, upgrade code, Marketplace update submission, and hotfixes. It answers questions about versioning, validation, breaking changes, and data migration during upgrades.
 
 Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Updating and hotfixing · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains what happens to an app or extension after its first release. It covers how apps behave through Business Central service updates, app updates, bug fixes and breaking changes, and what partners must do to maintain them. Microsoft's compatibility testing process is also described.
+This section explains what happens to apps and extensions over time and what partners must do to keep them working. It starts with the lifecycle of apps and extensions: how apps behave through service updates, app updates, bug fixes and breaking changes, which maintenance duties fall to partners, and how Microsoft tests compatibility.
 
-Two pages deal with Marketplace apps in practice: one on submitting and validating hotfix versions, and two FAQs on updating apps, covering validation, versioning, availability, dependencies and update cadence. A separate page covers upgrade code, meaning the codeunits and triggers that move data from a previous version of an extension.
+For the technical side of moving to a new version, the upgrade page describes upgrade codeunits, their triggers, extension version data and upgrade tags that stop code from running twice. For Marketplace apps, two FAQ pages cover submitting updates, validation, previews, update cadence and customer availability. A separate page covers hotfixing a non-latest version and the breaking change rules that apply.
 
-Start with Lifecycle of Apps and Extensions for the overall model. Then use the FAQs for Marketplace submission questions, the hotfix page when you must ship a fix, and Upgrading Extensions when you need to write upgrade code.
+Start with the lifecycle page for the overall model. Then read the upgrade page if you write upgrade code, or the FAQs and the hotfix page if you publish and maintain Marketplace apps.
 
 ## Key points
 
-- Lifecycle of Apps and Extensions explains service updates, app updates, bug fixes, critical bugs, breaking changes and extension data retention.
-- Partners are responsible for maintaining their apps. Microsoft runs compatibility testing.
-- The hotfix page covers submitting and validating hotfix versions of Marketplace apps. It lists rules for breaking changes, new objects, object accessibility, obsolete pending markers and public API constraints. It references versions 21.0, 22.0 and 23.0.
-- The FAQs cover technical validation, preview installation, app identity, dependency versioning and update cadence.
-- The lifecycle FAQ also covers Partner Center submissions, automated app updates, Schema Sync Mode, AppSourceCop checks and handling critical bugs.
-- Upgrading extensions uses upgrade codeunits with the triggers OnCheckPreconditionsPerCompany, OnUpgradePerCompany and OnValidateUpgradePerCompany.
-- Upgrade tags prevent duplicate execution of upgrade code. ExecutionContext checks guard sensitive code.
+- The lifecycle page covers app behavior through service updates, app updates, bug fixes, critical bugs and breaking changes, plus extension data retention.
+- Partners are responsible for maintaining their apps, and Microsoft runs compatibility testing.
+- Upgrade code lives in upgrade codeunits with the triggers OnCheckPreconditionsPerCompany, OnUpgradePerCompany and OnValidateUpgradePerCompany.
+- Upgrade tags are optional and prevent upgrade code from running more than once. ExecutionContext can be checked for sensitive code.
 - Extension version data (AppVersion, DataVersion) and the Publish-NAVApp and Sync-NAVApp cmdlets are part of the upgrade process.
+- A Marketplace hotfix is a submission of a non-latest version. The service validates it against existing versions and enforces breaking change restrictions, including public API constraints and obsolete marking.
+- The FAQs cover automated technical validation, Marketplace app previews and preview installation URLs, the Apps Update Cadence, publisher signoff, Schema Sync Mode and AppSourceCop checks.
+- The FAQs also cover app versioning, app identity management and how updates reach customers.
 
 ## Learn pages
 

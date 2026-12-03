@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/the-al-programming-language",
-  "input_hash": "7d517db0d8e12737289e3c967cfb97a4fbc2479e1e82de06477ffa99c2f8b073",
-  "summary": "The AL programming language section covers language fundamentals for Business Central extensions: statements, methods, labels, error handling, access modifiers, complex types and XML comments. It also links to subtopics on variables and operators, object types, preprocessor directives and code analysis. Use it for questions on how to write and structure AL code.",
-  "overview": "This section describes AL, the language used to build Business Central extensions. The pages directly in the hub cover the core building blocks of code: simple and control statements, methods and their parameters and return values, complex return types, labels for translatable text, and access modifiers for controlling visibility. Further pages cover runtime error handling, XML comments for documentation, and a reference overview of the objects, properties, triggers and methods available.\n\nThe subtopics go deeper. Variables, types, and operators explain declarations and type conversion. Objects covers each AL object type, such as tables, pages, reports, queries, enums and permission sets. Preprocessor directives cover conditional compilation, regions and pragmas. Code analysis has its own subtopic.\n\nStart with Programming in AL for the fundamentals, then move to statements, methods and the subtopic that matches your task. The FAQ for Developing in AL is a good stop for setup, debugging, symbols and marketplace questions.",
+  "input_hash": "5319b2ac969da8baf5068f52d919ab297482f33a9f49cb94a3fb3b49835dfe6f",
+  "summary": "The AL programming language section covers AL language fundamentals for Business Central extensions: statements, methods, types, variables, operators, access modifiers, labels, error handling, XML comments, object types, preprocessor directives and code analysis. It answers questions about how to write, structure and extend AL code.",
+  "overview": "AL is the language used to build Business Central extensions. This section starts with the fundamentals: the \"Programming in AL\" page introduces variable declarations, protected variables, triggers, code reuse and security patterns. Separate pages then cover simple statements, control statements, methods, complex return types, labels, access modifiers and XML comments.\n\nSubtopics go deeper. Variables, types, and operators covers declarations, operator families and automatic type conversion. Objects describes each object type (codeunits, tables, pages, reports, queries, XMLports, enums, permission sets and others) with key properties and how to extend them. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is also a subtopic.\n\nStart with \"Programming in AL\", then read statements and methods. Use the development environment reference overview to find objects, properties, triggers and methods. Use the FAQ for setup, debugging, symbols, marketplace submission and app identity questions.",
   "key_points": [
-    "Programming in AL introduces variable declarations, protected variables, trigger types and code reuse.",
-    "Control statements include compound, if-then-else, case, for, foreach, while and repeat-until; simple statements include assignment, method and AssertError statements.",
-    "Access modifiers are internal, local, protected and public, with an internalsVisibleTo setting for sharing internals.",
-    "Error handling covers error dialogs, try methods, error collection, the ErrorInfo data type and error telemetry.",
-    "Labels are translatable string constants with Comment, Locked and MaxLength parameters, used for captions, tooltips and messages.",
+    "Control statements include compound, if-then-else, case, for, foreach, while and repeat-until structures.",
+    "Simple statements are assignment, method and AssertError statements, including compound assignment operators.",
+    "Error handling covers error dialogs, try methods, error collection, telemetry and the ErrorInfo data type.",
+    "Access modifiers (internal, local, protected, public) control visibility at compile time; internalsVisibleTo is also covered.",
+    "Labels create translatable string constants and support Comment, Locked and MaxLength parameters.",
     "XML comments use triple slashes and enable IntelliSense and ALDoc-generated documentation.",
-    "Procedures can return records and built-in types such as HttpClient and HttpResponseMessage, including named return values.",
-    "Preprocessor directives support #if/#else/#elif/#endif, #define, #undef, regions and #pragma warning or implicitwith."
+    "Preprocessor directives support conditional compilation (#if, #define), regions and pragmas (#pragma warning, #pragma implicitwith).",
+    "The Objects subtopic covers codeunits, tables, pages, reports, queries, XMLports, enums, control add-ins, entitlements and permission sets."
   ],
   "members_used": 11,
   "subtopics_used": 3,
   "prompt_version": 1,
-  "at": "2026-11-15T00:50:27.494Z",
+  "at": "2026-12-03T01:08:55.195Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.018089
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.704Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the key point on access modifiers says internalsVisibleTo is 'for sharing internals'. The source only names the setting, so this is a reasonable inference rather than a stated fact.",
-      "Minor: the overview's suggested reading order (Programming in AL, then statements and methods) is editorial advice. It is not taken from the sources, but it is harmless."
-    ],
-    "input_hash": "7d517db0d8e12737289e3c967cfb97a4fbc2479e1e82de06477ffa99c2f8b073",
-    "cost_usd": null
+    "cost_usd": 0.017947
   }
 }

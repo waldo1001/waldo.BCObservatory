@@ -1,52 +1,52 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 30904,
+  "pages": 30909,
   "shards": [
     {
-      "file": "pages-hubs-1d2a893216cf.json",
+      "file": "pages-hubs-f1185018db1a.json",
       "count": 1470,
-      "sha256": "1d2a893216cfd638b20ab416f2e8f4cdd17d08d519bcc3b827865506883ba6ce",
+      "sha256": "f1185018db1a386df6ca0dcfaa2939697774deacc09ec9112a5eedf5019ef379",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-f23bbfaaa6c7.json",
-      "count": 3477,
-      "sha256": "f23bbfaaa6c71a800f44eb5486331c19735fb64219b94a4ae487312bd1dad1c5",
+      "file": "pages-media-cd8ddd8dc7db.json",
+      "count": 3482,
+      "sha256": "cd8ddd8dc7db91b5ccd371f05267db5092f76882f0b8ad633dbf9297e11f3362",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-e55e6e64a499.json",
+      "file": "pages-objects-1-23f643c63c4b.json",
       "count": 14434,
-      "sha256": "e55e6e64a499ffefcd66f781494329c84120fa0eea2a1e08146a842b98e38863",
+      "sha256": "23f643c63c4ba64489632b144d8b11b05ffb4c3fc2a8d5ea4d6ea772955d9410",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-f0e2a575824e.json",
+      "file": "pages-objects-2-415a74d165ea.json",
       "count": 11523,
-      "sha256": "f0e2a575824e2a561ea5ce0feef1dcda18ed4f79a8c2e6e9d0423ff3bc482688",
+      "sha256": "415a74d165ea4ac576dd8f28d996777961778b48aa18de12b78893b76d1ea670",
       "kind": "objects"
     }
   ],
   "learn": {
-    "file": "learn-0b7ed33f4c9e.json",
-    "count": 8057,
-    "sha256": "0b7ed33f4c9e588ed4bc88e3411611c79a6a624fcdc83e5d97026173f9f411d7"
+    "file": "learn-f53c6e3a026d.json",
+    "count": 8056,
+    "sha256": "f53c6e3a026d74a8c14a70e59dc463ee5f88f0b184b8f98fa7e50081bee7b69a"
   },
   "learn_facts": {
-    "file": "learn-facts-06f782695b57.json",
+    "file": "learn-facts-1512925da50c.json",
     "count": 265,
-    "sha256": "06f782695b57b9e1859c6e5159610d5ad83b86acd38be05cb3cac4975f259242"
+    "sha256": "1512925da50c140f6ce4f446cf40dd78ae6bd01cab106f0b44968c32d1110c3e"
   },
   "by_type": {
     "app": 98,
-    "change": 1667,
+    "change": 1670,
     "digest": 12,
     "feature": 134,
     "guideline": 488,
     "hotfix": 3,
     "localization": 22,
     "object": 25957,
-    "post": 1177,
+    "post": 1179,
     "release": 64,
     "source": 41,
     "topic": 608,

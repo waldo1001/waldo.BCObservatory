@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/extension-lifecycle",
-  "input_hash": "9f56534330cf9bcba8348584560610a40be8a78b54ea2794b1ee4eec8feee203",
-  "summary": "Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning: extension types and scopes, moving apps between scopes, migration, translation, testing, deployment, updating and hotfixing, and code deprecation. It answers questions on how to build, ship, maintain and retire AL extensions.",
-  "overview": "This section describes the full life of a Business Central extension. It starts with an overview of the phases (planning, development, testing, deployment, operations, monitoring and deprovisioning), then explains the extension types: global apps from Marketplace, per-tenant extensions (PTE) for specific environments, and DEV extensions for sandbox development only. A separate page covers moving an app between PTE, DEV and Marketplace scopes, including identity, naming and ID range requirements.\n\nThe subtopics follow the lifecycle. Migration and moving tables and fields between extensions cover .delta file generation and on-premises data moves. Translation covers XLIFF files. Testing covers automated AL tests and the Performance Toolkit. Deploying and installing, and Updating and hotfixing, cover publishing, upgrade code, Marketplace submission and validation. Deprecating code covers obsolete markers and removal timelines.\n\nStart with the lifecycle overview and the extension types page to pick the right scope. Then go to the subtopic that matches your current phase.",
+  "input_hash": "78cd158d92973ff3efee4ef1c7a96ef001abee38f69695b0e80e050146c67e50",
+  "summary": "Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes (global, per-tenant, DEV), and moving apps between scopes. It answers questions about testing, translation, deployment, updates, hotfixes, migration and deprecating code.",
+  "overview": "The extension lifecycle section describes the full path of a Business Central extension: planning, development, testing, deployment, operations and monitoring, through to deprovisioning. The overview page gives the big picture. Start there, then read the pages on extension types and scope.\n\nExtension types define where an app can run. Global apps are installed from Marketplace, per-tenant extensions (PTE) go to specific environments, and DEV extensions are for sandbox development only. A further page explains how to move an app between PTE, DEV and Marketplace scopes, including identity, naming and ID range requirements.\n\nThe subtopics cover each stage in more detail: testing, translation with XLIFF, deploying and installing, updating and hotfixing, and deprecating code. Two more cover migration: generating .delta files for conversion to extensions, and moving tables and fields between extensions on-premises.",
   "key_points": [
-    "The lifecycle runs from planning, development and testing through deployment, operations, monitoring and deprovisioning.",
-    "Extension types: global apps (Marketplace), per-tenant extensions (specific environments), and DEV extensions (sandbox only).",
-    "Moving between PTE, DEV and Marketplace scopes has identity, naming and ID range requirements; the page lists 2023 release wave 2.",
-    "Migration covers .delta files from Compare-NAVApplicationObject, migration.json, transition extensions and synchronization order.",
-    "On-premises, tables and fields move between extensions with the MovedTo and MovedFrom properties and staged moves.",
-    "Translation uses XLIFF files with layered sources overriding each other by language priority and app dependencies.",
-    "Testing covers test codeunits, test pages, handler methods, test runners and the Performance Toolkit.",
-    "Deprecation uses Obsolete properties and preprocessor directives, with CLEAN symbols, warnings AL0604 and AL0606, and the deprecation of 'with' statements."
+    "Extension types: global apps from Marketplace, per-tenant extensions for specific environments, and DEV extensions for sandbox development only.",
+    "Moving between scopes (PTE, DEV, Marketplace) has identity, naming and ID range requirements for each transition. The page lists 2023 release wave 2.",
+    "Testing uses AL test codeunits, test methods, test pages, handler methods and test runners. It also covers the Performance Toolkit and Marketplace testing expectations.",
+    "Deploying and installing covers publish, sync, install, upgrade, unpublish and uninstall, install code, and submitting offers in Partner Center.",
+    "Updating and hotfixing covers versioning, validation, breaking changes, upgrade code, data migration during upgrades, and Marketplace update submission.",
+    "Deprecating code uses preprocessor directives and Obsolete properties. It covers CLEAN symbols, warnings AL0604 and AL0606, the removal timeline, and deprecation of 'with' statements.",
+    "Translation uses XLIFF files. Layered sources override each other by language priority and app dependencies.",
+    "On-premises migration covers Compare-NAVApplicationObject for .delta files, and moving tables and fields with MovedTo and MovedFrom (move-down, move-up and lateral moves)."
   ],
   "members_used": 3,
   "subtopics_used": 7,
   "prompt_version": 1,
-  "at": "2026-11-21T01:00:30.105Z",
+  "at": "2026-12-03T01:08:45.878Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.016153
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.734Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 3 says the page 'lists 2023 release wave 2' without saying what it applies to. It is technically supported by the version tag but is vague. It should not be read as a feature release claim.",
-      "No key point covers the Deploying and installing or Updating and hotfixing subtopics (cmdlet workflow, upgrade code, Marketplace submission and validation). The overview covers them, so this is a minor gap."
-    ],
-    "input_hash": "9f56534330cf9bcba8348584560610a40be8a78b54ea2794b1ee4eec8feee203",
-    "cost_usd": null
+    "cost_usd": 0.016299
   }
 }

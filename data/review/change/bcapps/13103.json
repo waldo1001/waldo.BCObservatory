@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/13103",
+  "input_hash": "f754811fa0c8182a627e1eac67af3b7fa0d0f855334a66877f9bd99595d131a7",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-03T01:07:13.010Z",
+  "issues": [
+    "Summary and key points restate the cause and solutions given in the description; flags are reasonable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024084,
+    "changes_in_call": 3
+  }
+}

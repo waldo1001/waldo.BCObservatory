@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 409 posts in the knowledge base, 2025-04-28 to 2026-11-30, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 411 posts in the knowledge base, 2025-04-28 to 2026-12-02, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-03T00:18:19.990Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: dade941cddffb995008cb5450f7c2dc5dcb031e3100e1673daf7b64f30c8ef5a
+  input_hash: 3600bc276d5ce0bc294440d41bd8f5a10842d194f176ba73b8be4414d64c0934
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -442,6 +442,8 @@ links:
     - post/yzhums-com/75960
     - post/yzhums-com/77663
     - post/yzhums-com/77109
+    - post/yzhums-com/12967
+    - post/yzhums-com/77717
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -449,24 +451,24 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 409
+item_count: 411
 footprint:
   systems:
     - id: development
       weight: 293
     - id: administration
-      weight: 219
+      weight: 221
     - id: platform
-      weight: 203
+      weight: 204
     - id: sales
-      weight: 89
+      weight: 91
     - id: integration
       weight: 79
     - id: reporting
-      weight: 77
+      weight: 78
   topics:
     - id: al development
-      weight: 67
+      weight: 68
     - id: bc28
       weight: 27
     - id: bc27
@@ -492,14 +494,14 @@ footprint:
       weight: 12
     - id: page Customer Card
       weight: 10
+    - id: page Item List
+      weight: 10
     - id: page Item Card
       weight: 9
-    - id: page Item List
-      weight: 9
     - id: page Customer List
-      weight: 7
+      weight: 8
     - id: page Sales Order
-      weight: 7
+      weight: 8
     - id: table Sales Line
       weight: 7
     - id: codeunit Temp Blob
@@ -512,12 +514,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-11-30"
+last_item: "2026-12-02"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 409 posts in the knowledge base, 2025-04-28 to 2026-11-30, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 411 posts in the knowledge base, 2025-04-28 to 2026-12-02, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -525,13 +527,13 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (293) | al development (67) | table Customer (14) |
-| administration (219) | bc28 (27) | table Sales Header (12) |
-| platform (203) | bc27 (23) | page Customer Card (10) |
-| sales (89) | customization (23) | page Item Card (9) |
-| integration (79) | bc29 (21) | page Item List (9) |
-| reporting (77) | release wave 2 (20) | page Customer List (7) |
-|  | on-premises (18) | page Sales Order (7) |
+| development (293) | al development (68) | table Customer (14) |
+| administration (221) | bc28 (27) | table Sales Header (12) |
+| platform (204) | bc27 (23) | page Customer Card (10) |
+| sales (91) | customization (23) | page Item List (10) |
+| integration (79) | bc29 (21) | page Item Card (9) |
+| reporting (78) | release wave 2 (20) | page Customer List (8) |
+|  | on-premises (18) | page Sales Order (8) |
 |  | admin center (16) | table Sales Line (7) |
 |  | al language (16) | codeunit Temp Blob (6) |
 |  | copilot (15) | page Vendor Card (6) |
@@ -548,10 +550,12 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: *************************************** 39
+- 2026-Q4: **************************************** 41
 
 ## Most recent
 
+- [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../posts/yzhums-com/77717.md) (2026-12-02)
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) (2026-12-01)
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../posts/yzhums-com/77109.md) (2026-11-30)
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../posts/yzhums-com/77663.md) (2026-11-26)
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../posts/yzhums-com/75960.md) (2026-11-25)
@@ -570,7 +574,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../posts/yzhums-com/76760.md) (2026-11-05)
 - [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../posts/yzhums-com/77070.md) (2026-11-04)
 - [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../posts/yzhums-com/77038.md) (2026-10-30)
-- [Business Central 2026 release wave 2 (BC29): Page Scripting enters General Availability with two new capabilities](../posts/yzhums-com/77021.md) (2026-10-29)
-- [Dynamics 365 Business Central: An error occurred when communicating with Dataverse (User does not have required privileges to access the org when it is in Admin Only mode)](../posts/yzhums-com/76990.md) (2026-10-28)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -249,7 +249,8 @@ links:
     - video/cc6rEVDhlzs
     - video/gBB0elWQWM8
     - video/tP-0VcN7fcU
-  posts: []
+  posts:
+    - post/yzhums-com/77717
   guidelines: []
   changes:
     - change/bcapps/11256
@@ -267,7 +268,7 @@ coverage:
   learn: 22
   code: 50
   video: 3
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 7
@@ -389,6 +390,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11256 [main] Add setup option to restore Sales and Purchase Order quantities when posting returns](../../../../changes/bcapps/11256.md) (code change): "setup option to restore Sales and Purchase Order quantities when posting returns"
 - [#12538 Remove CLEAN27 for Create Item from Item No. setup fields](../../../../changes/bcapps/12538.md) (code change): "Removes CLEAN27 code for the Create Item from Item No. fields in tables 311 and 312"
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
+- [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../../../../posts/yzhums-com/77717.md) (community post): "Logo Position on Documents setting in Sales & Receivables Setup allows you"
 - [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../../videos/cc6rEVDhlzs.md) (video): "Customer templates in Business Central"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../../videos/gBB0elWQWM8.md) (video): "Stock out warning on sales lines; Stock out warning toggle"
 - [Comparing Classes and Templates between Dynamics GP and Dynamics Business Central (2024)](../../../../videos/tP-0VcN7fcU.md) (video): "Customer templates; Posting groups in customer templates"

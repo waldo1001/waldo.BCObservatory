@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T23:14:11.197Z"
   flags: []
 generated:
-  at: "2026-11-19T00:53:46.759Z"
+  at: "2026-12-03T01:04:45.865Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -128,6 +128,11 @@ links:
   related:
     - to: post/yzhums-com/77475
       title: "Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365"
+      label: possibly related
+      why: both name Page 1 "Company Information"
+      by: code
+    - to: post/yzhums-com/77717
+      title: "Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)"
       label: possibly related
       why: both name Page 1 "Company Information"
       by: code
@@ -338,6 +343,7 @@ Not found in BC28-30: page "VAT Posting Setup for SAF-T", page "Audit Document".
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../posts/yzhums-com/77475.md) — possibly related: both name Page 1 "Company Information"
+- [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../posts/yzhums-com/77717.md) — possibly related: both name Page 1 "Company Information"
 - [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../posts/yzhums-com/69023.md) — possibly related: both name Page 1 "Company Information"
 - [Export data for auditing](https://learn.microsoft.com/dynamics365/business-central/finance-how-to-export-audit-files) — possibly related: names Page 5260 "G/L Account Mapping"
 - [Standard chart of accounts in Denmark](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-set-up-standard-coa) — possibly related: names Page 5260 "G/L Account Mapping"

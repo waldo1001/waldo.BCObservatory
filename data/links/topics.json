@@ -10967,6 +10967,20 @@
         }
       ]
     },
+    "change/bcapps/13103": {
+      "kind": "change",
+      "key": "change/bcapps/13103",
+      "hash": "006f901caf2184e3ddd18aae875745792a4a19b67eff58ec584d92b0825930d0",
+      "title": "#13103 Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit",
+      "source": "bcapps-prs",
+      "at": "2026-12-03T01:05:19.850Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
+          "quote": "Vendor-supplied component purchase lines in subcontracting now use correct requirement and order dates"
+        }
+      ]
+    },
     "change/bcapps/13104": {
       "kind": "change",
       "key": "change/bcapps/13104",
@@ -14779,11 +14793,16 @@
     "change/bcapps/14388": {
       "kind": "change",
       "key": "change/bcapps/14388",
-      "hash": "777e1a02bc497e5d8cd9ae5151faa2b8d6c0e700a7eff69e046bd03478448307",
+      "hash": "e19c80f267cf36c4134466a46a9ea054eae0ab9a2ed587dc3791196e354517ca",
       "title": "#14388 [IRS Forms] Prepare IRIS for tax year 2026",
       "source": "bcapps-prs",
-      "at": "2026-12-02T01:04:01.679Z",
-      "matches": []
+      "at": "2026-12-03T01:05:20.071Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/financial-analytics/built-in-finance-reports",
+          "quote": "IRS 1099 IRIS reporting has been enhanced to support tax year 2026"
+        }
+      ]
     },
     "change/bcapps/14390": {
       "kind": "change",
@@ -15183,6 +15202,15 @@
         }
       ]
     },
+    "change/bcapps/14526": {
+      "kind": "change",
+      "key": "change/bcapps/14526",
+      "hash": "e091cd10cd702f3e7a003113b86e1d0ce2ac6593571ff668c3114e0658acde66",
+      "title": "#14526 Warn when the Payables Agent setup is opened for another company's agent",
+      "source": "bcapps-prs",
+      "at": "2026-12-03T01:05:22.407Z",
+      "matches": []
+    },
     "change/bcapps/14527": {
       "kind": "change",
       "key": "change/bcapps/14527",
@@ -15514,6 +15542,15 @@
           "quote": "clarified that evaluation processing is subject to change"
         }
       ]
+    },
+    "change/bcapps/14829": {
+      "kind": "change",
+      "key": "change/bcapps/14829",
+      "hash": "37b8aa78758ecea85694ebbf20fec528bb3210c64324c031938bf798617a5598",
+      "title": "#14829 [SOA] Respect review settings and remove Business Skills setup notification",
+      "source": "bcapps-prs",
+      "at": "2026-12-03T01:05:22.407Z",
+      "matches": []
     },
     "change/bcapps/5833": {
       "kind": "change",
@@ -22822,14 +22859,14 @@
     "change/bcquality/292": {
       "kind": "change",
       "key": "change/bcquality/292",
-      "hash": "d693797d891b4bf3c0a9e90e874b1078074b1bfda108671308f2334dc2e9abf2",
+      "hash": "c91659dc66aba1402ca9347872f5f3bd42eeeec4ec24aeb77df431fe03849e24",
       "title": "#292 Refactor review fixtures into article-local registrations",
       "source": "bcquality-prs",
-      "at": "2026-12-02T01:04:00.604Z",
+      "at": "2026-12-03T01:05:21.917Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
-          "quote": "Review fixtures are now registered locally within article markdown files"
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Review fixtures can now be registered in article-local JSON files"
         }
       ]
     },
@@ -37287,6 +37324,20 @@
         }
       ]
     },
+    "post/yzhums-com/12967": {
+      "kind": "post",
+      "key": "post/yzhums-com/12967",
+      "hash": "1f435a89ad53959c53438e7f4a588265887f792d739d628466828290085a698a",
+      "title": "Dynamics 365 Business Central: How to add a new menu to the Role Center",
+      "source": "yzhums-com",
+      "at": "2026-12-03T01:05:19.874Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "quote": "Role Centers are extended using AL page extensions targeting the Sections area"
+        }
+      ]
+    },
     "post/yzhums-com/16503": {
       "kind": "post",
       "key": "post/yzhums-com/16503",
@@ -40142,22 +40193,18 @@
     "post/yzhums-com/69067": {
       "kind": "post",
       "key": "post/yzhums-com/69067",
-      "hash": "cca0da4c879428fbcc8bebe0bbdbe2ed0b1ac24ee3fe0c529e22e462a5671587",
+      "hash": "70942fb4790145821217a0c1893c7766a1e9d55334060aba7013c88f416a9768",
       "title": "Dynamics 365 Business Central Blog Series: Customize the Role Center",
       "source": "yzhums-com",
-      "at": "2026-12-02T01:04:06.619Z",
+      "at": "2026-12-03T01:05:26.479Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/role-centers",
-          "quote": "Role Center customization techniques in AL, including customizing layouts, managing cues"
+          "quote": "Customize the Role Center. Index page for a yzhums series on customizing"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-          "quote": "Role Center pages cannot have OnAction triggers and require workarounds"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Copilot agent icons in the upper right corner can be hidden through configuration"
+          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "quote": "AL Role Center customization, the error caused by OnAction triggers"
         }
       ],
       "second": {
@@ -44136,6 +44183,24 @@
         }
       ]
     },
+    "post/yzhums-com/77717": {
+      "kind": "post",
+      "key": "post/yzhums-com/77717",
+      "hash": "21fcdd56f2d1fb5067af2c588bbdcda5eca6380df33b78fe38fb3e2a4ff6ec8a",
+      "title": "Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)",
+      "source": "yzhums-com",
+      "at": "2026-12-03T01:05:19.384Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-sales",
+          "quote": "Logo Position on Documents setting in Sales & Receivables Setup allows you"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
+          "quote": "applies only to RDLC layouts, not Word layouts"
+        }
+      ]
+    },
     "video/_1LhwG2ZgFw": {
       "kind": "video",
       "key": "video/_1LhwG2ZgFw",
@@ -45678,6 +45743,20 @@
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
           "quote": "AI assisted performance analysis; Key influencers analysis; Top segments analysis"
+        }
+      ]
+    },
+    "video/7SezOKelI7k": {
+      "kind": "video",
+      "key": "video/7SezOKelI7k",
+      "hash": "1f9dc6e749457e17f07cb9b0a47eb88e97ac89103bfccd7c9da4686acf070852",
+      "title": "Autofill - Auto paste in Business Central online update 29",
+      "source": "yt-microsoft",
+      "at": "2026-12-03T01:05:19.874Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "quote": "Autofill - Auto paste in Business Central online update 29"
         }
       ]
     },
@@ -52639,6 +52718,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent: Approvals; Default approver setup; Per-user approver override"
+        }
+      ]
+    },
+    "video/RtG0l-4zlCI": {
+      "kind": "video",
+      "key": "video/RtG0l-4zlCI",
+      "hash": "a0f16b33a91ad6b34df7ba58370107b453385988c22848001913be4b0179f8f2",
+      "title": "Edit data with Copilot - an Early Access Preview for partners",
+      "source": "yt-microsoft",
+      "at": "2026-12-03T01:05:22.407Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
+          "quote": "Edit data with Copilot - an Early Access Preview"
         }
       ]
     },

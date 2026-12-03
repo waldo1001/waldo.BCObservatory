@@ -2,26 +2,26 @@
 id: topic/dev-itpro/development/extension-lifecycle/moving-tables-and-fields-between-extensi
 type: topic
 title: Moving tables and fields between extensions (on-premises)
-summary: Moving tables and fields between Business Central extensions on-premises, using the MovedTo and MovedFrom properties and staged moves. It answers questions about how ownership transfers, in what order to publish extensions, and how obsolete states and dependencies are handled.
+summary: "Moving tables and fields between extensions in on-premises Business Central: how ownership transfers using MovedTo and MovedFrom, and the development process for move-down, move-up and lateral moves. It answers questions about staging, versioning, publishing order and avoiding breaking changes."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T05:23:05.983Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-10-08T00:04:31.553Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 042a306034fdeff7294f023a46706465df02e8eba04687b94b4cbbe0d168d808
+  input_hash: 52ff13ccd1067b5777609c3fdd43c7d2e54894f7e5e24beadd9f7a4e7c91d513
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-scenarios-moving-table-fields
     title: Development process for moving tables and fields between extensions
-    date: "2025-03-31"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -65,27 +65,28 @@ narrative: generated
 
 # Moving tables and fields between extensions (on-premises)
 
-> Moving tables and fields between Business Central extensions on-premises, using the MovedTo and MovedFrom properties and staged moves. It answers questions about how ownership transfers, in what order to publish extensions, and how obsolete states and dependencies are handled.
+> Moving tables and fields between extensions in on-premises Business Central: how ownership transfers using MovedTo and MovedFrom, and the development process for move-down, move-up and lateral moves. It answers questions about staging, versioning, publishing order and avoiding breaking changes.
 
-Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Moving tables and fields between extensions (on-premises) · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Moving tables and fields between extensions (on-premises) · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section describes a controlled process for transferring ownership of tables and fields from one extension to another. It relies on the MovedTo and MovedFrom properties and the ObsoleteState property. Staged moves handle breaking changes and data migration, starting from 2025 release wave 1.
+This section explains how to transfer ownership of a table or field from one extension to another in a controlled way. It relies on the MovedTo and MovedFrom properties together with ObsoleteState, and it supports staged moves so that breaking changes and data migration are handled. The concept page notes data migration starting from 2025 release wave 1.
 
-The two pages fit together as concept and procedure. "Moving tables and fields between extensions" explains the mechanism, including the PropagateDependency setting and synthetic relations. "Development process for moving tables and fields between extensions" walks through three scenarios with detailed publishing orders: move down to a dependency, move up to a dependent, and lateral move to non-dependent extensions.
+Two pages make up the section. The overview page, "Moving tables and fields between extensions", describes the concepts: the properties, the PropagateDependency setting, staged moves and synthetic relations. The development process page gives step-by-step guidance for the three scenarios (move-down, move-up and lateral move), including how to version extensions and in what order to publish them.
 
-Start with the concept page to understand the properties and staged approach. Then go to the development process page for the scenario that matches your extension layout.
+Start with the concept page to understand the properties and staging. Then follow the process page for the scenario that matches your case before you change or publish any extension.
 
 ## Key points
 
-- Ownership of tables and fields is transferred with the MovedTo and MovedFrom properties.
-- The ObsoleteState property is part of the process, with PendingMove and Moved states.
-- Three scenarios are covered: move down to a dependency, move up to a dependent, and lateral move to non-dependent extensions.
-- Each scenario has a defined publishing order for the extensions involved.
-- Staged moves handle breaking changes and data migration, starting from 2025 release wave 1.
-- The PropagateDependency setting (propagateDependencies) and synthetic relations are part of the process.
-- The section applies to on-premises deployments.
+- Ownership of a table or field moves between extensions using the MovedTo and MovedFrom properties.
+- ObsoleteState is part of the process for retiring the item in the source extension.
+- Three scenarios are covered: move-down, move-up and lateral move.
+- Correct versioning and publishing order is needed to avoid breaking changes.
+- Moves can be staged to handle breaking changes and data migration.
+- The PropagateDependency setting and synthetic relations are covered in the concept page.
+- The concept page refers to 2025 release wave 1 for data migration support.
+- This section applies to on-premises deployments.
 
 ## Learn pages
 

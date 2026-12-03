@@ -2,21 +2,21 @@
 id: topic/dev-itpro/administration/monitor-and-analyze-telemetry
 type: topic
 title: Monitor and analyze telemetry
-summary: "Telemetry monitoring in Business Central: turning telemetry on for environments and extensions, sending it to Azure Application Insights, and analyzing it with KQL or Power BI. It also covers alerts, cost control, event ID references and a FAQ. Use it for setup, analysis, cost and event lookup questions."
+summary: Monitoring and analyzing Business Central telemetry sent to Azure Application Insights. It answers questions about turning telemetry on, event IDs, KQL and Power BI analysis, alerts, cost control, and FAQs. A subtopic gives per-area event reference.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-26T01:05:28.792Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 81a6594dbdf7673d16e5ffef491adb1851ff0d1fb3b6dc5531d56add760c43eb
+  input_hash: 335dcf8473bd40abe1e23fa4fb52a000b9a586ca05df009effca2b14d6f9f350
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-agent-lifecycle-trace
@@ -280,7 +280,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace
     title: Analyzing Marketplace Submission Validation Telemetry
-    date: "2026-11-23"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -356,28 +356,28 @@ narrative: generated
 
 # Monitor and analyze telemetry
 
-> Telemetry monitoring in Business Central: turning telemetry on for environments and extensions, sending it to Azure Application Insights, and analyzing it with KQL or Power BI. It also covers alerts, cost control, event ID references and a FAQ. Use it for setup, analysis, cost and event lookup questions.
+> Monitoring and analyzing Business Central telemetry sent to Azure Application Insights. It answers questions about turning telemetry on, event IDs, KQL and Power BI analysis, alerts, cost control, and FAQs. A subtopic gives per-area event reference.
 
-Path: [Administration](../administration.md) > Monitor and analyze telemetry · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Administration](../administration.md) > Monitor and analyze telemetry · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Business Central can emit operational telemetry to Azure Application Insights, at the environment level and at the app or extension level. The section explains how to enable it, what events are emitted, and how to analyze and act on the data. It applies to online and on-premises deployments.
+Business Central can emit operational telemetry to Azure Application Insights at the environment level and at the app or extension level. This section explains how to enable it, what events are emitted, and how to analyze, alert on and pay for the data.
 
-Start with "Monitoring and Analyzing Telemetry" for the concepts, then "Turn Business Central Environment Telemetry On or Off" for setup with a connection string. For analysis, "Analyze and Monitor Telemetry with KQL" covers queries on the traces and pageViews tables, session and user tracking, and report usage. "Analyze and Monitor Telemetry with Power BI" covers free open-source Power BI apps that provide four reports: Usage, Errors, Performance and Administration.
+Start with the overview page on monitoring and analyzing telemetry, then the page on turning environment telemetry on or off, which covers the connection string for online and on-premises setups. The event ID pages and the "Telemetry by area" subtopic list events, custom dimensions and the versions that introduced them.
 
-Operational pages cover alerts (Application Insights alerts, Logic Apps, Power Automate), cost control (sampling, data collection rules, daily caps, retention) and the FAQ. For event lookups, use "Available Business Central Telemetry", the event ID reference, and the "Telemetry by area" subtopic. That subtopic has 61 pages with event IDs and custom dimensions by functional area.
+For analysis, use KQL against the Application Insights or Log Analytics data, or the Power BI apps with Usage, Errors, Performance and Administration reports. Separate pages cover alerts (Application Insights, Logic Apps, Power Automate), cost control, and an FAQ on retention, deletion and privacy.
 
 ## Key points
 
 - Telemetry can be enabled at environment level and at app/extension level, and is sent to Azure Application Insights.
-- Environment setup uses a connection string (or instrumentation key) and applies to online and on-premises, including single-tenant mode setup.
-- KQL queries run against Application Insights tables such as traces and pageViews, with examples for session tracking, user tracking and report usage.
-- Free open-source Power BI apps provide Usage, Errors, Performance and Administration reports, with Microsoft Entra tenant mapping.
-- Alerts can be built with Application Insights alerts, Azure Logic Apps or Power Automate, using KQL queries and the Azure Monitor Logs connector.
-- Costs are controlled through sampling, filtering, data collection rules, a daily ingestion cap, retention settings and a custom ingestion endpoint.
-- The event ID reference lists Application, Client, Lifecycle and Runtime events and explains the AL event ID prefix.
-- Telemetry by area has 61 pages on events by area, such as security, performance, extensions, AI and MCP, web services, jobs and environment lifecycle.
+- Environment telemetry setup uses a connection string, and applies to online and on-premises deployments, including single-tenant mode setup.
+- KQL pages show queries on the traces and pageViews tables, session and user tracking, and report usage analysis.
+- Power BI apps are free and open source, with four reports: Usage, Errors, Performance and Administration.
+- Alerts can be built with Application Insights alerts, Azure Logic Apps or Power Automate, using KQL queries.
+- Costs are controlled with sampling, data collection rules, daily caps and retention settings in Azure Monitor Log Analytics.
+- Event ID reference groups events as application, client, lifecycle and runtime, and explains the AL event ID prefix.
+- The FAQ covers custom dimensions overflow, data retention, the purge API and privacy compliance.
 
 ## Subtopics
 

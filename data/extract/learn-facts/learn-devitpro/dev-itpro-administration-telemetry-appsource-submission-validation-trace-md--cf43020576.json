@@ -2,41 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/telemetry-appsource-submission-validation-trace.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace",
   "title": "Analyzing Marketplace Submission Validation Telemetry",
-  "blob": "5872c75bd57d4f7090693edaa6935d0527b0816a",
+  "blob": "a3cc93eb007edf6dfaa2a0c86061447b188a6ee7",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "status",
-      "text": "Generally available from Business Central 2021 release wave 1, version 18.4 and later"
+      "text": "Generally available as of Business Central 2021 release wave 1, version 18.4 and later"
     },
     {
       "kind": "fact",
-      "text": "Telemetry traces record automated validation results when apps are submitted to Marketplace via Partner Center"
+      "text": "Telemetry traces are emitted to Application Insights during marketplace app validation if configured"
     },
     {
       "kind": "fact",
-      "text": "Validation checks extensions against each targeted Business Central version and each specified country or region"
+      "text": "Validation covers each extension in the app, each country or region market, and each targeted Business Central version"
     },
     {
       "kind": "fact",
-      "text": "AL compiler and AppSourceCop code analyzer perform the validation checks"
+      "text": "Extensions are validated using the AL compiler and AppSourceCop code analyzer"
     },
     {
       "kind": "fact",
-      "text": "Each submission receives a unique ID included in all traces to query related submission data"
+      "text": "Each submission receives a unique ID included in all traces to allow querying all related traces"
     },
     {
       "kind": "fact",
-      "text": "Validation results can be reused across versions or regions to reduce validation time"
-    },
-    {
-      "kind": "prerequisite",
-      "text": "Extensions must be set up to emit telemetry to Application Insights for analysis"
+      "text": "Validation process includes phases like request start, version and country-region validation, extension validation, and request completion"
     },
     {
       "kind": "fact",
-      "text": "Review technical validation checklist before submitting to reduce Marketplace validation failure risk"
+      "text": "Diagnostic events report information, warnings, or errors from the AL compiler or AppSourceCop analyzer during validation"
+    },
+    {
+      "kind": "fact",
+      "text": "Extension validation can complete successfully or with failures, triggering different telemetry events"
     }
   ],
   "dropped": 0,
@@ -44,7 +44,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.015997,
+      "cost_usd": 0.016061,
       "pages_in_call": 1
     }
   ]

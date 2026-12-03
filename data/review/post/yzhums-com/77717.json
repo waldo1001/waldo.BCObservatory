@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/yzhums-com/77717",
+  "input_hash": "6f79831a31d61a1c137da26331d2f23b832840d45c28191295b6b6a5d3c88934",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-03T01:07:01.528Z",
+  "issues": [
+    "Summary and key points match the post: the setting is in Sales & Receivables Setup, has four options, and works only with RDLC layouts.",
+    "The feature 'Word layout support' is misleading. The post says this setting has no effect on Word layouts, where the logo position is set in the layout itself.",
+    "The feature 'Purchase Invoice display' is not tied to this setting. The post lists purchase invoices only as an example of documents that can show a logo, and the setting covers sales documents.",
+    "The objects and systems are supported by the post."
+  ],
+  "applied": [
+    "dropped 2 feature(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.031428,
+    "posts_in_call": 2
+  }
+}

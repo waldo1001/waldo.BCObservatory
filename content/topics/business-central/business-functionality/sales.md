@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-03T01:09:30.345Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -471,16 +471,10 @@ links:
     - topic/business-central/business-functionality/sales/subscription-billing
   localizations: []
   videos:
-    - video/07G7aC14Y_w
-    - video/3tmaVpPTQLw
     - video/DJ3LPRxn27g
     - video/fatcqVFrTXI
     - video/fdP1HKBEDjA
-    - video/PB2ZG8fM3EE
     - video/PIWxU93eCT4
-    - video/TSLXzbeyE7Y
-    - video/VjYMhjjc3uw
-    - video/YSDfDjrMUb0
   posts:
     - post/duiliotacconi-com/1667
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3905080819923012785--801fc3ed97
@@ -500,8 +494,6 @@ links:
     - post/yzhums-com/71304
     - post/yzhums-com/71489
     - post/yzhums-com/71648
-    - post/yzhums-com/74091
-    - post/yzhums-com/74172
     - post/yzhums-com/74940
     - post/yzhums-com/75073
   guidelines: []
@@ -571,8 +563,8 @@ children:
 coverage:
   learn: 133
   code: 138
-  video: 10
-  blog: 22
+  video: 4
+  blog: 20
   guideline: 0
 bc_forms:
   - 7
@@ -878,20 +870,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Create purchase orders from drop shipments](../../../posts/yzhums-com/71304.md) (community post): "sales orders marked for drop shipment via the Create Purchase Orders"
 - [Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced](../../../posts/yzhums-com/71489.md) (community post): "allows undoing a posted sales shipment from a drop shipment via the Undo Shipment action"
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Shipment Lines, and Get Service Shipment Lines pages to help users"
-- [Dynamics 365 Business Central: How to quickly create Production Orders from Sales Orders](../../../posts/yzhums-com/74091.md) (community post): "Production orders can be created directly from sales orders in Business Central"
-- [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../../../posts/yzhums-com/74172.md) (community post): "carry custom field values from a Sales Order to the Production Order created from it"
 - [Dynamics 365 Business Central: Searches for duplicate external document numbers in sales documents and posted documents (Standard function/procedure)](../../../posts/yzhums-com/74940.md) (community post): "searches for duplicate external document numbers in sales documents and posted documents"
 - [Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)](../../../posts/yzhums-com/75073.md) (community post): "Adding a signature pad to the Sales Order page in Business Central"
-- [What's new in E-Documents: Overview (2026 release wave 2)](../../../videos/07G7aC14Y_w.md) (video): "Sales order automatic creation from EDI; Order response messaging"
-- [What's New: Shopify Connector B2B Functionality (2024 release wave 1)](../../../videos/3tmaVpPTQLw.md) (video): "B2B Business Central Integration; Order Status Synchronization; Order Editing with Refunds"
 - [What's New: Drop Shipments (2026 release wave 1)](../../../videos/DJ3LPRxn27g.md) (video): "Drop Shipments; flexible operation sequences; Get Order Lines; Receipt on Invoice"
 - [Comparing Entering Receivables Transactions in Dynamics SL to Dynamics 365 Business Central](../../../videos/fatcqVFrTXI.md) (video): "Sales invoice entry in Business Central"
 - [Comparing entering Receivables Transactions in Dynamics GP to Dynamics 365 Business Central (2024)](../../../videos/fdP1HKBEDjA.md) (video): "Sales invoices document in Business Central"
-- [What's New: Autofill Fields with Copilot (2025 release wave 1)](../../../videos/PB2ZG8fM3EE.md) (video): "Copilot autofill for card and document pages; Most recently used"
 - [What's Cooking in Business Central: Edit Sales Price Lists in Excel](../../../videos/PIWxU93eCT4.md) (video): "sales price lists; excel integration; edit prices"
-- [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/TSLXzbeyE7Y.md) (video): "sales data analysis; customer insights; Copilot recommendations for sales"
-- [What's New in Shopify Connector: Shopify B2B Companies and Company Locations (2025 release wave 2)](../../../videos/VjYMhjjc3uw.md) (video): "Order Synchronization with Location Mapping; Push Business Central Customers to Shopify"
-- [What's new in Shopify Connector: Overview (2026 release wave 2)](../../../videos/YSDfDjrMUb0.md) (video): "order management; returns processing; Return order processing from Shopify refunds"
 
 ## Business Central pages and reports
 
