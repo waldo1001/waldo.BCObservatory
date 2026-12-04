@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -257,6 +257,7 @@ links:
     - change/bcapps/13861
     - change/bcapps/14575
     - change/bcapps/14676
+    - change/bcapps/14783
     - change/bcapps/9089
     - change/bcapps/9195
     - change/bcapps/9282
@@ -425,6 +426,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13861 [Master]- Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13861.md) (code change): "Adds missing dispute status code for on hold and document synchronization"
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../../../../changes/bcapps/14575.md) (code change): "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT"
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
+- [#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history](../../../../changes/bcapps/14783.md) (code change): "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "Customer, vendor, ledger entry and General Ledger Setup tables change"
 - [#9195 Fix Aged Accounts Receivable (Report 120) performance on large ledger history](../../../../changes/bcapps/9195.md) (code change): "Aged Accounts Receivable report (Report 120) now reads only the four columns"
 - [#9282 [Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.](../../../../changes/bcapps/9282.md) (code change): "Contact history descriptions in reminder automation now display the registered reminder number"

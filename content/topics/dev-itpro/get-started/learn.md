@@ -2,20 +2,20 @@
 id: topic/dev-itpro/get-started/learn
 type: topic
 title: Learn
-summary: "Learn material for getting started with Business Central: a business functionality overview, application design details, process walkthroughs, Contoso Coffee demo data, and partner resources. It answers questions about what the product covers, how to practice tasks, and where partners find resources and communities."
+summary: "The Learn section of Business Central gives an orientation to the product: supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. It helps answer what Business Central can do, how to practice tasks, and where partners find readiness and community content."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.107Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5d3b95eae53c7ba6721406795ec38dad823f1083f25e93e9ec36edc161c1b887
+  input_hash: f4c3ac8b2297c44de76f1987580c335cb651cdf0267c038e04d93b5f94a2f2d6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/design-details-application-design
@@ -48,7 +48,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go
     title: Resources for partners
-    date: "2026-08-15"
+    date: "2026-12-02"
     commit: null
     t: null
     quote: null
@@ -126,27 +126,27 @@ narrative: generated
 
 # Learn
 
-> Learn material for getting started with Business Central: a business functionality overview, application design details, process walkthroughs, Contoso Coffee demo data, and partner resources. It answers questions about what the product covers, how to practice tasks, and where partners find resources and communities.
+> The Learn section of Business Central gives an orientation to the product: supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. It helps answer what Business Central can do, how to practice tasks, and where partners find readiness and community content.
 
-Path: [Get started](../get-started.md) > Learn · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../get-started.md) > Learn · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects learning and orientation pages for Business Central. The functionality overview lists the business areas the product supports: finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse, and service management.
+This section is the starting point for learning Business Central. It combines a functional overview, hands-on practice material, technical background, and partner-oriented resources. It has no subtopics, so all content sits on six pages.
 
-For hands-on practice, the Business Process Walkthroughs give step-by-step scenarios in the CRONUS demonstration company. The Contoso Coffee demo data pages describe fictitious company apps, with modules for manufacturing, warehouse, service, and jobs, plus configurable settings. The Application design details index points to technical articles on complex features such as costing, dimensions, supply planning, warehouse availability, item tracking, and VAT handling.
+For a first look, start with the business functionality overview. It lists the areas Business Central supports, such as finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse and service management. Then use the Business Process Walkthroughs to practice end-to-end scenarios in the CRONUS demonstration company. The Contoso Coffee demo data pages describe fictitious company apps with modules and configurable settings for starting date, currency and language.
 
-Two pages are aimed at partners: Resources for partners, which links to release information, training, marketing, Copilot and agent material, and development tools, and the Viva Engage partner community page. Start with the functionality overview, then use the walkthroughs or demo data to practice.
+For deeper technical detail, the Application design details index points to articles on costing, dimensions, supply planning, warehouse availability, item tracking and VAT handling. Partners have two further pages: Resources for partners, which links to readiness, marketing, Copilot and agents, reporting, migration and development content, and a page on Viva Engage communities for discussion and feedback.
 
 ## Key points
 
-- The functionality overview covers finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse, and service management.
-- Business Process Walkthroughs use the CRONUS demonstration company. Scenarios include sales campaigns, prepayments, approval workflows, project management, warehouse picking, and data export.
-- Contoso Coffee demo data apps include Common, Manufacturing, Warehouse, Service, and Job modules. Starting date, currency, and language are configurable.
-- Application design details is an index of technical articles on inventory costing, dimension set entries, supply planning, warehouse availability, item tracking, and VAT handling.
-- Resources for partners covers release information, training, marketing materials, and go-to-market resources. It also covers Copilot in Business Central, the Expense, Sales Order, and Payables agents, and the agent development toolkit.
-- The partner resources page mentions 2026 release wave 2 and update 29.0.
-- Viva Engage groups let partners talk with Microsoft experts, join technical discussions, give product feedback, and see announcements.
+- Business functionality overview covers finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management.
+- Business Process Walkthroughs are step-by-step scenarios in the CRONUS demo company, including sales campaigns, prepayments, approval workflows, project management, warehouse picking and data export.
+- Contoso Coffee demo data apps include Common, Manufacturing, Warehouse, Service and Job modules, with settings for starting date, currency and language.
+- Application design details index covers inventory costing, dimension set entries, supply planning, warehouse availability, item tracking and VAT handling.
+- Resources for partners link to readiness programs, marketing and go-to-market content, Copilot and agents, reporting, migrations, development tools and events.
+- Partner resources mention 2026 release wave 2, update 29.0, Expense Agent, Sales Order Agent, Payables Agent and data mirroring to Microsoft Fabric.
+- Viva Engage groups let partners discuss technical topics with Microsoft experts, give product feedback and follow announcements.
 
 ## Learn pages
 

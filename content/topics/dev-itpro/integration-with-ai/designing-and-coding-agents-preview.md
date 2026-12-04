@@ -2,26 +2,26 @@
 id: topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview
 type: topic
 title: Designing and coding agents (preview)
-summary: Designing and coding agents (preview) covers the Business Central AI development toolkit for designing, prototyping, running and managing custom agents, plus a subtopic on coding agents in AL. It answers questions on instructions, permissions, profiles, tasks, attachments, visibility, export/import and troubleshooting.
+summary: Designing and coding agents (preview) covers how to design, prototype, run, and manage custom AI agents in Business Central with the AI development toolkit, and how to move them to AL. It answers questions about instructions, permissions, profiles, tasks, attachments, visibility, export/import, and the Tasks AL API.
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.799Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a6fce5f4da73cdda74a6f78f0e86539f29ee046b1000e853011986b50ea2bb4c
+  input_hash: 50c494d3675307a4e416878371d335b193ef5776da970b8ea67cb5950249b742
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models
     title: AI Models for Agents (preview)
-    date: "2026-06-02"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -231,9 +231,11 @@ links:
     - change/bcapps/13811
     - change/bcapps/13831
     - change/bcapps/14346
+    - change/bcapps/14498
     - change/bcapps/14598
     - change/bcapps/14623
     - change/bcapps/14651
+    - change/bcapps/14739
     - change/bcapps/8967
     - change/bcapps/9359
     - change/bcapps/9910
@@ -262,24 +264,28 @@ narrative: generated
 
 # Designing and coding agents (preview)
 
-> Designing and coding agents (preview) covers the Business Central AI development toolkit for designing, prototyping, running and managing custom agents, plus a subtopic on coding agents in AL. It answers questions on instructions, permissions, profiles, tasks, attachments, visibility, export/import and troubleshooting.
+> Designing and coding agents (preview) covers how to design, prototype, run, and manage custom AI agents in Business Central with the AI development toolkit, and how to move them to AL. It answers questions about instructions, permissions, profiles, tasks, attachments, visibility, export/import, and the Tasks AL API.
 
-Path: [Integration with AI](../integration-with-ai.md) > Designing and coding agents (preview) · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: [Integration with AI](../integration-with-ai.md) > Designing and coding agents (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for developers, product owners and consultants who want to build AI agents in Business Central. The AI development toolkit lets you prototype an agent in a sandbox first: set its identity, instructions, tasks, permission sets and profile, then test it before building a production solution with AL extensions. The introduction page (version 27.2) and the Create and activate page are the places to start.
+This section describes the AI development toolkit, a sandbox environment where developers, product owners, and consultants prototype agents by configuring instructions, tasks, permissions, and profiles. Once the design works, the agent can be built as a production solution with AL extensions. The pages cover the whole lifecycle: creating and activating an agent, writing instructions, running tasks, iterating with logs and version history, and moving configurations between sandboxes.
+
+Start with the overview page and "Create and activate an agent", then read the instruction pages (effective instructions, instruction keywords, best practices). Permissions and profiles, attachment limits, agent visibility, and the FAQ are reference pages for specific questions. The Sales Validation Agent page is a worked example of a preconfigured agent. The Transparency Note explains the toolkit's intended use and limits.
+
+When the prototype is ready, the "Integrate with the Tasks AL API" page and the "Coding agents in AL" subtopic (8 pages) cover defining and registering agents in AL, setup pages, creating and managing agent tasks, converting prototyped agents to AL, and AI model selection.
 
 ## Key points
 
-- The AI development toolkit is a sandbox for prototyping agents. The Create and activate page covers the design wizard, custom profiles, permissions, the instruction editor and the task playground (version 27.2).
-- Instruction pages cover writing effective instructions (responsibilities, guidelines, instructions), a keyword reference (ask for assistance, request review, reply, write email, memorize, set field, use lookup, invoke action) and best practices.
-- Permissions: an agent's effective permissions are the intersection of the user's and the agent's permissions, so it never exceeds the scheduling user's privileges. Profiles use page customization properties such as ClearActions and ClearLayout.
-- Tasks can be triggered manually from the Agent Tasks page or in code through the Tasks AL API. In the API, GetCustomAgents (Custom Agent codeunit) returns agent details, and IsAgentSession (Agent Session) detects when code runs in an agent context.
-- Attachments: PDF, PNG and JPG are supported, with file size limits and a 10-page PDF limit. Custom document processing can use Azure AI Document Intelligence with the Agent Task Builder and Agent Task Message Builder codeunits.
-- Iteration uses the Agent Task Log, the page accessibility view of what the agent sees, and instruction version history with comparison and rollback.
-- Agent configurations can be exported and imported as XML between sandbox environments. This covers identity, instructions, permissions and profile.
-- The Sales Validation Agent is a preconfigured agent, created from the Create agent wizard, that checks inventory and order criteria on sales orders. A visibility page (version 28.1) explains when agents show in the role center, and a transparency note and FAQ are included.
+- The AI development toolkit (version 27.2) is a sandbox for prototyping agents by configuring instructions, tasks, permissions, and profiles before building with AL extensions.
+- Agent permissions are the intersection of the user's and the agent's permissions, so an agent never exceeds the privileges of the user who schedules it.
+- Profiles use page customization properties such as ClearActions and ClearLayout to control what the agent sees and can do in the UI.
+- Attachments to agent tasks support PDF, PNG, and JPG, with file size limits and a 10-page PDF limit. Custom document handling can use Azure AI Document Intelligence and the Agent Task Builder and Agent Task Message Builder codeunits.
+- Tasks can be started manually from the Agent Tasks page or programmatically through the Tasks AL API from UI actions and business events.
+- The Agent Task Log, log entry details, the page accessibility view, and instruction version history with comparison and rollback support troubleshooting and refinement.
+- Agent configurations (identity, instructions, permissions, profile) can be exported and imported as XML between sandbox environments.
+- Agent avatar visibility in the role center depends on app installation, Copilot capability status, agent and user permissions, and archiving state (28.1).
 
 ## Subtopics
 
@@ -314,9 +320,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13811 Enable custom agent task creation from the timeline](../../../changes/bcapps/13811.md) (code change): "Custom agents now support creating tasks directly from the timeline"
 - [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field instead of a WebPageViewer"
 - [#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public](../../../changes/bcapps/14346.md) (code change): "Expense management adds integration events for partners to customize expense report"
+- [#14498 Return the saved description for accessible Agent Builder agents](../../../changes/bcapps/14498.md) (code change): "Agent Builder now returns the saved description for accessible agents"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "new APIs.. The Card Expense Matches API finds a card expense"
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
+- [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "The Payables Agent now supports data query tools and benefits from refined prompt instructions"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4"

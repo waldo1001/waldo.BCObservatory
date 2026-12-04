@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:39.730Z"
   flags: []
 generated:
-  at: "2026-11-18T01:00:22.250Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,6 +56,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/12958
     - change/bcapps/9326
 learn_toc_path:
   - Business functionality
@@ -116,6 +117,7 @@ Start with the overview page to understand the derogatory approach. Then complet
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#12958 Enable Cloud targets for Automatic Account Codes and FA Reports FR tests](../../../../../changes/bcapps/12958.md) (code change): "FA Reports FR tests are converted to target Cloud environments"
 - [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../../../changes/bcapps/9326.md) (code change): "Finland's Depreciation Differences feature moves from the base application into a first-party extension"
 
 ## Business Central pages and reports

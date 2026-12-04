@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:00:55.314Z"
+  at: "2026-12-04T01:00:01.459Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 66bd3ed6ca28abfa976d61bdb7e313e136d4b2e34c80654f26ddc5bb032f6d6a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Apps/W1/Sustainability/app/src/RoleCenters/SustainabilityManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Apps/W1/Sustainability/app/src/RoleCenters/SustainabilityManager.Profile.al
     title: src/Apps/W1/Sustainability/app/src/RoleCenters/SustainabilityManager.Profile.al (releases/29.x)
     date: null
-    commit: 89c40e2c7d68aa3c2d423847e2974832c4cd9f87
+    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Profile "SUSTAINABILITY MANAGER" in Sustainability (Microsoft.Sustainability.RoleCenters). Introduced in BC29, still in BC30.
 
-Sustainability · Microsoft.Sustainability.RoleCenters · captioned "Sustainability Manager" · BC29-30 · [source at 89c40e2c](https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Apps/W1/Sustainability/app/src/RoleCenters/SustainabilityManager.Profile.al) · facts from BC29
+Sustainability · Microsoft.Sustainability.RoleCenters · captioned "Sustainability Manager" · BC29-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Apps/W1/Sustainability/app/src/RoleCenters/SustainabilityManager.Profile.al) · facts from BC29
 
 ## Properties
 

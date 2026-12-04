@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:00:55.314Z"
+  at: "2026-12-04T01:00:01.459Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 29a7d8c716bf97ac5650b9678893a8d98d2d3b6f45645a4c30b4541d25615cca
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Layers/W1/BaseApp/Inventory/Costing/CostAdjustmentWithParams.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Layers/W1/BaseApp/Inventory/Costing/CostAdjustmentWithParams.Interface.al
     title: src/Layers/W1/BaseApp/Inventory/Costing/CostAdjustmentWithParams.Interface.al (releases/29.x)
     date: null
-    commit: 89c40e2c7d68aa3c2d423847e2974832c4cd9f87
+    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
     t: null
     quote: null
 links:
@@ -79,7 +79,7 @@ relations:
 
 > Interface "Cost Adjustment With Params" in Base Application (Microsoft.Inventory.Costing). 1 public procedures. Introduced in BC26, still in BC30.
 
-Base Application · Microsoft.Inventory.Costing · BC26-30 · [source at 89c40e2c](https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/Layers/W1/BaseApp/Inventory/Costing/CostAdjustmentWithParams.Interface.al) · facts from BC29
+Base Application · Microsoft.Inventory.Costing · BC26-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Layers/W1/BaseApp/Inventory/Costing/CostAdjustmentWithParams.Interface.al) · facts from BC29
 
 ## Procedures
 

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-04T01:08:28.377Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -968,7 +968,7 @@ narrative: generated
 
 > Analytics, business intelligence, and reporting in Business Central: financial reports, KPIs, Power BI, ad-hoc data analysis, daily report use, built-in reports, report development, and exporting data to external BI tools. It helps answer which tool or report fits an analysis need and how to set it up.
 
-Path: Analytics, business intelligence, and reporting · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: Analytics, business intelligence, and reporting · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 

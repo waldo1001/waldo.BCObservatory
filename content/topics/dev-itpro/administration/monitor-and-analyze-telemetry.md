@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-04T01:08:30.434Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -358,7 +358,7 @@ narrative: generated
 
 > Monitoring and analyzing Business Central telemetry sent to Azure Application Insights. It answers questions about turning telemetry on, event IDs, KQL and Power BI analysis, alerts, cost control, and FAQs. A subtopic gives per-area event reference.
 
-Path: [Administration](../administration.md) > Monitor and analyze telemetry · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../administration.md) > Monitor and analyze telemetry · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

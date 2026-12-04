@@ -6,16 +6,14 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Purchase allocation account management tests were added to track and validate failed BCApps validation scenarios across multiple localization layers.",
+  "summary": "Fixes a bug in the Purchase Alloc. Acc. Mgt. codeunit (W1 and ES layers) for purchase allocation accounts on BC29, and adds end-to-end allocation account purchase tests in the IT, NL, NO and W1 layers.",
   "key_points": [
-    "Added E2E tests for purchase allocation account functionality in IT, NL, NO, and W1 localization layers",
-    "Extended existing test coverage in AllocAccPurchE2ETests codeunit",
-    "Minor adjustments to Purchase Allocation Account Management codeunit logic",
-    "Addresses failed validation tracking for purchase allocation scenarios",
-    "Tests ensure consistent allocation account behavior across regions"
+    "Logic change in codeunit 2679 Purchase Alloc. Acc. Mgt. in the W1 and ES base application layers",
+    "New end-to-end tests in AllocAccPurchE2ETests for the IT, NL, NO and W1 layers",
+    "Autodetected bug fix on the releases/29.x branch"
   ],
   "change_kind": "fix",
-  "behavior_change": false,
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

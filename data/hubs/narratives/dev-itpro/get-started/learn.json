@@ -1,37 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/get-started/learn",
-  "input_hash": "5d3b95eae53c7ba6721406795ec38dad823f1083f25e93e9ec36edc161c1b887",
-  "summary": "Learn material for getting started with Business Central: a business functionality overview, application design details, process walkthroughs, Contoso Coffee demo data, and partner resources. It answers questions about what the product covers, how to practice tasks, and where partners find resources and communities.",
-  "overview": "This section collects learning and orientation pages for Business Central. The functionality overview lists the business areas the product supports: finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse, and service management.\n\nFor hands-on practice, the Business Process Walkthroughs give step-by-step scenarios in the CRONUS demonstration company. The Contoso Coffee demo data pages describe fictitious company apps, with modules for manufacturing, warehouse, service, and jobs, plus configurable settings. The Application design details index points to technical articles on complex features such as costing, dimensions, supply planning, warehouse availability, item tracking, and VAT handling.\n\nTwo pages are aimed at partners: Resources for partners, which links to release information, training, marketing, Copilot and agent material, and development tools, and the Viva Engage partner community page. Start with the functionality overview, then use the walkthroughs or demo data to practice.",
+  "input_hash": "f4c3ac8b2297c44de76f1987580c335cb651cdf0267c038e04d93b5f94a2f2d6",
+  "summary": "The Learn section of Business Central gives an orientation to the product: supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. It helps answer what Business Central can do, how to practice tasks, and where partners find readiness and community content.",
+  "overview": "This section is the starting point for learning Business Central. It combines a functional overview, hands-on practice material, technical background, and partner-oriented resources. It has no subtopics, so all content sits on six pages.\n\nFor a first look, start with the business functionality overview. It lists the areas Business Central supports, such as finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse and service management. Then use the Business Process Walkthroughs to practice end-to-end scenarios in the CRONUS demonstration company. The Contoso Coffee demo data pages describe fictitious company apps with modules and configurable settings for starting date, currency and language.\n\nFor deeper technical detail, the Application design details index points to articles on costing, dimensions, supply planning, warehouse availability, item tracking and VAT handling. Partners have two further pages: Resources for partners, which links to readiness, marketing, Copilot and agents, reporting, migration and development content, and a page on Viva Engage communities for discussion and feedback.",
   "key_points": [
-    "The functionality overview covers finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse, and service management.",
-    "Business Process Walkthroughs use the CRONUS demonstration company. Scenarios include sales campaigns, prepayments, approval workflows, project management, warehouse picking, and data export.",
-    "Contoso Coffee demo data apps include Common, Manufacturing, Warehouse, Service, and Job modules. Starting date, currency, and language are configurable.",
-    "Application design details is an index of technical articles on inventory costing, dimension set entries, supply planning, warehouse availability, item tracking, and VAT handling.",
-    "Resources for partners covers release information, training, marketing materials, and go-to-market resources. It also covers Copilot in Business Central, the Expense, Sales Order, and Payables agents, and the agent development toolkit.",
-    "The partner resources page mentions 2026 release wave 2 and update 29.0.",
-    "Viva Engage groups let partners talk with Microsoft experts, join technical discussions, give product feedback, and see announcements."
+    "Business functionality overview covers finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management.",
+    "Business Process Walkthroughs are step-by-step scenarios in the CRONUS demo company, including sales campaigns, prepayments, approval workflows, project management, warehouse picking and data export.",
+    "Contoso Coffee demo data apps include Common, Manufacturing, Warehouse, Service and Job modules, with settings for starting date, currency and language.",
+    "Application design details index covers inventory costing, dimension set entries, supply planning, warehouse availability, item tracking and VAT handling.",
+    "Resources for partners link to readiness programs, marketing and go-to-market content, Copilot and agents, reporting, migrations, development tools and events.",
+    "Partner resources mention 2026 release wave 2, update 29.0, Expense Agent, Sales Order Agent, Payables Agent and data mirroring to Microsoft Fabric.",
+    "Viva Engage groups let partners discuss technical topics with Microsoft experts, give product feedback and follow announcements."
   ],
   "members_used": 6,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-21T01:00:28.373Z",
+  "at": "2026-12-04T01:08:10.914Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.014421000000000002
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.107Z",
-    "verdict": "approve",
-    "issues": [
-      "The closing advice to start with the functionality overview and then practice with walkthroughs or demo data is the writer's suggestion. No source says it, but it is reasonable.",
-      "The key point on the partner resources page names 2026 release wave 2 and update 29.0 without context. The sources only list these versions, so the neutral wording is correct but adds little.",
-      "The Microsoft Copilot Roadmap, listed under partner resources, is not mentioned. This is a minor omission."
-    ],
-    "input_hash": "5d3b95eae53c7ba6721406795ec38dad823f1083f25e93e9ec36edc161c1b887",
-    "cost_usd": null
+    "cost_usd": 0.014753
   }
 }

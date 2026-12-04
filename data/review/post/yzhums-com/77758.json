@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/yzhums-com/77758",
+  "input_hash": "9c76094b700bbcc0e6fa5caa9af8006a9e29fb0e541fb2c46445af550b891853",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-04T01:06:26.516Z",
+  "issues": [
+    "The summary and key points match the post, including the clipboard permission and the English-only support.",
+    "The quotes appear in the post with only minor differences in case or leading words.",
+    "Suggested values are saved only after Keep all or Keep selected. The key points imply this but do not state it."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.038433,
+    "posts_in_call": 3
+  }
+}

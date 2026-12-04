@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:00:55.314Z"
+  at: "2026-12-04T01:00:01.459Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ea8636e052bea90199893cd0950ce8e0fc3b9da4690b06249930fba376a693f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/System%20Application/App/Default%20Role%20Center/src/Blank.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/System%20Application/App/Default%20Role%20Center/src/Blank.Profile.al
     title: src/System Application/App/Default Role Center/src/Blank.Profile.al (releases/29.x)
     date: null
-    commit: 89c40e2c7d68aa3c2d423847e2974832c4cd9f87
+    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "BLANK" in System Application (System.Environment.Configuration). Present since at least BC23, still in BC30.
 
-System Application · System.Environment.Configuration · captioned "Blank Profile" · BC23-30 · [source at 89c40e2c](https://github.com/microsoft/BCApps/blob/89c40e2c7d68aa3c2d423847e2974832c4cd9f87/src/System%20Application/App/Default%20Role%20Center/src/Blank.Profile.al) · facts from BC29
+System Application · System.Environment.Configuration · captioned "Blank Profile" · BC23-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/System%20Application/App/Default%20Role%20Center/src/Blank.Profile.al) · facts from BC29
 
 ## Properties
 

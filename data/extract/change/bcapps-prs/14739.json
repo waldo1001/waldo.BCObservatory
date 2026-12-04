@@ -8,11 +8,9 @@
   ],
   "summary": "The Payables Agent now supports data query tools and benefits from refined prompt instructions based on initial testing to improve agent behavior.",
   "key_points": [
-    "Data query tools are enabled in the PA Agent Metadata enumeration",
-    "Prompts for agent instructions and PDF text extraction are refined after first iteration of testing",
-    "Permission set updated to support new query tool functionality",
-    "Agent metadata codeunit extended to support the new tool capability",
-    "Prompt engineering improvements based on base test scenarios"
+    "Payables Agent opts in to data query tools through its agent metadata enum extension and metadata codeunit",
+    "Agent instructions prompt and PDF text extraction prompt are revised after a first prompt evolution iteration",
+    "The Payables Agent - Run permission set gets a small update"
   ],
   "change_kind": "feature",
   "behavior_change": true,

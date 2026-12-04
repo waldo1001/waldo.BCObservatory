@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/12958",
+  "input_hash": "437f9caae683c8e3025312231aeee3778a162c0e909e5bb116c65f68a7cf5584",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-04T01:06:55.824Z",
+  "issues": [
+    "AA0210 is suppressed on a single statement only, not broadly.",
+    "Friend access via internalsVisibleTo is granted to the FA Reports FR Tests app, not a test codeunit.",
+    "Making the four report setters internal could affect external callers if they were public before; the PR says they are not public APIs, so breaking is left false."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024801,
+    "changes_in_call": 6
+  }
+}

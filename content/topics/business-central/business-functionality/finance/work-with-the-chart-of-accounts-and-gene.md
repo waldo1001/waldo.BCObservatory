@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -220,6 +220,7 @@ links:
     - change/bcapps/13488
     - change/bcapps/14364
     - change/bcapps/14574
+    - change/bcapps/14774
     - change/bcapps/9071
     - change/bcapps/9339
     - change/bcapps/9343
@@ -365,6 +366,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13488 [29.X]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13488.md) (code change): "G/L entries moving amounts between receivables accounts use correct ACY values"
 - [#14364 [main] Align G/L Register Posting Date with released schema](../../../../changes/bcapps/14364.md) (code change): "The G/L Register table schema in W1 is updated to match"
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../../../../changes/bcapps/14574.md) (code change): "unbalanced G/L account when a payment used a different vendor posting group"
+- [#14774 [29x]Track failed BCApps validation](../../../../changes/bcapps/14774.md) (code change): "allocation account functionality in IT, NL, NO, and W1"
 - [#9071 Merged from [28.x]The transaction cannot be completed because it will cause inconsistencies in the G/L Entry table"](../../../../changes/bcapps/9071.md) (code change): "inconsistencies in the G/L Entry table in codeunit Gen. Jnl.-Post Line"
 - [#9339 [master][Gen. Jnl.-Post Line]` Add var NextEntryNo, var NextVATEntryNo, and var NextTransactionNo to OnAfterInitGLRegister in StartPosting](../../../../changes/bcapps/9339.md) (code change): "OnAfterInitGLRegister in StartPosting gains var NextEntryNo, NextVATEntryNo"
 - [#9343 [master][Event Request] Request at table 98 "General Ledger Setup",](../../../../changes/bcapps/9343.md) (code change): "New events were added to table 98 General Ledger Setup"

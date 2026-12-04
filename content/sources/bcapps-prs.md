@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1498 code changes in the knowledge base, 2026-07-07 to 2026-12-02, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1508 code changes in the knowledge base, 2026-07-07 to 2026-12-03, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T00:18:19.990Z"
+  at: "2026-12-04T00:17:10.168Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 728e6fb6d9ab60b6b8ca52d3cf8d2c6b6fa7e07e7892af793ae9fe063b496d5d
+  input_hash: f1525045420817a668f0fbc5a9ccc30bf02fef4fa7fcf9ff39b8cb76c0bef982
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1533,44 +1533,54 @@ links:
     - change/bcapps/14685
     - change/bcapps/14526
     - change/bcapps/14829
+    - change/bcapps/14539
+    - change/bcapps/14840
+    - change/bcapps/14774
+    - change/bcapps/14812
+    - change/bcapps/14613
+    - change/bcapps/14687
+    - change/bcapps/12958
+    - change/bcapps/14739
+    - change/bcapps/14783
+    - change/bcapps/14498
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1498
+item_count: 1508
 footprint:
   systems:
     - id: development
       weight: 665
     - id: finance
-      weight: 582
+      weight: 584
     - id: integration
       weight: 455
     - id: inventory
-      weight: 290
+      weight: 291
     - id: sales
-      weight: 269
+      weight: 271
     - id: copilot
-      weight: 218
+      weight: 224
   topics:
     - id: bc30
-      weight: 1356
+      weight: 1364
     - id: main
-      weight: 1356
+      weight: 1364
     - id: fix
-      weight: 942
+      weight: 949
     - id: feature
-      weight: 415
+      weight: 416
     - id: bc29
-      weight: 142
+      weight: 144
     - id: releases/29.x
-      weight: 142
+      weight: 144
     - id: refactor
-      weight: 58
+      weight: 59
     - id: performance
-      weight: 39
+      weight: 40
     - id: codeunit gen. jnl.-post line
       weight: 31
     - id: other
@@ -1592,9 +1602,9 @@ footprint:
       weight: 20
     - id: table Expense Agent Setup
       weight: 20
-    - id: table Expense
-      weight: 19
     - id: table Purchase Line
+      weight: 20
+    - id: table Expense
       weight: 19
     - id: page Expense Agent Setup
       weight: 18
@@ -1602,12 +1612,12 @@ footprint:
       weight: 18
   features: []
 first_item: "2026-07-07"
-last_item: "2026-12-02"
+last_item: "2026-12-03"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1498 code changes in the knowledge base, 2026-07-07 to 2026-12-02, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1508 code changes in the knowledge base, 2026-07-07 to 2026-12-03, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1615,16 +1625,16 @@ last_item: "2026-12-02"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (665) | bc30 (1356) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (582) | main (1356) | page Expense Agent Setup Wizard (28) |
-| integration (455) | fix (942) | table Expense Report Header (24) |
-| inventory (290) | feature (415) | table Expense Report Line (22) |
-| sales (269) | bc29 (142) | codeunit Expense Report-Post (20) |
-| copilot (218) | releases/29.x (142) | permissionset Expense Agent - Objects (20) |
-|  | refactor (58) | permissionset Expense Management - Objects (20) |
-|  | performance (39) | table Expense Agent Setup (20) |
-|  | codeunit gen. jnl.-post line (31) | table Expense (19) |
-|  | other (26) | table Purchase Line (19) |
+| development (665) | bc30 (1364) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (584) | main (1364) | page Expense Agent Setup Wizard (28) |
+| integration (455) | fix (949) | table Expense Report Header (24) |
+| inventory (291) | feature (416) | table Expense Report Line (22) |
+| sales (271) | bc29 (144) | codeunit Expense Report-Post (20) |
+| copilot (224) | releases/29.x (144) | permissionset Expense Agent - Objects (20) |
+|  | refactor (59) | permissionset Expense Management - Objects (20) |
+|  | performance (40) | table Expense Agent Setup (20) |
+|  | codeunit gen. jnl.-post line (31) | table Purchase Line (20) |
+|  | other (26) | table Expense (19) |
 |  |  | page Expense Agent Setup (18) |
 |  |  | table Sales Line (18) |
 
@@ -1633,10 +1643,20 @@ last_item: "2026-12-02"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 616
+- 2026-Q4: **************************************** 626
 
 ## Most recent
 
+- [#14498 Return the saved description for accessible Agent Builder agents](../changes/bcapps/14498.md) (2026-12-03)
+- [#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history](../changes/bcapps/14783.md) (2026-12-03)
+- [#14739 Opting in for Data query tools in Agent metadata for PA](../changes/bcapps/14739.md) (2026-12-03)
+- [#12958 Enable Cloud targets for Automatic Account Codes and FA Reports FR tests](../changes/bcapps/12958.md) (2026-12-03)
+- [#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with "External Document No. must have a value" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and Posted Credit Memo Nos. has the same code](../changes/bcapps/14687.md) (2026-12-03)
+- [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../changes/bcapps/14613.md) (2026-12-03)
+- [#14812 Fix report filename pattern identity metadata (AB#661303)](../changes/bcapps/14812.md) (2026-12-03)
+- [#14774 [29x]Track failed BCApps validation](../changes/bcapps/14774.md) (2026-12-03)
+- [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../changes/bcapps/14840.md) (2026-12-03)
+- [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../changes/bcapps/14539.md) (2026-12-03)
 - [#14829 [SOA] Respect review settings and remove Business Skills setup notification](../changes/bcapps/14829.md) (2026-12-02)
 - [#14526 Warn when the Payables Agent setup is opened for another company's agent](../changes/bcapps/14526.md) (2026-12-02)
 - [#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active](../changes/bcapps/14685.md) (2026-12-01)
@@ -1647,15 +1667,5 @@ Items per quarter, oldest first:
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../changes/bcapps/14575.md) (2026-12-01)
 - [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../changes/bcapps/14537.md) (2026-12-01)
 - [#13103 Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit](../changes/bcapps/13103.md) (2026-12-01)
-- [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../changes/bcapps/14676.md) (2026-12-01)
-- [#14706 [main] Clarify Expense Agent evaluation wording](../changes/bcapps/14706.md) (2026-12-01)
-- [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../changes/bcapps/14574.md) (2026-11-30)
-- [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../changes/bcapps/13479.md) (2026-11-30)
-- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../changes/bcapps/14638.md) (2026-11-30)
-- [#14614 Honor subscriber-provided vendor email body report selections](../changes/bcapps/14614.md) (2026-11-30)
-- [#14540 Add read-only troubleshooting session pages](../changes/bcapps/14540.md) (2026-11-30)
-- [#14358 [29.x]- Edit in Excel insert fails on Price List Lines (Page 7001) — Unit of Measure Code validated before Product No. is set causing NavTestFieldException on Price Asset (Table 7003)](../changes/bcapps/14358.md) (2026-11-30)
-- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../changes/bcapps/14427.md) (2026-11-30)
-- [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../changes/bcapps/14645.md) (2026-11-30)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

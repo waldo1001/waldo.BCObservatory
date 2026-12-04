@@ -8,12 +8,11 @@
   ],
   "summary": "Agent Builder now returns the saved description for accessible agents after verifying use and company access permissions.",
   "key_points": [
-    "Retrieves saved description from per-agent setup with proper access validation",
-    "Checks both use and company access before reading agent configuration",
-    "Exercises metadata interface with distinct, updated, missing, and out-of-company descriptions",
-    "Includes test coverage for various description scenarios"
+    "Custom Agent Metadata Provider returns the description saved in the per-agent setup",
+    "Use and company access are checked before the per-agent setup is read",
+    "New tests cover distinct, updated, missing and out-of-company descriptions"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

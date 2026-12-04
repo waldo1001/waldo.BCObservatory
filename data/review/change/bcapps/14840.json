@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14840",
+  "input_hash": "23771f1010d0934d08f6bd77e8aed2d7043245d573dfa47f0468b8ebe555b7af",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-04T01:06:44.956Z",
+  "issues": [
+    "The summary matches the description (safer filtering of string fields in codeunit 6971).",
+    "Changing the filtering logic to fix failing tests changes runtime behaviour, so behavior_change should be true.",
+    "The description only says the fix should make the failing tests pass, not that they were confirmed to pass."
+  ],
+  "applied": [
+    "key points rewritten",
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020327,
+    "changes_in_call": 4
+  }
+}

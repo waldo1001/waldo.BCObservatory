@@ -2,26 +2,26 @@
 id: topic/dev-itpro/integration-with-ai
 type: topic
 title: Integration with AI
-summary: Integration with AI in Business Central covers developer tools for Copilot, machine learning APIs, Model Context Protocol (MCP) servers, and designing and coding custom agents (preview). It answers questions on building AI features, connecting AI clients to Business Central, and choosing the right API or tool.
+summary: "Integration with AI in Business Central covers developer-facing ways to build and connect AI: Copilot developer tools, machine learning APIs (forecasting and prediction), Model Context Protocol servers, and custom agents (preview). It answers planning, setup, access control and design questions for AL developers and partners."
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-29T00:47:16.359Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4352a0b570c57d19eed3f730708875411f2dd2bb20284d821f6b75b73b186b8d
+  input_hash: d6be6847050c6e0b21004e054ba490d67955c909b0116430d991bc2f9f6e1a8c
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models
     title: AI Models for Agents (preview)
-    date: "2026-06-02"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -70,7 +70,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources
     title: Business Central AI Resources for Copilot Development
-    date: "2026-11-25"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -341,28 +341,27 @@ narrative: generated
 
 # Integration with AI
 
-> Integration with AI in Business Central covers developer tools for Copilot, machine learning APIs, Model Context Protocol (MCP) servers, and designing and coding custom agents (preview). It answers questions on building AI features, connecting AI clients to Business Central, and choosing the right API or tool.
+> Integration with AI in Business Central covers developer-facing ways to build and connect AI: Copilot developer tools, machine learning APIs (forecasting and prediction), Model Context Protocol servers, and custom agents (preview). It answers planning, setup, access control and design questions for AL developers and partners.
 
-Path: Integration with AI · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: Integration with AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This area groups four routes for adding AI to Business Central. Developer tools for Copilot is the largest part. It is aimed at AL developers and partners who build Copilot extensions, and it covers the System.AI module, the PromptDialog page type, Azure OpenAI setup, Microsoft-managed resources, app Help and the transparency note. The machine learning APIs offer the Forecasting (Time Series) API and the Prediction API for more classic prediction tasks.
+This section groups four areas for people who build AI into Business Central or connect external AI clients to it. It has no pages of its own, so all content sits in the subtopics.
 
-The Model Context Protocol pages cover the Business Central MCP Server and the AL MCP Server. They explain configuration, access control and how to connect hosts such as VS Code, Copilot Studio, Claude, ChatGPT and GitHub Copilot CLI. The agents section (preview) covers the AI development toolkit for designing, prototyping, running and managing custom agents, plus a subtopic on coding agents in AL.
+For generative AI features, start with the developer tools for Copilot. They explain what counts as a Copilot extension, the System.AI module, the PromptDialog page type, Azure OpenAI setup, Microsoft-managed AI resources and billing, Help preparation, and a transparency note. The machine learning APIs cover the older, non-generative path: the Forecasting (Time Series) API and the Prediction API, with a transparency note on limits and responsible use.
 
-Start with the developer tools pages if you are building a Copilot feature. Start with the MCP pages if you want an external AI client to work with Business Central data or AL tooling. Use the agents section for custom agent design and management. Use the machine learning pages when the task is forecasting or prediction.
+For connecting outside tools, the Model Context Protocol pages describe the Business Central MCP Server, its configuration and access control, and how to connect hosts such as VS Code, Copilot Studio, Claude, ChatGPT and GitHub Copilot CLI. They also cover the AL MCP Server for AL development tools. The agents (preview) pages cover designing, prototyping, running and managing custom agents with the AI development toolkit, then moving them to AL.
 
 ## Key points
 
-- Developer tools for Copilot (24 pages) define what counts as a Copilot extension and cover the System.AI module and the PromptDialog page type.
-- Azure OpenAI setup, Microsoft-managed resources, preparing app Help and the transparency note are covered for Copilot extensions.
-- Machine learning APIs (3 pages) include the Forecasting (Time Series) API and the Prediction API, with a transparency note on capabilities, limits and responsible AI.
-- The Business Central MCP Server pages cover configuration, access control and connecting hosts: VS Code, Copilot Studio, Claude, ChatGPT and GitHub Copilot CLI.
-- The AL MCP Server supports AL development tools.
-- Designing and coding agents (preview, 23 pages) covers the AI development toolkit for designing, prototyping, running and managing custom agents.
-- Agent topics include instructions, permissions, profiles, tasks, attachments, visibility, export/import and troubleshooting.
-- A subtopic covers coding agents in AL.
+- Copilot developer tools (24 pages) cover what a Copilot extension is, the System.AI module, the PromptDialog page type, and Azure OpenAI setup.
+- Microsoft-managed AI resources and billing, Help preparation, and a transparency note are part of the Copilot developer material.
+- Machine learning APIs (3 pages): the Forecasting (Time Series) API and the Prediction API, with guidance on which fits a task and how to apply it responsibly.
+- Business Central MCP Server pages cover configuration, access control, and connecting VS Code, Copilot Studio, Claude, ChatGPT and GitHub Copilot CLI.
+- The AL MCP Server serves AL development tools and is documented alongside the Business Central MCP Server.
+- Agent design (preview, 23 pages) uses the AI development toolkit to design, prototype, run and manage custom agents.
+- Agent topics include instructions, permissions, profiles, tasks, attachments, visibility, export/import, and the Tasks AL API for moving agents to AL.
 
 ## Subtopics
 

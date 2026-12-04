@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012139
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-04T01:08:31.568Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the last key point says migrated help is deployed 'with tooltip support'. The page lists tooltip support as a feature but does not directly say it applies to the deployed sites. Acceptable as a light inference.",
+      "Minor: the Upgrade subtopic says 'upgrade and update procedures', but the narrative only says 'per-release procedures'. Not wrong."
+    ],
+    "input_hash": "aff71436494658f19a07ba3b01f8d2a3cb2c85dc3646292046966bd32e5ebe10",
+    "cost_usd": 0.0374
   }
 }

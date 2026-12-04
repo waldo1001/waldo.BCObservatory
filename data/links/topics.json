@@ -10659,6 +10659,24 @@
         }
       ]
     },
+    "change/bcapps/12958": {
+      "kind": "change",
+      "key": "change/bcapps/12958",
+      "hash": "de6a6baa97c4bfef20614402acce9a1c9260da2d24f85b24baee5c8d3b7e3759",
+      "title": "#12958 Enable Cloud targets for Automatic Account Codes and FA Reports FR tests",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:41.346Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/france/fixed-assets",
+          "quote": "FA Reports FR tests are converted to target Cloud environments"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics/fixed-assets-reports",
+          "quote": "FA report parameter setters converted to internal methods"
+        }
+      ]
+    },
     "change/bcapps/12967": {
       "kind": "change",
       "key": "change/bcapps/12967",
@@ -15096,6 +15114,20 @@
         }
       ]
     },
+    "change/bcapps/14498": {
+      "kind": "change",
+      "key": "change/bcapps/14498",
+      "hash": "9baa6be6d00a3bd99420627a814450845a719de7b6c1d0f9a6df3eadb9338a48",
+      "title": "#14498 Return the saved description for accessible Agent Builder agents",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:40.807Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Agent Builder now returns the saved description for accessible agents"
+        }
+      ]
+    },
     "change/bcapps/14499": {
       "kind": "change",
       "key": "change/bcapps/14499",
@@ -15267,6 +15299,24 @@
         }
       ]
     },
+    "change/bcapps/14539": {
+      "kind": "change",
+      "key": "change/bcapps/14539",
+      "hash": "034c8e80efe5e30f2e63cda3b9cb1462326335ac22d103dbfda13c2eb4ff6ba9",
+      "title": "#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:41.523Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
+          "quote": "correctly records the destination work center on the source operation's ledger entry when posting subcontracting transfers"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing",
+          "quote": "Destination work center is now recorded on the source operation ledger entry"
+        }
+      ]
+    },
     "change/bcapps/14540": {
       "kind": "change",
       "key": "change/bcapps/14540",
@@ -15385,6 +15435,24 @@
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "new APIs.. The Card Expense Matches API finds a card expense"
+        }
+      ]
+    },
+    "change/bcapps/14613": {
+      "kind": "change",
+      "key": "change/bcapps/14613",
+      "hash": "6d2e97b6b54cb34ba2a6e440c0fc3447f7c0baee69b55d21e7a4979c68f60e1e",
+      "title": "#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:39.601Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Fixed purchase invoice posting when matched to only some lines of a purchase order"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "quote": "Receipt on Invoice is blocked on inventory items at locations requiring warehouse receipts"
         }
       ]
     },
@@ -15525,6 +15593,20 @@
       "at": "2026-12-02T01:04:00.228Z",
       "matches": []
     },
+    "change/bcapps/14687": {
+      "kind": "change",
+      "key": "change/bcapps/14687",
+      "hash": "e782e070ee80c27e207e02ab806411787a1dd825ed1bbca08f1bbbc90d35573e",
+      "title": "#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with \"External Document No. must have a value\" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and  Posted Credit Memo Nos. has the same code",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:39.601Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Fixed an issue where correcting or canceling a posted purchase invoice failed"
+        }
+      ]
+    },
     "change/bcapps/14706": {
       "kind": "change",
       "key": "change/bcapps/14706",
@@ -15543,6 +15625,65 @@
         }
       ]
     },
+    "change/bcapps/14739": {
+      "kind": "change",
+      "key": "change/bcapps/14739",
+      "hash": "d3e16354ddb65296533c1077f6d8ab7a72dd6a96cd9a29e4ca8e894d6a250f73",
+      "title": "#14739 Opting in for Data query tools in Agent metadata for PA",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:40.807Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "The Payables Agent now supports data query tools and benefits from refined prompt instructions"
+        }
+      ]
+    },
+    "change/bcapps/14774": {
+      "kind": "change",
+      "key": "change/bcapps/14774",
+      "hash": "6011055a314e338bad9dbe68faa9cb1adcf8f6d1b62695b1535f62a4adeb01cc",
+      "title": "#14774 [29x]Track failed BCApps validation",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:41.336Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/accounting-for-costs",
+          "quote": "Purchase allocation account management tests were added to track"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
+          "quote": "allocation account functionality in IT, NL, NO, and W1"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/multi-site-and-international-organizatio",
+          "quote": "allocation account behavior across regions"
+        }
+      ]
+    },
+    "change/bcapps/14783": {
+      "kind": "change",
+      "key": "change/bcapps/14783",
+      "hash": "3c8f1f2fbfe08e3199fccdfe06d5d59b1ff626e5b4d550de504973fdbf83a230",
+      "title": "#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:44.924Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
+        }
+      ]
+    },
+    "change/bcapps/14812": {
+      "kind": "change",
+      "key": "change/bcapps/14812",
+      "hash": "d813e748c2bf7db3cb4730fe9f35286e7093d7db95ed2fbc14104d590bd96a37",
+      "title": "#14812 Fix report filename pattern identity metadata (AB#661303)",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:46.785Z",
+      "matches": []
+    },
     "change/bcapps/14829": {
       "kind": "change",
       "key": "change/bcapps/14829",
@@ -15551,6 +15692,20 @@
       "source": "bcapps-prs",
       "at": "2026-12-03T01:05:22.407Z",
       "matches": []
+    },
+    "change/bcapps/14840": {
+      "kind": "change",
+      "key": "change/bcapps/14840",
+      "hash": "66b016c77b90d56e991789799702ff8064eef2b8fa0bb370debc31572188e92a",
+      "title": "#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+      "source": "bcapps-prs",
+      "at": "2026-12-04T01:04:40.807Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
+          "quote": "String field filtering in the Create Expense GL Account codeunit was updated"
+        }
+      ]
     },
     "change/bcapps/5833": {
       "kind": "change",
@@ -26839,6 +26994,24 @@
         }
       ]
     },
+    "post/demiliani-com/17710": {
+      "kind": "post",
+      "key": "post/demiliani-com/17710",
+      "hash": "d596912f22808454ea2b8e94dea4d6426b4ffaf0323d6217815e9efb6df59107",
+      "title": "Copilot Quota and AI consumption in Business Central.",
+      "source": "demiliani-com",
+      "at": "2026-12-04T01:04:40.807Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "developers can use it as a pre-flight check before calling AI models"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
+          "quote": "telemetry signals 0000LT4 and RT0055 track consumption"
+        }
+      ]
+    },
     "post/duiliotacconi-com/1425": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1425",
@@ -35962,6 +36135,28 @@
         }
       ]
     },
+    "post/thinkaboutit-be/8442": {
+      "kind": "post",
+      "key": "post/thinkaboutit-be/8442",
+      "hash": "d7e483a2c9994928fde801a6e9c3ee7ef138a615650795ebdb5afa3500033b79",
+      "title": "Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)",
+      "source": "thinkaboutit-be",
+      "at": "2026-12-04T01:04:42.650Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
+          "quote": "Standard Word layouts in BC 29/29.1 may contain external document template references"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Editing standard Word layouts for reports in Business Central 29 and 29.1 can fail"
+        },
+        {
+          "topic": "topic/dev-itpro/development/troubleshooting",
+          "quote": "Edit Layout can fail for standard Word layouts in Business Central 29"
+        }
+      ]
+    },
     "post/tine-staric-net/https://tine.staric.net/blog/2025/copilot-fancy-autocomplete-vol2/": {
       "kind": "post",
       "key": "post/tine-staric-net/https://tine.staric.net/blog/2025/copilot-fancy-autocomplete-vol2/",
@@ -44201,6 +44396,20 @@
         }
       ]
     },
+    "post/yzhums-com/77758": {
+      "kind": "post",
+      "key": "post/yzhums-com/77758",
+      "hash": "c057cb7a6e5fec99fc23d274141b45bef6b3f21d95a7389a44e35597c4b642b0",
+      "title": "Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)",
+      "source": "yzhums-com",
+      "at": "2026-12-04T01:04:40.807Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
+          "quote": "Auto paste is a new enhancement to the existing Autofill Fields with Copilot"
+        }
+      ]
+    },
     "video/_1LhwG2ZgFw": {
       "kind": "video",
       "key": "video/_1LhwG2ZgFw",
@@ -45749,16 +45958,25 @@
     "video/7SezOKelI7k": {
       "kind": "video",
       "key": "video/7SezOKelI7k",
-      "hash": "1f9dc6e749457e17f07cb9b0a47eb88e97ac89103bfccd7c9da4686acf070852",
+      "hash": "cc2451fc3ee80d58bfea8d363948b8bf552fd6a52ed91aab4d31e9fb2b6ef5c0",
       "title": "Autofill - Auto paste in Business Central online update 29",
       "source": "yt-microsoft",
-      "at": "2026-12-03T01:05:19.874Z",
+      "at": "2026-12-04T01:04:46.587Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "topic": "topic/business-central/business-functionality/company-hub",
           "quote": "Autofill - Auto paste in Business Central online update 29"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-04T01:04:32.530Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/development-and-administration/customize-business-central",
+            "reason": "Autofill/paste data entry feature is not covered by this section."
+          }
+        ]
+      }
     },
     "video/7SSNcUMFtCw": {
       "kind": "video",

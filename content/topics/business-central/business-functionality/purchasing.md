@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -465,6 +465,8 @@ links:
     - change/bcapps/14138
     - change/bcapps/14225
     - change/bcapps/14429
+    - change/bcapps/14613
+    - change/bcapps/14687
     - change/bcapps/9044
     - change/bcapps/9084
     - change/bcapps/9145
@@ -672,6 +674,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14138 [MAIN] Fix undo of final subcontracting operation after earlier operation undo (Bug 653934)](../../../changes/bcapps/14138.md) (code change): "Fixed a bug where undoing the final subcontracting operation on a posted purchase receipt"
 - [#14225 [Master]-Purchase Credit Memo – "Get Return Shipment Lines" fails for Non-Inventory items with "corrective credit memo can only reverse the original posted invoice" error (regression from Bug 636861)](../../../changes/bcapps/14225.md) (code change): "Get Return Shipment Lines fails for Non-Inventory items with corrective credit memo error"
 - [#14429 [29.x]-Purchase Credit Memo – "Get Return Shipment Lines" fails for Non-Inventory items with "corrective credit memo can only reverse the original posted invoice" error (regression from Bug 636861)](../../../changes/bcapps/14429.md) (code change): "Get Return Shipment Lines on purchase credit memos works again for non-inventory items"
+- [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../../../changes/bcapps/14613.md) (code change): "Fixed purchase invoice posting when matched to only some lines of a purchase order"
+- [#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with "External Document No. must have a value" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and Posted Credit Memo Nos. has the same code](../../../changes/bcapps/14687.md) (code change): "Fixed an issue where correcting or canceling a posted purchase invoice failed"
 - [#9044 [Master] Contact email is no validated during creation purchase documents_New](../../../changes/bcapps/9044.md) (code change): "Contact email validation is restored during purchase document creation"
 - [#9084 Bug 640321: Blanket Purch. Order to Order drops extended text for later items](../../../changes/bcapps/9084.md) (code change): "Fixes a bug where extended text lines are dropped when converting blanket purchase orders"
 - [#9145 [E-Document] Show PDF preview factbox on purchase invoice pages](../../../changes/bcapps/9145.md) (code change): "PDF preview factbox is added to purchase invoice pages to display the original invoice PDF"

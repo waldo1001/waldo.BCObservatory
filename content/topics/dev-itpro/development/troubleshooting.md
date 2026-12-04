@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -282,6 +282,7 @@ links:
   videos: []
   posts:
     - post/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244
+    - post/thinkaboutit-be/8442
   guidelines: []
   changes:
     - change/bcquality/260
@@ -299,7 +300,7 @@ coverage:
   learn: 31
   code: 32
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 119
@@ -381,6 +382,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#260 Fix al-knowledge follow-ups and document the skill](../../../changes/bcquality/260.md) (code change): "Updated documentation to include al-knowledge skill in capability lists and troubleshooting guidance"
 - [Fixing AL Language Extension Debugger on Linux with Wayland/Hyprland](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244.md) (community post): "The AL Language Extension debugger fails on Linux with Wayland/Hyprland"
+- [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../posts/thinkaboutit-be/8442.md) (community post): "Edit Layout can fail for standard Word layouts in Business Central 29"
 
 ## Business Central pages and reports
 

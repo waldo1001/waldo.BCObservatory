@@ -2,26 +2,26 @@
 id: topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al
 type: topic
 title: Coding agents in AL
-summary: "Coding agents in AL (preview) covers building custom Business Central agents in AL: defining and registering them, setup pages, programmatic configuration, task management, model selection, and converting a prototyped agent to code. It answers how-to questions about the interfaces, codeunits and page types involved."
+summary: Coding agents in AL (preview) covers building custom Business Central agents in AL code. It answers questions about defining and registering agents, setup pages, programmatic configuration, converting prototyped agents to AL, creating and managing agent tasks, and AI model selection.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:22:03.754Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 273246acb57d28ec7afd92fa67c6ac10fad1745802d3f9f85bbe8b6cc55a1357
+  input_hash: b0962b745af94a3c25c2a0efb2b1edfa2ef2466273547021da540db9f428556e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models
     title: AI Models for Agents (preview)
-    date: "2026-06-02"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -202,32 +202,32 @@ narrative: generated
 
 # Coding agents in AL
 
-> Coding agents in AL (preview) covers building custom Business Central agents in AL: defining and registering them, setup pages, programmatic configuration, task management, model selection, and converting a prototyped agent to code. It answers how-to questions about the interfaces, codeunits and page types involved.
+> Coding agents in AL (preview) covers building custom Business Central agents in AL code. It answers questions about defining and registering agents, setup pages, programmatic configuration, converting prototyped agents to AL, creating and managing agent tasks, and AI model selection.
 
-Path: [Integration with AI](../../integration-with-ai.md) > [Designing and coding agents (preview)](../designing-and-coding-agents-preview.md) > Coding agents in AL · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Integration with AI](../../integration-with-ai.md) > [Designing and coding agents (preview)](../designing-and-coding-agents-preview.md) > Coding agents in AL · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for developers who want to write an agent in AL instead of only using the design experience. It explains the core interfaces (IAgentFactory, IAgentMetadata, IAgentTaskExecution), how to register an agent through the Agent Metadata Provider enum and the Copilot capability, and how to give it a setup experience.
+This section is for developers who want to build agents in AL instead of only configuring them in the UI. It centers on three core interfaces (IAgentFactory, IAgentMetadata, IAgentTaskExecution) and a quick-start template. All pages are marked preview.
 
-The pages fit together as a build sequence. Start with the overview page, which has a quick-start template. Then define and register the agent, create the setup page with the ConfigurationDialog page type and Agent Setup Part, and configure instances with the Agent codeunit (instructions, display name, profile, localization, archiving). Managing agent tasks covers creating tasks from page actions, business events and email triggers, plus attachments and lifecycle.
+The pages follow the build sequence. Start with "Coding agents in AL" for the overview and template. Then "Define and register an agent programmatically" covers extending the Agent Metadata Provider enum and registering the Copilot capability. "Create agent setup pages" and "The ConfigurationDialog Page Type" explain the setup UI. "Configure agents programmatically" covers the Agent codeunit. If you already prototyped an agent, "Convert an agent to AL code" shows how to export its settings and package them in an app.
 
-If you already prototyped an agent in the design experience, use the convert page to export its settings and package them in an AL app. The AI models page explains model selection and resolution for agents created either way. All pages are marked preview.
+After the agent exists, "Managing agent tasks programmatically" covers creating tasks from page actions, business events and email triggers, plus attachments and lifecycle. "AI Models for Agents" explains model selection, lifecycle and overrides.
 
 ## Key points
 
-- Custom agents are built by extending the Agent Metadata Provider enum and implementing IAgentFactory, IAgentMetadata and IAgentTaskExecution, and by registering the Copilot capability.
-- The overview page includes a quick-start template and guidance on setup pages, task lifecycle, attachments and cross-agent operations. It mentions versions 27.4 and 28.1.
-- Setup pages use the ConfigurationDialog page type, a modal dialog with OK and Cancel system actions, a Content area, temporary data sources and AgentSetupPart.
-- Setup pages should make changes reversible, track changes, and persist custom configuration fields.
-- The Agent codeunit configures instances programmatically: Archive, IsArchived, SetInstructions, SetDisplayName, SetProfile and UpdateLocalizationSettings.
-- Agent tasks can be created from page actions, business events and email triggers, with attachments, message tracking and external ID tracking. The tasks page mentions version 28.1.
-- Converting a prototyped agent to AL means exporting its settings, then implementing instructions, permission sets, default profile, agent user settings, localization settings and triggering logic.
-- The AI models page covers auto model selection, model lifecycle, and the resolution order between agent-level and task-level models.
+- Core interfaces for a custom agent: IAgentFactory, IAgentMetadata and IAgentTaskExecution, registered by extending the Agent Metadata Provider enum and registering the Copilot capability.
+- Setup pages use the ConfigurationDialog page type, a modal dialog with OK and Cancel system actions, temporary data sources, and the Agent Setup Part, with reversible changes and persisted configuration.
+- The Agent codeunit configures instances in code, with methods such as Archive, IsArchived, SetInstructions, SetDisplayName, SetProfile and UpdateLocalizationSettings.
+- Converting a prototyped agent means exporting its settings, then implementing instructions, permission sets, default profile, user settings and triggering logic in an AL app.
+- Agent tasks can be created programmatically from page actions, business events and email triggers, with attachments, message tracking and external ID tracking.
+- The agent task builder API and task lifecycle control are covered, including cross-agent operations.
+- AI models for agents support auto model selection, agent-level model specification and task-level override, and the page describes the lifecycle from preview to retirement (2026 release wave 2).
+- Versions named in the pages are 27.4 and 28.1 for the coding and registration features.
 
 ## Learn pages
 
-- [AI Models for Agents (preview)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models): Learn about AI model availability, lifecycle, and how to select models for agents in Dynamics 365 Business Central.
+- [AI Models for Agents (preview)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models): Learn about AI model availability and lifecycle, check model updates, and select models for agents in Dynamics 365 Business Central.
 - [Coding agents in AL (preview)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-overview): Learn about the development tools for building AI agents in Dynamics 365 Business Central.
 - [Configure agents programmatically (preview)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-configuration): Learn how to configure agent instances, manage lifecycle settings, and update agent instructions programmatically in Dynamics 365 Business Central.
   - In the observatory: [Codeunit 4321 "Agent"](../../../../objects/codeunit/4321.md)

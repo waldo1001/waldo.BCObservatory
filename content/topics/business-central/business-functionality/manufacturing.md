@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -469,6 +469,7 @@ links:
     - change/bcapps/13724
     - change/bcapps/14014
     - change/bcapps/14111
+    - change/bcapps/14539
     - change/bcapps/9075
     - change/bcapps/9087
     - change/bcapps/9214
@@ -679,6 +680,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13724 Bug 651757: Allow warehouse pick for MTO subassembly after registered put-away](../../../changes/bcapps/13724.md) (code change): "Warehouse pick selection for make-to-order subassemblies now allows higher-level"
 - [#14014 Bug 648872: [UX][Manufacturing] Many actions are enabled on an empty "Released Produciton Orders" page resulting in errors when clicked](../../../changes/bcapps/14014.md) (code change): "Actions on the Released Production Orders page are now disabled when the page opens"
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../changes/bcapps/14111.md) (code change): "New FactBox displays nine order-level indicators for subcontracting orders"
+- [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../../../changes/bcapps/14539.md) (code change): "Destination work center is now recorded on the source operation ledger entry"
 - [#9075 Bug 598820: Item Availability by Event from Prod. Order ignores demand after Due Date](../../../changes/bcapps/9075.md) (code change): "Item Availability by Event from Prod. Order ignores demand after Due Date"
 - [#9087 Bug 641331: Copy Production Order Document lookup shows the current document](../../../changes/bcapps/9087.md) (code change): "Copy Production Order Document report now excludes the current production order from the document lookup"
 - [#9214 WorkCenter/MachineCenter: add Capacity Shown In to Calendar and Load pages](../../../changes/bcapps/9214.md) (code change): "Work Center and Machine Center Calendar and Load pages now include Capacity"

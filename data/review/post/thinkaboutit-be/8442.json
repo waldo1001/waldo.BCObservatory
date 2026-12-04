@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/thinkaboutit-be/8442",
+  "input_hash": "302cbf527032a4242c63e3aae8647395b867378f81268018ef7e13bef1b21002",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-04T01:06:26.516Z",
+  "issues": [
+    "Key point 2 put the external TargetMode in settings.xml. The post says settings.xml holds the attachedTemplate element, and the relationship with the external target mode and the old path is in the settings.xml.rels file.",
+    "The 'development' system is weak. The post is about users editing report layouts during a training, not about AL development.",
+    "The summary, quotes, object, features and versions match the post."
+  ],
+  "applied": [
+    "key points rewritten",
+    "dropped 1 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.038433,
+    "posts_in_call": 3
+  }
+}

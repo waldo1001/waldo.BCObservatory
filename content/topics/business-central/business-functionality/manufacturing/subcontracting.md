@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -119,6 +119,7 @@ links:
     - change/bcapps/14111
     - change/bcapps/14122
     - change/bcapps/14502
+    - change/bcapps/14539
     - change/bcapps/14645
     - change/bcapps/8747
     - change/bcapps/8750
@@ -253,6 +254,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../../changes/bcapps/14111.md) (code change): "Subcontracting Summary FactBox was added to the Released Production Order Card showing nine order-level indicators"
 - [#14122 [Subcontracting] Refresh the transfer order lines without saving in SetIsSubcontracting](../../../../changes/bcapps/14122.md) (code change): "SetIsSubcontracting on the Subc. Trans. Order Sub. page extension now calls CurrPage.Update"
 - [#14502 [main][Subcontracting] Create Return includes components and WIP from unrelated purchase orders](../../../../changes/bcapps/14502.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order"
+- [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../../../../changes/bcapps/14539.md) (code change): "correctly records the destination work center on the source operation's ledger entry when posting subcontracting transfers"
 - [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../../../../changes/bcapps/14645.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order number"
 - [#8747 [Subcontracting] Disable "WIP Item Transfer" for Machine Center](../../../../changes/bcapps/8747.md) (code change): "Transfer WIP Item field on routing lines is now restricted"
 - [#8750 [Bug Fix] #638688: Suppress availability warning for Transfer WIP Item lines](../../../../changes/bcapps/8750.md) (code change): "WIP items are intermediate goods managed by subcontracting"

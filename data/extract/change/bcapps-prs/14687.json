@@ -6,7 +6,7 @@
   "systems_joined": [
     "purchasing"
   ],
-  "summary": "Fixed an issue where correcting or canceling a posted purchase invoice failed with an external document number validation error when specific setup conditions were met, by ensuring the vendor reference is preserved during the correction process.",
+  "summary": "Correct and Cancel on a posted purchase invoice no longer fail with External Document No. must have a value when Ext. Doc. No. Mandatory and Calc. Inv. Discount are on and credit memo series match. The corrective credit memo header is now saved right after its vendor reference is set.",
   "key_points": [
     "Corrective credit memo header is now saved immediately after vendor reference assignment",
     "Prevents loss of vendor reference during invoice discount calculation",

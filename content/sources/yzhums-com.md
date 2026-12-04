@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 411 posts in the knowledge base, 2025-04-28 to 2026-12-02, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 412 posts in the knowledge base, 2025-04-28 to 2026-12-03, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T00:18:19.990Z"
+  at: "2026-12-04T00:17:10.168Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3600bc276d5ce0bc294440d41bd8f5a10842d194f176ba73b8be4414d64c0934
+  input_hash: 0bd3ad8dd6ac1055755673264ef9e298db42bfb5dab104bdc437f814e16eeb72
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -444,6 +444,7 @@ links:
     - post/yzhums-com/77109
     - post/yzhums-com/12967
     - post/yzhums-com/77717
+    - post/yzhums-com/77758
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -451,7 +452,7 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 411
+item_count: 412
 footprint:
   systems:
     - id: development
@@ -459,7 +460,7 @@ footprint:
     - id: administration
       weight: 221
     - id: platform
-      weight: 204
+      weight: 205
     - id: sales
       weight: 91
     - id: integration
@@ -476,7 +477,7 @@ footprint:
     - id: customization
       weight: 23
     - id: bc29
-      weight: 21
+      weight: 22
     - id: release wave 2
       weight: 20
     - id: on-premises
@@ -486,7 +487,7 @@ footprint:
     - id: al language
       weight: 16
     - id: copilot
-      weight: 15
+      weight: 16
   objects:
     - id: table Customer
       weight: 14
@@ -514,12 +515,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-02"
+last_item: "2026-12-03"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 411 posts in the knowledge base, 2025-04-28 to 2026-12-02, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 412 posts in the knowledge base, 2025-04-28 to 2026-12-03, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -529,14 +530,14 @@ last_item: "2026-12-02"
 |---|---|---|
 | development (293) | al development (68) | table Customer (14) |
 | administration (221) | bc28 (27) | table Sales Header (12) |
-| platform (204) | bc27 (23) | page Customer Card (10) |
+| platform (205) | bc27 (23) | page Customer Card (10) |
 | sales (91) | customization (23) | page Item List (10) |
-| integration (79) | bc29 (21) | page Item Card (9) |
+| integration (79) | bc29 (22) | page Item Card (9) |
 | reporting (78) | release wave 2 (20) | page Customer List (8) |
 |  | on-premises (18) | page Sales Order (8) |
 |  | admin center (16) | table Sales Line (7) |
 |  | al language (16) | codeunit Temp Blob (6) |
-|  | copilot (15) | page Vendor Card (6) |
+|  | copilot (16) | page Vendor Card (6) |
 |  |  | codeunit Type Helper (5) |
 |  |  | page Item Ledger Entries (5) |
 
@@ -550,10 +551,11 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 41
+- 2026-Q4: **************************************** 42
 
 ## Most recent
 
+- [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../posts/yzhums-com/77758.md) (2026-12-03)
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../posts/yzhums-com/77717.md) (2026-12-02)
 - [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) (2026-12-01)
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../posts/yzhums-com/77109.md) (2026-11-30)
@@ -573,6 +575,5 @@ Items per quarter, oldest first:
 - [Business Central 2026 release wave 2 (BC29): New notification bar](../posts/yzhums-com/77124.md) (2026-11-06)
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../posts/yzhums-com/76760.md) (2026-11-05)
 - [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../posts/yzhums-com/77070.md) (2026-11-04)
-- [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../posts/yzhums-com/77038.md) (2026-10-30)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,7 @@ links:
     - video/SH4Ffukj3P4
   posts:
     - post/yzhums-com/68043
+    - post/yzhums-com/77758
   guidelines: []
 learn_toc_path:
   - Copilot and agent capabilities
@@ -57,7 +58,7 @@ coverage:
   learn: 2
   code: 0
   video: 2
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 12534f49a5bdb1e08b3bdde93f9b595733e06b9a6707b049bcdf159186a718af
@@ -99,6 +100,7 @@ Start with the how-to page to learn the behavior, then read the FAQ before enabl
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Business Central 2025 wave 2 (BC27): Autofill contact details with Copilot](../../../posts/yzhums-com/68043.md) (community post): "Copilot autofill now searches the web via Bing to suggest customer or vendor contact details"
+- [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../../../posts/yzhums-com/77758.md) (community post): "Auto paste is a new enhancement to the existing Autofill Fields with Copilot"
 - [What's New: Autofill Fields with Copilot (2025 release wave 1)](../../../videos/PB2ZG8fM3EE.md) (video): "copilot autofill; field suggestions; keyboard shortcuts; web search"
 - [What's New: Autofill Contact Details with Copilot (2025 release wave 2)](../../../videos/SH4Ffukj3P4.md) (video): "Copilot Autofill with Web Search for Contact Details; Bing Search"
 

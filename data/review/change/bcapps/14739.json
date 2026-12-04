@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14739",
+  "input_hash": "eea0d3c12eeb9895b253abbefba59c7c53037fa5f3c2e2b4b0c6e8d6b7513e7f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-04T01:06:55.824Z",
+  "issues": [
+    "Claim that the permission set was updated to support query tools is speculative; only a one-line permission change is shown.",
+    "Two key points repeat the prompt refinement."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024801,
+    "changes_in_call": 6
+  }
+}

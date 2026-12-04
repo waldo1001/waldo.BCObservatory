@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14539",
+  "input_hash": "ffa21ed2a5069c8aedeb2d7795abe1a11c24c24f83392b6da943512af8081bfb",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-04T01:06:44.956Z",
+  "issues": [
+    "The title describes the bug: the onward WIP shipment wrote the destination work center onto the source operation's ledger entry.",
+    "The summary and second key point turn this around and present the bug as the new intended behaviour."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020327,
+    "changes_in_call": 4
+  }
+}

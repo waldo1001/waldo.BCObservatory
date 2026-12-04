@@ -7114,118 +7114,118 @@
     "577820": {
       "docs/learn-devitpro/dev-itpro/ai/transparency-note-dev-tools-for-copilot.md@c413c1392f82cdf4": {
         "verdict": "drop",
-        "reason": "General transparency note on developer tools; doesn't describe Microsoft-managed AI resources.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "General transparency note on Copilot dev tools; doesn't describe managed AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/ai-build-capability-in-al.md@c681fcb116ecc2a2": {
-        "verdict": "drop",
-        "reason": "General guide to building Copilot capabilities in AL, not specific to managed AI resources.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "verdict": "keep",
+        "reason": "Documents the billing type and Microsoft Billed option tied to using Business Central AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/ai-build-experience-overview.md@2576783d3dcb1b3b": {
         "verdict": "drop",
-        "reason": "General introduction to generative AI development for extensions.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "General intro to building generative AI experiences, not the managed AI resources feature.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
-      "docs/learn-devitpro/dev-itpro/developer/ai-dev-tools-resources.md@7bc991df0fa7b40c": {
+      "docs/learn-devitpro/dev-itpro/developer/ai-dev-tools-resources.md@42c5d7d1d5305c0f": {
         "verdict": "keep",
-        "reason": "Directly documents BC AI resources, SetManagedResourceAuthorization, BYO subscription and billing.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Dedicated page on Business Central AI resources, billing, BYO subscription and SetManagedResourceAuthorization.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-2.md@0dbe130864423696": {
         "verdict": "keep",
-        "reason": "Release update explicitly lists AI resources for Copilot extensions.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Release notes list the AI resources for Copilot extensions feature.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-28-5.md@1f8b96ba32919878": {
         "verdict": "keep",
-        "reason": "Release update explicitly lists Use AI resources for Copilot extensions.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Release notes list the 'Use AI resources for Copilot extensions' feature.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "docs/learn-smb-docs/business-central/privacy-connected-services.md@51e35a341fc7f684": {
         "verdict": "drop",
-        "reason": "About trial features and privacy notices, not AI resources for extensions.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About trial features and privacy notices, unrelated to managed AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/7SSNcUMFtCw#0@aa369f48583829f2": {
         "verdict": "keep",
-        "reason": "Explains Microsoft-managed Azure OpenAI resources for publishers with Microsoft billing.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Explains Microsoft-managed Azure OpenAI resources and consumption billing for publishers.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/H5EuObmeF4o#10@81bcc46a2071446e": {
         "verdict": "keep",
-        "reason": "Billing type setting tied to which AI resource is used, part of the AI resources billing model.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Shows billing type configuration that depends on which AI resource is used, part of this feature.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/H5EuObmeF4o#11@81bcc46a2071446e": {
         "verdict": "keep",
-        "reason": "Describes using default AI resources via SetManagedResourceAuthorization or own subscription.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Covers using default AI resources via SetManagedResourceAuthorization or own subscription.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/juUBVPfIp8A#2@194c16f48e83d419": {
         "verdict": "keep",
-        "reason": "Covers the new SetManagedResourceAuthorization signature without subscription details.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Describes the new SetManagedResourceAuthorization signature without subscription details.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/lNASlydCidI#1@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "Announces the general 2023 generative AI toolkit, not managed AI resources.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "General generative AI toolkit announcement, not managed AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/lNASlydCidI#16@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "Describes the AI module in general.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Describes the AI module generally, not managed resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/lNASlydCidI#17@10fc5f06ecc25b6c": {
         "verdict": "drop",
         "reason": "About capability registration, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/lNASlydCidI#18@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "About text completion APIs, not managed resources.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About text completion API, not managed AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/lNASlydCidI#19@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "About chat completion APIs, not managed resources.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About chat completion API, not managed AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/lNASlydCidI#20@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "About embeddings support, not managed resources.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About embeddings API, not managed AI resources.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/NE7NIjpkX3c#0@ad5ce1f48898c079": {
         "verdict": "keep",
-        "reason": "Shows running Copilot extensions using Microsoft AI resources without managing LLM deployment.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Shows running Copilot extensions on Microsoft AI resources without managing LLM deployment.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/QCo-uIfPs9g#9@42af5f0eb0b83cbd": {
         "verdict": "keep",
-        "reason": "Demonstrates managed resource authorization replacing custom Azure subscriptions.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Describes managed resource authorization eliminating custom Azure subscriptions.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/ytYKvn2MiGs#12@a0ff1c570b9986ff": {
         "verdict": "keep",
-        "reason": "Describes managed shared AI resources eliminating need for partners' own Azure OpenAI accounts.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Introduces managed shared AI resources removing the need for partners' own Azure OpenAI accounts.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/ytYKvn2MiGs#13@a0ff1c570b9986ff": {
         "verdict": "drop",
-        "reason": "About the AI credit currency governance, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "AI credit governance is a different, older consumption mechanism.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/ytYKvn2MiGs#14@a0ff1c570b9986ff": {
         "verdict": "drop",
-        "reason": "About operational limits for fair use, a different governance capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Operational limits for fair use is a separate governance mechanism.",
+        "at": "2026-12-04T01:04:07.311Z"
       },
       "video/ytYKvn2MiGs#15@a0ff1c570b9986ff": {
         "verdict": "drop",
-        "reason": "About AI quota entitlements, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "AI quota entitlements is a different licensing/capacity concept.",
+        "at": "2026-12-04T01:04:07.311Z"
       }
     },
     "577878": {

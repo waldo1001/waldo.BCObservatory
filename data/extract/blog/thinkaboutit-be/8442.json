@@ -7,14 +7,14 @@
   "words": 406,
   "summary": "Editing standard Word layouts for reports in Business Central 29 and 29.1 can fail with an UnsupportedExternalContentFields error when the layout contains references to external document templates. The issue stems from Word storing file paths to .dotx template files inside the .docx layout file, and can be resolved by removing the template reference from the Document Template field and creating a new user-defined layout.",
   "key_points": [
-    "Standard Word layouts in BC 29/29.1 may contain external document template references that cause Edit Layout to fail",
-    "The error occurs because Word stores attached template paths in the layout's settings.xml file with TargetMode='External'",
-    "Solution involves exporting the layout, opening it in Word desktop, clearing the Document Template field, saving, and importing as a new user-defined layout",
-    "The issue can persist across multiple copies of the layout even after the original template location is deleted"
+    "In BC 29 and 29.1, Edit Layout on a standard Word layout, such as report 1306 Standard Sales - Invoice, can fail with an UnsupportedExternalContentFields error about an attached template.",
+    "Word keeps the path to an attached .dotx template inside the .docx. The attachedTemplate element in settings.xml points to an external relationship in settings.xml.rels.",
+    "That template path can survive every copy of the layout, even after the original template is gone.",
+    "Workaround: export the layout, clear the Document template field in desktop Word through the Developer tab, save, then import the file as a new user-defined layout for the same report.",
+    "Test with Edit Layout and Run Report, then set the new layout to Approved so it shows on the request page."
   ],
   "systems": [
     "reporting",
-    "development",
     "platform"
   ],
   "topics": [

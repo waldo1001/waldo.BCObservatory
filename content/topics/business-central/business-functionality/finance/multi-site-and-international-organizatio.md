@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:27.163Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -133,6 +133,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/14774
 learn_toc_path:
   - Business functionality
   - Finance
@@ -233,6 +235,12 @@ Start with the landing page for the overall model. Then use the consolidation pa
 ## More Learn pages
 
 - [Business Central for multi-site and international organizations](https://learn.microsoft.com/dynamics365/business-central/finance-multi-site-organizations): Business Central provides capabilities that support a hub-and-spoke business model.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#14774 [29x]Track failed BCApps validation](../../../../changes/bcapps/14774.md) (code change): "allocation account behavior across regions"
 
 ## Business Central pages and reports
 

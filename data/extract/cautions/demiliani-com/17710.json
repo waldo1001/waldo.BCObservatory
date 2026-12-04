@@ -1,0 +1,50 @@
+{
+  "item_id": "blog/demiliani-com/17710",
+  "page_id": "post/demiliani-com/17710",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "If the platform can't return quota details, the method returns false. On-premises or in a Docker sandbox you should not expect true",
+      "objects": [
+        {
+          "type": "codeunit",
+          "name": "Copilot Quota"
+        }
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Calling it in a tight loop produces telemetry noise, so call it once per user action.",
+      "objects": [
+        {
+          "type": "codeunit",
+          "name": "Copilot Quota"
+        }
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "It's cumulative for the server session, across all models. There's no split by prompt and completion, capability or app.",
+      "objects": [
+        {
+          "type": "codeunit",
+          "name": "AOAI Token"
+        }
+      ],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006908,
+    "posts_in_call": 3
+  }
+}

@@ -2,21 +2,21 @@
 id: topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities
 type: topic
 title: Manage Copilot and agent capabilities
-summary: "Administration of Copilot and agent capabilities in Business Central: the Copilot & agent capabilities page, feature activation, user permissions, Bing Search, cross-geography data movement, Azure OpenAI data handling, and troubleshooting. It answers questions about what admins can control and how data is processed."
+summary: "Administration of Copilot and agent capabilities in Business Central: configuring features on the Copilot & agent capabilities page, cross-geography data movement, Azure OpenAI data handling, Bing Search, and troubleshooting. It answers questions about enabling or disabling features, where data goes, and why Copilot does not appear."
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.123Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 09cf827f2bb821c3b08aa63f472f0a0f9c01969403f2ae9ee38bb332a3717c80
+  input_hash: 8826171a487e271d212c0b4581fae68d5441a0358e42a093b7f38aee66f66cff
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/azure-openai-data
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/enable-ai
     title: Configure Copilot and agent capabilities
-    date: "2026-10-02"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -114,33 +114,35 @@ narrative: generated
 
 # Manage Copilot and agent capabilities
 
-> Administration of Copilot and agent capabilities in Business Central: the Copilot & agent capabilities page, feature activation, user permissions, Bing Search, cross-geography data movement, Azure OpenAI data handling, and troubleshooting. It answers questions about what admins can control and how data is processed.
+> Administration of Copilot and agent capabilities in Business Central: configuring features on the Copilot & agent capabilities page, cross-geography data movement, Azure OpenAI data handling, Bing Search, and troubleshooting. It answers questions about enabling or disabling features, where data goes, and why Copilot does not appear.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Manage Copilot and agent capabilities · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Manage Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for administrators who need to turn Copilot and agent capabilities on or off, decide who can use them, and understand how data is handled. Most controls are on the Copilot & agent capabilities page, and the configuration page is the main starting point.
+This section is for administrators who control how Copilot and agent capabilities run in Business Central. Most settings live on the Copilot & agent capabilities page, where features such as Chat, Analysis assist, Autofill, Bank reconciliation assist and Expense Agent can be activated or deactivated, and where user access, feedback and agent models are managed.
 
-The other pages cover specific topics. One explains how Azure OpenAI Service processes requests and business data. One covers data movement across geographies and the Allow data movement setting. One covers the Bing Search setting for web search. The troubleshooting page covers common problems such as Copilot not appearing or activation errors.
+Several pages explain the data side of those settings. One describes how Azure OpenAI Service processes requests and business data. Another covers data movement across geographies and the Allow data movement setting. A third covers the Enable Bing Search setting for web search in Chat with Copilot and Autofill.
 
-Start with the configuration page to see the available settings. Then read the data movement and Azure OpenAI pages if your organization has residency or compliance requirements. Use the troubleshooting page when a feature is missing or will not activate.
+Start with Configure Copilot and agent capabilities to set up features. Read the Azure OpenAI and data movement pages before changing data-related settings. Use the troubleshooting page when Copilot is missing from pages or a feature will not activate.
 
 ## Key points
 
-- The Copilot & agent capabilities page is the central place to activate or deactivate features, manage user access through permissions, set data movement, control Bing Search, set feedback options and select the agent model.
-- Azure OpenAI Service processes Copilot requests with enterprise-grade security. Data is never used to train models and stays in its original geographic region.
-- The Allow data movement setting controls whether prompts and outputs can be processed by Azure OpenAI resources hosted in a different geography from the Business Central environment.
-- The data movement page mentions EU Data Boundary processing and data movement consent.
-- The Enable Bing Search setting (preview) controls web search for Chat with Copilot and Autofill. It applies from update 26.3 in sandbox and 27.0 in production.
+- The Copilot & agent capabilities page is the central place to activate or deactivate individual features and manage agent models.
+- Configurable areas include feature availability, data movement across geographies, user access through permissions, and feedback settings.
+- Azure OpenAI Service processes Copilot requests with enterprise-grade security. Data is not used to train models and stays in its original geographic region.
+- The Allow data movement setting controls whether prompts and outputs can be processed by Azure OpenAI resources hosted in a different geography. The page also covers EU Data Boundary processing.
+- The Enable Bing Search setting controls web search for Chat with Copilot and Autofill. It applies starting in update 26.3 (sandbox) and 27.0 (production), and the feature is in preview.
+- Features named include Chat, Analysis assist, Autofill, Bank reconciliation assist and Expense Agent.
 - Troubleshooting covers Copilot not appearing on pages, activation errors, and missing Microsoft AI features when embed apps are installed.
-- Typical checks for missing Copilot include feature activation, personalization settings, the privacy notice agreement and Feature Management.
+- Checks for activation problems involve Feature Management, personalization settings and the privacy notice agreement.
 
 ## Learn pages
 
 - [Azure OpenAI Service and Business Central data](https://learn.microsoft.com/dynamics365/business-central/azure-openai-data): Understand how Azure OpenAI Service processes Business Central data when using Copilot. Learn security, privacy, and compliance aspects.
 - [Bing Search for Copilot features in Business Central (preview)](https://learn.microsoft.com/dynamics365/business-central/ai-search-web-copilot): Learn which Business Central Copilot features use Bing Search and how administrators enable the integration.
 - [Configure Copilot and agent capabilities](https://learn.microsoft.com/dynamics365/business-central/enable-ai): Learn how to control Copilot and agent features in Business Central, including deactivation, user access, and data governance controls.
+  - In the observatory: [Page 5836 "Copilot Marketing Text"](../../../objects/page/5836.md), [Page 6166 "E-Doc. PO Copilot Prop"](../../../objects/page/6166.md), [Page 7250 "Bank Acc. Rec. AI Proposal"](../../../objects/page/7250.md), [Page 7252 "Trans. To GL Acc. AI Proposal"](../../../objects/page/7252.md), [Page 7275 "Sales Line AI Suggestions"](../../../objects/page/7275.md), [Page 7276 "Sales Line AI Suggestions Sub"](../../../objects/page/7276.md)
 - [Data movement across geographies for Business Central Copilot and agent capabilities](https://learn.microsoft.com/dynamics365/business-central/ai-copilot-data-movement): Learn how data that's used in copilot features in Dynamics 365 Business Central moves across geographies where Azure OpenAI Service isn't available by default.
 - [Troubleshoot Copilot and agent capabilities](https://learn.microsoft.com/dynamics365/business-central/ai-copilot-troubleshooting): Learn how to fix common issues that you might encounter while working with Copilot and agent capabilities in Business Central.
 

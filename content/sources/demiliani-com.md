@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 99 posts in the knowledge base, 2025-04-07 to 2026-11-17, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 100 posts in the knowledge base, 2025-04-07 to 2026-12-03, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-18T00:16:36.082Z"
+  at: "2026-12-04T00:17:10.168Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 38df54e6df1c3f5299980a0692827dcb387c8fe6a06f754b011edddb5c52c225
+  input_hash: de600024647fa301b2201da3f5a76727390ad518de3676e52d1980a9c1fb1314
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -132,6 +132,7 @@ links:
     - post/demiliani-com/17609
     - post/demiliani-com/17653
     - post/demiliani-com/17696
+    - post/demiliani-com/17710
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -139,19 +140,19 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 99
+item_count: 100
 footprint:
   systems:
     - id: development
-      weight: 79
+      weight: 80
     - id: platform
-      weight: 76
+      weight: 77
     - id: integration
       weight: 69
     - id: administration
       weight: 51
     - id: copilot
-      weight: 43
+      weight: 45
     - id: localization
       weight: 2
   topics:
@@ -186,28 +187,28 @@ footprint:
       weight: 1
     - id: codeunit AOAI Operation Response
       weight: 1
+    - id: codeunit AOAI Token
+      weight: 1
     - id: codeunit AzureOpenAI
+      weight: 1
+    - id: codeunit Copilot Notifications
+      weight: 1
+    - id: codeunit Copilot Quota
+      weight: 1
+    - id: codeunit Copilot Quota Impl.
       weight: 1
     - id: codeunit File Management
       weight: 1
     - id: codeunit Memory Mapped File
       weight: 1
-    - id: codeunit Parallel Session Management
-      weight: 1
-    - id: codeunit PDF Document
-      weight: 1
-    - id: codeunit Queued Export Worker Bad
-      weight: 1
-    - id: codeunit Queued Export Worker Good
-      weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-11-17"
+last_item: "2026-12-03"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 99 posts in the knowledge base, 2025-04-07 to 2026-11-17, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 100 posts in the knowledge base, 2025-04-07 to 2026-12-03, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -215,18 +216,18 @@ last_item: "2026-11-17"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (79) | performance (13) | api Dynamics 365 Business Central connector (1) |
-| platform (76) | security (13) | codeunit Agent (1) |
+| development (80) | performance (13) | api Dynamics 365 Business Central connector (1) |
+| platform (77) | security (13) | codeunit Agent (1) |
 | integration (69) | al development (11) | codeunit AOAI Chat Completion Params (1) |
 | administration (51) | agents (7) | codeunit AOAI Chat Messages (1) |
-| copilot (43) | on-premises (7) | codeunit AOAI Operation Response (1) |
-| localization (2) | ai agents (6) | codeunit AzureOpenAI (1) |
-|  | automation (6) | codeunit File Management (1) |
-|  | azure logic apps (6) | codeunit Memory Mapped File (1) |
-|  | governance (6) | codeunit Parallel Session Management (1) |
-|  | infrastructure (6) | codeunit PDF Document (1) |
-|  |  | codeunit Queued Export Worker Bad (1) |
-|  |  | codeunit Queued Export Worker Good (1) |
+| copilot (45) | on-premises (7) | codeunit AOAI Operation Response (1) |
+| localization (2) | ai agents (6) | codeunit AOAI Token (1) |
+|  | automation (6) | codeunit AzureOpenAI (1) |
+|  | azure logic apps (6) | codeunit Copilot Notifications (1) |
+|  | governance (6) | codeunit Copilot Quota (1) |
+|  | infrastructure (6) | codeunit Copilot Quota Impl. (1) |
+|  |  | codeunit File Management (1) |
+|  |  | codeunit Memory Mapped File (1) |
 
 ## Flight path
 
@@ -238,10 +239,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: ************ 12
+- 2026-Q4: ************* 13
 
 ## Most recent
 
+- [Copilot Quota and AI consumption in Business Central.](../posts/demiliani-com/17710.md) (2026-12-03)
 - [YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.](../posts/demiliani-com/17696.md) (2026-11-17)
 - [Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.](../posts/demiliani-com/17653.md) (2026-11-16)
 - [AI and prompt injections: the invoice that approves itself.](../posts/demiliani-com/17609.md) (2026-11-13)
@@ -261,6 +263,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: locking down IsolatedStorage reads.](../posts/demiliani-com/15914.md) (2026-09-14)
 - [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../posts/demiliani-com/15895.md) (2026-09-10)
 - [Dynamics 365 Business Central: automatic .NET runtime acquisition on AL Language Extension.](../posts/demiliani-com/14222.md) (2026-09-07)
-- [Why your Business Central job queue needs idempotent external effects when integrating external systems.](../posts/demiliani-com/14203.md) (2026-09-01)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -2,7 +2,7 @@
 id: source/thinkaboutit-be
 type: source
 title: think about IT - Steven Renders
-summary: "think about IT - Steven Renders (Steven Renders): 73 posts in the knowledge base, 2025-07-31 to 2026-11-30, mostly about development, copilot, reporting."
+summary: "think about IT - Steven Renders (Steven Renders): 74 posts in the knowledge base, 2025-07-31 to 2026-12-03, mostly about development, copilot, reporting."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-04T00:17:10.168Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: bcca8c670dca91d0a8f25e23e1f0380c83c565aae1cc46f05d87c3a1a1652145
+  input_hash: 99c7fa9efd5d26cb28c61573d32b1cf5f3e690c7734ce656e5742453af2ae66e
 evidence:
   - kind: blog
     url: https://thinkaboutit.be
@@ -106,6 +106,7 @@ links:
     - post/thinkaboutit-be/8400
     - post/thinkaboutit-be/8418
     - post/thinkaboutit-be/8428
+    - post/thinkaboutit-be/8442
   guidelines: []
 source_id: thinkaboutit-be
 kind: blog
@@ -113,7 +114,7 @@ url: https://thinkaboutit.be
 author: Steven Renders
 mvp: false
 full_text: false
-item_count: 73
+item_count: 74
 footprint:
   systems:
     - id: development
@@ -121,10 +122,10 @@ footprint:
     - id: copilot
       weight: 54
     - id: reporting
-      weight: 43
-    - id: administration
-      weight: 24
+      weight: 45
     - id: platform
+      weight: 25
+    - id: administration
       weight: 24
     - id: integration
       weight: 22
@@ -176,12 +177,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-07-31"
-last_item: "2026-11-30"
+last_item: "2026-12-03"
 ---
 
 # think about IT - Steven Renders
 
-> think about IT - Steven Renders (Steven Renders): 73 posts in the knowledge base, 2025-07-31 to 2026-11-30, mostly about development, copilot, reporting.
+> think about IT - Steven Renders (Steven Renders): 74 posts in the knowledge base, 2025-07-31 to 2026-12-03, mostly about development, copilot, reporting.
 
 [https://thinkaboutit.be](https://thinkaboutit.be) · blog · tier community
 
@@ -191,9 +192,9 @@ last_item: "2026-11-30"
 |---|---|---|
 | development (55) | al development (15) | page Customer Ledger Entries (2) |
 | copilot (54) | power bi (11) | codeunit Rest Api Helper (1) |
-| reporting (43) | code generation (8) | codeunit Sales Posting Helper (1) |
-| administration (24) | release wave 2 (8) | codeunit Sales Posting Helper Test (1) |
-| platform (24) | reporting (8) | codeunit Semantic Data Search (1) |
+| reporting (45) | code generation (8) | codeunit Sales Posting Helper (1) |
+| platform (25) | release wave 2 (8) | codeunit Sales Posting Helper Test (1) |
+| administration (24) | reporting (8) | codeunit Semantic Data Search (1) |
 | integration (22) | agents (7) | other Power BI Monitor (1) |
 |  | analytics (6) | other TableExtension 7244 (1) |
 |  | copilot (6) | page Copilot & agent capabilities (1) |
@@ -211,10 +212,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************ 12
 - 2026-Q3: ************* 13
-- 2026-Q4: *************** 15
+- 2026-Q4: **************** 16
 
 ## Most recent
 
+- [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../posts/thinkaboutit-be/8442.md) (2026-12-03)
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../posts/thinkaboutit-be/8428.md) (2026-11-30)
 - [Business Central 29: What’s New in Page Scripting?](../posts/thinkaboutit-be/8418.md) (2026-11-24)
 - [Business Central 29: What’s New in the MCP Server?](../posts/thinkaboutit-be/8400.md) (2026-11-14)
@@ -234,6 +236,5 @@ Items per quarter, oldest first:
 - [Quick Tip: What’s in Business Central Update 28.5?](../posts/thinkaboutit-be/8204.md) (2026-09-28)
 - [Choosing a Language Model for AL Development in VS Code](../posts/thinkaboutit-be/8185.md) (2026-09-23)
 - [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../posts/thinkaboutit-be/8170.md) (2026-09-17)
-- [Quick Tip: GitHub Copilot Chat Modes Are Now Agents, and Edit Mode Is Gone](../posts/thinkaboutit-be/8157.md) (2026-09-10)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

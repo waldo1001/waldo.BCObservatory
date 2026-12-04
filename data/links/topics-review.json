@@ -287,142 +287,148 @@
       }
     },
     "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts": {
+      "post/yzhums-com/76205@ee3ec203d4776f87": {
+        "verdict": "keep",
+        "reason": "Covers the new Subtype property for Word layouts, which is a layout development feature.",
+        "at": "2026-12-04T01:06:07.066Z",
+        "v": 2
+      },
       "post/yzhums-com/76231@1b4cbf7d4625abc9": {
         "verdict": "keep",
-        "reason": "Covers reusable header/footer Word layouts for document reports, which is part of layout development.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Covers reusable header/footer layouts and Body subtype Word layouts, which are part of layout design.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "post/yzhums-com/76763@364a862f2a91ff4e": {
         "verdict": "keep",
-        "reason": "Shows copying and then customizing report layouts, which is directly about layouts.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Shows how to copy and then customize report layouts, which works with the layouts this section documents.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/-vdhfNMNZQk@bbe7afb04c2ac108": {
         "verdict": "keep",
-        "reason": "Shows composite document layouts: body, theme and header-footer layouts.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Demonstrates composite document layouts with body, theme and header-footer layouts.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/1ft4o9lQzsU@192ca45ee4d2d928": {
         "verdict": "keep",
-        "reason": "A detailed walkthrough of building Excel report layouts.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Covers building Excel report layouts in depth, including the data contract and refreshable layouts.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/BofJJPqgrTI@4894d7fc955b1107": {
         "verdict": "keep",
-        "reason": "Covers developer features for Excel layouts, such as translation and metadata worksheets.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Covers Excel layout features for developers, including translatable layouts and metadata worksheets.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/fy96_jdL1PQ@1467539de0fc2f62": {
         "verdict": "keep",
-        "reason": "Discusses Word, Excel and RDLC layouts and reports with multiple layouts, alongside Power BI.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Discusses Word, Excel and RDLC report layouts and having multiple layouts per report.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/hn92Al_x-s8@0b8efc57607d6620": {
         "verdict": "keep",
-        "reason": "Covers developer features for report layouts: schema export, blank layouts and layout properties.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Covers new report layout developer features: schema export, blank layouts and lifecycle telemetry.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
         "verdict": "drop",
-        "reason": "Mainly about customer onboarding; Excel layouts get only a passing mention.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Its subject is customer onboarding and profiling; Excel layouts get only a passing mention.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/vLcb31rfZ48@dc7434b09f901ead": {
         "verdict": "keep",
-        "reason": "Shows the Word add-in data picker used to design Word layouts.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Demonstrates the Word add-in data picker for designing Word report layouts.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/XLUAuUWtJDw@58e19e4f16f34241": {
         "verdict": "keep",
-        "reason": "Shows design controls and themes in the Word add-in for document layouts.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Shows the Word add-in design controls, themes and header-footer templates for document layouts.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "video/z7UTBiCNOo8@4dd7107140d29097": {
         "verdict": "keep",
-        "reason": "Covers Excel layouts for built-in reports and customizing them in Excel.",
-        "at": "2026-11-30T00:45:52.767Z",
+        "reason": "Covers Excel layouts for built-in reports and customizing reports in Excel.",
+        "at": "2026-12-04T01:06:07.066Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2271@de7854386541a124": {
         "verdict": "keep",
-        "reason": "Explains RDLC layout fundamentals and editing layouts with Report Builder.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Explains RDLC layouts and editing them with Report Builder, which is core to developing report layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/miljan-rs/698@bec4356f9f787950": {
         "verdict": "keep",
-        "reason": "Covers page break design in Word report layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Covers how to design page breaks in Word report layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@9e099687770af155": {
         "verdict": "keep",
-        "reason": "Walks through building composite Word layouts in UI and AL.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Walks through composite Word layouts, including the AL Subtype, HeaderFooterPart and ThemePart properties.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
         "verdict": "keep",
-        "reason": "Covers Word add-in data picker and table builder for authoring layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Covers the Word add-in data picker and Table Builder used to author report layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/thinkaboutit-be/7920@5794d3d99a4f73cf": {
         "verdict": "drop",
-        "reason": "General release roundup; its only layout point is admin approval status, not layout development.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "A release roundup about the Expense Agent and other features; its only layout point is about managing layout statuses, not developing layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/thinkaboutit-be/8096@af9a75e67b746936": {
         "verdict": "keep",
-        "reason": "Advises on using the Word add-in data picker to build Word layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Advises using the Word add-in data picker instead of XML mapping when building Word layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/thinkaboutit-be/8250@4d0d426b1ccd0819": {
         "verdict": "keep",
-        "reason": "Introduces composite Word document layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Introduces composite Word document layouts built from body, theme and header/footer parts.",
+        "at": "2026-12-04T01:06:08.172Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8442@d7e483a2c9994928": {
+        "verdict": "keep",
+        "reason": "Troubleshoots an error when editing standard Word report layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/yzhums-com/69019@2093bd6814c10a11": {
         "verdict": "drop",
-        "reason": "About the OnPreRendering trigger for PDF password protection, not layout design.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "About PDF password protection through the OnPreRendering trigger, not about designing layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/yzhums-com/69812@42a528337b3e1020": {
         "verdict": "drop",
-        "reason": "About viewing Excel output via OneDrive setup rather than developing layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "About viewing Excel report output through the OneDrive setting, not about developing layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/yzhums-com/69896@8073357e89ccd37f": {
         "verdict": "drop",
-        "reason": "About adding notes data via report extension dataset, which the dataset sibling covers better.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "About getting Notes data into a report extension, which belongs to the sibling report datasets section.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       },
       "post/yzhums-com/76147@b9cb3ba829ead137": {
         "verdict": "keep",
-        "reason": "Covers report themes as part of composite Word layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
-        "v": 2
-      },
-      "post/yzhums-com/76205@ee3ec203d4776f87": {
-        "verdict": "keep",
-        "reason": "Explains the Subtype property on Word layouts.",
-        "at": "2026-11-30T00:45:55.431Z",
+        "reason": "Covers report themes and the layout Subtype values used for composite Word layouts.",
+        "at": "2026-12-04T01:06:08.172Z",
         "v": 2
       }
     },
@@ -601,26 +607,32 @@
     "topic/business-central/business-functionality/company-hub": {
       "post/yzhums-com/67552@5304e8f8f52bdbb4": {
         "verdict": "drop",
-        "reason": "Covers reading the Essential/Premium experience tier in AL, which the Company hub section doesn't document.",
-        "at": "2026-11-30T15:05:37.945Z",
+        "reason": "Covers experience tier and application area code, which the Company hub section does not document.",
+        "at": "2026-12-04T01:06:04.280Z",
         "v": 2
       },
       "post/yzhums-com/72442@edeeee96ec78d033": {
         "verdict": "keep",
-        "reason": "Covers switching between and viewing companies across environments, which is close to Company hub's multi-company overview.",
-        "at": "2026-11-30T15:05:37.945Z",
+        "reason": "Covers switching and viewing companies across environments, which is closely tied to what Company hub is for.",
+        "at": "2026-12-04T01:06:04.280Z",
         "v": 2
       },
       "video/6sH2u4jt-ow@2e781b393d46c355": {
         "verdict": "drop",
-        "reason": "Covers external storage for document attachments, which has nothing to do with the Company hub.",
-        "at": "2026-11-30T15:05:37.945Z",
+        "reason": "External storage for document attachments is not part of Company hub.",
+        "at": "2026-12-04T01:06:04.280Z",
+        "v": 2
+      },
+      "video/7SezOKelI7k@cc2451fc3ee80d58": {
+        "verdict": "drop",
+        "reason": "Autofill/auto paste is a general interface feature, not Company hub.",
+        "at": "2026-12-04T01:06:04.280Z",
         "v": 2
       },
       "video/zE6uElxwSMQ@b35ccf51beb5ecf7": {
         "verdict": "drop",
-        "reason": "A customer story about booking and scheduling that doesn't cover the Company hub.",
-        "at": "2026-11-30T15:05:37.945Z",
+        "reason": "Customer story about booking management and moving to the cloud, unrelated to Company hub.",
+        "at": "2026-12-04T01:06:04.280Z",
         "v": 2
       }
     },
@@ -3976,20 +3988,26 @@
     "topic/business-central/copilot-and-agent-capabilities/autofill-preview": {
       "post/yzhums-com/68043@cf3e349c422a427e": {
         "verdict": "keep",
-        "reason": "The post covers Copilot autofill of contact details through web search, which is part of the Autofill feature this section documents.",
-        "at": "2026-11-30T15:02:54.836Z",
+        "reason": "It covers Copilot autofill of contact details through web search, which is part of the Autofill feature.",
+        "at": "2026-12-04T01:06:07.207Z",
+        "v": 2
+      },
+      "post/yzhums-com/77758@c057cb7a6e5fec99": {
+        "verdict": "keep",
+        "reason": "Auto paste is an enhancement to Autofill Fields with Copilot, the feature this section documents.",
+        "at": "2026-12-04T01:06:07.207Z",
         "v": 2
       },
       "video/PB2ZG8fM3EE@5e64bc0343800835": {
         "verdict": "keep",
-        "reason": "The video demonstrates Copilot autofill on card and document pages, which is exactly the Autofill feature.",
-        "at": "2026-11-30T15:02:54.836Z",
+        "reason": "It demonstrates Autofill Fields with Copilot directly, including suggestions, shortcuts and web search.",
+        "at": "2026-12-04T01:06:07.207Z",
         "v": 2
       },
       "video/SH4Ffukj3P4@f7384a5f67091a75": {
         "verdict": "keep",
-        "reason": "The video shows Copilot autofill of contact details with Bing search, which is part of the Autofill feature.",
-        "at": "2026-11-30T15:02:54.836Z",
+        "reason": "It demonstrates Copilot Autofill of contact details, including how to enable Bing search.",
+        "at": "2026-12-04T01:06:07.207Z",
         "v": 2
       }
     },
@@ -8276,230 +8294,242 @@
     "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts": {
       "post/aardvarklabs-blog/1824@a2915d8ef8687e99": {
         "verdict": "keep",
-        "reason": "Shows how to build an Excel layout report and upload the customized layout, which is one of the layout types this section documents.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Shows how to build an Excel layout for a report and upload it, which is part of report layouts.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2107@7e7622566e2b12cf": {
         "verdict": "keep",
-        "reason": "Covers creating Word report layouts with the DefaultLayout and WordLayout properties and XML mapping, which this section documents.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Covers Word layouts: the DefaultLayout and WordLayout properties and XML mapping.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2196@7e25b617b4b406aa": {
         "verdict": "keep",
-        "reason": "Explains editing and uploading Word report layouts through the Report Layouts page.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Walks through exporting, editing and uploading Word report layouts.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2271@de7854386541a124": {
         "verdict": "keep",
-        "reason": "Explains RDLC layouts and how to edit them, one of the layout types this section documents.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Explains RDLC layouts and how to edit them, and compares them with Word and Excel layouts.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3544@a54ef864e981de53": {
         "verdict": "keep",
-        "reason": "Covers lifecycle statuses for report layouts, part of managing the layouts this section documents.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Covers the new statuses for managing report layout versions on the Report Layouts page.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/04/bc-word-layout-mcp-introduction/@16eedde4210d9025": {
         "verdict": "keep",
-        "reason": "Introduces a tool for editing, checking and previewing Word report layouts, so it works with what this section documents.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Introduces a tool that edits and validates Word report layouts.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/@99482879dddcf915": {
         "verdict": "keep",
-        "reason": "Walks through building a Word layout with field binding and repeating tables using that tool.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Builds a custom Word layout bound to a report dataset, using a tool that works on layouts.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/24/bc-word-layout-mcp-totals-and-page-numbers/@6f4d9028e0b3cc2c": {
         "verdict": "keep",
         "reason": "Shows how to add totals and page numbers to Word report layouts.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/10/18/bc-word-layout-mcp-body-repeaters/@b44487ced9fe0191": {
         "verdict": "keep",
-        "reason": "Covers repeating content in Word layouts for statements and work-description lines, which is Word layout design.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Explains repeating content in Word layouts for statements and work-description lines.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/10/24/bc-word-layout-mcp-formatting-and-templates/@4ed477daee6b09a3": {
         "verdict": "keep",
-        "reason": "Covers formatting Word layouts and reusing an existing Word design while keeping field bindings intact.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Covers formatting Word layouts while keeping their field bindings.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/11/22/bc-word-layout-mcp-2-1-0/@5d01fcf680659c4c": {
         "verdict": "keep",
         "reason": "Covers report themes and theme colours in Word layouts.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/miljan-rs/698@bec4356f9f787950": {
         "verdict": "keep",
-        "reason": "Discusses page breaks in Word layouts and how they compare with RDLC, a layout design topic.",
-        "at": "2026-11-30T15:03:35.251Z",
+        "reason": "Discusses page-break behaviour in Word layouts compared with RDLC.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@9e099687770af155": {
         "verdict": "keep",
-        "reason": "Explains composite Word layouts and their Subtype, HeaderFooterPart and ThemePart properties in AL, which are report layout features.",
-        "at": "2026-11-30T15:03:35.251Z",
-        "v": 2
-      },
-      "post/yzhums-com/74638@3dc144b717cccc50": {
-        "verdict": "keep",
-        "reason": "It explains how to declare layouts in the AL rendering section and keep layout files in source code, which is report layout development.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/75007@6782251d64f09f96": {
-        "verdict": "keep",
-        "reason": "It shows how to export Word, RDLC and Excel layout files to check their fonts, which concerns report layouts directly.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/76367@c5ed89eec67d6a80": {
-        "verdict": "keep",
-        "reason": "It covers the new Company Information dataitem that Word report layouts get automatically.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/76655@7f3cc79e662dcc94": {
-        "verdict": "keep",
-        "reason": "It covers the Hide If Empty and Hide If False conditional visibility controls for Word report layouts.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/76696@99133c573b27fc60": {
-        "verdict": "keep",
-        "reason": "It covers the new Word add-in design components for building report layouts.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/76756@8880c276306723b1": {
-        "verdict": "keep",
-        "reason": "It covers themes, headers, footers and the Body subtype for Word report layouts.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/76763@364a862f2a91ff4e": {
-        "verdict": "keep",
-        "reason": "It covers the four report layout types and copying a layout on the Report Layouts page.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "post/yzhums-com/77038@be016f5dadc0fd79": {
-        "verdict": "keep",
-        "reason": "It covers the removal of legacy Custom Report Layouts and the move to the Report Layouts feature.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "video/2u5_F9Ztt7U@0842f8159c7f6988": {
-        "verdict": "keep",
-        "reason": "Part of the video covers the Word add-in for document reports and lifecycle control for report layouts.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "video/9ZmmQEpPyB4@63379933c2959f13": {
-        "verdict": "keep",
-        "reason": "It shows themeable Word report layouts and watermark support.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "video/V8CSor5qBRE@e2804b6f1dc77109": {
-        "verdict": "keep",
-        "reason": "It covers the Word layout engine and the layout controls available to report developers.",
-        "at": "2026-11-30T15:03:40.168Z",
-        "v": 2
-      },
-      "video/W003w36Isto@26d209fa164e7040": {
-        "verdict": "keep",
-        "reason": "It covers developer report layout features: Excel layout properties, obsoleting layouts in AL, and layout validation.",
-        "at": "2026-11-30T15:03:40.168Z",
+        "reason": "Walks through composite Word layouts and the AL properties Subtype, HeaderFooterPart and ThemePart.",
+        "at": "2026-12-04T01:06:03.061Z",
         "v": 2
       },
       "post/nataliekarolak-com/4179@41859792343e7bbe": {
         "verdict": "keep",
-        "reason": "Part of the release roundup covers composite Word layouts and the Word add-in in the runtime, which is report layout material.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "A broad release roundup, but part of it covers composite Word layouts and the Word add-in for reports.",
+        "at": "2026-12-04T01:06:03.061Z",
+        "v": 2
+      },
+      "post/yzhums-com/75007@6782251d64f09f96": {
+        "verdict": "keep",
+        "reason": "Shows how to export Word, RDLC and Excel layout files and covers which fonts layouts can use, both of which belong to report layouts.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/76367@c5ed89eec67d6a80": {
+        "verdict": "keep",
+        "reason": "Covers the new Company Information dataitem that Word layouts now get automatically, a change to report layout development.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/76655@7f3cc79e662dcc94": {
+        "verdict": "keep",
+        "reason": "Covers the new show/hide controls in Word layouts, which are part of designing a layout.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/76696@99133c573b27fc60": {
+        "verdict": "keep",
+        "reason": "Covers the new Word add-in components that speed up building Word report layouts.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/76756@8880c276306723b1": {
+        "verdict": "keep",
+        "reason": "Covers themes, headers and footers, and the Body layout subtype for Word layouts.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/76763@364a862f2a91ff4e": {
+        "verdict": "keep",
+        "reason": "Shows how to copy a layout and lists the four layout types: Word, RDLC, Excel and External.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/77038@be016f5dadc0fd79": {
+        "verdict": "keep",
+        "reason": "Covers the removal of the old Custom Report Layouts page and moving existing layouts to the newer Report Layouts feature.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "post/yzhums-com/77717@21fcdd56f2d1fb50": {
+        "verdict": "drop",
+        "reason": "Its subject is a Sales & Receivables Setup field for logo position, not how report layouts are built.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "video/2u5_F9Ztt7U@0842f8159c7f6988": {
+        "verdict": "keep",
+        "reason": "Includes the Word add-in update for document reports and a new feature for controlling the lifecycle of report layouts.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "video/9ZmmQEpPyB4@63379933c2959f13": {
+        "verdict": "keep",
+        "reason": "Shows themeable Word layouts and watermark support in report layouts.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "video/V8CSor5qBRE@e2804b6f1dc77109": {
+        "verdict": "keep",
+        "reason": "Covers the Word layout engine and its layout controls for developers.",
+        "at": "2026-12-04T01:06:05.890Z",
+        "v": 2
+      },
+      "video/W003w36Isto@26d209fa164e7040": {
+        "verdict": "keep",
+        "reason": "Covers developer changes to layouts: Excel layout properties, marking layouts obsolete in AL, layout validation, and Word layout metadata.",
+        "at": "2026-12-04T01:06:05.890Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-67-reset-page-number-in-rdlc/@8999d843a3c1fbe8": {
         "verdict": "keep",
-        "reason": "Shows how to set page numbering in an RDLC report layout design.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Covers an RDLC layout design property (ResetPageNumber), which is part of authoring report layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-76-barcode-fonts-in-rdl/@294934c7c4417e96": {
         "verdict": "keep",
-        "reason": "Shows how to set up barcode fonts in RDLC layouts, a practical layout design technique.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Shows how to set barcode fonts in RDL layout text boxes, a practical RDLC layout design technique.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/9051@471c2be7ed7387ba": {
         "verdict": "keep",
-        "reason": "Walks through importing, updating and editing Word layouts on the Report Layouts page.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Walks through building Business Central Word layouts by importing, exporting and mapping fields, which is Word layout work.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thinkaboutit-be/7181@719b2559a0395732": {
         "verdict": "keep",
-        "reason": "Covers how to choose between Word, RDLC and Excel layout types and how to design them.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Discusses choosing between Word, RDLC and Excel layouts and how layouts relate to datasets.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thinkaboutit-be/7266@0e18471063e5538b": {
         "verdict": "keep",
-        "reason": "Covers an EnableHyperlinks requirement for RDLC layouts and a workaround.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Covers the hyperlink requirement for RDLC layouts and a workaround for report extension layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thinkaboutit-be/7750@935c301db7e184b7": {
         "verdict": "keep",
-        "reason": "Explains how to design Word report layouts with the Word add-in.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Explains the Word add-in used to design Word report layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thinkaboutit-be/8096@af9a75e67b746936": {
         "verdict": "keep",
-        "reason": "Covers how fields get mapped into Word layouts and recommends the add-in data picker.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Recommends the Word add-in data picker for mapping fields in Word layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thinkaboutit-be/8272@dc891335971dc49b": {
         "verdict": "keep",
-        "reason": "Covers how layout lifecycle management now extends to layouts that Microsoft and extensions provide.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Covers lifecycle management for layouts from Microsoft and extensions, which affects layouts developers ship.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/thinkaboutit-be/8291@1316b1e71d5faae1": {
         "verdict": "keep",
-        "reason": "Covers new Word add-in features for building Word report layouts.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Describes new Word add-in features for building Word report layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8442@d7e483a2c9994928": {
+        "verdict": "keep",
+        "reason": "Troubleshoots an editing error caused by external template references in Word layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/yzhums-com/67838@978efbe248a7a3c4": {
         "verdict": "keep",
-        "reason": "Covers new metadata fields in Excel layout templates.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Describes new metadata fields in Excel layout templates.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/yzhums-com/67892@ce42afd8813c3135": {
         "verdict": "keep",
-        "reason": "Covers the Word add-in data picker for adding fields to report layouts.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Covers the Word add-in data picker for adding dataset fields to Word report layouts.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       },
       "post/yzhums-com/72933@4d23ab5425b8403d": {
         "verdict": "keep",
-        "reason": "Covers report layout statuses that control which layouts users can select.",
-        "at": "2026-11-30T15:03:40.308Z",
+        "reason": "Covers layout status lifecycle on report layouts; it overlaps with user docs but is still layout-related.",
+        "at": "2026-12-04T01:06:08.652Z",
+        "v": 2
+      },
+      "post/yzhums-com/74638@3dc144b717cccc50": {
+        "verdict": "keep",
+        "reason": "Explains using the rendering section to include layout files in report extensions, which is core to layout development.",
+        "at": "2026-12-04T01:06:08.652Z",
         "v": 2
       }
     },

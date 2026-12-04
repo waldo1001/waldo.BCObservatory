@@ -2398,10 +2398,10 @@
     "docs/learn-devitpro/dev-itpro/ai/ai-agent-models.md": {
       "kind": "doc",
       "key": "docs/learn-devitpro/dev-itpro/ai/ai-agent-models.md",
-      "hash": "93a7f39df333f27440c1091fa6a4c50c185d88e2e8e8431c6e68eb219ca3f24a",
+      "hash": "6e13ceb0c6ec7eeb00d89d6a17454f6074be2d297e366c37094f62ced75b375b",
       "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models",
       "title": "AI Models for Agents (preview)",
-      "at": "2026-11-30T14:54:56.327Z",
+      "at": "2026-12-04T01:03:49.194Z",
       "matches": []
     },
     "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-configuration.md": {
@@ -3829,14 +3829,14 @@
     "docs/learn-devitpro/dev-itpro/developer/ai-dev-tools-resources.md": {
       "kind": "doc",
       "key": "docs/learn-devitpro/dev-itpro/developer/ai-dev-tools-resources.md",
-      "hash": "7bc991df0fa7b40c3796734920351edd70e6cb682087ab2c0035e833731ca81a",
+      "hash": "42c5d7d1d5305c0f7cf99c0d314a01d9be01337e92bdb3524ba71d2762d7d184",
       "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources",
       "title": "Business Central AI Resources for Copilot Development",
-      "at": "2026-11-30T14:54:56.340Z",
+      "at": "2026-12-04T01:03:49.194Z",
       "matches": [
         {
           "roadmap_id": "577820",
-          "quote": "Microsoft-managed Azure OpenAI resources; GPT-4.1 and GPT-4.1-mini models; Consumption-based customer billing"
+          "quote": "Microsoft-managed Azure OpenAI resources; GPT-5.6-Ceres model support; Consumption-based customer billing"
         }
       ]
     },
@@ -8525,10 +8525,10 @@
     "docs/learn-devitpro/dev-itpro/developer/readiness/readiness-ready-to-go.md": {
       "kind": "doc",
       "key": "docs/learn-devitpro/dev-itpro/developer/readiness/readiness-ready-to-go.md",
-      "hash": "a800a7cee61696ad65df7446e3e34e25b5bd67e635d89af6ab33c9b1bb50178b",
+      "hash": "86c529a480dc9eb28773b48c3f1705e53838db76a0a86d8eaaa2985f46c58c70",
       "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go",
       "title": "Resources for partners",
-      "at": "2026-11-30T14:54:55.895Z",
+      "at": "2026-12-04T01:03:46.719Z",
       "matches": []
     },
     "docs/learn-devitpro/dev-itpro/developer/readiness/readiness-viva-engage-partners.md": {
@@ -14743,16 +14743,11 @@
     "docs/learn-smb-docs/business-central/enable-ai.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/enable-ai.md",
-      "hash": "09e2b1ef588fec9a07f6c78d58be3d6aa0724054995bd15063a925b5fc0dcbed",
+      "hash": "d4d562aba828e743b11f76e237d4100a02529f37373d14f29b80f0559da7df41",
       "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
       "title": "Configure Copilot and agent capabilities",
-      "at": "2026-11-30T14:54:56.356Z",
-      "matches": [
-        {
-          "roadmap_id": "573362",
-          "quote": "Administrators configure and control Copilot and agent capabilities in Business Central"
-        }
-      ]
+      "at": "2026-12-04T01:03:49.194Z",
+      "matches": []
     },
     "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md": {
       "kind": "doc",

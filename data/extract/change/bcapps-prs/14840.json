@@ -8,13 +8,12 @@
   ],
   "summary": "String field filtering in the Create Expense GL Account codeunit was updated to use safer filtering methods to fix a known issue.",
   "key_points": [
-    "Modified string field filtering logic in codeunit 6971",
-    "Applied safer filtering approach to prevent filtering issues",
-    "Fixes failing existing tests",
-    "Part of BC29 release cycle"
+    "Changed string field filtering in codeunit 6971 Create Expense GL Account to a safer approach",
+    "Part of the Expense Agent app on BC29",
+    "Intended to make existing failing tests pass"
   ],
   "change_kind": "fix",
-  "behavior_change": false,
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

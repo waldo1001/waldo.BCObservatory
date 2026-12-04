@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-04T01:08:31.569Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -120,6 +120,7 @@ links:
     - post/thinkaboutit-be/7813
     - post/thinkaboutit-be/8096
     - post/thinkaboutit-be/8250
+    - post/thinkaboutit-be/8442
     - post/yzhums-com/76147
     - post/yzhums-com/76205
     - post/yzhums-com/76231
@@ -136,7 +137,7 @@ coverage:
   learn: 9
   code: 7
   video: 8
-  blog: 10
+  blog: 11
   guideline: 0
 bc_forms:
   - 9650
@@ -197,6 +198,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "table builder for layouts; lifecycle status management for user-defined layouts"
 - [Quick Tip: It’s Time to Move to the Word Add-in Data Picker](../../../../posts/thinkaboutit-be/8096.md) (community post): "New fields inserted via the XML Mapping pane stopped mapping correctly in August 2026"
 - [Business Central 29: Introducing Composite Document Layouts](../../../../posts/thinkaboutit-be/8250.md) (community post): "Composite Document Layouts, a modular approach to Word document layouts"
+- [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../../posts/thinkaboutit-be/8442.md) (community post): "Editing standard Word layouts for reports in Business Central 29 and 29.1 can fail"
 - [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../posts/yzhums-com/76147.md) (community post): "Brand document reports with composable layout themes"
 - [Business Central 2026 release wave 2 (BC29): Report layout subtype on Word layouts](../../../../posts/yzhums-com/76205.md) (community post): "Word layout report design introduces a new Subtype property"
 - [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../posts/yzhums-com/76231.md) (community post): "reuse and apply consistent header/footer layouts across document reports"
