@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14840,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14840",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-03T08:34:50Z",
+  "merge_commit_sha": "3e8870781668b0eca2098e844e56ca271b3b2934",
+  "author": "BardurKnudsen",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+  "body_hash": "f18a97d62a6d31ed8dea475dcf8ee64d6ed428a453fd76d9555222079405ec54",
+  "fixes_issues": [],
+  "work_items": [
+    660990
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/CreateExpenseGLAccount.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 4,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 2,
+    "deletions": 4,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/CreateExpenseGLAccount.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6971",
+        "type": "codeunit",
+        "id": 6971,
+        "name": "Create Expense GL Account",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6971"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

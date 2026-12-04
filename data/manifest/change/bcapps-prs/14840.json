@@ -6,10 +6,35 @@
   "title": "Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
   "url": "https://github.com/microsoft/BCApps/pull/14840",
   "published_at": "2026-12-03T08:34:50Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:19:15.221Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:19:31.194Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003009
+    },
+    "linked": {
+      "at": "2026-12-04T00:19:34.918Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9"
+    },
+    "published": {
+      "at": "2026-12-04T00:19:34.926Z",
+      "path": "content/changes/bcapps/14840.md"
     }
   },
   "input_hash": "3e8870781668b0eca2098e844e56ca271b3b2934:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 660990 29x nav track translation update autodetected"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1f6083bc0057508d8bf965a385c5a2abee4d1008b36c35ba9a5d2656659e90c8"
 }

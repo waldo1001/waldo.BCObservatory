@@ -6,10 +6,35 @@
   "title": "Fix report filename pattern identity metadata (AB#661303)",
   "url": "https://github.com/microsoft/BCApps/pull/14812",
   "published_at": "2026-12-03T11:25:19Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:18:55.827Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:19:02.371Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004178
+    },
+    "linked": {
+      "at": "2026-12-04T00:19:02.635Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:19:02.644Z",
+      "path": "content/changes/bcapps/14812.md"
     }
   },
   "input_hash": "2b642b1e3de56c5849d7c7b18279484ef722e0f7:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "fix report filename pattern identity metadata ab 661303"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "cb62be119802c71f0c4e1982b57cfecb6ef71c1a68c0391acc8d828c898191ac"
 }

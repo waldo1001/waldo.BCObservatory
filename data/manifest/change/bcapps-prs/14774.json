@@ -6,10 +6,35 @@
   "title": "[29x]Track failed BCApps validation",
   "url": "https://github.com/microsoft/BCApps/pull/14774",
   "published_at": "2026-12-03T08:34:54Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:19:10.103Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 2,
+      "objects": 1,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-04T00:19:16.072Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003502
+    },
+    "linked": {
+      "at": "2026-12-04T00:19:16.357Z",
+      "objects": 1,
+      "unjoined": 1,
+      "commit": "1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9"
+    },
+    "published": {
+      "at": "2026-12-04T00:19:16.368Z",
+      "path": "content/changes/bcapps/14774.md"
     }
   },
   "input_hash": "2e0c0698dad238704f3eed59f8b83542aefac721:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "29x track failed bcapps validation"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4a817dd0d4ed78082edabf32c134237bed68cff0f6679e60e20f04ff39559afc"
 }

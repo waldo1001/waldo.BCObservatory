@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14774",
+  "number": 14774,
+  "title": "[29x]Track failed BCApps validation",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Purchase allocation account management tests were added to track and validate failed BCApps validation scenarios across multiple localization layers.",
+  "key_points": [
+    "Added E2E tests for purchase allocation account functionality in IT, NL, NO, and W1 localization layers",
+    "Extended existing test coverage in AllocAccPurchE2ETests codeunit",
+    "Minor adjustments to Purchase Allocation Account Management codeunit logic",
+    "Addresses failed validation tracking for purchase allocation scenarios",
+    "Tests ensure consistent allocation account behavior across regions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "finance"
+  ],
+  "quote": "Track failed BCApps validation",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003502,
+    "changes_in_call": 1
+  }
+}

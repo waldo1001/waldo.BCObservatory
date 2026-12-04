@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14687",
+  "number": 14687,
+  "title": "[Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with \"External Document No. must have a value\" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and  Posted Credit Memo Nos. has the same code",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Fixed an issue where correcting or canceling a posted purchase invoice failed with an external document number validation error when specific setup conditions were met, by ensuring the vendor reference is preserved during the correction process.",
+  "key_points": [
+    "Corrective credit memo header is now saved immediately after vendor reference assignment",
+    "Prevents loss of vendor reference during invoice discount calculation",
+    "Fixes both Correct and Cancel operations on posted purchase invoices",
+    "Regression tests added for matching and different number series scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": "Save the corrective credit memo header immediately after assigning its vendor reference using PurchaseHeader.Modify()",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003872,
+    "changes_in_call": 1
+  }
+}

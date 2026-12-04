@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14613",
+  "number": 14613,
+  "title": "Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing",
+    "inventory"
+  ],
+  "summary": "Fixed purchase invoice posting when matched to only some lines of a purchase order with Receipt on Invoice. The fix ensures that only matched order lines are received during invoice posting, while unmatched lines retain their quantity to receive for later invoicing.",
+  "key_points": [
+    "Sets Qty. to Receive to 0 on unmatched order lines before auto-posting receipt, then restores it afterward",
+    "CheckMatchedOrderLine now only errors for Receipt on Invoice lines that would actually be received",
+    "Receipt on Invoice is blocked on inventory items at locations requiring warehouse receipts",
+    "Unmatched order lines without Receipt on Invoice are no longer auto-received",
+    "Receipt on Invoice feature telemetry is logged only when an order is actually auto-received"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "warehouse"
+  ],
+  "quote": "posting a purchase invoice that is matched to only some lines of a purchase order failed",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005065,
+    "changes_in_call": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14812",
+  "number": 14812,
+  "title": "Fix report filename pattern identity metadata (AB#661303)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "Table 8125 Report Filename Pattern now includes identity metadata with DataCaptionFields and FieldGroups to provide descriptive display for metadata-driven consumers like Copilot Change Log.",
+  "key_points": [
+    "Added DataCaptionFields set to File Name Pattern field",
+    "Added DropDown and Brick field groups containing File Name Pattern, Report ID, Table No., and Language Code",
+    "Improves display of report filename pattern records in metadata-driven interfaces",
+    "Only metadata changes; keys, fields, and procedures unchanged",
+    "No FlowFields or page changes required"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Table 8125 Report Filename Pattern uses an auto-incrementing Entry No. key but supplied no descriptive identity or summary metadata.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004178,
+    "changes_in_call": 1
+  }
+}

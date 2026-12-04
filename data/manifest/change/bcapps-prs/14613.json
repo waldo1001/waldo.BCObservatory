@@ -6,10 +6,35 @@
   "title": "Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails",
   "url": "https://github.com/microsoft/BCApps/pull/14613",
   "published_at": "2026-12-03T12:03:26Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:18:57.149Z",
+      "change_class": "code",
+      "files": 17,
+      "al": 15,
+      "objects": 15,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:19:03.783Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005065
+    },
+    "linked": {
+      "at": "2026-12-04T00:19:04.005Z",
+      "objects": 15,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:19:04.014Z",
+      "path": "content/changes/bcapps/14613.md"
     }
   },
   "input_hash": "31b8c599e78a8f8a3f733f664a82a8c8d9f2d24b:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "receipt on invoice posting an invoice matched to only some lines of a purchase order fails"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3ba7db68028ffdfd39fe2458377b669d02274bb0bd901071bade71229d078945"
 }

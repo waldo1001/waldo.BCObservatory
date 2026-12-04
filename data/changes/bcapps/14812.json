@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14812,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14812",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-03T11:25:19Z",
+  "merge_commit_sha": "2b642b1e3de56c5849d7c7b18279484ef722e0f7",
+  "author": "gggdttt",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Fix report filename pattern identity metadata (AB#661303)",
+  "body_hash": "9eec65d3180cb2d4c122646610ec1cdbb503f5302d77f6519022ffb7d7b5d49b",
+  "fixes_issues": [],
+  "work_items": [
+    661303
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/App/src/table/ReportFilenamePattern.Table.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 11,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/table/ReportFilenamePattern.Table.al",
+        "status": "modified",
+        "key": "table/8125",
+        "type": "table",
+        "id": 8125,
+        "name": "Report Filename Pattern",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "table/8125"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "platform"
+  ],
+  "apps": [
+    "ReportFilenameManager"
+  ]
+}

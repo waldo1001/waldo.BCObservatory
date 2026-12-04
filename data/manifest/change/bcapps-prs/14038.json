@@ -6,7 +6,7 @@
   "title": "Reference repository actions locally instead of @main",
   "url": "https://github.com/microsoft/BCApps/pull/14038",
   "published_at": "2026-12-03T10:01:44Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
@@ -31,5 +31,8 @@
     ],
     "community_contribution": false,
     "title_key": "reference repository actions locally instead of main"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-04T00:19:04.905Z",
+  "retry_after": null
 }

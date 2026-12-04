@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14840",
+  "number": 14840,
+  "title": "Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "String field filtering in the Create Expense GL Account codeunit was updated to use safer filtering methods to fix a known issue.",
+  "key_points": [
+    "Modified string field filtering logic in codeunit 6971",
+    "Applied safer filtering approach to prevent filtering issues",
+    "Fixes failing existing tests",
+    "Part of BC29 release cycle"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Changed to safer filtering of string fields",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003009,
+    "changes_in_call": 1
+  }
+}

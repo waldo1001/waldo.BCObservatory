@@ -6,10 +6,35 @@
   "title": "[Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with \"External Document No. must have a value\" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and  Posted Credit Memo Nos. has the same code",
   "url": "https://github.com/microsoft/BCApps/pull/14687",
   "published_at": "2026-12-03T13:03:37Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:18:49.368Z",
+      "change_class": "code",
+      "files": 11,
+      "al": 4,
+      "objects": 3,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-04T00:18:54.841Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003872
+    },
+    "linked": {
+      "at": "2026-12-04T00:18:55.114Z",
+      "objects": 3,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:18:55.123Z",
+      "path": "content/changes/bcapps/14687.md"
     }
   },
   "input_hash": "c7b6ce79a4e114de2261e83fd8bbf10c547a665d:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "all e correct cancel on posted purchase invoice fails with external document no must have a value when ext doc no mandatory and calc inv discount are enabled and credit memo nos and posted credit memo nos has the same code"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2e421e080488b77dc3a536dc7d3482a66bf54aeb21c3662675d0685b6a6ce4e6"
 }

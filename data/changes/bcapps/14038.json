@@ -1,0 +1,42 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14038,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14038",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-03T10:01:44Z",
+  "merge_commit_sha": "cdb0149ff3314f0661a27cb0860df3dab65f9dfd",
+  "author": "mazhelez",
+  "author_type": "User",
+  "labels": [
+    "Build: Automation",
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Reference repository actions locally instead of @main",
+  "body_hash": "7560c0058129a0307b78a875265821c285e81b847ef9b31379d6c45ca9d91d4a",
+  "fixes_issues": [],
+  "work_items": [
+    656028
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 12,
+    "additions": 129,
+    "deletions": 26,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

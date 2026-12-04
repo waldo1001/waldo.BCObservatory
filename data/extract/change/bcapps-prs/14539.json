@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14539",
+  "number": 14539,
+  "title": "[Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Onward WIP shipment now correctly records the destination work center on the source operation's ledger entry when posting subcontracting transfers.",
+  "key_points": [
+    "Fixes incorrect work center assignment in WIP transfers for subcontracting operations",
+    "Destination work center is now recorded on the source operation ledger entry",
+    "Changes affect the codeunit handling WIP posting during onward shipment",
+    "Includes new test coverage for the WIP transfer posting scenario"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003299,
+    "changes_in_call": 1
+  }
+}
