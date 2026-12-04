@@ -2,19 +2,20 @@
   "item_id": "docs/learn-devitpro/dev-itpro/ai/ai-agent-models.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-models",
   "title": "AI Models for Agents (preview)",
-  "blob": "7f390018a42fad77148cf7baead4ec4d08f23624",
-  "summary": "AI models for agents in Business Central preview, covering model selection, availability, lifecycle management, and resolution order for agents created in the design experience or coded in AL.",
+  "blob": "be620d7b6634d9eb7b6e87e2b4b8d2498c22a28c",
+  "summary": "AI Models for Agents explains which AI models are available for agents in Business Central, how to select and manage them, and their lifecycle from preview through retirement. Use this to understand model availability, configure agents with specific models, and handle model updates.",
   "systems": [
     "copilot",
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
     "ai models",
     "agents",
     "model selection",
     "model lifecycle",
-    "preview",
-    "configuration"
+    "gpt-5.6-ceres",
+    "gpt-6-luna"
   ],
   "objects": [
     {
@@ -27,24 +28,25 @@
     }
   ],
   "features": [
-    "model selection",
+    "model selection for agents",
     "auto model selection",
-    "model lifecycle",
     "model resolution",
-    "task-level model",
-    "agent-level model",
-    "default model",
-    "preview stage"
+    "model lifecycle management",
+    "task-level model override",
+    "agent-level model specification",
+    "model availability status"
   ],
-  "versions": [],
+  "versions": [
+    "2026 release wave 2"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01117,
-      "pages_in_call": 3
+      "cost_usd": 0.004339,
+      "pages_in_call": 1
     }
   ]
 }

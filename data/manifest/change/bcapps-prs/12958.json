@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/12958",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Enable Cloud targets for Automatic Account Codes and FA Reports FR tests",
+  "url": "https://github.com/microsoft/BCApps/pull/12958",
+  "published_at": "2026-12-03T15:06:08Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:18:24.630Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:18:30.767Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003868
+    },
+    "linked": {
+      "at": "2026-12-04T00:18:36.929Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:18:36.937Z",
+      "path": "content/changes/bcapps/12958.md"
+    }
+  },
+  "input_hash": "0b2312c633d4bd60a2f54bce0daeef9125bc0974:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12958,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0b2312c633d4bd60a2f54bce0daeef9125bc0974",
+    "author": "WaelAbuSeada",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "enable cloud targets for automatic account codes and fa reports fr tests"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5e0fe641031109df7546d4d92428bb4649db605d1b075894e11ddff98c7b8aa7"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14812",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix report filename pattern identity metadata (AB#661303)",
+  "url": "https://github.com/microsoft/BCApps/pull/14812",
+  "published_at": "2026-12-03T11:25:19Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    }
+  },
+  "input_hash": "2b642b1e3de56c5849d7c7b18279484ef722e0f7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14812,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "2b642b1e3de56c5849d7c7b18279484ef722e0f7",
+    "author": "gggdttt",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix report filename pattern identity metadata ab 661303"
+  }
+}

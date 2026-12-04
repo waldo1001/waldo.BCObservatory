@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14739",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Opting in for Data query tools in Agent metadata for PA",
+  "url": "https://github.com/microsoft/BCApps/pull/14739",
+  "published_at": "2026-12-03T19:00:18Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:18:04.657Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:18:10.982Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003548
+    },
+    "linked": {
+      "at": "2026-12-04T00:18:11.170Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:18:11.180Z",
+      "path": "content/changes/bcapps/14739.md"
+    }
+  },
+  "input_hash": "1e4e0f37e6210dd5634bd709b27a6647107b3cc0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14739,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1e4e0f37e6210dd5634bd709b27a6647107b3cc0",
+    "author": "mynjj",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "opting in for data query tools in agent metadata for pa"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9099f9291f7a3508047de3a8772e13f1c0db950ba8c8dc6d8b4443c06b736ffe"
+}

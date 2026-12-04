@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/13606",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 657603: Withholding tax for employees - wrong calculation",
+  "url": "https://github.com/microsoft/BCApps/pull/13606",
+  "published_at": "2026-12-03T05:07:19Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    }
+  },
+  "input_hash": "577fc4fd3dd99bf799500973d67cb74039061ae9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13606,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "577fc4fd3dd99bf799500973d67cb74039061ae9",
+    "author": "ViditGupta1277",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Build: scripts & configs",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 657603 withholding tax for employees wrong calculation"
+  }
+}

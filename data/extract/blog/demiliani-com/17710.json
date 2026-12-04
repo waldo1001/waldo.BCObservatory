@@ -1,0 +1,82 @@
+{
+  "item_id": "blog/demiliani-com/17710",
+  "url": "https://demiliani.com/2026/12/03/copilot-quota-and-ai-consumption-in-business-central/",
+  "title": "Copilot Quota and AI consumption in Business Central.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-03T08:19:27.000Z",
+  "words": 1365,
+  "summary": "Copilot and AI features in Business Central now consume Copilot Credits with limits. The System Application provides codeunit 7785 'Copilot Quota' that checks tenant capacity, and developers can use it as a pre-flight check before calling AI models. Additional tools track billing type, token usage, and consumption telemetry to monitor AI costs.",
+  "key_points": [
+    "AI features are billed via Copilot Credits with capacity limits; CanConsume() checks if the tenant can still consume capacity",
+    "The public facade codeunit 7785 delegates to internal implementation 7786, which communicates with the platform through ALCopilotFunctions",
+    "Developers should wrap CanConsume() once and check before building prompts; in unattended processing, check once before the loop, not per record",
+    "Three billing types exist: Not Billed, Microsoft Billed, and Custom Billed; declared when registering a capability",
+    "Token usage can be estimated pre-call with GetGPT4TokenCount or measured post-call with GetTotalServerSessionTokensConsumed; telemetry signals 0000LT4 and RT0055 track consumption"
+  ],
+  "systems": [
+    "copilot",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "copilot credits",
+    "ai consumption",
+    "quota management",
+    "billing",
+    "token usage",
+    "telemetry"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Copilot Quota"
+    },
+    {
+      "type": "codeunit",
+      "name": "Copilot Quota Impl."
+    },
+    {
+      "type": "codeunit",
+      "name": "Copilot Notifications"
+    },
+    {
+      "type": "page",
+      "name": "Copilot AI Capabilities"
+    },
+    {
+      "type": "codeunit",
+      "name": "AOAI Token"
+    },
+    {
+      "type": "enum",
+      "name": "Copilot Billing Type"
+    }
+  ],
+  "features": [
+    "Copilot quota checking",
+    "Copilot Credits consumption",
+    "Billing type declaration",
+    "Token counting",
+    "AI consumption telemetry",
+    "Quota notifications",
+    "Background task result handling"
+  ],
+  "versions": [
+    "27.0"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "If the platform can't return quota details, the method returns false. On-premises or in a Docker sandbox you should not expect true.",
+      "why_it_matters": "Critical context that CanConsume() is SaaS-specific and developers must handle on-premises environments differently"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013407,
+    "posts_in_call": 1
+  }
+}

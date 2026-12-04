@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Resources for partners",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go",
-  "published_at": "2026-11-18T09:31:51.000Z",
+  "published_at": "2026-12-03T12:57:02.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:25:11.534Z",
-      "blob": "d9a7b1fdb75e107d38215fe691d9b88efa2d09de",
-      "words": 1391,
+      "at": "2026-12-04T00:17:36.217Z",
+      "blob": "da7727ec2f5f001b969143fb8f62938ea9692afd",
+      "words": 1290,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-19T00:25:16.866Z",
+      "at": "2026-12-04T00:17:42.945Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.016822
+      "cost_usd": 0.016133
     },
     "summarized": {
-      "at": "2026-11-19T00:25:16.867Z",
+      "at": "2026-12-04T00:17:42.946Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:25:16.868Z",
+      "at": "2026-12-04T00:17:42.947Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:25:16.869Z",
+      "at": "2026-12-04T00:17:42.947Z",
       "page": false
     }
   },
-  "input_hash": "d9a7b1fdb75e107d38215fe691d9b88efa2d09de",
+  "input_hash": "da7727ec2f5f001b969143fb8f62938ea9692afd",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/readiness/readiness-ready-to-go.md",
     "description": "Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.",
-    "ms_date": "2026-08-15",
+    "ms_date": "2026-12-02",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1391,
+    "words": 1290,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4d6a51f061ebf660115db637545d9663bb1be886f44845badd0f5393d0ff3ea6"
+  "output_hash": "49482e7b78256fe7fe0cc51a92f368ea65804f6e84ba8e939587d590d9741929"
 }

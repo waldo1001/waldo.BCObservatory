@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14498",
+  "number": 14498,
+  "title": "Return the saved description for accessible Agent Builder agents",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Agent Builder now returns the saved description for accessible agents after verifying use and company access permissions.",
+  "key_points": [
+    "Retrieves saved description from per-agent setup with proper access validation",
+    "Checks both use and company access before reading agent configuration",
+    "Exercises metadata interface with distinct, updated, missing, and out-of-company descriptions",
+    "Includes test coverage for various description scenarios"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Check use and company access before reading the per-agent setup.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003344,
+    "changes_in_call": 1
+  }
+}

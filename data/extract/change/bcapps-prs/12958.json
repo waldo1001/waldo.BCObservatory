@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/12958",
+  "number": 12958,
+  "title": "Enable Cloud targets for Automatic Account Codes and FA Reports FR tests",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "fixed-assets"
+  ],
+  "summary": "Automatic Account Codes and FA Reports FR tests are converted to target Cloud environments while maintaining existing test coverage, with test helpers refactored to use qualified record references and internal methods introduced for FA report parameter setters.",
+  "key_points": [
+    "Automatic Account Codes test helpers replaced with qualified record references instead of `with` blocks",
+    "FA Reports FR parameter setters converted to internal methods with friend access to test codeunit",
+    "All existing tests preserved; pure-AL helper made local to test codeunit",
+    "Both apps now target Cloud without removing test coverage",
+    "Explicit AA0210 analyzer warnings suppressed in qualification where needed"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "fixed-assets"
+  ],
+  "quote": "Convert Automatic Account Codes Tests and FA Reports FR Tests to target Cloud without removing existing test coverage.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003868,
+    "changes_in_call": 1
+  }
+}

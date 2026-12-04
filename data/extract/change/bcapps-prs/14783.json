@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14783",
+  "number": 14783,
+  "title": "[Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "The Customer - Balance to Date report now skips unnecessary checks on closed ledger entries by only examining those with application details after the ending date, significantly reducing run time for customers with large transaction histories.",
+  "key_points": [
+    "Open entries up to the ending date are marked directly without individual checks",
+    "Closed entries are only checked if they have application details after the ending date",
+    "Single-pass entry reads with SetLoadFields and SetAutoCalcFields eliminate redundant Get and CalcFields calls",
+    "Closing-entry posting dates are cached per customer to skip unnecessary lookups",
+    "Totals buffer is built from marked entries to ensure consistency"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "reporting"
+  ],
+  "quote": "Report 121 Customer - Balance to Date can take tens of minutes for customers with a long transaction history.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004336,
+    "changes_in_call": 1
+  }
+}

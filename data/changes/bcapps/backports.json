@@ -692,6 +692,15 @@
       "title_key": "bug 658838 29 x subcontracting add feature uptake telemetry"
     }
   ],
+  "12118": [
+    {
+      "number": 14800,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-03T09:51:15Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14800",
+      "title_key": "fix email inbox retention indirect read permissions"
+    }
+  ],
   "12124": [
     {
       "number": 12269,
@@ -924,6 +933,15 @@
       "merged_at": "2026-10-29T13:22:03Z",
       "url": "https://github.com/microsoft/BCApps/pull/13353",
       "title_key": "optimize quality management inventory and trigger checks"
+    }
+  ],
+  "12772": [
+    {
+      "number": 14333,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-03T12:59:52Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14333",
+      "title_key": "documentreporting exporting word layout themes uses the wrong file extension"
     }
   ],
   "12813": [
@@ -1196,6 +1214,15 @@
       "title_key": "soa setup can be saved while the agent remains inactive without warning"
     }
   ],
+  "13660": [
+    {
+      "number": 14831,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-03T08:22:14Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14831",
+      "title_key": "use platform packaged mock assembly probing paths"
+    }
+  ],
   "13692": [
     {
       "number": 13693,
@@ -1403,6 +1430,15 @@
       "title_key": "offer the payables agent again in a company recreated with the same name"
     }
   ],
+  "14448": [
+    {
+      "number": 14661,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-03T09:49:47Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14661",
+      "title_key": "bug 659669 29 x icm 51000000019254 de elster rejects ustva 2026 xml export because it uses the obsolete v2023 namespace"
+    }
+  ],
   "14490": [
     {
       "number": 14700,
@@ -1437,6 +1473,15 @@
       "merged_at": "2026-12-02T11:11:10Z",
       "url": "https://github.com/microsoft/BCApps/pull/14704",
       "title_key": "expense agent corporate card transactions as expense report lines 14598"
+    }
+  ],
+  "14613": [
+    {
+      "number": 14869,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-03T17:11:58Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14869",
+      "title_key": "receipt on invoice posting an invoice matched to only some lines of a purchase order fails"
     }
   ],
   "14649": [

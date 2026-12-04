@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14038",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Reference repository actions locally instead of @main",
+  "url": "https://github.com/microsoft/BCApps/pull/14038",
+  "published_at": "2026-12-03T10:01:44Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    }
+  },
+  "input_hash": "cdb0149ff3314f0661a27cb0860df3dab65f9dfd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14038,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "cdb0149ff3314f0661a27cb0860df3dab65f9dfd",
+    "author": "mazhelez",
+    "author_type": "User",
+    "labels": [
+      "Build: Automation",
+      "Build: scripts & configs",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "reference repository actions locally instead of main"
+  }
+}

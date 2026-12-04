@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17710",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Copilot Quota and AI consumption in Business Central.",
+  "url": "https://demiliani.com/2026/12/03/copilot-quota-and-ai-consumption-in-business-central/",
+  "published_at": "2026-12-03T08:19:27.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:17:36.590Z",
+      "path": "vault:posts/demiliani-com/17710.md",
+      "words": 1365
+    },
+    "extracted": {
+      "at": "2026-12-04T00:17:50.630Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.013407
+    },
+    "summarized": {
+      "at": "2026-12-04T00:17:50.631Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-04T00:17:50.632Z"
+    },
+    "published": {
+      "at": "2026-12-04T00:17:50.646Z",
+      "path": "content/posts/demiliani-com/17710.md"
+    }
+  },
+  "input_hash": "2026-12-03T08:21:40.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ebaab5a9e2245a6ca020aa702cc6e98b85917f137aca49431388d49e5dbfd043"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "blog/thinkaboutit-be/8442",
+  "url": "https://thinkaboutit.be/2026/12/quick-tip-edit-layout-can-fail-for-standard-word-layouts-in-business-central-29-unsupportedexternalcontentfields/",
+  "title": "Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)",
+  "source": "thinkaboutit-be",
+  "published_at": "2026-12-03T09:19:58.000Z",
+  "words": 406,
+  "summary": "Editing standard Word layouts for reports in Business Central 29 and 29.1 can fail with an UnsupportedExternalContentFields error when the layout contains references to external document templates. The issue stems from Word storing file paths to .dotx template files inside the .docx layout file, and can be resolved by removing the template reference from the Document Template field and creating a new user-defined layout.",
+  "key_points": [
+    "Standard Word layouts in BC 29/29.1 may contain external document template references that cause Edit Layout to fail",
+    "The error occurs because Word stores attached template paths in the layout's settings.xml file with TargetMode='External'",
+    "Solution involves exporting the layout, opening it in Word desktop, clearing the Document Template field, saving, and importing as a new user-defined layout",
+    "The issue can persist across multiple copies of the layout even after the original template location is deleted"
+  ],
+  "systems": [
+    "reporting",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "word layouts",
+    "report layouts",
+    "error troubleshooting",
+    "business central 29",
+    "document templates"
+  ],
+  "objects": [
+    {
+      "type": "report",
+      "name": "Standard Sales – Invoice (1306)"
+    }
+  ],
+  "features": [
+    "Edit Layout",
+    "Report Layouts",
+    "Word layout editing",
+    "Document Template management"
+  ],
+  "versions": [
+    "Business Central 29",
+    "Business Central 29.1"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "UnsupportedExternalContentFields: The Word layout contains unsupported fields or external references: ExternalRelationship:attachedTemplate.",
+      "why_it_matters": "This is the exact error message users encounter, helping them identify and search for the solution"
+    },
+    {
+      "text": "Word stores that path inside the .docx. It can survive every copy of the layout, even long after the original template has disappeared.",
+      "why_it_matters": "Explains why the error persists and why simply copying layouts elsewhere doesn't resolve the issue"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005654,
+    "posts_in_call": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "blog/yzhums-com/77758",
+  "url": "https://yzhums.com/77758/",
+  "title": "Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-03T01:23:10.000Z",
+  "words": 524,
+  "summary": "Business Central 2026 wave 2 introduces Auto paste, an enhancement to the Autofill Fields with Copilot feature that suggests field values based on text copied to your clipboard. This capability helps users quickly populate forms by matching copied information from emails, websites, or other sources to supported fields on a Business Central page.",
+  "key_points": [
+    "Auto paste is a new enhancement to the existing Autofill Fields with Copilot feature released in BC29",
+    "Users can copy text from external sources (emails, websites) and use Auto paste to get suggestions for field values",
+    "Copilot automatically matches and fills multiple fields on a page without requiring manual field selection",
+    "The feature is validated and supported in English only; functionality may vary in other languages",
+    "Users must grant Business Central permission to read their browser clipboard to use Auto paste"
+  ],
+  "systems": [
+    "copilot",
+    "platform"
+  ],
+  "topics": [
+    "autofill",
+    "copilot",
+    "ai-assisted",
+    "forms",
+    "data-entry",
+    "clipboard",
+    "bc29"
+  ],
+  "objects": [],
+  "features": [
+    "Autofill Fields with Copilot",
+    "Auto paste",
+    "Clipboard integration"
+  ],
+  "versions": [
+    "BC29",
+    "2026 wave 2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Use Auto paste to get suggestions based on text that you copied to your clipboard.",
+      "why_it_matters": "This describes the core capability and use case for the new Auto paste feature"
+    },
+    {
+      "text": "Unlike pasting into a single field, Auto paste uses Copilot to match the copied information to fields on the page.",
+      "why_it_matters": "This clarifies how Auto paste differs from manual pasting by using AI to intelligently map data to multiple fields"
+    },
+    {
+      "text": "This Copilot feature is validated and supported in English only.",
+      "why_it_matters": "This is a critical limitation for global deployments and multilingual organizations"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005334,
+    "posts_in_call": 1
+  }
+}

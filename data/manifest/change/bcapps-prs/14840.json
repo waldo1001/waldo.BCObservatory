@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14840",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+  "url": "https://github.com/microsoft/BCApps/pull/14840",
+  "published_at": "2026-12-03T08:34:50Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    }
+  },
+  "input_hash": "3e8870781668b0eca2098e844e56ca271b3b2934:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14840,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "3e8870781668b0eca2098e844e56ca271b3b2934",
+    "author": "BardurKnudsen",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 660990 29x nav track translation update autodetected"
+  }
+}

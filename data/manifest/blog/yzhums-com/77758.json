@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/77758",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)",
+  "url": "https://yzhums.com/77758/",
+  "published_at": "2026-12-03T01:23:10.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:17:48.109Z",
+      "path": "vault:posts/yzhums-com/77758.md",
+      "words": 524
+    },
+    "extracted": {
+      "at": "2026-12-04T00:17:56.875Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.005334
+    },
+    "summarized": {
+      "at": "2026-12-04T00:17:56.876Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-04T00:17:56.877Z"
+    },
+    "published": {
+      "at": "2026-12-04T00:17:56.888Z",
+      "path": "content/posts/yzhums-com/77758.md"
+    }
+  },
+  "input_hash": "2026-12-03T01:23:11.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "54c060ef1a201da522ce5b9cd35ff44b7c974d0a9946f0b5739ca77c369e8f36"
+}

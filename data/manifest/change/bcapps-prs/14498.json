@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14498",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Return the saved description for accessible Agent Builder agents",
+  "url": "https://github.com/microsoft/BCApps/pull/14498",
+  "published_at": "2026-12-03T21:46:18Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:17:38.088Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:17:42.582Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003344
+    },
+    "linked": {
+      "at": "2026-12-04T00:17:42.798Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:17:42.928Z",
+      "path": "content/changes/bcapps/14498.md"
+    }
+  },
+  "input_hash": "750b00c7fbe6a1245746e6c6b0ee392b1f9d0dad:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14498,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "750b00c7fbe6a1245746e6c6b0ee392b1f9d0dad",
+    "author": "divyanshukapoor",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "return the saved description for accessible agent builder agents"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e20d78a7e1bdbbd845dae6d58e7726fd7eba3545cbc3252aff2a5b6e92c9a82e"
+}

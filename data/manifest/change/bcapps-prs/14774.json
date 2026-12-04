@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14774",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29x]Track failed BCApps validation",
+  "url": "https://github.com/microsoft/BCApps/pull/14774",
+  "published_at": "2026-12-03T08:34:54Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    }
+  },
+  "input_hash": "2e0c0698dad238704f3eed59f8b83542aefac721:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14774,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "2e0c0698dad238704f3eed59f8b83542aefac721",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "29x track failed bcapps validation"
+  }
+}

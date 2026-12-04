@@ -1,0 +1,80 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14498,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14498",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-03T21:46:18Z",
+  "merge_commit_sha": "750b00c7fbe6a1245746e6c6b0ee392b1f9d0dad",
+  "author": "divyanshukapoor",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Return the saved description for accessible Agent Builder agents",
+  "body_hash": "d38d6fb2625a2830f530b93afad16ab5ec3e63ba65378ed10694f9b0debd363a",
+  "fixes_issues": [
+    14497
+  ],
+  "work_items": [
+    660484
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/AgentDesignExperience/app/CustomAgent/Integration/CustomAgentMetadataProvider.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/AgentDesignExperience/test/Integration/CustomAgentTest.Codeunit.al",
+      "status": "modified",
+      "additions": 81,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 95,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/AgentDesignExperience/app/CustomAgent/Integration/CustomAgentMetadataProvider.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4358",
+        "type": "codeunit",
+        "id": 4358,
+        "name": "Custom Agent Metadata Provider",
+        "app": "AgentDesignExperience",
+        "cc": "w1",
+        "page": "codeunit/4358"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "AgentDesignExperience"
+  ],
+  "issues": [
+    {
+      "number": 14497,
+      "title": "[Feature]: Return the saved Agent Builder description during agent discovery",
+      "state": "closed"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14783,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14783",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-03T19:10:10Z",
+  "merge_commit_sha": "8f28d0a29c88a7207637e10a383b906560674d67",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "Ownership: Manual",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history",
+  "body_hash": "4919b247a8665af12db9ba5c27a1192956cc0acc4869af090053d4daa171687e",
+  "fixes_issues": [],
+  "work_items": [
+    661535
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/CZ/Tests/Report/ERMSalesReportIII.Codeunit.al",
+      "status": "modified",
+      "additions": 129,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NO/Tests/Report/ERMSalesReportIII.Codeunit.al",
+      "status": "modified",
+      "additions": 129,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/RU/Tests/Report/ERMSalesReportIII.Codeunit.al",
+      "status": "modified",
+      "additions": 129,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Reports/CustomerBalancetoDate.Report.al",
+      "status": "modified",
+      "additions": 130,
+      "deletions": 31,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Report/ERMSalesReportIII.Codeunit.al",
+      "status": "modified",
+      "additions": 129,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 646,
+    "deletions": 31,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Reports/CustomerBalancetoDate.Report.al",
+        "status": "modified",
+        "key": "report/121",
+        "type": "report",
+        "id": 121,
+        "name": "Customer - Balance to Date",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/121"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

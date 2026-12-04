@@ -1,0 +1,45 @@
+{
+  "id": "blog/thinkaboutit-be/8442",
+  "pillar": "blog",
+  "source": "thinkaboutit-be",
+  "tier": "community",
+  "title": "Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)",
+  "url": "https://thinkaboutit.be/2026/12/quick-tip-edit-layout-can-fail-for-standard-word-layouts-in-business-central-29-unsupportedexternalcontentfields/",
+  "published_at": "2026-12-03T09:19:58.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:17:36.404Z",
+      "path": "vault:posts/thinkaboutit-be/8442.md",
+      "words": 406
+    },
+    "extracted": {
+      "at": "2026-12-04T00:17:47.894Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.005654
+    },
+    "summarized": {
+      "at": "2026-12-04T00:17:47.896Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-04T00:17:47.897Z"
+    },
+    "published": {
+      "at": "2026-12-04T00:17:48.087Z",
+      "path": "content/posts/thinkaboutit-be/8442.md"
+    }
+  },
+  "input_hash": "2026-12-03T09:19:58.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3bad84720c323a3de6094c4b4ce9e46b081878bf89d5d085bced7a3bdb730e21"
+}

@@ -2,40 +2,85 @@
   "item_id": "docs/learn-smb-docs/business-central/enable-ai.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
   "title": "Configure Copilot and agent capabilities",
-  "blob": "2210b85711db1f8a37311cb3cd9dd94c59086ec3",
-  "summary": "Administrators configure and control Copilot and agent capabilities in Business Central through the Copilot & agent capabilities page, managing feature activation, user access via permissions, data movement across geographies, and feedback settings.",
+  "blob": "586ce5f31ab9dbba116f500365b6e25eb9d33820",
+  "summary": "Configure Copilot and agent capabilities in Business Central by controlling feature availability, data movement across geographies, user access through permissions, and feedback settings. Administrators use the Copilot & agent capabilities page to activate or deactivate individual features and manage agent models.",
   "systems": [
     "copilot",
     "administration",
-    "platform"
+    "integration"
   ],
   "topics": [
     "copilot configuration",
-    "agent setup",
+    "agent capabilities",
     "permissions",
-    "access control",
     "data governance",
     "feature activation",
-    "user management"
+    "user access control",
+    "ai models",
+    "geographic data processing"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Copilot & agent capabilities"
+    },
+    {
+      "type": "page",
+      "name": "Agents"
+    },
+    {
+      "type": "page",
+      "name": "Agent Models"
+    },
+    {
+      "type": "page",
+      "name": "Bank Acc. Rec. AI Proposal"
+    },
+    {
+      "type": "page",
+      "name": "Trans. To GL Acc. AI Proposal"
+    },
+    {
+      "type": "page",
+      "name": "Item Subst. Suggestion"
+    },
+    {
+      "type": "page",
+      "name": "Item Subst. Suggestion Sub"
+    },
+    {
+      "type": "page",
+      "name": "E-Doc. PO Copilot Prop"
+    },
+    {
+      "type": "page",
+      "name": "Copilot Marketing Text"
+    },
+    {
+      "type": "page",
+      "name": "Sales Line AI Suggestions"
+    },
+    {
+      "type": "page",
+      "name": "Sales Line AI Suggestions Sub"
+    }
+  ],
   "features": [
-    "Feature activation and deactivation",
-    "User permission management",
-    "Data movement across geographies",
-    "Bing Search for enhanced results",
-    "Feedback controls",
-    "Agent model selection",
-    "Sales Order Agent",
-    "Payables Agent",
-    "Expense Agent",
-    "Bank reconciliation assist",
+    "Allow data movement across geographies",
+    "Chat capability",
     "Analysis assist",
-    "Autofill"
+    "Autofill",
+    "Bank reconciliation assist",
+    "Expense Agent",
+    "Payables Agent",
+    "Sales Order Agent",
+    "No. series suggestions",
+    "Suggest substitute items",
+    "Map e-documents",
+    "Marketing text suggestions"
   ],
   "versions": [
-    "28",
-    "29"
+    "Business Central version 29"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -43,8 +88,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.009184,
-      "pages_in_call": 4
+      "cost_usd": 0.013748,
+      "pages_in_call": 1
     }
   ]
 }

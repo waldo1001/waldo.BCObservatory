@@ -1,0 +1,114 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14739,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14739",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-03T19:00:18Z",
+  "merge_commit_sha": "1e4e0f37e6210dd5634bd709b27a6647107b3cc0",
+  "author": "mynjj",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Opting in for Data query tools in Agent metadata for PA",
+  "body_hash": "43b87b3d065868670b9ce1ebf470ee577d321aac729ee24da3e071d6f42a3d16",
+  "fixes_issues": [],
+  "work_items": [
+    659521
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/.resources/Prompts/PayablesAgent-AgentInstructions-V2.md",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 154,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/.resources/Prompts/PayablesAgent-PdfTextExtraction-SystemPrompt-V2.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 9,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PayablesAgentRun.Permissionset.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PAAgentMetadata.EnumExt.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PayablesAgentMetadata.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 58,
+    "deletions": 165,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PayablesAgentRun.Permissionset.al",
+        "status": "modified",
+        "key": "permissionset/3346",
+        "type": "permissionset",
+        "id": 3346,
+        "name": "Payables Agent - Run",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "permissionset/3346"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PAAgentMetadata.EnumExt.al",
+        "status": "modified",
+        "key": "enumextension/3304",
+        "type": "enumextension",
+        "id": 3304,
+        "name": "PA Agent Metadata",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "enumextension/3304"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Registration/PayablesAgentMetadata.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3352",
+        "type": "codeunit",
+        "id": 3352,
+        "name": "Payables Agent Metadata",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3352"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
+}

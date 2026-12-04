@@ -1,0 +1,92 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12958,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12958",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-03T15:06:08Z",
+  "merge_commit_sha": "0b2312c633d4bd60a2f54bce0daeef9125bc0974",
+  "author": "WaelAbuSeada",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Enable Cloud targets for Automatic Account Codes and FA Reports FR tests",
+  "body_hash": "5b6b20964bbaf454885e6bfa7ab04ba56d4078e47b65aa7540face3130bc2729",
+  "fixes_issues": [],
+  "work_items": [
+    654148
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/FR/FAReportsFR/app/app.json",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/FR/FAReportsFR/app/src/Reports/FAProjValueDerogatoryFR.Report.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FR/FAReportsFR/test/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/AutomaticAccountCodes/test/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/AutomaticAccountCodes/test/src/AACAutoAccGroupPosting.Codeunit.al",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 102,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 96,
+    "deletions": 113,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/FR/FAReportsFR/app/src/Reports/FAProjValueDerogatoryFR.Report.al",
+        "status": "modified",
+        "key": "report/10817",
+        "type": "report",
+        "id": 10817,
+        "name": "FA-Proj. Value (Derogatory) FR",
+        "app": "FAReportsFR",
+        "cc": "fr",
+        "page": "report/10817-fr"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "fixed-assets"
+  ],
+  "apps": [
+    "FAReportsFR"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14739",
+  "number": 14739,
+  "title": "Opting in for Data query tools in Agent metadata for PA",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Payables Agent now supports data query tools and benefits from refined prompt instructions based on initial testing to improve agent behavior.",
+  "key_points": [
+    "Data query tools are enabled in the PA Agent Metadata enumeration",
+    "Prompts for agent instructions and PDF text extraction are refined after first iteration of testing",
+    "Permission set updated to support new query tool functionality",
+    "Agent metadata codeunit extended to support the new tool capability",
+    "Prompt engineering improvements based on base test scenarios"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "copilot"
+  ],
+  "quote": "Opting-in to data query tools on PA, and applying prompt changes after the first iteration of the prompt evolution loop",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003548,
+    "changes_in_call": 1
+  }
+}

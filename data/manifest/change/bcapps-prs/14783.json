@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14783",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history",
+  "url": "https://github.com/microsoft/BCApps/pull/14783",
+  "published_at": "2026-12-03T19:10:10Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-04T00:18:01.038Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-04T00:18:09.714Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.004336
+    },
+    "linked": {
+      "at": "2026-12-04T00:18:09.935Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-04T00:18:09.945Z",
+      "path": "content/changes/bcapps/14783.md"
+    }
+  },
+  "input_hash": "8f28d0a29c88a7207637e10a383b906560674d67:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14783,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "8f28d0a29c88a7207637e10a383b906560674d67",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Manual",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "performance in customer balance to date report avoid unnecessary checks of every closed entry in the customer s history"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0bc18f343cbf1dfa49566fbbe0abeee4d6432b245426dbeed9cce1e2b043db3d"
+}

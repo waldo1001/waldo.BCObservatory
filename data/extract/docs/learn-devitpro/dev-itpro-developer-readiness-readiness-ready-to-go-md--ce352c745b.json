@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/readiness/readiness-ready-to-go.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go",
   "title": "Resources for partners",
-  "blob": "d9a7b1fdb75e107d38215fe691d9b88efa2d09de",
-  "summary": "Partner resources and links for Business Central including release information, training, marketing materials, AI innovation with Copilot and agents, development tools, and go-to-market resources.",
+  "blob": "da7727ec2f5f001b969143fb8f62938ea9692afd",
+  "summary": "Partner resources hub for Business Central with links to readiness programs, marketing materials, go-to-market content, Copilot and agents, reporting, migrations, development tools, and community events.",
   "systems": [
     "administration",
     "copilot",
@@ -12,23 +12,24 @@
   "topics": [
     "partner resources",
     "readiness",
-    "release planning",
-    "copilot",
-    "agents",
-    "development",
-    "marketplace",
-    "migration"
+    "licensing",
+    "copilot and agents",
+    "app development",
+    "migrations",
+    "telemetry",
+    "compliance"
   ],
   "objects": [],
   "features": [
+    "Business Central 2026 release wave 2",
     "Expense Agent",
+    "Copilot in Business Central",
     "Sales Order Agent",
     "Payables Agent",
-    "Copilot in Business Central",
-    "Agent development toolkit",
-    "Microsoft Copilot Roadmap",
-    "DevOps for apps",
-    "API development"
+    "data mirroring to Microsoft Fabric",
+    "Power BI integration",
+    "Power Automate integration",
+    "Shopify integration"
   ],
   "versions": [
     "2026 release wave 2",
@@ -40,7 +41,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.016822,
+      "cost_usd": 0.016133,
       "pages_in_call": 1
     }
   ]

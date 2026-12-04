@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14539",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry",
+  "url": "https://github.com/microsoft/BCApps/pull/14539",
+  "published_at": "2026-12-03T05:35:21Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-04T00:17:10.168Z"
+    }
+  },
+  "input_hash": "268ae60932ba5046709abbe4bf66ffa983c4ca61:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14539,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "268ae60932ba5046709abbe4bf66ffa983c4ca61",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "master onward wip shipment records the destination work center on the source operation s ledger entry"
+  }
+}
