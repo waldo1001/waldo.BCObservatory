@@ -6,10 +6,35 @@
   "title": "Subcontracting: Don't offer WIP transfer receipt lines for item charges",
   "url": "https://github.com/microsoft/BCApps/pull/14847",
   "published_at": "2026-12-04T17:18:04Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:14:28.382Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-05T00:14:36.874Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00463
+    },
+    "linked": {
+      "at": "2026-12-05T00:14:37.142Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-05T00:14:37.149Z",
+      "path": "content/changes/bcapps/14847.md"
     }
   },
   "input_hash": "03a0cf5458fcac3ca0c559a6ef764811ce62f815:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "subcontracting don t offer wip transfer receipt lines for item charges"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "da831a5f637842e8ae2ba075ccfaa1a9c6f0702235ac50bf1de0b963088f46e5"
 }

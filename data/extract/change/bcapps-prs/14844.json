@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14844",
+  "number": 14844,
+  "title": "Subcontracting: Skip subcontracting price calculation for routing lines without a work center",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Subcontracting price calculation now skips routing lines without a work center, preventing errors when setting Standard Task Code on blank work center operations.",
+  "key_points": [
+    "GetSubcPriceList exits early when routing line has blank work center No.",
+    "Routing lines without a work center have no subcontractor and no price to calculate",
+    "Existing behavior preserved for lines with assigned work centers",
+    "Blank-number checks now consistent across the subcontracting codeunit",
+    "New regression test validates the fix and confirms subcontracting operations still price correctly"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004322,
+    "changes_in_call": 1
+  }
+}

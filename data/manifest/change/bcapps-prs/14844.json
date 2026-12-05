@@ -6,10 +6,35 @@
   "title": "Subcontracting: Skip subcontracting price calculation for routing lines without a work center",
   "url": "https://github.com/microsoft/BCApps/pull/14844",
   "published_at": "2026-12-04T17:10:25Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:14:16.859Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-05T00:14:27.603Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004322
+    },
+    "linked": {
+      "at": "2026-12-05T00:14:27.888Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-05T00:14:27.896Z",
+      "path": "content/changes/bcapps/14844.md"
     }
   },
   "input_hash": "db3742a27bc0ac17942f29bab409ba96c594186b:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "subcontracting skip subcontracting price calculation for routing lines without a work center"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d28670e12c73c07da1cd0d65014b8137604f0e88ada130bfc212403f036d48d2"
 }

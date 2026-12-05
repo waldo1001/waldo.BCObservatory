@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements",
   "published_at": "2026-12-04T13:53:26.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-11T00:23:46.223Z",
-      "blob": "910ed575b0b77f6465fa69083137c5ad786e6120",
-      "words": 2329,
+      "at": "2026-12-05T00:14:15.655Z",
+      "blob": "17f3e6a7f0777266fb7bb5aa435e5e45cbf44dce",
+      "words": 2344,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-11T00:24:00.238Z",
+      "at": "2026-12-05T00:14:29.692Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.01539
+      "cost_usd": 0.015429
     },
     "summarized": {
-      "at": "2026-11-11T00:24:00.239Z",
+      "at": "2026-12-05T00:14:29.693Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-11T00:24:00.240Z",
+      "at": "2026-12-05T00:14:29.694Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-11T00:24:00.240Z",
+      "at": "2026-12-05T00:14:29.695Z",
       "page": false
     }
   },
@@ -45,12 +45,12 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-al-control-statements.md",
     "description": "Compound, conditional, and repetitive control statements in AL for Business Central.",
-    "ms_date": "2025-03-26",
+    "ms_date": "2026-12-04",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 2329,
+    "ai_usage": "ai-assisted",
+    "words": 2344,
     "identifiers": [
       "FindSet"
     ],
@@ -58,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "66d023272b401502d92493d1800d2cdfbbdb8d2a1fa0a2af66cfe083964ecf79"
+  "output_hash": "05e4bd101666d79bc13012b5cfeea3fd544d88ceecdee26bf1c737b03e2414de"
 }

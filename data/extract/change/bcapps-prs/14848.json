@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14848",
+  "number": 14848,
+  "title": "Payables Agent V2: make Item References read-only for the agent",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Payables Agent V2 profile now shows Item References as read-only, preventing the agent from opening an editable copy that it cannot close and causing task loops.",
+  "key_points": [
+    "Added page customization PA Item References that disables modify, insert, and delete operations",
+    "Applied customization only to Payables Agent Profile, leaving user views and V1 agent unaffected",
+    "Agent evaluation tests showed 42 of 42 task stalls on Item References eliminated with this change",
+    "Task pass rate improved from 14% to 53% in full eval run with this and related fixes combined",
+    "Agent only needs to read Item References to look up vendor item references, never to edit"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "purchasing"
+  ],
+  "quote": "The agent only reads Item References to look up a vendor item reference, so it never needs to edit the list.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004126,
+    "changes_in_call": 1
+  }
+}

@@ -2,44 +2,56 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-calcfields-calcsums-fielderror-fieldname-init-testfield-and-validate-methods.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-calcfields-calcsums-fielderror-fieldname-init-testfield-and-validate-methods",
   "title": "Field calculation methods",
-  "blob": "b09878555b6d9a2ef0ca7c8cea4ab7a9047b9379",
-  "summary": "Field calculation methods (CalcFields, CalcSums, FieldError, TestField, Validate) perform actions on record fields and FlowFields. TestField provides automatic navigation with single-parameter overload showing record card.",
+  "blob": "42cc678c9e9b6a51a6dfb196a94e59187d14c631",
+  "summary": "Field calculation methods in AL (CalcFields, CalcSums, FieldError, FieldName, Init, TestField, Validate) for updating FlowFields, performing sums on SumIndexFields, field validation, and error handling.",
   "systems": [
     "development"
   ],
   "topics": [
-    "field methods",
+    "al methods",
     "flowfields",
-    "validation",
-    "al code",
+    "field validation",
+    "error handling",
     "record operations"
   ],
   "objects": [
     {
-      "type": "table",
-      "name": "Customer"
+      "type": "other",
+      "name": "CalcFields"
     },
     {
-      "type": "table",
-      "name": "Cust. Ledger Entry"
+      "type": "other",
+      "name": "CalcSums"
     },
     {
-      "type": "table",
-      "name": "Item"
+      "type": "other",
+      "name": "FieldError"
     },
     {
-      "type": "table",
-      "name": "G/L Entry"
+      "type": "other",
+      "name": "FieldName"
+    },
+    {
+      "type": "other",
+      "name": "Init"
+    },
+    {
+      "type": "other",
+      "name": "TestField"
+    },
+    {
+      "type": "other",
+      "name": "Validate"
     }
   ],
   "features": [
-    "CalcFields method",
-    "CalcSums method",
-    "FieldError method",
-    "TestField method",
-    "Validate method",
-    "automatic navigation",
-    "field initialization"
+    "FlowFields calculation",
+    "SumIndexFields calculation",
+    "field validation triggers",
+    "error messages with field names",
+    "automatic navigation in error dialogs",
+    "record initialization",
+    "field testing"
   ],
   "versions": [],
   "parts": 1,
@@ -48,8 +60,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.006142,
-      "pages_in_call": 8
+      "cost_usd": 0.005587,
+      "pages_in_call": 1
     }
   ]
 }

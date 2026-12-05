@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14839",
+  "number": 14839,
+  "title": "Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Wildcard search filtering on GL account names is now safer to prevent unintended matches in the expense account creation codeunit.",
+  "key_points": [
+    "Applied safer filtering logic for wildcard searches on account names",
+    "Addresses issue AB#660990 related to translation tracking",
+    "Change validated with existing tests that previously failed",
+    "Affects the Expense Agent app's GL account setup process"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Apply safer filtering on account name when doing wild-card search.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003119,
+    "changes_in_call": 1
+  }
+}

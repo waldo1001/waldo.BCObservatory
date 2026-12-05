@@ -7,15 +7,15 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/properties/devenv-wordmergedataitem-property",
   "published_at": "2026-12-04T13:57:52.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-07T18:13:37.076Z",
-      "blob": "5ef2f32bc94fef1faf33706c6043c195fcb65597",
-      "words": 354,
+      "at": "2026-12-05T00:14:14.072Z",
+      "blob": "3bc45e935e51cdf3d9275425393f896826e0146e",
+      "words": 433,
       "forms": 0
     }
   },
@@ -26,12 +26,12 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/properties/devenv-wordmergedataitem-property.md",
     "description": "Specifies the root-level DataItem that is used to generate separate reports for multiple records.",
-    "ms_date": "2026-10-01",
+    "ms_date": "2026-12-04",
     "ms_topic": "reference",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 354,
+    "ai_usage": "ai-assisted",
+    "words": 433,
     "identifiers": [
       "WordMergeDataItem"
     ],
@@ -39,5 +39,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5ef2f32bc94fef1faf33706c6043c195fcb65597"
+  "output_hash": "3bc45e935e51cdf3d9275425393f896826e0146e"
 }

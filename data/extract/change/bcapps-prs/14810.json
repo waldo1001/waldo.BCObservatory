@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14810",
+  "number": 14810,
+  "title": "Deliverable 660642: Handle Receipt number required vs. no receipt",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent now allows missing receipt numbers for expenses below the category limit when 'no receipt' option is enabled, even if receipt numbers are generally required.",
+  "key_points": [
+    "Receipt number validation now considers whether 'no receipt' is allowed in setup",
+    "Expenses below the limit in their category can skip receipt requirements",
+    "Updates validation logic in Expense Rule Validation codeunit",
+    "Test coverage added for the new receipt handling scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003393,
+    "changes_in_call": 1
+  }
+}

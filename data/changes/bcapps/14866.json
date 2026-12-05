@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14866,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14866",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-04T10:10:16Z",
+  "merge_commit_sha": "2ff6f708b4ce740876aeda2aeee3d0110bbcdc6c",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Use WEU runners for all country Test Apps",
+  "body_hash": "4648697468c9df69cf32eae5ba7472b2d9153b9cb198ada621d35ee281c46234",
+  "fixes_issues": [],
+  "work_items": [
+    657522
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 23,
+    "additions": 23,
+    "deletions": 23,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

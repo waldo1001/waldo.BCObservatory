@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/13208",
+  "number": 13208,
+  "title": "[E-Documents] XRechnung: Events to override buyer, delivery and order reference values",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "New integration events allow partners to override buyer, delivery, and order reference values in XRechnung export before XML elements are created, eliminating the need to patch finished XML documents.",
+  "key_points": [
+    "Five new integration events added to handle buyer party, delivery, and order reference data modification before XML element creation",
+    "Events raised separately for sales invoices and credit memos with matching parameters",
+    "Partners receive values in variables rather than finished XML, preserving UBL element order and structure",
+    "Service documents processed through converted sales headers using existing event paths",
+    "Four new test cases validate event value substitution and XML element additions without changing standard export behavior"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004624,
+    "changes_in_call": 1
+  }
+}

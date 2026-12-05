@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-howto-report-layout",
   "published_at": "2026-12-04T13:57:52.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.244Z",
-      "blob": "0c72b615a7f21e72fc7ec659ed5e9b39ee33af9d",
-      "words": 3078,
+      "at": "2026-12-05T00:14:13.639Z",
+      "blob": "82dcd625eb2bed20cea2e785d45ace5981e90bb6",
+      "words": 3145,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:33:35.058Z",
+      "at": "2026-12-05T00:14:27.900Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 2,
-      "cost_usd": 0.016295
+      "objects": 1,
+      "cost_usd": 0.018795
     },
     "summarized": {
-      "at": "2026-10-06T13:33:35.068Z",
+      "at": "2026-12-05T00:14:27.901Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:33:35.068Z",
+      "at": "2026-12-05T00:14:27.902Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:33:35.069Z",
+      "at": "2026-12-05T00:14:27.903Z",
       "page": false
     }
   },
@@ -45,12 +45,12 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-howto-report-layout.md",
     "description": "Learn how to create a report that uses a Word layout.",
-    "ms_date": "2025-02-13",
+    "ms_date": "2026-12-04",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 3078,
+    "ai_usage": "ai-assisted",
+    "words": 3145,
     "identifiers": [
       "LayoutFile",
       "WordMergeDataItem",
@@ -62,5 +62,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ce8e5476735b8a9a130fb40105f98a301a934ffa50605d4cc0bcdeb4b2f9ca93"
+  "output_hash": "eda9372d2538c1244b6039a0c36a90cb3d0cda0d40fef06b42459dad83c0f6a1"
 }

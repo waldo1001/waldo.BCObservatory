@@ -6,10 +6,35 @@
   "title": "[Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy",
   "url": "https://github.com/microsoft/BCApps/pull/14771",
   "published_at": "2026-12-04T10:09:41Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:14:59.273Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-05T00:15:04.157Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00306
+    },
+    "linked": {
+      "at": "2026-12-05T00:15:04.387Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-05T00:15:04.394Z",
+      "path": "content/changes/bcapps/14771.md"
     }
   },
   "input_hash": "25056910d80b4cb478a73bdf0245e51bc56bcd05:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "master purchase invoice statistics does not display tax jurisdictions when first opened copy"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d0fa91a8baee842e58ba5fb006ba8ab98e43fb4496fad46623371688dd58e7a0"
 }

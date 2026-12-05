@@ -2,39 +2,36 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-howto-report-layout.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-howto-report-layout",
   "title": "Creating a Word layout report",
-  "blob": "0c72b615a7f21e72fc7ec659ed5e9b39ee33af9d",
-  "summary": "Create Word layout reports for Business Central by defining a report dataset and designing the layout in Word using the Business Central add-in with XML mapping, system dataitems for metadata, and Word merge functionality.",
+  "blob": "82dcd625eb2bed20cea2e785d45ace5981e90bb6",
+  "summary": "Creating a Word layout report involves defining the report dataset and designing the layout in Word using the XML Mapping pane, with support for formatting, metadata, labels, and data iteration.",
   "systems": [
-    "reporting",
-    "development"
+    "development",
+    "reporting"
   ],
   "topics": [
     "word layouts",
-    "reports",
-    "dataset design",
+    "report design",
+    "dataset definition",
+    "formatting",
+    "metadata",
     "xml mapping",
-    "report rendering",
-    "mail merge"
+    "mail merge",
+    "totals"
   ],
   "objects": [
     {
       "type": "report",
       "name": "MyWordReport"
-    },
-    {
-      "type": "report",
-      "name": "Standard Sales - Invoice"
     }
   ],
   "features": [
     "Word layout creation",
-    "Custom XML part",
-    "XML Mapping Pane",
+    "XML Mapping pane",
     "ReportMetadata dataitem",
     "ReportRequest dataitem",
     "WordMergeDataItem property",
-    "Report labels and captions",
-    "Report schema export",
+    "Report labels",
+    "Custom XML part",
     "Layout update and export"
   ],
   "versions": [
@@ -46,8 +43,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.016295,
-      "pages_in_call": 2
+      "cost_usd": 0.018795,
+      "pages_in_call": 1
     }
   ]
 }

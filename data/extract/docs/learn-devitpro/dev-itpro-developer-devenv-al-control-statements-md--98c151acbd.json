@@ -2,22 +2,20 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-al-control-statements.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements",
   "title": "AL control statements",
-  "blob": "910ed575b0b77f6465fa69083137c5ad786e6120",
-  "summary": "AL control statements guide for managing code flow using compound, conditional, and repetitive structures including if-then-else, case, for, foreach, while, and repeat-until loops.",
+  "blob": "17f3e6a7f0777266fb7bb5aa435e5e45cbf44dce",
+  "summary": "AL control statements enable conditional execution, loops, and statement grouping through if-then-else, case, for, foreach, while, and repeat-until constructs with programming conventions and examples.",
   "systems": [
     "development"
   ],
   "topics": [
-    "al language",
-    "control structures",
-    "loops",
+    "al control structures",
     "conditional statements",
+    "loops",
     "programming conventions",
-    "code flow"
+    "al syntax"
   ],
   "objects": [],
   "features": [
-    "compound statements",
     "if-then-else statements",
     "case statements",
     "for loops",
@@ -37,7 +35,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01539,
+      "cost_usd": 0.015429,
       "pages_in_call": 1
     }
   ]

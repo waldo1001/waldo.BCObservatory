@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14771,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14771",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-04T10:09:41Z",
+  "merge_commit_sha": "25056910d80b4cb478a73bdf0245e51bc56bcd05",
+  "author": "neeleshsinghal",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy",
+  "body_hash": "f9bc2a7877c8e5dcfdcb089e2b998a65c4379de9985601f9f2d9bc43ae148e4b",
+  "fixes_issues": [],
+  "work_items": [
+    661476
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseInvoice.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/Tests/Local/PurchDocTotalsWithSalesTax.Codeunit.al",
+      "status": "modified",
+      "additions": 36,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 37,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseInvoice.Page.al",
+        "status": "modified",
+        "key": "page/51",
+        "type": "page",
+        "id": 51,
+        "name": "Purchase Invoice",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "page/51"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "purchasing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

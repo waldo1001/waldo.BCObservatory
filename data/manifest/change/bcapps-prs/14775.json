@@ -6,7 +6,7 @@
   "title": "Fix troubleshooting session page test user setup",
   "url": "https://github.com/microsoft/BCApps/pull/14775",
   "published_at": "2026-12-04T11:42:34Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
@@ -29,5 +29,8 @@
     ],
     "community_contribution": false,
     "title_key": "fix troubleshooting session page test user setup"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-05T00:14:52.890Z",
+  "retry_after": null
 }

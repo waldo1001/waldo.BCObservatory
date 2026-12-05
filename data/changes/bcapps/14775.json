@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14775,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14775",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-04T11:42:34Z",
+  "merge_commit_sha": "dedb5f18b5f328795fce0427525a3794e6868289",
+  "author": "onbuyuka",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Fix troubleshooting session page test user setup",
+  "body_hash": "2aa85a4f22444aa464f9ef8d8eb382d7c7eedf87c05e92304214e97369997ca0",
+  "fixes_issues": [],
+  "work_items": [
+    661439
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 2,
+    "additions": 35,
+    "deletions": 0,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

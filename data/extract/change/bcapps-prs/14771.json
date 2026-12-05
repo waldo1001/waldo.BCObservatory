@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14771",
+  "number": 14771,
+  "title": "[Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Purchase Invoice Statistics now displays tax jurisdictions correctly when the page first opens, fixing a UI rendering issue.",
+  "key_points": [
+    "Purchase Invoice page modified to ensure tax jurisdictions display on initial load",
+    "Statistics view now properly shows all tax jurisdiction information",
+    "Test added to verify tax jurisdictions display when form opens",
+    "Affects North American localization with sales tax handling"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00306,
+    "changes_in_call": 1
+  }
+}

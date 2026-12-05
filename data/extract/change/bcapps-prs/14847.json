@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14847",
+  "number": 14847,
+  "title": "Subcontracting: Don't offer WIP transfer receipt lines for item charges",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Item Charge Assignment in subcontracting no longer offers WIP transfer receipt lines for assignment, preventing posting failures caused by division by zero when charges are split between component and WIP lines.",
+  "key_points": [
+    "Filters out WIP transfer receipt lines from Get Transfer Receipt Lines dialog in item charge assignment",
+    "Adds early error message when posting assignments to WIP lines created before this change",
+    "Prevents \"Attempted to divide by zero\" error that occurred because WIP lines have zero base quantity",
+    "Component lines from the same receipt remain available for item charge assignment",
+    "WIP share is not dropped or reallocated to other lines"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00463,
+    "changes_in_call": 1
+  }
+}

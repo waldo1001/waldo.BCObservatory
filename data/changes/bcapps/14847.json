@@ -1,0 +1,72 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14847,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14847",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-04T17:18:04Z",
+  "merge_commit_sha": "03a0cf5458fcac3ca0c559a6ef764811ce62f815",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Subcontracting: Don't offer WIP transfer receipt lines for item charges",
+  "body_hash": "eae106c4f55642247ab5dd1c9f1badfb375471bffe0127bcc98b13833b6c311f",
+  "fixes_issues": [],
+  "work_items": [
+    660064
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcItemChargeAssPurchExt.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcItemChargePostingTest.Codeunit.al",
+      "status": "modified",
+      "additions": 296,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 338,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcItemChargeAssPurchExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20536",
+        "type": "codeunit",
+        "id": 20536,
+        "name": "Subc. ItemChargeAssPurchExt",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20536"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

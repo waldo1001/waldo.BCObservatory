@@ -6,10 +6,35 @@
   "title": "[E-Documents] XRechnung: Events to override buyer, delivery and order reference values",
   "url": "https://github.com/microsoft/BCApps/pull/13208",
   "published_at": "2026-12-04T13:57:54Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:14:51.387Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-05T00:14:58.387Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.004624
+    },
+    "linked": {
+      "at": "2026-12-05T00:14:58.588Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-05T00:14:58.595Z",
+      "path": "content/changes/bcapps/13208.md"
     }
   },
   "input_hash": "c549aa1bf772f8e48e1ec2a158811a3551fc77d2:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": true,
     "title_key": "e documents xrechnung events to override buyer delivery and order reference values"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f132eca3c6b5b4db1ce412de530e8132aa77bfbf0bc3dab293612f9ae7ae11ce"
 }
