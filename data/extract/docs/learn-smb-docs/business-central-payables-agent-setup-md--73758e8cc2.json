@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/payables-agent-setup.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
   "title": "Set Up Payables Agent in Business Central",
-  "blob": "ff1c73574429bfbd588a4f2781dfd3be07bf44da",
-  "summary": "Set up and configure the Payables Agent to automate processing of vendor invoices and credit notes received via email as PDF documents. Configure mailbox monitoring, document processing rules, user access, and manage Copilot credit consumption.",
+  "blob": "ecef0b3e44cfc2c498d4dbd0dc53970ec96435f2",
+  "summary": "Set up, activate, and configure the Payables Agent to automate processing of vendor invoices and credit notes received via email. Configure email monitoring, document processing workflows, credit consumption management, and user access permissions.",
   "systems": [
     "copilot",
     "purchasing",
@@ -14,8 +14,9 @@
     "vendor invoices",
     "credit notes",
     "email automation",
-    "agent configuration",
-    "user access",
+    "setup",
+    "configuration",
+    "permissions",
     "copilot credits"
   ],
   "objects": [
@@ -29,26 +30,31 @@
     },
     {
       "type": "page",
-      "name": "Select users that can manage or interact with the Agent"
-    },
-    {
-      "type": "page",
       "name": "Agents"
     },
     {
       "type": "page",
       "name": "Purchases & Payables Setup"
+    },
+    {
+      "type": "page",
+      "name": "Vendor Card"
+    },
+    {
+      "type": "page",
+      "name": "Purchase document draft"
     }
   ],
   "features": [
-    "Trial mode processing",
-    "Email account monitoring",
-    "Mailbox folder configuration",
-    "Email review policies",
-    "Known senders management",
-    "Purchase order matching",
-    "Credit note processing",
-    "Copilot credit consumption tracking"
+    "trial mode",
+    "mailbox monitoring",
+    "email review policies",
+    "known senders management",
+    "purchase order matching",
+    "credit note processing",
+    "copilot credit consumption tracking",
+    "user access control",
+    "language and regional settings"
   ],
   "versions": [],
   "parts": 1,
@@ -57,7 +63,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.015307,
+      "cost_usd": 0.015045,
       "pages_in_call": 1
     }
   ]

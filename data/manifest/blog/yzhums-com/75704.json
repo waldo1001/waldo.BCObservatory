@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/75704",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
+  "url": "https://yzhums.com/75704/",
+  "published_at": "2026-12-04T00:18:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:13:31.206Z",
+      "path": "vault:posts/yzhums-com/75704.md",
+      "words": 396
+    },
+    "extracted": {
+      "at": "2026-12-05T00:13:41.710Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.005159
+    },
+    "summarized": {
+      "at": "2026-12-05T00:13:41.711Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-05T00:13:41.712Z"
+    },
+    "published": {
+      "at": "2026-12-05T00:13:41.732Z",
+      "path": "content/posts/yzhums-com/75704.md"
+    }
+  },
+  "input_hash": "2026-12-04T00:18:46.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "751e389a4b9ae4d0e83eadccb0e735f463155ef6a5347d2d2ef5c4968928b924"
+}

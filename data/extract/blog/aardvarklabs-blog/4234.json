@@ -1,0 +1,67 @@
+{
+  "item_id": "blog/aardvarklabs-blog/4234",
+  "url": "https://aardvarklabs.blog/2026/12/04/extension-management-is-moving-what-business-central-administrators-need-to-know/",
+  "title": "Extension Management Is Moving: What Business Central Administrators Need to Know",
+  "source": "aardvarklabs-blog",
+  "published_at": "2026-12-04T13:00:00.000Z",
+  "words": 512,
+  "summary": "Extension management in Business Central is shifting from the client-side Extension Management page to the Apps experience in the Administration Center, providing administrators with a centralized location to manage Microsoft apps, AppSource applications, per-tenant extensions, and development extensions alongside other environment management functions.",
+  "key_points": [
+    "Microsoft is consolidating extension lifecycle management into the Admin Center as part of its cloud-first administration strategy",
+    "Administrators can now view installed applications, manage updates, upload per-tenant extensions, and review dependencies from a single Apps page",
+    "The older Extension Management page within Business Central still exists but is being gradually phased out in favor of Admin Center controls",
+    "Partners benefit from reduced navigation when managing extensions across multiple customer environments",
+    "The Apps page presents an 'All Apps' view by default, which may initially confuse administrators familiar with the older interface"
+  ],
+  "systems": [
+    "administration",
+    "platform",
+    "integration"
+  ],
+  "topics": [
+    "extension management",
+    "admin center",
+    "application lifecycle",
+    "per-tenant extensions",
+    "cloud administration",
+    "developer tools"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Extension Management"
+    },
+    {
+      "type": "other",
+      "name": "Apps"
+    },
+    {
+      "type": "api",
+      "name": "Administration API"
+    }
+  ],
+  "features": [
+    "Apps experience in Admin Center",
+    "Per-tenant extension management",
+    "Application dependency review",
+    "Extension update management",
+    "Development extension handling",
+    "Centralized environment administration"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "If you're still managing extensions exclusively through Extension Management, it's time to start getting comfortable with the Apps page in the Admin Center.",
+      "why_it_matters": "It provides a direct call to action for administrators to transition their workflows to the new location."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005919,
+    "posts_in_call": 1
+  }
+}

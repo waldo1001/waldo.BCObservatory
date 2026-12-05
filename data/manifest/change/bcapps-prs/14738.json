@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14738",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion",
+  "url": "https://github.com/microsoft/BCApps/pull/14738",
+  "published_at": "2026-12-04T05:19:20Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    }
+  },
+  "input_hash": "01795c99cc25b8d1d1a942939ff6859761f4228a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14738,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "01795c99cc25b8d1d1a942939ff6859761f4228a",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "all e vendor bank account approval workflow approve reject delegate events cannot be re added after deletion"
+  }
+}

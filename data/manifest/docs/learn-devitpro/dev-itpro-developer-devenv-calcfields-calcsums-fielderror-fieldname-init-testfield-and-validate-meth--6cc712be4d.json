@@ -5,17 +5,17 @@
   "tier": "official",
   "title": "Field calculation methods",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-calcfields-calcsums-fielderror-fieldname-init-testfield-and-validate-methods",
-  "published_at": "2026-07-01T07:22:26.000Z",
+  "published_at": "2026-12-04T14:00:01.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:22.937Z",
-      "blob": "b09878555b6d9a2ef0ca7c8cea4ab7a9047b9379",
-      "words": 1016,
+      "at": "2026-12-05T00:13:54.996Z",
+      "blob": "42cc678c9e9b6a51a6dfb196a94e59187d14c631",
+      "words": 1034,
       "forms": 0
     },
     "extracted": {
@@ -38,7 +38,7 @@
       "page": false
     }
   },
-  "input_hash": "b09878555b6d9a2ef0ca7c8cea4ab7a9047b9379",
+  "input_hash": "42cc678c9e9b6a51a6dfb196a94e59187d14c631",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -50,7 +50,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1016,
+    "words": 1034,
     "identifiers": [
       "ErrorInfo",
       "SourceTable",
@@ -60,5 +60,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6bca4c9d8b0eca1b30d78d96e78d372e2775b145af28002ed2e2ad1bd7a683ab"
+  "output_hash": "42cc678c9e9b6a51a6dfb196a94e59187d14c631"
 }

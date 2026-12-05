@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Payables Agent Overview in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-  "published_at": "2026-11-06T13:57:34.000Z",
+  "published_at": "2026-12-04T14:26:47.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,39 +13,39 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-07T00:22:50.850Z",
-      "blob": "21a4ff5a907eb46053fbbbbcdc2358768c5e0f14",
-      "words": 2696,
+      "at": "2026-12-05T00:13:36.236Z",
+      "blob": "1c6c07be189c597fbe3926ad5bab7b53e6d6d8d4",
+      "words": 3146,
       "forms": 2
     },
     "extracted": {
-      "at": "2026-11-07T00:23:06.259Z",
+      "at": "2026-12-05T00:13:44.473Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 4,
-      "cost_usd": 0.012913
+      "objects": 5,
+      "cost_usd": 0.014278
     },
     "summarized": {
-      "at": "2026-11-07T00:23:06.269Z",
+      "at": "2026-12-05T00:13:44.474Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-07T00:23:06.270Z",
+      "at": "2026-12-05T00:13:44.475Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-07T00:23:06.270Z",
+      "at": "2026-12-05T00:13:44.476Z",
       "page": false
     }
   },
-  "input_hash": "21a4ff5a907eb46053fbbbbcdc2358768c5e0f14",
+  "input_hash": "1c6c07be189c597fbe3926ad5bab7b53e6d6d8d4",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/payables-agent.md",
     "description": "Payables Agent automates vendor invoice and credit note processing in Business Central. Review purchase drafts and prepare invoices and credit memos for posting.",
-    "ms_date": "2026-11-03",
+    "ms_date": "2026-12-03",
     "ms_topic": "overview",
     "search_form": [
       {
@@ -61,11 +61,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2696,
+    "words": 3146,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "31c85622c4ddaff7d97e52f6d6e1727ede3bedb2d0d6f630aa4c5107be22fae9"
+  "output_hash": "21e0ea314cb36a778a606b3fc859e4e36dd9e514a9e7b16ae6aab590cfd8922d"
 }

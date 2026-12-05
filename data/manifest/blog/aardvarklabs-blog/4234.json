@@ -1,0 +1,45 @@
+{
+  "id": "blog/aardvarklabs-blog/4234",
+  "pillar": "blog",
+  "source": "aardvarklabs-blog",
+  "tier": "community",
+  "title": "Extension Management Is Moving: What Business Central Administrators Need to Know",
+  "url": "https://aardvarklabs.blog/2026/12/04/extension-management-is-moving-what-business-central-administrators-need-to-know/",
+  "published_at": "2026-12-04T13:00:00.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:13:30.065Z",
+      "path": "vault:posts/aardvarklabs-blog/4234.md",
+      "words": 512
+    },
+    "extracted": {
+      "at": "2026-12-05T00:13:41.419Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.005919
+    },
+    "summarized": {
+      "at": "2026-12-05T00:13:41.421Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-05T00:13:41.422Z"
+    },
+    "published": {
+      "at": "2026-12-05T00:13:41.700Z",
+      "path": "content/posts/aardvarklabs-blog/4234.md"
+    }
+  },
+  "input_hash": "2026-11-19T04:09:25.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "177435d7e52deae7dc2970cbc8c1f305840703311fdbe82a05c7a2e6e5ec6520"
+}

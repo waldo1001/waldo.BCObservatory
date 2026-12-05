@@ -989,6 +989,15 @@
       "title_key": "fix self billing test fixture rollback"
     }
   ],
+  "13007": [
+    {
+      "number": 13302,
+      "base": "main",
+      "merged_at": "2026-12-04T18:23:16Z",
+      "url": "https://github.com/microsoft/BCApps/pull/13302",
+      "title_key": "bug fix 190 exclude deductible vat from project ledger entry acy cost"
+    }
+  ],
   "13052": [
     {
       "number": 13971,
@@ -1232,6 +1241,15 @@
       "title_key": "fix sharepoint rest upload 404 caused by trailing slash in parent folder ab 658006"
     }
   ],
+  "13720": [
+    {
+      "number": 13998,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-04T09:02:04Z",
+      "url": "https://github.com/microsoft/BCApps/pull/13998",
+      "title_key": "split the ms std configuration package into functional area packages 13720"
+    }
+  ],
   "13721": [
     {
       "number": 13788,
@@ -1311,6 +1329,15 @@
       "merged_at": "2026-11-20T15:44:39Z",
       "url": "https://github.com/microsoft/BCApps/pull/14354",
       "title_key": "gp better item transaction duplicate handling"
+    }
+  ],
+  "14038": [
+    {
+      "number": 14058,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-04T08:47:52Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14058",
+      "title_key": "reference repository actions locally and sync them with main"
     }
   ],
   "14059": [
@@ -1518,6 +1545,15 @@
       "merged_at": "2026-12-02T17:29:25Z",
       "url": "https://github.com/microsoft/BCApps/pull/14816",
       "title_key": "bug 661831 customer balance to date is slow because it checks every closed entry in the customer s history"
+    }
+  ],
+  "14866": [
+    {
+      "number": 14933,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-04T10:17:40Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14933",
+      "title_key": "use weu runners for country test apps"
     }
   ],
   "unmatched": [
@@ -3214,6 +3250,27 @@
       "merged_at": "2026-12-02T18:53:46Z",
       "url": "https://github.com/microsoft/BCApps/pull/14828",
       "title_key": "expense agent fix corporate card data integrity 14241"
+    },
+    {
+      "number": 13997,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-04T09:19:50Z",
+      "url": "https://github.com/microsoft/BCApps/pull/13997",
+      "title_key": "implement namespace normalization for fabric data and logging in setup pages and platform management 13824"
+    },
+    {
+      "number": 13966,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-04T09:20:09Z",
+      "url": "https://github.com/microsoft/BCApps/pull/13966",
+      "title_key": "bug subscription billing rebilling usage data increases the subscription quantity once per subscription line"
+    },
+    {
+      "number": 14864,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-04T14:14:48Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14864",
+      "title_key": "e documents fix zero amount purchase order import bug 662023"
     }
   ]
 }

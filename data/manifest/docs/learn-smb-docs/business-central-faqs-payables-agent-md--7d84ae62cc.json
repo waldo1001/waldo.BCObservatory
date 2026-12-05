@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Payables Agent Frequently Asked Questions",
   "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
-  "published_at": "2026-11-06T13:57:34.000Z",
+  "published_at": "2026-12-04T14:26:47.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-07T00:22:04.540Z",
-      "blob": "a48a0c80c6434542686d4f3c6d103d7f40228581",
-      "words": 1906,
+      "at": "2026-12-05T00:13:29.626Z",
+      "blob": "a7afe2f343b288b85307d8ac5a00106495ce3947",
+      "words": 1947,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-07T00:22:20.690Z",
+      "at": "2026-12-05T00:13:35.501Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.010012
+      "cost_usd": 0.010139
     },
     "summarized": {
-      "at": "2026-11-07T00:22:20.697Z",
+      "at": "2026-12-05T00:13:35.503Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-07T00:22:20.698Z",
+      "at": "2026-12-05T00:13:35.505Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-07T00:22:20.698Z",
+      "at": "2026-12-05T00:13:35.506Z",
       "page": false
     }
   },
-  "input_hash": "a48a0c80c6434542686d4f3c6d103d7f40228581",
+  "input_hash": "a7afe2f343b288b85307d8ac5a00106495ce3947",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/faqs-payables-agent.md",
     "description": "Learn how Payables Agent creates purchase invoices and credit memos in Business Central, including review controls, limitations, and responsible use.",
-    "ms_date": "2026-11-03",
+    "ms_date": "2026-12-03",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1906,
+    "words": 1947,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4e19adac2cd124a1b433f93b4a3741702ef477c26cdeade8b546b8b080f6d0f8"
+  "output_hash": "c33c844219340573e39e52e3c7ce01e857ae69d4e234202492fc205aef51e606"
 }

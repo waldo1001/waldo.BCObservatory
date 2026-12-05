@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/14879",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Purchases: Restore order quantities when posting a corrective credit memo from the list",
+  "url": "https://github.com/microsoft/BCApps/pull/14879",
+  "published_at": "2026-12-04T17:22:14Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:13:56.509Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 1,
+      "unjoined": 1
+    }
+  },
+  "input_hash": "392382925aae6aa3ae5b69875e3affb61e47185f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14879,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "392382925aae6aa3ae5b69875e3affb61e47185f",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "purchases restore order quantities when posting a corrective credit memo from the list"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "cccfd0e63f2a7e89ff987b805460df0f2fff9860bcc4ae720832c0cf935c6024"
+}

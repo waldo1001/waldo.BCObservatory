@@ -2,23 +2,27 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-al-arithmetic-operators.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-arithmetic-operators",
   "title": "Arithmetic operators",
-  "blob": "14bc25c6e222506dea45f7242eb3c71d620ecb5d",
-  "summary": "Arithmetic operators in AL define type conversion rules for unary and binary operations on numeric, date, time, text, and code data types. Use this page to understand operator behavior and resulting data types in AL expressions.",
+  "blob": "c6cabc852f4d63a2198f689d2399bd5c4dd19a65",
+  "summary": "Arithmetic operators in AL shows type conversion rules for unary and binary arithmetic operators (+, -, *, /, DIV, MOD) across different data types with resulting data types and examples.",
   "systems": [
     "development"
   ],
   "topics": [
-    "operators",
+    "al operators",
     "arithmetic",
     "type conversion",
-    "al language"
+    "unary operators",
+    "binary operators",
+    "al data types"
   ],
   "objects": [],
   "features": [
-    "unary operators",
-    "binary operators",
+    "unary arithmetic operators",
+    "binary arithmetic operators",
     "type conversion rules",
-    "overflow handling"
+    "operator precedence",
+    "overflow handling",
+    "concatenation"
   ],
   "versions": [],
   "parts": 1,
@@ -27,8 +31,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003822,
-      "pages_in_call": 8
+      "cost_usd": 0.003786,
+      "pages_in_call": 1
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14810",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Deliverable 660642: Handle Receipt number required vs. no receipt",
+  "url": "https://github.com/microsoft/BCApps/pull/14810",
+  "published_at": "2026-12-04T13:52:06Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    }
+  },
+  "input_hash": "f61d0319ee9a30b1d32fe7cfb220f2e6d77dba51:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14810,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f61d0319ee9a30b1d32fe7cfb220f2e6d77dba51",
+    "author": "BardurKnudsen",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "deliverable 660642 handle receipt number required vs no receipt"
+  }
+}

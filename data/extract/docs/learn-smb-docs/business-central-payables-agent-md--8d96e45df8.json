@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/payables-agent.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
   "title": "Payables Agent Overview in Business Central",
-  "blob": "21a4ff5a907eb46053fbbbbcdc2358768c5e0f14",
-  "summary": "The Payables Agent is an autonomous AI agent that processes vendor invoices and credit notes from email, extracts document data, identifies vendors, and creates purchase document drafts for supervisor review before finalization.",
+  "blob": "1c6c07be189c597fbe3926ad5bab7b53e6d6d8d4",
+  "summary": "The Payables Agent automates vendor invoice and credit note processing by monitoring mailboxes for PDF documents, extracting data, suggesting purchase documents, and presenting drafts for supervisor review before finalization.",
   "systems": [
     "copilot",
     "purchasing",
@@ -13,38 +13,42 @@
     "payables agent",
     "invoice processing",
     "credit notes",
-    "email monitoring",
-    "purchase documents",
+    "ai automation",
     "vendor management",
-    "document automation"
+    "accounts payable",
+    "e-documents"
   ],
   "objects": [
     {
-      "type": "page",
+      "type": "other",
       "name": "Inbound E-Documents"
     },
     {
-      "type": "page",
+      "type": "other",
+      "name": "Purchase document draft"
+    },
+    {
+      "type": "table",
       "name": "Purchase Invoices"
     },
     {
-      "type": "page",
+      "type": "table",
       "name": "Purchase Credit Memos"
     },
     {
-      "type": "page",
-      "name": "Purchase document draft"
+      "type": "other",
+      "name": "Copilot pane"
     }
   ],
   "features": [
-    "Email monitoring for vendor invoices and credit notes",
-    "PDF document extraction and analysis",
+    "Email monitoring for vendor invoices",
+    "PDF extraction and document type recognition",
     "Vendor identification and creation",
-    "Purchase order matching",
-    "Agent supervisor review and approval",
-    "Purchase invoice and credit memo draft generation",
-    "Application warnings and validation",
-    "Copilot Credits billing"
+    "Purchase order line matching",
+    "Historical matching from prior invoices",
+    "AI-assisted account suggestion",
+    "Credit note processing and application",
+    "Agent supervisor review workflows"
   ],
   "versions": [],
   "parts": 1,
@@ -53,7 +57,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.012913,
+      "cost_usd": 0.014278,
       "pages_in_call": 1
     }
   ]

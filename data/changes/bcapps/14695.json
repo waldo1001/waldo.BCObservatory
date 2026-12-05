@@ -1,0 +1,146 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14695,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14695",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-04T19:02:47Z",
+  "merge_commit_sha": "7f0f1f40c7a3723171bb8aa6ad803bb64ac39bdf",
+  "author": "nikolakukrika",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Support Markdown files in Business Skills import",
+  "body_hash": "2cc62d14387af0886901cca299adc69a5bb57f6b87ddf9b16533f0ee77887df1",
+  "fixes_issues": [],
+  "work_items": [
+    658202
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/Business Skills/README.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/BusinessSkills.Page.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillImport.XmlPort.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillImportDialog.Page.al",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillMarkdownImport.Codeunit.al",
+      "status": "added",
+      "additions": 102,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillPort.Codeunit.al",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 11,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/Business Skills/src/BusinessSkillBuilderTest.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/Business Skills/src/BusinessSkillTest.Codeunit.al",
+      "status": "modified",
+      "additions": 244,
+      "deletions": 9,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 8,
+    "additions": 447,
+    "deletions": 27,
+    "al": 5
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/Business Skills/src/BusinessSkills.Page.al",
+        "status": "modified",
+        "key": "page/4160",
+        "type": "page",
+        "id": 4160,
+        "name": "Business Skills",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4160"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillImport.XmlPort.al",
+        "status": "modified",
+        "key": "xmlport/4161",
+        "type": "xmlport",
+        "id": 4161,
+        "name": "Business Skill Import",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "xmlport/4161"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillPort.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4167",
+        "type": "codeunit",
+        "id": 4167,
+        "name": "Business Skill Port",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/4167"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillImportDialog.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Business Skills/src/ImportExport/BusinessSkillMarkdownImport.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

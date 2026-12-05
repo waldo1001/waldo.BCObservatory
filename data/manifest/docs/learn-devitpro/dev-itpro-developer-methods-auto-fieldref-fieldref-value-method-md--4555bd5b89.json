@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "FieldRef.Value([Any]) Method",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-value-method",
-  "published_at": "2026-10-07T12:07:15.000Z",
+  "published_at": "2026-12-04T14:06:57.000Z",
   "language": "en",
   "state": "fetched",
   "stages": {
@@ -13,29 +13,32 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-07T18:12:51.279Z",
-      "blob": "4ddebb5436fcf268010b27dcb131cdb3cdf5c4ea",
-      "words": 253,
+      "at": "2026-12-05T00:13:44.462Z",
+      "blob": "3cc51edd00e7e7d029f336178053b395ed373099",
+      "words": 291,
       "forms": 0
     }
   },
-  "input_hash": "4ddebb5436fcf268010b27dcb131cdb3cdf5c4ea",
+  "input_hash": "3cc51edd00e7e7d029f336178053b395ed373099",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/methods-auto/fieldref/fieldref-value-method.md",
     "description": "Sets or gets the value of the field that is currently selected.",
-    "ms_date": "2026-10-01",
+    "ms_date": "2026-12-04",
     "ms_topic": "reference",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 253,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 291,
+    "identifiers": [
+      "FieldRef",
+      "DecimalPlaces"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4ddebb5436fcf268010b27dcb131cdb3cdf5c4ea"
+  "output_hash": "3cc51edd00e7e7d029f336178053b395ed373099"
 }

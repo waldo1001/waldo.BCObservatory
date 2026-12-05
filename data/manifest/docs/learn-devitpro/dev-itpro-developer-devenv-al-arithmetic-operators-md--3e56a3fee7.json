@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Arithmetic operators",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-arithmetic-operators",
-  "published_at": "2025-07-10T13:59:23.000Z",
+  "published_at": "2026-12-04T14:00:48.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,32 +13,32 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:35.605Z",
-      "blob": "14bc25c6e222506dea45f7242eb3c71d620ecb5d",
-      "words": 313,
+      "at": "2026-12-05T00:13:52.190Z",
+      "blob": "c6cabc852f4d63a2198f689d2399bd5c4dd19a65",
+      "words": 327,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:19:13.346Z",
+      "at": "2026-12-05T00:14:04.087Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003822
+      "cost_usd": 0.003786
     },
     "summarized": {
-      "at": "2026-10-06T19:19:17.543Z",
+      "at": "2026-12-05T00:14:10.078Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:19:17.543Z",
+      "at": "2026-12-05T00:14:10.080Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:19:17.544Z",
+      "at": "2026-12-05T00:14:10.081Z",
       "page": false
     }
   },
-  "input_hash": "14bc25c6e222506dea45f7242eb3c71d620ecb5d",
+  "input_hash": "c6cabc852f4d63a2198f689d2399bd5c4dd19a65",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 313,
+    "words": 327,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e028b815625c29d90ec4c3facc42b987cecf9a577537eac7e1118c45e71403ea"
+  "output_hash": "0ad7e6a51d41e65a7869b870252c649fbb26030a14be77241a3bee67b6307d39"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14845",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes",
+  "url": "https://github.com/microsoft/BCApps/pull/14845",
+  "published_at": "2026-12-04T17:18:04Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-05T00:13:51.083Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-05T00:13:58.775Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004265
+    },
+    "linked": {
+      "at": "2026-12-05T00:13:58.996Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-05T00:13:59.002Z",
+      "path": "content/changes/bcapps/14845.md"
+    }
+  },
+  "input_hash": "3d40ffff5272365fa570a06046c8a126656720c5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14845,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "3d40ffff5272365fa570a06046c8a126656720c5",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "inventory transfer routes matrix shows a configured in transit code for direct routes"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "54c5760b0f07b2b4280084b4d7af82e883da5a80087cddfdf2b8952de6f7b21a"
+}

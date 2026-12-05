@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2425",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Admin API for PTE publishing/installing for BC29 and later",
+  "url": "https://github.com/microsoft/AL-Go/pull/2425",
+  "published_at": "2026-12-04T08:56:36Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    }
+  },
+  "input_hash": "b09b6fbdb47bbdebc60943a47441455bf02a2269:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2425,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "b09b6fbdb47bbdebc60943a47441455bf02a2269",
+    "author": "spetersenms",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "admin api for pte publishing installing for bc29 and later"
+  }
+}

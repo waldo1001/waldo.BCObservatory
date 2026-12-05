@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Working With Media on Records",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-working-with-media-on-records",
-  "published_at": "2026-10-01T12:54:17.000Z",
+  "published_at": "2026-12-04T14:03:23.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,44 +13,44 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.365Z",
-      "blob": "c4dbc68e0cb3192a4f8195c59f2255a2c90dc98d",
-      "words": 1671,
+      "at": "2026-12-05T00:13:49.042Z",
+      "blob": "4051c6ef31f171c5a9767eb4197704eba7ae8cec",
+      "words": 1781,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:34:46.167Z",
+      "at": "2026-12-05T00:14:00.814Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 2,
-      "cost_usd": 0.017669
+      "cost_usd": 0.010709
     },
     "summarized": {
-      "at": "2026-10-06T13:34:46.209Z",
+      "at": "2026-12-05T00:14:00.816Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:34:46.209Z",
+      "at": "2026-12-05T00:14:00.817Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:34:46.210Z",
+      "at": "2026-12-05T00:14:00.818Z",
       "page": false
     }
   },
-  "input_hash": "c4dbc68e0cb3192a4f8195c59f2255a2c90dc98d",
+  "input_hash": "4051c6ef31f171c5a9767eb4197704eba7ae8cec",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-working-with-media-on-records.md",
     "description": "Learn how to upload media, such as an image, to the database for displaying with records in the client.",
-    "ms_date": "2026-09-14",
+    "ms_date": "2026-12-04",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1671,
+    "ai_usage": "ai-assisted",
+    "words": 1781,
     "identifiers": [
       "MediaSetField",
       "mediaSourceTable",
@@ -60,5 +60,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "a35365b4434ceadde5086c229908513ecfe015a9d7164717edf4354121874bdf"
+  "output_hash": "143ac13308f562a390cf19c87ce72f39b6b12cf5726be79432eba122f934ad8c"
 }

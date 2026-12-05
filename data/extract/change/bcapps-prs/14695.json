@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14695",
+  "number": 14695,
+  "title": "Support Markdown files in Business Skills import",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Business Skills import now supports Markdown files alongside XML through the same import action, with YAML frontmatter parsing for metadata and batch file processing capabilities.",
+  "key_points": [
+    "Markdown files can be imported as skills with metadata from YAML frontmatter (name and description)",
+    "Single and multiple file selection supported with case-insensitive extension dispatch",
+    "Missing metadata in single-file imports opens an editable dialog; batch imports use filename as fallback for missing names",
+    "Markdown skill content stored as SecretText instructions while remaining inactive for review",
+    "New internal dialog page and Markdown import codeunit added for the import workflow"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Support Markdown skill files alongside existing XML imports through the same Business Skills Import action",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004259,
+    "changes_in_call": 1
+  }
+}

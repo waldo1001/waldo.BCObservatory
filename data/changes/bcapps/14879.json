@@ -1,0 +1,84 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14879,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14879",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-04T17:22:14Z",
+  "merge_commit_sha": "392382925aae6aa3ae5b69875e3affb61e47185f",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Purchases: Restore order quantities when posting a corrective credit memo from the list",
+  "body_hash": "e241ffe3e336644483981b57b7be306e92961ea96874d36360046c939d99aff6",
+  "fixes_issues": [],
+  "work_items": [
+    661730
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseCreditMemos.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Purchases/Document/PurchaseCreditMemos.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/ERM-Purchase/ERMSalesPurchCorrectDocs.Codeunit.al",
+      "status": "modified",
+      "additions": 125,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 129,
+    "deletions": 0,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Purchases/Document/PurchaseCreditMemos.Page.al",
+        "status": "modified",
+        "key": "page/9309",
+        "type": "page",
+        "id": 9309,
+        "name": "Purchase Credit Memos",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/9309"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseCreditMemos.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "purchasing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

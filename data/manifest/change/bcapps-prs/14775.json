@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14775",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix troubleshooting session page test user setup",
+  "url": "https://github.com/microsoft/BCApps/pull/14775",
+  "published_at": "2026-12-04T11:42:34Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    }
+  },
+  "input_hash": "dedb5f18b5f328795fce0427525a3794e6868289:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14775,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "dedb5f18b5f328795fce0427525a3794e6868289",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix troubleshooting session page test user setup"
+  }
+}

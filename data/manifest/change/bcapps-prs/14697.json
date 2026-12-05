@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14697",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": " Fix Outlook Add-in PDF tests",
+  "url": "https://github.com/microsoft/BCApps/pull/14697",
+  "published_at": "2026-12-04T14:52:23Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-05T00:13:03.967Z"
+    }
+  },
+  "input_hash": "a90b9bd10561375668adfbd5833b49ee9bebdc0a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14697,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a90b9bd10561375668adfbd5833b49ee9bebdc0a",
+    "author": "Kimi310",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix outlook add in pdf tests"
+  }
+}

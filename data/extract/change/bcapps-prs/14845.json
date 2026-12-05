@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14845",
+  "number": 14845,
+  "title": "Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "The Transfer Routes Matrix now correctly displays a configured in-transit code for direct routes instead of always showing 'Direct', allowing visibility of the code without opening the route details.",
+  "key_points": [
+    "Direct routes with an in-transit code now show the code value in the matrix instead of 'Direct'",
+    "Direct routes without an in-transit code continue to display 'Direct' as before",
+    "The change affects only the display logic in the In-Transit Code view",
+    "Opening a route from the matrix and other views remain unchanged",
+    "Related test updated to expect the in-transit code value"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": "Direct Transfer turned on always showed Direct, even when an in-transit code was set on the route.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004265,
+    "changes_in_call": 1
+  }
+}

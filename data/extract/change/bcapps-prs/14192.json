@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14192",
+  "number": 14192,
+  "title": "Changed misleading logic of onedrive file creation to not always fallback to file already exists",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "OneDrive file creation logic was corrected to avoid always falling back to assuming the file already exists when creation attempts fail.",
+  "key_points": [
+    "Fixed misleading error handling in OneDrive file creation",
+    "Changed fallback behavior to no longer assume file already exists on every failure",
+    "Affects Document Service Management codeunit",
+    "Improves accuracy of file creation status detection"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Changed misleading OneDrive file creation logic that would always fallback to file already exists on every unsuccessful attempt of creating the file.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003193,
+    "changes_in_call": 1
+  }
+}

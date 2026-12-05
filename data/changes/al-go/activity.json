@@ -1,16 +1,55 @@
 {
   "open": [
     {
-      "number": 2397,
-      "title": "Support calling AL-Go workflows as reusable workflows (workflow_call)",
-      "url": "https://github.com/microsoft/AL-Go/pull/2397",
+      "number": 2468,
+      "title": "Support multi-level custom template inheritance",
+      "url": "https://github.com/microsoft/AL-Go/pull/2468",
       "base": "main",
       "major": null,
-      "author": "y0m0",
+      "author": "ChrisBlankDe",
       "labels": [],
       "draft": false,
-      "created_at": "2026-10-07T11:05:23Z",
-      "updated_at": "2026-12-03T23:51:57Z",
+      "created_at": "2026-11-20T10:31:30Z",
+      "updated_at": "2026-12-04T16:27:07Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2462,
+      "title": "RunTests - Code Coverage",
+      "url": "https://github.com/microsoft/AL-Go/pull/2462",
+      "base": "main",
+      "major": null,
+      "author": "spetersenms",
+      "labels": [],
+      "draft": true,
+      "created_at": "2026-11-13T13:53:21Z",
+      "updated_at": "2026-12-04T15:34:55Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2483,
+      "title": "Isolate build resources and cleanup on shared Docker hosts",
+      "url": "https://github.com/microsoft/AL-Go/pull/2483",
+      "base": "main",
+      "major": null,
+      "author": "spetersenms",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-01T16:33:31Z",
+      "updated_at": "2026-12-04T14:22:44Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2385,
+      "title": "Issue 2336 - Option to fail deployment",
+      "url": "https://github.com/microsoft/AL-Go/pull/2385",
+      "base": "main",
+      "major": null,
+      "author": "thomasroennTRM",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-09-28T08:59:48Z",
+      "updated_at": "2026-12-04T12:46:25Z",
       "community_contribution": false
     },
     {
@@ -23,20 +62,20 @@
       "labels": [],
       "draft": false,
       "created_at": "2026-11-13T08:01:24Z",
-      "updated_at": "2026-12-03T21:33:03Z",
+      "updated_at": "2026-12-04T12:25:00Z",
       "community_contribution": false
     },
     {
-      "number": 2468,
-      "title": "Support multi-level custom template inheritance",
-      "url": "https://github.com/microsoft/AL-Go/pull/2468",
+      "number": 2397,
+      "title": "Support calling AL-Go workflows as reusable workflows (workflow_call)",
+      "url": "https://github.com/microsoft/AL-Go/pull/2397",
       "base": "main",
       "major": null,
-      "author": "ChrisBlankDe",
+      "author": "y0m0",
       "labels": [],
-      "draft": true,
-      "created_at": "2026-11-20T10:31:30Z",
-      "updated_at": "2026-12-03T20:40:10Z",
+      "draft": false,
+      "created_at": "2026-10-07T11:05:23Z",
+      "updated_at": "2026-12-04T11:05:14Z",
       "community_contribution": false
     },
     {
@@ -63,32 +102,6 @@
       "draft": false,
       "created_at": "2026-11-11T13:21:05Z",
       "updated_at": "2026-12-03T15:28:02Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2385,
-      "title": "Issue 2336 - Option to fail deployment",
-      "url": "https://github.com/microsoft/AL-Go/pull/2385",
-      "base": "main",
-      "major": null,
-      "author": "thomasroennTRM",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-09-28T08:59:48Z",
-      "updated_at": "2026-12-03T14:13:19Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2483,
-      "title": "Isolate build resources and cleanup on shared Docker hosts",
-      "url": "https://github.com/microsoft/AL-Go/pull/2483",
-      "base": "main",
-      "major": null,
-      "author": "spetersenms",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-01T16:33:31Z",
-      "updated_at": "2026-12-02T15:55:27Z",
       "community_contribution": false
     },
     {
@@ -128,19 +141,6 @@
       "draft": false,
       "created_at": "2026-06-03T15:24:31Z",
       "updated_at": "2026-12-01T22:49:36Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2425,
-      "title": "Admin API for PTE publishing/installing for BC29 and later",
-      "url": "https://github.com/microsoft/AL-Go/pull/2425",
-      "base": "main",
-      "major": null,
-      "author": "spetersenms",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-10-29T12:58:22Z",
-      "updated_at": "2026-12-01T15:49:03Z",
       "community_contribution": false
     },
     {
@@ -274,19 +274,6 @@
       "community_contribution": false
     },
     {
-      "number": 2462,
-      "title": "RunTests - Code Coverage",
-      "url": "https://github.com/microsoft/AL-Go/pull/2462",
-      "base": "main",
-      "major": null,
-      "author": "spetersenms",
-      "labels": [],
-      "draft": true,
-      "created_at": "2026-11-13T13:53:21Z",
-      "updated_at": "2026-11-24T14:50:55Z",
-      "community_contribution": false
-    },
-    {
       "number": 2467,
       "title": "Support repository custom properties in conditional settings",
       "url": "https://github.com/microsoft/AL-Go/pull/2467",
@@ -366,6 +353,26 @@
     }
   ],
   "issues": [
+    {
+      "number": 2491,
+      "title": "[Bug]: BC container builds on GitHub-hosted runners fail under Hyper-V isolation (out of disk), with misleading errors",
+      "url": "https://github.com/microsoft/AL-Go/issues/2491",
+      "labels": [],
+      "author": "SteveKrisjanovsD365",
+      "created_at": "2026-12-04T21:53:42Z",
+      "comments": 0
+    },
+    {
+      "number": 2490,
+      "title": "[Bug]: Reduce Dependency Version does not work with NuGetFeedSelectMode=Earliest",
+      "url": "https://github.com/microsoft/AL-Go/issues/2490",
+      "labels": [
+        "bug"
+      ],
+      "author": "ChrisBlankDe",
+      "created_at": "2026-12-04T15:08:24Z",
+      "comments": 0
+    },
     {
       "number": 2489,
       "title": "[Bug]: Excluded system files are not removed from downstream repositories when already absent from the custom template",

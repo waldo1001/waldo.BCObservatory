@@ -2,19 +2,21 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-working-with-media-on-records.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-working-with-media-on-records",
   "title": "Working With Media on Records",
-  "blob": "c4dbc68e0cb3192a4f8195c59f2255a2c90dc98d",
-  "summary": "Media and MediaSet data types enable storing images and documents in system tables for display on records, pages, reports, and tile layouts with better performance and caching than BLOB fields.",
+  "blob": "4051c6ef31f171c5a9767eb4197704eba7ae8cec",
+  "summary": "Working with media on records describes how to upload and manage images and other media files in Business Central using BLOB, Media, or MediaSet data types, with guidance on displaying media in list pages with tile layouts, card pages, and reports.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
-    "media handling",
+    "media",
+    "blob",
+    "mediaset",
     "data types",
-    "record storage",
-    "performance",
-    "image management",
-    "blob alternatives"
+    "images",
+    "records",
+    "al development",
+    "reports"
   ],
   "objects": [
     {
@@ -29,10 +31,11 @@
   "features": [
     "Media data type",
     "MediaSet data type",
+    "BLOB data type",
+    "Media caching",
     "MIME type support",
+    "Tile layout display",
     "Media indexing",
-    "Media sharing between tables",
-    "RDLC report media integration",
     "Automatic deletion of unused media"
   ],
   "versions": [
@@ -44,8 +47,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.017669,
-      "pages_in_call": 2
+      "cost_usd": 0.010709,
+      "pages_in_call": 1
     }
   ]
 }

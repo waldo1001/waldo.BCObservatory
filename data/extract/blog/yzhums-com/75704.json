@@ -1,0 +1,65 @@
+{
+  "item_id": "blog/yzhums-com/75704",
+  "url": "https://yzhums.com/75704/",
+  "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
+  "source": "yzhums-com",
+  "published_at": "2026-12-04T00:18:44.000Z",
+  "words": 396,
+  "summary": "Building a custom tree navigation menu in Business Central using a Control Add-in with JavaScript and CSS. This approach enables users to organize pages, reports, XMLports, and queries in a grouped tree view with search and custom icons, configured through a standard AL setup page.",
+  "key_points": [
+    "Tree view layout with expand/collapse support and custom icons for menu organization",
+    "Supports running multiple object types: pages, reports, XMLports, and queries",
+    "Built-in search and filter functionality for quick menu item access",
+    "Configuration stored in an AL table with an easy lookup interface",
+    "Control Add-in uses JavaScript and CSS for responsive web client rendering"
+  ],
+  "systems": [
+    "development",
+    "platform",
+    "administration"
+  ],
+  "topics": [
+    "control add-in",
+    "tree navigation",
+    "custom menu",
+    "javascript",
+    "user interface",
+    "role center"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "Classic Menu Config"
+    },
+    {
+      "type": "codeunit",
+      "name": "NavTreeAddIn.ControlAddIn.al"
+    }
+  ],
+  "features": [
+    "Tree View Layout",
+    "Custom Icons",
+    "Multiple Object Types",
+    "Filter & Search",
+    "Easy Configuration",
+    "MenuItemSelected event",
+    "OnLookup object selection",
+    "Role Center integration"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Some business scenarios require a clean, consolidated tree menu where users can quickly access pages, reports, and data lists with custom grouping and icons.",
+      "why_it_matters": "Explains the business need and use case that motivates this custom solution beyond standard Role Centers"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005159,
+    "posts_in_call": 1
+  }
+}
