@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14738",
+  "number": 14738,
+  "title": "[Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform",
+    "development"
+  ],
+  "summary": "Fixed a bug where the Approve, Reject, and Delegate events in Vendor Bank Account Approval Workflow could not be re-added after deletion by establishing missing predecessor relationships in the workflow event library.",
+  "key_points": [
+    "Added missing predecessor relationships linking Approve/Reject/Delegate events to the vendor bank account approval request event",
+    "Included upgrade logic to populate these relationships for existing companies",
+    "Added regression tests covering deletion and re-addition scenarios for all three events",
+    "Workflow events can now be selected, saved, and retained after reload"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "The workflow event library is missing predecessor relationships linking these three events to Approval of a vendor bank account is requested.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003898,
+    "changes_in_call": 1
+  }
+}
