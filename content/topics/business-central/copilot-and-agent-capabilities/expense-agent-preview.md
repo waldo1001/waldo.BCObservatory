@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.975Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -172,6 +172,10 @@ links:
     - change/bcapps/14528
     - change/bcapps/14598
     - change/bcapps/14706
+    - change/bcapps/14739
+    - change/bcapps/14810
+    - change/bcapps/14839
+    - change/bcapps/14840
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -278,6 +282,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
 - [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "clarified that evaluation processing is subject to change"
+- [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "Payables Agent now supports data query tools and benefits from refined"
+- [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../changes/bcapps/14810.md) (code change): "Expense Agent now allows missing receipt numbers for expenses below"
+- [#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14839.md) (code change): "Affects the Expense Agent app's GL account setup process"
+- [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "Part of the Expense Agent app on BC29"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "expense agent; mobile app; receipt scanning; mileage tracking; offline mode"

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:00:01.459Z"
+  at: "2026-12-05T00:55:56.315Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 13c017209761dc8d0e5dce098912b238bb270d4d2b972902a2e52469fded9ac1
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Layers/NA/BaseApp/Profiles/PayrollAdministrator.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/NA/BaseApp/Profiles/PayrollAdministrator.Profile.al
     title: src/Layers/NA/BaseApp/Profiles/PayrollAdministrator.Profile.al (releases/29.x)
     date: null
-    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
+    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Profile "PAYROLL ADMINISTRATOR" (US) in the US country layer. Introduced in BC29, still in BC30.
 
-US country layer · captioned "Payroll Administrator" · BC29-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Layers/NA/BaseApp/Profiles/PayrollAdministrator.Profile.al) · facts from BC29
+US country layer · captioned "Payroll Administrator" · BC29-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/NA/BaseApp/Profiles/PayrollAdministrator.Profile.al) · facts from BC29
 
 An object of the [US localization](../../localizations/us.md), not part of W1.
 

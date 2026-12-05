@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/developing-reports
 type: topic
 title: Developing reports
-summary: "Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, report extensions, substitution, obsoleting, testing, telemetry and performance. It answers how to design, extend, format, expose, run, test and troubleshoot reports."
+summary: Developing reports in AL for Business Central covers report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, extensions, substitution, obsoleting, telemetry, performance, troubleshooting and testing. It answers how to design, extend, format, expose, run and diagnose reports.
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f7a90118cb3c86c65101000a2cf9b0a441aaae65c18df0832c9ca2d3f7762609
+  input_hash: 636fd1becdd57c35ad97f6930660eca73bdde29a7c7a2e457c456e3036710afa
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-how-create-custom-report-layout
@@ -84,7 +84,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-howto-report-layout
     title: Creating a Word layout report
-    date: "2025-02-13"
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -409,28 +409,28 @@ narrative: generated
 
 # Developing reports
 
-> Developing reports in AL for Business Central: report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, report extensions, substitution, obsoleting, testing, telemetry and performance. It answers how to design, extend, format, expose, run, test and troubleshoot reports.
+> Developing reports in AL for Business Central covers report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, extensions, substitution, obsoleting, telemetry, performance, troubleshooting and testing. It answers how to design, extend, format, expose, run and diagnose reports.
 
 Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers building reports in AL from end to end. A report is defined by a report object with a dataset (data items and columns), one or more layouts (Excel, Word, RDL), and an optional request page where users set options and filters. The Reports overview, Report Design Overview and Report object pages give the basics, and the walkthrough on designing a report from multiple tables shows an RDL report with filtering and totaling.
+This section is the main reference for building reports in AL. It starts with the report object and the Reports overview, then moves to the dataset (data items and columns) and the layouts that present the data: Word, Excel and RDL. Request pages let users set options and filters before a report runs.
 
-Existing reports can be changed with report extension objects, which add columns, data items, triggers, request page elements and layouts. Substitution through the OnAfterSubstituteReport event is the older alternative. Subtopics cover formatting report data, layouts, discoverability, triggers and events, and how users work with reports.
+Subtopics go deeper. They cover formatting report data, report layouts, discoverability, triggers and events, and how users run, print and schedule reports. An AL language reference subtopic is also included.
 
-For operations and quality, the section includes pages on obsoleting reports, testing datasets with AL test codeunits, report generation telemetry, performance and troubleshooting. Start with Reports overview, then the Report dataset and Report object pages, and use the subtopics for layouts and formatting details.
+For changing existing reports, there are pages on report extension objects, a report extension example, and report substitution. Operations pages cover telemetry, performance, troubleshooting, obsoleting reports and testing datasets with AL test codeunits. Start with the Reports overview and Report Design Overview. Then follow the walkthrough on designing a report from multiple tables.
 
 ## Key points
 
-- A report object combines a dataset (data items and columns), layouts (RDL, Word, Excel) and a request page.
-- Report extension objects add columns, data items, triggers, request page elements and multiple layouts to existing reports; the extensible property is involved.
-- Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement; from 2021 release wave 1, report extensions are an alternative.
-- Request pages use properties such as RequestFilterFields and SaveValues; teaching tips and help links are covered (2023 release wave 1).
-- Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState; layout-level obsolescence is available from 2025 release wave 1.
-- Report datasets can be tested with the Library - Report Dataset codeunit, using RunReportAndLoad and AssertElementWithValueExists without server file access.
-- Report generation telemetry tracks successful, failed and canceled runs, dataset time, rendering time, SQL execution and output formats, and supports performance analysis.
-- Subtopics cover formatting data (AutoFormatType, DecimalPlaces), layouts, discoverability (UsageCategory), triggers and events, and user tasks like printing and scheduling.
+- A report dataset is built from data items (tables) and columns (fields, variables, expressions), with table relations and optional captions.
+- Layouts can be Excel, Word or RDL, and a report can have multiple layouts. The Report layouts subtopic has 22 pages on them.
+- Report extension objects add columns, data items, triggers, request page elements and layouts to existing reports. The extensible property is involved.
+- Report substitution uses the OnAfterSubstituteReport event in Codeunit 44 ReportManagement. From 2021 release wave 1, report extensions are an alternative.
+- Request pages use RequestFilterFields and SaveValues to let users set filters and saved options.
+- Obsoleting reports uses ObsoleteReason, ObsoleteTag and ObsoleteState. Layout-level obsolescence applies from 2025 release wave 1.
+- Report telemetry tracks successful, failed and canceled runs, including dataset generation time, rendering time and SQL execution. It supports performance analysis and troubleshooting.
+- Report datasets can be tested with AL test codeunits using the Library - Report Dataset codeunit and RunReportAndLoad, without server file system access.
 
 ## Subtopics
 

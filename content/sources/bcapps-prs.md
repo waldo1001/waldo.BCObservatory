@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1508 code changes in the knowledge base, 2026-07-07 to 2026-12-03, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1520 code changes in the knowledge base, 2026-07-07 to 2026-12-04, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T00:17:10.168Z"
+  at: "2026-12-05T00:13:03.967Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: f1525045420817a668f0fbc5a9ccc30bf02fef4fa7fcf9ff39b8cb76c0bef982
+  input_hash: c561e5ecb9f4cffcfdc646110a5c1b97c11a013341e68342ef3a1bd9e3629124
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1543,36 +1543,48 @@ links:
     - change/bcapps/14739
     - change/bcapps/14783
     - change/bcapps/14498
+    - change/bcapps/14738
+    - change/bcapps/14848
+    - change/bcapps/14771
+    - change/bcapps/14810
+    - change/bcapps/13208
+    - change/bcapps/14839
+    - change/bcapps/14844
+    - change/bcapps/14845
+    - change/bcapps/14847
+    - change/bcapps/14879
+    - change/bcapps/14192
+    - change/bcapps/14695
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1508
+item_count: 1520
 footprint:
   systems:
     - id: development
-      weight: 665
+      weight: 666
     - id: finance
       weight: 584
     - id: integration
-      weight: 455
+      weight: 459
     - id: inventory
-      weight: 291
+      weight: 293
     - id: sales
       weight: 271
     - id: copilot
-      weight: 224
+      weight: 232
   topics:
     - id: bc30
-      weight: 1364
+      weight: 1376
     - id: main
-      weight: 1364
+      weight: 1376
     - id: fix
-      weight: 949
+      weight: 959
     - id: feature
-      weight: 416
+      weight: 418
     - id: bc29
       weight: 144
     - id: releases/29.x
@@ -1612,12 +1624,12 @@ footprint:
       weight: 18
   features: []
 first_item: "2026-07-07"
-last_item: "2026-12-03"
+last_item: "2026-12-04"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1508 code changes in the knowledge base, 2026-07-07 to 2026-12-03, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1520 code changes in the knowledge base, 2026-07-07 to 2026-12-04, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1625,12 +1637,12 @@ last_item: "2026-12-03"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (665) | bc30 (1364) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (584) | main (1364) | page Expense Agent Setup Wizard (28) |
-| integration (455) | fix (949) | table Expense Report Header (24) |
-| inventory (291) | feature (416) | table Expense Report Line (22) |
+| development (666) | bc30 (1376) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (584) | main (1376) | page Expense Agent Setup Wizard (28) |
+| integration (459) | fix (959) | table Expense Report Header (24) |
+| inventory (293) | feature (418) | table Expense Report Line (22) |
 | sales (271) | bc29 (144) | codeunit Expense Report-Post (20) |
-| copilot (224) | releases/29.x (144) | permissionset Expense Agent - Objects (20) |
+| copilot (232) | releases/29.x (144) | permissionset Expense Agent - Objects (20) |
 |  | refactor (59) | permissionset Expense Management - Objects (20) |
 |  | performance (40) | table Expense Agent Setup (20) |
 |  | codeunit gen. jnl.-post line (31) | table Purchase Line (20) |
@@ -1643,10 +1655,22 @@ last_item: "2026-12-03"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 626
+- 2026-Q4: **************************************** 638
 
 ## Most recent
 
+- [#14695 Support Markdown files in Business Skills import](../changes/bcapps/14695.md) (2026-12-04)
+- [#14192 Changed misleading logic of onedrive file creation to not always fallback to file already exists](../changes/bcapps/14192.md) (2026-12-04)
+- [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../changes/bcapps/14879.md) (2026-12-04)
+- [#14847 Subcontracting: Don't offer WIP transfer receipt lines for item charges](../changes/bcapps/14847.md) (2026-12-04)
+- [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../changes/bcapps/14845.md) (2026-12-04)
+- [#14844 Subcontracting: Skip subcontracting price calculation for routing lines without a work center](../changes/bcapps/14844.md) (2026-12-04)
+- [#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../changes/bcapps/14839.md) (2026-12-04)
+- [#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values](../changes/bcapps/13208.md) (2026-12-04)
+- [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../changes/bcapps/14810.md) (2026-12-04)
+- [#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy](../changes/bcapps/14771.md) (2026-12-04)
+- [#14848 Payables Agent V2: make Item References read-only for the agent](../changes/bcapps/14848.md) (2026-12-04)
+- [#14738 [Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion](../changes/bcapps/14738.md) (2026-12-04)
 - [#14498 Return the saved description for accessible Agent Builder agents](../changes/bcapps/14498.md) (2026-12-03)
 - [#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history](../changes/bcapps/14783.md) (2026-12-03)
 - [#14739 Opting in for Data query tools in Agent metadata for PA](../changes/bcapps/14739.md) (2026-12-03)
@@ -1655,17 +1679,5 @@ Items per quarter, oldest first:
 - [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../changes/bcapps/14613.md) (2026-12-03)
 - [#14812 Fix report filename pattern identity metadata (AB#661303)](../changes/bcapps/14812.md) (2026-12-03)
 - [#14774 [29x]Track failed BCApps validation](../changes/bcapps/14774.md) (2026-12-03)
-- [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../changes/bcapps/14840.md) (2026-12-03)
-- [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../changes/bcapps/14539.md) (2026-12-03)
-- [#14829 [SOA] Respect review settings and remove Business Skills setup notification](../changes/bcapps/14829.md) (2026-12-02)
-- [#14526 Warn when the Payables Agent setup is opened for another company's agent](../changes/bcapps/14526.md) (2026-12-02)
-- [#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active](../changes/bcapps/14685.md) (2026-12-01)
-- [#14388 [IRS Forms] Prepare IRIS for tax year 2026](../changes/bcapps/14388.md) (2026-12-01)
-- [#14665 Group Business Skill content actions under Actions](../changes/bcapps/14665.md) (2026-12-01)
-- [#14282 [Shopify] Check staff access independently of plan detection](../changes/bcapps/14282.md) (2026-12-01)
-- [#14060 [Shopify] Automatically move negative exchange lines](../changes/bcapps/14060.md) (2026-12-01)
-- [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../changes/bcapps/14575.md) (2026-12-01)
-- [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../changes/bcapps/14537.md) (2026-12-01)
-- [#13103 Main [All-E] Vendor-supplied component purchase lines use incorrect requirement and Order DatesInitial commit](../changes/bcapps/13103.md) (2026-12-01)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

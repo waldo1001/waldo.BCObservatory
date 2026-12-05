@@ -7,16 +7,15 @@
   "words": 512,
   "summary": "Extension management in Business Central is shifting from the client-side Extension Management page to the Apps experience in the Administration Center, providing administrators with a centralized location to manage Microsoft apps, AppSource applications, per-tenant extensions, and development extensions alongside other environment management functions.",
   "key_points": [
-    "Microsoft is consolidating extension lifecycle management into the Admin Center as part of its cloud-first administration strategy",
-    "Administrators can now view installed applications, manage updates, upload per-tenant extensions, and review dependencies from a single Apps page",
-    "The older Extension Management page within Business Central still exists but is being gradually phased out in favor of Admin Center controls",
-    "Partners benefit from reduced navigation when managing extensions across multiple customer environments",
-    "The Apps page presents an 'All Apps' view by default, which may initially confuse administrators familiar with the older interface"
+    "Microsoft is moving extension lifecycle management into the Apps area of the Business Central Admin Center, in line with its cloud-first administration approach",
+    "From one Apps page, admins can view installed apps, see updates, upload and manage PTEs, remove apps and review dependencies",
+    "The Extension Management page inside the client still exists, but the Admin Center is now the preferred place and new improvements are likely to appear there first",
+    "Partners managing many customers get less navigation when deploying PTEs, handling AppSource updates and troubleshooting failed upgrades",
+    "The Apps page opens on an All Apps view by default, so update options can seem to be missing even though they are still available"
   ],
   "systems": [
     "administration",
-    "platform",
-    "integration"
+    "platform"
   ],
   "topics": [
     "extension management",
@@ -30,10 +29,6 @@
     {
       "type": "page",
       "name": "Extension Management"
-    },
-    {
-      "type": "other",
-      "name": "Apps"
     },
     {
       "type": "api",

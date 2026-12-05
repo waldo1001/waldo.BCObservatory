@@ -8,11 +8,11 @@
   ],
   "summary": "Business Skills import now supports Markdown files alongside XML through the same import action, with YAML frontmatter parsing for metadata and batch file processing capabilities.",
   "key_points": [
-    "Markdown files can be imported as skills with metadata from YAML frontmatter (name and description)",
-    "Single and multiple file selection supported with case-insensitive extension dispatch",
-    "Missing metadata in single-file imports opens an editable dialog; batch imports use filename as fallback for missing names",
-    "Markdown skill content stored as SecretText instructions while remaining inactive for review",
-    "New internal dialog page and Markdown import codeunit added for the import workflow"
+    "Markdown files can be imported as skills, with name and description read from YAML frontmatter and the rest stored as instructions",
+    "Single and multiple file selection is supported, with case-insensitive extension dispatch",
+    "A single file with missing metadata opens an editable dialog, and cancelling creates no skill. In batch imports a missing name falls back to the filename",
+    "The instruction body is kept as SecretText through persistence",
+    "Both XML and Markdown imports now create new inactive manual skills for review before activation"
   ],
   "change_kind": "feature",
   "behavior_change": true,

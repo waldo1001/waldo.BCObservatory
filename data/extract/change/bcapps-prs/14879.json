@@ -8,11 +8,11 @@
   ],
   "summary": "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities when that setting is enabled, matching the behavior of posting from the card.",
   "key_points": [
-    "List page posting now calls UpdatePurchaseOrderLineIfExist after posting, like card and job queue posting do",
-    "Fixes regression where posting from list left Quantity Received and Quantity Invoiced unchanged on the originating order",
-    "Returned goods can now be received again on the order after corrective credit memo posting from list",
-    "Change mirrors existing behavior in Sales Credit Memos list; credit memos scheduled for job queue posting are skipped",
-    "Includes regression tests verifying list and card posting both restore order quantities when enabled"
+    "List page posting now calls UpdatePurchaseOrderLineIfExist after posting, as card and job queue posting already do",
+    "Posting from the list previously left Quantity Received and Quantity Invoiced unchanged on the originating order",
+    "This mirrors the Sales Credit Memos list. Credit memos only scheduled for job queue posting are skipped",
+    "The change is applied to both the W1 and NA copies of the page",
+    "New tests cover list and card posting, and the case where the setting is disabled"
   ],
   "change_kind": "fix",
   "behavior_change": true,

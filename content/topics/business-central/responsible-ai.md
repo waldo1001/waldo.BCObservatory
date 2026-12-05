@@ -2,21 +2,21 @@
 id: topic/business-central/responsible-ai
 type: topic
 title: Responsible AI
-summary: Responsible AI documentation for Business Central Copilot features and agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to review output or give feedback.
+summary: "Responsible AI documentation for Dynamics 365 Business Central: application cards and FAQs for Copilot features and AI agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to give feedback."
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.868Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: b5cf19ce7c6c3957b4c7cc4407ef25174e0b604f3013e9368d38567638379685
+  input_hash: 658150e50079df3f549b98889bd707137455b39113c88c85e2e78163a69a0cc8
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/microsoft-copilot-in-business-central-application-card
@@ -91,7 +91,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent
     title: Payables Agent Frequently Asked Questions
-    date: "2026-11-03"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
@@ -161,6 +161,7 @@ links:
   changes:
     - change/bcapps/10408
     - change/bcapps/14540
+    - change/bcapps/14848
 learn_toc_path:
   - Responsible AI
 toc_file: business-central/TOC.md
@@ -179,28 +180,28 @@ narrative: generated
 
 # Responsible AI
 
-> Responsible AI documentation for Business Central Copilot features and agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to review output or give feedback.
+> Responsible AI documentation for Dynamics 365 Business Central: application cards and FAQs for Copilot features and AI agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to give feedback.
 
-Path: Responsible AI · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: Responsible AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects Responsible AI FAQs and application cards, one per AI feature in Business Central. Each page explains what the feature does, how it was evaluated, its limitations, and how users should review and give feedback on results. There are no subtopics, so all content sits on these pages.
+This section collects responsible AI pages for Business Central's AI capabilities. Each page describes one feature: what it does, how it was evaluated, its limits, and how users should review its output. The pages cover Copilot assistants, such as analysis assist, summarize, Autofill, Advanced Tell Me, and suggestions for sales lines, number series, and marketing text. They also cover agents, such as the Sales Order Agent, Payables Agent, and Expense Agent.
 
-The pages fall into a few groups. Copilot assists cover bank reconciliation, number series, sales lines, marketing text, analysis assist, summarize, Autofill and Advanced Tell Me. Agents cover Sales Order Agent, Payables Agent and Expense Agent. Application cards cover Copilot in Business Central and Shopify Tax Matching. Two pages describe features that are retired or deprecated: item substitutions, and e-document matching with purchase orders (replaced by the Payables Agent).
+Two application cards, for Copilot in Business Central and for Shopify Tax Matching, describe capabilities, safety components, and responsible deployment in more detail. Some pages cover features that are retired or deprecated, namely item substitutions and e-document matching with purchase orders (replaced by the Payables Agent). Several features are marked as preview.
 
-Start with the index page, "Responsible AI FAQs for Dynamics 365 Business Central", to find the feature you need. Read the Copilot application card for the general picture of permissions and grounded answers. Then open the page for the specific feature.
+Start with the index page, "Responsible AI FAQs for Dynamics 365 Business Central", to find the feature you need. Then open that feature's FAQ or application card. For general Copilot behavior and permissions, read the Copilot application card first.
 
 ## Key points
 
-- The Copilot application card describes how Copilot answers natural-language questions about Business Central data within user permissions, with references to the source information.
-- Several features are marked preview: bank reconciliation assist, Suggest Number Series, sales line suggestions, analysis assist, Autofill (version 26.4), Expense Agent and summarize.
-- Agents covered: Sales Order Agent (email requests to quotes and orders), Payables Agent (vendor invoices and credit notes as draft purchase documents, no posting), and Expense Agent (receipts to draft expense reports for human review).
-- Shopify Tax Matching maps free-text Shopify tax descriptions to Business Central tax jurisdictions for US-based organizations, with confidence indicators, rate-conflict detection, and review and approval.
-- Marketing Text Suggestions generates product descriptions from item attributes and categories, with tone, emphasis and format settings.
-- Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane.
-- The Copilot suggest item substitutions feature is retired, so use manual substitution setup. E-documents Matching Assistance is deprecated in favor of the Payables Agent.
-- Autofill FAQ covers Bing web search, clipboard suggestions, content filtering, data residency and security.
+- The index page lists responsible AI FAQs covering data security, Copilot features, agents, and other AI capabilities.
+- The Copilot application card explains that Copilot answers questions about Business Central data using application context, enforces user permissions, and gives references.
+- The Shopify Tax Matching application card covers mapping free-text Shopify tax descriptions to Business Central tax jurisdictions for US-based online organizations. It includes rate-conflict detection, confidence indicators, and review and approval.
+- Agent FAQs cover the Sales Order Agent (email, quotes, orders), the Payables Agent (vendor invoices and credit notes as draft purchase documents), and the Expense Agent (receipts to draft expense reports for human review).
+- Copilot assist FAQs cover bank reconciliation assist, analysis assist, summarize, Autofill (version 26.4 noted), Advanced Tell Me, sales line suggestions, number series suggestions, and marketing text suggestions.
+- Several features are labeled preview, including bank reconciliation assist, analysis assist, Autofill, Expense Agent, summarize, number series, and sales lines.
+- Suggest item substitutions with Copilot is retired, so use manual substitution setup instead.
+- E-documents Matching Assistance is deprecated in favor of the Payables Agent.
 
 ## Learn pages
 
@@ -228,6 +229,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../changes/bcapps/10408.md) (code change): "Tracks provenance Created by Agent Verified and handles low-confidence matches deterministically"
 - [#14540 Add read-only troubleshooting session pages](../../changes/bcapps/14540.md) (code change): "saved AI troubleshooting sessions filtered by status, with the ability to show all sessions"
+- [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs from Copilot processing geography"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"
 - [What's New: Enhancements to Chat with Copilot (2025 release wave 2)](../../videos/oFG9gBkd2NU.md) (video): "Copilot Safety and Data Handling"

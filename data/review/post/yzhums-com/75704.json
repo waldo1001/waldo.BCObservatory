@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/yzhums-com/75704",
+  "input_hash": "6cf16d85db4eab496abd044bc1c5c078154edd29f4c3e2e7588fa21d703f3901",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-05T01:02:19.242Z",
+  "issues": [
+    "NavTreeAddIn.ControlAddIn.al is a control add-in file, not a codeunit, so the codeunit object entry is wrong and is dropped.",
+    "The post is about development and UI, not administration, so the administration system is dropped.",
+    "The summary, key points, features and quote match the post."
+  ],
+  "applied": [
+    "dropped 1 object(s)",
+    "dropped 1 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.031872,
+    "posts_in_call": 2
+  }
+}

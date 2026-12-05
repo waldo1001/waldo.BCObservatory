@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:00:01.459Z"
+  at: "2026-12-05T00:55:56.315Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 95b68d46bdcee7e98989366c54d2160b1d4c2b638bcb45a3e65f132828f81f6c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
+    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Entitlement "Azure AD Application Automation BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al) · facts from BC29
 
 ## Across versions
 

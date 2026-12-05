@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development
 type: topic
 title: Development
-summary: "Development for Business Central covers AL extension development: setup of VS Code and the AL Language extension, the AL language, extensibility, best practices, extension lifecycle, analytics and reporting, AL-Go for GitHub, and troubleshooting. It helps find which section answers a given AL development question."
+summary: "Development in Business Central covers AL extension development: setting up VS Code, the AL language, extensibility, data analytics, best practices, the extension lifecycle, AL-Go for GitHub, and troubleshooting. It answers how-to, setup, design, deployment and diagnostic questions for AL developers."
 tier: official
 language: en
 system: development
 review:
   state: reviewed
   by: opus
-  at: "2026-12-03T01:09:30.230Z"
+  at: "2026-12-05T01:04:19.183Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7bc5293a28cf700e2e733b9ec5e2e452205b838689f39cd4cdccff2b07032040
+  input_hash: 76ff5e44308a5dee5bace2af2781cc890c263a8dc5a8dc69eb2b13d9b81aba77
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins
@@ -196,7 +196,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements
     title: AL control statements
-    date: "2025-03-26"
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -536,26 +536,26 @@ narrative: generated
 
 # Development
 
-> Development for Business Central covers AL extension development: setup of VS Code and the AL Language extension, the AL language, extensibility, best practices, extension lifecycle, analytics and reporting, AL-Go for GitHub, and troubleshooting. It helps find which section answers a given AL development question.
+> Development in Business Central covers AL extension development: setting up VS Code, the AL language, extensibility, data analytics, best practices, the extension lifecycle, AL-Go for GitHub, and troubleshooting. It answers how-to, setup, design, deployment and diagnostic questions for AL developers.
 
 Path: Development · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Development is the entry section for building Business Central extensions in AL with Visual Studio Code. Its own pages introduce extension development (objects such as tables, pages, codeunits and reports, table and page extensions, code snippets, compiler validation and the Designer), the AL Language reference overview, and AL-Go for GitHub, which provides templates and actions for DevOps.
+Development is the top-level section for building Business Central extensions in AL with Visual Studio Code. Its own pages give the entry points: an introduction to developing extensions in AL (extension model, table and page extensions, snippets, compiler validation, Designer), an AL Language reference overview (data types, methods, properties, diagnostics, code analyzers), and an overview of AL-Go for GitHub for CI/CD and automated testing.
 
-The subtopics split the work by stage. Get started and Development environment cover setup, first extension, projects, compiling, publishing, debugging and testing. Programming in the AL language (the largest section) and The AL programming language cover the code itself. Extensibility, Data analytics and reporting, and System and application reference documentation cover how to extend and report on the application and how its layers are built.
+The subtopics follow a typical developer path. Start with Get started and Development environment to set up VS Code, build a first extension, then compile, publish, debug and test. Programming in the AL language and The AL programming language cover syntax and objects. Extensibility explains how to change application behavior without modifying base code. System and application reference describes the layered architecture, and Data analytics and reporting covers Excel and Power BI.
 
-For delivery and operations, Rules, guidelines, and best practices, Extension lifecycle and Troubleshooting apply. A new developer should start with Get started, then Developing extensions in AL, and move to the other sections as needed.
+Rules, guidelines, and best practices, Extension lifecycle and Troubleshooting cover the later stages: deprecation, performance and security practices, deployment, updates, hotfixes, migration, and diagnosing errors, slow performance and locks.
 
 ## Key points
 
-- Developing extensions in AL explains the extension model, table and page extensions, AL code snippets, compiler validation and the Designer with drag and drop.
-- Get started covers VS Code and AL Language extension setup, a first extension, editor tools, telemetry, translations, runtime packages, ALTool and AppSource publishing and validation.
-- Development environment covers projects, workspaces, compiling, publishing, debugging, testing, sandboxes and app manifests.
-- Programming in the AL language is the largest section (340 pages), covering data, tables, pages, reports, events, error handling, security, background tasks, APIs and external calls.
-- Extensibility explains how to extend tables, pages, reports, enums, permission sets and code flows through events, without changing base code.
-- AL-Go for GitHub offers templates and actions for CI/CD, automated testing and version control for per-tenant extensions or Marketplace apps.
+- Get started (29 pages) covers VS Code and AL Language extension setup, a first extension, editor tools, translations, runtime packages, ALTool and AppSource publishing.
+- Development environment (54 pages) covers projects, workspaces, compiling, publishing, debugging, testing, sandboxes and app manifests.
+- Programming in the AL language (340 pages) is the largest area: syntax, tables, pages, reports, events, error handling, security, background tasks, APIs, external calls and .NET.
+- Extensibility (42 pages) covers extending tables, pages, reports, enums and permission sets, events, client add-ins, and requesting extensibility points.
+- AL-Go for GitHub provides templates and actions for CI/CD, automated testing and version control for per-tenant extensions or Marketplace apps.
+- System and application reference describes the System Application and Business Foundation layers and how to contribute modules in the BCApps repository.
 - Extension lifecycle covers extension types and scopes (global, per-tenant, DEV), deployment, updates, hotfixes, migration and deprecation.
 - Troubleshooting covers in-client diagnostics, AL debugging and profiling, Application Insights telemetry and troubleshooting guides.
 

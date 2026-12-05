@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:00:01.459Z"
+  at: "2026-12-05T00:55:56.315Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4e4d77dd8a2656bdb2d0c7b97ed2521a0f366c86db77eeff3d8dc1b0613a1284
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentResponseHandler.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentResponseHandler.Interface.al
     title: src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentResponseHandler.Interface.al (releases/29.x)
     date: null
-    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
+    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
     t: null
     quote: null
 links:
@@ -77,7 +77,7 @@ relations:
 
 > Interface "IDocumentResponseHandler" in EDocument (Microsoft.eServices.EDocument.Integration.Interfaces). 1 public procedures. Introduced in BC29, still in BC30.
 
-EDocument · Microsoft.eServices.EDocument.Integration.Interfaces · BC29-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentResponseHandler.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Integration.Interfaces · BC29-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentResponseHandler.Interface.al) · facts from BC29
 
 ## Procedures
 

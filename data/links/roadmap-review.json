@@ -5379,183 +5379,183 @@
     "573380": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-3.md@72812cc5141ea9be": {
         "verdict": "drop",
-        "reason": "Announces the earlier base PO matching feature, not these matching-quality and Receipt on Invoice improvements.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Announces the original Payables Agent PO matching, not the improvements made by this feature.",
+        "at": "2026-12-05T01:00:04.278Z"
+      },
+      "docs/learn-smb-docs/business-central/faqs-payables-agent.md@8f771126cd91478b": {
+        "verdict": "drop",
+        "reason": "General Payables Agent FAQ that only lists purchase order matching.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "docs/learn-smb-docs/business-central/match-purchase-invoice-drafts-to-orders.md@3bb1106d9ab0e37b": {
         "verdict": "keep",
-        "reason": "Documents draft-to-PO matching including Receipt on Invoice and price difference detection, which this feature changes.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Documents draft-to-PO matching with Receipt on Invoice and price-difference checks, which this feature extends; borderline because it may describe the earlier setting.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
-      "docs/learn-smb-docs/business-central/payables-agent-setup.md@186728c7c1cf642a": {
+      "docs/learn-smb-docs/business-central/payables-agent.md@80073f36d35ff7b2": {
         "verdict": "drop",
-        "reason": "General setup page for Payables Agent; only lists PO matching as a topic.",
-        "at": "2026-11-30T14:55:02.326Z"
-      },
-      "docs/learn-smb-docs/business-central/payables-agent.md@f4daca887975ad80": {
-        "verdict": "drop",
-        "reason": "General overview of Payables Agent without describing this feature.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "General Payables Agent overview without the new matching fields or Receipt on Invoice behavior.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/_JkZCp64jNw#6@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "General Payables Agent intro, not PO matching improvements.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "General Payables Agent introduction about reading invoices.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/_JkZCp64jNw#8@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Describes the draft page in general, not matching or warnings changes.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Describes the draft page in general, not PO matching improvements.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/0h8QBNmeORQ#1@ac15fa6f45037e40": {
         "verdict": "drop",
-        "reason": "General Payables Agent description.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Generic Payables Agent sizzle content.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/CoQH7Z-leVE#0@3b62f068385523dc": {
         "verdict": "drop",
-        "reason": "Older e-invoice Copilot matching, a different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Older E-Invoice Matching with Copilot capability, not Payables Agent.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/CoQH7Z-leVE#1@3b62f068385523dc": {
         "verdict": "drop",
-        "reason": "E-invoice Copilot tolerance discrepancies, not the Payables Agent feature.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Older e-invoice Copilot discrepancy tolerance, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/D56EVy3JgHA#0@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "E-document matching entry types, a different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice matching entry type support, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/D56EVy3JgHA#1@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "E-document extra line addition, unrelated to this feature.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice extra line addition, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/D56EVy3JgHA#2@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Item reference auto-matching in e-document matching, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Item reference auto-matching for e-invoices, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/D56EVy3JgHA#3@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Learn matching rule for e-documents, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Learn matching rule for e-invoices, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/D56EVy3JgHA#4@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Creating PO lines from invoice, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Creating PO lines from e-invoice lines, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/D56EVy3JgHA#6@c571da5c02799d32": {
         "verdict": "drop",
-        "reason": "Existing e-document Copilot LLM matching, not this feature.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Existing Copilot LLM e-invoice matching, an older capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/H5EuObmeF4o#6@81bcc46a2071446e": {
         "verdict": "drop",
-        "reason": "Announces the earlier base Payables Agent PO matching feature.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Announces the base Payables Agent PO matching, not these improvements.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/kDiDMPEaU0E#0@784b285d7b968453": {
         "verdict": "drop",
-        "reason": "Multi-order-line matching on purchase invoices, a different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Manual matching of one invoice line to multiple order lines, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/kDiDMPEaU0E#1@784b285d7b968453": {
         "verdict": "drop",
-        "reason": "Partial receipt line matching, a different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Matching to partial receipt lines, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/kDiDMPEaU0E#3@784b285d7b968453": {
         "verdict": "drop",
         "reason": "Get order lines action, a different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/kDiDMPEaU0E#4@784b285d7b968453": {
         "verdict": "drop",
-        "reason": "Matched order line UI, not the agent's matching fields or Receipt on Invoice settings.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "New UI for matching order lines, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/kDiDMPEaU0E#6@784b285d7b968453": {
         "verdict": "drop",
         "reason": "Item tracking in invoice matching, a different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/OvI9jaA1mJY#0@2489f2140ad603c5": {
         "verdict": "drop",
-        "reason": "Basic one-to-one PO line matching, not the enriched fields or Receipt on Invoice behavior.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Basic one-to-one Payables Agent matching without the new amount or receipt-date fields.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/OvI9jaA1mJY#1@2489f2140ad603c5": {
         "verdict": "keep",
-        "reason": "Shows the agent raising non-blocking receipt-related warnings on matched PO lines, part of this feature's draft warning behavior.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Shows the agent warning on the draft when the received quantity is insufficient, part of this feature's draft warning behavior; may show the pre-change version.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/UIL8ej7mSKQ#5@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "General Payables Agent description.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "General Payables Agent overview.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/Xc3ISQ7NAaQ#6@35440f33b79640a0": {
         "verdict": "drop",
-        "reason": "Announces base two/three-way matching, not these improvements.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Announces base two-way and three-way PO matching, not these improvements.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/YsmwHqxL1Zc#0@8ae2e7da4cd17194": {
         "verdict": "drop",
-        "reason": "General Payables Agent intro.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "General Payables Agent introduction.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/YsmwHqxL1Zc#3@8ae2e7da4cd17194": {
         "verdict": "drop",
-        "reason": "General draft page description.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Describes the draft page in general.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/YsmwHqxL1Zc#4@8ae2e7da4cd17194": {
         "verdict": "drop",
-        "reason": "General accounting knowledge, unrelated to PO matching improvements.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "General accounting knowledge of the agent.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/YsmwHqxL1Zc#5@8ae2e7da4cd17194": {
         "verdict": "drop",
-        "reason": "Early roadmap mention of PO matching, too general.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Earlier roadmap mention of three-way matching, too general.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#0@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "Older e-invoice Copilot matching, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "Older E-Invoice Matching with Copilot feature.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#10@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "E-invoice price color indicators, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice price color indicators, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#2@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "Text similarity matching in e-invoice matching, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice text similarity matching, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#3@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "E-invoice price tolerance, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice price tolerance, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#4@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "E-invoice received quantity control, older different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice received quantity control, an older and different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#8@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "Auto-population of vendor details in e-invoice matching, unrelated.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice field auto-population, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       },
       "video/z1H6nQCEIeY#9@5d72611b8d93e140": {
         "verdict": "drop",
-        "reason": "Cost tolerance setup for e-invoice Copilot matching, different capability.",
-        "at": "2026-11-30T14:55:02.326Z"
+        "reason": "E-invoice cost tolerance setup, a different capability.",
+        "at": "2026-12-05T01:00:04.278Z"
       }
     },
     "573384": {
@@ -7231,33 +7231,33 @@
     "577878": {
       "docs/learn-devitpro/dev-itpro/api-reference/v2.0/api/dynamics_purchasecreditmemo_delete.md@4478a9ea3dca897d": {
         "verdict": "drop",
-        "reason": "A generic API endpoint for deleting purchase credit memos, not the agent processing vendor credit notes.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Generic API delete endpoint for purchase credit memos, unrelated to the Payables Agent capability.",
+        "at": "2026-12-05T00:59:45.340Z"
       },
       "docs/learn-devitpro/dev-itpro/api-reference/v2.0/api/dynamics_purchasecreditmemoline_delete.md@fb3e94a012b91b29": {
         "verdict": "drop",
-        "reason": "A generic API endpoint for deleting credit memo lines, unrelated to the agent capability.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Generic API delete endpoint for credit memo lines, unrelated to the agent feature.",
+        "at": "2026-12-05T00:59:45.340Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-1.md@9e780ad06df78933": {
         "verdict": "drop",
-        "reason": "Only mentions the Payables Agent in general, with no mention of credit note processing.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Mentions Payables Agent only generally with no reference to credit note processing.",
+        "at": "2026-12-05T00:59:45.340Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-3.md@72812cc5141ea9be": {
         "verdict": "drop",
-        "reason": "Covers invoice-to-order matching and confidence levels, not credit note processing.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Covers invoice-to-order matching and other Payables Agent enhancements, not credit notes.",
+        "at": "2026-12-05T00:59:45.340Z"
       },
-      "docs/learn-smb-docs/business-central/faqs-payables-agent.md@60dc7e5d8090fd35": {
+      "docs/learn-smb-docs/business-central/faqs-payables-agent.md@8f771126cd91478b": {
         "verdict": "keep",
-        "reason": "Explicitly describes the agent's credit note processing and draft creation.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "FAQ explicitly describes Payables Agent credit note processing with draft creation.",
+        "at": "2026-12-05T00:59:45.340Z"
       },
-      "docs/learn-smb-docs/business-central/payables-agent.md@f4daca887975ad80": {
+      "docs/learn-smb-docs/business-central/payables-agent.md@80073f36d35ff7b2": {
         "verdict": "keep",
-        "reason": "Describes the agent processing vendor credit notes and generating credit memo drafts.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Overview documents credit note processing and application by the Payables Agent.",
+        "at": "2026-12-05T00:59:45.340Z"
       }
     },
     "578065": {

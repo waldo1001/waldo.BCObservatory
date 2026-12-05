@@ -10662,18 +10662,14 @@
     "change/bcapps/12958": {
       "kind": "change",
       "key": "change/bcapps/12958",
-      "hash": "de6a6baa97c4bfef20614402acce9a1c9260da2d24f85b24baee5c8d3b7e3759",
+      "hash": "c6ed8e6235e55f762ebfbbdd093f7425027e1f6774ea8e5625da9721a8eeda12",
       "title": "#12958 Enable Cloud targets for Automatic Account Codes and FA Reports FR tests",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:41.346Z",
+      "at": "2026-12-05T01:00:37.452Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/france/fixed-assets",
           "quote": "FA Reports FR tests are converted to target Cloud environments"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics/fixed-assets-reports",
-          "quote": "FA report parameter setters converted to internal methods"
         }
       ]
     },
@@ -11349,6 +11345,20 @@
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deprecating-code",
           "quote": "Record Set Management now gracefully skips table references that have been removed"
+        }
+      ]
+    },
+    "change/bcapps/13208": {
+      "kind": "change",
+      "key": "change/bcapps/13208",
+      "hash": "0c6bd8977856487de5f1222533d9e1c4e8030193c2f2a65a754cf3c14a12bba7",
+      "title": "#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:38.087Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "New integration events allow partners to override buyer, delivery, and order reference values"
         }
       ]
     },
@@ -14336,6 +14346,20 @@
         }
       ]
     },
+    "change/bcapps/14192": {
+      "kind": "change",
+      "key": "change/bcapps/14192",
+      "hash": "4669299b865c1abe755f895636421b5a1a8f796762df80168b42b3d678717b81",
+      "title": "#14192 Changed misleading logic of onedrive file creation to not always fallback to file already exists",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:38.087Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-onedrive",
+          "quote": "OneDrive file creation logic was corrected to avoid always falling back"
+        }
+      ]
+    },
     "change/bcapps/14198": {
       "kind": "change",
       "key": "change/bcapps/14198",
@@ -15117,14 +15141,14 @@
     "change/bcapps/14498": {
       "kind": "change",
       "key": "change/bcapps/14498",
-      "hash": "9baa6be6d00a3bd99420627a814450845a719de7b6c1d0f9a6df3eadb9338a48",
+      "hash": "73278e2789672691906a9c239a2b042c29a489f358eababbc6c5f395e8e72544",
       "title": "#14498 Return the saved description for accessible Agent Builder agents",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:40.807Z",
+      "at": "2026-12-05T01:00:36.973Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Agent Builder now returns the saved description for accessible agents"
+          "quote": "Agent Builder agents returns the saved description for accessible agents"
         }
       ]
     },
@@ -15302,18 +15326,14 @@
     "change/bcapps/14539": {
       "kind": "change",
       "key": "change/bcapps/14539",
-      "hash": "034c8e80efe5e30f2e63cda3b9cb1462326335ac22d103dbfda13c2eb4ff6ba9",
+      "hash": "2aeca01570ed17d6fe3b7fec4a8f4bcf022020943b75a70f84d4710d8c0e44ad",
       "title": "#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:41.523Z",
+      "at": "2026-12-05T01:00:44.032Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
-          "quote": "correctly records the destination work center on the source operation's ledger entry when posting subcontracting transfers"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/manufacturing",
-          "quote": "Destination work center is now recorded on the source operation ledger entry"
+          "quote": "Fixes a subcontracting issue where posting an onward WIP shipment"
         }
       ]
     },
@@ -15596,14 +15616,28 @@
     "change/bcapps/14687": {
       "kind": "change",
       "key": "change/bcapps/14687",
-      "hash": "e782e070ee80c27e207e02ab806411787a1dd825ed1bbca08f1bbbc90d35573e",
+      "hash": "828e12d3409a97453363be48dea7d4811a8bf232b47ea2978843da417ce2e82f",
       "title": "#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with \"External Document No. must have a value\" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and  Posted Credit Memo Nos. has the same code",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:39.601Z",
+      "at": "2026-12-05T01:00:45.004Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "Fixed an issue where correcting or canceling a posted purchase invoice failed"
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "Correct and Cancel on posted purchase invoice no longer fail with External Document"
+        }
+      ]
+    },
+    "change/bcapps/14695": {
+      "kind": "change",
+      "key": "change/bcapps/14695",
+      "hash": "f6f42fcf40a96d074ba74bd2711f4d4ae8474c29d8419415aa042fbb3802ca4d",
+      "title": "#14695 Support Markdown files in Business Skills import",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:36.973Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Business Skills import now supports Markdown files alongside XML"
         }
       ]
     },
@@ -15625,39 +15659,59 @@
         }
       ]
     },
+    "change/bcapps/14738": {
+      "kind": "change",
+      "key": "change/bcapps/14738",
+      "hash": "8547bca8b5bf2d66b8f21b221a78573a3ffc88188d480886bcca5ecd9be0f249",
+      "title": "#14738 [Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:45.709Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/using-events",
+          "quote": "Approve, Reject, and Delegate events in Vendor Bank Account Approval Workflow could not be re-added after deletion"
+        }
+      ]
+    },
     "change/bcapps/14739": {
       "kind": "change",
       "key": "change/bcapps/14739",
-      "hash": "d3e16354ddb65296533c1077f6d8ab7a72dd6a96cd9a29e4ca8e894d6a250f73",
+      "hash": "c3b2548eca5ed10f2d6734b14e0d01ef7ab15e04f4409fb839fa09b77a1967f9",
       "title": "#14739 Opting in for Data query tools in Agent metadata for PA",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:40.807Z",
+      "at": "2026-12-05T01:00:36.973Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "The Payables Agent now supports data query tools and benefits from refined prompt instructions"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Payables Agent now supports data query tools and benefits from refined"
+        }
+      ]
+    },
+    "change/bcapps/14771": {
+      "kind": "change",
+      "key": "change/bcapps/14771",
+      "hash": "88030ff202cbf91bd8031d01a25c2990dfe3cb1fe35b5e7993594b60073f8be5",
+      "title": "#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:45.004Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "Purchase Invoice Statistics now displays tax jurisdictions correctly when the page first opens"
         }
       ]
     },
     "change/bcapps/14774": {
       "kind": "change",
       "key": "change/bcapps/14774",
-      "hash": "6011055a314e338bad9dbe68faa9cb1adcf8f6d1b62695b1535f62a4adeb01cc",
+      "hash": "747fc2d6322b21799642b5539259e6bd93d4a3f872c179a0f8246c7eb8be6b86",
       "title": "#14774 [29x]Track failed BCApps validation",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:41.336Z",
+      "at": "2026-12-05T01:00:44.103Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/accounting-for-costs",
-          "quote": "Purchase allocation account management tests were added to track"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
-          "quote": "allocation account functionality in IT, NL, NO, and W1"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/multi-site-and-international-organizatio",
-          "quote": "allocation account behavior across regions"
+          "quote": "Purchase Alloc. Acc. Mgt. codeunit for purchase allocation accounts"
         }
       ]
     },
@@ -15672,6 +15726,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-receivables",
           "quote": "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
+        }
+      ]
+    },
+    "change/bcapps/14810": {
+      "kind": "change",
+      "key": "change/bcapps/14810",
+      "hash": "8612e870b0dd091ef204c97c0c2b1f7de76b3ad13fc825ebfddcb00b42213064",
+      "title": "#14810 Deliverable 660642: Handle Receipt number required vs. no receipt",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:36.973Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent now allows missing receipt numbers for expenses below"
         }
       ]
     },
@@ -15693,17 +15761,113 @@
       "at": "2026-12-03T01:05:22.407Z",
       "matches": []
     },
+    "change/bcapps/14839": {
+      "kind": "change",
+      "key": "change/bcapps/14839",
+      "hash": "be098b8d193ea0eae823df18075e1c0ae6d6b0c62507529c10f853b35ae578e7",
+      "title": "#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:36.973Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Affects the Expense Agent app's GL account setup process"
+        }
+      ]
+    },
     "change/bcapps/14840": {
       "kind": "change",
       "key": "change/bcapps/14840",
-      "hash": "66b016c77b90d56e991789799702ff8064eef2b8fa0bb370debc31572188e92a",
+      "hash": "d8f69d438fde877fec573c008c60698729b44b8281d4ada2b35b2bbc0fc9d05f",
       "title": "#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
       "source": "bcapps-prs",
-      "at": "2026-12-04T01:04:40.807Z",
+      "at": "2026-12-05T01:00:36.973Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
-          "quote": "String field filtering in the Create Expense GL Account codeunit was updated"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Part of the Expense Agent app on BC29"
+        }
+      ]
+    },
+    "change/bcapps/14844": {
+      "kind": "change",
+      "key": "change/bcapps/14844",
+      "hash": "5270f937b0f4340cb97ea68d779b652e309b759dd17f912ad2ac11d047eb5e8e",
+      "title": "#14844 Subcontracting: Skip subcontracting price calculation for routing lines without a work center",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:44.032Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
+          "quote": "Subcontracting price calculation now skips routing lines without a work center"
+        }
+      ]
+    },
+    "change/bcapps/14845": {
+      "kind": "change",
+      "key": "change/bcapps/14845",
+      "hash": "993f9bcbb075207563361f4cab6f01ec93350a6fa20bfb9f411ecbe5026df58c",
+      "title": "#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:44.848Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "Transfer Routes matrix shows a configured in-transit code for direct routes"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "quote": "Direct routes with an in-transit code now show the code value"
+        }
+      ]
+    },
+    "change/bcapps/14847": {
+      "kind": "change",
+      "key": "change/bcapps/14847",
+      "hash": "5493a79c21ae67f8d1d904fd55c50499bc9f9cd6214a4c59403804d60e682024",
+      "title": "#14847 Subcontracting: Don't offer WIP transfer receipt lines for item charges",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:44.032Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
+          "quote": "Item Charge Assignment in subcontracting no longer offers WIP transfer receipt lines"
+        }
+      ]
+    },
+    "change/bcapps/14848": {
+      "kind": "change",
+      "key": "change/bcapps/14848",
+      "hash": "b7d0db1ca7a26b1f9f546b65663a8689ac2a5c34c4d4f40cda598f117cf2c3f8",
+      "title": "#14848 Payables Agent V2: make Item References read-only for the agent",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:43.284Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Payables Agent V2 profile now shows Item References as read-only"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Agent evaluation tests showed 42 of 42 task stalls eliminated"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Task pass rate improved from 14% to 53% in full eval run"
+        }
+      ]
+    },
+    "change/bcapps/14879": {
+      "kind": "change",
+      "key": "change/bcapps/14879",
+      "hash": "02e45891a1aa1d0d6c5bb12f26b68e03c49891d9b46e943a8cd7508ba4b709b2",
+      "title": "#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list",
+      "source": "bcapps-prs",
+      "at": "2026-12-05T01:00:45.004Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
         }
       ]
     },
@@ -24751,6 +24915,24 @@
           }
         ]
       }
+    },
+    "post/aardvarklabs-blog/4234": {
+      "kind": "post",
+      "key": "post/aardvarklabs-blog/4234",
+      "hash": "70cf33d7eade853ab2c2392702e7594b3230e75905462362e3293f963a76f8ca",
+      "title": "Extension Management Is Moving: What Business Central Administrators Need to Know",
+      "source": "aardvarklabs-blog",
+      "at": "2026-12-05T01:00:38.170Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "shifting from the client-side Extension Management page to the Apps experience in the Administration Center"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "manage Microsoft apps, AppSource applications, per-tenant extensions, and development extensions"
+        }
+      ]
     },
     "post/bccaptain-com-au/https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/": {
       "kind": "post",
@@ -36138,22 +36320,22 @@
     "post/thinkaboutit-be/8442": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8442",
-      "hash": "d7e483a2c9994928fde801a6e9c3ee7ef138a615650795ebdb5afa3500033b79",
+      "hash": "5e5191bc85c9feac99fb648c2bb08084b995636fe5c41fde1a38333c0d5ffc82",
       "title": "Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)",
       "source": "thinkaboutit-be",
-      "at": "2026-12-04T01:04:42.650Z",
+      "at": "2026-12-05T01:00:39.849Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Standard Word layouts in BC 29/29.1 may contain external document template references"
+          "quote": "Editing standard Word layouts for reports in Business Central 29"
         },
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Editing standard Word layouts for reports in Business Central 29 and 29.1 can fail"
+          "quote": "Edit Layout can fail for standard Word layouts in Business Central"
         },
         {
-          "topic": "topic/dev-itpro/development/troubleshooting",
-          "quote": "Edit Layout can fail for standard Word layouts in Business Central 29"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
+          "quote": "Business Central 29 and 29.1, Edit Layout on a standard Word"
         }
       ]
     },
@@ -43295,6 +43477,20 @@
           }
         ]
       }
+    },
+    "post/yzhums-com/75704": {
+      "kind": "post",
+      "key": "post/yzhums-com/75704",
+      "hash": "e38a5cb2502aa6b9cb649a2718fbf6da31ab3acb5803a43ff6cb3716459f335b",
+      "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
+      "source": "yzhums-com",
+      "at": "2026-12-05T01:00:38.197Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
+          "quote": "Building a custom tree navigation menu in Business Central using a Control Add-in with JavaScript and CSS"
+        }
+      ]
     },
     "post/yzhums-com/75718": {
       "kind": "post",

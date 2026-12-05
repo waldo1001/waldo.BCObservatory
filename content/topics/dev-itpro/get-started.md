@@ -6,12 +6,12 @@ summary: Get started is the entry section for Business Central. It covers produc
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-05T01:04:19.774Z"
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -383,7 +383,7 @@ narrative: generated
 
 > Get started is the entry section for Business Central. It covers product orientation (Learn), app development (Develop), selling and onboarding (Sell), frequently asked questions, and help and support. It answers where to begin, what the product does, and how partners build, sell and get support.
 
-Path: Get started · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Get started · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -391,7 +391,7 @@ Get started groups the first pages a newcomer to Business Central needs. It has 
 
 Learn is the starting point for orientation. It describes supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. Develop is the largest subtopic (36 pages). It covers building, customizing, publishing and maintaining apps, including Marketplace submission. Sell covers how partners and organizations take Business Central to customers, from reselling and onboarding to selling apps.
 
-The FAQ answers practical questions on AL development, app testing, Marketplace, library apps, cloud migration and the discontinued Windows client. Help and support (10 pages) is also part of the section. The input gives no summary of it, so check it directly for support details.
+The FAQ answers practical questions on AL development, app testing, Marketplace, library apps, cloud migration and the discontinued Windows client. Help and support (10 pages) completes the section; its contents are not described here, so open its pages for support details.
 
 ## Key points
 
@@ -402,7 +402,7 @@ The FAQ answers practical questions on AL development, app testing, Marketplace,
 - Sell (5 pages) covers reselling online, onboarding customers, company configuration packages, customizing the application, and selling apps through Marketplace.
 - Sell also addresses partner setup, licensing and onboarding tools.
 - The FAQ (9 pages) covers AL development, app testing, Marketplace updates, library apps, cloud migration and the discontinued Windows client.
-- Help and support (10 pages) is part of the section, but no details are given in the input.
+- Help and support (10 pages) is part of the section; its contents are not described here, so open its pages for specifics.
 
 ## Subtopics
 

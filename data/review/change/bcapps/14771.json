@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14771",
+  "input_hash": "569887485baf16b3bc9f8a8a211d3961a4323f1d31d37e311a1c4a85547aaa05",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-05T01:02:43.170Z",
+  "issues": [
+    "The description only links a work item; calling it a UI rendering issue is speculation.",
+    "Key points restate details the PR does not give."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019458,
+    "changes_in_call": 6
+  }
+}

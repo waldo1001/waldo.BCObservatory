@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.798Z"
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -238,8 +238,6 @@ links:
     - video/jricCM_04H4
   posts: []
   guidelines: []
-  changes:
-    - change/bcapps/12958
 learn_toc_path:
   - Business functionality
   - Fixed assets
@@ -336,11 +334,10 @@ Start with the overview page "Fixed assets reports" for the list of report types
 - [Maintenance - Next Service (report)](https://learn.microsoft.com/dynamics365/business-central/reports/report-5635): Review the next service dates recorded on fixed asset cards, filter by a service date range, and identify active assets due for maintenance.
   - In the observatory: [Page 5600 "Fixed Asset Card"](../../../../../objects/page/5600.md)
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12958 Enable Cloud targets for Automatic Account Codes and FA Reports FR tests](../../../../../changes/bcapps/12958.md) (code change): "FA report parameter setters converted to internal methods"
 - [What's New: Excel Reporting (2025 release wave 1)](../../../../../videos/jricCM_04H4.md) (video): "Fixed Assets Excel Reports (Generally Available)"
 
 ## Business Central pages and reports

@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/responsible-ai",
-  "input_hash": "b5cf19ce7c6c3957b4c7cc4407ef25174e0b604f3013e9368d38567638379685",
-  "summary": "Responsible AI documentation for Business Central Copilot features and agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to review output or give feedback.",
-  "overview": "This section collects Responsible AI FAQs and application cards, one per AI feature in Business Central. Each page explains what the feature does, how it was evaluated, its limitations, and how users should review and give feedback on results. There are no subtopics, so all content sits on these pages.\n\nThe pages fall into a few groups. Copilot assists cover bank reconciliation, number series, sales lines, marketing text, analysis assist, summarize, Autofill and Advanced Tell Me. Agents cover Sales Order Agent, Payables Agent and Expense Agent. Application cards cover Copilot in Business Central and Shopify Tax Matching. Two pages describe features that are retired or deprecated: item substitutions, and e-document matching with purchase orders (replaced by the Payables Agent).\n\nStart with the index page, \"Responsible AI FAQs for Dynamics 365 Business Central\", to find the feature you need. Read the Copilot application card for the general picture of permissions and grounded answers. Then open the page for the specific feature.",
+  "input_hash": "658150e50079df3f549b98889bd707137455b39113c88c85e2e78163a69a0cc8",
+  "summary": "Responsible AI documentation for Dynamics 365 Business Central: application cards and FAQs for Copilot features and AI agents. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation, and how to give feedback.",
+  "overview": "This section collects responsible AI pages for Business Central's AI capabilities. Each page describes one feature: what it does, how it was evaluated, its limits, and how users should review its output. The pages cover Copilot assistants, such as analysis assist, summarize, Autofill, Advanced Tell Me, and suggestions for sales lines, number series, and marketing text. They also cover agents, such as the Sales Order Agent, Payables Agent, and Expense Agent.\n\nTwo application cards, for Copilot in Business Central and for Shopify Tax Matching, describe capabilities, safety components, and responsible deployment in more detail. Some pages cover features that are retired or deprecated, namely item substitutions and e-document matching with purchase orders (replaced by the Payables Agent). Several features are marked as preview.\n\nStart with the index page, \"Responsible AI FAQs for Dynamics 365 Business Central\", to find the feature you need. Then open that feature's FAQ or application card. For general Copilot behavior and permissions, read the Copilot application card first.",
   "key_points": [
-    "The Copilot application card describes how Copilot answers natural-language questions about Business Central data within user permissions, with references to the source information.",
-    "Several features are marked preview: bank reconciliation assist, Suggest Number Series, sales line suggestions, analysis assist, Autofill (version 26.4), Expense Agent and summarize.",
-    "Agents covered: Sales Order Agent (email requests to quotes and orders), Payables Agent (vendor invoices and credit notes as draft purchase documents, no posting), and Expense Agent (receipts to draft expense reports for human review).",
-    "Shopify Tax Matching maps free-text Shopify tax descriptions to Business Central tax jurisdictions for US-based organizations, with confidence indicators, rate-conflict detection, and review and approval.",
-    "Marketing Text Suggestions generates product descriptions from item attributes and categories, with tone, emphasis and format settings.",
-    "Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane.",
-    "The Copilot suggest item substitutions feature is retired, so use manual substitution setup. E-documents Matching Assistance is deprecated in favor of the Payables Agent.",
-    "Autofill FAQ covers Bing web search, clipboard suggestions, content filtering, data residency and security."
+    "The index page lists responsible AI FAQs covering data security, Copilot features, agents, and other AI capabilities.",
+    "The Copilot application card explains that Copilot answers questions about Business Central data using application context, enforces user permissions, and gives references.",
+    "The Shopify Tax Matching application card covers mapping free-text Shopify tax descriptions to Business Central tax jurisdictions for US-based online organizations. It includes rate-conflict detection, confidence indicators, and review and approval.",
+    "Agent FAQs cover the Sales Order Agent (email, quotes, orders), the Payables Agent (vendor invoices and credit notes as draft purchase documents), and the Expense Agent (receipts to draft expense reports for human review).",
+    "Copilot assist FAQs cover bank reconciliation assist, analysis assist, summarize, Autofill (version 26.4 noted), Advanced Tell Me, sales line suggestions, number series suggestions, and marketing text suggestions.",
+    "Several features are labeled preview, including bank reconciliation assist, analysis assist, Autofill, Expense Agent, summarize, number series, and sales lines.",
+    "Suggest item substitutions with Copilot is retired, so use manual substitution setup instead.",
+    "E-documents Matching Assistance is deprecated in favor of the Payables Agent."
   ],
   "members_used": 16,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-27T01:04:57.726Z",
+  "at": "2026-12-05T01:04:06.927Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.023217
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.868Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point on preview features writes 'Autofill (version 26.4)'. The Autofill page lists version 26.4 but does not say whether that is when the preview started or something else, so the parenthetical implies more than the source states. Minor.",
-      "Overview says each page explains how the feature was evaluated. Only some page summaries (for example sales lines and Autofill) mention evaluation, and the index page and some others do not. Slight overgeneralization."
-    ],
-    "input_hash": "b5cf19ce7c6c3957b4c7cc4407ef25174e0b604f3013e9368d38567638379685",
-    "cost_usd": null
+    "cost_usd": 0.023372999999999998
   }
 }

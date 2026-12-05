@@ -2,21 +2,21 @@
 id: topic/business-central/copilot-and-agent-capabilities/payables-agent
 type: topic
 title: Payables Agent
-summary: Payables Agent is an autonomous AI agent in Business Central that processes vendor invoices and credit notes received by email. This section covers what it does, how to set it up, how to manage known senders, how supervisors review its work, and common questions.
+summary: Payables Agent in Business Central is an autonomous AI agent that processes vendor invoices and credit notes received by email. This section answers questions about what it does, how to set it up, how to manage known senders, and how to supervise its work.
 tier: official
 language: en
 system: purchasing
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.132Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 2bc37d692181ae55977d4b5700208e76ebdadaa22521c0eff8eeaf9c138528a3
+  input_hash: eda280d9ead9712dfd7850a4076947345ddf646fdbbf6e64a0e4b756f4a7eaaf
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/payables-agent-known-senders
@@ -28,21 +28,21 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent
     title: Payables Agent Frequently Asked Questions
-    date: "2026-11-03"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/payables-agent
     title: Payables Agent Overview in Business Central
-    date: "2026-11-03"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup
     title: Set Up Payables Agent in Business Central
-    date: "2026-11-03"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
@@ -113,35 +113,35 @@ narrative: generated
 
 # Payables Agent
 
-> Payables Agent is an autonomous AI agent in Business Central that processes vendor invoices and credit notes received by email. This section covers what it does, how to set it up, how to manage known senders, how supervisors review its work, and common questions.
+> Payables Agent in Business Central is an autonomous AI agent that processes vendor invoices and credit notes received by email. This section answers questions about what it does, how to set it up, how to manage known senders, and how to supervise its work.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Payables Agent · tier official · system purchasing · narrative reviewed (checked by Opus)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Payables Agent · tier official · system purchasing · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The Payables Agent monitors a mailbox for vendor invoices and credit notes sent as PDFs. It extracts the document data, identifies or creates vendors, suggests account classifications, matches purchase orders, and creates draft purchase invoices or credit memos. It does not post anything. A supervisor reviews and approves the drafts before they are finalized.
+The Payables Agent monitors a mailbox for vendor invoices and credit notes in PDF form. It extracts the data, recognizes the document type, identifies the vendor (or creates one), matches purchase order lines, and suggests accounts. It then creates draft purchase documents for a supervisor to review before finalization.
 
-The pages fit together in the order of use. Start with the overview and the FAQ to understand what the agent does. Then follow the setup page to configure mailbox monitoring, folders, processing rules, user access and Copilot credit use. The known senders page explains how to control which vendors' emails are processed. The supervision page covers day-to-day review of the agent's work.
+Start with the overview page to understand the workflow, and read the FAQ for common questions. The setup page covers activation, trial mode, mailbox monitoring, email review policies, credit consumption and user permissions. After setup, the known senders page explains how to control which vendors' emails are processed automatically, reviewed or rejected.
+
+Day-to-day use is covered by the supervision page. It describes how to review and approve the agent's work through the Tasks pane or directly on document pages. The same page also applies to other agents, such as the Sales Order Agent.
 
 ## Key points
 
-- The agent monitors email for vendor invoices and credit notes and extracts data from PDF attachments.
-- It identifies and matches vendors, can create vendors, suggests account classifications and matches purchase orders.
-- It creates draft purchase invoices and credit memos only. It does not post, and a supervisor reviews them before finalization.
-- Setup covers trial mode, email account monitoring, mailbox folder configuration, email review policies, user access and Copilot credit consumption.
-- The known senders list lets you set a policy per sender: approve automatically, request review, or reject.
-- Senders can be added manually and each sender can have its own review policy.
-- Supervisors review work in the Tasks pane or directly on document pages, using the data review bar, field suggestions with confidence indicators and agent instructions.
-- The agent can request permissions, and the task timeline can be filtered. The supervision guidance also covers the Sales Order Agent.
+- The agent monitors mailboxes for PDF vendor invoices and credit notes, extracts data and recognizes the document type.
+- It identifies vendors, can create vendors, matches purchase order lines, uses historical matching from prior invoices, and gives AI-assisted account suggestions.
+- It produces draft purchase documents that a supervisor reviews before finalization.
+- Setup covers activation, trial mode, mailbox monitoring, email review policies, credit consumption management and user access permissions.
+- The known senders list lets you approve trusted vendors automatically, request review for others, or reject unwanted senders.
+- Senders can be added manually and given a per-sender policy.
+- Supervision happens in the Tasks pane or on document pages, with a data review bar, field suggestions with confidence indicators, agent instruction guidance, permission requests and task timeline filtering.
 
 ## Learn pages
 
 - [Manage known senders for Payables Agent](https://learn.microsoft.com/dynamics365/business-central/payables-agent-known-senders): Manage per-sender email review policies for the Payables Agent to automatically approve or reject emails from trusted or unwanted vendors.
 - [Payables Agent Frequently Asked Questions](https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent): Learn how Payables Agent creates purchase invoices and credit memos in Business Central, including review controls, limitations, and responsible use.
 - [Payables Agent Overview in Business Central](https://learn.microsoft.com/dynamics365/business-central/payables-agent): Payables Agent automates vendor invoice and credit note processing in Business Central. Review purchase drafts and prepare invoices and credit memos for posting.
-  - In the observatory: [Page 6105 "Inbound E-Documents"](../../../objects/page/6105.md), [Page 9308 "Purchase Invoices"](../../../objects/page/9308.md), [Page 9309 "Purchase Credit Memos"](../../../objects/page/9309.md)
 - [Set Up Payables Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup): Set up Payables Agent to process vendor invoices and credit notes in Business Central. Activate the agent, configure email monitoring, and manage user access.
-  - In the observatory: [Page 460 "Purchases & Payables Setup"](../../../objects/page/460.md)
+  - In the observatory: [Page 26 "Vendor Card"](../../../objects/page/26.md), [Page 460 "Purchases & Payables Setup"](../../../objects/page/460.md)
 - [Supervise Agent Activities in Business Central](https://learn.microsoft.com/dynamics365/business-central/supervise-agent-tasks): Review agent-generated documents, approve AI suggestions, give instructions to agents, and manage tasks in Business Central.
 
 ## Videos, posts and code changes

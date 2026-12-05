@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:00:01.459Z"
+  at: "2026-12-05T00:55:56.315Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: da131bfa800c32ead7249fcd7afd18db6bda97c748ed6a90d67d073d98d0bcc8
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al (releases/29.x)
     date: null
-    commit: 1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9
+    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
     t: null
     quote: null
 links:
@@ -88,7 +88,7 @@ relations:
 
 > Page customization "PA Inbound E-Documents" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 1ea59b26](https://github.com/microsoft/BCApps/blob/1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAInboundEDocuments.PageCust.al) · facts from BC29
 
 ## Recent changes
 

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14192",
+  "input_hash": "3f37596a427243f3ce3ca64594b1973b501430fb1683e6a1b4868b0a65a8972f",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-05T01:02:38.263Z",
+  "issues": [
+    "The summary and flags match the description. The point about accuracy is a mild inference but is consistent with the description."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023057,
+    "changes_in_call": 6
+  }
+}

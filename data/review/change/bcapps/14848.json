@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14848",
+  "input_hash": "612d3bdbb5fc4563a459c2a7bddc45978c740dfbb8cef3836184c24d2c711aba",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-05T01:02:43.170Z",
+  "issues": [
+    "Content matches the description and eval figures; the pass-rate point correctly notes that it combines this change with a harness change."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019458,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -334,6 +334,9 @@ links:
     - change/bcapps/13479
     - change/bcapps/13613
     - change/bcapps/13676
+    - change/bcapps/14687
+    - change/bcapps/14771
+    - change/bcapps/14879
     - change/bcapps/9133
     - change/bcapps/9182
 learn_toc_path:
@@ -540,6 +543,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../../../../changes/bcapps/13479.md) (code change): "Canceling a posted purchase invoice fails or misallocates item charges"
 - [#13613 [main] Incorrect Additional Currency Base and Additional Currency Amount calculation in VAT/GST Entries when Line Discount is applied on Sales Invoice in the Australian version](../../../../changes/bcapps/13613.md) (code change): "Corrects Additional Currency Base and Additional Currency Amount calculations when line discounts are applied"
 - [#13676 [29.X]-Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13676.md) (code change): "Fixes inconsistent On Hold and document synchronization behaviour tied to the dispute status on vendor ledger entries"
+- [#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with "External Document No. must have a value" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and Posted Credit Memo Nos. has the same code](../../../../changes/bcapps/14687.md) (code change): "Correct and Cancel on posted purchase invoice no longer fail with External Document"
+- [#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy](../../../../changes/bcapps/14771.md) (code change): "Purchase Invoice Statistics now displays tax jurisdictions correctly when the page first opens"
+- [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../../../../changes/bcapps/14879.md) (code change): "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
 - [#9133 [Master]-Project consumption: partial invoicing of non-inventory items posts negative adjustment value entry to wrong Item Ledger Entry](../../../../changes/bcapps/9133.md) (code change): "Partial invoicing of non-inventory items consumed on a project"
 - [#9182 Align Pay-to Name 2 editability with the other pay-to address fields on purchase documents](../../../../changes/bcapps/9182.md) (code change): "Pay-to Name 2 editability aligned with other pay-to address fields"
 - [Untangling Your Books: Understanding Application of Entries in Business Central](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030.md) (community post): "customer and vendor entries typically require manual or configured auto-apply rules"

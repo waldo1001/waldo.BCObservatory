@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/the-al-programming-language
 type: topic
 title: The AL programming language
-summary: "The AL programming language section covers AL language fundamentals for Business Central extensions: statements, methods, types, variables, operators, access modifiers, labels, error handling, XML comments, object types, preprocessor directives and code analysis. It answers questions about how to write, structure and extend AL code."
+summary: "The AL programming language section covers language fundamentals for Business Central extensions: statements, methods, error handling, labels, access modifiers and XML comments. It also covers variables and types, object types, preprocessor directives and code analysis. It answers how to write, structure and extend AL code."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5319b2ac969da8baf5068f52d919ab297482f33a9f49cb94a3fb3b49835dfe6f
+  input_hash: ea8a5da79062bf5220d965b829e75c1e09a954fc29a92f3c3555e80be1af3ed2
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-complextypes
@@ -28,7 +28,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements
     title: AL control statements
-    date: "2025-03-26"
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -348,28 +348,28 @@ narrative: generated
 
 # The AL programming language
 
-> The AL programming language section covers AL language fundamentals for Business Central extensions: statements, methods, types, variables, operators, access modifiers, labels, error handling, XML comments, object types, preprocessor directives and code analysis. It answers questions about how to write, structure and extend AL code.
+> The AL programming language section covers language fundamentals for Business Central extensions: statements, methods, error handling, labels, access modifiers and XML comments. It also covers variables and types, object types, preprocessor directives and code analysis. It answers how to write, structure and extend AL code.
 
 Path: [Development](../development.md) > The AL programming language · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-AL is the language used to build Business Central extensions. This section starts with the fundamentals: the "Programming in AL" page introduces variable declarations, protected variables, triggers, code reuse and security patterns. Separate pages then cover simple statements, control statements, methods, complex return types, labels, access modifiers and XML comments.
+This section documents AL, the language used to build Business Central extensions. The hub's own pages cover the core constructs: simple and control statements, methods, complex return types, labels, access modifiers, error handling and XML comments. "Programming in AL" gives the general fundamentals, including variable declarations, triggers and code reuse.
 
-Subtopics go deeper. Variables, types, and operators covers declarations, operator families and automatic type conversion. Objects describes each object type (codeunits, tables, pages, reports, queries, XMLports, enums, permission sets and others) with key properties and how to extend them. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is also a subtopic.
+Subtopics go deeper. Variables, types, and operators covers declaration, scoping, system variables such as Rec and CurrPage, operator precedence and type conversion. Objects describes each AL object type and how to extend it. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is a further subtopic, but no summary of it was provided.
 
-Start with "Programming in AL", then read statements and methods. Use the development environment reference overview to find objects, properties, triggers and methods. Use the FAQ for setup, debugging, symbols, marketplace submission and app identity questions.
+Start with "Programming in AL" for the basics, then move to the statements and methods pages. Use the Objects subtopic when working on a specific object type. The AL development environment reference overview and the FAQ help with object, property and trigger lookups and with tooling questions.
 
 ## Key points
 
-- Control statements include compound, if-then-else, case, for, foreach, while and repeat-until structures.
-- Simple statements are assignment, method and AssertError statements, including compound assignment operators.
-- Error handling covers error dialogs, try methods, error collection, telemetry and the ErrorInfo data type.
-- Access modifiers (internal, local, protected, public) control visibility at compile time; internalsVisibleTo is also covered.
-- Labels create translatable string constants and support Comment, Locked and MaxLength parameters.
-- XML comments use triple slashes and enable IntelliSense and ALDoc-generated documentation.
-- Preprocessor directives support conditional compilation (#if, #define), regions and pragmas (#pragma warning, #pragma implicitwith).
-- The Objects subtopic covers codeunits, tables, pages, reports, queries, XMLports, enums, control add-ins, entitlements and permission sets.
+- Control statements: if-then-else, case, for, foreach, while and repeat-until.
+- Simple statements: assignment (including compound assignment operators), method statements and AssertError for tests.
+- Access modifiers (internal, local, protected, public) control visibility at compile time. The internalsVisibleTo setting is also covered.
+- Error handling: error dialogs, try methods, error collection, the ErrorInfo data type and error telemetry.
+- Labels are translatable string constants with Comment, Locked and MaxLength parameters, used for captions, tooltips and messages.
+- Objects subtopic covers codeunits, tables, pages, queries, reports, XMLports, enums, control add-ins and permission sets.
+- Preprocessor directives: #if/#else/#elif/#endif, #define/#undef, #region, and #pragma warning and implicitwith.
+- XML comments with triple slashes enable IntelliSense and autogenerated documentation with ALDoc.
 
 ## Subtopics
 

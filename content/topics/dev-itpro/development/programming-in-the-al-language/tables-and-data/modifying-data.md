@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data
 type: topic
 title: Modifying data
-summary: "Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete and Truncate, temporary tables, virtual tables (Date, Integer), media on records, filter pages, Dataverse table properties, and keeping test data between publishes. It answers how-to and syntax questions for these tasks."
+summary: "Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete, temporary and virtual tables, filter pages, media on records, Dataverse table properties, and keeping test data between extension publishes. It answers how-to and syntax questions for these tasks."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:20:52.535Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4b423ff024b8529b76d2d4a372d63582ed13eb2453f33511b1d0509163fb1878
+  input_hash: b60cffd308855752ad1927a522ffa31739aad9edbe7a07880f16d7d89b8d330a
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-filter-pages-for-filtering-tables
@@ -77,7 +77,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-working-with-media-on-records
     title: Working With Media on Records
-    date: "2026-09-14"
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -142,28 +142,28 @@ narrative: generated
 
 # Modifying data
 
-> Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete and Truncate, temporary tables, virtual tables (Date, Integer), media on records, filter pages, Dataverse table properties, and keeping test data between publishes. It answers how-to and syntax questions for these tasks.
+> Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete, temporary and virtual tables, filter pages, media on records, Dataverse table properties, and keeping test data between extension publishes. It answers how-to and syntax questions for these tasks.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Modifying data · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Modifying data · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section groups the AL topics for writing, changing and deleting data, and for the special table types used when processing it. The core page documents the Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate methods, including syntax, return values and when to prefer Truncate over DeleteAll.
+This section groups AL pages about writing and shaping data in Business Central tables. The core page documents the Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate methods, including syntax, return values and when Truncate is preferable to DeleteAll for bulk deletion.
 
-Related pages cover table types: temporary tables (in-memory, reduce network and database load) and virtual tables, with the Date and Integer virtual tables as specific examples. Other pages cover Media and MediaSet data types, runtime filter pages built with FilterPageBuilder, properties that enable Microsoft Dataverse tables for extension development, and schemaUpdateMode settings for retaining test data.
+Several pages describe special kinds of tables. Temporary tables are in-memory tables that reduce network and database load. Virtual tables are read-only and computed at runtime, with the Date and Integer virtual tables covered in their own pages. Other pages cover runtime filter pages built with FilterPageBuilder, media on records, enabling Dataverse tables for extension development, and retaining test data between publishes.
 
-Start with the Insert, Modify and Delete methods page for the basics. Then go to temporary or virtual tables as needed, and to the media, filter page, Dataverse or test data pages for those specific tasks.
+Start with the Insert, Modify and Delete page for the basic data operations. Then pick the page that matches your scenario, such as temporary tables for in-memory processing or the Date and Integer tables for reports and loops.
 
 ## Key points
 
-- Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate are the AL methods for maintaining data; Truncate is for high-performance bulk deletion.
-- Temporary tables are in-memory and can be set up with the TableType property, temporary record variables, or the SourceTableTemporary page property.
-- Virtual tables hold read-only system information computed at runtime and not stored in the database.
-- The Date virtual table (ID 2000000007) has Period Type, Period Start, Period End, Period No. and Period Name fields for date ranges.
-- The Integer virtual table (ID 2000000026) spans -1,000,000,000 to 1,000,000,000 and is used to control loops in reports.
-- Media and MediaSet data types store images and documents in system tables, with better performance and caching than BLOB fields.
-- FilterPageBuilder creates runtime filter pages for multiple tables in a modal dialog, using addtable and addrecord.
-- schemaUpdateMode in launch.json (Synchronize, Recreate, ForceSync) controls whether test data is kept between publishes.
+- Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate are the AL methods for maintaining data. Truncate is the high-performance option for bulk deletion compared with DeleteAll.
+- Temporary tables are in-memory tables. You can create them with the TableType property, temporary record variables, or the SourceTableTemporary page property.
+- Virtual tables are read-only, computed at runtime and not stored in the database. They expose integers, dates, OS files, disk drives and database storage information.
+- The Date virtual table (ID 2000000007) has fields for period type, start, end, number and name. It is used to filter and obtain date ranges for pages and reports.
+- The Integer virtual table (ID 2000000026) holds integers from -1,000,000,000 to 1,000,000,000. It is filtered to control loops in reports.
+- FilterPageBuilder creates runtime filter pages that set filters on multiple tables in a modal dialog. You add tables with the addtable method and records with the addrecord method.
+- Media on records can be stored with the BLOB, Media or MediaSet data types. It can be shown in list pages with a tile layout, in card pages and in reports.
+- The schemaUpdateMode setting in launch.json (Synchronize, Recreate, ForceSync) controls whether sample data is kept between extension publishes.
 
 ## Learn pages
 

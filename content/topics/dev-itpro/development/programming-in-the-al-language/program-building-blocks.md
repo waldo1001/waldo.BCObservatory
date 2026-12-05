@@ -2,26 +2,26 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/program-building-blocks
 type: topic
 title: Program building blocks
-summary: "Program building blocks in AL covers the core language elements of Business Central code: operators, statements, system-defined variables, access modifiers, and XML comments. It answers questions about expression syntax, code flow, object visibility, and inline documentation."
+summary: "Program building blocks in AL: statements, operators, system-defined variables, access modifiers, and XML comments. It answers questions about AL syntax, expressions, branching and looping, symbol visibility, and inline documentation."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.098Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 34c2830833bc9de8d85af1a157a6e3604c38882abdb2de7ef2ff2d60cddc3e94
+  input_hash: 090190c1276af06cd7a6108237569c3bb5516bae131384677661c5a305d4b5a6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements
     title: AL control statements
-    date: "2025-03-26"
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -96,27 +96,27 @@ narrative: generated
 
 # Program building blocks
 
-> Program building blocks in AL covers the core language elements of Business Central code: operators, statements, system-defined variables, access modifiers, and XML comments. It answers questions about expression syntax, code flow, object visibility, and inline documentation.
+> Program building blocks in AL: statements, operators, system-defined variables, access modifiers, and XML comments. It answers questions about AL syntax, expressions, branching and looping, symbol visibility, and inline documentation.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Program building blocks · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Program building blocks · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects the basic elements used to write AL code. Operators are used in expressions for arithmetic, comparison, logical, conditional and compound operations, and the page also gives operator hierarchy and data type conversion rules. The Statements subtopic covers simple statements (assignment, method, AssertError) and control statements (compound, if-then-else, case, for, foreach, while, repeat-until).
+This section covers the basic elements used to write AL code. Statements are the core: simple statements (assignment, method calls, AssertError) and control statements (if-then-else, case, for, foreach, while, repeat-until). Operators are used inside expressions for arithmetic, comparison, logical, conditional and compound operations.
 
-The other pages deal with the context and structure of code. System-defined variables such as Rec, xRec, CurrPage, CurrReport, RequestOptionsPage and CurrFieldNo give access to the current record, page or report at run time. Access modifiers set the visibility of objects and members, and XML comments document code and feed IntelliSense and ALDoc.
+The other pages cover the context and structure around the code. System-defined variables such as Rec, xRec, CurrPage, CurrReport and RequestOptionsPage give access to the current record, page or report. Access modifiers control the visibility of objects and members. XML comments document code inline.
 
-Start with AL operators and Statements if you need to write or read logic. Go to System-defined variables when working in table, page or report triggers. Use Access Modifiers and XML comments when designing APIs and documenting them.
+Start with Statements and AL operators to learn the syntax. Then read system-defined variables for runtime context. Use access modifiers and XML comments when designing APIs and documenting them.
 
 ## Key points
 
-- AL operators include arithmetic, comparison, logical, conditional and compound assignment operators, with a defined operator hierarchy and data type conversion rules.
-- Statements are either simple (assignment, method, AssertError) or control statements (compound, if-then-else, case, for, foreach, while, repeat-until).
-- System-defined variables: Rec, xRec, CurrPage, CurrReport, RequestOptionsPage and CurrFieldNo.
-- Access levels are internal, local, protected and public, enforced at compile time for tables, fields, codeunits and queries.
-- The internalsVisibleTo setting is part of the access modifier topic.
+- Statements include simple ones (assignment, method calls, AssertError) and control ones (if-then-else, case, for, foreach, while, repeat-until).
+- AL operators include arithmetic, comparison, logical, conditional and compound assignment operators. The page also covers operator hierarchy and data type conversion rules.
+- System-defined variables include Rec, xRec, CurrPage, CurrReport, RequestOptionsPage and CurrFieldNo.
+- Access modifiers are internal, local, protected and public. They control visibility of tables, fields, codeunits and queries at compile time.
+- The internalsVisibleTo setting lets other modules see internal members.
 - XML comments use triple slashes and supported XML tags on codeunits, tables, interfaces and methods.
-- XML comments enable IntelliSense and autogenerated help with ALDoc.
+- XML comments feed IntelliSense and autogenerated help with ALDoc.
 
 ## Subtopics
 

@@ -2,10 +2,10 @@
   "inputs": [
     7,
     [
-      "1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9",
+      "449d6f46a5c26499f1b13736cc4dd2d1768a9b78",
       "5",
       9478,
-      "1ea59b26a5ae1746fbf3a77d6e077fd42fd5b4c9",
+      "449d6f46a5c26499f1b13736cc4dd2d1768a9b78",
       "5",
       7091
     ]
@@ -209835,6 +209835,11 @@
             "app": "Intrastat"
           },
           {
+            "s": "codeunit/48528",
+            "proc": "OnGetPerCompanyUpgradeTags",
+            "app": "MicrosoftFabricMirroring"
+          },
+          {
             "s": "codeunit/4889",
             "proc": "RegisterPerCompanyTags",
             "app": "EU3PartyTradePurchase"
@@ -295042,7 +295047,7 @@
     "drilldown_page": 526,
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 76,
-    "subscribes": 5200,
+    "subscribes": 5201,
     "edges": 20714,
     "published_events": 26344,
     "dead_events": 22509

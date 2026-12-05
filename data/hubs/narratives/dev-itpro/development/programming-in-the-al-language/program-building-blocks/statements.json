@@ -1,37 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/program-building-blocks/statements",
-  "input_hash": "b36d39d0ab4c63469b476189e393673eab99860347a8c1c33f48905dea2faf26",
-  "summary": "AL statements in Business Central: simple statements (assignment, method, AssertError) and control statements (compound, if-then-else, case, for, foreach, while, repeat-until). Use it for questions about statement syntax, code flow, loops and compound assignment operators.",
-  "overview": "Statements are the building blocks that make up AL code. This section has two pages that split them by how they affect execution: simple statements that run one after another, and control statements that change the flow of code.\n\nThe simple statements page covers assignment statements, method statements and AssertError statements, including compound assignment operators and the use of AssertError in test code. The control statements page covers compound statements, conditional structures (if-then-else, case) and repetitive structures (for, foreach, while, repeat-until).\n\nStart with the simple statements page for basic syntax, then move to control statements when you need branching or loops.",
+  "input_hash": "86c9d54ac96266feccb5d724a3c0a797161debb947fd59636b75c04df3408c21",
+  "summary": "AL statements cover the building blocks that make up AL code: simple statements (assignment, method calls, AssertError) and control statements (if-then-else, case, for, foreach, while, repeat-until). It answers questions about statement syntax, compound assignment operators, test assertions, and how to branch or loop.",
+  "overview": "Statements are the basic units of executable code in AL. This section has two pages, split by whether a statement changes the flow of execution.\n\nAL simple statements run sequentially and do not alter code flow. The page covers assignment statements, method statements, compound assignment operators and AssertError statements used in tests. AL control statements cover conditional execution, loops and statement grouping, with programming conventions and examples. The control statements page lists a 2023 release wave 1 version.\n\nStart with simple statements if you need assignment or method call syntax. Go to control statements when you need to choose between branches or repeat code.",
   "key_points": [
-    "Simple statements run sequentially and do not alter code flow.",
-    "Simple statement types: assignment, method and AssertError.",
+    "Simple statements are assignment, method, and AssertError statements, and they run sequentially without changing code flow.",
     "Compound assignment operators are described on the simple statements page.",
     "AssertError statements are used for test assertions.",
-    "Control statements manage code flow with compound, conditional and repetitive structures.",
-    "Conditional statements: if-then-else and case.",
-    "Loops: for, foreach, while and repeat-until.",
-    "The control statements page lists 2023 release wave 1."
+    "Conditional execution uses if-then-else and case statements.",
+    "Loops are available as for, foreach, while, and repeat-until.",
+    "Control statements can also group statements, and the page gives programming conventions and examples.",
+    "The control statements page references 2023 release wave 1."
   ],
   "members_used": 2,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-11T00:58:29.175Z",
+  "at": "2026-12-05T01:03:33.187Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011144000000000001
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:09:01.785Z",
-    "verdict": "approve",
-    "issues": [
-      "The key point 'The control statements page lists 2023 release wave 1' is accurate but of little use to an agent; it reports version metadata without saying what changed. It could be dropped or made more specific in a later revision.",
-      "The overview's opening sentence ('building blocks that make up AL code') draws on the TOC path rather than a page summary. It is a reasonable reading and not a factual risk."
-    ],
-    "input_hash": "b36d39d0ab4c63469b476189e393673eab99860347a8c1c33f48905dea2faf26",
-    "cost_usd": 0.023371199999999998
+    "cost_usd": 0.011362
   }
 }

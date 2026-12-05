@@ -2,7 +2,7 @@
   "hub_id": "topic/dev-itpro/get-started",
   "input_hash": "4cf9a1b687ab46b89ee033d001e04b1aa8c8b0be657cd780dc9d7c645a83f393",
   "summary": "Get started is the entry section for Business Central. It covers product orientation (Learn), app development (Develop), selling and onboarding (Sell), frequently asked questions, and help and support. It answers where to begin, what the product does, and how partners build, sell and get support.",
-  "overview": "Get started groups the first pages a newcomer to Business Central needs. It has no pages of its own and is organized into five subtopics: Learn, Develop, Sell, Frequently asked questions, and Help and support.\n\nLearn is the starting point for orientation. It describes supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. Develop is the largest subtopic (36 pages). It covers building, customizing, publishing and maintaining apps, including Marketplace submission. Sell covers how partners and organizations take Business Central to customers, from reselling and onboarding to selling apps.\n\nThe FAQ answers practical questions on AL development, app testing, Marketplace, library apps, cloud migration and the discontinued Windows client. Help and support (10 pages) is also part of the section. The input gives no summary of it, so check it directly for support details.",
+  "overview": "Get started groups the first pages a newcomer to Business Central needs. It has no pages of its own and is organized into five subtopics: Learn, Develop, Sell, Frequently asked questions, and Help and support.\n\nLearn is the starting point for orientation. It describes supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. Develop is the largest subtopic (36 pages). It covers building, customizing, publishing and maintaining apps, including Marketplace submission. Sell covers how partners and organizations take Business Central to customers, from reselling and onboarding to selling apps.\n\nThe FAQ answers practical questions on AL development, app testing, Marketplace, library apps, cloud migration and the discontinued Windows client. Help and support (10 pages) completes the section; its contents are not described here, so open its pages for support details.",
   "key_points": [
     "Learn (6 pages) explains what Business Central can do, with guided walkthroughs and Contoso Coffee demo data for practice.",
     "Learn also points partners to readiness and community content.",
@@ -11,7 +11,7 @@
     "Sell (5 pages) covers reselling online, onboarding customers, company configuration packages, customizing the application, and selling apps through Marketplace.",
     "Sell also addresses partner setup, licensing and onboarding tools.",
     "The FAQ (9 pages) covers AL development, app testing, Marketplace updates, library apps, cloud migration and the discontinued Windows client.",
-    "Help and support (10 pages) is part of the section, but no details are given in the input."
+    "Help and support (10 pages) is part of the section; its contents are not described here, so open its pages for specifics."
   ],
   "members_used": 0,
   "subtopics_used": 4,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011191
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-05T01:04:19.774Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview's last paragraph says 'The input gives no summary of it, so check it directly for support details.' That refers to how the text was generated and doesn't help an agent. Reworded so it only says the subtopic has 10 pages and isn't described further.",
+      "Key point 8 says 'no details are given in the input', which has the same problem. Reworded the same way.",
+      "Minor: the Sell and FAQ key points leave out app commercialization and Marketplace submission. This is acceptable because they appear elsewhere in the narrative."
+    ],
+    "input_hash": "4cf9a1b687ab46b89ee033d001e04b1aa8c8b0be657cd780dc9d7c645a83f393",
+    "cost_usd": 0.044716
   }
 }

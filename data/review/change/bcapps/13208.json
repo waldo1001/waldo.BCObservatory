@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/13208",
+  "input_hash": "259a19d53b4507405482859e00feac918b662defe8f1dc943fd419bbf53da119",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-05T01:02:43.170Z",
+  "issues": [
+    "Key point said five new events; the PR adds five kinds of event, each in an invoice and a credit memo version, so ten events.",
+    "Some events pass XML elements (delivery element, root element) rather than values, which was not mentioned."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019458,
+    "changes_in_call": 6
+  }
+}

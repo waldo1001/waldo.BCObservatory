@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -235,7 +235,8 @@ links:
     - change/bcapps/14598
     - change/bcapps/14623
     - change/bcapps/14651
-    - change/bcapps/14739
+    - change/bcapps/14695
+    - change/bcapps/14848
     - change/bcapps/8967
     - change/bcapps/9359
     - change/bcapps/9910
@@ -320,11 +321,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13811 Enable custom agent task creation from the timeline](../../../changes/bcapps/13811.md) (code change): "Custom agents now support creating tasks directly from the timeline"
 - [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field instead of a WebPageViewer"
 - [#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public](../../../changes/bcapps/14346.md) (code change): "Expense management adds integration events for partners to customize expense report"
-- [#14498 Return the saved description for accessible Agent Builder agents](../../../changes/bcapps/14498.md) (code change): "Agent Builder now returns the saved description for accessible agents"
+- [#14498 Return the saved description for accessible Agent Builder agents](../../../changes/bcapps/14498.md) (code change): "Agent Builder agents returns the saved description for accessible agents"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "new APIs.. The Card Expense Matches API finds a card expense"
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
-- [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "The Payables Agent now supports data query tools and benefits from refined prompt instructions"
+- [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Business Skills import now supports Markdown files alongside XML"
+- [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Agent evaluation tests showed 42 of 42 task stalls eliminated"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4"

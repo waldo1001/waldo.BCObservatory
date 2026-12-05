@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14847",
+  "input_hash": "16c2737e5b07d17803f6a75f8fd3afafe2f77ece6036c52481bc891e42f9a8a9",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-05T01:02:38.263Z",
+  "issues": [
+    "Both the filtering and the posting guard for older assignments are described correctly."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023057,
+    "changes_in_call": 6
+  }
+}

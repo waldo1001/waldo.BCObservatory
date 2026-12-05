@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017643
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-05T01:04:18.789Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says 'Reversal pages' (plural); only one reversal page exists ('Reverse and correct production order transactions'). Minor wording.",
+      "By-products handling, listed as a feature on 'About production orders', is not mentioned. Optional addition.",
+      "Warehouse pick processing for consumption (from 'Batch post consumption') is not mentioned. Optional addition."
+    ],
+    "input_hash": "87eedd7bd63c48ab5b3e3f058451f7f8ce60c4ab2ec9df963ce14d21ef1666b5",
+    "cost_usd": 0.051755999999999996
   }
 }

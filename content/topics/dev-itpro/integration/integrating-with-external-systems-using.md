@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,6 +51,7 @@ links:
     - change/bcapps/10437
     - change/bcapps/12855
     - change/bcapps/12929
+    - change/bcapps/13208
     - change/bcapps/13579
     - change/bcapps/9124
 learn_toc_path:
@@ -109,6 +110,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10437 [FR E-Reporting] Add payment and invoice lifecycle messages](../../../changes/bcapps/10437.md) (code change): "New public E-Document message API with IMessageSender and IMessageResponseHandler contracts"
 - [#12855 [E-Documents] Add support for credit memos, recognised from the PDF and applied to the original invoice](../../../changes/bcapps/12855.md) (code change): "E-Documents now recognize vendor credit notes in PDFs"
 - [#12929 [Main]"Use GLN in Electronic Documents" on the Company Information is not respected when importing E-Docs from Inbound E-Documents page using the Import XML action.](../../../changes/bcapps/12929.md) (code change): "GLN setting on Company Information was ignored when importing electronic documents"
+- [#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values](../../../changes/bcapps/13208.md) (code change): "New integration events allow partners to override buyer, delivery, and order reference values"
 - [#13579 Fix synchronization error event record context](../../../changes/bcapps/13579.md) (code change): "LogSynchError passes the populated, inserted IntegrationSynchJobErrors record to OnAfterLogSynchError event"
 - [#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page](../../../changes/bcapps/9124.md) (code change): "New OnAfterGetMatchedEntityName integration event for connector apps"
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"

@@ -1,36 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-  "input_hash": "40bacb542e95cb613d7a86e734008377931c57e81d9e34fdc524909698ca3674",
-  "summary": "Report layouts in Business Central cover how to create, edit, assign and manage Word, Excel, RDLC/RDL and custom layouts for reports and documents. It answers questions about layout design, AL rendering definitions, barcodes, fonts, hyperlinks, document layouts for customers and vendors, and obsolete legacy layout procedures.",
-  "overview": "Report layouts control the content and format of reports and documents. Business Central supports Word, Excel, RDLC/RDL and external layout types, plus composite layouts that combine reusable themes with headers and footers. The pages cover both the user side (choosing and managing layouts) and the developer side (defining datasets and layouts in AL).\\n\\nFor a first pass, read \\\"Report and document layouts overview\\\" and \\\"Get started creating report layouts\\\". The latter explains choosing a format, exporting an existing layout or starting from a blank one, and managing status, validation and retirement on the Report Layouts page. \\\"Set the layout used by a report\\\" covers defaults per company and temporary selection from the request page.\\n\\nFormat-specific pages follow. For Word: creating a Word layout report, the Business Central add-in, mapping fields with the XML Mapping pane, authoring tips and hyperlinks. For Excel: creating Excel layouts and the Excel layout report data contract. For RDL: creating RDL layouts and working with RDLC. Developer topics include defining multiple layouts in the rendering section, barcodes, fonts and custom report renders. Four pages marked obsolete describe older RDLC/Word workflows for creating, importing and exporting, setting and updating custom layouts. Most of them refer readers to the current pages.",
+  "input_hash": "2f7ec653d4792ab606f1b89ece5a7c30d92d3c9cf945884018ba8eb2d7140f84",
+  "summary": "Report layouts in Business Central: how to create, assign, and manage Word, Excel, and RDLC/RDL layouts, add barcodes and hyperlinks, define multiple layouts in AL, and build custom renderers. It answers questions about layout design, selection, fonts, and legacy (obsolete) layout procedures.",
+  "overview": "Report layouts control the content and format of reports and documents. The section covers Word, Excel, RDLC/RDL, and external layout types, plus composite layouts that combine reusable themes with headers and footers. \"Report and document layouts overview\" explains the concepts, and \"Get started creating report layouts\" shows how to export an existing layout or start from a blank one, then manage status, validation, and retirement on the Report Layouts page.\nFormat-specific pages follow. For Word, they cover the XML Mapping pane, the Business Central Word add-in, hyperlinks, and authoring tips. For Excel, they cover creating layouts, the data contract, and system worksheets. For RDL and RDLC, they cover SQL Server Report Builder and the Visual Studio designer. Developer pages cover defining multiple layouts in the AL rendering section, adding barcodes with barcode providers and fonts, and writing a custom report renderer.\nSelection and assignment are covered by \"Set the Layout Used by a Report\" and \"Define Document Layouts for Customers and Vendors\". Pages marked \"(Obsolete)\" describe older RDLC and Word workflows and point to the current pages. Start with the overview and the getting started page.",
   "key_points": [
-    "Layout types: Word, Excel, RDLC/RDL and external, plus composite layouts using reusable themes and headers.",
-    "Get started: export an existing layout to customize it or create one from a blank template; manage status, validation and retirement on the Report Layouts page.",
-    "Layout selection: set a default per company, or switch temporarily from the report request page.",
-    "AL developers can define several layouts for one report in the rendering section, using Caption, Summary and DefaultRenderingLayout properties.",
-    "Word layouts: design with the Business Central add-in or the XML Mapping pane; hyperlinks use URL columns ending in _Url and _UrlText.",
-    "Excel layouts: support PivotTables, multiple worksheets and system worksheets; the data contract and ExcelLayoutMultipleDataSheets are covered.",
-    "Barcodes are added in AL through the Barcode Font Provider interface and Barcode Symbology enum, using IDAutomation fonts; a font list for the online service is provided.",
-    "Custom renders use the OnCustomDocumentMergerEx event; customers and vendors can have document layouts with email body and attachment settings."
+    "Layout types are Word, Excel, RDLC/RDL, and external, plus composite layouts that combine reusable themes, headers, and footers.",
+    "Get started: export an existing layout to customize it, or create a new layout from a blank template, then manage status, validation, and retirement on the Report Layouts page.",
+    "Word layouts are built with the XML Mapping pane (content controls, repeating rows, images, labels) or with the Business Central Word add-in, which has Add Data, Insert table, and Add repeater.",
+    "Word hyperlinks use URL columns named with the _Url and _UrlText suffixes, for text and picture fields.",
+    "Excel layouts support formulas, PivotTables, PivotCharts, multiple worksheets, worksheet protection, and sensitivity labels. The data contract uses system worksheets, translations, named formulas, and ExcelLayoutMultipleDataSheets.",
+    "In AL, the rendering section defines multiple layouts (Word, Excel, RDLC, Custom) per report, with Caption, Summary, and DefaultRenderingLayout properties.",
+    "Barcodes use the Barcode Font Provider interface and Barcode Symbology enum, with EncodeFont and ValidateInput. IDAutomation fonts cover 1D and 2D symbologies online.",
+    "Users can set a default layout per company, switch layouts temporarily from the request page, and assign document layouts to customers and vendors, including email body and attachment layouts."
   ],
   "members_used": 22,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-18T00:59:30.582Z",
+  "at": "2026-12-05T01:03:36.672Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.027455
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.814Z",
-    "verdict": "fix",
-    "issues": [
-      "The overview says all four obsolete pages point to the current pages. The source summaries confirm this for only three: Create and Modify, Import and Export, and Set the Layout Used by a Report. The summary for '(Obsolete) Update Custom Report Layouts' mentions no redirect. The sentence is reworded."
-    ],
-    "input_hash": "40bacb542e95cb613d7a86e734008377931c57e81d9e34fdc524909698ca3674",
-    "cost_usd": null
+    "cost_usd": 0.032112
   }
 }

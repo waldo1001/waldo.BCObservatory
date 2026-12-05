@@ -6,12 +6,12 @@
   "systems_joined": [
     "purchasing"
   ],
-  "summary": "Purchase Invoice Statistics now displays tax jurisdictions correctly when the page first opens, fixing a UI rendering issue.",
+  "summary": "In the NA localization, Purchase Invoice Statistics now shows tax jurisdictions when it is first opened from the Purchase Invoice page. A test covers the scenario.",
   "key_points": [
-    "Purchase Invoice page modified to ensure tax jurisdictions display on initial load",
-    "Statistics view now properly shows all tax jurisdiction information",
-    "Test added to verify tax jurisdictions display when form opens",
-    "Affects North American localization with sales tax handling"
+    "One-line change to page 51 Purchase Invoice in the NA layer",
+    "Tax jurisdictions now appear in statistics on first open",
+    "New test in the sales tax purchase document totals tests",
+    "Fixes AB#661476"
   ],
   "change_kind": "fix",
   "behavior_change": true,

@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:00:51.425Z"
+  at: "2026-12-05T00:55:56.315Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b990ecfa01df5c50f99262cbddd24fefaafd83ab92ec226f48c8ae69a2167474
+  input_hash: d4fd841831f47a321d744742a13e4c25ee8c73c03052544727c770bbbfc17b53
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al
@@ -40,6 +40,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/14848
     - change/bcapps/13361
   related:
     - to: https://learn.microsoft.com/dynamics365/business-central/payables-agent
@@ -92,6 +93,7 @@ PayablesAgent · Microsoft.Agent.PayablesAgent · BC30 · [source at f53bb0f1](h
 
 ## Recent changes
 
+- 2026-12-04 [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (main, BC30, fix)
 - 2026-11-14 [#13361 Foundation for Payables Agent V2.0](../../changes/bcapps/13361.md) (main, BC30, refactor, added)
 
 ## Across versions

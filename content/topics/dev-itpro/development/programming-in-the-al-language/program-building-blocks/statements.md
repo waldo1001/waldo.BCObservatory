@@ -2,26 +2,26 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/program-building-blocks/statements
 type: topic
 title: Statements
-summary: "AL statements in Business Central: simple statements (assignment, method, AssertError) and control statements (compound, if-then-else, case, for, foreach, while, repeat-until). Use it for questions about statement syntax, code flow, loops and compound assignment operators."
+summary: "AL statements cover the building blocks that make up AL code: simple statements (assignment, method calls, AssertError) and control statements (if-then-else, case, for, foreach, while, repeat-until). It answers questions about statement syntax, compound assignment operators, test assertions, and how to branch or loop."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:09:01.785Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: b36d39d0ab4c63469b476189e393673eab99860347a8c1c33f48905dea2faf26
+  input_hash: 86c9d54ac96266feccb5d724a3c0a797161debb947fd59636b75c04df3408c21
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements
     title: AL control statements
-    date: "2025-03-26"
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -66,28 +66,27 @@ narrative: generated
 
 # Statements
 
-> AL statements in Business Central: simple statements (assignment, method, AssertError) and control statements (compound, if-then-else, case, for, foreach, while, repeat-until). Use it for questions about statement syntax, code flow, loops and compound assignment operators.
+> AL statements cover the building blocks that make up AL code: simple statements (assignment, method calls, AssertError) and control statements (if-then-else, case, for, foreach, while, repeat-until). It answers questions about statement syntax, compound assignment operators, test assertions, and how to branch or loop.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Program building blocks](../program-building-blocks.md) > Statements · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Program building blocks](../program-building-blocks.md) > Statements · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Statements are the building blocks that make up AL code. This section has two pages that split them by how they affect execution: simple statements that run one after another, and control statements that change the flow of code.
+Statements are the basic units of executable code in AL. This section has two pages, split by whether a statement changes the flow of execution.
 
-The simple statements page covers assignment statements, method statements and AssertError statements, including compound assignment operators and the use of AssertError in test code. The control statements page covers compound statements, conditional structures (if-then-else, case) and repetitive structures (for, foreach, while, repeat-until).
+AL simple statements run sequentially and do not alter code flow. The page covers assignment statements, method statements, compound assignment operators and AssertError statements used in tests. AL control statements cover conditional execution, loops and statement grouping, with programming conventions and examples. The control statements page lists a 2023 release wave 1 version.
 
-Start with the simple statements page for basic syntax, then move to control statements when you need branching or loops.
+Start with simple statements if you need assignment or method call syntax. Go to control statements when you need to choose between branches or repeat code.
 
 ## Key points
 
-- Simple statements run sequentially and do not alter code flow.
-- Simple statement types: assignment, method and AssertError.
+- Simple statements are assignment, method, and AssertError statements, and they run sequentially without changing code flow.
 - Compound assignment operators are described on the simple statements page.
 - AssertError statements are used for test assertions.
-- Control statements manage code flow with compound, conditional and repetitive structures.
-- Conditional statements: if-then-else and case.
-- Loops: for, foreach, while and repeat-until.
-- The control statements page lists 2023 release wave 1.
+- Conditional execution uses if-then-else and case statements.
+- Loops are available as for, foreach, while, and repeat-until.
+- Control statements can also group statements, and the page gives programming conventions and examples.
+- The control statements page references 2023 release wave 1.
 
 ## Learn pages
 

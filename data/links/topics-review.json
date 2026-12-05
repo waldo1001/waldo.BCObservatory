@@ -289,146 +289,146 @@
     "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts": {
       "post/yzhums-com/76205@ee3ec203d4776f87": {
         "verdict": "keep",
-        "reason": "Covers the new Subtype property for Word layouts, which is a layout development feature.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Covers the new Subtype property on Word layouts, which is part of developing layouts.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "post/yzhums-com/76231@1b4cbf7d4625abc9": {
         "verdict": "keep",
-        "reason": "Covers reusable header/footer layouts and Body subtype Word layouts, which are part of layout design.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Covers the Body/HeaderFooter subtypes on Word layouts that make reusable header/footer layouts possible.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "post/yzhums-com/76763@364a862f2a91ff4e": {
-        "verdict": "keep",
-        "reason": "Shows how to copy and then customize report layouts, which works with the layouts this section documents.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "verdict": "drop",
+        "reason": "Copying a layout on the Report Layouts page is a user task, not layout development.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/-vdhfNMNZQk@bbe7afb04c2ac108": {
         "verdict": "keep",
-        "reason": "Demonstrates composite document layouts with body, theme and header-footer layouts.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Shows composite Word layouts with body, theme and header-footer layouts.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/1ft4o9lQzsU@192ca45ee4d2d928": {
         "verdict": "keep",
-        "reason": "Covers building Excel report layouts in depth, including the data contract and refreshable layouts.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Detailed walkthrough of building Excel report layouts.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/BofJJPqgrTI@4894d7fc955b1107": {
         "verdict": "keep",
-        "reason": "Covers Excel layout features for developers, including translatable layouts and metadata worksheets.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Covers developer features of Excel layouts, such as the metadata and translation worksheets.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/fy96_jdL1PQ@1467539de0fc2f62": {
         "verdict": "keep",
-        "reason": "Discusses Word, Excel and RDLC report layouts and having multiple layouts per report.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Discusses Word, Excel and RDLC report layouts and reports with multiple layouts, though much of it is about Power BI.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/hn92Al_x-s8@0b8efc57607d6620": {
         "verdict": "keep",
-        "reason": "Covers new report layout developer features: schema export, blank layouts and lifecycle telemetry.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Covers developer reporting features for creating, exporting and maintaining Word and Excel layouts.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
         "verdict": "drop",
-        "reason": "Its subject is customer onboarding and profiling; Excel layouts get only a passing mention.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "About customer onboarding; Excel layouts are only mentioned in passing.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/vLcb31rfZ48@dc7434b09f901ead": {
         "verdict": "keep",
-        "reason": "Demonstrates the Word add-in data picker for designing Word report layouts.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Shows the Word add-in data picker used to design Word layouts.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/XLUAuUWtJDw@58e19e4f16f34241": {
         "verdict": "keep",
-        "reason": "Shows the Word add-in design controls, themes and header-footer templates for document layouts.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "Shows the Word add-in design controls and templates used to build Word layouts.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "video/z7UTBiCNOo8@4dd7107140d29097": {
         "verdict": "keep",
-        "reason": "Covers Excel layouts for built-in reports and customizing reports in Excel.",
-        "at": "2026-12-04T01:06:07.066Z",
+        "reason": "About Excel layouts for built-in reports and how to customize them in Excel.",
+        "at": "2026-12-05T01:02:03.071Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2271@de7854386541a124": {
         "verdict": "keep",
-        "reason": "Explains RDLC layouts and editing them with Report Builder, which is core to developing report layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Explains RDLC layout fundamentals and how to edit them in Report Builder, which is core layout development.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/miljan-rs/698@bec4356f9f787950": {
         "verdict": "keep",
-        "reason": "Covers how to design page breaks in Word report layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Covers page break handling in Word layouts compared with RDLC, which is a layout design topic.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@9e099687770af155": {
         "verdict": "keep",
-        "reason": "Walks through composite Word layouts, including the AL Subtype, HeaderFooterPart and ThemePart properties.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Walks through composite Word layouts, including the AL Subtype and part properties.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
         "verdict": "keep",
-        "reason": "Covers the Word add-in data picker and Table Builder used to author report layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Covers the Word add-in data picker and table builder used to build report layouts.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/thinkaboutit-be/7920@5794d3d99a4f73cf": {
         "verdict": "drop",
-        "reason": "A release roundup about the Expense Agent and other features; its only layout point is about managing layout statuses, not developing layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "A general release roundup focused on the Expense Agent; layout statuses are only an admin bullet, not layout development.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/thinkaboutit-be/8096@af9a75e67b746936": {
         "verdict": "keep",
-        "reason": "Advises using the Word add-in data picker instead of XML mapping when building Word layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Advises using the Word add-in data picker instead of XML Mapping when building Word layouts.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/thinkaboutit-be/8250@4d0d426b1ccd0819": {
         "verdict": "keep",
-        "reason": "Introduces composite Word document layouts built from body, theme and header/footer parts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Introduces composite Word document layouts, which this section documents.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8442@d7e483a2c9994928": {
+      "post/thinkaboutit-be/8442@5e5191bc85c9feac": {
         "verdict": "keep",
-        "reason": "Troubleshoots an error when editing standard Word report layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Troubleshoots editing Word report layouts and an attached-template error.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/yzhums-com/69019@2093bd6814c10a11": {
         "verdict": "drop",
-        "reason": "About PDF password protection through the OnPreRendering trigger, not about designing layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "About PDF password protection through the OnPreRendering trigger, which concerns rendering rather than layout design.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/yzhums-com/69812@42a528337b3e1020": {
         "verdict": "drop",
-        "reason": "About viewing Excel report output through the OneDrive setting, not about developing layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "About a OneDrive setting for viewing output in Excel online, not about developing Excel layouts.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/yzhums-com/69896@8073357e89ccd37f": {
         "verdict": "drop",
-        "reason": "About getting Notes data into a report extension, which belongs to the sibling report datasets section.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "About adding Notes data through a report extension, which is dataset work better suited to the sibling section.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       },
       "post/yzhums-com/76147@b9cb3ba829ead137": {
         "verdict": "keep",
-        "reason": "Covers report themes and the layout Subtype values used for composite Word layouts.",
-        "at": "2026-12-04T01:06:08.172Z",
+        "reason": "Covers report themes and the layout Subtype property for composite Word layouts.",
+        "at": "2026-12-05T01:02:06.032Z",
         "v": 2
       }
     },
@@ -5196,34 +5196,40 @@
       }
     },
     "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions": {
+      "post/aardvarklabs-blog/4234@70cf33d7eade853a": {
+        "verdict": "keep",
+        "reason": "Covers where and how extensions are managed and installed, which is the core of this section.",
+        "at": "2026-12-05T01:01:58.797Z",
+        "v": 2
+      },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
         "verdict": "keep",
-        "reason": "Covers installing, updating and uninstalling extensions (including PTEs and the Extension Management upload path), which is the lifecycle of extensions this section documents.",
-        "at": "2026-11-30T15:03:16.593Z",
+        "reason": "Explains installing, updating and uninstalling per-tenant and AppSource extensions, including deleting app data.",
+        "at": "2026-12-05T01:01:58.797Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-87-check-for-microsoft-apps-on-appsource/@cb4fe91e5b3ae22f": {
         "verdict": "keep",
-        "reason": "Advises extending Business Central with Microsoft apps from AppSource before doing custom development, which is the subject of this section.",
-        "at": "2026-11-30T15:03:16.593Z",
+        "reason": "Advises installing Microsoft apps from AppSource to extend Business Central, which matches this section's topic of adding extensions.",
+        "at": "2026-12-05T01:01:58.797Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8428@1383111d37e15782": {
+      "post/thinkaboutit-be/8428@ab16c85c603ec2a8": {
         "verdict": "keep",
-        "reason": "Part of it covers Delete Orphaned Extension Data for unpublished extensions, which relates to uninstalling extensions and their data.",
-        "at": "2026-11-30T15:03:16.593Z",
+        "reason": "Discusses data left behind by uninstalled extensions and how deleting orphaned extension data relates to uninstalling extensions.",
+        "at": "2026-12-05T01:01:58.797Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2026/04/fixing-email-for-guest-users-in-d365.html@12c2fd8cd830c02b": {
         "verdict": "drop",
-        "reason": "Its subject is email sending for guest users; the extension is only how the fix is delivered, not a lesson on customizing with extensions.",
-        "at": "2026-11-30T15:03:16.593Z",
+        "reason": "Its subject is email for guest users through Microsoft Graph, not installing or managing extensions.",
+        "at": "2026-12-05T01:01:58.797Z",
         "v": 2
       },
       "post/yzhums-com/65781@c7a43bd0a11dba53": {
         "verdict": "drop",
-        "reason": "Its subject is a Copilot chat capability, not installing or managing extensions.",
-        "at": "2026-11-30T15:03:16.593Z",
+        "reason": "Its subject is a Copilot chat feature, which this section doesn't document.",
+        "at": "2026-12-05T01:01:58.797Z",
         "v": 2
       }
     },
@@ -5478,250 +5484,250 @@
       }
     },
     "topic/dev-itpro/administration/admin-center": {
-      "post/demiliani-com/14163@452b00377fe0a22e": {
-        "verdict": "keep",
-        "reason": "Covers PTE upload, scheduling and uninstall on the Admin Center Manage Apps page and the Admin Center API.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/demiliani-com/17552@b36e7d019e4ec65d": {
-        "verdict": "keep",
-        "reason": "Describes an Admin Center action for sandboxes, which is also available through the Admin Center API.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
-        "verdict": "keep",
-        "reason": "Explains how to choose the environment update window that is set in the Admin Center.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
-        "verdict": "keep",
-        "reason": "Walks through the Admin Center Manage Apps page and the app lifecycle.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
-        "verdict": "keep",
-        "reason": "A custom app that calls the Admin Center API to deploy extensions, so it works with what this section documents.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@5c7a4cb93e13ddf3": {
-        "verdict": "keep",
-        "reason": "Shows point-in-time environment restore from the Admin Center.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
-        "verdict": "keep",
-        "reason": "Shows how to schedule PTE updates into the update window from the Admin Center.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7897@e488b95c95f5763c": {
-        "verdict": "keep",
-        "reason": "Covers managing and postponing updates, update windows and notification recipients in the Admin Center.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7930@a42b80b4bb13fc01": {
-        "verdict": "keep",
-        "reason": "Covers update scheduling and notification recipient setup, which are Admin Center update management tasks.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8077@55c59a4f61feb101": {
-        "verdict": "keep",
-        "reason": "Explains the Admin Center Capacity page and environment limits.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
-        "verdict": "keep",
-        "reason": "Covers the Match Production Configuration action in the Admin Center and its API.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8393@68bb96bb28976f52": {
-        "verdict": "keep",
-        "reason": "Part of this release overview covers the new Match Production Configuration Admin Center action and scheduling updates.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8428@1383111d37e15782": {
-        "verdict": "keep",
-        "reason": "Troubleshoots failed updates using the Admin Center Operations log.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
-      "post/waldo-be/317739@5b3804a03ad435cc": {
-        "verdict": "keep",
-        "reason": "Covers the Admin Center Sessions window and cancelling sessions.",
-        "at": "2026-11-30T15:02:24.217Z",
-        "v": 2
-      },
       "video/_6bYqpKzL8s@169d0e70353523c7": {
         "verdict": "keep",
-        "reason": "It shows how to schedule an update of a sandbox to a preview version from the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Shows how to schedule a sandbox's update to the preview version from the admin center.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/_nmA6xJXKiY@b3e5939f2b6ac790": {
         "verdict": "keep",
-        "reason": "It covers viewing per-tenant extensions (PTEs), uninstalling them and using the related Admin Center API endpoints.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers managing and uninstalling per-tenant extensions (PTEs) in the admin center and through the Admin Center API.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/-uAvdZAWWwI@abcb7c31cf8c6ffd": {
         "verdict": "keep",
-        "reason": "Moving environments between Microsoft Entra tenants is an environment operation done in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers environment transfers between Entra tenants, which are done in the admin center.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/22duXC6j_No@fb96cc4a325b963d": {
         "verdict": "keep",
-        "reason": "It covers installing, updating, uninstalling and monitoring apps in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers managing apps and updates in the admin center.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/3Xus5tm2xKI@96eae7275bbc0997": {
         "verdict": "keep",
-        "reason": "It covers uploading, installing and scheduling per-tenant extensions (PTEs) in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers installing, updating and scheduling per-tenant extensions (PTEs) in the admin center.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/42adOzECiA0@b38314a3acd90199": {
         "verdict": "keep",
-        "reason": "It shows choosing a preview version and upgrading a sandbox to it in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers selecting and scheduling a preview version upgrade in the admin center.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/HixajKEd-A4@1cf950d189cfbbcc": {
         "verdict": "keep",
-        "reason": "Matching a sandbox to the production database configuration is an admin center environment feature that also has APIs.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers the admin center option and APIs that make a sandbox match the production database configuration.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/KNy2KujjheU@32b14d24366edb0c": {
         "verdict": "keep",
-        "reason": "Database export, the operations page and the Admin Center API endpoint for export history are all admin center topics.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers database export, the operations page and an Admin Center API endpoint deprecation.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/qYW5wo0fKgA@6f9dd36dc1dd07ca": {
         "verdict": "keep",
-        "reason": "It covers creating early access preview sandbox environments in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers creating early access preview sandbox environments in the admin center.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/TBBlYpwbAFk@9e8ea598aa1531d6": {
         "verdict": "keep",
-        "reason": "Each environment's partner access setting is managed on its details page in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers the partner access setting on the admin center's environment details page.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/U1dAdtUjidc@2d1eb4c89d7629d4": {
         "verdict": "keep",
-        "reason": "The MCP server is a tool that automates the Admin Center API for managing environments and extensions.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "The MCP server works with the Admin Center API to manage environments, updates and extensions.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/uv2NsSD5P7U@47ecd25d9553e2be": {
         "verdict": "keep",
-        "reason": "Update management settings for environments and the related Admin Center API changes belong to the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers update management settings and Admin Center API changes.",
+        "at": "2026-12-05T01:01:56.773Z",
         "v": 2
       },
       "video/wPEZ3U5j4zw@1b499dd5af641978": {
         "verdict": "keep",
-        "reason": "It covers the update settings panel, choosing a target version and the new API endpoints in the admin center.",
-        "at": "2026-11-30T15:02:26.455Z",
+        "reason": "Covers the admin center update settings panel, target version selection and the related API endpoints.",
+        "at": "2026-12-05T01:01:56.773Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/4234@70cf33d7eade853a": {
+        "verdict": "keep",
+        "reason": "Covers the Apps page for managing extensions in the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/demiliani-com/14163@452b00377fe0a22e": {
+        "verdict": "keep",
+        "reason": "Covers uploading and scheduling PTE installs on the Admin Center's Manage Apps page and via the Admin Center API.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/demiliani-com/17552@b36e7d019e4ec65d": {
+        "verdict": "keep",
+        "reason": "Covers an Admin Center environment operation that gives a sandbox production database settings, also available through the Admin Center API.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
+        "verdict": "keep",
+        "reason": "Explains choosing the environment update window, which is set in the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
+        "verdict": "keep",
+        "reason": "Walks through the admin center Manage Apps page and the app lifecycle.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
+        "verdict": "keep",
+        "reason": "A custom app built on the Admin Center API that automates extension deployment.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@5c7a4cb93e13ddf3": {
+        "verdict": "keep",
+        "reason": "Shows how to restore an environment to a point in time from the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
+        "verdict": "keep",
+        "reason": "Shows how to schedule PTE updates in the update window from the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7897@e488b95c95f5763c": {
+        "verdict": "keep",
+        "reason": "Covers managing and postponing updates and setting notification recipients in the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7930@a42b80b4bb13fc01": {
+        "verdict": "keep",
+        "reason": "Discusses update scheduling and notification recipient setup, which are managed in the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8077@55c59a4f61feb101": {
+        "verdict": "keep",
+        "reason": "Explains the Admin Center Capacity page and its environment and storage limits.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
+        "verdict": "keep",
+        "reason": "Covers the Admin Center action that gives a sandbox production database settings.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8393@68bb96bb28976f52": {
+        "verdict": "drop",
+        "reason": "A summary of the whole release, mostly finance, agents and localization; the Admin Center is only a passing mention.",
+        "at": "2026-12-05T01:02:02.902Z",
+        "v": 2
+      },
+      "post/waldo-be/317739@5b3804a03ad435cc": {
+        "verdict": "keep",
+        "reason": "Covers the Sessions window in the Admin Center.",
+        "at": "2026-12-05T01:02:02.902Z",
         "v": 2
       },
       "post/yzhums-com/63913@edf0712566cee338": {
         "verdict": "keep",
-        "reason": "Covers the admin center Operations log as one way to see who performed environment operations.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Covers the admin center Operations log for seeing who performed environment operations, alongside other audit methods.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/67105@69c79ff2f4f0778f": {
         "verdict": "keep",
-        "reason": "Shows how to use the Admin Center API to get database storage usage, which is a subtopic of this section.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Shows how to get database usage through Admin Center API endpoints, a documented subtopic.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/68406@51287e08f8b6dfc1": {
         "verdict": "keep",
-        "reason": "Shows how to reschedule a major update in the admin center and track it in the operations log.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Explains rescheduling the major update and following it in the environment operation log in the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/69075@a006267fd6c2d0f3": {
         "verdict": "keep",
-        "reason": "Explains cancelling a running environment update from the admin center.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Shows how to cancel a running environment update from the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/69185@1dbd2e890aaa7d29": {
         "verdict": "keep",
-        "reason": "Uses the admin center App Management page and its Latest Available Version field.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Uses the admin center App Management page and update cadence setting to check whether apps are up to date.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/69209@9d66997aba9f7b90": {
         "verdict": "keep",
-        "reason": "Shows how to uninstall apps from the admin center's Manage Apps page.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Shows how to uninstall apps from the admin center Manage Apps page.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/69918@de8c3d8156b36251": {
-        "verdict": "keep",
-        "reason": "Covers managing scheduled app installs, including the later admin center option to cancel them.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "verdict": "drop",
+        "reason": "Its subject is a client-side workaround for cancelling scheduled PTE installs by re-uploading the app, not the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/72089@a733120d37caae99": {
         "verdict": "keep",
-        "reason": "Explains scheduling the BC28 update in the admin center.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Explains scheduling and rescheduling the BC28 environment update through the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/72784@0aa77342850b7b8e": {
         "verdict": "keep",
-        "reason": "Covers environment creation in the admin center and choosing the country/region.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Covers a change to environment creation in the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/75111@fb38532c7c9e0da0": {
         "verdict": "keep",
-        "reason": "Shows how to get from the admin center's support area to the Power Platform admin center.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Shows how to get from an environment in the BC admin center to the Power Platform admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/75370@bfbe1ad5031a12e6": {
         "verdict": "keep",
-        "reason": "Covers database exports from the admin center, the Operations page and the Admin Center API endpoints.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Covers database exports and the Operations page in the admin center, plus changes to the Admin Center API.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/76443@f113289c5090059b": {
         "verdict": "drop",
-        "reason": "A general-availability release announcement with no admin center content.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "A general availability release announcement that says nothing about using the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/76631@99a30631fe308f9b": {
         "verdict": "keep",
-        "reason": "Explains scheduling the BC29 environment update in the admin center.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "reason": "Explains scheduling BC29 environment updates in the admin center.",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       },
       "post/yzhums-com/76863@aa822ad18d30c433": {
         "verdict": "keep",
         "reason": "Covers creating preview sandbox environments from the admin center.",
-        "at": "2026-11-30T15:02:27.198Z",
+        "at": "2026-12-05T01:02:03.492Z",
         "v": 2
       }
     },
@@ -6323,16 +6329,16 @@
       }
     },
     "topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments": {
-      "post/yzhums-com/70933@6f2f06de5eef9871": {
-        "verdict": "drop",
-        "reason": "About public preview sandbox environments and major update timing, not demo environments.",
-        "at": "2026-10-26T08:20:17.422Z",
+      "post/thinkaboutit-be/7443@f5b05f35d408ceaa": {
+        "verdict": "keep",
+        "reason": "It explains how a Business Central trial environment with the Cronus demo company is created, used and removed, which overlaps with what demo environments cover.",
+        "at": "2026-12-05T01:02:06.167Z",
         "v": 2
       },
       "post/yzhums-com/72433@6dbd5776caa44a5c": {
         "verdict": "keep",
-        "reason": "Explains how to create demo/trial Business Central tenants via MDX, which is what this section is about.",
-        "at": "2026-10-26T08:20:17.422Z",
+        "reason": "It shows how to create demo and trial Business Central tenants through MDX, which is directly about demo environments.",
+        "at": "2026-12-05T01:02:06.167Z",
         "v": 2
       }
     },

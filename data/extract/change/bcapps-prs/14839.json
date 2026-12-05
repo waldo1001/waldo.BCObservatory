@@ -6,12 +6,12 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Wildcard search filtering on GL account names is now safer to prevent unintended matches in the expense account creation codeunit.",
+  "summary": "The Create Expense GL Account codeunit in the Expense Agent app now applies safer filtering on the account name when it does a wildcard search.",
   "key_points": [
-    "Applied safer filtering logic for wildcard searches on account names",
-    "Addresses issue AB#660990 related to translation tracking",
-    "Change validated with existing tests that previously failed",
-    "Affects the Expense Agent app's GL account setup process"
+    "Safer filtering on account name during wildcard search",
+    "Change is in codeunit 6971 Create Expense GL Account of the Expense Agent app",
+    "Covered by existing tests, which failed before the fix",
+    "Fixes work item AB#660990"
   ],
   "change_kind": "fix",
   "behavior_change": true,

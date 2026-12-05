@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 412 posts in the knowledge base, 2025-04-28 to 2026-12-03, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 413 posts in the knowledge base, 2025-04-28 to 2026-12-04, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T00:17:10.168Z"
+  at: "2026-12-05T00:13:03.967Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0bd3ad8dd6ac1055755673264ef9e298db42bfb5dab104bdc437f814e16eeb72
+  input_hash: fba7190879c2a5fe448049770e6b54deb5738a1365dd6e583b4f671ea67041ef
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -445,6 +445,7 @@ links:
     - post/yzhums-com/12967
     - post/yzhums-com/77717
     - post/yzhums-com/77758
+    - post/yzhums-com/75704
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -452,15 +453,15 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 412
+item_count: 413
 footprint:
   systems:
     - id: development
-      weight: 293
+      weight: 295
     - id: administration
       weight: 221
     - id: platform
-      weight: 205
+      weight: 206
     - id: sales
       weight: 91
     - id: integration
@@ -515,12 +516,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-03"
+last_item: "2026-12-04"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 412 posts in the knowledge base, 2025-04-28 to 2026-12-03, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 413 posts in the knowledge base, 2025-04-28 to 2026-12-04, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -528,9 +529,9 @@ last_item: "2026-12-03"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (293) | al development (68) | table Customer (14) |
+| development (295) | al development (68) | table Customer (14) |
 | administration (221) | bc28 (27) | table Sales Header (12) |
-| platform (205) | bc27 (23) | page Customer Card (10) |
+| platform (206) | bc27 (23) | page Customer Card (10) |
 | sales (91) | customization (23) | page Item List (10) |
 | integration (79) | bc29 (22) | page Item Card (9) |
 | reporting (78) | release wave 2 (20) | page Customer List (8) |
@@ -551,10 +552,11 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 42
+- 2026-Q4: **************************************** 43
 
 ## Most recent
 
+- [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](../posts/yzhums-com/75704.md) (2026-12-04)
 - [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../posts/yzhums-com/77758.md) (2026-12-03)
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../posts/yzhums-com/77717.md) (2026-12-02)
 - [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) (2026-12-01)
@@ -574,6 +576,5 @@ Items per quarter, oldest first:
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)](../posts/yzhums-com/77153.md) (2026-11-06)
 - [Business Central 2026 release wave 2 (BC29): New notification bar](../posts/yzhums-com/77124.md) (2026-11-06)
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../posts/yzhums-com/76760.md) (2026-11-05)
-- [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../posts/yzhums-com/77070.md) (2026-11-04)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

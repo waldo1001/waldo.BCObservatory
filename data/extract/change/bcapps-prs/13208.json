@@ -8,11 +8,11 @@
   ],
   "summary": "New integration events allow partners to override buyer, delivery, and order reference values in XRechnung export before XML elements are created, eliminating the need to patch finished XML documents.",
   "key_points": [
-    "Five new integration events added to handle buyer party, delivery, and order reference data modification before XML element creation",
-    "Events raised separately for sales invoices and credit memos with matching parameters",
-    "Partners receive values in variables rather than finished XML, preserving UBL element order and structure",
-    "Service documents processed through converted sales headers using existing event paths",
-    "Four new test cases validate event value substitution and XML element additions without changing standard export behavior"
+    "Adds five kinds of integration event, each for sales invoices and sales credit memos, to codeunit 13916 Export XRechnung Document",
+    "Buyer, delivery and order reference values are passed by var before the elements are created",
+    "Other events pass the delivery element or root element so subscribers can add elements such as DeliveryParty or DespatchDocumentReference",
+    "Service documents reach the events through the converted sales header; without subscribers the exported XML is unchanged",
+    "Four new tests cover overridden values and added elements"
   ],
   "change_kind": "feature",
   "behavior_change": false,

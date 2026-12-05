@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -149,6 +149,7 @@ links:
     - change/bcapps/14427
     - change/bcapps/14432
     - change/bcapps/14613
+    - change/bcapps/14845
     - change/bcapps/9933
 learn_toc_path:
   - Business functionality
@@ -244,6 +245,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14427.md) (code change): "allowing the shipment leg to post to a real in-transit location instead of requiring a blank location"
 - [#14432 [Main]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14432.md) (code change): "Item Journal approval link fails after approver switches batches"
 - [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../../../../changes/bcapps/14613.md) (code change): "Receipt on Invoice is blocked on inventory items at locations requiring warehouse receipts"
+- [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../../../../changes/bcapps/14845.md) (code change): "Direct routes with an in-transit code now show the code value"
 - [#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion](../../../../changes/bcapps/9933.md) (code change): "Item Template validation no longer fails with warehouse entry errors"
 - [How to Use the Copy Location Feature in Business Central 2026 Wave 1 (BC28)](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2394393585068521549--ec106bbef3.md) (community post): "warehouse setup; location management; configuration; business central 2026"
 - [How Business Central 2026 Improves Item Variant Management with Pictures and Attributes.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f.md) (community post): "Item variants can now have their own pictures for visual identification"

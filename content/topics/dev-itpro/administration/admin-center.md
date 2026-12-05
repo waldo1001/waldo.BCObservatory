@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -274,6 +274,7 @@ links:
     - video/uv2NsSD5P7U
     - video/wPEZ3U5j4zw
   posts:
+    - post/aardvarklabs-blog/4234
     - post/demiliani-com/14163
     - post/demiliani-com/17552
     - post/duiliotacconi-com/1537
@@ -285,7 +286,6 @@ links:
     - post/thinkaboutit-be/7930
     - post/thinkaboutit-be/8077
     - post/thinkaboutit-be/8379
-    - post/thinkaboutit-be/8393
     - post/waldo-be/317739
     - post/yzhums-com/63913
     - post/yzhums-com/67105
@@ -293,7 +293,6 @@ links:
     - post/yzhums-com/69075
     - post/yzhums-com/69185
     - post/yzhums-com/69209
-    - post/yzhums-com/69918
     - post/yzhums-com/72089
     - post/yzhums-com/72784
     - post/yzhums-com/75111
@@ -312,7 +311,7 @@ coverage:
   learn: 31
   code: 0
   video: 13
-  blog: 26
+  blog: 25
   guideline: 0
 bc_forms: []
 member_hash: 930971b86417f2cb2b2eec1be9a17360eecf5bc00c57b0be177b1f74f8f8c24d
@@ -481,6 +480,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../posts/aardvarklabs-blog/4234.md) (community post): "shifting from the client-side Extension Management page to the Apps experience in the Administration Center"
 - [Dynamics 365 Business Central: important changes in PTE management.](../../../posts/demiliani-com/14163.md) (community post): "upload PTEs and schedule their installation via the Admin Center's Manage Apps page"
 - [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../../../posts/demiliani-com/17552.md) (community post): "In the Admin Center, a sandbox can temporarily get the database configuration"
 - [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "pick a Business Central Online update window so that application hotfixes"
@@ -492,7 +492,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: Almost Every BC Major Release Gets Paused. Are Your Environments Ready?](../../../posts/thinkaboutit-be/7930.md) (community post): "schedule production updates late in the window, configure notification recipients"
 - [Quick Tip: Reading the Capacity Page in the Business Central Admin Center](../../../posts/thinkaboutit-be/8077.md) (community post): "Two independent limits govern environment creation: environment count"
 - [Business Central 29: Match Production Database Configuration in Sandbox Environments](../../../posts/thinkaboutit-be/8379.md) (community post): "an Admin Center action that temporarily adjusts a sandbox database to resemble production configuration"
-- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Match Production Configuration for sandbox testing"
 - [Troubleshooting Series – Ep2 – Admin Center – Sessions](../../../posts/waldo-be/317739.md) (community post): "The Sessions window in the Business Central Admin Center allows partners and delegated admins"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../posts/yzhums-com/63913.md) (community post): "The admin center Operations log shows who performed environment operations"
 - [Dynamics 365 Business Central: How to get database usage through API](../../../posts/yzhums-com/67105.md) (community post): "retrieve Business Central environment database usage through the Admin Center API"
@@ -500,7 +499,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): Cancel running environment update](../../../posts/yzhums-com/69075.md) (community post): "Business Central 2025 wave 2 introduces the ability to cancel running environment updates from the admin center"
 - [Dynamics 365 Business Central: How to quickly determine if the installed AppSource (Global) app is up-to-date?](../../../posts/yzhums-com/69185.md) (community post): "The App Management page in the Business Central admin center shows a Latest Available Version field"
 - [Dynamics 365 Business Central: Uninstall apps from Admin Center](../../../posts/yzhums-com/69209.md) (community post): "Use the Manage Apps page in Business Central Administration Center to uninstall apps"
-- [Dynamics 365 Business Central: Cancelling a scheduled PTE update install (Next Major/Next Minor)](../../../posts/yzhums-com/69918.md) (community post): "The Extension Installation Status page has no cancel action for scheduled installs"
 - [Major update of Dynamics 365 Business Central 2026 release wave 1 (BC28) is available for existing customers](../../../posts/yzhums-com/72089.md) (community post): "Customers can schedule and reschedule their update date flexibly through the Business Central Admin Center"
 - [Dynamics 365 Business Central: Microsoft now displays the full name of the Country/Region when creating a new environment](../../../posts/yzhums-com/72784.md) (community post): "Business Central Admin Center now shows full country/region names during environment creation"
 - [Dynamics 365 Business Central: How to navigate directly from the BC admin center to the Power Platform admin center](../../../posts/yzhums-com/75111.md) (community post): "navigate directly from the Business Central admin center to the Power Platform admin center by selecting an environment"

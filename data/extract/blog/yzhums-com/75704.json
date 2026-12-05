@@ -15,8 +15,7 @@
   ],
   "systems": [
     "development",
-    "platform",
-    "administration"
+    "platform"
   ],
   "topics": [
     "control add-in",
@@ -30,10 +29,6 @@
     {
       "type": "table",
       "name": "Classic Menu Config"
-    },
-    {
-      "type": "codeunit",
-      "name": "NavTreeAddIn.ControlAddIn.al"
     }
   ],
   "features": [

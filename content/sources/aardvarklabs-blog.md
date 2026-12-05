@@ -2,7 +2,7 @@
 id: source/aardvarklabs-blog
 type: source
 title: Aardvark Labs
-summary: "Aardvark Labs (Marcel Chabot): 89 posts in the knowledge base, 2025-04-18 to 2026-11-27, mostly about development, integration, copilot."
+summary: "Aardvark Labs (Marcel Chabot): 90 posts in the knowledge base, 2025-04-18 to 2026-12-04, mostly about development, integration, copilot."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-28T00:12:53.289Z"
+  at: "2026-12-05T00:13:03.967Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: adae381b576b8e7f45a5414688886d8cf7f898519019afb4b61a36d82f7a1d22
+  input_hash: c9a2f93adce6a47654a855d25239f442e1738dab33f2774af29afdde20257846
 evidence:
   - kind: blog
     url: https://aardvarklabs.blog
@@ -122,6 +122,7 @@ links:
     - post/aardvarklabs-blog/4095
     - post/aardvarklabs-blog/4116
     - post/aardvarklabs-blog/4198
+    - post/aardvarklabs-blog/4234
   guidelines: []
 source_id: aardvarklabs-blog
 kind: blog
@@ -129,7 +130,7 @@ url: https://aardvarklabs.blog
 author: Marcel Chabot
 mvp: false
 full_text: false
-item_count: 89
+item_count: 90
 footprint:
   systems:
     - id: development
@@ -139,11 +140,11 @@ footprint:
     - id: copilot
       weight: 39
     - id: platform
-      weight: 33
+      weight: 34
+    - id: administration
+      weight: 16
     - id: reporting
       weight: 15
-    - id: administration
-      weight: 14
   topics:
     - id: al development
       weight: 22
@@ -192,12 +193,12 @@ footprint:
       weight: 2
   features: []
 first_item: "2025-04-18"
-last_item: "2026-11-27"
+last_item: "2026-12-04"
 ---
 
 # Aardvark Labs
 
-> Aardvark Labs (Marcel Chabot): 89 posts in the knowledge base, 2025-04-18 to 2026-11-27, mostly about development, integration, copilot.
+> Aardvark Labs (Marcel Chabot): 90 posts in the knowledge base, 2025-04-18 to 2026-12-04, mostly about development, integration, copilot.
 
 [https://aardvarklabs.blog](https://aardvarklabs.blog) · blog · tier community
 
@@ -208,9 +209,9 @@ last_item: "2026-11-27"
 | development (102) | al development (22) | table Customer (7) |
 | integration (45) | copilot (10) | page Customer Card (5) |
 | copilot (39) | al code (8) | table Sales Header (5) |
-| platform (33) | api (6) | table Vendor (3) |
-| reporting (15) | json (6) | codeunit ARD_CashFlowAgentFactory (2) |
-| administration (14) | ai agents (5) | codeunit ARD_CashFlowAgentKPILogging (2) |
+| platform (34) | api (6) | table Vendor (3) |
+| administration (16) | json (6) | codeunit ARD_CashFlowAgentFactory (2) |
+| reporting (15) | ai agents (5) | codeunit ARD_CashFlowAgentKPILogging (2) |
 |  | automation (5) | codeunit ARD_CashFlowAgentMetadata (2) |
 |  | azure openai (5) | codeunit ARD_CashFlowAgentSetup (2) |
 |  | security (5) | codeunit ARD_IsolatedStorageWrapper (2) |
@@ -228,10 +229,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: *************** 15
 - 2026-Q3: ************* 13
-- 2026-Q4: ********* 9
+- 2026-Q4: ********** 10
 
 ## Most recent
 
+- [Extension Management Is Moving: What Business Central Administrators Need to Know](../posts/aardvarklabs-blog/4234.md) (2026-12-04)
 - [Boosting Software Development with AI: Manage Your Agents](../posts/aardvarklabs-blog/4198.md) (2026-11-27)
 - [Business Central v29: Using AL Interfaces with Default Method Support](../posts/aardvarklabs-blog/4116.md) (2026-11-20)
 - [Business Central v29: ModuleInfo Gets Four New Runtime 18 Values](../posts/aardvarklabs-blog/4095.md) (2026-11-13)
@@ -251,6 +253,5 @@ Items per quarter, oldest first:
 - [Background Page Tasks in Business Central Explained](../posts/aardvarklabs-blog/3837.md) (2026-08-07)
 - [Essential Guides to Data Imports in Business Central](../posts/aardvarklabs-blog/2333.md) (2026-07-31)
 - [Connect Claude to Business Central MCP: A Step-by-Step Guide](../posts/aardvarklabs-blog/3775.md) (2026-07-24)
-- [Optimizing Business Central Indexes for Performance with Copilot](../posts/aardvarklabs-blog/3761.md) (2026-07-17)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

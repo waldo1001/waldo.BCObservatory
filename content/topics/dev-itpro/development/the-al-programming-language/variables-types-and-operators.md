@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/the-al-programming-language/variables-types-and-operators
 type: topic
 title: Variables, types, and operators
-summary: Variables, types, and operators in AL cover user-defined and system-defined variables, protected variables, the operator families, and automatic type conversion in expressions. It answers questions about declaring variables, what operators do, and how AL converts types.
+summary: Variables, data type conversion, and operators in the AL language for Business Central. It answers questions about declaring and scoping variables, system-defined variables such as Rec and CurrPage, operator types and precedence, and how AL converts types in expressions.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.045Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-05T01:04:19.775Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: d8b56b58ad16070d661903d4c1c71524086efa04f47de7159963a7be043edd2d
+  input_hash: f9629816510bf08cd9ad773fb83b126ef8c3055888dbd5aa33582e74ecfc860b
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-operators
@@ -112,28 +112,28 @@ narrative: generated
 
 # Variables, types, and operators
 
-> Variables, types, and operators in AL cover user-defined and system-defined variables, protected variables, the operator families, and automatic type conversion in expressions. It answers questions about declaring variables, what operators do, and how AL converts types.
+> Variables, data type conversion, and operators in the AL language for Business Central. It answers questions about declaring and scoping variables, system-defined variables such as Rec and CurrPage, operator types and precedence, and how AL converts types in expressions.
 
-Path: [Development](../../development.md) > [The AL programming language](../the-al-programming-language.md) > Variables, types, and operators · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [The AL programming language](../the-al-programming-language.md) > Variables, types, and operators · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains the building blocks of AL expressions. The variable pages describe user-defined and system-defined variables, naming rules, automatic initialization, and how protected variables let tables, pages, and reports share variables with their extensions.
+This section covers the building blocks of AL expressions: variables and operators. The variable pages explain user-defined and system-defined variables, naming rules, automatic initialization, and the protected keyword, which lets table, page and report extensions access variables of the base object.
 
-The operator pages give an overview of all AL operators (arithmetic, comparison, logical, conditional, compound assignment, and hierarchy), plus detail pages for arithmetic, boolean, and relational operators. The type conversion page explains how the compiler promotes operands to more general data types when types are mixed.
+The operator pages start with an overview of all AL operators (arithmetic, comparison, logical, conditional, compound assignment) and their hierarchy. Separate pages then detail arithmetic operators, relational operators, and boolean operators (not, and, or, xor), including valid data type combinations and resulting types.
 
-Start with AL variables and AL operators for the basics. Then use the detail pages when you need the resulting data type or the valid type combinations for a specific operator, and the type conversion page for mixed-type expressions.
+The type conversion page explains how the compiler automatically promotes values to more general types when operands are mixed or assigned. Start with AL variables and AL operators, then use the detailed operator pages and the type conversion page when you need exact behavior for specific data types.
 
 ## Key points
 
-- AL variables: user-defined and system-defined, with naming rules and automatic initialization.
-- System-defined variables include Rec, xRec, CurrPage, CurrReport, RequestOptionsPage, and CurrFieldNo.
+- AL variables can be user-defined or system-defined, with naming rules and automatic initialization.
+- System-defined variables include Rec, xRec, CurrPage, CurrReport, RequestOptionsPage, and CurrFieldNo, giving access to current records, pages, and reports.
 - Protected variables use the protected keyword to share variables between tables and table extensions, pages and page extensions, and reports and report extensions.
-- AL operators cover arithmetic, comparison, logical, conditional, and compound assignment, with an operator hierarchy.
-- Arithmetic operators page covers unary and binary operations on numeric, date, time, text, and code types, including overflow handling.
-- Boolean operators are not, and, or, xor and return boolean results.
-- Relational operators compare expressions and return booleans, including the in range operator and valid type combinations.
-- Type conversion is automatic in expressions and assignments, promoting values along numeric and string type hierarchies.
+- AL operators cover arithmetic, comparison, logical, conditional, and compound assignment types, with a defined operator hierarchy.
+- Arithmetic operators (+, -, *, /, DIV, MOD) have type conversion rules for unary and binary use, with notes on overflow and concatenation.
+- Relational operators return boolean values and include an in-range operator, with rules for comparing different data types.
+- Boolean operators are not, and, or, and xor, working on boolean expressions and returning booleans.
+- The compiler automatically converts types in expressions, using numeric and string type hierarchies to promote to the more general type.
 
 ## Learn pages
 
