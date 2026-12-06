@@ -1349,6 +1349,15 @@
       "title_key": "use gpt 5 6 ceres for no series copilot"
     }
   ],
+  "14122": [
+    {
+      "number": 14291,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-05T11:05:21Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14291",
+      "title_key": "subcontracting refresh the transfer order lines without saving in setissubcontracting"
+    }
+  ],
   "14138": [
     {
       "number": 14393,
@@ -3271,6 +3280,13 @@
       "merged_at": "2026-12-04T14:14:48Z",
       "url": "https://github.com/microsoft/BCApps/pull/14864",
       "title_key": "e documents fix zero amount purchase order import bug 662023"
+    },
+    {
+      "number": 14966,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-05T08:39:39Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14966",
+      "title_key": "move country tests to github bcappspl3"
     }
   ]
 }

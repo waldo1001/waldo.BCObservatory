@@ -1,0 +1,92 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14780,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14780",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-05T09:58:47Z",
+  "merge_commit_sha": "5d25cbbbb4801c2cc6949b56a9e5bf0549bb0006",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "Ownership: Manual",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Performance] In Vendor - Balance to Date report, avoid rescanning the vendor's full application history",
+  "body_hash": "1de3dea563586b39e3da45defb3a27ed6c6f2e6e6eebb917bfbee702b02fdedb",
+  "fixes_issues": [],
+  "work_items": [
+    661534
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/AU/Tests/SINGLESERVER/ERMPurchDocReports.Codeunit.al",
+      "status": "modified",
+      "additions": 109,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/ES/Tests/SINGLESERVER/ERMPurchDocReports.Codeunit.al",
+      "status": "modified",
+      "additions": 109,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NZ/Tests/SINGLESERVER/ERMPurchDocReports.Codeunit.al",
+      "status": "modified",
+      "additions": 109,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Purchases/Reports/VendorBalancetoDate.Report.al",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 46,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SINGLESERVER/ERMPurchDocReports.Codeunit.al",
+      "status": "modified",
+      "additions": 109,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 514,
+    "deletions": 46,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Purchases/Reports/VendorBalancetoDate.Report.al",
+        "status": "modified",
+        "key": "report/321",
+        "type": "report",
+        "id": 321,
+        "name": "Vendor - Balance to Date",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/321"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "purchasing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

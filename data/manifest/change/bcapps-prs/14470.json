@@ -6,14 +6,39 @@
   "title": "[Master Data Management] Bug bash fixes for cross-environment synchronization",
   "url": "https://github.com/microsoft/BCApps/pull/14470",
   "published_at": "2026-12-01T16:27:39Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-02T00:15:44.908Z"
+    },
+    "fetched": {
+      "at": "2026-12-06T00:15:57.342Z",
+      "change_class": "code",
+      "files": 14,
+      "al": 10,
+      "objects": 10,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-06T00:16:04.684Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005421
+    },
+    "linked": {
+      "at": "2026-12-06T00:16:04.917Z",
+      "objects": 10,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-06T00:16:04.930Z",
+      "path": "content/changes/bcapps/14470.md"
     }
   },
   "input_hash": "0e02eba5e01899b27379c42714528bb95361ed5f:c1",
-  "attempts": 4,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14470,
@@ -30,6 +55,7 @@
     "community_contribution": false,
     "title_key": "master data management bug bash fixes for cross environment synchronization"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-05T16:16:38.887Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4e94404860bf0735b955a397660bab22cbdedb4e9d73ca0c3e6fda1214cdda51"
 }

@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/14884",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Replace the receipt of a corporate card expense",
+  "url": "https://github.com/microsoft/BCApps/pull/14884",
+  "published_at": "2026-12-05T10:47:58Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-06T00:14:19.053Z"
+    },
+    "fetched": {
+      "at": "2026-12-06T00:14:45.667Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 8,
+      "objects": 8,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-06T00:14:56.081Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004965
+    },
+    "linked": {
+      "at": "2026-12-06T00:14:56.306Z",
+      "objects": 8,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-06T00:14:56.316Z",
+      "path": "content/changes/bcapps/14884.md"
+    }
+  },
+  "input_hash": "590145fabce884f8b660a9c75f1adefcda43af00:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14884,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "590145fabce884f8b660a9c75f1adefcda43af00",
+    "author": "claudiuciumedean",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "ExpenseManagement",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent replace the receipt of a corporate card expense"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "931168fd977366434dd113806e4ae77309e1a51090228692320269ea51fef663"
+}

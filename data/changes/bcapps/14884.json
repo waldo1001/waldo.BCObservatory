@@ -1,0 +1,205 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14884,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14884",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-05T10:47:58Z",
+  "merge_commit_sha": "590145fabce884f8b660a9c75f1adefcda43af00",
+  "author": "claudiuciumedean",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "ExpenseManagement",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Expense Agent] Replace the receipt of a corporate card expense",
+  "body_hash": "34f4841a8a7b25256699cff90ecce81ee8cb7f44007bab008ee00adaf6da341b",
+  "fixes_issues": [],
+  "work_items": [
+    630366
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardExpenseMatches/EACardExpenseMatchBuffer.Table.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardExpenseMatches/EACardExpenseMatchesAPI.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardReceiptData/EACardReceiptData.Table.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardReceiptData/EACardReceiptDataAPI.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapabilitiesProvider.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapability.Enum.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/CORPCARD_MODULE.md",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACardReceiptDataApply.Codeunit.al",
+      "status": "modified",
+      "additions": 188,
+      "deletions": 19,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EAReceiptExpenseMatch.Codeunit.al",
+      "status": "modified",
+      "additions": 54,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EAReceiptMatchTests.Codeunit.al",
+      "status": "modified",
+      "additions": 513,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 804,
+    "deletions": 27,
+    "al": 8
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardExpenseMatches/EACardExpenseMatchBuffer.Table.al",
+        "status": "modified",
+        "key": "table/7420",
+        "type": "table",
+        "id": 7420,
+        "name": "EA Card Expense Match Buffer",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7420"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardExpenseMatches/EACardExpenseMatchesAPI.Page.al",
+        "status": "modified",
+        "key": "page/7425",
+        "type": "page",
+        "id": 7425,
+        "name": "EA Card Expense Matches API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7425"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardReceiptData/EACardReceiptData.Table.al",
+        "status": "modified",
+        "key": "table/7427",
+        "type": "table",
+        "id": 7427,
+        "name": "EA Card Receipt Data",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7427"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardReceiptData/EACardReceiptDataAPI.Page.al",
+        "status": "modified",
+        "key": "page/7421",
+        "type": "page",
+        "id": 7421,
+        "name": "EA Card Receipt Data API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7421"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapabilitiesProvider.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6906",
+        "type": "codeunit",
+        "id": 6906,
+        "name": "Expense Capabilities Provider",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6906"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapability.Enum.al",
+        "status": "modified",
+        "key": "enum/6984",
+        "type": "enum",
+        "id": 6984,
+        "name": "Expense Capability",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/6984"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACardReceiptDataApply.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7450",
+        "type": "codeunit",
+        "id": 7450,
+        "name": "EA Card Receipt Data Apply",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7450"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EAReceiptExpenseMatch.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7438",
+        "type": "codeunit",
+        "id": 7438,
+        "name": "EA Receipt Expense Match",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7438"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

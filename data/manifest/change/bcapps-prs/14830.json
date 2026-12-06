@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/14830",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621",
+  "url": "https://github.com/microsoft/BCApps/pull/14830",
+  "published_at": "2026-12-05T09:58:47Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-06T00:14:19.053Z"
+    },
+    "fetched": {
+      "at": "2026-12-06T00:14:47.496Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-06T00:14:56.320Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003367
+    },
+    "linked": {
+      "at": "2026-12-06T00:14:56.526Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-06T00:14:56.533Z",
+      "path": "content/changes/bcapps/14830.md"
+    }
+  },
+  "input_hash": "7c8439d496308ad9224ea2470e8e7c32d23bc9a9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14830,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7c8439d496308ad9224ea2470e8e7c32d23bc9a9",
+    "author": "jorispoppe",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "initialize noofdetailedcustomerentries in onfindrecord fixes 13621"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3ec0c51a26c7e796e65a5c77918c7d67ab9b0909397e7f97182555c951263936"
+}

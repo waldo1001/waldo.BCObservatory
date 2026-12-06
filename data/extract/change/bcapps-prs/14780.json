@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14780",
+  "number": 14780,
+  "title": "[Performance] In Vendor - Balance to Date report, avoid rescanning the vendor's full application history",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Report 321 'Vendor - Balance to Date' now skips rescanning the vendor's full application history when calculating totals, using marked entries instead to significantly improve performance for vendors with lengthy transaction histories.",
+  "key_points": [
+    "CalcTotalVendorAmount now builds its temporary buffer from already-marked entries instead of filtering the entire detailed vendor ledger",
+    "Second marking loop loads only needed fields and calculates FlowFields in a single read to reduce database round trips",
+    "CheckVendEntryIncluded receives a pre-loaded record instead of issuing separate Get and CalcFields calls",
+    "Closing-entry posting dates are cached per vendor to avoid redundant lookups",
+    "Report output remains unchanged as the new logic produces identical results with correct ledger data"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004304,
+    "changes_in_call": 1
+  }
+}

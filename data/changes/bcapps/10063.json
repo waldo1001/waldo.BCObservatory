@@ -1,0 +1,213 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 10063,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/10063",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-05T17:56:16Z",
+  "merge_commit_sha": "fa4df0a44634c5bb4c96993264a1810c52b7b1c8",
+  "author": "Franco111000",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader",
+  "body_hash": "ddffd141f99c263c87180510f72020e989414f6275d39b0181f890c88eeb986e",
+  "fixes_issues": [
+    8850
+  ],
+  "work_items": [
+    656779
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "additions": 35,
+    "deletions": 38,
+    "al": 9
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/FI/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/298",
+        "type": "table",
+        "id": 298,
+        "name": "Issued Reminder Line",
+        "app": "Base Application",
+        "cc": "fi",
+        "page": "table/298"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/296",
+        "type": "table",
+        "id": 296,
+        "name": "Reminder Line",
+        "app": "Base Application",
+        "cc": "fi",
+        "page": "table/296"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/298",
+        "type": "table",
+        "id": 298,
+        "name": "Issued Reminder Line",
+        "app": "Base Application",
+        "cc": "gb",
+        "page": "table/298"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/296",
+        "type": "table",
+        "id": 296,
+        "name": "Reminder Line",
+        "app": "Base Application",
+        "cc": "gb",
+        "page": "table/296"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/298",
+        "type": "table",
+        "id": 298,
+        "name": "Issued Reminder Line",
+        "app": "Base Application",
+        "cc": "no",
+        "page": "table/298"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/296",
+        "type": "table",
+        "id": 296,
+        "name": "Reminder Line",
+        "app": "Base Application",
+        "cc": "no",
+        "page": "table/296"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Reminder/IssuedReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/298",
+        "type": "table",
+        "id": 298,
+        "name": "Issued Reminder Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/298"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/296",
+        "type": "table",
+        "id": 296,
+        "name": "Reminder Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/296"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ],
+  "issues": [
+    {
+      "number": 8850,
+      "title": "[Bug]: Issued/Reminder Line GetCurrencyCodeFromHeader()",
+      "state": "closed"
+    }
+  ]
+}

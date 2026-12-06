@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/10063",
+  "number": 10063,
+  "title": "Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed a variable shadowing bug in GetCurrencyCodeFromHeader() on reminder and issued reminder line tables that caused the header to be re-read from the database on every single call instead of using the cache. Table 298 uses a simple deletion of the shadowing local, while table 296 adds a dedicated global to avoid breaking an existing cache contract.",
+  "key_points": [
+    "Variable shadowing prevented the cache check from working, causing ~230 usages across 26 files to re-fetch headers repeatedly",
+    "On table 298 (Issued Reminder Line) the shadowing local variable is deleted to let the global cache work",
+    "On table 296 (Reminder Line) a new dedicated global is added to avoid breaking the existing ReminderHeader cache contract with GetReminderHeader()",
+    "Every amount rendered on a reminder line or report now costs 1 header read instead of roughly 4 per line",
+    "Aligns table 298 with the existing pattern on other posted tables"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005199,
+    "changes_in_call": 1
+  }
+}

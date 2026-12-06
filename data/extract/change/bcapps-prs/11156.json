@@ -1,0 +1,41 @@
+{
+  "item_id": "change/bcapps-prs/11156",
+  "number": 11156,
+  "title": "Allow controlled changes to item tracking codes",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales",
+    "purchasing",
+    "inventory",
+    "administration",
+    "platform",
+    "service",
+    "assembly",
+    "manufacturing"
+  ],
+  "summary": "Item tracking codes can now be changed after posting history exists, provided the item is in a safe state with zero inventory and no open ledger entries.",
+  "key_points": [
+    "Permits switching between supported item tracking configurations when inventory is zero and no open entries exist",
+    "Maintains integrity by blocking changes when activity could make transition unsafe, such as open inventory or reservations",
+    "Records previous and new tracking codes in immutable change history for audit purposes",
+    "Reprocesses historical returns, undo operations, corrections, and applications using original tracking requirements",
+    "Restricts operation to users with required permissions and requests confirmation for advanced validation scenarios"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "purchasing",
+    "sales"
+  ],
+  "quote": "Changing between supported item tracking configurations when inventory is zero and no open item ledger entries exist.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013838,
+    "changes_in_call": 1
+  }
+}

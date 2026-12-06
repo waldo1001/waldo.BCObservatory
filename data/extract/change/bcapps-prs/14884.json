@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14884",
+  "number": 14884,
+  "title": "[Expense Agent] Replace the receipt of a corporate card expense",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Agent now supports replacing receipts on corporate card expenses that already have one through an API-only feature, allowing users to swap receipts without removing the expense from reports or losing line edits.",
+  "key_points": [
+    "New replaceReceipt boolean flag on cardReceiptData and cardExpenseMatches API endpoints",
+    "Replace flow deletes Lost Receipt declarations, removes old itemization and VAT lines, and swaps receipt in place with updated metadata",
+    "Expenses with receipts, Lost Receipt declarations, or waiting for receipts can be matched or applied with the flag",
+    "New CardReceiptReplace capability value lets clients detect backend support for receipt replacement",
+    "Expense and report line status preserved through the operation with line IDs unchanged"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004965,
+    "changes_in_call": 1
+  }
+}

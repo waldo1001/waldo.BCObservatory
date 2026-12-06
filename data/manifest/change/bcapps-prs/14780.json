@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14780",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Performance] In Vendor - Balance to Date report, avoid rescanning the vendor's full application history",
+  "url": "https://github.com/microsoft/BCApps/pull/14780",
+  "published_at": "2026-12-05T09:58:47Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-06T00:14:19.053Z"
+    },
+    "fetched": {
+      "at": "2026-12-06T00:14:46.817Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-06T00:14:55.838Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.004304
+    },
+    "linked": {
+      "at": "2026-12-06T00:14:56.066Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-06T00:14:56.073Z",
+      "path": "content/changes/bcapps/14780.md"
+    }
+  },
+  "input_hash": "5d25cbbbb4801c2cc6949b56a9e5bf0549bb0006:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14780,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "5d25cbbbb4801c2cc6949b56a9e5bf0549bb0006",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Manual",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "performance in vendor balance to date report avoid rescanning the vendor s full application history"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0cf2a206ba46490a0a0014653c391a4fcd09f10235de3a771641bce7c4ddd490"
+}

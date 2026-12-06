@@ -1,0 +1,74 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14830,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14830",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-05T09:58:47Z",
+  "merge_commit_sha": "7c8439d496308ad9224ea2470e8e7c32d23bc9a9",
+  "author": "jorispoppe",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621",
+  "body_hash": "4e65361f970ca5df0f3788602841ba4a0f1b2a2cb2b30c3c27d7d718d1af5cad",
+  "fixes_issues": [
+    13621
+  ],
+  "work_items": [
+    662461
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Receivables/CustomerLedgerEntryFactBox.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Receivables/CustomerLedgerEntryFactBox.Page.al",
+        "status": "modified",
+        "key": "page/9106",
+        "type": "page",
+        "id": 9106,
+        "name": "Customer Ledger Entry FactBox",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/9106"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ],
+  "issues": [
+    {
+      "number": 13621,
+      "title": "[Bug]: Customer Ledger Entry Factbox - Detailed Ledger Entries is not updated when linked entry is cleared",
+      "state": "closed"
+    }
+  ]
+}

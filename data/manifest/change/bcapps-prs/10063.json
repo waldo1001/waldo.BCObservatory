@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/10063",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader",
+  "url": "https://github.com/microsoft/BCApps/pull/10063",
+  "published_at": "2026-12-05T17:56:16Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-06T00:14:19.053Z"
+    },
+    "fetched": {
+      "at": "2026-12-06T00:14:45.833Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 9,
+      "objects": 8,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-06T00:14:55.382Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.005199
+    },
+    "linked": {
+      "at": "2026-12-06T00:14:55.669Z",
+      "objects": 8,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-06T00:14:55.830Z",
+      "path": "content/changes/bcapps/10063.md"
+    }
+  },
+  "input_hash": "fa4df0a44634c5bb4c96993264a1810c52b7b1c8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 10063,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fa4df0a44634c5bb4c96993264a1810c52b7b1c8",
+    "author": "Franco111000",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "fix the shadowed header cache in reminder line getcurrencycodefromheader"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7948244479971c7f05fbf237d3f4d92469b11c52b8404e257913c2d0757debce"
+}

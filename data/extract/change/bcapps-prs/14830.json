@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14830",
+  "number": 14830,
+  "title": "Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "The Customer Ledger Entry FactBox now correctly clears the detailed ledger entries count when the linked customer ledger entry is cleared.",
+  "key_points": [
+    "FactBox displays count of detailed customer ledger entries",
+    "Count now resets when linked entry field is cleared",
+    "Prevents stale data from persisting in FactBox display",
+    "Affects Customer Ledger Entry FactBox page component"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales"
+  ],
+  "quote": "Customer Ledger Entry Factbox - Detailed Ledger Entries is not updated when linked entry is cleared",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003367,
+    "changes_in_call": 1
+  }
+}

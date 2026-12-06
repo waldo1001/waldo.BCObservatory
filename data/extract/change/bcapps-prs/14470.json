@@ -1,0 +1,40 @@
+{
+  "item_id": "change/bcapps-prs/14470",
+  "number": 14470,
+  "title": "[Master Data Management] Bug bash fixes for cross-environment synchronization",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Master Data Management cross-environment synchronization received security fixes addressing URL handling, audit logging with client credentials, indirect read permissions via source API, and preventing system table synchronization.",
+  "key_points": [
+    "Request URLs are now built at runtime from tenant ID and environment name instead of reading stored URL, with environment name validation matching admin center rules",
+    "All cross-environment audit entries and telemetry events now include ClientId and CredentialType for better security tracking",
+    "MDM Cross-Env Source API enforces indirect read permissions on synchronization tables, preventing direct access through standard APIs",
+    "System tables (IDs 2000000000+) are blocked from synchronization through API checks and UI table picker filters",
+    "Field 156 'Source Environment URL' is marked obsolete and replaced with environment name-based URL construction"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [
+    {
+      "object": "Master Data Management Setup",
+      "member": "Source Environment URL",
+      "replacement": "environment name-based URL construction"
+    }
+  ],
+  "systems": [
+    "integration",
+    "administration",
+    "platform"
+  ],
+  "quote": "Request URL is rebuilt at runtime, not read from the setup",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005421,
+    "changes_in_call": 1
+  }
+}

@@ -6,14 +6,39 @@
   "title": "Allow controlled changes to item tracking codes",
   "url": "https://github.com/microsoft/BCApps/pull/11156",
   "published_at": "2026-12-03T17:07:19Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-04T00:17:10.168Z"
+    },
+    "fetched": {
+      "at": "2026-12-06T00:14:49.644Z",
+      "change_class": "code",
+      "files": 144,
+      "al": 124,
+      "objects": 107,
+      "unjoined": 17
+    },
+    "extracted": {
+      "at": "2026-12-06T00:14:58.790Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.013838
+    },
+    "linked": {
+      "at": "2026-12-06T00:14:59.067Z",
+      "objects": 107,
+      "unjoined": 17,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-06T00:14:59.090Z",
+      "path": "content/changes/bcapps/11156.md"
     }
   },
   "input_hash": "d6b9f615eeb5f238df14620a3625cb45304aad09:c1",
-  "attempts": 2,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 11156,
@@ -29,6 +54,7 @@
     "community_contribution": false,
     "title_key": "allow controlled changes to item tracking codes"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-05T04:16:08.104Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c22e0cfa6d1247484297f89ee59d34bb3f13bee7f4507624b540ad8f0963fd85"
 }
