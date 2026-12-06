@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14884",
+  "input_hash": "5f6eb483f5e25d2b02481081f7f1f566b3f7b7ffd4004a7c0e5ce5655259164d",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-06T00:54:11.813Z",
+  "issues": [
+    "All points are supported by the description. The eligibility point simplifies things slightly: the report must be open, and find mode ignores the flag."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.036017,
+    "changes_in_call": 6
+  }
+}

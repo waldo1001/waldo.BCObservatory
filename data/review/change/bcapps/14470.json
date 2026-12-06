@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/14470",
+  "input_hash": "9f5b616fe979db0711c1311cf6dbd9115394fdef645f5101611f8175bf2c95b5",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-06T00:54:11.813Z",
+  "issues": [
+    "Obsoletion of field 156 Source Environment URL (Pending 30.0, Removed 33.0) is supported.",
+    "Breaking flag is debatable since the obsoletion is only Pending, but the field no longer has any effect and the permission set narrows R to r, so I kept it."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.036017,
+    "changes_in_call": 6
+  }
+}

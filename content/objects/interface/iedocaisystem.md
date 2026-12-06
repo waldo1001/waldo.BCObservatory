@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-06T00:48:06.827Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8179738ec9318726d6f0ad4fe0bedb85e67ef04adc555812dabadb955fedcefe
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocAISystem.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocAISystem.Interface.al
     title: src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocAISystem.Interface.al (releases/29.x)
     date: null
-    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
+    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "IEDocAISystem" in EDocument (Microsoft.eServices.EDocument.Processing.AI). 3 public procedures. Introduced in BC29, still in BC30.
 
-EDocument · Microsoft.eServices.EDocument.Processing.AI · BC29-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocAISystem.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Processing.AI · BC29-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocAISystem.Interface.al) · facts from BC29
 
 ## Properties
 

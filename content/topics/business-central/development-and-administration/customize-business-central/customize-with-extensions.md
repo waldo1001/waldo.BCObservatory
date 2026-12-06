@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -299,7 +299,6 @@ links:
     - post/aardvarklabs-blog/4234
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
-    - post/thinkaboutit-be/8428
   guidelines: []
   changes:
     - change/bcapps/9326
@@ -315,7 +314,7 @@ coverage:
   learn: 26
   code: 61
   video: 0
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms:
   - 30
@@ -504,10 +503,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../../changes/bcapps/9326.md) (code change): "New extension app DepreciationDifferencesFI provides depreciation differences functionality with table extensions, page extensions"
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace"
-- [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../../posts/aardvarklabs-blog/4234.md) (community post): "manage Microsoft apps, AppSource applications, per-tenant extensions, and development extensions"
+- [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../../posts/aardvarklabs-blog/4234.md) (community post): "Extension management in Business Central is shifting from the client-side Extension Management page to the Apps experience"
 - [Managing Apps in the Business Central Admin Center](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "per-tenant extensions, all reviewed on the admin center Manage Apps page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
-- [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../../posts/thinkaboutit-be/8428.md) (community post): "Delete Orphaned Extension Data let the update finish in a sandbox"
 
 ## Business Central pages and reports
 

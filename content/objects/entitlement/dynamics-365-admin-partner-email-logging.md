@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-06T00:48:06.827Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1e233c7e108dd7a0c393bac76ae018e13a9d6f1a6574ba5fa612d026bda5c57c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/EmailLogging/app/src/entitlements/Dynamics365AdminPartnerEmailLogging.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Apps/W1/EmailLogging/app/src/entitlements/Dynamics365AdminPartnerEmailLogging.Entitlement.al
     title: src/Apps/W1/EmailLogging/app/src/entitlements/Dynamics365AdminPartnerEmailLogging.Entitlement.al (releases/29.x)
     date: null
-    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
+    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Dynamics 365 Admin - Partner Email Logging" in EmailLogging (Microsoft.CRM.EmailLoggin). Introduced in BC29, still in BC30.
 
-EmailLogging · Microsoft.CRM.EmailLoggin · BC29-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Apps/W1/EmailLogging/app/src/entitlements/Dynamics365AdminPartnerEmailLogging.Entitlement.al) · facts from BC29
+EmailLogging · Microsoft.CRM.EmailLoggin · BC29-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Apps/W1/EmailLogging/app/src/entitlements/Dynamics365AdminPartnerEmailLogging.Entitlement.al) · facts from BC29
 
 ## Across versions
 

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14830",
+  "input_hash": "a0151828e725f90be732908012463ef1943ba7a5aaee145b6d514cd1c6c75a29",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-06T00:54:11.813Z",
+  "issues": [
+    "One-line fix initializing NoOfDetailedCustomerEntries in OnFindRecord; summary and points match the described bug."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.036017,
+    "changes_in_call": 6
+  }
+}

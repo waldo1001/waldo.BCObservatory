@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-06T00:48:06.827Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 219acbf4b0ac938ca3adeeebe2eecd0e7c84088b4c4b51328385f70a11c0b4de
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Projects/RoleCenters/ProjectManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Projects/RoleCenters/ProjectManager.Profile.al
     title: src/Layers/W1/BaseApp/Projects/RoleCenters/ProjectManager.Profile.al (releases/29.x)
     date: null
-    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
+    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "PROJECT MANAGER" in Base Application (Microsoft.Projects.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Projects.RoleCenters · captioned "Project Manager" · BC23-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Projects/RoleCenters/ProjectManager.Profile.al) · facts from BC29
+Base Application · Microsoft.Projects.RoleCenters · captioned "Project Manager" · BC23-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Projects/RoleCenters/ProjectManager.Profile.al) · facts from BC29
 
 ## Properties
 

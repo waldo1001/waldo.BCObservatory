@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-06T00:48:06.827Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5ba0793eba7cd56fa143e895bb5bb2e07526ecb4d9f88138c510ca4b26f9d3ac
+  input_hash: cd99ad36fa004c6717dd7ea1b31b5c116b9c600f54257c9b4064146b53703532
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Entitlements/Dynamics365AdminPartnerBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Entitlements/Dynamics365AdminPartnerBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/Dynamics365AdminPartnerBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
+    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/11156
 object_type: entitlement
 object_id: null
 name: Dynamics 365 Admin - Partner BaseApp
@@ -81,7 +83,11 @@ relations:
 
 > Entitlement "Dynamics 365 Admin - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Entitlements/Dynamics365AdminPartnerBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Entitlements/Dynamics365AdminPartnerBaseApp.Entitlement.al) · facts from BC29
+
+## Recent changes
+
+- 2026-12-03 [#11156 Allow controlled changes to item tracking codes](../../changes/bcapps/11156.md) (main, BC30, feature)
 
 ## Across versions
 

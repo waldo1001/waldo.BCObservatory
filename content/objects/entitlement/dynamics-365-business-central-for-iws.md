@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-06T00:48:06.827Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3a9a95e3569b8c591be1675be8f82eef24ee63602e53fdda077c4abb928a7df7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralforIWs.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralforIWs.Entitlement.al
     title: src/System Application/App/Entitlements/Dynamics365BusinessCentralforIWs.Entitlement.al (releases/29.x)
     date: null
-    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
+    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central for IWs" in System Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-System Application · System.Security.AccessControl · BC23-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralforIWs.Entitlement.al) · facts from BC29
+System Application · System.Security.AccessControl · BC23-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralforIWs.Entitlement.al) · facts from BC29
 
 ## Across versions
 

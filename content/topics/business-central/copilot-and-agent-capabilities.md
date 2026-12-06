@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-06T00:54:59.134Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -443,7 +443,7 @@ narrative: generated
 
 > Copilot and agent capabilities in Business Central: the AI features (chat, analysis assist, autofill, summarize, suggestions) and the agents (Payables, Sales Order, Expense). It answers what each does, how to set it up and use it, where it is available, how admins control it, and what responsible AI limits apply.
 
-Path: Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Copilot and agent capabilities · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -460,7 +460,7 @@ Administrators should go to Manage Copilot and agent capabilities. It covers the
 - Copilot is included with Business Central licenses, is online only, and respects user data permissions. It supports web search and can be extended by developers.
 - Admins enable or disable features on the Copilot & agent capabilities page. The admin pages also cover cross-geography data movement, Azure OpenAI data handling, Bing Search and troubleshooting.
 - Three agents are covered: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders) and Expense Agent (preview, receipts, reports, travel).
-- In-page assists include analysis assist, autofill (preview), summarize (preview), bank reconciliation assist, marketing text, sales line suggestion and number series suggestion.
+- In-page assists include analysis assist, autofill, summarize, bank reconciliation assist, marketing text, sales line suggestion and number series suggestion. Most of them are marked preview.
 - Suggest item substitutions is retired, and Map E-Documents (E-documents Matching Assistance) is deprecated in favor of the Payables Agent.
 - Advanced Tell Me adds AI semantic search to Tell Me, with natural language and synonym matching, and has its own responsible AI FAQ.
 

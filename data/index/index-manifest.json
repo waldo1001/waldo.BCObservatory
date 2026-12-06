@@ -1,17 +1,17 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 30936,
+  "pages": 30942,
   "shards": [
     {
-      "file": "pages-hubs-53741fe9ad58.json",
+      "file": "pages-hubs-1fddc7edd0a0.json",
       "count": 1470,
-      "sha256": "53741fe9ad5839d7ac456ed75175f5cee8cb962dbbeaa3242ee6227e0870c86e",
+      "sha256": "1fddc7edd0a06a64e2dfec6640110ebefdad476c13e30d7b836ad6583d35cb71",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-7ed7b8e90cb2.json",
-      "count": 3509,
-      "sha256": "7ed7b8e90cb2488e21a7b0b1e63ace14b7667efcfed12d11e0e2118df6e5eeba",
+      "file": "pages-media-3b6d9eb729c7.json",
+      "count": 3515,
+      "sha256": "3b6d9eb729c71119278048aeba28b098fde7e4902ca8e202960e8973d57ab361",
       "kind": "media"
     },
     {
@@ -39,7 +39,7 @@
   },
   "by_type": {
     "app": 98,
-    "change": 1692,
+    "change": 1698,
     "digest": 12,
     "feature": 134,
     "guideline": 488,

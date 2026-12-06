@@ -819,80 +819,86 @@
     "topic/business-central/business-functionality/finance": {
       "post/gerardorenteria-blog/14099@2a8be659fe886ebe": {
         "verdict": "drop",
-        "reason": "A list of community feature ideas across every area that doesn't document or explain any finance functionality.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "A list of community feature requests across many areas; it doesn't explain anything the Finance section documents.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14103@78c36a7a4a3f5f8d": {
         "verdict": "drop",
-        "reason": "A monthly roundup of community ideas across all areas, not an explanation of finance capabilities.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "A monthly list of community feature ideas spanning many areas; it doesn't explain any documented finance capability.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "post/miljan-rs/908@10fa24e1f939962e": {
         "verdict": "drop",
-        "reason": "Reversing G/L transactions belongs in the chart of accounts and general ledger subtopic, which documents it more exactly.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "Reversing G/L entries is covered more exactly by the chart of accounts and general ledger subtopic.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/10122@34c0240bd9485c2b": {
         "verdict": "drop",
-        "reason": "Month-end accruals belong in the more specific subtopic on closing years and periods (or payables), not this parent overview.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "Month-end accruals through recurring journals belong more exactly to the closing periods and general ledger subtopics.",
+        "at": "2026-12-06T00:53:39.876Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8393@7c788c80868810fb": {
+        "verdict": "keep",
+        "reason": "An update overview that covers several finance features, such as payment batch totals, excise duties and master data management.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "post/yzhums-com/73165@f96003c29511601d": {
         "verdict": "keep",
-        "reason": "Covers the native expense management module for posting and paying back employee expenses, a finance capability no subtopic covers.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "The new Expense Management module captures, posts and reimburses employee expenses, which is finance work this section covers.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/d4mYltz4Zwg@d029e04825f9fdfb": {
         "verdict": "keep",
-        "reason": "Withholding tax setup and posting on vendor payments is finance tax functionality that no listed subtopic covers more exactly.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "Withholding tax setup and posting on vendor invoices and payments is a finance tax capability.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/e5Dr3jzCLM8@97ceb8510ea4d10a": {
         "verdict": "drop",
-        "reason": "Shopify integration is documented by the sibling section Online store with Shopify.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "About the Shopify integration, which the sibling Online store with Shopify section documents.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/HI7VcPzR2OE@d14678e2375608c4": {
         "verdict": "keep",
-        "reason": "An overview of what's new in financial management, covering several finance subtopics, which fits this parent section.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "An overview of financial management features spanning G/L, currencies, consolidation and receivables.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/kDixaZFPYE8@070570a075401a46": {
-        "verdict": "keep",
-        "reason": "Covers the Expense Agent's country and language availability, which relates to the finance expense capability (kept because unsure).",
-        "at": "2026-12-02T01:05:21.880Z",
+        "verdict": "drop",
+        "reason": "Only about which countries and languages the Expense Agent supports, not about a finance process.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/lcpk-gPfGQU@4a422d3e180c1146": {
         "verdict": "keep",
-        "reason": "The excise tax framework and excise journal are finance tax features that no more specific subtopic covers.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "The excise tax framework and excise journal are finance tax features.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/N_J1HB_fUCM@7f41ce674768fbbc": {
         "verdict": "keep",
-        "reason": "An overview of what's new in Finance (excise, withholding and e-invoicing), which fits this parent section.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "A what's new in Finance overview covering taxes, self-billing and master data.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/pE19K17wpgI@62cd06e8ce323480": {
         "verdict": "keep",
-        "reason": "Enforced digital vouchers attached to G/L entries and journals are a finance bookkeeping feature.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "Enforced digital vouchers attach supporting documents to G/L entries, which is finance bookkeeping.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       },
       "video/q9Q1fOA0818@a24c913db54a68d0": {
         "verdict": "drop",
-        "reason": "General Business Central product marketing that isn't specifically about finance functionality.",
-        "at": "2026-12-02T01:05:21.880Z",
+        "reason": "A generic Business Central marketing overview with no specific finance content.",
+        "at": "2026-12-06T00:53:39.876Z",
         "v": 2
       }
     },
@@ -1493,52 +1499,52 @@
       }
     },
     "topic/business-central/business-functionality/finance/set-up-and-use-e-documents": {
-      "post/gerardorenteria-blog/15508@9c3779aa7c8babd2": {
-        "verdict": "drop",
-        "reason": "A monthly roundup of community feature ideas across every area; the E-Document ideas are a small part, and they are requests rather than anything the section documents.",
-        "at": "2026-11-28T01:06:10.896Z",
+      "post/thinkaboutit-be/8393@7c788c80868810fb": {
+        "verdict": "keep",
+        "reason": "Release roundup includes the new e-documents self-billing feature, which is part of this section's subject.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/07G7aC14Y_w@68740331617169f0": {
         "verdict": "keep",
-        "reason": "Covers new E-Documents features, including EDI document types, French e-reporting formats and message logging.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Covers new E-Documents EDI capabilities such as purchase orders, order responses and remittance advice.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/GM0DNxu39LM@94764e2af0aa8055": {
         "verdict": "keep",
-        "reason": "Shows how to install E-Document connectors and set up the E-Document service integration.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Demonstrates E-Document connectors and service integration setup.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/gVjrKPHlrgM@628bfc8043aeb189": {
         "verdict": "keep",
-        "reason": "Demonstrates support for the ZUGFeRD e-document format for outgoing and incoming invoices.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Shows the ZUGFeRD e-document format for outgoing and inbound e-documents.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/h6a8BVzvuZ4@c32b4fa85a384894": {
         "verdict": "keep",
-        "reason": "Covers the clearance model, workflow orchestration and service setup for e-documents.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Covers the e-document clearance model, workflows and service setup.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/hba7KVWrIwY@fa409e2bfa4ed199": {
         "verdict": "keep",
-        "reason": "Covers E-Documents connectors, Peppol formats, document sending profiles and scheduled import of received documents.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Covers E-Documents features: connectors, Peppol formats, document sending profiles and scheduled import.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/hL4PUhjyhNY@5c2ef54812091033": {
         "verdict": "keep",
-        "reason": "Covers the E-Documents core app, its country versions and its formats.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Covers E-Documents core app, formats and localizations, which are configured when setting up e-documents.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       },
       "video/Xc3ISQ7NAaQ@dd1708aa3d981673": {
         "verdict": "drop",
-        "reason": "Its subject is the Payables Agent, which is documented elsewhere; e-invoice support is only a minor point.",
-        "at": "2026-11-28T01:06:10.896Z",
+        "reason": "Mainly about the Payables Agent (AI invoice processing), which is probably documented in an agents section, not here; e-invoice support is a minor point.",
+        "at": "2026-12-06T00:53:28.504Z",
         "v": 2
       }
     },
@@ -4026,130 +4032,130 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview": {
+      "video/Fz8NLByllRc@b2aede21b05eeb79": {
+        "verdict": "keep",
+        "reason": "Covers Expense Agent mileage allowances, a capability of the documented agent.",
+        "at": "2026-12-06T00:53:25.095Z",
+        "v": 2
+      },
       "video/GwrMf1umTFg@0f2d2849f34ec42d": {
         "verdict": "keep",
-        "reason": "Shows project handling inside the Expense Agent, which is a capability this section documents.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Covers project handling in the Expense Agent.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/kDixaZFPYE8@070570a075401a46": {
         "verdict": "keep",
-        "reason": "Covers which countries and languages the Expense Agent supports, including multilingual receipt processing.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Covers Expense Agent country and language support.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/M0IzeLSn7qU@0a880d0c5d8978c0": {
         "verdict": "keep",
-        "reason": "Covers improvements to the Expense Agent's approval process.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Covers the Expense Agent approval process improvements.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/o94V_lF8oNM@2f5f258c0a2f57c2": {
         "verdict": "keep",
-        "reason": "Shows the Expense Agent checking expenses against travel and expense policies with AI.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Covers Expense Agent travel and expense policy automation.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/q-udoJPGUKE@16263ae56cf01a23": {
         "verdict": "keep",
-        "reason": "Introduces the Expense Agent web app, which extracts receipts and creates expense reports.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Demonstrates the Expense Agent web app and receipt extraction.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/rSGCNMIBcpc@1e59d2774b2debc7": {
         "verdict": "keep",
-        "reason": "Shows how approvers are set up and how expense reports are approved in the Expense Agent.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Covers Expense Agent approval setup and workflow.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/s3d9vW6tuT8@db3f119e16215f5c": {
         "verdict": "keep",
-        "reason": "Shows travel requests as a feature within the Expense Agent, linked to its expense reports.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Covers travel requests in the Expense Agent.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/tj1vvsmAMVs@71e136b968a7550d": {
         "verdict": "keep",
-        "reason": "Gives an overview of new Expense Agent capabilities.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "Overview of new Expense Agent capabilities.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "video/Wc8WlLZUCJc@31383a919e466b7f": {
         "verdict": "drop",
-        "reason": "Describes one company's internal AI rollout and supplier invoicing, not the Expense Agent.",
-        "at": "2026-11-30T15:03:01.805Z",
-        "v": 2
-      },
-      "video/YL50nOTAPIY@785decd95117254d": {
-        "verdict": "drop",
-        "reason": "Covers Copilot for Finance, a separate product focused on collections, not the Expense Agent.",
-        "at": "2026-11-30T15:03:01.805Z",
+        "reason": "A customer AI transformation story about supplier invoicing, not the Expense Agent.",
+        "at": "2026-12-06T00:53:25.095Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536@ba40fd0928d4beaf": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent pricing and a free trial, directly about the documented agent.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Covers Expense Agent pricing and free trial, directly about this feature.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "post/thinkaboutit-be/7052@324e8232522fc852": {
         "verdict": "drop",
-        "reason": "General release wave overview that never mentions the Expense Agent.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Release wave overview that never mentions the Expense Agent; its agent content belongs to sibling sections.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "post/thinkaboutit-be/7284@8672673b06d26f9a": {
         "verdict": "drop",
-        "reason": "Covers Payables and Sales Order Agents and e-documents, not the Expense Agent.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Covers Payables and Sales Order Agents and other updates, not the Expense Agent.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "post/thinkaboutit-be/8062@9013ebbd6e77dcea": {
-        "verdict": "drop",
-        "reason": "Hotfix roundup focused on Payables Agent with only a passing Expense Agent prerequisite line.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "verdict": "keep",
+        "reason": "Notes the Azure OpenAI privacy notice approval prerequisite for using Expense Agent, which is relevant to readers setting it up.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "post/thinkaboutit-be/8348@6c35f85cccb4784c": {
         "verdict": "keep",
-        "reason": "Conference recap explicitly covers the Expense Agent among its topics.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Directions recap explicitly covers the Expense Agent among its topics.",
+        "at": "2026-12-06T00:53:28.986Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8393@7c788c80868810fb": {
+        "verdict": "keep",
+        "reason": "Describes new Expense Agent capability for trip-based reports with interim approvers.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "video/4TE8uwIi91k@1262471c4cb1ff9f": {
         "verdict": "keep",
-        "reason": "Demonstrates Expense Agent mobile app features like receipt scanning and approvals.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Demonstrates Expense Agent mobile app features such as receipt scanning and approval.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "video/6rm45dSB6xg@97441504312ed676": {
         "verdict": "keep",
-        "reason": "Shows the Expense Agent's in-product feedback mechanism.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Shows the Expense Agent's in-product feedback experience.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "video/ARKckFygbWQ@86d3efa7fbbf81f8": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app, receipt extraction and categorization.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Demonstrates the Expense Agent web app with receipt extraction and categorization.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "video/cWVhWBMbXb4@af70657ee81d869b": {
         "verdict": "keep",
-        "reason": "Shows Expense Agent mileage rate setup improvements.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "reason": "Shows Expense Agent mileage rate setup and handling.",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       },
       "video/e_x5QF0vXgs@14240eb451d3c53c": {
         "verdict": "keep",
         "reason": "Demonstrates the Expense Agent mobile experience and AI extraction.",
-        "at": "2026-11-30T15:03:03.955Z",
-        "v": 2
-      },
-      "video/Fz8NLByllRc@b2aede21b05eeb79": {
-        "verdict": "keep",
-        "reason": "Shows Expense Agent mileage allowance creation and configuration.",
-        "at": "2026-11-30T15:03:03.955Z",
+        "at": "2026-12-06T00:53:28.986Z",
         "v": 2
       }
     },
@@ -4822,46 +4828,52 @@
       }
     },
     "topic/business-central/development-and-administration/administration-tasks-in-business-central": {
+      "post/aardvarklabs-blog/4234@8f384945b0e102d8": {
+        "verdict": "drop",
+        "reason": "Covers app lifecycle management in the Admin Center, which this functional admin-tasks section doesn't document; in-client extensions belong to the Customize sibling.",
+        "at": "2026-12-06T00:53:33.668Z",
+        "v": 2
+      },
       "post/duiliotacconi-com/1983@e3b59fe44d493c1c": {
         "verdict": "keep",
-        "reason": "Administrators can now turn database indexes on or off from the Table Information page, which is a data-management task covered under Control your data.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Turning database indexes on or off from Table Information is an admin data-management task under Control your data.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@67092aaf3f33db79": {
         "verdict": "keep",
-        "reason": "Administrators manage SIFT indexes per company from Table Information, which is part of the data control documented in this section.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Admin control of SIFT indexes per company through Table Information fits the section's data-management tasks.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4052415603111434126@ed744bda6417930b": {
         "verdict": "keep",
-        "reason": "Covers administrators viewing and disabling indexes from the Table Data Management page, which is an admin data-management task.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Covers admins managing index usage and storage from Table Data Management, which is part of controlling your data.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       },
       "post/yzhums-com/71559@07fc6e3691255358": {
         "verdict": "keep",
-        "reason": "Administrators turn on optional features in Feature Management and review the early access preview page, both administration tasks.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Covers admins enabling new features through Feature Management, which is an administration task.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       },
       "post/yzhums-com/74800@1b7ba029f4bd1701": {
         "verdict": "keep",
-        "reason": "Explains how language packs give users different languages, which ties to installing languages and the language user setting covered under Manage user settings.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Explains how display language works through language packs, which relates to managing user language settings.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       },
       "post/yzhums-com/75894@c50d0013e86efb5d": {
         "verdict": "keep",
-        "reason": "Shows administrators turning SIFT indexes on or off through the Index Management and Table Information pages, which is an admin data task.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Covers admins turning SIFT indexes on or off through Index Management or Table Information, which is a data-management task.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       },
       "video/efoFM5uiCxg@1f4eb93beb810a54": {
         "verdict": "keep",
-        "reason": "Job queue monitoring and failure notifications, including a notification administrator role, are administration tasks that fit under this broad parent section.",
-        "at": "2026-11-30T15:06:13.090Z",
+        "reason": "Monitoring job queues and getting notified of failures is an administration task covered by this section.",
+        "at": "2026-12-06T00:53:33.668Z",
         "v": 2
       }
     },
@@ -5196,40 +5208,40 @@
       }
     },
     "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions": {
-      "post/aardvarklabs-blog/4234@70cf33d7eade853a": {
+      "post/aardvarklabs-blog/4234@8f384945b0e102d8": {
         "verdict": "keep",
-        "reason": "Covers where and how extensions are managed and installed, which is the core of this section.",
-        "at": "2026-12-05T01:01:58.797Z",
+        "reason": "Discusses where extensions are managed and installed, moving from the Extension Management page to the admin center, which is core to this section.",
+        "at": "2026-12-06T00:53:35.892Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
         "verdict": "keep",
-        "reason": "Explains installing, updating and uninstalling per-tenant and AppSource extensions, including deleting app data.",
-        "at": "2026-12-05T01:01:58.797Z",
+        "reason": "Covers installing, updating and uninstalling extensions, including the removal of client-side upload from Extension Management, which this section documents.",
+        "at": "2026-12-06T00:53:35.892Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-87-check-for-microsoft-apps-on-appsource/@cb4fe91e5b3ae22f": {
         "verdict": "keep",
-        "reason": "Advises installing Microsoft apps from AppSource to extend Business Central, which matches this section's topic of adding extensions.",
-        "at": "2026-12-05T01:01:58.797Z",
+        "reason": "Advises checking AppSource for Microsoft extensions before building custom ones, which matches the section's guidance on extending Business Central with apps.",
+        "at": "2026-12-06T00:53:35.892Z",
         "v": 2
       },
       "post/thinkaboutit-be/8428@ab16c85c603ec2a8": {
-        "verdict": "keep",
-        "reason": "Discusses data left behind by uninstalled extensions and how deleting orphaned extension data relates to uninstalling extensions.",
-        "at": "2026-12-05T01:01:58.797Z",
+        "verdict": "drop",
+        "reason": "Mainly about troubleshooting a failed update (a KeyAddDelta error); deleting orphaned extension data comes up only as a fix.",
+        "at": "2026-12-06T00:53:35.892Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2026/04/fixing-email-for-guest-users-in-d365.html@12c2fd8cd830c02b": {
         "verdict": "drop",
-        "reason": "Its subject is email for guest users through Microsoft Graph, not installing or managing extensions.",
-        "at": "2026-12-05T01:01:58.797Z",
+        "reason": "Mainly about email connectors for guest users; the extension is just how the fix is delivered, not a lesson on customizing with extensions.",
+        "at": "2026-12-06T00:53:35.892Z",
         "v": 2
       },
       "post/yzhums-com/65781@c7a43bd0a11dba53": {
         "verdict": "drop",
-        "reason": "Its subject is a Copilot chat feature, which this section doesn't document.",
-        "at": "2026-12-05T01:01:58.797Z",
+        "reason": "Mainly about a Copilot chat feature that explains add-on apps, not about installing or managing extensions.",
+        "at": "2026-12-06T00:53:35.892Z",
         "v": 2
       }
     },
@@ -7459,56 +7471,68 @@
     "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing": {
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
         "verdict": "keep",
-        "reason": "Covers uploading and installing PTEs with a deployment schedule and sync mode, which is core deploying-and-installing material.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Covers installing PTEs with deployment schedule and sync mode via admin center.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-61-check-appsource-app-update-history/@620bdba92f536dd1": {
         "verdict": "drop",
-        "reason": "Advice on judging AppSource apps by when they were last updated is buying guidance, not how extensions are deployed or installed.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "About evaluating AppSource app maintenance, not deploying or installing extensions.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
         "verdict": "keep",
-        "reason": "Covers scheduling PTE deployments for the update window from the admin center, which is part of deploying extensions.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Covers scheduling PTE deployment for the update window from the admin center.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "post/thinkaboutit-be/8313@77b7b0c3d19ae3a3": {
         "verdict": "keep",
-        "reason": "Covers uploading, installing and scheduling PTE deployments in the Admin Center and its API.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Covers uploading, installing and scheduling PTE deployments from the admin center and APIs.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "post/yzhums-com/65533@0fcf35290e422b39": {
         "verdict": "keep",
-        "reason": "Uses an install codeunit to configure an extension when it is installed, which is part of extension installation.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Uses an install codeunit to configure settings at extension installation time.",
+        "at": "2026-12-06T00:53:32.086Z",
+        "v": 2
+      },
+      "post/yzhums-com/69918@05c3a2e4628d1f8c": {
+        "verdict": "keep",
+        "reason": "Covers cancelling scheduled PTE installs, part of PTE deployment.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "post/yzhums-com/74541@879934aca01e8f3a": {
         "verdict": "keep",
-        "reason": "Covers uploading and installing PTEs in the Admin Center and the deprecation of uploads from the Extension Management page.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Covers uploading and installing PTEs in admin center and deprecation of Extension Management upload.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "post/yzhums-com/76570@f88b2c334620eae5": {
         "verdict": "keep",
-        "reason": "Covers extension scopes and whether DEV extensions published from VS Code stay installed, which concerns deployment and installation.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Discusses DEV extension publishing scope and whether installations persist across updates.",
+        "at": "2026-12-06T00:53:32.086Z",
+        "v": 2
+      },
+      "video/gGgIx5EOXTE@7c665b34e4e1dba5": {
+        "verdict": "keep",
+        "reason": "Covers runtime app distribution for on-prem deployment, which relates to deploying extensions.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "video/JKsLjwSh0SQ@dc4a5bde0f7fc02d": {
         "verdict": "keep",
-        "reason": "Shows the dependency publishing options for publishing extensions from VS Code and how a failed deployment is restored.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Explains dependency publishing options when publishing extensions from VS Code.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       },
       "video/xr8C3c6WhOI@e9e8ed3d1b5f4c07": {
         "verdict": "drop",
-        "reason": "Its subject is AL-Go test automation and page scripting tests, which belongs under the Testing section beside this one.",
-        "at": "2026-11-30T15:04:52.646Z",
+        "reason": "Focused on AL-Go test automation; the Testing sibling fits better.",
+        "at": "2026-12-06T00:53:32.086Z",
         "v": 2
       }
     },

@@ -21,5 +21,20 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.060745
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-06T00:54:57.135Z",
+    "verdict": "approve",
+    "issues": [
+      "Summary says the section answers questions about 'the versions that introduced each event', and the overview says pages state which release wave or version introduced the events. Several pages give no version (for example AI consumption, metadata embeddings, report generation, environment lifecycle, app key vault), so 'many pages' would be more accurate.",
+      "The overview calls AI consumption and metadata embeddings 'newer areas', but neither page gives a version. Only the agent lifecycle, MCP configuration and MCP server tool call pages are tied to 2026 release wave 1 (version 28.0).",
+      "'Usually sample KQL queries' is a mild inference. KQL is mentioned on a subset of pages only.",
+      "Event ID prefixes vary (RT, LC, AL). 'Many have RT-prefixed event IDs' is acceptable but not complete.",
+      "The groups leave out some areas, for example job queue, task scheduler, email, page views, business events, retention policy, feature management and Open in Excel (RT0056, 2026 release wave 2). Leaving them out is acceptable for a summary but limits discoverability."
+    ],
+    "input_hash": "caecad3670224c2208ea745d95a0fb77b58bfbbf47886748c74d3b9b699fa217",
+    "cost_usd": 0.145936
   }
 }

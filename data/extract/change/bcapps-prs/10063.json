@@ -8,11 +8,11 @@
   ],
   "summary": "Fixed a variable shadowing bug in GetCurrencyCodeFromHeader() on reminder and issued reminder line tables that caused the header to be re-read from the database on every single call instead of using the cache. Table 298 uses a simple deletion of the shadowing local, while table 296 adds a dedicated global to avoid breaking an existing cache contract.",
   "key_points": [
-    "Variable shadowing prevented the cache check from working, causing ~230 usages across 26 files to re-fetch headers repeatedly",
-    "On table 298 (Issued Reminder Line) the shadowing local variable is deleted to let the global cache work",
-    "On table 296 (Reminder Line) a new dedicated global is added to avoid breaking the existing ReminderHeader cache contract with GetReminderHeader()",
-    "Every amount rendered on a reminder line or report now costs 1 header read instead of roughly 4 per line",
-    "Aligns table 298 with the existing pattern on other posted tables"
+    "A local record shadowed the global in GetCurrencyCodeFromHeader(), so the cache check never matched and the header was read on every call",
+    "The procedure is the AutoFormatExpression for amount fields and report columns (about 230 usages in 26 files)",
+    "Table 298 Issued Reminder Line simply drops the shadowing local so the existing global cache works",
+    "Table 296 Reminder Line gets a separate CurrencyCodeReminderHeader global so the shared ReminderHeader cache used by GetReminderHeader() is not affected",
+    "Displaying a reminder with N lines no longer needs roughly 4N header reads"
   ],
   "change_kind": "fix",
   "behavior_change": false,

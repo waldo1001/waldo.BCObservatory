@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -480,7 +480,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../posts/aardvarklabs-blog/4234.md) (community post): "shifting from the client-side Extension Management page to the Apps experience in the Administration Center"
+- [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../posts/aardvarklabs-blog/4234.md) (community post): "Microsoft is moving extension lifecycle management into the Apps area of the Business Central Admin Center"
 - [Dynamics 365 Business Central: important changes in PTE management.](../../../posts/demiliani-com/14163.md) (community post): "upload PTEs and schedule their installation via the Admin Center's Manage Apps page"
 - [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../../../posts/demiliani-com/17552.md) (community post): "In the Admin Center, a sandbox can temporarily get the database configuration"
 - [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "pick a Business Central Online update window so that application hotfixes"

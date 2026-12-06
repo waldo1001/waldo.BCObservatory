@@ -2,17 +2,17 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
 type: topic
 title: Tables and data
-summary: Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields, indexing (SIFT and NCCI), streaming, and import/export with XMLports and Excel. It also covers number sequences and the DataTransfer type. It answers syntax, performance and how-to questions about working with Business Central data.
+summary: Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields and FlowFilters, indexing (SIFT and NCCI), streaming data, and XMLport import and export, and Excel export. It also covers number sequences and the DataTransfer type. It answers syntax, performance and how-to questions about working with Business Central data.
 tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-06T00:55:02.830Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -416,17 +416,17 @@ narrative: generated
 
 # Tables and data
 
-> Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields, indexing (SIFT and NCCI), streaming, and import/export with XMLports and Excel. It also covers number sequences and the DataTransfer type. It answers syntax, performance and how-to questions about working with Business Central data.
+> Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields and FlowFilters, indexing (SIFT and NCCI), streaming data, and XMLport import and export, and Excel export. It also covers number sequences and the DataTransfer type. It answers syntax, performance and how-to questions about working with Business Central data.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section groups everything an AL developer needs to define, store, retrieve and move data in Business Central. Subtopics follow the usual flow: define table structures (objects, fields, keys, triggers, table extensions), modify data (Insert, Modify, Delete, temporary and virtual tables), and read data (Get, Find, FindSet, partial records, isolation levels, read scale-out).
+This section groups everything an AL developer needs to define, store, retrieve and move data in Business Central. The first three subtopics are about defining, changing and reading data. Defining table structures covers objects, fields, keys, triggers and table extensions. Modifying data covers Insert, Modify, Delete, and temporary and virtual tables. Reading data covers Get, Find, FindSet, partial records, isolation levels and read scale-out.
 
-Further subtopics cover Query objects for joins and aggregation, FlowFields and FlowFilters for calculated values that are not stored, and indexing for performance with SIFT and Nonclustered Columnstore Indexes. A streaming data subtopic and an import/export subtopic (XMLports and Excel Buffer) cover moving data in and out of the system.
+Further subtopics cover Query objects for joins and aggregation, FlowFields and FlowFilters for calculated values that are not stored, and indexing for performance with SIFT and Nonclustered Columnstore Indexes. There is also a Streaming data subtopic. The import and export subtopic covers XMLports and exporting to Excel with the Excel Buffer table, for moving data between Business Central and external sources.
 
-Two pages sit directly in this section. Number sequences use SQL Server sequences to generate numeric identifiers, allow gaps and do not block, so they suit non-continuous numbering better than number series. DataTransfer performs bulk copying between tables during upgrade and install, and is much faster than row-by-row record operations. Start with Defining table structures, then Reading data and Modifying data. Go to the indexing pages when you tune performance.
+Two pages sit directly in this section. Number sequences use SQL Server sequences to generate numeric identifiers. They allow gaps and do not block, and the page contrasts them with number series for better performance where numbering does not need to be continuous. DataTransfer bulk-copies data between SQL-based tables during upgrade and install, and is much faster than row-by-row record operations. Start with Defining table structures, then Reading data and Modifying data. Go to the indexing pages when you tune performance.
 
 ## Key points
 
@@ -436,8 +436,8 @@ Two pages sit directly in this section. Number sequences use SQL Server sequence
 - Query objects define dataitems and columns, link and join tables, filter, aggregate, extract date parts, and can be read in code or analyzed interactively.
 - FlowFields are virtual fields calculated through CalcFormula without storing data. FlowFilters limit those calculations at runtime.
 - Indexing covers SIFT for fast sums on numeric columns, SIFT maintenance costs, NCCI evaluation and tuning, tracing in SQL Server, and migrating from SIFT to NCCI.
-- Number sequences use the NumberSequence data type with Insert, Delete, Next, Current and Exists methods. They support gaps and non-blocking use, unlike number series.
-- DataTransfer (2022 release wave 2 listed) bulk-copies data between SQL-based tables during upgrade and install, using CopyRows, CopyFields, SetTables, AddFieldValue, AddConstantValue and AddJoin.
+- Number sequences use the NumberSequence data type (Insert, Delete, Next, Current, Exists) backed by SQL Server sequences. They allow gaps and do not block, and the page contrasts them with number series for performance in non-continuous numbering.
+- DataTransfer bulk-copies data between SQL-based tables during upgrade and install, using CopyRows, CopyFields, SetTables, AddFieldValue, AddConstantValue and AddJoin. It is much faster than row-by-row record operations. The page lists 2022 release wave 2.
 
 ## Subtopics
 

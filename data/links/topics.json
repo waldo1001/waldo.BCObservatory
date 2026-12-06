@@ -950,6 +950,20 @@
         }
       ]
     },
+    "change/bcapps/10063": {
+      "kind": "change",
+      "key": "change/bcapps/10063",
+      "hash": "4b8440060540b308692dc1c157cab9c624c1ae5a65bc375691f78ba54e0d62a3",
+      "title": "#10063 Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader",
+      "source": "bcapps-prs",
+      "at": "2026-12-06T00:52:16.598Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "variable shadowing bug in GetCurrencyCodeFromHeader() on reminder and issued reminder line"
+        }
+      ]
+    },
     "change/bcapps/10064": {
       "kind": "change",
       "key": "change/bcapps/10064",
@@ -5516,6 +5530,20 @@
         {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
           "quote": "Inventory's default item journal batch is now created with its template"
+        }
+      ]
+    },
+    "change/bcapps/11156": {
+      "kind": "change",
+      "key": "change/bcapps/11156",
+      "hash": "6c6cbad1cb69493bc1d6bf44433f0b1019fc6856177ab49daa1d12bad65141d8",
+      "title": "#11156 Allow controlled changes to item tracking codes",
+      "source": "bcapps-prs",
+      "at": "2026-12-06T00:52:16.598Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Item tracking codes can now be changed after posting history exists"
         }
       ]
     },
@@ -11351,14 +11379,18 @@
     "change/bcapps/13208": {
       "kind": "change",
       "key": "change/bcapps/13208",
-      "hash": "0c6bd8977856487de5f1222533d9e1c4e8030193c2f2a65a754cf3c14a12bba7",
+      "hash": "14a8d3485d9b3990bd78e9fe18999e4fcf762727879638e7a12f0f8a6a1ed53c",
       "title": "#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values",
       "source": "bcapps-prs",
-      "at": "2026-12-05T01:00:38.087Z",
+      "at": "2026-12-06T00:52:18.443Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
           "quote": "New integration events allow partners to override buyer, delivery, and order reference values"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/web-services",
+          "quote": "integration events allow partners to override buyer, delivery, and order reference values in XRechnung"
         }
       ]
     },
@@ -15045,6 +15077,24 @@
         }
       ]
     },
+    "change/bcapps/14470": {
+      "kind": "change",
+      "key": "change/bcapps/14470",
+      "hash": "9cd87360ba6010fd85d91b39747687234c138983016bcc91e1cbe4c9aee31086",
+      "title": "#14470 [Master Data Management] Bug bash fixes for cross-environment synchronization",
+      "source": "bcapps-prs",
+      "at": "2026-12-06T00:52:18.443Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization",
+          "quote": "Master Data Management cross-environment synchronization received security fixes"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse",
+          "quote": "cross-environment synchronization received security fixes addressing URL handling"
+        }
+      ]
+    },
     "change/bcapps/14471": {
       "kind": "change",
       "key": "change/bcapps/14471",
@@ -15630,14 +15680,14 @@
     "change/bcapps/14695": {
       "kind": "change",
       "key": "change/bcapps/14695",
-      "hash": "f6f42fcf40a96d074ba74bd2711f4d4ae8474c29d8419415aa042fbb3802ca4d",
+      "hash": "e51561a3a73420068098a258d1ac10e9ee508225111d69ca595367a2405ebe0a",
       "title": "#14695 Support Markdown files in Business Skills import",
       "source": "bcapps-prs",
-      "at": "2026-12-05T01:00:36.973Z",
+      "at": "2026-12-06T00:52:16.394Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Business Skills import now supports Markdown files alongside XML"
+          "quote": "Support Markdown files in Business Skills import with YAML frontmatter parsing"
         }
       ]
     },
@@ -15690,14 +15740,14 @@
     "change/bcapps/14771": {
       "kind": "change",
       "key": "change/bcapps/14771",
-      "hash": "88030ff202cbf91bd8031d01a25c2990dfe3cb1fe35b5e7993594b60073f8be5",
+      "hash": "96d686927dec921c3417a84b46819eb1880c7f761487ad9cfde1443a7dae7ef2",
       "title": "#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy",
       "source": "bcapps-prs",
-      "at": "2026-12-05T01:00:45.004Z",
+      "at": "2026-12-06T00:52:19.085Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-payables",
-          "quote": "Purchase Invoice Statistics now displays tax jurisdictions correctly when the page first opens"
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Purchase Invoice Statistics now shows tax jurisdictions when it is first opened"
         }
       ]
     },
@@ -15712,6 +15762,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/accounting-for-costs",
           "quote": "Purchase Alloc. Acc. Mgt. codeunit for purchase allocation accounts"
+        }
+      ]
+    },
+    "change/bcapps/14780": {
+      "kind": "change",
+      "key": "change/bcapps/14780",
+      "hash": "f6e4ee2608a70ab2c977040a0f330f6d4dfc5ef39787087ede0c0b385e866c2d",
+      "title": "#14780 [Performance] In Vendor - Balance to Date report, avoid rescanning the vendor's full application history",
+      "source": "bcapps-prs",
+      "at": "2026-12-06T00:52:19.085Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "Vendor - Balance to Date report, avoid rescanning the vendor's full application history"
         }
       ]
     },
@@ -15761,17 +15825,31 @@
       "at": "2026-12-03T01:05:22.407Z",
       "matches": []
     },
+    "change/bcapps/14830": {
+      "kind": "change",
+      "key": "change/bcapps/14830",
+      "hash": "6de965647d61f44857e58883550ec27edd02dc9c43459a41628470f74299579c",
+      "title": "#14830 Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621",
+      "source": "bcapps-prs",
+      "at": "2026-12-06T00:52:16.598Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Customer Ledger Entry FactBox now correctly clears the detailed ledger entries count"
+        }
+      ]
+    },
     "change/bcapps/14839": {
       "kind": "change",
       "key": "change/bcapps/14839",
-      "hash": "be098b8d193ea0eae823df18075e1c0ae6d6b0c62507529c10f853b35ae578e7",
+      "hash": "f4bc60a2f4321a4dbcca6ef9d3ac07b4eab4a46242005612ee07b3d280d230c7",
       "title": "#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
       "source": "bcapps-prs",
-      "at": "2026-12-05T01:00:36.973Z",
+      "at": "2026-12-06T00:52:16.394Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Affects the Expense Agent app's GL account setup process"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Create Expense GL Account codeunit in the Expense Agent app now applies safer filtering"
         }
       ]
     },
@@ -15860,14 +15938,28 @@
     "change/bcapps/14879": {
       "kind": "change",
       "key": "change/bcapps/14879",
-      "hash": "02e45891a1aa1d0d6c5bb12f26b68e03c49891d9b46e943a8cd7508ba4b709b2",
+      "hash": "0628343159338bd6bae4707b02934564a9b5d8720f9e3c38bfd010c8b1314f22",
       "title": "#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list",
       "source": "bcapps-prs",
-      "at": "2026-12-05T01:00:45.004Z",
+      "at": "2026-12-06T00:52:19.085Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "topic": "topic/business-central/business-functionality/purchasing",
           "quote": "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
+        }
+      ]
+    },
+    "change/bcapps/14884": {
+      "kind": "change",
+      "key": "change/bcapps/14884",
+      "hash": "a6664cc23ad53fb6d041000b25316e7765acd86f9091f0eb036af513723f8c58",
+      "title": "#14884 [Expense Agent] Replace the receipt of a corporate card expense",
+      "source": "bcapps-prs",
+      "at": "2026-12-06T00:52:16.394Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Expense Agent now supports replacing receipts on corporate card expenses"
         }
       ]
     },
@@ -24919,18 +25011,22 @@
     "post/aardvarklabs-blog/4234": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4234",
-      "hash": "70cf33d7eade853ab2c2392702e7594b3230e75905462362e3293f963a76f8ca",
+      "hash": "8f384945b0e102d856600aa8027a09943609a65970a394f11e26acf21d987da6",
       "title": "Extension Management Is Moving: What Business Central Administrators Need to Know",
       "source": "aardvarklabs-blog",
-      "at": "2026-12-05T01:00:38.170Z",
+      "at": "2026-12-06T00:52:18.299Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "shifting from the client-side Extension Management page to the Apps experience in the Administration Center"
+          "quote": "Microsoft is moving extension lifecycle management into the Apps area of the Business Central Admin Center"
         },
         {
           "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "manage Microsoft apps, AppSource applications, per-tenant extensions, and development extensions"
+          "quote": "Extension management in Business Central is shifting from the client-side Extension Management page to the Apps experience"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
+          "quote": "providing administrators with a centralized location to manage Microsoft apps, AppSource applications, per-tenant extensions"
         }
       ]
     },
@@ -36251,16 +36347,33 @@
     "post/thinkaboutit-be/8393": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8393",
-      "hash": "68bb96bb28976f521c947969650326a30d9de88a915a67c9698986ba3dce3c41",
+      "hash": "7c788c80868810fb7ffcab08f0b947315f2218d75db421a0c5b80552180ca8c2",
       "title": "Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?",
       "source": "thinkaboutit-be",
-      "at": "2026-11-15T00:45:16.406Z",
+      "at": "2026-12-06T00:52:24.400Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Match Production Configuration for sandbox testing"
+          "topic": "topic/business-central/business-functionality/finance",
+          "quote": "new features in finance (cross-environment master data management, fixed asset journal approvals"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent for trip-based reports with interim approver support"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
+          "quote": "e-documents (self-billing)"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-06T00:52:09.038Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/administration/admin-center",
+            "reason": "A summary of the whole release, mostly finance, agents and localization; the Admin Center is only a passing mention."
+          }
+        ]
+      }
     },
     "post/thinkaboutit-be/8400": {
       "kind": "post",
@@ -41017,16 +41130,29 @@
     "post/yzhums-com/69918": {
       "kind": "post",
       "key": "post/yzhums-com/69918",
-      "hash": "de8c3d8156b3625124f38f1069b67940a7f4ec239123a33a273b93ff069c6284",
+      "hash": "05c3a2e4628d1f8c03d7ea86230212d231d1af8bf805ad9e4a56e63c59d4f15f",
       "title": "Dynamics 365 Business Central: Cancelling a scheduled PTE update install (Next Major/Next Minor)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:06.718Z",
+      "at": "2026-12-06T00:52:23.465Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "The Extension Installation Status page has no cancel action for scheduled installs"
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "cancelling a scheduled app update when deploying to the next version"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing",
+          "quote": "Re-uploading the same app version overwrites the original schedule"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-06T00:52:09.038Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/administration/admin-center",
+            "reason": "Its subject is a client-side workaround for cancelling scheduled PTE installs by re-uploading the app, not the admin center."
+          }
+        ]
+      }
     },
     "post/yzhums-com/69961": {
       "kind": "post",
@@ -43481,14 +43607,14 @@
     "post/yzhums-com/75704": {
       "kind": "post",
       "key": "post/yzhums-com/75704",
-      "hash": "e38a5cb2502aa6b9cb649a2718fbf6da31ab3acb5803a43ff6cb3716459f335b",
+      "hash": "0b22e25fd627b771fb6ecc35f2e19b48059c56fa9f2078d55846adcef4b80381",
       "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
       "source": "yzhums-com",
-      "at": "2026-12-05T01:00:38.197Z",
+      "at": "2026-12-06T00:52:19.961Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
-          "quote": "Building a custom tree navigation menu in Business Central using a Control Add-in with JavaScript and CSS"
+          "quote": "Control Add-in uses JavaScript and CSS for responsive web client rendering"
         }
       ]
     },

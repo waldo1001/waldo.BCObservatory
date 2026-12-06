@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14780",
+  "input_hash": "d686cbfed5e1d2293e1e145c67627bb8ff3ab85d574bdadad46972af10c3a7a2",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-06T00:54:11.813Z",
+  "issues": [
+    "Supported: performance change with output stated to be unchanged; key points match the described code changes."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.036017,
+    "changes_in_call": 6
+  }
+}

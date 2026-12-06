@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -343,13 +343,13 @@ narrative: generated
 
 > Integration with AI in Business Central covers developer-facing ways to build and connect AI: Copilot developer tools, machine learning APIs (forecasting and prediction), Model Context Protocol servers, and custom agents (preview). It answers planning, setup, access control and design questions for AL developers and partners.
 
-Path: Integration with AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Integration with AI · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section groups four areas for people who build AI into Business Central or connect external AI clients to it. It has no pages of its own, so all content sits in the subtopics.
 
-For generative AI features, start with the developer tools for Copilot. They explain what counts as a Copilot extension, the System.AI module, the PromptDialog page type, Azure OpenAI setup, Microsoft-managed AI resources and billing, Help preparation, and a transparency note. The machine learning APIs cover the older, non-generative path: the Forecasting (Time Series) API and the Prediction API, with a transparency note on limits and responsible use.
+For generative AI features, start with the developer tools for Copilot. They explain what counts as a Copilot extension, the System.AI module, the PromptDialog page type, Azure OpenAI setup, Microsoft-managed AI resources and billing, Help preparation, and a transparency note. The machine learning APIs cover forecasting and prediction: the Forecasting (Time Series) API and the Prediction API, with a transparency note on capabilities, limits and responsible use.
 
 For connecting outside tools, the Model Context Protocol pages describe the Business Central MCP Server, its configuration and access control, and how to connect hosts such as VS Code, Copilot Studio, Claude, ChatGPT and GitHub Copilot CLI. They also cover the AL MCP Server for AL development tools. The agents (preview) pages cover designing, prototyping, running and managing custom agents with the AI development toolkit, then moving them to AL.
 

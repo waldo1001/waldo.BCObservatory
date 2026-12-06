@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/11156",
+  "input_hash": "c0c2861771045d8a0c2adc19064fcd26cb7a74b5e1a899ad8c34f8cb81fc7fc0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-06T00:54:11.813Z",
+  "issues": [
+    "Key point saying historical returns and corrections are 'reprocessed' is not supported; the description says they are handled under the tracking rules that applied when the original entries were posted."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.036017,
+    "changes_in_call": 6
+  }
+}

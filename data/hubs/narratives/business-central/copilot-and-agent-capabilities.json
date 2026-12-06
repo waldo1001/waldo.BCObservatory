@@ -9,7 +9,7 @@
     "Copilot is included with Business Central licenses, is online only, and respects user data permissions. It supports web search and can be extended by developers.",
     "Admins enable or disable features on the Copilot & agent capabilities page. The admin pages also cover cross-geography data movement, Azure OpenAI data handling, Bing Search and troubleshooting.",
     "Three agents are covered: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders) and Expense Agent (preview, receipts, reports, travel).",
-    "In-page assists include analysis assist, autofill (preview), summarize (preview), bank reconciliation assist, marketing text, sales line suggestion and number series suggestion.",
+    "In-page assists include analysis assist, autofill, summarize, bank reconciliation assist, marketing text, sales line suggestion and number series suggestion. Most of them are marked preview.",
     "Suggest item substitutions is retired, and Map E-Documents (E-documents Matching Assistance) is deprecated in favor of the Payables Agent.",
     "Advanced Tell Me adds AI semantic search to Tell Me, with natural language and synonym matching, and has its own responsible AI FAQ."
   ],
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.023047
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-06T00:54:59.134Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point on in-page assists marks only autofill and summarize as preview, which suggests the others are generally available. The subtopic summaries also describe analysis assist, bank account reconciliation assist, sales line suggestion and number series suggestion as preview. Corrected so the preview status is not misleading.",
+      "Minor: the overview does not mention Advanced Tell Me or the read-only Microsoft Copilot in Business Central (preview) chat experience by name. These are not errors, so the overview is left as is."
+    ],
+    "input_hash": "405c62db993119e83920fa7276c1a61d7261cc4a7a1e313d42cdafb07ad693d5",
+    "cost_usd": 0.0685912
   }
 }

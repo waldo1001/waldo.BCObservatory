@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.816Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -210,6 +210,7 @@ links:
     - change/bcapps/14203
     - change/bcapps/14211
     - change/bcapps/14400
+    - change/bcapps/14470
     - change/bcapps/9127
     - change/bcapps/9322
 learn_toc_path:
@@ -282,6 +283,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14203 [Dataverse] Use commercial endpoints in Business Central online](../../../changes/bcapps/14203.md) (code change): "Business Central online now always uses commercial Dataverse endpoints"
 - [#14211 Bug 659659: [Master Data Management] Fix cross-environment setup wizard UX quirks](../../../changes/bcapps/14211.md) (code change): "Master Data Management setup wizard improves certificate handling"
 - [#14400 [Master Data Management] User-friendly errors for cross-environment connection and permission failures](../../../changes/bcapps/14400.md) (code change): "Cross-environment master data synchronization now provides clear error"
+- [#14470 [Master Data Management] Bug bash fixes for cross-environment synchronization](../../../changes/bcapps/14470.md) (code change): "cross-environment synchronization received security fixes addressing URL handling"
 - [#9127 Add Dataverse Cloud endpoints override for sovereign clouds](../../../changes/bcapps/9127.md) (code change): "enable partners to override Dataverse endpoints for sovereign cloud environments"
 - [#9322 [FS Integration] SVCITEM-CUSTASSET mapping ignores "Convert to Customer Asset" flag — every Service Item synced to FS unconditionally](../../../changes/bcapps/9322.md) (code change): "Service Item synced to FS unconditionally respects the Dataverse Product setting"
 - [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Virtual Tables in Dataverse, supported in Power Pages"

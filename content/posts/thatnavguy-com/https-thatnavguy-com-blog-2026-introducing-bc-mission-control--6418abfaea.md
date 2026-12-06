@@ -19,7 +19,7 @@ review:
   at: "2026-11-05T00:52:45.570Z"
   flags: []
 generated:
-  at: "2026-11-05T00:14:20.359Z"
+  at: "2026-12-06T00:14:19.053Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -89,7 +89,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-05T00:48:32.497Z"
+  probed_at: "2026-12-06T00:51:35.613Z"
 ---
 
 # Introducing BC Mission Control

@@ -15,11 +15,11 @@
   ],
   "summary": "Item tracking codes can now be changed after posting history exists, provided the item is in a safe state with zero inventory and no open ledger entries.",
   "key_points": [
-    "Permits switching between supported item tracking configurations when inventory is zero and no open entries exist",
-    "Maintains integrity by blocking changes when activity could make transition unsafe, such as open inventory or reservations",
-    "Records previous and new tracking codes in immutable change history for audit purposes",
-    "Reprocesses historical returns, undo operations, corrections, and applications using original tracking requirements",
-    "Restricts operation to users with required permissions and requests confirmation for advanced validation scenarios"
+    "Item Tracking Code can be changed on items with posting history when inventory is zero and no open item ledger entries exist",
+    "Change stays blocked by risky activity such as open entries, reservations, active tracking, partial receipts or shipments, and related journal or warehouse activity",
+    "Later returns, undo operations, corrections and applications follow the tracking rules in force when the original entries were posted",
+    "Previous and new tracking codes are recorded in an immutable change history",
+    "Requires a dedicated permission and asks for confirmation when advanced validation applies"
   ],
   "change_kind": "feature",
   "behavior_change": true,

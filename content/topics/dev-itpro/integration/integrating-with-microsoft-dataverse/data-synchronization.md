@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.909Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -141,6 +141,8 @@ links:
   posts:
     - post/yzhums-com/63916
   guidelines: []
+  changes:
+    - change/bcapps/14470
 learn_toc_path:
   - Integration
   - Integrating with Microsoft Dataverse
@@ -218,10 +220,11 @@ Start with the page on integrating via data sync to understand the setup. Then u
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#14470 [Master Data Management] Bug bash fixes for cross-environment synchronization](../../../../changes/bcapps/14470.md) (code change): "Master Data Management cross-environment synchronization received security fixes"
 - [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Integration table mappings can be customized and extended for both standard and custom Dataverse tables."
 - [What's New: Business Central Integration with Dataverse (2024 release wave 1)](../../../../videos/-q8Gm7u7R2A.md) (video): "Data Sync Overview; Virtual Tables; Data Change Events"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:52.650Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -853,11 +853,11 @@ links:
   videos:
     - video/d4mYltz4Zwg
     - video/HI7VcPzR2OE
-    - video/kDixaZFPYE8
     - video/lcpk-gPfGQU
     - video/N_J1HB_fUCM
     - video/pE19K17wpgI
   posts:
+    - post/thinkaboutit-be/8393
     - post/yzhums-com/73165
   guidelines: []
   changes:
@@ -894,8 +894,8 @@ children:
 coverage:
   learn: 258
   code: 523
-  video: 6
-  blog: 1
+  video: 5
+  blog: 2
   guideline: 0
 bc_forms:
   - 1
@@ -1500,10 +1500,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9341 [main][Change Request] Page 8901 - Add empty "layout" to the RoleCenter](../../../changes/bcapps/9341.md) (code change): "Empty layout section added to the Finance Manager Role Center"
 - [#9391 [Master] - Slice 616928: [Expense Management] [App part] Expense Managements Travel Requisitions 💸](../../../changes/bcapps/9391.md) (code change): "Expense Management adds travel requisition support: new API pages"
 - [#9587 Concurrent posting for General Ledger entries](../../../changes/bcapps/9587.md) (code change): "Concurrent posting support for General Ledger entries"
+- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "new features in finance (cross-environment master data management, fixed asset journal approvals"
 - [Business Central 2026 release wave 1 (BC28.1): Expense Management module (Manage employee expenses)](../../../posts/yzhums-com/73165.md) (community post): "new native Expense Management module that enables employees to create, submit, and track expense reports"
 - [Introducing: Withholding Taxes (2026 release wave 1)](../../../videos/d4mYltz4Zwg.md) (video): "Withholding Tax Posting Groups Configuration; Vendor Withholding Tax Enablement"
 - [What's New: Financial Management - Overview (2024 release wave 1)](../../../videos/HI7VcPzR2OE.md) (video): "Topics: gl revaluation; currency posting; excel reports; consolidation; collection management"
-- [Expense Agent: Countries and Languages (2026 release wave 1)](../../../videos/kDixaZFPYE8.md) (video): "Multilingual receipt processing; Automatic receipt categorization in local languages"
 - [What's New: Excise Taxes Framework (2025 release wave 2)](../../../videos/lcpk-gPfGQU.md) (video): "Excise Tax Framework; Excise Journal; Excise Tax Registration Transaction Logs"
 - [What's new in Finance: Overview (2026 release wave 2)](../../../videos/N_J1HB_fUCM.md) (video): "Topics: excise taxes; self-billing; withholding taxes; cross environment master data; peppol"
 - [What's New: Using Enforced Digital Vouchers (2023 release wave 2)](../../../videos/pE19K17wpgI.md) (video): "Enforced Digital Vouchers; Automatic Digital Voucher Generation;"

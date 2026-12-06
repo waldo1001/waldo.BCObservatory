@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -325,7 +325,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "new APIs.. The Card Expense Matches API finds a card expense"
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
-- [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Business Skills import now supports Markdown files alongside XML"
+- [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Support Markdown files in Business Skills import with YAML frontmatter parsing"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Agent evaluation tests showed 42 of 42 task stalls eliminated"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"

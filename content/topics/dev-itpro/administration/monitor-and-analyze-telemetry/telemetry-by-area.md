@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-06T00:54:57.135Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -392,7 +392,7 @@ narrative: generated
 
 > Telemetry by area is a reference for the Business Central telemetry events sent to Application Insights, grouped by functional area. It answers questions about event IDs, custom dimensions, KQL analysis and the versions that introduced each event. Areas include performance, security, extensions, AI and MCP, and lifecycle operations.
 
-Path: [Administration](../../administration.md) > [Monitor and analyze telemetry](../monitor-and-analyze-telemetry.md) > Telemetry by area · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Administration](../../administration.md) > [Monitor and analyze telemetry](../monitor-and-analyze-telemetry.md) > Telemetry by area · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

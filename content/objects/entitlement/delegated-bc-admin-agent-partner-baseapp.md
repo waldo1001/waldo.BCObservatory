@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-06T00:48:06.827Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8e7d4eef6e45c67caef783bf197b0dc90d0f0416d08b10fb4687d7863778f8bc
+  input_hash: 91014c48611467f8bf52b26b6b798ec832d6b3a7b45751d18917df38e8927843
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Entitlements/DelegatedBCAdminAgentPartnerBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Entitlements/DelegatedBCAdminAgentPartnerBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/DelegatedBCAdminAgentPartnerBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 449d6f46a5c26499f1b13736cc4dd2d1768a9b78
+    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/11156
 object_type: entitlement
 object_id: null
 name: Delegated BC Admin agent - Partner BaseApp
@@ -81,7 +83,11 @@ relations:
 
 > Entitlement "Delegated BC Admin agent - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 449d6f46](https://github.com/microsoft/BCApps/blob/449d6f46a5c26499f1b13736cc4dd2d1768a9b78/src/Layers/W1/BaseApp/Entitlements/DelegatedBCAdminAgentPartnerBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Entitlements/DelegatedBCAdminAgentPartnerBaseApp.Entitlement.al) · facts from BC29
+
+## Recent changes
+
+- 2026-12-03 [#11156 Allow controlled changes to item tracking codes](../../changes/bcapps/11156.md) (main, BC30, feature)
 
 ## Across versions
 

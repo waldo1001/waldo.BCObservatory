@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -246,6 +246,7 @@ links:
   changes:
     - change/bcapps/10005
     - change/bcapps/10011
+    - change/bcapps/10063
     - change/bcapps/10504
     - change/bcapps/11158
     - change/bcapps/11209
@@ -258,6 +259,7 @@ links:
     - change/bcapps/14575
     - change/bcapps/14676
     - change/bcapps/14783
+    - change/bcapps/14830
     - change/bcapps/9089
     - change/bcapps/9195
     - change/bcapps/9282
@@ -415,6 +417,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../../changes/bcapps/10005.md) (code change): "Error messages when reversing shipped or received lines now distinguish between"
 - [#10011 Improve performance when posting credit memos by skipping unnecessary lookups on empty keys](../../../../changes/bcapps/10011.md) (code change): "Credit memo posting now skips unnecessary table lookups when source keys are empty"
+- [#10063 Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader](../../../../changes/bcapps/10063.md) (code change): "variable shadowing bug in GetCurrencyCodeFromHeader() on reminder and issued reminder line"
 - [#10504 [Reminders] Complete the communication texts model uptake](../../../../changes/bcapps/10504.md) (code change): "Reminder attachment and email communication model is now the permanent behavior"
 - [#11158 [Master]-"The record in table Reminder Line already exists." error appears if you Create Reminders for a Customer with all the Open Entries On Hold and no Reminder Free applied on the Reminder Terms used](../../../../changes/bcapps/11158.md) (code change): "Fixed a duplicate record error in Reminder Communication when creating reminders"
 - [#11209 [29.x]-"The record in table Reminder Line already exists." error appears if you Create Reminders for a Customer with all the Open Entries On Hold and no Reminder Free applied on the Reminder Terms used.](../../../../changes/bcapps/11209.md) (code change): "Fixed an error that occurred when creating reminders for customers with all open"
@@ -427,6 +430,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../../../../changes/bcapps/14575.md) (code change): "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT"
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
 - [#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history](../../../../changes/bcapps/14783.md) (code change): "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
+- [#14830 Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621](../../../../changes/bcapps/14830.md) (code change): "Customer Ledger Entry FactBox now correctly clears the detailed ledger entries count"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "Customer, vendor, ledger entry and General Ledger Setup tables change"
 - [#9195 Fix Aged Accounts Receivable (Report 120) performance on large ledger history](../../../../changes/bcapps/9195.md) (code change): "Aged Accounts Receivable report (Report 120) now reads only the four columns"
 - [#9282 [Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.](../../../../changes/bcapps/9282.md) (code change): "Contact history descriptions in reminder automation now display the registered reminder number"

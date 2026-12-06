@@ -7,12 +7,12 @@ tier: official
 language: en
 system: inventory
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-06T00:54:50.007Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-06T00:55:02.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -455,7 +455,7 @@ narrative: generated
 
 > Inventory analytics in Business Central covers Power BI apps, built-in reports, legacy reports and ad-hoc analysis of item ledger entries. It answers which tool or report shows which inventory data, how inventory value is analyzed, and which reports are obsolete or being removed.
 
-Path: [Business functionality](../../business-functionality.md) > [Inventory](../inventory.md) > Inventory analytics · tier official · system inventory · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Inventory](../inventory.md) > Inventory analytics · tier official · system inventory · narrative reviewed (checked by Opus)
 
 ## Overview
 
