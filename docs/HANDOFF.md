@@ -31,6 +31,19 @@ questions in its section 12).
 
 ## Where things stand
 
+**Shipped 2026-12-07 (plugin 0.12.0 and MCP 0.15.2; MCP needs its publish):**
+- **A Business Central side check goes to the Observatory first (D133, M65).** `bcobs-lookup` and the other bcobs skills
+  trigger on side checks inside a larger task, APIs, authentication and configuration packages, and say Observatory,
+  then Learn only to read a page, then Learn search; the hook also nudges before `microsoft_docs_search` unless the
+  session already called a `bc_` tool; a meaning-only `bc_search` answer ends with a retry hint. Operator steps:
+  `gh workflow run publish-mcp.yml --ref main` (D40) for MCP 0.15.2; users get plugin 0.12.0 with
+  `claude plugin marketplace update bc-observatory`. The eval case `plugin/evals/side-check-customer-mail` scores 3 of 3 on
+  plugin 0.12.0 and 0 of 3 on 0.11.0 (D133). Not done: a live check that the Learn-search nudge arrives and stays
+  silent after a `bc_search` (the eval agent never searched Learn), and a case that does not name the facts to check or
+  match the skill's example. To rerun the eval: `claude plugin eval plugin --case side-check-customer-mail --runs 3
+  --mocks off --ablation none --allow-tools 'mcp__plugin_bc-observatory_bc-observatory__*'
+  'mcp__plugin_bc-observatory_microsoft-learn__*' WebSearch WebFetch ToolSearch --no-publish --keep-temp`.
+
 **Shipped 2026-11-30 (League build of issue #64, PR #65, taken over and reviewed by hand; rolled out the same day):**
 - **Procedures in a #if region after the global variables (D131, M64).** The extractor now reads procedures and
   triggers out of a `#if` region that follows an object's global variables (`members()` in

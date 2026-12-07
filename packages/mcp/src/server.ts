@@ -43,7 +43,7 @@ import { brief } from "./brief.js";
 import { createTelemetry, type Client, type Outcome, type ToolCall } from "./telemetry.js";
 import { cachePath, sweepCache, writeCached } from "./cache.js";
 
-const VERSION = "0.15.1";
+const VERSION = "0.15.2";
 const SITE = (process.env.BC_OBSERVATORY_SITE ?? "https://waldo1001.github.io/waldo.BCObservatory/").replace(/\/?$/, "/");
 const LOCAL = process.env.BC_OBSERVATORY_LOCAL ? resolve(process.env.BC_OBSERVATORY_LOCAL) : null;
 /** D110: the Application Insights connection string, set by esbuild define in publish-mcp; tsx runs have none. */
@@ -76,6 +76,8 @@ export const SNAPSHOT_MAJORS = ["28", "29", "30"], DIFF_RANGE = ["23", "30"] as 
 const VNEXT = SNAPSHOT_MAJORS.at(-1)!;
 /** D108: the last line of an answer that found nothing, so a client falls back on purpose and says so. */
 export const NO_MATCH = "No match in the Observatory. Try Microsoft Learn or web search, and tell the user the Observatory had no answer.";
+/** A search that found only by meaning is a weak result, not an empty one: one more query with the exact name or a keyword first. */
+export const RETRY_HINT = 'Hint: meaning-only hits are weak. Before concluding there is no hit, try once more with the likely exact object name or a keyword (bc_search "Automation - Apply RSPackage"; or add type: "object", object_type: "codeunit" or mode: "keyword").';
 export const COVERAGE = `covers BC ${SNAPSHOT_MAJORS.join(", ")} (${VNEXT} is vNext) AL objects, version diffs BC ${DIFF_RANGE[0]} to ${DIFF_RANGE[1]}`;
 /** The page types the nightly adds; the newest of their dates (up to today) is the data date of D108. */
 const NEWS_TYPES = new Set(["change", "video", "post", "release", "digest", "hotfix"]);
@@ -360,7 +362,7 @@ export async function toolSearch(a: SearchArgs): Promise<string> {
   const learnFirst = hits.some((h) => h.band === "exact" && h.r.type === "learn" && shown.includes(h.r));
   const body = groupLines(shown, (r) => hitLine(r, tag(uid(r))), learnFirst);
   pointTo(...shown.slice(0, 3).map((r) => r.id));
-  if (mode === "hybrid" && !keyword.length && semantic.length) return `No keyword match for "${a.query}"; ${shown.length} pages by meaning only (read one with bc_cat(path)${learnNote}):\n${body}${hintText}`;
+  if (mode === "hybrid" && !keyword.length && semantic.length) return `No keyword match for "${a.query}"; ${shown.length} pages by meaning only (read one with bc_cat(path)${learnNote}):\n${body}${hintText}\n${RETRY_HINT}`;
   return `${shown.length} results, ${how}${note}${how === "keyword + meaning" ? ` (exact band: ${exactBand})` : ""} (read one with bc_cat(path)${learnNote}):\n${body}${hintText}`;
 }
 
@@ -725,13 +727,13 @@ const VIEW = { section: z.string().optional(), offset: z.number().int().min(0).m
 /** D108: directive, short (D123: deferred is available), and the coverage from the same constants the answers use. */
 export const INSTRUCTIONS = [
   "BC Observatory: Microsoft Dynamics 365 Business Central (BC) knowledge with trust tiers and evidence.",
-  "1. Use these tools FIRST for any Business Central question: features, release waves, what is new, roadmap, AL objects (tables, pages, codeunits, reports, enums), fields, events, procedures, localizations, version diffs, Learn articles, blog and video coverage.",
+  "1. Use these tools FIRST for any Business Central question: features, release waves, what is new, roadmap, AL objects (tables, pages, codeunits, reports, enums), fields, events, procedures, localizations, version diffs, Learn articles, blog and video coverage. This includes a Business Central fact check inside a larger task (a customer mail, a proposal or design review, an estimate): standard APIs and web services, authentication (S2S, Entra, OAuth, OnPrem versus SaaS), configuration packages, \"is this standard\", \"can BC do X without custom code\".",
   "2. Start with bc_search. \"What is new\" or \"what changed in BC NN\": bc_whats_new. One AL object: bc_get_object; its changes between versions: bc_diff_object. Read a hit with bc_cat.",
   "3. These tools may be deferred (only their names listed). A deferred tool is available: load it with ToolSearch (\"bc-observatory\" or \"bc_search\") and call it, before WebSearch or WebFetch.",
-  "4. Fall back to Microsoft Learn or web search only when this server has no answer, and tell the user the Observatory had none.",
+  "4. Use the Learn MCP first to READ a page a hit points to (microsoft_docs_fetch). Fall back to Microsoft Learn or web search (microsoft_docs_search) only when this server has no answer, and tell the user the Observatory had none.",
   `5. Coverage: AL objects of W1, Microsoft's first-party apps and the country layers for BC ${SNAPSHOT_MAJORS.join(", ")} (${VNEXT} is vNext); version diffs BC ${DIFF_RANGE[0]} to ${DIFF_RANGE[1]}; Microsoft 365 roadmap features; Learn hubs and an index of Learn articles; merged pull requests of BCApps, AL-Go and BCQuality; AL Language extension releases; community posts and videos. Not included: the Learn release plan documents, and procedure bodies (bc-code-atlas has those). Updated nightly; every answer ends with its data date.`,
   "6. Say which trust tier a claim comes from (official = Microsoft, community = everyone else). Never invent AL object ids or version numbers: look them up.",
-  `7. An answer that says "${NO_MATCH.split(".")[0]}" found nothing: say so, then fall back. An error saying "unreachable" means the Observatory is down: tell the user (bc_status checks it), never skip it silently.`,
+  `7. An answer that says "${NO_MATCH.split(".")[0]}" found nothing: say so, then fall back. An error saying "unreachable" means the Observatory is down: tell the user (bc_status checks it), never skip it silently. A bc_search answer \"No keyword match ... pages by meaning only\" is a weak hit, not no answer: retry once with the likely exact object name or a keyword (for example \"Automation - Apply RSPackage\") before you fall back.`,
   "8. A Learn hit (type learn) carries a url: read it with the Learn MCP's microsoft_docs_fetch, else open it on learn.microsoft.com.",
 ].join("\n");
 

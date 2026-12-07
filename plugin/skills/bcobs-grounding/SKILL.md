@@ -1,6 +1,6 @@
 ---
 name: bcobs-grounding
-description: Ground Microsoft Dynamics 365 Business Central answers in the three connected servers - bc-observatory for facts (ids, fields, events, versions, obsolete state, localizations, Learn pages, changes, calls and callers per object, evidence), bc-code-atlas for the real AL source code (procedure body, what one procedure calls, semantic code search) and Microsoft Learn MCP for reading Learn pages and AL code samples. Use when a question needs to verify in the code what an object or procedure actually does, who calls it, or to show a procedure body.
+description: Ground Microsoft Dynamics 365 Business Central answers in the three connected servers - bc-observatory for facts (ids, fields, events, versions, obsolete state, localizations, Learn pages, changes, calls and callers per object, evidence), bc-code-atlas for the real AL source code (procedure body, what one procedure calls, semantic code search) and Microsoft Learn MCP for reading Learn pages and AL code samples. Use when a question needs to verify in the code what an object or procedure actually does, who calls it, or to show a procedure body; also for a code-level side check inside a larger task (a customer mail, a proposal review): does standard BC already do this, which codeunit does it, is there an API for it.
 ---
 
 # Grounding Business Central answers: observatory, atlas and Learn
@@ -17,7 +17,7 @@ Three servers are connected. They answer different questions; use the right one 
 
 1. Observatory first for identity and context: `bc_get_object(type, idOrName)` gives id, fields, events, public procedures, obsolete state, versions, countries and Learn pages; for a large object it is a compact view, and `section: "calls"` or `section: "called_by"` reads the object's calls and callers. For a body or one procedure's edges, the page names the atlas call (`section: "ask"`).
 2. Atlas for behaviour: `bcatlas_resolve_node(object_type, object_name[, member])`, never `bcatlas_get_node` with a free label; then `bcatlas_get_neighbors` for the exact edges, `bcatlas_get_signature` to confirm, `bcatlas_get_procedure_body` to read. Say "w1-28" (or the resolved version) with every atlas fact; the observatory page says which versions the object exists in.
-3. `bcatlas_search` only when the name is unknown; prefer `bc_search` on the observatory for topics and docs.
+3. `bcatlas_search` only when the name is unknown; prefer `bc_search` on the observatory for topics and docs. If `bc_search` answers "No keyword match ... by meaning only", retry once with the likely exact object name or a keyword (a codeunit name such as "Automation - Apply RSPackage") before concluding the observatory has nothing; Microsoft Learn search comes after that, not before.
 4. Never call `bcatlas_request_version` unless the user asked for a version that is not warm and accepts the wait: it starts a build on the maintainer's server. Call `bcatlas_list_warm_versions` first.
 5. One question, one or two atlas calls. If the atlas does not answer (timeout, error), say so and answer from the observatory with its evidence; do not retry in a loop.
 6. Never answer object ids, field numbers or versions from memory (as `bcobs-lookup`).

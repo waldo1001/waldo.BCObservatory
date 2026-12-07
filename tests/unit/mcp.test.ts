@@ -372,6 +372,7 @@ test("D86: references, filters, get_object by caption and country, hints", async
 });
 
 test("search is hybrid with a model: exact band pinned, the rest fused with meaning, every hit says how it was found (D63, D86)", async () => {
+  const { RETRY_HINT } = await import("../../packages/mcp/src/server.js");
   const modelDir = mkdtempSync(join(tmpdir(), "bcobs-model-"));
   const t = toyModel({ customer: [1, 0, 0], client: [1, 0, 0], buyer: [1, 0, 0], posts: [0, 1, 0], sales: [0, 1, 0], documents: [0, 1, 0], agent: [0, 0, 1] });
   writeText(join(modelDir, "tokenizer.json"), t.tokenizer);
@@ -390,6 +391,8 @@ test("search is hybrid with a model: exact band pinned, the rest fused with mean
     assert.match(pinned.split("\n").find((l) => l.startsWith("- "))!, /Table 18 "Customer".*\[(keyword|both)\]/);
     assert.match(hybrid.split("\n")[0], /^\d+ results, keyword \+ meaning \(exact band: \d+\) \(read one with bc_cat\(path\)\):$/, "the exact band is named when the two lists meet");
     assert.match(buyer.split("\n")[0], /^No keyword match for "buyer"; \d+ pages by meaning only \(read one with bc_cat\(path\)\):$/, "an empty keyword list says so (D95)");
+    assert.ok(buyer.includes(RETRY_HINT), "a meaning-only answer ends with the retry hint: the exact name or a keyword before concluding there is no hit");
+    assert.ok(!pinned.includes(RETRY_HINT) && !hybrid.includes(RETRY_HINT), "an answer with keyword hits has no retry hint");
     assert.doesNotMatch(buyer, /exact band/);
   } finally {
     await client.close();
@@ -472,6 +475,7 @@ function symbolsFixture(withBe = false): string {
 }
 
 test("D95: a kind: query with no hit says what is not there and never pads with pages; an empty keyword list is the first line", async () => {
+  const { RETRY_HINT } = await import("../../packages/mcp/src/server.js");
   const modelDir = mkdtempSync(join(tmpdir(), "bcobs-model-"));
   const t = toyModel({ customer: [1, 0, 0], event: [0, 1, 0], widget: [0, 1, 0], posting: [0, 1, 0], buyer: [1, 0, 0] });
   writeText(join(modelDir, "tokenizer.json"), t.tokenizer);
@@ -492,6 +496,7 @@ test("D95: a kind: query with no hit says what is not there and never pads with 
     assert.match(await call("bc_search", { query: "event: OnBeforeValidateWidgetCode", mode: "keyword" }), /^No event named /);
     const buyer = await call("bc_search", { query: "buyer", limit: 3 });
     assert.match(buyer, /^No keyword match for "buyer"; \d pages by meaning only \(read one with bc_cat\(path\)\):\n(?:## [^\n]+\n)?- .*\[meaning\]/);
+    assert.ok(buyer.trimEnd().endsWith(RETRY_HINT), "the retry hint is the last line, after the hits and the other hints");
     // a filter that leaves no hit although the name exists: no false "No event named", the filters are named
     assert.match(await call("bc_search", { query: "event: OnAfterPostSalesDoc", object_type: "table" }), /^No event named "OnAfterPostSalesDoc" matches the filters \(object_type=table\); without them: 2 hits\.\nNo match in the Observatory\. [^\n]*$/);
   } finally {
