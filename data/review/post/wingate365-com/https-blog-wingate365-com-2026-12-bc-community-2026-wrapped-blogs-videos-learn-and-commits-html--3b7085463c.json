@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html",
+  "input_hash": "e29e22173be49042ccfaa38fc6776166f719f93ce15f5cdb669852fa900e0e6a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-07T00:53:57.917Z",
+  "issues": [
+    "The page says Learn mainly covered admin and finance. That is inaccurate: admin led Learn for the first three quarters, then AL & DevOps took the top spot in Q4. Finance only rose sharply in Q4. Corrected the summary and the second key point.",
+    "The other numbers, both quotes, the versions and the features match the post."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.086312,
+    "posts_in_call": 2
+  }
+}

@@ -6,7 +6,7 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "The Sales Order Agent setup page caption was renamed from 'Contextual intelligence (preview)' to 'Business Skills (preview)' to align with the feature naming.",
+  "summary": "On the Sales Order Agent setup page, the section heading 'Contextual intelligence (preview)' is renamed to 'Business Skills (preview)' to match the capability it configures. All settings and behavior stay the same.",
   "key_points": [
     "Setup page heading changed to reflect the Business Skills capability",
     "Preview qualifier remains in place",
@@ -14,7 +14,7 @@
     "Caption-only modification affecting translations",
     "All existing settings and functionality preserved"
   ],
-  "change_kind": "refactor",
+  "change_kind": "other",
   "behavior_change": false,
   "breaking": false,
   "obsoletions": [],

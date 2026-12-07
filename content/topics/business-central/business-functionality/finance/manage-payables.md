@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -336,6 +336,7 @@ links:
     - change/bcapps/13676
     - change/bcapps/14687
     - change/bcapps/14780
+    - change/bcapps/14903
     - change/bcapps/9133
     - change/bcapps/9182
 learn_toc_path:
@@ -544,6 +545,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13676 [29.X]-Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13676.md) (code change): "Fixes inconsistent On Hold and document synchronization behaviour tied to the dispute status on vendor ledger entries"
 - [#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with "External Document No. must have a value" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and Posted Credit Memo Nos. has the same code](../../../../changes/bcapps/14687.md) (code change): "Correct and Cancel on posted purchase invoice no longer fail with External Document"
 - [#14780 [Performance] In Vendor - Balance to Date report, avoid rescanning the vendor's full application history](../../../../changes/bcapps/14780.md) (code change): "Vendor - Balance to Date report, avoid rescanning the vendor's full application history"
+- [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../../changes/bcapps/14903.md) (code change): "Unit cost (LCY) was being recalculated incorrectly after manual VAT amount adjustments in purchase documents"
 - [#9133 [Master]-Project consumption: partial invoicing of non-inventory items posts negative adjustment value entry to wrong Item Ledger Entry](../../../../changes/bcapps/9133.md) (code change): "Partial invoicing of non-inventory items consumed on a project"
 - [#9182 Align Pay-to Name 2 editability with the other pay-to address fields on purchase documents](../../../../changes/bcapps/9182.md) (code change): "Pay-to Name 2 editability aligned with other pay-to address fields"
 - [Untangling Your Books: Understanding Application of Entries in Business Central](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030.md) (community post): "customer and vendor entries typically require manual or configured auto-apply rules"

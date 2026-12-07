@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -296,6 +296,7 @@ links:
     - change/bcapps/12671
     - change/bcapps/13720
     - change/bcapps/13739
+    - change/bcapps/14616
     - change/bcapps/9601
     - change/bcquality/177
     - change/bcquality/93
@@ -381,6 +382,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12671 Fix extension settings actions and repeated marketplace installation](../../../changes/bcapps/12671.md) (code change): "extension lifecycle actions like Uninstall, and prevents repeated marketplace installation prompts"
 - [#13720 Split the MS-STD configuration package into functional-area packages](../../../changes/bcapps/13720.md) (code change): "MS-STD configuration package is split into nine functional-area packages"
 - [#13739 [Master]-Sales/Purchase Price List activation allows Duplicate Lines when the Price List is Inactive.](../../../changes/bcapps/13739.md) (code change): "Price list activation no longer allows duplicate lines when the list was inactive"
+- [#14616 [MCP] Repair orphaned configuration tools during upgrade](../../../changes/bcapps/14616.md) (code change): "An upgrade cleanup removes orphaned MCP Configuration Tool records"
 - [#9601 Reset workflow templates no longer removes steps from active workflows](../../../changes/bcapps/9601.md) (code change): "Reset workflow templates no longer removes steps from active workflows"
 - [#177 Add retention policy knowledge to the privacy domain](../../../changes/bcquality/177.md) (code change): "Added guidance to the privacy domain in BCQuality about registering extension-owned tables"
 - [#93 Fix lifecycle compatibility guidance](../../../changes/bcquality/93.md) (code change): "Knowledge articles and samples on error handling, events, interfaces, upgrade, testing, web services"

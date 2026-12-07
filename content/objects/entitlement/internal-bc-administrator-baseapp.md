@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-06T00:48:06.827Z"
+  at: "2026-12-07T00:48:00.819Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 13b78b60d1c60b32a50cc24204a7ace7742df77b6b80049e93f972392d86ba7b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
+    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > Entitlement "Internal BC Administrator BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al) · facts from BC29
 
 ## Recent changes
 

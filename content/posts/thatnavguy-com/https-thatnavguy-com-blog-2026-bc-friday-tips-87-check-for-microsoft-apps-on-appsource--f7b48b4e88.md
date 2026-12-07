@@ -18,7 +18,7 @@ review:
   at: "2026-11-06T00:59:22.716Z"
   flags: []
 generated:
-  at: "2026-11-06T00:17:27.413Z"
+  at: "2026-12-07T00:14:20.660Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -80,7 +80,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-06T00:54:46.608Z"
+  probed_at: "2026-12-07T00:51:28.589Z"
 ---
 
 # BC Friday Tips #87 Check for Microsoft Apps on AppSource

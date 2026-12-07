@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -468,6 +468,7 @@ links:
     - change/bcapps/14613
     - change/bcapps/14771
     - change/bcapps/14879
+    - change/bcapps/14903
     - change/bcapps/9044
     - change/bcapps/9084
     - change/bcapps/9145
@@ -678,6 +679,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../../../changes/bcapps/14613.md) (code change): "Fixed purchase invoice posting when matched to only some lines of a purchase order"
 - [#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy](../../../changes/bcapps/14771.md) (code change): "Purchase Invoice Statistics now shows tax jurisdictions when it is first opened"
 - [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../../../changes/bcapps/14879.md) (code change): "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
+- [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/14903.md) (code change): "Fixed incorrect recalculation of unit cost (LCY) when VAT amount is adjusted"
 - [#9044 [Master] Contact email is no validated during creation purchase documents_New](../../../changes/bcapps/9044.md) (code change): "Contact email validation is restored during purchase document creation"
 - [#9084 Bug 640321: Blanket Purch. Order to Order drops extended text for later items](../../../changes/bcapps/9084.md) (code change): "Fixes a bug where extended text lines are dropped when converting blanket purchase orders"
 - [#9145 [E-Document] Show PDF preview factbox on purchase invoice pages](../../../changes/bcapps/9145.md) (code change): "PDF preview factbox is added to purchase invoice pages to display the original invoice PDF"

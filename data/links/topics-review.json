@@ -5498,248 +5498,236 @@
     "topic/dev-itpro/administration/admin-center": {
       "video/_6bYqpKzL8s@169d0e70353523c7": {
         "verdict": "keep",
-        "reason": "Shows how to schedule a sandbox's update to the preview version from the admin center.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It shows how to schedule a sandbox update to a preview version from the admin center, which is part of environment update management there.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/_nmA6xJXKiY@b3e5939f2b6ac790": {
         "verdict": "keep",
-        "reason": "Covers managing and uninstalling per-tenant extensions (PTEs) in the admin center and through the Admin Center API.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers seeing and uninstalling per-tenant extensions in the admin center and the related Admin Center API endpoints.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/-uAvdZAWWwI@abcb7c31cf8c6ffd": {
         "verdict": "keep",
-        "reason": "Covers environment transfers between Entra tenants, which are done in the admin center.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "Moving environments between Entra tenants is an environment operation scheduled and tracked in the admin center.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/22duXC6j_No@fb96cc4a325b963d": {
         "verdict": "keep",
-        "reason": "Covers managing apps and updates in the admin center.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It demonstrates installing, updating and uninstalling apps from the admin center, plus tracking them on the operations page.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/3Xus5tm2xKI@96eae7275bbc0997": {
         "verdict": "keep",
-        "reason": "Covers installing, updating and scheduling per-tenant extensions (PTEs) in the admin center.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers uploading, installing and scheduling per-tenant extensions in the admin center, which the section documents.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/42adOzECiA0@b38314a3acd90199": {
         "verdict": "keep",
-        "reason": "Covers selecting and scheduling a preview version upgrade in the admin center.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers choosing a preview version and scheduling the sandbox update in the admin center.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/HixajKEd-A4@1cf950d189cfbbcc": {
         "verdict": "keep",
-        "reason": "Covers the admin center option and APIs that make a sandbox match the production database configuration.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers an admin center button and Admin Center APIs that make a sandbox match the production database configuration.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/KNy2KujjheU@32b14d24366edb0c": {
         "verdict": "keep",
-        "reason": "Covers database export, the operations page and an Admin Center API endpoint deprecation.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers database exports, which are documented admin center operations, and changes to the related Admin Center API endpoint.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/qYW5wo0fKgA@6f9dd36dc1dd07ca": {
         "verdict": "keep",
-        "reason": "Covers creating early access preview sandbox environments in the admin center.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers creating early access preview sandboxes, which is done through admin center environment management.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/TBBlYpwbAFk@9e8ea598aa1531d6": {
         "verdict": "keep",
-        "reason": "Covers the partner access setting on the admin center's environment details page.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "Partner access is set per environment on the environment details page in the admin center.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/U1dAdtUjidc@2d1eb4c89d7629d4": {
         "verdict": "keep",
-        "reason": "The MCP server works with the Admin Center API to manage environments, updates and extensions.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "The MCP server is built on the Admin Center API and automates the environment, update and extension tasks the section documents.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/uv2NsSD5P7U@47ecd25d9553e2be": {
         "verdict": "keep",
-        "reason": "Covers update management settings and Admin Center API changes.",
-        "at": "2026-12-05T01:01:56.773Z",
+        "reason": "It covers update scheduling settings and changes to the Admin Center API for environment updates.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "video/wPEZ3U5j4zw@1b499dd5af641978": {
         "verdict": "keep",
-        "reason": "Covers the admin center update settings panel, target version selection and the related API endpoints.",
-        "at": "2026-12-05T01:01:56.773Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/4234@70cf33d7eade853a": {
-        "verdict": "keep",
-        "reason": "Covers the Apps page for managing extensions in the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/demiliani-com/14163@452b00377fe0a22e": {
-        "verdict": "keep",
-        "reason": "Covers uploading and scheduling PTE installs on the Admin Center's Manage Apps page and via the Admin Center API.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/demiliani-com/17552@b36e7d019e4ec65d": {
-        "verdict": "keep",
-        "reason": "Covers an Admin Center environment operation that gives a sandbox production database settings, also available through the Admin Center API.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
-        "verdict": "keep",
-        "reason": "Explains choosing the environment update window, which is set in the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
-        "verdict": "keep",
-        "reason": "Walks through the admin center Manage Apps page and the app lifecycle.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
-        "verdict": "keep",
-        "reason": "A custom app built on the Admin Center API that automates extension deployment.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@5c7a4cb93e13ddf3": {
-        "verdict": "keep",
-        "reason": "Shows how to restore an environment to a point in time from the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
-        "verdict": "keep",
-        "reason": "Shows how to schedule PTE updates in the update window from the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7897@e488b95c95f5763c": {
-        "verdict": "keep",
-        "reason": "Covers managing and postponing updates and setting notification recipients in the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7930@a42b80b4bb13fc01": {
-        "verdict": "keep",
-        "reason": "Discusses update scheduling and notification recipient setup, which are managed in the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8077@55c59a4f61feb101": {
-        "verdict": "keep",
-        "reason": "Explains the Admin Center Capacity page and its environment and storage limits.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
-        "verdict": "keep",
-        "reason": "Covers the Admin Center action that gives a sandbox production database settings.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8393@68bb96bb28976f52": {
-        "verdict": "drop",
-        "reason": "A summary of the whole release, mostly finance, agents and localization; the Admin Center is only a passing mention.",
-        "at": "2026-12-05T01:02:02.902Z",
-        "v": 2
-      },
-      "post/waldo-be/317739@5b3804a03ad435cc": {
-        "verdict": "keep",
-        "reason": "Covers the Sessions window in the Admin Center.",
-        "at": "2026-12-05T01:02:02.902Z",
+        "reason": "It covers the admin center update settings panel, picking a target version, and new API endpoints for updates.",
+        "at": "2026-12-07T00:53:23.482Z",
         "v": 2
       },
       "post/yzhums-com/63913@edf0712566cee338": {
         "verdict": "keep",
-        "reason": "Covers the admin center Operations log for seeing who performed environment operations, alongside other audit methods.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Part of the post covers the admin center Operations log for tracking who performed environment operations.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/67105@69c79ff2f4f0778f": {
         "verdict": "keep",
-        "reason": "Shows how to get database usage through Admin Center API endpoints, a documented subtopic.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Directly covers the Admin Center API endpoints for database usage, a documented subtopic.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/68406@51287e08f8b6dfc1": {
         "verdict": "keep",
-        "reason": "Explains rescheduling the major update and following it in the environment operation log in the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Explains rescheduling the major update and the operation log in the admin center.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/69075@a006267fd6c2d0f3": {
         "verdict": "keep",
         "reason": "Shows how to cancel a running environment update from the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/69185@1dbd2e890aaa7d29": {
         "verdict": "keep",
-        "reason": "Uses the admin center App Management page and update cadence setting to check whether apps are up to date.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Uses the admin center App Management page to check app versions and update cadence.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/69209@9d66997aba9f7b90": {
         "verdict": "keep",
-        "reason": "Shows how to uninstall apps from the admin center Manage Apps page.",
-        "at": "2026-12-05T01:02:03.492Z",
-        "v": 2
-      },
-      "post/yzhums-com/69918@de8c3d8156b36251": {
-        "verdict": "drop",
-        "reason": "Its subject is a client-side workaround for cancelling scheduled PTE installs by re-uploading the app, not the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Shows how to uninstall apps from the admin center's Manage Apps page.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/72089@a733120d37caae99": {
         "verdict": "keep",
-        "reason": "Explains scheduling and rescheduling the BC28 environment update through the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Explains scheduling the BC28 update date in the admin center.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/72784@0aa77342850b7b8e": {
         "verdict": "keep",
-        "reason": "Covers a change to environment creation in the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Covers creating environments and choosing a country/region in the admin center.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/75111@fb38532c7c9e0da0": {
         "verdict": "keep",
-        "reason": "Shows how to get from an environment in the BC admin center to the Power Platform admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Covers the admin center support request path that leads to the Power Platform admin center.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/75370@bfbe1ad5031a12e6": {
         "verdict": "keep",
-        "reason": "Covers database exports and the Operations page in the admin center, plus changes to the Admin Center API.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Covers admin center database exports, the Operations page and export-related Admin Center API changes.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/76443@f113289c5090059b": {
         "verdict": "drop",
-        "reason": "A general availability release announcement that says nothing about using the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "General release announcement with build numbers; it doesn't discuss any admin center feature.",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/76631@99a30631fe308f9b": {
         "verdict": "keep",
         "reason": "Explains scheduling BC29 environment updates in the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "at": "2026-12-07T00:53:23.544Z",
         "v": 2
       },
       "post/yzhums-com/76863@aa822ad18d30c433": {
         "verdict": "keep",
-        "reason": "Covers creating preview sandbox environments from the admin center.",
-        "at": "2026-12-05T01:02:03.492Z",
+        "reason": "Explains creating preview sandbox environments from the admin center.",
+        "at": "2026-12-07T00:53:23.544Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/4234@8f384945b0e102d8": {
+        "verdict": "keep",
+        "reason": "Covers managing apps and extensions on the Apps page of the Admin Center, which this section documents.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/demiliani-com/14163@452b00377fe0a22e": {
+        "verdict": "keep",
+        "reason": "Covers uploading and scheduling per-tenant extensions on the Admin Center's Manage Apps page and the matching Admin Center API.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/demiliani-com/17552@b36e7d019e4ec65d": {
+        "verdict": "keep",
+        "reason": "Covers an Admin Center action for sandbox environments that is also available through the Admin Center API.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
+        "verdict": "keep",
+        "reason": "Explains how to choose the update window, which is set in the Admin Center; the telemetry queries support that choice.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
+        "verdict": "keep",
+        "reason": "Walks through the Manage Apps page in the Admin Center step by step.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
+        "verdict": "keep",
+        "reason": "A custom AL app that calls the Admin Center API to manage extension deployment, so it works with what this section documents.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@5c7a4cb93e13ddf3": {
+        "verdict": "keep",
+        "reason": "Shows how to restore an environment to an earlier point in time from the Admin Center.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
+        "verdict": "keep",
+        "reason": "Shows how to schedule per-tenant extension updates during the update window from the Admin Center.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7897@e488b95c95f5763c": {
+        "verdict": "keep",
+        "reason": "Covers scheduling and postponing updates and setting notification recipients in the Admin Center.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7930@a42b80b4bb13fc01": {
+        "verdict": "keep",
+        "reason": "Advises on update scheduling and notification recipients, both managed in the Admin Center, in the context of rollout pauses.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8077@55c59a4f61feb101": {
+        "verdict": "keep",
+        "reason": "Explains how to read the Capacity page in the Admin Center.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
+        "verdict": "keep",
+        "reason": "Covers the Admin Center action that matches a sandbox to production database configuration.",
+        "at": "2026-12-07T00:53:23.681Z",
+        "v": 2
+      },
+      "post/waldo-be/317739@5b3804a03ad435cc": {
+        "verdict": "keep",
+        "reason": "Covers the Sessions window in the Admin Center.",
+        "at": "2026-12-07T00:53:23.681Z",
         "v": 2
       }
     },
@@ -6005,118 +5993,118 @@
       }
     },
     "topic/dev-itpro/administration/monitor-and-analyze-telemetry": {
-      "post/demiliani-com/13096@d983992cb248690a": {
-        "verdict": "keep",
-        "reason": "Uses Page View telemetry to measure client-side performance, which is part of the documented telemetry areas.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/demiliani-com/13254@1e5abc180a70baaf": {
-        "verdict": "drop",
-        "reason": "Covers the Database Wait Statistics page, which reads from the database itself, not from telemetry.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/demiliani-com/13369@6629bda418af7616": {
-        "verdict": "keep",
-        "reason": "Covers the new hardware and network fields in page view telemetry and how to analyze them with KQL.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1501@f61c9a1e01e3bd21": {
-        "verdict": "keep",
-        "reason": "Investigates client crashes using the Error Dialog telemetry signal (RT0030) in dashboards.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
-        "verdict": "keep",
-        "reason": "Uses telemetry signals such as LC0159 and KQL queries to analyze when hotfixes are deployed.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2238@e952acfe9a1f7853": {
-        "verdict": "keep",
-        "reason": "Analyzes upgrades through telemetry queries, including the new LC0065 event.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8428@1383111d37e15782": {
-        "verdict": "drop",
-        "reason": "Troubleshoots a failed update through the admin center Operations log and orphaned extension data, not telemetry.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/waldo-be/317845@491d234240c181f4": {
-        "verdict": "keep",
-        "reason": "A third-party app that adds custom events to Business Central telemetry and dashboards for monitoring.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/waldo-be/318423@8115c5a0b7062319": {
-        "verdict": "keep",
-        "reason": "A tool for exploring and analyzing Business Central telemetry with KQL and AI.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
-      "post/waldo-be/318571@112fb57861415620": {
-        "verdict": "keep",
-        "reason": "Discusses how to analyze telemetry well with an AI telemetry tool.",
-        "at": "2026-11-30T15:03:20.460Z",
-        "v": 2
-      },
       "post/yzhums-com/63913@edf0712566cee338": {
         "verdict": "keep",
         "reason": "Part of the post covers field monitoring telemetry sent to Application Insights for reports and alerts, which this section documents.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/BOY2442wHSc@8508cbb93942b3b1": {
         "verdict": "keep",
         "reason": "Shows how to connect the Power BI telemetry apps to Business Central telemetry in Application Insights.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/F_pssS0FtUc@48c190036c64d434": {
         "verdict": "keep",
-        "reason": "Covers analyzing Business Central telemetry with the Power BI usage, error and feature reports.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "reason": "Covers analyzing Business Central telemetry with the Power BI usage app, feature telemetry and error reports.",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/hS8yWS3bxWE@96a69aeab068b7e0": {
         "verdict": "keep",
-        "reason": "Covers new telemetry signals in Business Central, in line with this section's telemetry-by-area content.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "reason": "Covers new telemetry signals in 2025 release wave 1, which is part of telemetry by area.",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/MYZOkoSmtZ0@c7672740d4fcd159": {
         "verdict": "keep",
         "reason": "Shows how to set up Application Insights to store Business Central telemetry.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/oF_wSP0xrSQ@c9587b15c0a8eba7": {
         "verdict": "keep",
-        "reason": "A tool that uses KQL on Business Central telemetry to automate analysis, so it extends what this section documents.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "reason": "A tool that automates analysis of Business Central telemetry with KQL queries on Application Insights.",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/sZ7wMU1Uxio@6149b0c7f60346f6": {
         "verdict": "keep",
-        "reason": "Shows how to configure the Power BI telemetry app used to analyze telemetry.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "reason": "Shows how to configure the Power BI telemetry app used to analyze Business Central telemetry.",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/uv2NsSD5P7U@47ecd25d9553e2be": {
         "verdict": "drop",
-        "reason": "Its subject is update management, which the sibling Admin center section documents; telemetry gets only a passing mention.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "reason": "The video is about update management, which the Admin center section documents; telemetry is only a minor mention.",
+        "at": "2026-12-07T00:53:22.741Z",
         "v": 2
       },
       "video/VX_aPhcsIOc@2053b8d2a073f926": {
         "verdict": "keep",
-        "reason": "Covers controlling telemetry ingestion costs with a daily cap in Application Insights.",
-        "at": "2026-11-30T15:03:22.199Z",
+        "reason": "Covers controlling the cost of Business Central telemetry ingestion in Application Insights.",
+        "at": "2026-12-07T00:53:22.741Z",
+        "v": 2
+      },
+      "post/demiliani-com/13096@d983992cb248690a": {
+        "verdict": "keep",
+        "reason": "Uses Page View telemetry as one of the ways to measure client-side performance, which ties it to telemetry analysis.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/demiliani-com/13254@1e5abc180a70baaf": {
+        "verdict": "drop",
+        "reason": "It's about the in-product Database Wait Statistics page, not telemetry, so it fits a performance troubleshooting topic better.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/demiliani-com/13369@6629bda418af7616": {
+        "verdict": "keep",
+        "reason": "Covers the new hardware and network fields in page view telemetry and how to analyze them with KQL.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1501@f61c9a1e01e3bd21": {
+        "verdict": "keep",
+        "reason": "Investigates client crashes with the Error Dialog telemetry signal (RT0030) in Azure Data Explorer dashboards.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
+        "verdict": "keep",
+        "reason": "Uses the LC0159 telemetry signal and KQL queries to analyze when hotfixes are deployed.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2238@e952acfe9a1f7853": {
+        "verdict": "keep",
+        "reason": "Analyzes upgrade behavior with telemetry queries and the new LC0065 telemetry event.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8428@f1304f86e761f24d": {
+        "verdict": "drop",
+        "reason": "Troubleshoots an update failure from the admin center Operations log; telemetry isn't involved.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/waldo-be/317845@491d234240c181f4": {
+        "verdict": "keep",
+        "reason": "A third-party app that extends Business Central telemetry with custom events and dashboards.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/waldo-be/318423@8115c5a0b7062319": {
+        "verdict": "keep",
+        "reason": "A tool for analyzing Business Central telemetry with KQL patterns and AI chat.",
+        "at": "2026-12-07T00:53:23.620Z",
+        "v": 2
+      },
+      "post/waldo-be/318571@112fb57861415620": {
+        "verdict": "keep",
+        "reason": "Discusses how to analyze telemetry well with AI tools and how to question the answers they give.",
+        "at": "2026-12-07T00:53:23.620Z",
         "v": 2
       }
     },
@@ -6731,50 +6719,56 @@
     "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29": {
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central/@2ed787663cdc95fc": {
         "verdict": "keep",
-        "reason": "Announces the v29 release and on-premises cumulative updates, with advice on checking upgrade readiness and customization compatibility.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "Covers the v29 release and its cumulative updates, and advises checking upgrade readiness and customization compatibility.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-3088305037286723104@37d3954d9a52f8f4": {
         "verdict": "drop",
-        "reason": "About v29 becoming available for new online environments and preview sandboxes being deleted, which is online-only and not on-premises upgrade guidance.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "About online general availability and deleting preview sandboxes, not upgrading on-premises to v29.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3697577773817687094@3568b599018657cc": {
         "verdict": "keep",
-        "reason": "Explains a v29 change that lets Integer fields become BigInteger without data loss during upgrade schema sync, which matters when upgrading extensions.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "A v29 schema-sync behavior that changes Integer fields to BigInteger during upgrades, which matters when upgrading extensions to v29.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4709432878034654173@41f7d07e3dae215a": {
         "verdict": "keep",
-        "reason": "Gives the v29 on-premises prerequisites (.NET 10, supported Windows Server and SQL Server versions) that also apply when upgrading to this version.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "Lists v29 on-premises prerequisites (.NET 10, Windows Server, SQL compatibility levels) that apply to an on-premises v29 upgrade.",
+        "at": "2026-12-07T00:53:37.053Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8442@5e5191bc85c9feac": {
+        "verdict": "drop",
+        "reason": "A Word layout editing error in BC29, not an upgrade topic.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "post/yzhums-com/76495@b3251c34b8e5259d": {
         "verdict": "keep",
-        "reason": "Lists v29 on-premises build numbers and support dates, which are relevant to planning an upgrade to v29.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "Gives v29 build numbers and on-premises support dates, which are relevant to planning a v29 upgrade.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "post/yzhums-com/77038@be016f5dadc0fd79": {
         "verdict": "keep",
-        "reason": "Custom Report Layouts are removed in v29 and must be migrated before upgrading, which is a direct upgrade consideration for this version.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "Custom report layouts must be migrated before upgrading to BC29, a v29-specific upgrade consideration.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "post/yzhums-com/77124@627b1dae7dbd238b": {
         "verdict": "drop",
-        "reason": "A sandbox-only interface feature toggle with nothing to do with upgrading to v29.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "About a sandbox-only notification bar feature with no connection to upgrading.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       },
       "video/Sh3ySQSTw-o@7e91f23c0d0b729a": {
         "verdict": "keep",
-        "reason": "Covers v29 platform changes such as the .NET 10 runtime and the new table extension data model, which affect on-premises upgrades.",
-        "at": "2026-11-30T15:06:26.341Z",
+        "reason": "Covers v29 server and database changes such as the .NET 10 runtime and the table extension data model, which affect on-premises upgrades.",
+        "at": "2026-12-07T00:53:37.053Z",
         "v": 2
       }
     },

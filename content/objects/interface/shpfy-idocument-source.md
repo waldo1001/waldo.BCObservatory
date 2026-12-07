@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-06T00:48:06.827Z"
+  at: "2026-12-07T00:48:00.819Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 16eacbe822a5d2b26a153eb94d66c40e90a74c567b6f09001f2cfcbf973d7bf4
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Apps/W1/Shopify/app/src/Order%20Return%20Refund%20Processing/Interfaces/ShpfyIDocumentSource.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/Shopify/app/src/Order%20Return%20Refund%20Processing/Interfaces/ShpfyIDocumentSource.Interface.al
     title: src/Apps/W1/Shopify/app/src/Order Return Refund Processing/Interfaces/ShpfyIDocumentSource.Interface.al (releases/29.x)
     date: null
-    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
+    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "Shpfy IDocument Source" in Shopify (Microsoft.Integration.Shopify). 1 public procedures. Introduced in BC29, still in BC30.
 
-Shopify · Microsoft.Integration.Shopify · BC29-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Apps/W1/Shopify/app/src/Order%20Return%20Refund%20Processing/Interfaces/ShpfyIDocumentSource.Interface.al) · facts from BC29
+Shopify · Microsoft.Integration.Shopify · BC29-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/Shopify/app/src/Order%20Return%20Refund%20Processing/Interfaces/ShpfyIDocumentSource.Interface.al) · facts from BC29
 
 ## Procedures
 

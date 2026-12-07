@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-06T00:48:06.827Z"
+  at: "2026-12-07T00:48:00.819Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1b80f8ca423b4b885228b318b6ccfb8219d1a0301811b07ce0a92ce35e841384
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/CRM/RoleCenters/Sales.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Layers/W1/BaseApp/CRM/RoleCenters/Sales.Profile.al
     title: src/Layers/W1/BaseApp/CRM/RoleCenters/Sales.Profile.al (releases/29.x)
     date: null
-    commit: 4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679
+    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "SALES" in Base Application (Microsoft.CRM.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.CRM.RoleCenters · captioned "Sales And Marketing" · BC23-30 · [source at 4e6a307c](https://github.com/microsoft/BCApps/blob/4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679/src/Layers/W1/BaseApp/CRM/RoleCenters/Sales.Profile.al) · facts from BC29
+Base Application · Microsoft.CRM.RoleCenters · captioned "Sales And Marketing" · BC23-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Layers/W1/BaseApp/CRM/RoleCenters/Sales.Profile.al) · facts from BC29
 
 ## Properties
 

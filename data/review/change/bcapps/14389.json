@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14389",
+  "input_hash": "db5aa1de36e9177551c8eec22b911b3a1627f8eed50fdf4378cd44d0d120a7d9",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-07T00:54:15.363Z",
+  "issues": [
+    "The Travel Requests API page (7134) already existed and was only extended (+43 -0). Saying the PR adds a new API endpoint is not supported.",
+    "Event handling went into the Expense Event Subscriber codeunit, not the Travel Request Approval codeunit.",
+    "The input does not say what the new fields on Expense Spend Request and Expense User are, so calling them approval-related goes beyond what was given."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020803,
+    "changes_in_call": 5
+  }
+}

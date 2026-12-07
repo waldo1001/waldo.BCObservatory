@@ -2,7 +2,7 @@
 id: source/wingate365-com
 type: source
 title: Wingate365
-summary: "Wingate365 (Andy Wingate): 17 posts in the knowledge base, 2025-05-03 to 2026-11-30, mostly about integration, development, copilot."
+summary: "Wingate365 (Andy Wingate): 18 posts in the knowledge base, 2025-05-03 to 2026-12-06, mostly about integration, development, copilot."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2026-12-07T00:14:20.660Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7acb1e7d4071bf6889f271d6f70be96271c5d0a7f33a540c07431ca783062948
+  input_hash: 9e57efa43e79bfcee1b1498767ecbfd3f310b90faf121f9e550d57517f81de1a
 evidence:
   - kind: blog
     url: https://blog.wingate365.com
@@ -50,6 +50,7 @@ links:
     - post/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d
     - post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2
     - post/wingate365-com/https-blog-wingate365-com-2026-11-is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-f--962ff4a46a
+    - post/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c
   guidelines: []
 source_id: wingate365-com
 kind: blog
@@ -57,23 +58,27 @@ url: https://blog.wingate365.com
 author: Andy Wingate
 mvp: false
 full_text: false
-item_count: 17
+item_count: 18
 footprint:
   systems:
     - id: integration
       weight: 13
     - id: development
-      weight: 11
+      weight: 12
     - id: copilot
-      weight: 8
+      weight: 10
     - id: administration
       weight: 5
+    - id: platform
+      weight: 3
     - id: sales
       weight: 3
-    - id: finance
-      weight: 2
   topics:
+    - id: al development
+      weight: 3
     - id: automation
+      weight: 3
+    - id: community
       weight: 3
     - id: integration
       weight: 3
@@ -81,11 +86,7 @@ footprint:
       weight: 2
     - id: ai agents
       weight: 2
-    - id: al development
-      weight: 2
     - id: business central
-      weight: 2
-    - id: community
       weight: 2
     - id: conference
       weight: 2
@@ -116,12 +117,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-05-03"
-last_item: "2026-11-30"
+last_item: "2026-12-06"
 ---
 
 # Wingate365
 
-> Wingate365 (Andy Wingate): 17 posts in the knowledge base, 2025-05-03 to 2026-11-30, mostly about integration, development, copilot.
+> Wingate365 (Andy Wingate): 18 posts in the knowledge base, 2025-05-03 to 2026-12-06, mostly about integration, development, copilot.
 
 [https://blog.wingate365.com](https://blog.wingate365.com) · blog · tier community
 
@@ -129,13 +130,13 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| integration (13) | automation (3) | other App Registrations page (1) |
-| development (11) | integration (3) | other Connect Current User Email API page (1) |
-| copilot (8) | agents (2) | other Current User (Microsoft Graph) (1) |
-| administration (5) | ai agents (2) | other Email Accounts page (1) |
-| sales (3) | al development (2) | other Email Setup Card (1) |
-| finance (2) | business central (2) | other MCP Server Configuration page (1) |
-|  | community (2) | table Customer (1) |
+| integration (13) | al development (3) | other App Registrations page (1) |
+| development (12) | automation (3) | other Connect Current User Email API page (1) |
+| copilot (10) | community (3) | other Current User (Microsoft Graph) (1) |
+| administration (5) | integration (3) | other Email Accounts page (1) |
+| platform (3) | agents (2) | other Email Setup Card (1) |
+| sales (3) | ai agents (2) | other MCP Server Configuration page (1) |
+|  | business central (2) | table Customer (1) |
 |  | conference (2) | table G/L Account (1) |
 |  | copilot (2) | table Item (1) |
 |  | governance (2) | table Vendor (1) |
@@ -150,10 +151,11 @@ Items per quarter, oldest first:
 - 2026-Q1: * 1
 - 2026-Q2: **** 4
 - 2026-Q3: * 1
-- 2026-Q4: *** 3
+- 2026-Q4: **** 4
 
 ## Most recent
 
+- [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](../posts/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c.md) (2026-12-06)
 - [Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed](../posts/wingate365-com/https-blog-wingate365-com-2026-11-is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-f--962ff4a46a.md) (2026-11-30)
 - [M365 Cowork Plugins for Business Central and Everything Else](../posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md) (2026-11-28)
 - [Directions EMEA 2026 - Paris, the Consultant Zone, and Two Panels](../posts/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d.md) (2026-10-17)

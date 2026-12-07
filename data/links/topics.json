@@ -953,16 +953,11 @@
     "change/bcapps/10063": {
       "kind": "change",
       "key": "change/bcapps/10063",
-      "hash": "4b8440060540b308692dc1c157cab9c624c1ae5a65bc375691f78ba54e0d62a3",
+      "hash": "5089ebb0aff3b599995a8c045a3feefb64342025b4c315a6607ef726ebfa8480",
       "title": "#10063 Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader",
       "source": "bcapps-prs",
-      "at": "2026-12-06T00:52:16.598Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
-          "quote": "variable shadowing bug in GetCurrencyCodeFromHeader() on reminder and issued reminder line"
-        }
-      ]
+      "at": "2026-12-07T00:52:10.575Z",
+      "matches": []
     },
     "change/bcapps/10064": {
       "kind": "change",
@@ -5536,14 +5531,22 @@
     "change/bcapps/11156": {
       "kind": "change",
       "key": "change/bcapps/11156",
-      "hash": "6c6cbad1cb69493bc1d6bf44433f0b1019fc6856177ab49daa1d12bad65141d8",
+      "hash": "48772bff963cff33d7e800a6c164a2f8e1b0a5e6768379911c5a6f20f5bc3af1",
       "title": "#11156 Allow controlled changes to item tracking codes",
       "source": "bcapps-prs",
-      "at": "2026-12-06T00:52:16.598Z",
+      "at": "2026-12-07T00:52:10.575Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Item Tracking Code can be changed on items with posting history when inventory is zero"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
           "quote": "Item tracking codes can now be changed after posting history exists"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
+          "quote": "Requires a dedicated permission and asks for confirmation when advanced validation applies"
         }
       ]
     },
@@ -14878,6 +14881,20 @@
         }
       ]
     },
+    "change/bcapps/14389": {
+      "kind": "change",
+      "key": "change/bcapps/14389",
+      "hash": "f4db7fd9e3428ea48eb9fab89294d77791fc74d993591abb9d9bb94ec7ac5f78",
+      "title": "#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals",
+      "source": "bcapps-prs",
+      "at": "2026-12-07T00:52:13.238Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent now supports travel request approvals, allowing vendors to manage approval workflows"
+        }
+      ]
+    },
     "change/bcapps/14390": {
       "kind": "change",
       "key": "change/bcapps/14390",
@@ -15535,6 +15552,24 @@
       "at": "2026-12-02T01:03:59.958Z",
       "matches": []
     },
+    "change/bcapps/14616": {
+      "kind": "change",
+      "key": "change/bcapps/14616",
+      "hash": "9c1b212d377865d149cd45848447eaca39865349cf5bf5c1199c4c95d97d39a2",
+      "title": "#14616 [MCP] Repair orphaned configuration tools during upgrade",
+      "source": "bcapps-prs",
+      "at": "2026-12-07T00:52:10.715Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing",
+          "quote": "Repair orphaned configuration tools during upgrade"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle",
+          "quote": "An upgrade cleanup removes orphaned MCP Configuration Tool records"
+        }
+      ]
+    },
     "change/bcapps/14619": {
       "kind": "change",
       "key": "change/bcapps/14619",
@@ -15651,6 +15686,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-receivables",
           "quote": "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
+        }
+      ]
+    },
+    "change/bcapps/14679": {
+      "kind": "change",
+      "key": "change/bcapps/14679",
+      "hash": "b5c7864810faf8921254964cca79438c4912316cdedb0c02366683a09c1a57d7",
+      "title": "#14679 [29.x][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with \"International Standard Code\" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - CopyInitila commit",
+      "source": "bcapps-prs",
+      "at": "2026-12-07T00:52:09.962Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration",
+          "quote": "PEPPOL unit-code resolver now handles extension-defined subscription sales line types"
         }
       ]
     },
@@ -15960,6 +16009,33 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
           "quote": "Expense Agent now supports replacing receipts on corporate card expenses"
+        }
+      ]
+    },
+    "change/bcapps/14894": {
+      "kind": "change",
+      "key": "change/bcapps/14894",
+      "hash": "db16661e0025547de02147e610fe795a1d460e0eef51a2798ecec6637a136921",
+      "title": "#14894 [SOA] Rename Contextual intelligence setup heading to Business Skills",
+      "source": "bcapps-prs",
+      "at": "2026-12-07T00:52:13.238Z",
+      "matches": []
+    },
+    "change/bcapps/14903": {
+      "kind": "change",
+      "key": "change/bcapps/14903",
+      "hash": "c88ab627d1f60470219b2be702d5cd628250c5ff56364fc6a226a9667dc25995",
+      "title": "#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.",
+      "source": "bcapps-prs",
+      "at": "2026-12-07T00:52:09.671Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Fixed incorrect recalculation of unit cost (LCY) when VAT amount is adjusted"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "Unit cost (LCY) was being recalculated incorrectly after manual VAT amount adjustments in purchase documents"
         }
       ]
     },
@@ -27290,6 +27366,24 @@
         }
       ]
     },
+    "post/demiliani-com/17748": {
+      "kind": "post",
+      "key": "post/demiliani-com/17748",
+      "hash": "520506f809cda62b3c364984c59a30497e807df5f1e2a1e3a5d4c9bbe092f888",
+      "title": "Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.",
+      "source": "demiliani-com",
+      "at": "2026-12-07T00:52:13.238Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Always-on agents wrap the standard agent loop in event handling, persistent state management"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
+          "quote": "Azure architecture uses Service Bus sessions for per-user event lanes, Cosmos DB for state"
+        }
+      ]
+    },
     "post/duiliotacconi-com/1425": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1425",
@@ -36415,20 +36509,33 @@
     "post/thinkaboutit-be/8428": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8428",
-      "hash": "ab16c85c603ec2a8fd2556145a37bac9234be36a08ed0e9613420e0d3ddc7a2b",
+      "hash": "f1304f86e761f24d5ad1d70b7e8580a2d427a2b83e0b0c570d21ee4c6636ca56",
       "title": "Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta",
       "source": "thinkaboutit-be",
-      "at": "2026-12-01T01:05:21.611Z",
+      "at": "2026-12-07T00:52:09.848Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
-          "quote": "Business Central update from 29.0 to 29.1 failed with a KeyAddDelta duplicate-key error"
+          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
+          "quote": "From the admin center Operations log, save the full error, the operation ID"
         },
         {
-          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "Delete Orphaned Extension Data let the update finish in a sandbox"
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
+          "quote": "capture the failure details from the Operations log, reproduce the error in a sandbox"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-07T00:52:00.327Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+            "reason": "Troubleshoots a failed online update from the admin center; on-premises is only briefly mentioned."
+          },
+          {
+            "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+            "reason": "Mainly about troubleshooting a failed update (a KeyAddDelta error); deleting orphaned extension data comes up only as a fix."
+          }
+        ]
+      }
     },
     "post/thinkaboutit-be/8442": {
       "kind": "post",
@@ -37813,6 +37920,15 @@
           "quote": "build custom plugins using the BC MCP server and Azure Function wrappers"
         }
       ]
+    },
+    "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html": {
+      "kind": "post",
+      "key": "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html",
+      "hash": "1d7a41d6384fd2d53ac665d6503910ad91c03845ddba3c0965991e2c57e8d102",
+      "title": "BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits",
+      "source": "wingate365-com",
+      "at": "2026-12-07T00:52:13.238Z",
+      "matches": []
     },
     "post/yzhums-com/12967": {
       "kind": "post",

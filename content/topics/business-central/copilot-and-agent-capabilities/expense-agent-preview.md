@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.975Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -170,6 +170,7 @@ links:
     - change/bcapps/13992
     - change/bcapps/14224
     - change/bcapps/14314
+    - change/bcapps/14389
     - change/bcapps/14405
     - change/bcapps/14528
     - change/bcapps/14598
@@ -279,6 +280,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13992 [29.x]-Bug 658942: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver](../../../changes/bcapps/13992.md) (code change): "Limited self-approval now works correctly with escalation to unlimited approvers"
 - [#14224 Fix duplicate expense vendor numbers during receipt submission](../../../changes/bcapps/14224.md) (code change): "Expense vendor number assignment now skips occupied numbers"
 - [#14314 Update expense category and subcategory descriptions](../../../changes/bcapps/14314.md) (code change): "Expense category and subcategory descriptions are clarified"
+- [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../../changes/bcapps/14389.md) (code change): "Expense Agent now supports travel request approvals, allowing vendors to manage approval workflows"
 - [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered from 6913-6915 to 6923-6925"
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"

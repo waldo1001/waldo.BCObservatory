@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -144,6 +144,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11155
+    - change/bcapps/11156
     - change/bcapps/12124
     - change/bcapps/14147
     - change/bcapps/14427
@@ -240,6 +241,7 @@ The remaining pages cover where and how inventory is held. Locations define ware
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11155 Fix missing default item journal batch in Contoso Inventory setup](../../../../changes/bcapps/11155.md) (code change): "Inventory's default item journal batch is now created with its template"
+- [#11156 Allow controlled changes to item tracking codes](../../../../changes/bcapps/11156.md) (code change): "Item tracking codes can now be changed after posting history exists"
 - [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../../changes/bcapps/12124.md) (code change): "Prevent default-bin assignment for drop shipments during validation"
 - [#14147 Fix reactivated direct transfer and BEANS issues](../../../../changes/bcapps/14147.md) (code change): "direct transfer orders now use the posting mode from their transfer route"
 - [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14427.md) (code change): "allowing the shipment leg to post to a real in-transit location instead of requiring a blank location"

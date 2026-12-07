@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -246,7 +246,6 @@ links:
   changes:
     - change/bcapps/10005
     - change/bcapps/10011
-    - change/bcapps/10063
     - change/bcapps/10504
     - change/bcapps/11158
     - change/bcapps/11209
@@ -417,7 +416,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../../changes/bcapps/10005.md) (code change): "Error messages when reversing shipped or received lines now distinguish between"
 - [#10011 Improve performance when posting credit memos by skipping unnecessary lookups on empty keys](../../../../changes/bcapps/10011.md) (code change): "Credit memo posting now skips unnecessary table lookups when source keys are empty"
-- [#10063 Fix the shadowed header cache in reminder line GetCurrencyCodeFromHeader](../../../../changes/bcapps/10063.md) (code change): "variable shadowing bug in GetCurrencyCodeFromHeader() on reminder and issued reminder line"
 - [#10504 [Reminders] Complete the communication texts model uptake](../../../../changes/bcapps/10504.md) (code change): "Reminder attachment and email communication model is now the permanent behavior"
 - [#11158 [Master]-"The record in table Reminder Line already exists." error appears if you Create Reminders for a Customer with all the Open Entries On Hold and no Reminder Free applied on the Reminder Terms used](../../../../changes/bcapps/11158.md) (code change): "Fixed a duplicate record error in Reminder Communication when creating reminders"
 - [#11209 [29.x]-"The record in table Reminder Line already exists." error appears if you Create Reminders for a Customer with all the Open Entries On Hold and no Reminder Free applied on the Reminder Terms used.](../../../../changes/bcapps/11209.md) (code change): "Fixed an error that occurred when creating reminders for customers with all open"

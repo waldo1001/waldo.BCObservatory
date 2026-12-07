@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14616",
+  "input_hash": "286fa6c9a748ae04421814c49247b666b8c52b5da9129e25252510378e8eea01",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-07T00:54:15.363Z",
+  "issues": [
+    "The upgrade now deletes orphaned MCP Configuration Tool records, which changes data during upgrade. behavior_change should be true."
+  ],
+  "applied": [
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020803,
+    "changes_in_call": 5
+  }
+}

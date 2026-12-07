@@ -1,0 +1,40 @@
+{
+  "item_id": "blog/demiliani-com/17748",
+  "page_id": "post/demiliani-com/17748",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "preview-disclaimer",
+      "quote": "its memory is still in preview, and a memory store holds at most 100 scopes, roughly one per user",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "the lines only the expected receipt date. So a small extension publishes custom API pages for three things",
+      "objects": [
+        {
+          "type": "api",
+          "name": "standard API v2.0"
+        }
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "maxAutoLockRenewalDuration, which must cover your longest run so the lane stays locked while the agent works",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.009677,
+    "posts_in_call": 2
+  }
+}

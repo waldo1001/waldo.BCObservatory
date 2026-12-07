@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/demiliani-com/17748",
+  "input_hash": "8b3f35d8bbdaa8b7c2f3c686473d2aae5fb4e4e8370547384edb581af041f7b6",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-07T00:53:57.917Z",
+  "issues": [
+    "The second key point says Cosmos DB is one of Anthropic's five blocks. Cosmos DB is the author's Azure choice for memory, not part of Anthropic's pattern. Rewrote that point.",
+    "Microsoft-Decision-1.1 and Content Safety prompt shields are Foundry services, not Business Central or AL objects. Dropped both from objects.",
+    "The summary, the API v2.0 object, the features and the systems match the post."
+  ],
+  "applied": [
+    "key points rewritten",
+    "dropped 2 object(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.086312,
+    "posts_in_call": 2
+  }
+}

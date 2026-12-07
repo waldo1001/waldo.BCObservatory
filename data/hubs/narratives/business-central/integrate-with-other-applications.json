@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.015899000000000003
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-07T00:55:29.418Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: calling the integration overview page 'the best starting point' is editorial advice, but it fits that page's business-level overview role.",
+      "Minor: the advice to read the Dataverse pages before Sales or Field Service is inferred. It is supported because the Sales page says it runs through Dataverse and the Dataverse subtopic names Sales and Field Service as linked apps."
+    ],
+    "input_hash": "31c15e735505b1445c72e21e3fb7ea48a33de56b40a021d6f3642bb8a073a101",
+    "cost_usd": 0.045536
   }
 }

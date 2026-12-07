@@ -6,13 +6,13 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Expense Agent now supports travel request approvals, allowing vendors to manage approval workflows for travel requests through new APIs and approval management features.",
+  "summary": "Expense Agent gains a travel request approval workflow. The Travel Request Approval codeunit, the Travel Request Card and the Travel Requests API page are extended, and a new report for delegating travel approval requests is added.",
   "key_points": [
-    "New Travel Request Approvals workflow for vendors in Expense Agent",
-    "Adds Travel Requests API endpoint for approval management",
-    "Implements approval logic and event handling in Travel Request Approval codeunit",
-    "Extends Expense Spend Request and Expense User with approval-related fields",
-    "Includes new delegation report and comprehensive test coverage"
+    "Implements the approval workflow for travel requests in the Travel Request Approval codeunit",
+    "Extends the existing Travel Requests API page and Travel Request Card for approvals",
+    "Adds a report for delegating travel approval requests",
+    "Adds fields to the Expense Spend Request table extension and the Expense User table, plus new event subscribers",
+    "Adds a new Travel Request Approval test codeunit and updates the existing tests"
   ],
   "change_kind": "feature",
   "behavior_change": true,

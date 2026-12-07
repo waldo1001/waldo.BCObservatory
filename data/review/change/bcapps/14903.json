@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14903",
+  "input_hash": "be9d5b0d08a35b3a50d5fc920e10e8cd7c5c73e51be8c7e2b55865698ebd0562",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-07T00:54:15.363Z",
+  "issues": [
+    "Everything on the page is supported. The listed localizations match the changed layers, and the new test is in DocumentTotalsPages."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020803,
+    "changes_in_call": 5
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14679",
+  "input_hash": "eceb49f8ce292c8ab1fdbadc791ae74e7d5ae6e5a6ee6cf11058d63f7d6a0ce3",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-07T00:54:15.363Z",
+  "issues": [
+    "The page matches the description of the issue, its cause and the solution, and the regression tests are confirmed by the test file changes."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020803,
+    "changes_in_call": 5
+  }
+}

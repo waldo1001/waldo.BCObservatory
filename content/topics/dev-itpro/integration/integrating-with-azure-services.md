@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.157Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -71,6 +71,7 @@ links:
     - post/demiliani-com/11817
     - post/demiliani-com/11887
     - post/demiliani-com/12002
+    - post/demiliani-com/17748
     - post/jpearson-blog/1601
   guidelines: []
   changes:
@@ -87,7 +88,7 @@ coverage:
   learn: 5
   code: 0
   video: 1
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 5f81750627e96a1b61a6b2522a5843d9ff2fca65b2e2e1fb45389ef056851762
@@ -158,6 +159,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Azure Function SQL Trigger: how to use it (and why it can be useful in your Business Central projects)](../../../posts/demiliani-com/11817.md) (community post): "Azure SQL Triggers for Azure Functions enable real-time event-driven integrations"
 - [Dynamics 365 Business Central: using a static IP address to access APIs.](../../../posts/demiliani-com/11887.md) (community post): "Azure Function with a virtual network NAT gateway to route traffic through a fixed outbound IP"
 - [Azure Logic Apps: are you handling large blobs? Keep memory usage under control.](../../../posts/demiliani-com/12002.md) (community post): "Azure Logic Apps: are you handling large blobs? Keep memory usage under control"
+- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../posts/demiliani-com/17748.md) (community post): "Azure architecture uses Service Bus sessions for per-user event lanes, Cosmos DB for state"
 - [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "Integration with Azure Static Web Apps from Business Central"
 - [Store Files Outside Business Central Using External File Accounts (BC 2025 Wave 1)](../../../videos/2vUCR16b85o.md) (video): "external file storage; azure blob storage; file shares; storage accounts"
 

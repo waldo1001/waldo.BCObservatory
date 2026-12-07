@@ -2,7 +2,7 @@
 id: post/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c
 type: post
 title: BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits
-summary: Analysis of Business Central community activity in 2026 across blogs, videos, Learn documentation, and GitHub commits. Shows 5,149 items logged with 1,920 community posts (up 30% from 2025), 2,842 Learn updates, and 387 commits. AI and agents dominated community discussions while Learn focused on admin and finance content, with the community posting 5.3 items daily and videos growing to nearly one in five posts.
+summary: "A yearly review of Business Central community feeds from December 2025 to November 2026. It counts 5,149 items: 1,920 community posts (about 30% more than last year), 2,842 Microsoft Learn updates and 387 GitHub commits. AI and agents led community topics every quarter. Learn mostly covered admin and upgrades until a big Q4 push led by AL & DevOps."
 tier: community
 language: en
 tags:
@@ -15,16 +15,16 @@ tags:
   - 2026 release wave
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-07T00:53:57.917Z"
   flags: []
 generated:
-  at: "2026-12-07T00:14:59.146Z"
+  at: "2026-12-07T00:14:20.660Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: c3032474c537b26b08d6b59b2d3de52eecfe75d4aff5dba9f770f0672e417891
+  input_hash: 3f71a6ccf9dd4e96a9dee4881e730566f07b0332b72240fdb08de2e4a07fa465
 evidence:
   - kind: blog
     url: https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html
@@ -85,24 +85,24 @@ preview:
   image_alt: null
   image_w: null
   image_h: null
-  site_name: null
-  favicon: null
-  probed_at: "2026-12-01T01:04:20.644Z"
+  site_name: Wingate365
+  favicon: https://blog.wingate365.com/favicon.svg
+  probed_at: "2026-12-07T00:51:28.588Z"
 ---
 
 # BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits
 
-[Read the post](https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html) · Wingate365 (Andy Wingate) · 2026-12-06 · 1229 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html) · Wingate365 (Andy Wingate) · 2026-12-06 · 1229 words · tier community · reviewed (checked by Opus)
 
-> Analysis of Business Central community activity in 2026 across blogs, videos, Learn documentation, and GitHub commits. Shows 5,149 items logged with 1,920 community posts (up 30% from 2025), 2,842 Learn updates, and 387 commits. AI and agents dominated community discussions while Learn focused on admin and finance content, with the community posting 5.3 items daily and videos growing to nearly one in five posts.
+> A yearly review of Business Central community feeds from December 2025 to November 2026. It counts 5,149 items: 1,920 community posts (about 30% more than last year), 2,842 Microsoft Learn updates and 387 GitHub commits. AI and agents led community topics every quarter. Learn mostly covered admin and upgrades until a big Q4 push led by AL & DevOps.
 
 ## Key points
 
-- Community content increased 30% year-over-year with 1,920 posts from 98 creators across blogs, videos, and podcasts
-- AI and agents led community discussions every quarter, peaking at 160 posts in Q2, while Microsoft Learn prioritized admin and finance documentation
-- Video content surged with 358 posts (nearly 20% of all content) compared to blogs at 1,454 posts, plus 38 podcasts and emerging LinkedIn newsletters
-- Learn platform saw 2,842 updates across 1,790 pages with 257 new pages launched and 1,471 existing pages updated at least once
-- AL-Go repository dominated GitHub activity with 186 commits (48% of all commits) across six BC-related repositories
+- Community output grew to 1,920 posts from 98 creators, which is 5.3 a day compared with 4.0 the year before.
+- AI and agents were the top community topic in every quarter and peaked at 160 posts in Q2. On Learn, admin and upgrades led for three quarters, then AL & DevOps topped Q4, a quarter with 1,231 updates.
+- Blogs made up about three quarters of the posts, at 1,454. There were 358 videos, close to one in five posts, plus 38 podcasts and a rise in LinkedIn newsletters from September.
+- Learn had 257 new pages and 1,471 existing pages edited. The Sales Order Agent pages changed often.
+- AL-Go had 186 of the 387 commits across six Microsoft repos, almost half of them.
 
 ## Quotes
 

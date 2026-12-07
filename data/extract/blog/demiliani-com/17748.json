@@ -7,11 +7,11 @@
   "words": 5352,
   "summary": "An always-on agent keeps working without user prompts by reacting to events and following up on its own. This post explains Anthropic's five building blocks (event inbox, timers, memory, permissions, outbox) and shows how to build them on Azure using Service Bus, Cosmos DB, Functions and Logic Apps, with a worked example of a Business Central purchase order follow-up agent.",
   "key_points": [
-    "Always-on agents wrap the standard agent loop in event handling, persistent state management and controlled output to work autonomously between user interactions",
-    "Anthropic's five blocks separate concerns: inbox queues events, timers schedule future work, Cosmos DB holds memory across runs, permission layers gate risky actions, and outbox paces message delivery",
-    "Azure architecture uses Service Bus sessions for per-user event lanes, Cosmos DB for state, Functions for the agent loop and scheduler, and API Management as a credential gateway so the agent never sees secrets",
-    "Risk policy applies three layers: tool risk tables, decision models for medium-risk calls, and content safety filters for inputs; approvals defer without blocking by saving state and resuming in the next run",
-    "The example purchase order agent reads open orders daily, processes vendor emails, and proposes date changes; it balances automation for low-risk tasks with buyer approval for high-risk changes like date updates"
+    "An always-on agent is the normal agent loop plus pieces that control when it wakes up, what it remembers and how it reports back. It runs in short bursts and saves its state between runs.",
+    "Anthropic's pattern has five blocks: event inbox, timers, memory, permissions and outbox. On Azure these become a Service Bus queue with one session per user, Cosmos DB for timers and memory, three .NET Functions, and Logic Apps for email and Teams.",
+    "API Management holds the Business Central OAuth token. The agent calls it with its managed identity only, so it never sees a secret.",
+    "Permissions have three layers: a risk table for each tool, Microsoft-Decision-1.1 checks on medium-risk calls, and prompt shields on vendor emails. Approvals save the run's state, ask the buyer in Teams and continue in a later run.",
+    "The example purchase follow-up agent finds unconfirmed or late orders, sends reminders and reads vendor replies. Date changes and line splits always need the buyer's approval, and they go through custom API pages because API v2.0 lines only show the expected receipt date."
   ],
   "systems": [
     "copilot",
@@ -32,14 +32,6 @@
     {
       "type": "api",
       "name": "API v2.0"
-    },
-    {
-      "type": "other",
-      "name": "Microsoft-Decision-1.1"
-    },
-    {
-      "type": "other",
-      "name": "Content Safety prompt shields"
     }
   ],
   "features": [

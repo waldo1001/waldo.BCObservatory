@@ -1,22 +1,21 @@
 {
   "week": "2026-W49",
-  "input_hash": "ddf0fb46ebf132dab8aa53f9421ccbbb78b04198f3b70f264d84247248bd00da",
-  "text": "Most of the week's 50 merged pull requests are behaviour-changing fixes in BCApps. In posting and costing, #14879 restores order quantities when a corrective purchase credit memo is posted from the list, #14687 stops Correct/Cancel failing on the External Document No. check, #14613 limits receipt on invoice to matched order lines, #13479 fixes item charge reversal for non-receipt document types, and #14638 corrects Expected Cost on output variance entries. #14427 allows direct transfers with an in-transit code, #14508 fixes FEFO pick splitting, and #14358 fixes Edit in Excel inserts on price list lines. Subscription Billing got two VAT fixes, #14575 and #14676, plus #14537 for PEPPOL unit codes. Subcontracting saw #14847, #14844, #14539, #14645 and #13103. Agents changed too: #14848, #14739 and #14526 for Payables Agent, #14829 and #14685 for Sales Order Agent, and #14810 for Expense Agent. Features include Markdown import for Business Skills (#14695), IRIS tax year 2026 support (#14388), Shopify exchange line handling (#14060) with the staff access check in #14282, and AL-Go dependency de-duplication (#2465). #13208 adds XRechnung override events. #14783 speeds up Customer - Balance to Date. BCQuality added guidance in #289, #290 and #279.",
-  "changes": 50,
+  "input_hash": "20e820c30eaf78133c49072acc6e26cfc5cfe9ca9b4176fd8b431b12902e78a1",
+  "text": "The one change flagged as breaking is #14470, which applies security fixes to Master Data Management cross-environment synchronization: URL handling, audit logging with client credentials, indirect read permissions through the source API, and a block on synchronizing system tables. Other behaviour changes are mostly fixes. In finance and posting, #14903 corrects Unit Cost (LCY) after a VAT amount adjustment, #14687 stops Correct/Cancel failing on posted purchase invoices, #14613 fixes partial-line Receipt on Invoice posting, and #13479 fixes item charge reversal when cancelling an invoice. Subscription Billing gets VAT fixes in #14575 and #14676, and PEPPOL unit-code fixes in #14537 and #14679. Subcontracting fixes include #14847, #14844, #14539, #14645 and #13103. Inventory and warehouse fixes are #14638, #14508 and #14427. Agent work covers new Expense Agent features in #14389 and #14884, plus Payables Agent, Sales Order Agent and Agent Builder changes. New capabilities include item tracking code changes after posting (#11156), Markdown import for Business Skills (#14695), IRIS tax year 2026 support (#14388) and Shopify exchange line handling (#14060). Report speedups arrive in #14780 and #14783, and #13208 adds XRechnung override events. AL-Go and BCQuality had guidance and tooling updates.",
+  "changes": 61,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.054076,
-  "at": "2026-12-05T00:13:03.967Z",
+  "cost_usd": 0.06491,
+  "at": "2026-12-07T00:14:20.660Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-05T01:03:04.379Z",
+    "at": "2026-12-07T00:54:40.008Z",
     "verdict": "approve",
     "issues": [
-      "#14282 is listed as a fix but sits in the 'Features include' sentence next to #14060; the description itself is accurate.",
-      "Several pull requests are left out (for example #14845, #14738, #14614, #14540 and BCQuality #291 and #292). That is fine for a selective summary."
+      "Minor: 'Shopify exchange line handling' for #14060 is a bit vague; the PR adds an option to automatically move negative exchange lines from return orders into separate sales documents."
     ],
-    "input_hash": "ddf0fb46ebf132dab8aa53f9421ccbbb78b04198f3b70f264d84247248bd00da",
-    "cost_usd": 0.13426,
+    "input_hash": "20e820c30eaf78133c49072acc6e26cfc5cfe9ca9b4176fd8b431b12902e78a1",
+    "cost_usd": 0.167268,
     "applied": [],
     "rejected_edits": []
   }

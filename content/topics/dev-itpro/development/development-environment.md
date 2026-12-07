@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-07T00:55:30.304Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-07T00:55:30.305Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -362,7 +362,7 @@ narrative: generated
 
 > Development environment for Business Central AL development: configuring VS Code, projects and workspaces, compiling, publishing, debugging, testing, sandboxes, app manifests and helper tools. It answers setup, configuration, build, test and troubleshooting questions for AL developers.
 
-Path: [Development](../development.md) > Development environment · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Development environment · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
