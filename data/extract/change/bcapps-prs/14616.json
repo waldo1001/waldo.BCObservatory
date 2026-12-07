@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14616",
+  "number": 14616,
+  "title": "[MCP] Repair orphaned configuration tools during upgrade",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development"
+  ],
+  "summary": "An upgrade cleanup removes orphaned MCP Configuration Tool records that lack a parent MCP Configuration, while preserving valid tools and tenant-wide settings.",
+  "key_points": [
+    "Adds database-scoped upgrade cleanup to MCP Upgrade codeunit",
+    "Deletes only MCP Configuration Tool records with missing parent configurations",
+    "Prevents repeated cleanup via upgrade tag registration",
+    "Preserves valid tools and existing tenant-wide configurations",
+    "Handles only AL-side repair; platform changes separate"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Removes MCP Configuration Tool records only when their parent MCP Configuration no longer exists",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003192,
+    "changes_in_call": 1
+  }
+}

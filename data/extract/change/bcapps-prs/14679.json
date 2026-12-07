@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14679",
+  "number": 14679,
+  "title": "[29.x][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with \"International Standard Code\" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - CopyInitila commit",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Fixed a PEPPOL unit-code resolver issue that prevented subscription billing contract renewal sales orders from being posted or previewed when German e-invoicing standards were enabled, by handling extension-defined sales line types correctly.",
+  "key_points": [
+    "PEPPOL unit-code resolver now handles extension-defined subscription sales line types",
+    "Returns the configured unit's International Standard Code instead of empty values",
+    "Preserves existing behavior for comment lines and zero-quantity items",
+    "Issue affected users when PEPPOL DE or XRechnung e-invoicing standards were active",
+    "Regression tests added to prevent recurrence"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003794,
+    "changes_in_call": 1
+  }
+}

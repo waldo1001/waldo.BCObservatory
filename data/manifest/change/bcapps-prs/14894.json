@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14894",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Rename Contextual intelligence setup heading to Business Skills",
+  "url": "https://github.com/microsoft/BCApps/pull/14894",
+  "published_at": "2026-12-06T13:41:50Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-07T00:14:20.660Z"
+    },
+    "fetched": {
+      "at": "2026-12-07T00:14:48.519Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-07T00:14:56.527Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003647
+    },
+    "linked": {
+      "at": "2026-12-07T00:14:56.707Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-07T00:14:56.715Z",
+      "path": "content/changes/bcapps/14894.md"
+    }
+  },
+  "input_hash": "dbf4088dffe95a87f96efeb576dd730e2971d038:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14894,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "dbf4088dffe95a87f96efeb576dd730e2971d038",
+    "author": "qasimikram",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa rename contextual intelligence setup heading to business skills"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "16ffe7dd202a9122658b250ed55fcc834e65b99d364f60146277300741a77f9d"
+}

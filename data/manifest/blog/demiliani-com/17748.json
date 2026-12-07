@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17748",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.",
+  "url": "https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/",
+  "published_at": "2026-12-06T15:21:32.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-07T00:14:20.660Z"
+    },
+    "fetched": {
+      "at": "2026-12-07T00:14:46.304Z",
+      "path": "vault:posts/demiliani-com/17748.md",
+      "words": 5352
+    },
+    "extracted": {
+      "at": "2026-12-07T00:15:01.651Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.021591
+    },
+    "summarized": {
+      "at": "2026-12-07T00:15:01.652Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-07T00:15:01.653Z"
+    },
+    "published": {
+      "at": "2026-12-07T00:15:01.668Z",
+      "path": "content/posts/demiliani-com/17748.md"
+    }
+  },
+  "input_hash": "2026-12-06T15:21:33.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2aa53cb7da522be4273a703722c8fbe1310038584c0330b949c1c9a720ffbd88"
+}

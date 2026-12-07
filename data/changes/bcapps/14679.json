@@ -1,0 +1,72 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14679,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14679",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-06T07:26:24Z",
+  "merge_commit_sha": "9a5c7e7e621d475c5ac8d39c1644a4e50cdb2967",
+  "author": "sanjmaurya",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "[29.x][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with \"International Standard Code\" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - CopyInitila commit",
+  "body_hash": "9a18e648e153e4fa4357e0b1f1823477f91ded8e0cd52345c845052ab8ef3490",
+  "fixes_issues": [],
+  "work_items": [
+    661265
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/PEPPOL/App/src/Common/PEPPOL30Impl.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/Test/src/PEPPOL30ManagementTests.Codeunit.al",
+      "status": "modified",
+      "additions": 138,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 141,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679",
+    "objects": [
+      {
+        "path": "src/Apps/W1/PEPPOL/App/src/Common/PEPPOL30Impl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/37201",
+        "type": "codeunit",
+        "id": 37201,
+        "name": "PEPPOL30 Impl.",
+        "app": "PEPPOL",
+        "cc": "w1",
+        "page": "codeunit/37201"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "PEPPOL"
+  ]
+}

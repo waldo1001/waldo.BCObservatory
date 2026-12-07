@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14894",
+  "number": 14894,
+  "title": "[SOA] Rename Contextual intelligence setup heading to Business Skills",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Sales Order Agent setup page caption was renamed from 'Contextual intelligence (preview)' to 'Business Skills (preview)' to align with the feature naming.",
+  "key_points": [
+    "Setup page heading changed to reflect the Business Skills capability",
+    "Preview qualifier remains in place",
+    "No behavior or schema changes",
+    "Caption-only modification affecting translations",
+    "All existing settings and functionality preserved"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": "Rename the Sales Order Agent setup section from Contextual intelligence (preview) to Business Skills (preview) to match the capability it configures.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003647,
+    "changes_in_call": 1
+  }
+}

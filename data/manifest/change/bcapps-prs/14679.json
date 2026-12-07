@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/14679",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with \"International Standard Code\" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - CopyInitila commit",
+  "url": "https://github.com/microsoft/BCApps/pull/14679",
+  "published_at": "2026-12-06T07:26:24Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-07T00:14:20.660Z"
+    },
+    "fetched": {
+      "at": "2026-12-07T00:15:05.093Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-07T00:15:12.473Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003794
+    },
+    "linked": {
+      "at": "2026-12-07T00:15:12.712Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "4e6a307ce8a2e8c5a28f8f0c4c2c7d561f4fe679"
+    },
+    "published": {
+      "at": "2026-12-07T00:15:12.718Z",
+      "path": "content/changes/bcapps/14679.md"
+    }
+  },
+  "input_hash": "9a5c7e7e621d475c5ac8d39c1644a4e50cdb2967:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14679,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "9a5c7e7e621d475c5ac8d39c1644a4e50cdb2967",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "all e subscription billing posting or previewing a contract renewal sales order fails with international standard code error when e invoicing peppol xrechnung is active in the german version copyinitila commit"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4c6a84007cf97372cf9871f6b6ca13922366b18d1601492c77c6a64241f1b554"
+}

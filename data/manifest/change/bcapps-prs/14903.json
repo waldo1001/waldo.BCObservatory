@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/14903",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.",
+  "url": "https://github.com/microsoft/BCApps/pull/14903",
+  "published_at": "2026-12-06T15:36:44Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-07T00:14:20.660Z"
+    },
+    "fetched": {
+      "at": "2026-12-07T00:14:47.705Z",
+      "change_class": "code",
+      "files": 25,
+      "al": 24,
+      "objects": 22,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-07T00:14:56.719Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004856
+    },
+    "linked": {
+      "at": "2026-12-07T00:14:56.987Z",
+      "objects": 22,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-07T00:14:56.996Z",
+      "path": "content/changes/bcapps/14903.md"
+    }
+  },
+  "input_hash": "c1dbf69e91d8fe85ee8449bf9ff457c51c6fed4a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14903,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c1dbf69e91d8fe85ee8449bf9ff457c51c6fed4a",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "master unit cost lcy is recalculated incorrectly after adjusting vat amount from statistics when prices including vat is enabled"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "16d55c0c2140dfb64f60a1aa1b850b041aa583dc953afa34111d9a33f224a745"
+}

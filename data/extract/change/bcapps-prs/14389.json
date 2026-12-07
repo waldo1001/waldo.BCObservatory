@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14389",
+  "number": 14389,
+  "title": "[Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent now supports travel request approvals, allowing vendors to manage approval workflows for travel requests through new APIs and approval management features.",
+  "key_points": [
+    "New Travel Request Approvals workflow for vendors in Expense Agent",
+    "Adds Travel Requests API endpoint for approval management",
+    "Implements approval logic and event handling in Travel Request Approval codeunit",
+    "Extends Expense Spend Request and Expense User with approval-related fields",
+    "Includes new delegation report and comprehensive test coverage"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Introduces Travel Request Approvals functionality for Expense Agent Vendor.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003928,
+    "changes_in_call": 1
+  }
+}

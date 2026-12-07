@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14389",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals",
+  "url": "https://github.com/microsoft/BCApps/pull/14389",
+  "published_at": "2026-12-06T18:31:00Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-07T00:14:20.660Z"
+    },
+    "fetched": {
+      "at": "2026-12-07T00:14:47.232Z",
+      "change_class": "code",
+      "files": 13,
+      "al": 9,
+      "objects": 8,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-07T00:14:52.452Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003928
+    },
+    "linked": {
+      "at": "2026-12-07T00:14:52.697Z",
+      "objects": 8,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-07T00:14:52.862Z",
+      "path": "content/changes/bcapps/14389.md"
+    }
+  },
+  "input_hash": "0b0967f5df44a3e0a6d0a92aff5ebc95029d06e6:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14389,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0b0967f5df44a3e0a6d0a92aff5ebc95029d06e6",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "slice 641538 expense agent vendor travel request approvals"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0fe091c6b7f3216b049bfa26d272c62f8454c5ef8648b089a5406471937dd080"
+}

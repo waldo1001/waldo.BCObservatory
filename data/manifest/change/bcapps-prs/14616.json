@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14616",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MCP] Repair orphaned configuration tools during upgrade",
+  "url": "https://github.com/microsoft/BCApps/pull/14616",
+  "published_at": "2026-12-06T09:09:22Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-07T00:14:20.660Z"
+    },
+    "fetched": {
+      "at": "2026-12-07T00:15:07.393Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-07T00:15:13.749Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003192
+    },
+    "linked": {
+      "at": "2026-12-07T00:15:13.968Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-07T00:15:13.975Z",
+      "path": "content/changes/bcapps/14616.md"
+    }
+  },
+  "input_hash": "9db35101df38f5c4b311fabc28927e10c0393297:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14616,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9db35101df38f5c4b311fabc28927e10c0393297",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "mcp repair orphaned configuration tools during upgrade"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d30ccf93be4da56a80c96349f31a8f27cf28775045827719e6ef34adbb13e6fe"
+}
