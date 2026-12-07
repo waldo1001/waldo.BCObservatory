@@ -476,6 +476,7 @@ blogs; all videos newest-first.
 | **M62 Resource counts** | one unlinked `Obs.Resource` event per page an MCP answer points to, `other` for paths not in the index, notice in five places, KQL in the RUNBOOK, MCP 0.14.0 (`docs/specs/mcp-resource-counts.md`, D127, shipped 2026-10-30) | half a day | none: no model |
 | **M63 Light marketplace** | `site/public/marketplace.json` on Pages, one `git-subdir` entry for `plugin/`; INSTALL.md, both READMEs and the MCP page give the address; clean-up note for the old 1 GB clones (D128, built 2026-11-05) | hours | none: no model |
 | **M64 Procedures after the var block** | the extractor reads procedures and triggers out of a `#if` region that follows the global variables (55 in BC29, 41 obsolete, 9 events), `EXTRACTOR_VERSION` 5, timelines stamp takes the extractor, one catch-up run of the code pillar (`docs/specs/extract-procedures-after-var.md`, D131, shipped 2026-11-30) | hours | none: no model |
+| **M65 Side checks go to the Observatory** | skill triggers and order for BC side checks inside larger tasks, the D123 hook also before the Learn MCP's search (silent after a `bc_` call), a retry hint on meaning-only search answers, one more eval case (D133, shipped 2026-12-07, MCP 0.15.2, plugin 0.12.0) | hours | none: no model, the eval case is not run |
 | **v0.2+** | evidence chips + review-badge UI, 30-vNext, older versions as diffs back to 23/15, Jarvis budget handshake (shared intent file), static embeddings (model2vec potion-8M), MAYBE blogs | ongoing | per-version gating |
 
 ## 6. Verification

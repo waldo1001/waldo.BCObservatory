@@ -1,6 +1,6 @@
 # BC Observatory plugin for Claude Code and GitHub Copilot CLI
 
-Plugin `bc-observatory` 0.11.0, with the `bc-observatory` MCP server 0.15.1. Install:
+Plugin `bc-observatory` 0.12.0, with the `bc-observatory` MCP server 0.15.2. Install:
 
 ```bash
 claude plugin marketplace add https://waldo1001.github.io/waldo.BCObservatory/marketplace.json   # Claude Code, step 1: the marketplace (a 1 KB file on the site)
@@ -59,16 +59,23 @@ yourself needs changing.
 ## A reminder before web search
 
 Claude Code only. With many MCP servers connected, the agent sees the observatory's tools by name only and often reaches
-for web search instead. The plugin's `hooks/hooks.json` runs `hooks/bc-first.mjs` before every `WebSearch` and
-`WebFetch`; when the query is about Business Central, it adds this to the agent's context:
+for web search, or for the Learn MCP's search, instead. The plugin's `hooks/hooks.json` runs `hooks/bc-first.mjs` before
+every `WebSearch`, `WebFetch` and Learn MCP `microsoft_docs_search` (under any server name, the plugin's own or one you
+installed yourself); when the query is about Business Central, it adds this to the agent's context:
 
 > This looks like a Business Central question. The bc-observatory MCP server is connected and answers these with
 > evidence: call bc_search first (bc_whats_new for what is new, bc_get_object for one AL object). If its tools are
 > deferred, load them with ToolSearch "bc-observatory": deferred means available, not missing. Use the web only for
 > what the Observatory has no answer to, and say so.
 
-It never blocks the search, writes nothing and calls no network. A fetch of a Learn page or an observatory page gets no
-reminder. Turn it off with `BC_OBSERVATORY_HOOK=0` in Claude Code's environment (the `env` block of `settings.json`).
+Before a Learn search the nudge says the same with one more sentence: read a Learn page the Observatory points to with
+`microsoft_docs_fetch`, and search Learn only when the Observatory had no answer (one retry with the exact object name
+or a keyword first). A Learn search after the session already called a `bc_` tool is a legitimate fallback and gets no
+nudge: the hook reads the session transcript (read-only) to see that.
+
+It never blocks the search, writes nothing and calls no network. A fetch of a Learn page (`microsoft_docs_fetch`), a
+Learn code sample search (`microsoft_code_sample_search`) or an observatory page gets no reminder. Turn it off with
+`BC_OBSERVATORY_HOOK=0` in Claude Code's environment (the `env` block of `settings.json`).
 
 ## Privacy
 

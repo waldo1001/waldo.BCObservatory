@@ -1530,3 +1530,37 @@ Numbered, append-only. Each entry: decision, why, consequence. See `docs/PLAN.md
   back in this change exactly as the nightly of 2026-11-29 wrote it (the vault is on the Mini, so the cause was read
   from the code, D120's own note on yzhums titles and the cross-link diff, and reproduced in a test, not on the real
   post); the next nightly re-renders it with its cross-links. Tests in `tests/unit/blog-posts.test.ts`.
+- **D133 A Business Central side check goes to the Observatory first, also before a Learn search (2026-12-07, M65, MCP 0.15.2, plugin 0.12.0).**
+  Extends D108 and D123. In a real consulting session (a customer mail about the standard configuration package
+  Automation API and S2S authentication with Entra on-premises) the agent did not use `bcobs-lookup` and went to the
+  Learn MCP's `microsoft_docs_search`; the owner had to ask why before it called `bc_search`. The Business Central
+  facts were a side check inside a larger task (judge a proposal), so neither the skill description nor the D123 hook,
+  which matched only WebSearch and WebFetch, covered the path. A first `bc_search` for "configurationPackages
+  automation API import apply" answered "No keyword match ... by meaning only" and the hit that mattered (Codeunit
+  5433 "Automation - Apply RSPackage") only came with a second query by exact name; an agent reading the first answer
+  can conclude the Observatory has nothing. Now: `bcobs-lookup` triggers on side checks, standard APIs and web
+  services, authentication, configuration packages and RapidStart, "is this standard"; its body fixes the order
+  (Observatory, then Learn only to read a page the Observatory points to, then Learn search or the web only when the
+  Observatory has no answer) and the retry rule; the other three skills and the server instructions say the same where
+  it applies. The hook also matches `mcp__.*__microsoft_docs_search` (the plugin's own Learn server and a Learn MCP
+  installed under another name) with its own nudge; `microsoft_docs_fetch` and `microsoft_code_sample_search` stay out,
+  so reading a page the Observatory pointed to is frictionless. D123 rejected state to deny a search; this does not
+  deny anything, but a Learn search after the session already called a `bc_` tool is a legitimate fallback, so the
+  hook reads the session transcript (`transcript_path`, read-only) and stays silent then; no transcript means it
+  nudges. A web search is nudged either way. A meaning-only `bc_search` answer ends with `RETRY_HINT` (exact name or
+  a keyword before concluding no hit). `RapidStart` and `configuration package` count as Business Central words.
+  Measured on 2026-12-07 with the new eval case `plugin/evals/side-check-customer-mail` (a customer mail whose
+  proposal rests on the configuration package Automation API and S2S authentication; same tools, same prompt, three
+  runs per arm, `--mocks off`, `--ablation none`). Plugin 0.12.0 (this change): 3 of 3 runs loaded `bcobs-lookup`,
+  searched the Observatory first and used the Learn MCP only to fetch pages (no Learn search, no web call). Plugin
+  0.11.0 (`origin/main`): 0 of 3; every run asked ToolSearch for the two Learn tools only, called
+  `microsoft_docs_search` and never loaded the skill or a `bc_` tool, which is the failure of the original session
+  (the D123 hook matched only WebSearch and WebFetch, so it did not see that path). Without any plugin the agent
+  used WebFetch and WebSearch. In both arms the observatory server showed `pending` at init and the `bc_` tools were
+  deferred, so the old plugin's agent chose not to load them. Limits: three runs per arm; the skill's own example
+  (`Automation - Apply RSPackage`) was the first query in every run, so the case does not test the retry rule; no run
+  searched Learn, so the new hook nudge was not exercised (its tests are unit tests, plus a check of the transcript
+  rule against 1,528 real transcripts); the LLM grader `observatory-first` still flips on an identical sequence now
+  and then, the regex graders carry the result. A first LLM grader for "no Learn search" flipped the same way and is
+  now a regex. Rejected: nudging every Learn search (noise on Azure questions); a hint on the answer's first line (tests pin
+  it). MCP 0.15.2, plugin 0.12.0.
