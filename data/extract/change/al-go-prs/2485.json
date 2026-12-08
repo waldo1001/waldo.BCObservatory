@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2485",
+  "number": 2485,
+  "title": "Recognize Application Test Library dependencies",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "AL-Go now recognizes the Application Test Library as a test dependency, automatically placing apps in test folders and installing the required test toolkit.",
+  "key_points": [
+    "Application Test Library is now detected as a valid test dependency",
+    "Apps with this dependency are correctly placed in testFolders",
+    "Test toolkit is automatically installed when needed",
+    "New regression tests added to verify the detection for both new and existing test libraries",
+    "Fixes issue #2480 related to test dependency recognition"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": "Recognize Application Test Library as a test dependency, so AL-Go puts the app in testFolders and installs the required test toolkit automatically.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00358,
+    "changes_in_call": 1
+  }
+}

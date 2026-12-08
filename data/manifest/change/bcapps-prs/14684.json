@@ -6,10 +6,35 @@
   "title": "[main] bug 661269 - Add Acknowledgement Code field to Posted Wdrl Cash Document report",
   "url": "https://github.com/microsoft/BCApps/pull/14684",
   "published_at": "2026-12-07T12:29:30Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:14:29.288Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:14:35.756Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003992
+    },
+    "linked": {
+      "at": "2026-12-08T00:14:36.007Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-08T00:14:36.013Z",
+      "path": "content/changes/bcapps/14684.md"
     }
   },
   "input_hash": "a75971fa842c165ae1813027159d66adaa3d6bcf:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 661269 add acknowledgement code field to posted wdrl cash document report"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c5693987ba094a0cefb8db1824eb49ec746e93b3ef4d9ea27d6bbcb57265ef41"
 }

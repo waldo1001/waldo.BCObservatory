@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/12494",
+  "number": 12494,
+  "title": "[Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed deferral amount sign calculation for negative billing lines in subscription contracts. Negative lines now generate correct offsetting deferrals and post the right revenue or cost amounts.",
+  "key_points": [
+    "Deferral sign now follows line quantity and document type only, eliminating dual sign application",
+    "Unit prices and direct unit costs are always unsigned; quantity carries the sign",
+    "Credit memo lines with negative quantities now have positive unit prices (changed behavior)",
+    "Extend Contract page validation prevents negative quantities",
+    "Posted documents and existing deferrals remain unchanged"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005011,
+    "changes_in_call": 1
+  }
+}

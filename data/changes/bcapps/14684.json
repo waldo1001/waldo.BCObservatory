@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14684,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14684",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-07T12:29:30Z",
+  "merge_commit_sha": "a75971fa842c165ae1813027159d66adaa3d6bcf",
+  "author": "DavidHolusa",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug 661269 - Add Acknowledgement Code field to Posted Wdrl Cash Document report",
+  "body_hash": "12d97e5d18f24a140dae619f86ce7f49f45575434ab460632a14ebca42bf9da7",
+  "fixes_issues": [],
+  "work_items": [
+    661269
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/CashDeskLocalization/app/Src/Reports/PostedWdrlCashDocument.rdl",
+      "status": "modified",
+      "additions": 49,
+      "deletions": 149,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/CZ/CashDeskLocalization/app/Src/Reports/PostedWdrlCashDocumentCZP.Report.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 54,
+    "deletions": 150,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/CashDeskLocalization/app/Src/Reports/PostedWdrlCashDocumentCZP.Report.al",
+        "status": "modified",
+        "key": "report/11737",
+        "type": "report",
+        "id": 11737,
+        "name": "Posted Wdrl. Cash Document CZP",
+        "app": "CashDeskLocalization",
+        "cc": "cz",
+        "page": "report/11737-cz"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "CashDeskLocalization"
+  ]
+}

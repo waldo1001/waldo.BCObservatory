@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-check-session",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:44:25.672Z",
+      "at": "2026-12-08T00:14:12.199Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.003414
+      "objects": 2,
+      "cost_usd": 0.003914
     },
     "summarized": {
-      "at": "2026-10-06T19:44:27.484Z",
+      "at": "2026-12-08T00:14:12.200Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:44:27.485Z",
+      "at": "2026-12-08T00:14:12.201Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:44:27.486Z",
+      "at": "2026-12-08T00:14:12.202Z",
       "page": false
     }
   },
@@ -56,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "29e051d0078d4c7de55be284784e6c9f5cbf575c"
+  "output_hash": "83f77a12fe8fd45154ec34e9543b6a5aebaf8539c61db8078d4626f601e8e56c"
 }

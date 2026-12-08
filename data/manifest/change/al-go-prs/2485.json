@@ -6,7 +6,7 @@
   "title": "Recognize Application Test Library dependencies",
   "url": "https://github.com/microsoft/AL-Go/pull/2485",
   "published_at": "2026-12-07T13:35:57Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 0,
       "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-08T00:14:12.211Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00358
+    },
+    "linked": {
+      "at": "2026-12-08T00:14:12.212Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-08T00:14:12.218Z",
+      "path": "content/changes/al-go/2485.md"
     }
   },
   "input_hash": "beb7028d7cc724338625d8889e38f9f2980ba58f:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8d8cb65c2d20c19ce685c9c760d424299fef2a3dc970a09f136c9327256fae03"
+  "output_hash": "1865ef121faedfb8c0a814014bcdcf88d2d374a22d43549c395799af051a2a61"
 }

@@ -1,17 +1,19 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-events-example.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-example",
-  "title": "Event example",
-  "blob": "9a5d57ae4dcb727c118be533f30cb2829bc794a9",
-  "summary": "Events in Business Central enable loosely coupled communication between components. Publishers define events, pages raise them, and subscribers listen and react to event notifications with custom logic.",
+  "title": "AL Event Example in Business Central",
+  "blob": "a3570b7525a531463f4a9690a0bf641adc258f23",
+  "summary": "AL Event Example in Business Central demonstrates how to publish, raise, and subscribe to integration events using a customer address validation example. It shows how to prevent invalid data entry through event-driven logic.",
   "systems": [
     "development"
   ],
   "topics": [
     "events",
-    "event publishing",
+    "integration events",
     "event subscribers",
-    "event raising"
+    "al development",
+    "customer card",
+    "validation"
   ],
   "objects": [
     {
@@ -19,15 +21,26 @@
       "name": "MyPublishers"
     },
     {
+      "type": "other",
+      "name": "MyCustomerExt"
+    },
+    {
+      "type": "codeunit",
+      "name": "MySubscribers"
+    },
+    {
       "type": "page",
       "name": "Customer Card"
     }
   ],
   "features": [
-    "event publishing",
-    "event subscribers",
     "integration events",
-    "business events"
+    "event publishing",
+    "event raising",
+    "event subscribers",
+    "event binding",
+    "address validation",
+    "message display"
   ],
   "versions": [],
   "parts": 1,
@@ -36,8 +49,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005573,
-      "pages_in_call": 8
+      "cost_usd": 0.008061,
+      "pages_in_call": 1
     }
   ]
 }

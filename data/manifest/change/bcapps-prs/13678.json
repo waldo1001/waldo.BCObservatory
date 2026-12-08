@@ -6,10 +6,35 @@
   "title": "[Shopify] Set the shop before looking up payment terms for a customer created from a company",
   "url": "https://github.com/microsoft/BCApps/pull/13678",
   "published_at": "2026-12-07T12:22:18Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:14:45.606Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:14:52.013Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003923
+    },
+    "linked": {
+      "at": "2026-12-08T00:14:52.287Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-08T00:14:52.296Z",
+      "path": "content/changes/bcapps/13678.md"
     }
   },
   "input_hash": "0f1c2a6c92e759093ccf4c39c10ec5be67ded705:c1",
@@ -31,5 +56,8 @@
     ],
     "community_contribution": true,
     "title_key": "shopify set the shop before looking up payment terms for a customer created from a company"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b268df7c18f1989baddff5162e7012a6e0d539fe1bc16010a3b380e771874803"
 }

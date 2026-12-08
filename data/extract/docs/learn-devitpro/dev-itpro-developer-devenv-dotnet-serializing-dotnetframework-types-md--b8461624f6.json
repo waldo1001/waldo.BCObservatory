@@ -1,36 +1,42 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types",
-  "title": "Serializing .NET framework types",
-  "blob": "5e17c5d4e2e8fab234168919396283056b2622dc",
-  "summary": "Serializing .NET framework types explains how to make .NET objects serializable for communication between Business Central client and server using SerializableAttribute or ISerializable interface.",
+  "title": "Serialize .NET Framework Types for Legacy Clients",
+  "blob": "071dc907db6115505aedb466621a4e7a7f92a532",
+  "summary": "Historical guidance on serializing .NET Framework types for the legacy Windows client, which was removed in Business Central version 15.0. Current .NET interoperability is server-side only for on-premises deployments.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
     ".net interoperability",
     "serialization",
-    "dotnet",
-    "client-server communication",
-    "type conversion"
+    "legacy client",
+    "windows client",
+    "dotnet variables",
+    "binary formatter"
   ],
   "objects": [],
   "features": [
-    "basic serialization",
-    "custom serialization",
     "SerializableAttribute",
     "ISerializable interface",
-    "NonSerializedAttribute"
+    "NonSerializedAttribute",
+    "GetObjectData method",
+    "SerializationInfo",
+    "StreamingContext"
   ],
-  "versions": [],
+  "versions": [
+    "version 15.0",
+    "2019 release wave 2"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005156,
-      "pages_in_call": 8
+      "cost_usd": 0.009862,
+      "pages_in_call": 1
     }
   ]
 }

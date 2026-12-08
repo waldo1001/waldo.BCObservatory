@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:24.990Z",
-      "blob": "15e6680345449f9bc9eae85ff6d769ef4d0ddf73",
-      "words": 581,
+      "at": "2026-12-08T00:14:17.411Z",
+      "blob": "fba5135be18e523ad9fe1576fa9b55de1aceadc4",
+      "words": 580,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:10:08.856Z",
+      "at": "2026-12-08T00:14:30.596Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.01311
+      "cost_usd": 0.004432
     },
     "summarized": {
-      "at": "2026-10-06T18:10:16.998Z",
+      "at": "2026-12-08T00:14:30.598Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:10:16.999Z",
+      "at": "2026-12-08T00:14:30.599Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:10:17.000Z",
+      "at": "2026-12-08T00:14:30.601Z",
       "page": false
     }
   },
@@ -50,7 +50,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 581,
+    "words": 580,
     "identifiers": [
       "ControlAddInExport",
       "ApplicationVisible",
@@ -61,5 +61,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "cf0555762de76e19de18f657747ec088414e0c435aae694a7a0a26206be4f1c2"
+  "output_hash": "321d68538ae8478ac848799115c0f120eaf058073a267d60d08fd7e73157bc97"
 }

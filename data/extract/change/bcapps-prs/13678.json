@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/13678",
+  "number": 13678,
+  "title": "[Shopify] Set the shop before looking up payment terms for a customer created from a company",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify customer creation from companies now correctly applies payment terms by setting the shop code during lookup, matching the behavior of customer updates.",
+  "key_points": [
+    "Payment terms lookup for Shopify customers created from companies now uses the correct shop code filter",
+    "Create path now calls SetShop before lookup to match the update path behavior",
+    "Fixes missing payment terms when syncing B2B Shopify companies with auto-create enabled",
+    "Test updated to use the shop's code for payment terms instead of blank shop code",
+    "No data model, API, or upgrade changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "The create path now sets the shop before the lookup, as the update path does.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003923,
+    "changes_in_call": 1
+  }
+}

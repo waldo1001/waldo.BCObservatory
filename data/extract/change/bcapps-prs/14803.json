@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14803",
+  "number": 14803,
+  "title": "[Master]-Adjust Cost - Item Entries fails with \"Production Blocked is Output\" error when creating a Rounding adjustment for existing output entries",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Manufacturing journal posting no longer fails with a \"Production Blocked is Output\" error when creating rounding adjustments for existing output entries.",
+  "key_points": [
+    "Fixes incorrect handling of production blocked status during rounding adjustments",
+    "Affects manufacturing item journal posting logic",
+    "Includes test coverage for the specific scenario",
+    "Resolves blocker in cost adjustment workflow"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003092,
+    "changes_in_call": 1
+  }
+}

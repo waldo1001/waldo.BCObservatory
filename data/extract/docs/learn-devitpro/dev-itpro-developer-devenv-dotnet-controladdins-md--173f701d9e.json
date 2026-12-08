@@ -2,26 +2,26 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-dotnet-controladdins.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins",
   "title": ".NET control add-ins",
-  "blob": "15e6680345449f9bc9eae85ff6d769ef4d0ddf73",
-  "summary": ".NET control add-ins allow on-premises Business Central to use existing .NET and JavaScript control add-ins through AL interoperability by declaring the assembly, type, and class information.",
+  "blob": "fba5135be18e523ad9fe1576fa9b55de1aceadc4",
+  "summary": ".NET control add-ins allow using existing .NET and JavaScript control add-ins in Business Central on-premises through AL interoperability, though conversion to native AL control add-ins is recommended for cloud support.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
-    "control add-ins",
     ".net interoperability",
-    "javascript",
-    "assembly",
-    "al language"
+    "control add-ins",
+    "al language",
+    "assembly integration",
+    "on-premises"
   ],
   "objects": [],
   "features": [
-    "Assembly declaration",
-    "ControlAddInExport attribute",
+    ".NET control add-in declaration",
     "ApplicationVisible attribute",
-    "type declarations",
-    ".NET control add-in usage"
+    "ControlAddInExport attribute",
+    "Assembly probing paths",
+    "AL Language interoperability"
   ],
   "versions": [],
   "parts": 1,
@@ -30,8 +30,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01311,
-      "pages_in_call": 4
+      "cost_usd": 0.004432,
+      "pages_in_call": 1
     }
   ]
 }

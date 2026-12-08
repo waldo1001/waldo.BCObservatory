@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Serializing .NET framework types",
+  "title": "Serialize .NET Framework Types for Legacy Clients",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.426Z",
-      "blob": "5e17c5d4e2e8fab234168919396283056b2622dc",
-      "words": 822,
+      "at": "2026-12-08T00:14:26.153Z",
+      "blob": "071dc907db6115505aedb466621a4e7a7f92a532",
+      "words": 821,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:33:05.523Z",
+      "at": "2026-12-08T00:14:36.021Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005156
+      "cost_usd": 0.009862
     },
     "summarized": {
-      "at": "2026-10-06T19:33:26.427Z",
+      "at": "2026-12-08T00:14:36.022Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:33:26.428Z",
+      "at": "2026-12-08T00:14:36.023Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:33:26.430Z",
+      "at": "2026-12-08T00:14:36.024Z",
       "page": false
     }
   },
@@ -44,17 +44,31 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types.md",
-    "description": "How to serialize .NET framework types",
-    "ms_date": "2021-04-01",
+    "description": "Review historical .NET Framework serialization for the Windows client, including serializable types, custom serialization, and server-side assignment.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 822,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 821,
+    "identifiers": [
+      "DotNet",
+      "BinaryFormatter",
+      "PlatformNotSupportedException",
+      "NonSerializedAttribute",
+      "SerializationException",
+      "ISerializable",
+      "GetObjectData",
+      "SerializationInfo",
+      "StreamingContext",
+      "SerializationSample",
+      "OnRun",
+      "ServerObject",
+      "ClientObject"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5f8931d681669f280041148c4f292f01e9154cf817c69b40f7e7055503f6d854"
+  "output_hash": "17e1ce32f32ddbfd370e011a4a71a0989a6bfab99b16af05ae5cc9a41eddbd5c"
 }

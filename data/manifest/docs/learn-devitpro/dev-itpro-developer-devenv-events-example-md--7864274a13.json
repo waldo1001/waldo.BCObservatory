@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Event example",
+  "title": "AL Event Example in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-example",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.340Z",
-      "blob": "9a5d57ae4dcb727c118be533f30cb2829bc794a9",
-      "words": 162,
+      "at": "2026-12-08T00:14:37.673Z",
+      "blob": "a3570b7525a531463f4a9690a0bf641adc258f23",
+      "words": 215,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:04.989Z",
+      "at": "2026-12-08T00:14:48.176Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 2,
-      "cost_usd": 0.005573
+      "objects": 4,
+      "cost_usd": 0.008061
     },
     "summarized": {
-      "at": "2026-10-06T19:38:06.728Z",
+      "at": "2026-12-08T00:14:48.178Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:06.729Z",
+      "at": "2026-12-08T00:14:48.179Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:06.730Z",
+      "at": "2026-12-08T00:14:48.180Z",
       "page": false
     }
   },
@@ -44,17 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-events-example.md",
-    "description": "This article shows a simple example of how to use events in Business Central.",
-    "ms_date": "2021-04-01",
+    "description": "Learn how to publish, raise, and subscribe to an AL integration event in Business Central to display a message when a customer address contains a plus sign.",
+    "ms_date": "2026-11-30",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 162,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 215,
+    "identifiers": [
+      "EventSubscriberInstance",
+      "BindSubscription"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "56b8d8b2669a7d7ea81ea10e41538ceae98904336b96270b097be45e69ad4a8e"
+  "output_hash": "a9ffa8c7809c3074b1b2ad473406d13baeb89d2725d0cb82c70800f6223bc36d"
 }

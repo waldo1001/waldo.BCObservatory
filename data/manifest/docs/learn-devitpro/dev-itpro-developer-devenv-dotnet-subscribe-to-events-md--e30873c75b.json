@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Subscribing to Events in a .NET Framework Type",
+  "title": "Subscribe to .NET Events from AL On-Premises",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-subscribe-to-events",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.430Z",
-      "blob": "e1c3db0b11c9808d11432458115dc7426dae6906",
-      "words": 198,
+      "at": "2026-12-08T00:14:37.683Z",
+      "blob": "49a084b5538b24ca065e92feb34703754b3831c0",
+      "words": 244,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:33:05.524Z",
+      "at": "2026-12-08T00:14:47.257Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.005156
+      "objects": 2,
+      "cost_usd": 0.003661
     },
     "summarized": {
-      "at": "2026-10-06T19:33:26.431Z",
+      "at": "2026-12-08T00:14:47.259Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:33:26.432Z",
+      "at": "2026-12-08T00:14:47.261Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:33:26.433Z",
+      "at": "2026-12-08T00:14:47.262Z",
       "page": false
     }
   },
@@ -44,19 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-dotnet-subscribe-to-events.md",
-    "description": "How to subscribe to event in a .NET Framework Type",
-    "ms_date": "2021-04-01",
+    "description": "Learn how to subscribe to .NET events from AL in Business Central on-premises by using global DotNet variables, WithEvents, and an asynchronous timer.",
+    "ms_date": "2026-11-30",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 198,
+    "ai_usage": "ai-assisted",
+    "words": 244,
     "identifiers": [
+      "DotNet",
       "WithEvents"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c58a5d7a9264962a56c5abf87a93a78e5c6638b04b79986c798b1143f6553e6d"
+  "output_hash": "86ee6d1fb5591faf40981d5fb0fe8d294778387d1f3fb672e1f41d4b71be2723"
 }

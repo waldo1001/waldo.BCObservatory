@@ -1,25 +1,38 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-dotnet-subscribe-to-events.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-subscribe-to-events",
-  "title": "Subscribing to Events in a .NET Framework Type",
-  "blob": "e1c3db0b11c9808d11432458115dc7426dae6906",
-  "summary": "Subscribing to events in .NET framework types shows how to handle events published by .NET types using DotNet variables with WithEvents attribute and trigger syntax in AL code.",
+  "title": "Subscribe to .NET Events from AL On-Premises",
+  "blob": "49a084b5538b24ca065e92feb34703754b3831c0",
+  "summary": "Subscribing to .NET events from AL in Business Central on-premises allows you to configure global DotNet variables to subscribe to events published by .NET types using the WithEvents attribute, with AL triggers handling the events.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
     ".net interoperability",
     "events",
-    "dotnet",
-    "event handling",
-    "triggers"
+    "al language",
+    "on-premises",
+    "dotnet variables",
+    "event handling"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "other",
+      "name": "System.Timers.Timer"
+    },
+    {
+      "type": "other",
+      "name": "System.Timers.ElapsedEventArgs"
+    }
+  ],
   "features": [
+    "DotNet variable subscription",
     "WithEvents attribute",
-    "event subscription",
     "event triggers",
-    "DotNet variables"
+    ".NET interoperability",
+    "on-premises configuration",
+    "event handlers"
   ],
   "versions": [],
   "parts": 1,
@@ -28,8 +41,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005156,
-      "pages_in_call": 8
+      "cost_usd": 0.003661,
+      "pages_in_call": 1
     }
   ]
 }

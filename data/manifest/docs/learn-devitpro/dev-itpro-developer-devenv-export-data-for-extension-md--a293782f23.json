@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Adding data for Extensions",
+  "title": "Adding Data for Business Central Extensions",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-data-for-extension",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:36.205Z",
-      "blob": "ee5994f40b9988708b06f5ee10276588e1a43de4",
-      "words": 526,
+      "at": "2026-12-08T00:14:58.574Z",
+      "blob": "614e87da9d1781749f22645fee37d5a13168020a",
+      "words": 649,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:21:55.712Z",
+      "at": "2026-12-08T00:15:09.387Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.00316
+      "objects": 1,
+      "cost_usd": 0.00427
     },
     "summarized": {
-      "at": "2026-10-06T19:21:57.408Z",
+      "at": "2026-12-08T00:15:09.388Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:21:57.409Z",
+      "at": "2026-12-08T00:15:09.389Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:21:57.410Z",
+      "at": "2026-12-08T00:15:09.391Z",
       "page": false
     }
   },
@@ -44,17 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-export-data-for-extension.md",
-    "description": "How you can add data such as permisisons, web services, and table data for an extension.",
-    "ms_date": "2021-04-01",
+    "description": "Add installation data to Business Central extensions. Define permission sets and package web services, data for shared tables, and legacy custom report layouts.",
+    "ms_date": "2026-12-04",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 526,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 649,
+    "identifiers": [
+      "PermissionSet",
+      "PermissionSetExtension"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d3b2c88c340d4d1f318d5fdff09c92ccca78bb273951fe0c20d21a90acedb433"
+  "output_hash": "7c26ce0f05c4750985a68ebbf8fb55ce9cd134def2a008e3e8df30dc86f52edf"
 }

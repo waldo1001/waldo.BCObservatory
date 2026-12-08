@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-develop-for-teams.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams",
   "title": "Developing for Microsoft Teams Integration",
-  "blob": "5c35dac78665aaa796fce2b45246cb5e57c17356",
-  "summary": "Development guide for integrating Business Central with Microsoft Teams including cards, card details, tabs, and customization using AL events and field groups.",
+  "blob": "6917f41d09786ee89905433e7620b32895645bc0",
+  "summary": "Developing for Microsoft Teams Integration describes how developers can customize Business Central data display in Teams through cards, card details, and tabs using AL code and APIs. Use this for extending Teams features, defining card fields, and embedding Business Central pages in Teams channels and chats.",
   "systems": [
     "integration",
     "development",
@@ -14,8 +14,9 @@
     "cards",
     "tabs",
     "al development",
-    "embedding",
-    "teams customization"
+    "graph api",
+    "field groups",
+    "web client"
   ],
   "objects": [],
   "features": [
@@ -24,7 +25,9 @@
     "Business Central tabs",
     "Brick field group",
     "Teams-specific events",
-    "Graph API integration"
+    "Graph API tabs",
+    "Teams search",
+    "share to teams"
   ],
   "versions": [],
   "parts": 1,
@@ -33,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004778,
-      "pages_in_call": 8
+      "cost_usd": 0.004475,
+      "pages_in_call": 1
     }
   ]
 }
