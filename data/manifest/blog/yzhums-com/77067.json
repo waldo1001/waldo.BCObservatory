@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/77067",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central Blog Series: Word Add-in",
+  "url": "https://yzhums.com/77067/",
+  "published_at": "2026-12-07T00:31:20.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:40.587Z",
+      "path": "vault:posts/yzhums-com/77067.md",
+      "words": 503
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:49.661Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.00574
+    },
+    "summarized": {
+      "at": "2026-12-08T00:13:49.662Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:49.663Z"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:49.669Z",
+      "path": "content/posts/yzhums-com/77067.md"
+    }
+  },
+  "input_hash": "2026-12-07T00:31:21.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5f66db5e7058626c006bf80a1675f37b296b93d2a1079ea1494ff822e461319c"
+}

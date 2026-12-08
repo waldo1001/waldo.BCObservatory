@@ -1,0 +1,71 @@
+{
+  "item_id": "blog/yzhums-com/77067",
+  "url": "https://yzhums.com/77067/",
+  "title": "Dynamics 365 Business Central Blog Series: Word Add-in",
+  "source": "yzhums-com",
+  "published_at": "2026-12-07T00:31:20.000Z",
+  "words": 503,
+  "summary": "A blog series covering Word add-in features for designing and customizing report layouts in Business Central, including improvements across versions BC25 through BC29 for metadata access, conditional visibility, design components, and report theming.",
+  "key_points": [
+    "Word add-in evolved through multiple releases with improved report design capabilities from BC25 to BC29",
+    "New features include data field picker, conditional visibility (Hide If Empty/False), and design components for layout customization",
+    "Support for accessing report and request metadata in Word layouts enables more complex report designs",
+    "Report theming, headers, footers, and company information dataitem features reduce dataset complexity",
+    "Layout subtypes can now be specified for Word layouts to organize different report variations"
+  ],
+  "systems": [
+    "reporting",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "word add-in",
+    "report layouts",
+    "document design",
+    "customization",
+    "theming",
+    "metadata",
+    "conditional visibility",
+    "data fields"
+  ],
+  "objects": [],
+  "features": [
+    "Word add-in for report layouts",
+    "Data field picker",
+    "Conditional visibility (Hide If Empty/False)",
+    "Report metadata access",
+    "Design components",
+    "Report themes and branding",
+    "Layout subtypes",
+    "Company information dataitem"
+  ],
+  "versions": [
+    "BC25",
+    "BC26",
+    "BC27",
+    "BC29"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Access report and request metadata in Word layouts",
+      "why_it_matters": "Enables designers to access deeper data context when creating report layouts, supporting more sophisticated report designs"
+    },
+    {
+      "text": "Add data fields to report layouts using Word add-in (new data picker)",
+      "why_it_matters": "Simplifies the process of selecting and inserting data fields into reports, improving designer productivity"
+    },
+    {
+      "text": "Reduce complexity of report datasets (Company information dataitem in Word layouts)",
+      "why_it_matters": "Provides a dedicated company information component, streamlining how common company data is handled in reports"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00574,
+    "posts_in_call": 1
+  }
+}

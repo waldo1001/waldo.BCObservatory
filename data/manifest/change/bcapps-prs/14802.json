@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14802",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.",
+  "url": "https://github.com/microsoft/BCApps/pull/14802",
+  "published_at": "2026-12-07T10:08:00Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "52950486c420666fef4532643b85e685d37045e0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14802,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "52950486c420666fef4532643b85e685d37045e0",
+    "author": "BardurKnudsen",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 661109 expense agent concurrent expense api creates deadlock on expense rule violation pre insert applyrule false true writes violations under blank expense no"
+  }
+}

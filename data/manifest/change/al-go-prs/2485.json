@@ -1,0 +1,41 @@
+{
+  "id": "change/al-go-prs/2485",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Recognize Application Test Library dependencies",
+  "url": "https://github.com/microsoft/AL-Go/pull/2485",
+  "published_at": "2026-12-07T13:35:57Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:14:01.860Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
+    }
+  },
+  "input_hash": "beb7028d7cc724338625d8889e38f9f2980ba58f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2485,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "beb7028d7cc724338625d8889e38f9f2980ba58f",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "recognize application test library dependencies"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8d8cb65c2d20c19ce685c9c760d424299fef2a3dc970a09f136c9327256fae03"
+}

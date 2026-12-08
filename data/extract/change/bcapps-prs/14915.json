@@ -1,0 +1,39 @@
+{
+  "item_id": "change/bcapps-prs/14915",
+  "number": 14915,
+  "title": "[Main] - Bug 661937: Deprecate unused Expense Agent setup settings",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Unused prepayment, cash advance, and transaction grouping settings in Expense Agent Setup are hidden and marked pending obsolete, with telemetry for grouping uptake removed.",
+  "key_points": [
+    "Page and table fields for unused prepayment/cash advance and grouping settings are hidden from users",
+    "API fields and objects marked as pending obsolete in preparation for future removal",
+    "Default value assignments and demo data initialization for these settings removed",
+    "Grouping uptake telemetry removed from the system",
+    "Database values retained until schema cleanup in a future release"
+  ],
+  "change_kind": "obsoletion",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [
+    {
+      "object": "Expense Agent Setup",
+      "member": "prepayment and cash advance settings, transaction grouping settings",
+      "replacement": null
+    }
+  ],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Hide the unused prepayment/cash advance and transaction grouping settings from Expense Management Setup.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004173,
+    "changes_in_call": 1
+  }
+}

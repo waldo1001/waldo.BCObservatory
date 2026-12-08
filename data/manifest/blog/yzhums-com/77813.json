@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/77813",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)",
+  "url": "https://yzhums.com/77813/",
+  "published_at": "2026-12-07T23:38:54.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:27.536Z",
+      "path": "vault:posts/yzhums-com/77813.md",
+      "words": 281
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:36.499Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.003869
+    },
+    "summarized": {
+      "at": "2026-12-08T00:13:36.500Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:36.501Z"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:36.648Z",
+      "path": "content/posts/yzhums-com/77813.md"
+    }
+  },
+  "input_hash": "2026-12-07T23:38:55.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9f818fd2905ddf023148432f3574afb0cd0b2f5898063faa70552abc98721656"
+}

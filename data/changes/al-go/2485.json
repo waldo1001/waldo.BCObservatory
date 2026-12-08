@@ -1,0 +1,72 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2485,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2485",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-07T13:35:57Z",
+  "merge_commit_sha": "beb7028d7cc724338625d8889e38f9f2980ba58f",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Recognize Application Test Library dependencies",
+  "body_hash": "2952894b0bae25f2da7e84768cbe208229ded08d63996ed6d897ba535637fc70",
+  "fixes_issues": [
+    2480
+  ],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/AL-Go-Helper.ps1",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "Tests/ResolveProjectFolders.Test.ps1",
+      "status": "modified",
+      "additions": 59,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 63,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/AL-Go-Helper.ps1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": [],
+  "issues": [
+    {
+      "number": 2480,
+      "title": "[Bug]: Test app depending only on \"Application Test Library\" is not detected as test app and installTestLibraries is not derived",
+      "state": "open"
+    }
+  ]
+}

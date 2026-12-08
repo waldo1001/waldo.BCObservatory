@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14677",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
+  "url": "https://github.com/microsoft/BCApps/pull/14677",
+  "published_at": "2026-12-07T07:48:32Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "b8c245e6a46fd90898b2148f5788d072c2409066:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14677,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "b8c245e6a46fd90898b2148f5788d072c2409066",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "unexpected behavior when backdating standard cost revaluation after production and transfers"
+  }
+}

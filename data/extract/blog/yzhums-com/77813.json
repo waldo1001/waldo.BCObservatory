@@ -1,0 +1,52 @@
+{
+  "item_id": "blog/yzhums-com/77813",
+  "url": "https://yzhums.com/77813/",
+  "title": "Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-07T23:38:54.000Z",
+  "words": 281,
+  "summary": "The Business Central Admin Center Environments page now includes filtering options for name, application family, type, and state, plus a reset button. This improvement helps administrators managing multiple environments find and manage them more efficiently than the previous column header sorting.",
+  "key_points": [
+    "Environments page in Admin Center gained new filter controls above the environment list",
+    "Available filters include Name, Application Family, Type (Production/Sandbox), and State",
+    "Filters can be combined to narrow results and there is a Reset button to clear all filters",
+    "This enhancement makes finding specific environments easier than the previous column-based sorting"
+  ],
+  "systems": [
+    "administration"
+  ],
+  "topics": [
+    "admin center",
+    "environments",
+    "filtering",
+    "management"
+  ],
+  "objects": [],
+  "features": [
+    "Environment filtering by name",
+    "Environment filtering by application family",
+    "Environment filtering by type",
+    "Environment filtering by state",
+    "Filter reset functionality"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Now, with these additional filtering options, it is much easier to find the environment we need.",
+      "why_it_matters": "Demonstrates the practical benefit for administrators managing multiple Business Central environments"
+    },
+    {
+      "text": "We can also combine multiple filters to narrow down the results.",
+      "why_it_matters": "Shows that filters work together, allowing more precise environment searches"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003869,
+    "posts_in_call": 1
+  }
+}

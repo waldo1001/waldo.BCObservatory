@@ -1,0 +1,40 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/implement/business-processes.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/business-processes",
+  "title": "Business Central Business Process Planning Guide",
+  "blob": "2779f88f59f1ea0539398b7492d6129b4f33ea3c",
+  "summary": "Business process planning guide that maps Dynamics 365 catalog processes to Business Central functionality areas including finance, purchasing, sales, inventory, manufacturing, projects, and service management. Use this to identify which processes to configure and what acceptance criteria to define for your implementation.",
+  "systems": [
+    "administration",
+    "finance",
+    "sales"
+  ],
+  "topics": [
+    "business processes",
+    "implementation planning",
+    "process mapping",
+    "scope definition",
+    "fit-to-standard analysis",
+    "acceptance criteria"
+  ],
+  "objects": [],
+  "features": [
+    "business process catalog mapping",
+    "process-to-functionality alignment",
+    "scope and acceptance criteria definition",
+    "gap analysis",
+    "end-to-end business scenarios",
+    "data migration planning"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004428,
+      "pages_in_call": 1
+    }
+  ]
+}

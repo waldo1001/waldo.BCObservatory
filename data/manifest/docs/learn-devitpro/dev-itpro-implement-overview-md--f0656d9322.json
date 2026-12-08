@@ -1,0 +1,60 @@
+{
+  "id": "docs/learn-devitpro/dev-itpro/implement/overview.md",
+  "pillar": "docs",
+  "source": "learn-devitpro",
+  "tier": "official",
+  "title": "Business Central Implementation Lifecycle Guide",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview",
+  "published_at": "2026-12-07T13:21:55.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:32.706Z",
+      "blob": "2af94f69ef847d075dd10d82f80dd0259502a2d4",
+      "words": 863,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:45.172Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 0,
+      "cost_usd": 0.004261
+    },
+    "summarized": {
+      "at": "2026-12-08T00:13:45.173Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:45.174Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:45.175Z",
+      "page": false
+    }
+  },
+  "input_hash": "2af94f69ef847d075dd10d82f80dd0259502a2d4",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+    "path": "dev-itpro/implement/overview.md",
+    "description": "Plan a Business Central implementation or migration, define project responsibilities, test your processes, and prepare your users and support team for go-live.",
+    "ms_date": "2026-12-01",
+    "ms_topic": "overview",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 863,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6705a3359a2f644fdd2c3a42ad1202203e8719f233dba4c835636fb4e8e1a170"
+}

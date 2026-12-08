@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2460",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Fix non-ASCII characters in generated release notes",
+  "url": "https://github.com/microsoft/AL-Go/pull/2460",
+  "published_at": "2026-12-07T08:25:47Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "469888851d8aed0c8bf0c93dac9c7f40cf52d07a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2460,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "469888851d8aed0c8bf0c93dac9c7f40cf52d07a",
+    "author": "tino-teuber",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "fix non ascii characters in generated release notes"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/implement/apply-guidance.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance",
+  "title": "Business Central Implementation and Migration Guide",
+  "blob": "fb14e7a3ab5c171733d103e4f27f4a8c829b86ab",
+  "summary": "Business Central implementation and migration guide covering planning, data migration, testing, go-live preparation, business process setup, and post-implementation administration for new implementations or migrations from other systems.",
+  "systems": [
+    "administration",
+    "finance",
+    "platform"
+  ],
+  "topics": [
+    "implementation",
+    "migration",
+    "data transfer",
+    "go-live",
+    "testing",
+    "setup",
+    "governance",
+    "administration"
+  ],
+  "objects": [],
+  "features": [
+    "Implementation lifecycle planning",
+    "Data migration paths",
+    "Business process mapping",
+    "Environment configuration",
+    "User and permission management",
+    "Security and compliance",
+    "Integration planning",
+    "Performance monitoring"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004905,
+      "pages_in_call": 1
+    }
+  ]
+}

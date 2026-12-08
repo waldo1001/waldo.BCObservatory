@@ -1502,6 +1502,15 @@
       "title_key": "bug 660666 verifactu report exempt operations e1 e6 and foreign recipients idotro"
     }
   ],
+  "14534": [
+    {
+      "number": 14656,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-07T09:29:23Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14656",
+      "title_key": "bug 661090 29 x not possible to activate feature update first party app that enables sales module for france localization because it uses datatransfer"
+    }
+  ],
   "14598": [
     {
       "number": 14704,
@@ -1563,6 +1572,15 @@
       "merged_at": "2026-12-04T10:17:40Z",
       "url": "https://github.com/microsoft/BCApps/pull/14933",
       "title_key": "use weu runners for country test apps"
+    }
+  ],
+  "14884": [
+    {
+      "number": 14992,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-07T15:15:49Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14992",
+      "title_key": "expense agent replace the receipt of a corporate card expense 14884"
     }
   ],
   "unmatched": [
@@ -3294,6 +3312,27 @@
       "merged_at": "2026-12-06T23:08:35Z",
       "url": "https://github.com/microsoft/BCApps/pull/14942",
       "title_key": "bump versions to 29 3"
+    },
+    {
+      "number": 14411,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-07T02:58:48Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14411",
+      "title_key": "slice 641538 expense agent vendor travel request approvals"
+    },
+    {
+      "number": 14773,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-07T11:28:08Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14773",
+      "title_key": "bug 659185 fix incorrect source entry lookup event in czech compensations"
+    },
+    {
+      "number": 14908,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-07T14:47:11Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14908",
+      "title_key": "all e vendor bank account approval workflow approve reject delegate events cannot be re added after deletion"
     }
   ]
 }

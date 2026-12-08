@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-hougaard/FzsedSHN6iA",
+  "pillar": "video",
+  "source": "yt-hougaard",
+  "tier": "community",
+  "title": "What happens if you install all the apps in Business Central?",
+  "url": "https://www.youtube.com/watch?v=FzsedSHN6iA",
+  "published_at": "2026-12-07T11:00:21.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:36.715Z",
+      "captions": "auto:en-orig",
+      "duration_s": 2085
+    },
+    "captioned": {
+      "at": "2026-12-08T00:13:46.196Z",
+      "path": "vault:captions/community/yt-hougaard/FzsedSHN6iA.vtt",
+      "vtt_sha256": "90d496c65dfa98320ccf3df1fa1862feb5cd8c4e34bff0c63eb5faee890b10d7",
+      "segments": 188,
+      "words": 3799,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "duration_s": 2085,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "90d496c65dfa98320ccf3df1fa1862feb5cd8c4e34bff0c63eb5faee890b10d7"
+}

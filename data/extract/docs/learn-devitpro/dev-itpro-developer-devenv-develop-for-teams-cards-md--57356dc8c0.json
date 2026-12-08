@@ -1,38 +1,48 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-develop-for-teams-cards.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards",
-  "title": "Developing for Microsoft Teams Using Metadata",
-  "blob": "095bf3ba592c40fd0bcf267fc227c6572e32a40f",
-  "summary": "Teams card customization allows configuring which fields display on Business Central cards shared in Teams using the Brick field group or event subscribers. The platform automatically selects fields from Brick, Dropdown, or primary key fields.",
+  "title": "Customize Business Central Cards in Microsoft Teams",
+  "blob": "6fb615e88b6091fbf08da7729d458db97fb22fa5",
+  "summary": "Customize Business Central card fields displayed in Microsoft Teams by using the Brick field group metadata on tables or by subscribing to page summary provider events for advanced customization needs.",
   "systems": [
     "integration",
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
     "teams integration",
-    "teams cards",
+    "cards",
     "field groups",
-    "events"
-  ],
-  "objects": [],
-  "features": [
-    "brick field group",
-    "dropdown field group",
     "teams cards",
-    "media fields",
+    "event subscribers",
+    "al development"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Page Summary Provider"
+    }
+  ],
+  "features": [
+    "Brick field group",
+    "DropDown field group",
     "OnBeforeGetPageSummary event",
     "OnAfterGetSummaryFields event",
-    "OnAfterGetPageSummary event"
+    "OnAfterGetPageSummary event",
+    "Teams card layout",
+    "Media field support"
   ],
-  "versions": [],
+  "versions": [
+    "2023 release wave 2"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005573,
-      "pages_in_call": 8
+      "cost_usd": 0.012809,
+      "pages_in_call": 1
     }
   ]
 }

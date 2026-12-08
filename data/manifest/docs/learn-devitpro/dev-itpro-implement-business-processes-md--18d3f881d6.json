@@ -1,0 +1,60 @@
+{
+  "id": "docs/learn-devitpro/dev-itpro/implement/business-processes.md",
+  "pillar": "docs",
+  "source": "learn-devitpro",
+  "tier": "official",
+  "title": "Business Central Business Process Planning Guide",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/business-processes",
+  "published_at": "2026-12-07T13:21:55.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:25.396Z",
+      "blob": "2779f88f59f1ea0539398b7492d6129b4f33ea3c",
+      "words": 581,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:31.169Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 0,
+      "cost_usd": 0.004428
+    },
+    "summarized": {
+      "at": "2026-12-08T00:13:31.171Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:31.172Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:31.173Z",
+      "page": false
+    }
+  },
+  "input_hash": "2779f88f59f1ea0539398b7492d6129b4f33ea3c",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+    "path": "dev-itpro/implement/business-processes.md",
+    "description": "Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.",
+    "ms_date": "2026-12-01",
+    "ms_topic": "overview",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 581,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a795d77fdec8c5452eeb5b7c48557b8dd157376bdcf1601aead46be576fc534f"
+}

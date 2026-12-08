@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14784",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Payables Agent] Enable V2 preview for shared production tenant",
+  "url": "https://github.com/microsoft/BCApps/pull/14784",
+  "published_at": "2026-12-07T09:37:37Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "be00c80bf9a26362da377c214006950e650af413:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14784,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "be00c80bf9a26362da377c214006950e650af413",
+    "author": "ventselartur",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "payables agent enable v2 preview for shared production tenant"
+  }
+}

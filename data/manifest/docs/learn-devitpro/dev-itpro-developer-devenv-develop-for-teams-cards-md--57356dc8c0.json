@@ -3,9 +3,9 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Developing for Microsoft Teams Using Metadata",
+  "title": "Customize Business Central Cards in Microsoft Teams",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards",
-  "published_at": "2025-05-06T19:26:23.000Z",
+  "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,46 +13,49 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.326Z",
-      "blob": "095bf3ba592c40fd0bcf267fc227c6572e32a40f",
-      "words": 1792,
+      "at": "2026-12-08T00:13:48.452Z",
+      "blob": "6fb615e88b6091fbf08da7729d458db97fb22fa5",
+      "words": 1928,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:04.986Z",
+      "at": "2026-12-08T00:14:00.964Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.005573
+      "objects": 1,
+      "cost_usd": 0.012809
     },
     "summarized": {
-      "at": "2026-10-06T19:38:06.716Z",
+      "at": "2026-12-08T00:14:00.965Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:06.717Z",
+      "at": "2026-12-08T00:14:00.967Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:06.718Z",
+      "at": "2026-12-08T00:14:00.968Z",
       "page": false
     }
   },
-  "input_hash": "095bf3ba592c40fd0bcf267fc227c6572e32a40f",
+  "input_hash": "6fb615e88b6091fbf08da7729d458db97fb22fa5",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-develop-for-teams-cards.md",
-    "description": "Explains how to use metadata to add custom fields to a Business Central card in Teams",
-    "ms_date": "2021-04-01",
+    "description": "Learn how to customize Business Central cards in Microsoft Teams with field groups and events, including field order, images, captions, and values.",
+    "ms_date": "2026-11-30",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1792,
+    "ai_usage": "ai-assisted",
+    "words": 1928,
     "identifiers": [
       "DropDown",
+      "OnBeforeGetPageSummary",
+      "OnAfterGetSummaryFields",
+      "OnAfterGetPageSummary",
       "PageId",
       "RecId",
       "FieldsJsonArray",
@@ -62,5 +65,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "35b5c3be8d9d6c741645f3e2d4071d461d421f72e6604f0af6faa43274c7f498"
+  "output_hash": "b4d0b97f9209be1b6e802b1d4466495a87323cb4660ba66ce8d36fac115b2843"
 }

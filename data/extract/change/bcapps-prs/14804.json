@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14804",
+  "number": 14804,
+  "title": "Bug 661559: [Expense Agent] Remove Preview badge from setup wizard",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Preview badge has been removed from the Expense Agent setup wizard page since the agent is now generally available, aligning with other GA agent setup pages.",
+  "key_points": [
+    "Removed IsPreview property from Expense Agent Setup Wizard page",
+    "Agent is generally available but setup wizard still showed Preview badge",
+    "Change aligns setup pages with other GA agents (Sales Order Agent, Payables Agent)",
+    "No schema, API, or upgrade impact",
+    "UI-only change affecting badge display"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003777,
+    "changes_in_call": 1
+  }
+}

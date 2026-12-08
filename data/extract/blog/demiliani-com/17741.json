@@ -1,0 +1,69 @@
+{
+  "item_id": "blog/demiliani-com/17741",
+  "url": "https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/",
+  "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-07T08:27:07.000Z",
+  "words": 1081,
+  "summary": "This post introduces a nine-part series on building AI agents for Business Central through the fictional CronusConf conference project. It explains how language models work with tools, why agents need boundaries and testing before deployment, and when to use custom agents versus built-in capabilities for specific business processes.",
+  "key_points": [
+    "AI agents in BC need tools to access data and take actions; without tools, models can only understand language but cannot interact with the system",
+    "Defining boundaries first - what data agents can read, what actions they can take, what requires approval - is more important than making agents fully autonomous",
+    "Different business problems need different solutions: some need fixed workflows with one AI step, others need agents that choose tools; knowing which is valuable",
+    "Real-world testing must verify business outcomes in BC, not just whether the model sounds fluent; traceability and cost visibility matter",
+    "Built-in agents like Payables and Sales agents offer a starting point; custom agents work best for specialized problems with clear ownership"
+  ],
+  "systems": [
+    "copilot",
+    "finance",
+    "sales"
+  ],
+  "topics": [
+    "ai agents",
+    "copilot studio",
+    "business central",
+    "conference management",
+    "agent design",
+    "testing",
+    "permissions"
+  ],
+  "objects": [
+    {
+      "type": "other",
+      "name": "Model Context Protocol (MCP) server"
+    },
+    {
+      "type": "other",
+      "name": "AI Development Toolkit"
+    },
+    {
+      "type": "other",
+      "name": "Azure Logic Apps Agent Loop"
+    },
+    {
+      "type": "other",
+      "name": "Microsoft Agent Framework"
+    }
+  ],
+  "features": [
+    "Copilot Studio",
+    "AI agents",
+    "Large language models",
+    "Model Context Protocol",
+    "AI Development Toolkit",
+    "Built-in Payables Agent",
+    "Built-in Sales Agent",
+    "Custom agents"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007695,
+    "posts_in_call": 1
+  }
+}

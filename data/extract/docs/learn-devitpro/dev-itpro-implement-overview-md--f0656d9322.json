@@ -1,0 +1,44 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/implement/overview.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview",
+  "title": "Business Central Implementation Lifecycle Guide",
+  "blob": "2af94f69ef847d075dd10d82f80dd0259502a2d4",
+  "summary": "Business Central Implementation Lifecycle Guide covers planning and executing implementations from discovery through operation, using Dynamics 365's Success by Design framework adapted for Business Central projects of any scope.",
+  "systems": [
+    "administration",
+    "platform",
+    "development"
+  ],
+  "topics": [
+    "implementation planning",
+    "project governance",
+    "data migration",
+    "configuration",
+    "testing",
+    "training",
+    "go-live",
+    "operations"
+  ],
+  "objects": [],
+  "features": [
+    "implementation lifecycle stages",
+    "Success by Design framework",
+    "process mapping",
+    "data migration paths",
+    "configuration guidance",
+    "testing and training",
+    "go-live preparation",
+    "operational support"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004261,
+      "pages_in_call": 1
+    }
+  ]
+}

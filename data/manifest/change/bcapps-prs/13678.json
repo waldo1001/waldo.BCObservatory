@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/13678",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Set the shop before looking up payment terms for a customer created from a company",
+  "url": "https://github.com/microsoft/BCApps/pull/13678",
+  "published_at": "2026-12-07T12:22:18Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "0f1c2a6c92e759093ccf4c39c10ec5be67ded705:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13678,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0f1c2a6c92e759093ccf4c39c10ec5be67ded705",
+    "author": "calpeyser",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Team: Integrations"
+    ],
+    "community_contribution": true,
+    "title_key": "shopify set the shop before looking up payment terms for a customer created from a company"
+  }
+}

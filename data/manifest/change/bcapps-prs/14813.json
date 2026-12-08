@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14813",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Add repository scope to disabled tests",
+  "url": "https://github.com/microsoft/BCApps/pull/14813",
+  "published_at": "2026-12-07T11:46:58Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "37f782a619f66059b9165f2065d1d5d8dadc13a0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14813,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "37f782a619f66059b9165f2065d1d5d8dadc13a0",
+    "author": "jonasblunck",
+    "author_type": "User",
+    "labels": [
+      "Build: scripts & configs",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "add repository scope to disabled tests"
+  }
+}

@@ -1,6 +1,45 @@
 {
   "open": [
     {
+      "number": 2483,
+      "title": "Isolate build resources and cleanup on shared Docker hosts",
+      "url": "https://github.com/microsoft/AL-Go/pull/2483",
+      "base": "main",
+      "major": null,
+      "author": "spetersenms",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-01T16:33:31Z",
+      "updated_at": "2026-12-07T16:03:35Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2492,
+      "title": "Update signing tool and log its exit code",
+      "url": "https://github.com/microsoft/AL-Go/pull/2492",
+      "base": "main",
+      "major": null,
+      "author": "aholstrup1",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-07T09:20:19Z",
+      "updated_at": "2026-12-07T10:28:09Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2467,
+      "title": "Support repository custom properties in conditional settings",
+      "url": "https://github.com/microsoft/AL-Go/pull/2467",
+      "base": "main",
+      "major": null,
+      "author": "AlexanderRichter",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-11-19T12:18:52Z",
+      "updated_at": "2026-12-07T09:45:09Z",
+      "community_contribution": false
+    },
+    {
       "number": 2468,
       "title": "Support multi-level custom template inheritance",
       "url": "https://github.com/microsoft/AL-Go/pull/2468",
@@ -27,19 +66,6 @@
       "community_contribution": false
     },
     {
-      "number": 2483,
-      "title": "Isolate build resources and cleanup on shared Docker hosts",
-      "url": "https://github.com/microsoft/AL-Go/pull/2483",
-      "base": "main",
-      "major": null,
-      "author": "spetersenms",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-01T16:33:31Z",
-      "updated_at": "2026-12-04T14:22:44Z",
-      "community_contribution": false
-    },
-    {
       "number": 2385,
       "title": "Issue 2336 - Option to fail deployment",
       "url": "https://github.com/microsoft/AL-Go/pull/2385",
@@ -50,19 +76,6 @@
       "draft": false,
       "created_at": "2026-09-28T08:59:48Z",
       "updated_at": "2026-12-04T12:46:25Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2460,
-      "title": "Fix non-ASCII characters in generated release notes",
-      "url": "https://github.com/microsoft/AL-Go/pull/2460",
-      "base": "main",
-      "major": null,
-      "author": "tino-teuber",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-13T08:01:24Z",
-      "updated_at": "2026-12-04T12:25:00Z",
       "community_contribution": false
     },
     {
@@ -102,19 +115,6 @@
       "draft": false,
       "created_at": "2026-11-11T13:21:05Z",
       "updated_at": "2026-12-03T15:28:02Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2485,
-      "title": "Recognize Application Test Library dependencies",
-      "url": "https://github.com/microsoft/AL-Go/pull/2485",
-      "base": "main",
-      "major": null,
-      "author": "aholstrup1",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-02T12:49:54Z",
-      "updated_at": "2026-12-02T13:19:36Z",
       "community_contribution": false
     },
     {
@@ -274,19 +274,6 @@
       "community_contribution": false
     },
     {
-      "number": 2467,
-      "title": "Support repository custom properties in conditional settings",
-      "url": "https://github.com/microsoft/AL-Go/pull/2467",
-      "base": "main",
-      "major": null,
-      "author": "AlexanderRichter",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-19T12:18:52Z",
-      "updated_at": "2026-11-24T14:50:50Z",
-      "community_contribution": false
-    },
-    {
       "number": 2428,
       "title": "Propose a BCQuality knowledge advisor for AL-Go issues and pull requests",
       "url": "https://github.com/microsoft/AL-Go/pull/2428",
@@ -411,7 +398,6 @@
       "title": "[Bug]: Test app depending only on \"Application Test Library\" is not detected as test app and installTestLibraries is not derived",
       "url": "https://github.com/microsoft/AL-Go/issues/2480",
       "labels": [
-        "In Progress",
         "bug"
       ],
       "author": "PSchwamborn-AINO",
@@ -434,15 +420,6 @@
       "labels": [],
       "author": "youngdanger2",
       "created_at": "2026-11-26T07:59:49Z",
-      "comments": 0
-    },
-    {
-      "number": 2459,
-      "title": "[Bug]: Create release replaces umlauts and other non-ASCII characters in the generated release notes with '?'",
-      "url": "https://github.com/microsoft/AL-Go/issues/2459",
-      "labels": [],
-      "author": "tino-teuber",
-      "created_at": "2026-11-13T08:00:33Z",
       "comments": 0
     },
     {
@@ -513,9 +490,7 @@
       "number": 2419,
       "title": "[Bug]: CreateRelease fails with (500) in DetermineArtifactsForRelease: repo-wide artifacts listing times out, no retry",
       "url": "https://github.com/microsoft/AL-Go/issues/2419",
-      "labels": [
-        "In Progress"
-      ],
+      "labels": [],
       "author": "ivandjordjevic",
       "created_at": "2026-10-23T15:51:26Z",
       "comments": 0
@@ -551,7 +526,7 @@
       ],
       "author": "nickgoddard777",
       "created_at": "2026-08-27T12:29:01Z",
-      "comments": 5
+      "comments": 6
     },
     {
       "number": 2339,

@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14639",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x]- Item Journal approval link fails after approver switches batches",
+  "url": "https://github.com/microsoft/BCApps/pull/14639",
+  "published_at": "2026-12-07T11:21:13Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "bd8511f20672c9733c4b4e292b1637ac716cb50b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14639,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "bd8511f20672c9733c4b4e292b1637ac716cb50b",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "item journal approval link fails after approver switches batches"
+  }
+}

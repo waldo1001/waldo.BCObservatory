@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14804",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 661559: [Expense Agent] Remove Preview badge from setup wizard",
+  "url": "https://github.com/microsoft/BCApps/pull/14804",
+  "published_at": "2026-12-07T15:44:22Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:26.726Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:32.050Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003777
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:32.260Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:32.401Z",
+      "path": "content/changes/bcapps/14804.md"
+    }
+  },
+  "input_hash": "05edcd85e0b0f56e2a7ceca6b76a87d3fb4dc981:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14804,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "05edcd85e0b0f56e2a7ceca6b76a87d3fb4dc981",
+    "author": "t-prda",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 661559 expense agent remove preview badge from setup wizard"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a47097a3a719ce320490d54b77684e32f99eaaf44984cbf198b80a11270e3159"
+}

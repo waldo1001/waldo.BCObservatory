@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/14803",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Master]-Adjust Cost - Item Entries fails with \"Production Blocked is Output\" error when creating a Rounding adjustment for existing output entries",
+  "url": "https://github.com/microsoft/BCApps/pull/14803",
+  "published_at": "2026-12-07T12:48:20Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:14:02.653Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "48974713d5e244092a63cebe556f6ecdffbebace:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14803,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "48974713d5e244092a63cebe556f6ecdffbebace",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "master adjust cost item entries fails with production blocked is output error when creating a rounding adjustment for existing output entries"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5f10f96eb27e2d9d847cf962b6ebe640c9a7425016372235e432f9b7e603b67f"
+}

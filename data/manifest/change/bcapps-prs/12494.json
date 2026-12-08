@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/12494",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos",
+  "url": "https://github.com/microsoft/BCApps/pull/12494",
+  "published_at": "2026-12-07T12:37:43Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "cc636b976956b0145ac3ee1493cfb5533d2bf577:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12494,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "cc636b976956b0145ac3ee1493cfb5533d2bf577",
+    "author": "miljance",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "bug subscriptionbilling incorrect deferral amount sign for negative lines in contract invoices and credit memos"
+  }
+}

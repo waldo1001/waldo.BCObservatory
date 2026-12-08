@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14999",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix cloud migration allowlist for item tracking code change history",
+  "url": "https://github.com/microsoft/BCApps/pull/14999",
+  "published_at": "2026-12-07T14:14:06Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    }
+  },
+  "input_hash": "e5a802abc2679102d09a6883e08622bf88a4d72a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14999,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "e5a802abc2679102d09a6883e08622bf88a4d72a",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix cloud migration allowlist for item tracking code change history"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-08T00:13:51.240Z",
+  "retry_after": null
+}

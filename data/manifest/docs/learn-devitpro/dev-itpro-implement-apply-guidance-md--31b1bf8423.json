@@ -1,0 +1,60 @@
+{
+  "id": "docs/learn-devitpro/dev-itpro/implement/apply-guidance.md",
+  "pillar": "docs",
+  "source": "learn-devitpro",
+  "tier": "official",
+  "title": "Business Central Implementation and Migration Guide",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance",
+  "published_at": "2026-12-07T13:21:55.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:25.381Z",
+      "blob": "fb14e7a3ab5c171733d103e4f27f4a8c829b86ab",
+      "words": 779,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:30.913Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 0,
+      "cost_usd": 0.004905
+    },
+    "summarized": {
+      "at": "2026-12-08T00:13:30.914Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:30.915Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:30.916Z",
+      "page": false
+    }
+  },
+  "input_hash": "fb14e7a3ab5c171733d103e4f27f4a8c829b86ab",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+    "path": "dev-itpro/implement/apply-guidance.md",
+    "description": "Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.",
+    "ms_date": "2026-12-03",
+    "ms_topic": "overview",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 779,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "cf0bcaea3a93c92b6a859dd9f0cf83101e1e0638ac8adf465666bdf69fa61e74"
+}

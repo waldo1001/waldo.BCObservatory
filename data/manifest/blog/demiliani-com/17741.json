@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17741",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
+  "url": "https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/",
+  "published_at": "2026-12-07T08:27:07.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:13:31.323Z",
+      "path": "vault:posts/demiliani-com/17741.md",
+      "words": 1081
+    },
+    "extracted": {
+      "at": "2026-12-08T00:13:45.147Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.007695
+    },
+    "summarized": {
+      "at": "2026-12-08T00:13:45.148Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-08T00:13:45.149Z"
+    },
+    "published": {
+      "at": "2026-12-08T00:13:45.162Z",
+      "path": "content/posts/demiliani-com/17741.md"
+    }
+  },
+  "input_hash": "2026-12-07T08:27:07.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2962cd234078b096cff942bc6276f8fef520898a1e7d20f4d772daefef09399d"
+}
