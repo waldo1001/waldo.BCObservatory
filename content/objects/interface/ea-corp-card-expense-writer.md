@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6d0afab238fe35901df4dd2c4afffca491d5c1fcc80dcc50535a98e65c8f9956
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseWriter.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseWriter.Interface.al
     title: src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseWriter.Interface.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
@@ -84,7 +84,7 @@ relations:
 
 > Interface "EA Corp Card Expense Writer" in ExpenseAgent (Microsoft.ExpenseAgent). 2 public procedures. Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseWriter.Interface.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Interfaces/EACorpCardExpenseWriter.Interface.al) · facts from BC29
 
 ## Properties
 

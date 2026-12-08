@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.975Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -176,8 +176,11 @@ links:
     - change/bcapps/14598
     - change/bcapps/14706
     - change/bcapps/14739
+    - change/bcapps/14802
+    - change/bcapps/14804
     - change/bcapps/14810
     - change/bcapps/14840
+    - change/bcapps/14915
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -280,14 +283,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13992 [29.x]-Bug 658942: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver](../../../changes/bcapps/13992.md) (code change): "Limited self-approval now works correctly with escalation to unlimited approvers"
 - [#14224 Fix duplicate expense vendor numbers during receipt submission](../../../changes/bcapps/14224.md) (code change): "Expense vendor number assignment now skips occupied numbers"
 - [#14314 Update expense category and subcategory descriptions](../../../changes/bcapps/14314.md) (code change): "Expense category and subcategory descriptions are clarified"
-- [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../../changes/bcapps/14389.md) (code change): "Expense Agent now supports travel request approvals, allowing vendors to manage approval workflows"
+- [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../../changes/bcapps/14389.md) (code change): "Expense Agent gains a travel request approval workflow"
 - [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered from 6913-6915 to 6923-6925"
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
 - [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "clarified that evaluation processing is subject to change"
 - [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "Payables Agent now supports data query tools and benefits from refined"
+- [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../../changes/bcapps/14802.md) (code change): "Concurrent expense API requests no longer cause blocking on Expense Rule Violation table"
+- [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../changes/bcapps/14804.md) (code change): "Expense Agent setup wizard page since the agent is now generally available"
 - [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../changes/bcapps/14810.md) (code change): "Expense Agent now allows missing receipt numbers for expenses below"
 - [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "Part of the Expense Agent app on BC29"
+- [#14915 [Main] - Bug 661937: Deprecate unused Expense Agent setup settings](../../../changes/bcapps/14915.md) (code change): "Unused prepayment, cash advance, and transaction grouping settings in Expense Agent Setup"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
 - [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"

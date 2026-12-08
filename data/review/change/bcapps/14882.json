@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14882",
+  "input_hash": "e3ed1223f4a43135b02007263bd57195081fe9d14526ea1168aad515069b566c",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:04:14.789Z",
+  "issues": [
+    "Description only says more robust filtering was adopted from main; a bug fix to filtering changes results, so behavior_change should be true.",
+    "Line-count key point adds no value; removed."
+  ],
+  "applied": [
+    "key points rewritten",
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020131,
+    "changes_in_call": 6
+  }
+}

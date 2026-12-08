@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
+  "input_hash": "76ffe67af4be45d9c64c0f02613763dc34aaf1ffb9666c4c0b2282b0b20e3fcd",
+  "summary": "Data replication in cloud migration from Business Central on-premises to Business Central online. It answers questions about how the replication pipeline works, how to run a replication, and how to monitor, pause, abandon, diagnose or rerun a migration.",
+  "overview": "This section covers the replication step of a cloud migration, after setup is done. It has two pages: one explains how replication works, the other explains how to run and manage it.\n\nThe overview page describes the replication pipeline and the table-based copying flows, which include a large table flow and a small table flow. It also mentions Azure blob storage, the self-hosted integration runtime, company initialization, and change tracking for later runs.\n\nThe second page is the practical guide. It covers running data replication, doing a diagnostics run, watching progress in the migration log, pausing or abandoning a migration, and rerunning replication. Read the overview first to understand the flow, then use the run and manage page for the hands-on work and for troubleshooting.",
+  "key_points": [
+    "Replication copies on-premises data to Business Central online after cloud migration setup is complete.",
+    "The pipeline uses table-based copying flows, with separate large table and small table flows.",
+    "Azure blob storage and the self-hosted integration runtime are part of the replication architecture.",
+    "Company initialization is part of the process, and change tracking supports subsequent runs.",
+    "A diagnostics run can be used to check the migration before or during replication.",
+    "Progress is monitored through the migration log.",
+    "A migration can be paused or abandoned, and data replication can be rerun.",
+    "The run and manage page also covers troubleshooting."
+  ],
+  "members_used": 2,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:05.284Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012063999999999998
+  }
+}

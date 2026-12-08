@@ -1,5 +1,5 @@
 {
-  "hubs": 608,
+  "hubs": 609,
   "generated_by": "pipeline/link/toc.ts",
   "topics": [
     {
@@ -13352,6 +13352,513 @@
       "member_hash": "054a262392a11b47fba639d4b6b5ef1d22934c05fc60286c822ceb22c37c33c6"
     },
     {
+      "id": "topic/dev-itpro/implement-business-central-online",
+      "title": "Implement Business Central online",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [],
+      "parent": null,
+      "children": [
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online"
+      ],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/implement/apply-guidance.md",
+        "docs/learn-devitpro/dev-itpro/implement/overview.md",
+        "docs/learn-devitpro/dev-itpro/implement/business-processes.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md",
+        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-custom-migration.md",
+        "docs/learn-devitpro/dev-itpro/administration/faq-migrate-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-troubleshooting.md"
+      ],
+      "system": null,
+      "member_hash": "59ca37223b907a596eb7c0bcc062efc59edc460232cfe61a2cf9c96311a76715"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online",
+      "title": "Migrate to Business Central online",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online",
+      "children": [
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-nav",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl"
+      ],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md",
+        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-custom-migration.md",
+        "docs/learn-devitpro/dev-itpro/administration/faq-migrate-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-troubleshooting.md"
+      ],
+      "system": null,
+      "member_hash": "3e681f12053ed41871ae21d7270263821d2e64f833d78433d94d1612da09caf7"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+      "title": "Migrate from Business Central on-premises",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online",
+      "children": [
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/overview",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/prepare",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/set-up-cloud-migration",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/upgrade-data"
+      ],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md",
+        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish.md"
+      ],
+      "system": null,
+      "member_hash": "374936443e4bec96eab9ac543ee394917161b40f17c1651efccda87829b3f0ba"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/overview",
+      "title": "Overview",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Business Central on-premises"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md"
+      ],
+      "system": null,
+      "member_hash": "93d8e66255026c1746525216d0b89686bd4656ae4c930c7c13a4026dfa6a349b"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/prepare",
+      "title": "Prepare",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Business Central on-premises"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md"
+      ],
+      "system": null,
+      "member_hash": "d6008910b1e44f71d138d63e8d51143ff477fe57adc35d763f9520fb88166b13"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/set-up-cloud-migration",
+      "title": "Set up cloud migration",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Business Central on-premises"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md"
+      ],
+      "system": null,
+      "member_hash": "08adf00c4cd019fa8d5fff8514c6681f2de215ea78b4744e6e5d7a0a4370e9ae"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
+      "title": "Replicate data",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Business Central on-premises"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md"
+      ],
+      "system": null,
+      "member_hash": "0ab15c5da299d3b1ab31b23fa5d18e1a931113c5566840f113fdfc46f7579aa3"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/upgrade-data",
+      "title": "Upgrade data",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Business Central on-premises"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md"
+      ],
+      "system": "platform",
+      "member_hash": "6253fe23963480b12c7b988cbdc780078c9ba6332c7a4a845e4e83995e5ee95e"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-nav",
+      "title": "Migrate from Dynamics NAV",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md"
+      ],
+      "system": null,
+      "member_hash": "03dfb8de0fc286d415d19882f489e5658576fb1e000fdda85d5fc028f5610df5"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+      "title": "Migrate from Dynamics GP",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online",
+      "children": [
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/set-up-cloud-migration",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data"
+      ],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md"
+      ],
+      "system": null,
+      "member_hash": "194e2f11f11c01c69a77d6adec2ece8f0a046e31253c78df1c253f2c9e08c7c5"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
+      "title": "Overview",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics GP"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md"
+      ],
+      "system": null,
+      "member_hash": "cf1d00c01d5e99160e4e4e3582e7742c5e52e2383ec569c2803cb3f72825fca5"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
+      "title": "Prepare",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics GP"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md"
+      ],
+      "system": null,
+      "member_hash": "a5c68536afa3a568ccb743ff87ea4d2d0c6a92ea7cba1c95ed9e082ea9fe6f8f"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/set-up-cloud-migration",
+      "title": "Set up cloud migration",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics GP"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md"
+      ],
+      "system": null,
+      "member_hash": "bdb4f1b495e5407b348571551aa4eee9b4e37e810ba8e79a9e8dcdecd2514ba2"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data",
+      "title": "Replicate data",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics GP"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md"
+      ],
+      "system": null,
+      "member_hash": "e0418368fda1faaa43dca07c3cb17348e99ebd0cebf7e382b0325d7c2f138ba7"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl",
+      "title": "Migrate from Dynamics SL",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online",
+      "children": [
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/overview",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/prepare",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/set-up-cloud-migration",
+        "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/replicate-data"
+      ],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-finish-sl.md"
+      ],
+      "system": null,
+      "member_hash": "76aa641df0c1015c64d0456ba18cc45f5f28aa0fc64370df21f23b206cb25b46"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/overview",
+      "title": "Overview",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics SL"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md"
+      ],
+      "system": null,
+      "member_hash": "b09a1e5d6a69d7fdea09d70dbbce4c55042e22d3b74f38b8732ea6b566562f7a"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/prepare",
+      "title": "Prepare",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics SL"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md"
+      ],
+      "system": null,
+      "member_hash": "9851a05875236de5bad8d6ce60f375909a9656723e9ee7fbe633867ca64dedc1"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/set-up-cloud-migration",
+      "title": "Set up cloud migration",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics SL"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md"
+      ],
+      "system": null,
+      "member_hash": "a657122b48c3b1dcdc1c46e856c668b1c075a41c650bda632c46cac154d1a0bd"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/replicate-data",
+      "title": "Replicate data",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online",
+        "Migrate to Business Central online",
+        "Migrate from Dynamics SL"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md"
+      ],
+      "system": null,
+      "member_hash": "0ab15c5da299d3b1ab31b23fa5d18e1a931113c5566840f113fdfc46f7579aa3"
+    },
+    {
       "id": "topic/dev-itpro/administration",
       "title": "Administration",
       "toc": "dev-itpro/TOC.md",
@@ -13366,8 +13873,7 @@
         "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
         "topic/dev-itpro/administration/manage-technical-support",
         "topic/dev-itpro/administration/automation-api",
-        "topic/dev-itpro/administration/cloud-migration-api",
-        "topic/dev-itpro/administration/migrate-to-business-central-online"
+        "topic/dev-itpro/administration/cloud-migration-api"
       ],
       "members": [
         "docs/learn-devitpro/dev-itpro/administration/tenant-administration.md",
@@ -13596,57 +14102,10 @@
         "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_get.md",
         "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_delete.md",
         "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_create.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_update.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md",
-        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-custom-migration.md",
-        "docs/learn-devitpro/dev-itpro/administration/faq-migrate-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-troubleshooting.md"
+        "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_update.md"
       ],
       "system": "administration",
-      "member_hash": "50e9738c56e0b9f2f21b3b0d3e72377b8c255dbf3447f915c7c1994b5032cf84"
+      "member_hash": "3a60b4f5a717f5464fd6103a90629c8632e3f8187c3294edfe93c819ea18adcc"
     },
     {
       "id": "topic/dev-itpro/administration/understand-business-central-online",
@@ -14636,449 +15095,6 @@
       ],
       "system": "development",
       "member_hash": "d474ec95b198950c3a6be89b2422a3a7df4ba848eeaa32a34b7a4d0d7a7c5cde"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online",
-      "title": "Migrate to Business Central online",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration"
-      ],
-      "parent": "topic/dev-itpro/administration",
-      "children": [
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-nav",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl"
-      ],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md",
-        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-custom-migration.md",
-        "docs/learn-devitpro/dev-itpro/administration/faq-migrate-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-troubleshooting.md"
-      ],
-      "system": "administration",
-      "member_hash": "3e681f12053ed41871ae21d7270263821d2e64f833d78433d94d1612da09caf7"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-      "title": "Migrate from Business Central on-premises",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online",
-      "children": [
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/overview",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/prepare",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/set-up-cloud-migration",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/upgrade-data"
-      ],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md",
-        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish.md"
-      ],
-      "system": "administration",
-      "member_hash": "374936443e4bec96eab9ac543ee394917161b40f17c1651efccda87829b3f0ba"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/overview",
-      "title": "Overview",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Business Central on-premises"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-bc14-reimplementation.md"
-      ],
-      "system": "administration",
-      "member_hash": "93d8e66255026c1746525216d0b89686bd4656ae4c930c7c13a4026dfa6a349b"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/prepare",
-      "title": "Prepare",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Business Central on-premises"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/upgrade/Upgrade-Considerations.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-estimate-compressed-data-size.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-align-table-definitions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-clean-data.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-optimize-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-companies-live-tenant.md"
-      ],
-      "system": "administration",
-      "member_hash": "d6008910b1e44f71d138d63e8d51143ff477fe57adc35d763f9520fb88166b13"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/set-up-cloud-migration",
-      "title": "Set up cloud migration",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Business Central on-premises"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-table-mapping.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-change-replication.md"
-      ],
-      "system": "administration",
-      "member_hash": "08adf00c4cd019fa8d5fff8514c6681f2de215ea78b4744e6e5d7a0a4370e9ae"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
-      "title": "Replicate data",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Business Central on-premises"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md"
-      ],
-      "system": "administration",
-      "member_hash": "0ab15c5da299d3b1ab31b23fa5d18e1a931113c5566840f113fdfc46f7579aa3"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/upgrade-data",
-      "title": "Upgrade data",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Business Central on-premises"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-skip-api-data-upgrade.md"
-      ],
-      "system": "platform",
-      "member_hash": "6253fe23963480b12c7b988cbdc780078c9ba6332c7a4a845e4e83995e5ee95e"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-nav",
-      "title": "Migrate from Dynamics NAV",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md"
-      ],
-      "system": "administration",
-      "member_hash": "03dfb8de0fc286d415d19882f489e5658576fb1e000fdda85d5fc028f5610df5"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-      "title": "Migrate from Dynamics GP",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online",
-      "children": [
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/set-up-cloud-migration",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data"
-      ],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md"
-      ],
-      "system": "administration",
-      "member_hash": "194e2f11f11c01c69a77d6adec2ece8f0a046e31253c78df1c253f2c9e08c7c5"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
-      "title": "Overview",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics GP"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md"
-      ],
-      "system": "administration",
-      "member_hash": "cf1d00c01d5e99160e4e4e3582e7742c5e52e2383ec569c2803cb3f72825fca5"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
-      "title": "Prepare",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics GP"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md"
-      ],
-      "system": "administration",
-      "member_hash": "a5c68536afa3a568ccb743ff87ea4d2d0c6a92ea7cba1c95ed9e082ea9fe6f8f"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/set-up-cloud-migration",
-      "title": "Set up cloud migration",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics GP"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-retain-permissions.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-configure-companies.md"
-      ],
-      "system": "administration",
-      "member_hash": "bdb4f1b495e5407b348571551aa4eee9b4e37e810ba8e79a9e8dcdecd2514ba2"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data",
-      "title": "Replicate data",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics GP"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-validation.md"
-      ],
-      "system": "administration",
-      "member_hash": "e0418368fda1faaa43dca07c3cb17348e99ebd0cebf7e382b0325d7c2f138ba7"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl",
-      "title": "Migrate from Dynamics SL",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online",
-      "children": [
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/overview",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/prepare",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/set-up-cloud-migration",
-        "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/replicate-data"
-      ],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-upgrade-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-finish-sl.md"
-      ],
-      "system": "administration",
-      "member_hash": "76aa641df0c1015c64d0456ba18cc45f5f28aa0fc64370df21f23b206cb25b46"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/overview",
-      "title": "Overview",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics SL"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-sl-videos.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-manage-sl.md"
-      ],
-      "system": "administration",
-      "member_hash": "b09a1e5d6a69d7fdea09d70dbbce4c55042e22d3b74f38b8732ea6b566562f7a"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/prepare",
-      "title": "Prepare",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics SL"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-sl.md"
-      ],
-      "system": "administration",
-      "member_hash": "9851a05875236de5bad8d6ce60f375909a9656723e9ee7fbe633867ca64dedc1"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/set-up-cloud-migration",
-      "title": "Set up cloud migration",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics SL"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/migration-setup-sl.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-sl-configure-companies.md"
-      ],
-      "system": "administration",
-      "member_hash": "a657122b48c3b1dcdc1c46e856c668b1c075a41c650bda632c46cac154d1a0bd"
-    },
-    {
-      "id": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/replicate-data",
-      "title": "Replicate data",
-      "toc": "dev-itpro/TOC.md",
-      "breadcrumb": [
-        "Administration",
-        "Migrate to Business Central online",
-        "Migrate from Dynamics SL"
-      ],
-      "parent": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl",
-      "children": [],
-      "members": [
-        "docs/learn-devitpro/dev-itpro/administration/migration-data-replication.md",
-        "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md"
-      ],
-      "system": "administration",
-      "member_hash": "0ab15c5da299d3b1ab31b23fa5d18e1a931113c5566840f113fdfc46f7579aa3"
     },
     {
       "id": "topic/dev-itpro/development",

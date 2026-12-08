@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/set-up-cloud-migration",
+  "input_hash": "de620d094517e9079659795f288115b9c78cf00e15bfab1eea0436468af3c591",
+  "summary": "Cloud migration setup in Business Central covers configuring the connection between an on-premises database and a Business Central online tenant. It also covers replication changes, table mappings and user permissions. It answers questions about running the setup guide, choosing companies, changing how tables replicate, mapping tables, and keeping permissions.",
+  "overview": "Cloud Migration Setup prepares the link between an on-premises database and an online tenant. It sets up the SQL database connection and integration runtime, creates the selected companies, and builds the preparation and replication pipelines. It also runs compatibility checks. It does not migrate business data by itself.\n\nThe pages follow the order of the work. Start with the overview to understand what the setup does, then run the Cloud Migration Setup assisted setup guide. The guide covers the SQL connection, integration runtime, company selection, and delegated administrator approval. After that, use the other pages to tune the migration: change how specific tables replicate, define table mappings, and decide how user permissions are handled.",
+  "key_points": [
+    "Cloud Migration Setup creates the connection and pipelines between the on-premises and online databases, and creates the selected companies, but does not migrate business data.",
+    "The assisted setup guide covers the SQL database connection, integration runtime, company selection, and delegated administrator approval.",
+    "Replication can be changed per table: include or exclude tables, replace full table data, or preserve existing cloud data. You can view changed records and reset to defaults.",
+    "Table mappings let you rename tables or move fields to table extensions. Multiple source tables cannot map to the same destination table.",
+    "Mapping definitions can be imported and exported, defaults can be restored, and the OnInsertDefaultTableMappings event and ReplicateData property are supported.",
+    "By default, migration removes system-scope permission sets from non-SUPER users and assigns the INTELLIGENT CLOUD permission set.",
+    "Administrators can retain original permissions through Cloud Migration Management page settings or a custom extension using the OnBeforeResetUsersToIntelligentCloudPermissions event."
+  ],
+  "members_used": 5,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:10.569Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.0237776
+  }
+}

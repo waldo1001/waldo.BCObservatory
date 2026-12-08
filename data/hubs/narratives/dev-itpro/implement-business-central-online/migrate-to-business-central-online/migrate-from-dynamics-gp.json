@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp",
+  "input_hash": "3fdc45933b0be2d7a1cf7ce99d6275237d20ae313bbeaab901ffacf8e28fc80f",
+  "summary": "Migrating Dynamics GP on-premises data to Business Central online: overview, prerequisites and planning, cloud migration setup, data replication, data upgrade, validation, and completion. It answers questions about each stage of a GP cloud migration and what to do before, during and after replication.",
+  "overview": "This section covers the full path for moving Dynamics GP data to Business Central online. It starts with an overview of the process, which GP data is migrated, how to manage runs in the Cloud Migration Management page, and how daily GP work maps to Business Central.\n\nThe pages follow the order of the work. Prepare covers prerequisites for the destination tenant, the source environment and SQL Server, plus planning of readiness, company and data scope, and a low-downtime strategy. Set up cloud migration covers the Cloud Migration Setup assisted setup, SQL connection and integration runtime, company selection, GP migration settings and user permissions. Replicate data covers running, monitoring, pausing, rerunning and troubleshooting replication, and validating results.\n\nThe section's own pages cover the last stages. After replication, GP tables are upgraded to Business Central tables through background data transformation. Then you validate the data, disable cloud migration and set up users and permissions in the target environment. Start with the Overview, then work through Prepare.",
+  "key_points": [
+    "Overview pages explain the end-to-end process, which GP data is migrated, and how to manage runs in the Cloud Migration Management page.",
+    "Prepare lists prerequisites for the destination tenant, source environment and SQL Server, and covers planning of readiness, company and data scope, and a low-downtime strategy.",
+    "Setup uses the Cloud Migration Setup assisted setup: SQL connection, integration runtime, company selection, GP migration settings and user permission handling.",
+    "Replication can be run, monitored, paused, rerun and troubleshot, and results can be checked for discrepancies.",
+    "Data upgrade transforms GP tables into Business Central tables in background tasks, and starts automatically after replication completes.",
+    "Upgrade errors can be investigated, and failed companies can be recovered.",
+    "Completion uses Validation Status and Run All Validation to check migrated data.",
+    "To finish, disable cloud migration and set up user accounts and permissions in the target environment."
+  ],
+  "members_used": 2,
+  "subtopics_used": 4,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:39.236Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.013309
+  }
+}

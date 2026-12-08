@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/development-environment
 type: topic
 title: Development environment
-summary: "Development environment for Business Central AL development: configuring VS Code, projects and workspaces, compiling, publishing, debugging, testing, sandboxes, app manifests and helper tools. It answers setup, configuration, build, test and troubleshooting questions for AL developers."
+summary: "Development environment for Business Central AL development: setting up VS Code, projects and workspaces, sandboxes, and apps, then compiling, debugging, testing and analyzing code. It answers questions about configuring and tuning a dev environment, app.json settings, debugging and profiling, automated tests, and supporting tools."
 tier: official
 language: en
 system: administration
 review:
   state: reviewed
   by: opus
-  at: "2026-12-07T00:55:30.304Z"
+  at: "2026-12-08T01:06:00.550Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: ccb4e0c4ccab3313a5e02d7dbe4e3789c1aa54bb6b9b65b2c2573342034f13ee
+  input_hash: a92f075f00a816671bb0199da3d1647a73d0580a341f919900f9c4968abba370
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-app-resources
@@ -27,8 +27,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-data-for-extension
-    title: Adding data for Extensions
-    date: "2021-04-01"
+    title: Adding Data for Business Central Extensions
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -360,28 +360,28 @@ narrative: generated
 
 # Development environment
 
-> Development environment for Business Central AL development: configuring VS Code, projects and workspaces, compiling, publishing, debugging, testing, sandboxes, app manifests and helper tools. It answers setup, configuration, build, test and troubleshooting questions for AL developers.
+> Development environment for Business Central AL development: setting up VS Code, projects and workspaces, sandboxes, and apps, then compiling, debugging, testing and analyzing code. It answers questions about configuring and tuning a dev environment, app.json settings, debugging and profiling, automated tests, and supporting tools.
 
 Path: [Development](../development.md) > Development environment · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers everything needed to set up and work in an AL development environment for Business Central. It starts with configuring the VS Code AL Language extension, including performance tuning, container and GitHub Codespaces setups, runtime targeting and resource exposure policy. It then covers projects and workspaces, such as multi-root workspaces, per-folder settings and project references in app.json.
+This section covers everything a developer needs to build AL extensions for Business Central, from first setup to testing. It has no pages of its own, and the subtopics hold all the content.
 
-The remaining subtopics follow the development cycle. They cover code analysis, compiling, publishing and debugging (including profiling and app signing), automated testing, and working in online or container sandboxes. Working with apps explains app.json identity, runtime version, packaging resources and dependency apps. Other tools covers Page Inspection, Txt2Al and the table data viewer.
+Start with "Configure the development environment" for VS Code AL Language extension settings, performance tuning, container and GitHub Codespaces setups, runtime targeting and the JSON configuration files. Then use "Configure projects and workspaces" for multi-root workspaces, per-folder settings and project references in app.json. "Work in sandboxes" explains online versus container sandboxes, Docker and BCContainerHelper, and testing under different user plans and entitlements.
 
-A good starting point is Configure the development environment, then Work in sandboxes to get a running environment. After that, move to Compile, publish, and debug and Testing as you build extensions.
+For daily work, "Working with apps" covers app identity, runtime version, packaged resources, bundled data and library apps. "Compile, publish, and debug" covers breakpoints, attach and snapshot debugging, the AL Profiler, app signing and RAD publishing. "Testing" covers test codeunits, handlers, test pages, HttpClient mocking, performance testing and page scripting. "Code analysis" and "Other tools" (Page Inspection, Txt2Al, table data viewer) round out the area.
 
 ## Key points
 
-- Configure the development environment covers AL Language extension settings, performance tuning, container and GitHub Codespaces setups, runtime targeting and resource exposure policy.
-- Projects and workspaces: multi-root workspaces, per-folder settings, and project references in app.json, including symbol resolution and recovery from publishing failures.
-- Compile, publish, and debug covers breakpoints, attach and snapshot debugging, the AL Profiler, compilation scope, app signing, Entra authentication on-premises and RAD publishing.
-- Testing covers AL test codeunits, test methods, handlers, test pages and test runners, running tests in VS Code, mocking HttpClient calls, performance testing and page scripting.
-- Sandboxes: online and container sandboxes differ; container environments use Docker and BCContainerHelper; extensions can be tested under different user plans and entitlements.
-- Working with apps covers app identity in app.json, runtime version choice, packaging resources, data to install, and library and dependency apps.
-- Other tools: Page Inspection for page structure and data sources, Txt2Al for converting C/AL objects to AL (such as NAV 14 code), and the table data viewer for tenant tables.
-- A Code analysis subtopic with 9 pages is also part of this section.
+- Configuration covers VS Code AL Language extension settings, performance tuning, container and GitHub Codespaces setups, runtime targeting and resource exposure policy.
+- Multi-root workspaces, per-folder settings and project references in app.json are covered, including symbol resolution and recovery from publishing failures.
+- Sandboxes come as online or container-based; container setups use Docker and BCContainerHelper.
+- Extensions can be tested under different user plans and entitlements.
+- Debugging pages cover breakpoints, attach debugging, snapshot debugging and the AL Profiler.
+- Publishing topics include compilation scope, app signing, Entra authentication on-premises and RAD publishing.
+- Testing covers AL test codeunits, test methods, handlers, test pages, test runners, HttpClient mocking, performance testing, page scripting and what Marketplace apps should test.
+- Other tools: Page Inspection, Txt2Al for converting C/AL objects (NAV 14 code) to AL, and the table data viewer for tenant tables.
 
 ## Subtopics
 

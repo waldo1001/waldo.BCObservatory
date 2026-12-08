@@ -8,11 +8,11 @@
   ],
   "summary": "Fixed deferral amount sign calculation for negative billing lines in subscription contracts. Negative lines now generate correct offsetting deferrals and post the right revenue or cost amounts.",
   "key_points": [
-    "Deferral sign now follows line quantity and document type only, eliminating dual sign application",
-    "Unit prices and direct unit costs are always unsigned; quantity carries the sign",
-    "Credit memo lines with negative quantities now have positive unit prices (changed behavior)",
-    "Extend Contract page validation prevents negative quantities",
-    "Posted documents and existing deferrals remain unchanged"
+    "Quantity alone carries a billing line's sign; unit price and direct unit cost are always unsigned",
+    "Deferral tables take their sign only from the document type, so negative lines get offsetting deferrals",
+    "Credit memo lines on new documents now have positive unit prices instead of negative ones",
+    "Extend Contract page no longer accepts a negative quantity",
+    "Posted documents and existing deferral entries are not changed"
   ],
   "change_kind": "fix",
   "behavior_change": true,

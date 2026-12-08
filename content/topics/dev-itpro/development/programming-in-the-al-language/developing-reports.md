@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-08T01:05:57.495Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -411,7 +411,7 @@ narrative: generated
 
 > Developing reports in AL for Business Central covers report objects, datasets, layouts (Word, Excel, RDLC/RDL), request pages, extensions, substitution, obsoleting, telemetry, performance, troubleshooting and testing. It answers how to design, extend, format, expose, run and diagnose reports.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing reports · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

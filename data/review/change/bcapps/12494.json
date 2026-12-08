@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/12494",
+  "input_hash": "4afa238b7ed7daa997de6cc25e5b2af5bab86093038fa94b853358a913d032c7",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:04:10.591Z",
+  "issues": [
+    "Key point limited positive unit prices to credit memo lines with negative quantities; the description says credit memo lines in general now get positive unit prices because quantity carries the sign."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020697,
+    "changes_in_call": 6
+  }
+}

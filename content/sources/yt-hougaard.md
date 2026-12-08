@@ -2,7 +2,7 @@
 id: source/yt-hougaard
 type: source
 title: Erik Hougaard
-summary: "Erik Hougaard (MVP): 25 videos in the knowledge base, 2026-09-21 to 2026-11-30, mostly about development, reporting, sales."
+summary: "Erik Hougaard (MVP): 26 videos in the knowledge base, 2026-09-21 to 2026-12-07, mostly about development, reporting, administration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-08T00:12:59.335Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1238a926bcbb8baa5bf610c77e0fede4dc8ff325f200c96e4bebe6fda89afc3f
+  input_hash: c33f863261d54ba519fd3e21639fcd4ef09189c812a7e3b35fa38187f266822c
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
@@ -60,6 +60,7 @@ links:
     - video/C5OdiYfxozc
     - video/CBRjbRd7uLM
     - video/gGgIx5EOXTE
+    - video/FzsedSHN6iA
   posts: []
   guidelines: []
 source_id: yt-hougaard
@@ -68,17 +69,17 @@ url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
 author: Erik Hougaard
 mvp: true
 full_text: false
-item_count: 25
+item_count: 26
 footprint:
   systems:
     - id: development
       weight: 10
     - id: reporting
       weight: 10
+    - id: administration
+      weight: 2
     - id: sales
       weight: 2
-    - id: administration
-      weight: 1
     - id: finance
       weight: 1
     - id: integration
@@ -102,9 +103,11 @@ footprint:
       weight: 3
     - id: advanced spreadsheets and reporting
       weight: 2
-    - id: charts
+    - id: app installation
       weight: 2
   objects:
+    - id: page Customer
+      weight: 2
     - id: table Customer
       weight: 2
     - id: table customer ledger entries
@@ -127,8 +130,6 @@ footprint:
       weight: 1
     - id: codeunit Quake engine
       weight: 1
-    - id: codeunit SFTP code client code unit
-      weight: 1
   features:
     - id: feature/573315
       weight: 1
@@ -137,12 +138,12 @@ footprint:
     - id: feature/573336
       weight: 1
 first_item: "2026-09-21"
-last_item: "2026-11-30"
+last_item: "2026-12-07"
 ---
 
 # Erik Hougaard
 
-> Erik Hougaard (MVP): 25 videos in the knowledge base, 2026-09-21 to 2026-11-30, mostly about development, reporting, sales.
+> Erik Hougaard (MVP): 26 videos in the knowledge base, 2026-09-21 to 2026-12-07, mostly about development, reporting, administration.
 
 [https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw](https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw) · channel · tier community
 
@@ -150,25 +151,25 @@ last_item: "2026-11-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (10) | advanced spreadsheets (6) | table Customer (2) |
-| reporting (10) | al development (4) | table customer ledger entries (2) |
-| sales (2) | data visualization (4) | table customer table (2) |
-| administration (1) | live data (4) | codeunit A_FirePistol (1) |
-| finance (1) | ai agent (3) | codeunit Azure blob storage code units (1) |
-| integration (1) | excel integration (3) | codeunit caption code unit (1) |
-|  | slicers (3) | codeunit codeunits (1) |
-|  | spreadsheets (3) | codeunit controller in (1) |
-|  | advanced spreadsheets and reporting (2) | codeunit Mermaid diagram codeunits (1) |
-|  | charts (2) | codeunit P underscore damage M object (1) |
+| development (10) | advanced spreadsheets (6) | page Customer (2) |
+| reporting (10) | al development (4) | table Customer (2) |
+| administration (2) | data visualization (4) | table customer ledger entries (2) |
+| sales (2) | live data (4) | table customer table (2) |
+| finance (1) | ai agent (3) | codeunit A_FirePistol (1) |
+| integration (1) | excel integration (3) | codeunit Azure blob storage code units (1) |
+|  | slicers (3) | codeunit caption code unit (1) |
+|  | spreadsheets (3) | codeunit codeunits (1) |
+|  | advanced spreadsheets and reporting (2) | codeunit controller in (1) |
+|  | app installation (2) | codeunit Mermaid diagram codeunits (1) |
+|  |  | codeunit P underscore damage M object (1) |
 |  |  | codeunit Quake engine (1) |
-|  |  | codeunit SFTP code client code unit (1) |
 
 ## Flight path
 
 Items per quarter, oldest first:
 
 - 2026-Q3: ************** 14
-- 2026-Q4: *********** 11
+- 2026-Q4: ************ 12
 
 ## Roadmap features it demonstrates
 
@@ -178,6 +179,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [What happens if you install all the apps in Business Central?](../videos/FzsedSHN6iA.md) (2026-12-07)
 - [How I reduced my on-prem pipeline from 138 to 17 builds of Business Central](../videos/gGgIx5EOXTE.md) (2026-11-30)
 - [Building the World's Best ControlAddIn for AL code in Business Central](../videos/CBRjbRd7uLM.md) (2026-11-23)
 - [Going Stargazing with the Business Central Observatory](../videos/C5OdiYfxozc.md) (2026-11-16)
@@ -197,6 +199,5 @@ Items per quarter, oldest first:
 - [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../videos/eDi32pS8eMo.md) (2026-09-21)
 - [Edit Sales Orders in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/crDXSPsoIQ8.md) (2026-09-21)
 - [Make your KPIs look sharp and dazzling in Business Central (Advanced Spreadsheets and Reporting)](../videos/cV_5MGGdGtQ.md) (2026-09-21)
-- [Edit G/L Budgets in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/WYd8Qn3wVQQ.md) (2026-09-21)
 
 Source: videos of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

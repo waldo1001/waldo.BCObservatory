@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,6 +92,7 @@ links:
     - change/bcapps/14218
     - change/bcapps/14329
     - change/bcapps/14540
+    - change/bcapps/14804
     - change/bcapps/14848
 learn_toc_path:
   - Copilot and agent capabilities
@@ -158,6 +159,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14218 Show notification only to super users in env. where copilot substitution suggestion was used](../../../changes/bcapps/14218.md) (code change): "notification about retired Copilot item substitution suggestions now appears only"
 - [#14329 Optimizing check for PA eligibility](../../../changes/bcapps/14329.md) (code change): "Speeds up opening the Purchase Invoice page and the agent runtime eligibility check"
 - [#14540 Add read-only troubleshooting session pages](../../../changes/bcapps/14540.md) (code change): "New read-only troubleshooting session pages in System Application let users search and review saved AI troubleshooting sessions"
+- [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../changes/bcapps/14804.md) (code change): "Remove Preview badge from setup wizard affecting badge display"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Payables Agent V2 profile now shows Item References as read-only"
 - [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
 - [Dynamics 365 Business Central agents: announcing new updates.](../../../posts/demiliani-com/13755.md) (community post): "GPT-5.3-chat becomes the default Copilot model, rolling out gradually across regions"

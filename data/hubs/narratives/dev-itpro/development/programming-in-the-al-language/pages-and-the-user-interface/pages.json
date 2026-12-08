@@ -1,36 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-  "input_hash": "7c233ed2742027e723d689967791b4e0c58c9be01c32514b02d7cc346771f6bc",
-  "summary": "Pages in AL for Business Central: page types and layouts, card, list, part and dialog pages, field arrangement and formatting, FactBoxes, tooltips, discoverability, page extensions, and Copilot PromptDialog pages. It answers how to design, build and extend pages and their user assistance.",
-  "overview": "This section covers how to build the user-facing pages of Business Central in AL. It starts with the basics (Pages overview, Page object, Page types and layouts, Page extension object) and then covers specific page types: card and document pages, list pages, ListPart, CardPart and HeadlinePart parts, NavigatePage setup guides, PromptDialog and ConfigurationDialog.\n\nFurther pages cover layout and field behavior: FastTab arrangement, grid and fixed controls, repeaters, indented hierarchies, tiles and field groups, field formatting, rich text, and embedded Power BI reports. A third group covers user assistance and findability: tooltips, teaching tips and tours, Tell me, page discoverability, and custom filter tokens.\n\nStart with Pages overview and Page Types and Layouts. Then use the simple card and list page examples as templates, and move to the topic pages for parts, dialogs or layout as needed.",
+  "input_hash": "c71082637ca7a8afb9bf46128085fb315b724836401496c28070e97a98b22d3e",
+  "summary": "Pages in AL for Business Central: page objects and extensions, page types (Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog, ConfigurationDialog), layout controls, FactBoxes, tiles, field formatting, discoverability and user assistance. It answers how to design, lay out, extend and document pages.",
+  "overview": "This section covers building the user interface of Business Central in AL. It starts with the page object, page extension object, the pages overview, and the page types and layouts, then goes into designing card, document and list pages. Simple card and list page examples show working code against the Customer table.\n\nFurther pages cover layout and data presentation: FastTab field arrangement, grid and fixed controls, repeaters, indented hierarchies, tiles and field groups, field formatting, rich text, custom filter tokens, and embedded Power BI reports. Parts (ListPart, CardPart, HeadlinePart, FactBoxes) are described for reuse inside other pages, including Role Center headlines.\n\nOther pages cover user assistance and special page types: tooltips, teaching tips and tours, Tell me and page discoverability, assisted setup guides, PromptDialog with prompt guides and error handling, and ConfigurationDialog. Start with Pages overview and Page object, then pick the page type you need.",
   "key_points": [
-    "Page types include Card, Document, List, Worksheet, RoleCenter, NavigatePage, PromptDialog and ConfigurationDialog (preview); Page extension objects use addfirst, addlast, addafter, addbefore, modify and move keywords.",
-    "Parts (ListPart, CardPart, HeadlinePart, Power BI report parts) embed in other pages; FactBoxes in the right pane are filtered with SubPageLink or SubPageView.",
-    "Layout options: FastTabs with Importance-based promotion (one to three columns), grid control with GridLayout, a read-only fixed control for matrix layouts, and repeaters with Width and FreezeColumn.",
-    "Indented hierarchies use IndentationColumn, IndentationControls, ShowAsTree and TreeInitialState; tile view uses a Brick field group, and DropDown field groups control dropdowns.",
-    "Tooltips set on table fields inherit to pages from 2024 release wave 1 and can be overridden on the page; CodeCop rule AA0234 applies.",
-    "Tell me discoverability depends on UsageCategory, with AdditionalSearchTerms to improve it; teaching tips use AboutTitle and AboutText.",
-    "PromptDialog pages (runtime 12.1) have Prompt, Content, PromptOptions, SystemActions and PromptGuide areas, and from 2024 release wave 2 show errors inline.",
-    "Field formatting uses AutoFormatType, AutoFormatExpression and DecimalPlaces; custom filter tokens resolve through the OnResolveTextFilterToken event."
+    "Page types are set with the PageType property: Card, Document, List, Worksheet, RoleCenter, plus part, NavigatePage, PromptDialog and ConfigurationDialog (preview).",
+    "Page extension objects change existing pages with addfirst, addlast, addafter, addbefore, modify and move keywords.",
+    "Embeddable parts: ListPart (repeater), CardPart, HeadlinePart, Power BI report parts, and FactBoxes filtered with SubPageLink or SubPageView.",
+    "Layout controls: FastTab reflow in one to three columns with Importance, grid control (GridLayout = Columns), and the read-only fixed control (2023 release wave 1, version 22.0).",
+    "Lists: repeater properties (Width, FreezeColumn), indented hierarchies (IndentationColumn, ShowAsTree, runtime 5.0), and tile view through the Brick field group.",
+    "Table-field tooltips are inherited by pages from 2024 release wave 1, and page fields can override them. CodeCop rule AA0234 applies.",
+    "Discoverability: UsageCategory and AdditionalSearchTerms for Tell me, Role Explorer, teaching tips (AboutTitle, AboutText), and tours.",
+    "AI and guided UI: PromptDialog (runtime 12.1) with prompt guides and inline error handling (2024 release wave 2), and NavigatePage assisted setup guides."
   ],
   "members_used": 33,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:32.594Z",
+  "at": "2026-12-08T01:05:09.255Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.038094
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.752Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 1 says page extensions use 'modify and move keywords'. The source lists four separate move keywords: movefirst, movelast, moveafter and movebefore. There is no keyword called just 'move'. Small wording issue; it would be clearer to name the four keywords."
-    ],
-    "input_hash": "7c233ed2742027e723d689967791b4e0c58c9be01c32514b02d7cc346771f6bc",
-    "cost_usd": null
+    "cost_usd": 0.039122000000000004
   }
 }

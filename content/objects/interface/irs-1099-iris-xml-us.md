@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 98c19c18be874764452072352aa6818554cc29fbac23c067e6548c3597a9255e
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/US/IRSForms/app/src/Interface/IRS1099IRISXml.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/US/IRSForms/app/src/Interface/IRS1099IRISXml.Interface.al
     title: src/Apps/US/IRSForms/app/src/Interface/IRS1099IRISXml.Interface.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
@@ -74,7 +74,7 @@ relations:
 
 > Interface "IRS 1099 IRIS Xml" (US) in the US country layer (Microsoft.Finance.VAT.Reporting). 3 public procedures. Introduced in BC29, still in BC30.
 
-US country layer · Microsoft.Finance.VAT.Reporting · BC29-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/US/IRSForms/app/src/Interface/IRS1099IRISXml.Interface.al) · facts from BC29
+US country layer · Microsoft.Finance.VAT.Reporting · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/US/IRSForms/app/src/Interface/IRS1099IRISXml.Interface.al) · facts from BC29
 
 An object of the [US localization](../../localizations/us.md), not part of W1.
 

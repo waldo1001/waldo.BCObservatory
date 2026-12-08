@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 413 posts in the knowledge base, 2025-04-28 to 2026-12-04, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 415 posts in the knowledge base, 2025-04-28 to 2026-12-07, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:13:03.967Z"
+  at: "2026-12-08T00:12:59.335Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fba7190879c2a5fe448049770e6b54deb5738a1365dd6e583b4f671ea67041ef
+  input_hash: 59b7d23cc4e7bc98611ff615d460f0d006e69014c0e66e6060f99a0b756b6073
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -446,6 +446,8 @@ links:
     - post/yzhums-com/77717
     - post/yzhums-com/77758
     - post/yzhums-com/75704
+    - post/yzhums-com/77067
+    - post/yzhums-com/77813
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -453,29 +455,29 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 413
+item_count: 415
 footprint:
   systems:
     - id: development
-      weight: 295
+      weight: 296
     - id: administration
-      weight: 221
+      weight: 223
     - id: platform
-      weight: 206
+      weight: 207
     - id: sales
       weight: 91
+    - id: reporting
+      weight: 80
     - id: integration
       weight: 79
-    - id: reporting
-      weight: 78
   topics:
     - id: al development
       weight: 68
     - id: bc28
       weight: 27
-    - id: bc27
-      weight: 23
     - id: customization
+      weight: 24
+    - id: bc27
       weight: 23
     - id: bc29
       weight: 22
@@ -484,7 +486,7 @@ footprint:
     - id: on-premises
       weight: 18
     - id: admin center
-      weight: 16
+      weight: 17
     - id: al language
       weight: 16
     - id: copilot
@@ -516,12 +518,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-04"
+last_item: "2026-12-07"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 413 posts in the knowledge base, 2025-04-28 to 2026-12-04, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 415 posts in the knowledge base, 2025-04-28 to 2026-12-07, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -529,14 +531,14 @@ last_item: "2026-12-04"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (295) | al development (68) | table Customer (14) |
-| administration (221) | bc28 (27) | table Sales Header (12) |
-| platform (206) | bc27 (23) | page Customer Card (10) |
-| sales (91) | customization (23) | page Item List (10) |
-| integration (79) | bc29 (22) | page Item Card (9) |
-| reporting (78) | release wave 2 (20) | page Customer List (8) |
+| development (296) | al development (68) | table Customer (14) |
+| administration (223) | bc28 (27) | table Sales Header (12) |
+| platform (207) | customization (24) | page Customer Card (10) |
+| sales (91) | bc27 (23) | page Item List (10) |
+| reporting (80) | bc29 (22) | page Item Card (9) |
+| integration (79) | release wave 2 (20) | page Customer List (8) |
 |  | on-premises (18) | page Sales Order (8) |
-|  | admin center (16) | table Sales Line (7) |
+|  | admin center (17) | table Sales Line (7) |
 |  | al language (16) | codeunit Temp Blob (6) |
 |  | copilot (16) | page Vendor Card (6) |
 |  |  | codeunit Type Helper (5) |
@@ -552,10 +554,12 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 43
+- 2026-Q4: **************************************** 45
 
 ## Most recent
 
+- [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../posts/yzhums-com/77813.md) (2026-12-07)
+- [Dynamics 365 Business Central Blog Series: Word Add-in](../posts/yzhums-com/77067.md) (2026-12-07)
 - [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](../posts/yzhums-com/75704.md) (2026-12-04)
 - [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../posts/yzhums-com/77758.md) (2026-12-03)
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../posts/yzhums-com/77717.md) (2026-12-02)
@@ -574,7 +578,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: New 28+ License Key for On-Premises (license key version update)](../posts/yzhums-com/77267.md) (2026-11-10)
 - [Microsoft Announces New Business Central + Copilot Bundles Starting January 2027](../posts/yzhums-com/77170.md) (2026-11-09)
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)](../posts/yzhums-com/77153.md) (2026-11-06)
-- [Business Central 2026 release wave 2 (BC29): New notification bar](../posts/yzhums-com/77124.md) (2026-11-06)
-- [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../posts/yzhums-com/76760.md) (2026-11-05)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

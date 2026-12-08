@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages
 type: topic
 title: Pages
-summary: "Pages in AL for Business Central: page types and layouts, card, list, part and dialog pages, field arrangement and formatting, FactBoxes, tooltips, discoverability, page extensions, and Copilot PromptDialog pages. It answers how to design, build and extend pages and their user assistance."
+summary: "Pages in AL for Business Central: page objects and extensions, page types (Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog, ConfigurationDialog), layout controls, FactBoxes, tiles, field formatting, discoverability and user assistance. It answers how to design, lay out, extend and document pages."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.752Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7c233ed2742027e723d689967791b4e0c58c9be01c32514b02d7cc346771f6bc
+  input_hash: c71082637ca7a8afb9bf46128085fb315b724836401496c28070e97a98b22d3e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-adding-a-factbox-to-page
@@ -96,13 +96,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists
-    title: Designing Indented Hierarchy Lists
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-list-pages
     title: Designing List Pages for Business Central
     date: "2026-11-05"
@@ -148,6 +141,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-format-field-data
     title: Formatting the data in a field
     date: "2026-07-03"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists
+    title: Indented Hierarchy Lists in Business Central
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -262,7 +262,6 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-adding-filter-tokens
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-navigate-pages
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-card-pages
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-list-pages
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-lists-as-tiles
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-power-bi-report-parts
@@ -270,6 +269,7 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-arranging-fields-on-fasttab
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-field-groups
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-format-field-data
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-listparts
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-discoverability
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-ext-object
@@ -338,28 +338,28 @@ narrative: generated
 
 # Pages
 
-> Pages in AL for Business Central: page types and layouts, card, list, part and dialog pages, field arrangement and formatting, FactBoxes, tooltips, discoverability, page extensions, and Copilot PromptDialog pages. It answers how to design, build and extend pages and their user assistance.
+> Pages in AL for Business Central: page objects and extensions, page types (Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog, ConfigurationDialog), layout controls, FactBoxes, tiles, field formatting, discoverability and user assistance. It answers how to design, lay out, extend and document pages.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Pages and the user interface](../pages-and-the-user-interface.md) > Pages · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Pages and the user interface](../pages-and-the-user-interface.md) > Pages · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how to build the user-facing pages of Business Central in AL. It starts with the basics (Pages overview, Page object, Page types and layouts, Page extension object) and then covers specific page types: card and document pages, list pages, ListPart, CardPart and HeadlinePart parts, NavigatePage setup guides, PromptDialog and ConfigurationDialog.
+This section covers building the user interface of Business Central in AL. It starts with the page object, page extension object, the pages overview, and the page types and layouts, then goes into designing card, document and list pages. Simple card and list page examples show working code against the Customer table.
 
-Further pages cover layout and field behavior: FastTab arrangement, grid and fixed controls, repeaters, indented hierarchies, tiles and field groups, field formatting, rich text, and embedded Power BI reports. A third group covers user assistance and findability: tooltips, teaching tips and tours, Tell me, page discoverability, and custom filter tokens.
+Further pages cover layout and data presentation: FastTab field arrangement, grid and fixed controls, repeaters, indented hierarchies, tiles and field groups, field formatting, rich text, custom filter tokens, and embedded Power BI reports. Parts (ListPart, CardPart, HeadlinePart, FactBoxes) are described for reuse inside other pages, including Role Center headlines.
 
-Start with Pages overview and Page Types and Layouts. Then use the simple card and list page examples as templates, and move to the topic pages for parts, dialogs or layout as needed.
+Other pages cover user assistance and special page types: tooltips, teaching tips and tours, Tell me and page discoverability, assisted setup guides, PromptDialog with prompt guides and error handling, and ConfigurationDialog. Start with Pages overview and Page object, then pick the page type you need.
 
 ## Key points
 
-- Page types include Card, Document, List, Worksheet, RoleCenter, NavigatePage, PromptDialog and ConfigurationDialog (preview); Page extension objects use addfirst, addlast, addafter, addbefore, modify and move keywords.
-- Parts (ListPart, CardPart, HeadlinePart, Power BI report parts) embed in other pages; FactBoxes in the right pane are filtered with SubPageLink or SubPageView.
-- Layout options: FastTabs with Importance-based promotion (one to three columns), grid control with GridLayout, a read-only fixed control for matrix layouts, and repeaters with Width and FreezeColumn.
-- Indented hierarchies use IndentationColumn, IndentationControls, ShowAsTree and TreeInitialState; tile view uses a Brick field group, and DropDown field groups control dropdowns.
-- Tooltips set on table fields inherit to pages from 2024 release wave 1 and can be overridden on the page; CodeCop rule AA0234 applies.
-- Tell me discoverability depends on UsageCategory, with AdditionalSearchTerms to improve it; teaching tips use AboutTitle and AboutText.
-- PromptDialog pages (runtime 12.1) have Prompt, Content, PromptOptions, SystemActions and PromptGuide areas, and from 2024 release wave 2 show errors inline.
-- Field formatting uses AutoFormatType, AutoFormatExpression and DecimalPlaces; custom filter tokens resolve through the OnResolveTextFilterToken event.
+- Page types are set with the PageType property: Card, Document, List, Worksheet, RoleCenter, plus part, NavigatePage, PromptDialog and ConfigurationDialog (preview).
+- Page extension objects change existing pages with addfirst, addlast, addafter, addbefore, modify and move keywords.
+- Embeddable parts: ListPart (repeater), CardPart, HeadlinePart, Power BI report parts, and FactBoxes filtered with SubPageLink or SubPageView.
+- Layout controls: FastTab reflow in one to three columns with Importance, grid control (GridLayout = Columns), and the read-only fixed control (2023 release wave 1, version 22.0).
+- Lists: repeater properties (Width, FreezeColumn), indented hierarchies (IndentationColumn, ShowAsTree, runtime 5.0), and tile view through the Brick field group.
+- Table-field tooltips are inherited by pages from 2024 release wave 1, and page fields can override them. CodeCop rule AA0234 applies.
+- Discoverability: UsageCategory and AdditionalSearchTerms for Tell me, Role Explorer, teaching tips (AboutTitle, AboutText), and tours.
+- AI and guided UI: PromptDialog (runtime 12.1) with prompt guides and inline error handling (2024 release wave 2), and NavigatePage assisted setup guides.
 
 ## Learn pages
 
@@ -378,7 +378,6 @@ Start with Pages overview and Page Types and Layouts. Then use the simple card a
 - [Designing Assisted Setup Guides](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-navigate-pages): Learn how to build and register assisted setup guides in Business Central with NavigatePage steps, footer actions, and temporary source records.
   - In the observatory: [Codeunit 1990 "Guided Experience"](../../../../../objects/codeunit/1990.md), [Enum 1815 "Assisted Setup Group"](../../../../../objects/enum/1815.md), [Enum 3710 "Video Category"](../../../../../objects/enum/3710.md), [Page 1801 "Assisted Setup"](../../../../../objects/page/1801.md), [Page 5198 "Attendee Wizard Subform"](../../../../../objects/page/5198.md), [Table 1990 "Guided Experience Item"](../../../../../objects/table/1990.md)
 - [Designing Card Pages in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-card-pages): Learn how to design Business Central card and document pages with clear FastTabs, fields, actions, subpages, FactBoxes, and mobile layouts.
-- [Designing Indented Hierarchy Lists](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists): This article explains how to indent rows in a repeater control to design hierarchical lists. You can nest records that users can navigate, expand, and collapse.
 - [Designing List Pages for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-list-pages): Learn how to design Business Central list pages with clear layouts, useful actions, filters, tile views, and device-specific behavior.
 - [Display Data as Tiles](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-lists-as-tiles): Describes how to display a list as tiles
 - [Embed Power BI reports in pages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-power-bi-report-parts): Explains how to display Power BI reports on pages in Business Central
@@ -388,6 +387,7 @@ Start with Pages overview and Page Types and Layouts. Then use the simple card a
   - In the observatory: [Page 21 "Customer Card"](../../../../../objects/page/21.md)
 - [Field groups](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-field-groups): Discover how to use the `fieldgroups` keyword to configure DropDown and Brick field groups in table and table extension objects.
 - [Formatting the data in a field](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-format-field-data): Learn how to format data in a field, either on the table level or on the page/report level.
+- [Indented Hierarchy Lists in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists): Design fixed and collapsible hierarchy lists with AL repeater properties. Configure indentation, initial tree state, and editable examples in Business Central.
 - [ListPart Pages in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-listparts): Learn how to create a ListPart page in Business Central and add it to a Role Center, FactBox, or document page to show a list of related records.
 - [Page discoverability](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-discoverability): Introducing how to make Business Central pages discoverable by users.
 - [Page extension object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-ext-object): Extend page objects with page extension objects in AL for Business Central.

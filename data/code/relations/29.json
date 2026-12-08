@@ -2,12 +2,12 @@
   "inputs": [
     7,
     [
-      "d0b10d7adf2a73f67eded633a928e5fd34570547",
+      "ee4078bb1161a7390af4829a515897c475d21d69",
       "5",
       9478,
-      "d0b10d7adf2a73f67eded633a928e5fd34570547",
+      "ee4078bb1161a7390af4829a515897c475d21d69",
       "5",
-      7091
+      7092
     ]
   ],
   "schema": "al-relations@1",
@@ -116287,13 +116287,31 @@
       "s": "tableextension/6908",
       "t": "table/6923",
       "k": "calc_formula",
+      "via": "Alternate Approver Name"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "calc_formula",
       "via": "Approval Expense User Name"
     },
     {
       "s": "tableextension/6908",
       "t": "table/6923",
       "k": "calc_formula",
+      "via": "Approver Expense User Name"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "calc_formula",
       "via": "Requested For Name"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "table_relation",
+      "via": "Alternate Approver No."
     },
     {
       "s": "tableextension/6908",
@@ -116311,7 +116329,19 @@
       "s": "tableextension/6908",
       "t": "table/6923",
       "k": "table_relation",
+      "via": "Approver Expense User No."
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "table_relation",
       "via": "Approver User Id Filter"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "table_relation",
+      "via": "Primary Approver No."
     },
     {
       "s": "tableextension/6908",
@@ -178407,7 +178437,13 @@
       "OnAfterReopen": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/6908",
+            "proc": "OnAfterReopenSpendRequest",
+            "app": "ExpenseAgent"
+          }
+        ]
       },
       "OnBeforeClose": {
         "kind": "integration",
@@ -284777,7 +284813,7 @@
     }
   },
   "dead_events": {
-    "count": 22509
+    "count": 22508
   },
   "unresolved": [
     {
@@ -295042,14 +295078,14 @@
     "source_table": 3647,
     "card_page": 320,
     "lookup_page": 829,
-    "table_relation": 10238,
-    "calc_formula": 2562,
+    "table_relation": 10241,
+    "calc_formula": 2564,
     "drilldown_page": 526,
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 76,
-    "subscribes": 5201,
-    "edges": 20714,
+    "subscribes": 5202,
+    "edges": 20719,
     "published_events": 26344,
-    "dead_events": 22509
+    "dead_events": 22508
   }
 }

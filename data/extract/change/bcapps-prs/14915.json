@@ -8,11 +8,11 @@
   ],
   "summary": "Unused prepayment, cash advance, and transaction grouping settings in Expense Agent Setup are hidden and marked pending obsolete, with telemetry for grouping uptake removed.",
   "key_points": [
-    "Page and table fields for unused prepayment/cash advance and grouping settings are hidden from users",
-    "API fields and objects marked as pending obsolete in preparation for future removal",
-    "Default value assignments and demo data initialization for these settings removed",
-    "Grouping uptake telemetry removed from the system",
-    "Database values retained until schema cleanup in a future release"
+    "Prepayment/cash advance and transaction grouping controls are hidden on the Expense Agent Setup page",
+    "Related page, table and beta API fields are marked pending obsolete until CLEAN30",
+    "Unused default value and demo data assignment for these settings removed",
+    "Grouping uptake telemetry removed",
+    "Existing field values stay in the database until schema cleanup"
   ],
   "change_kind": "obsoletion",
   "behavior_change": true,

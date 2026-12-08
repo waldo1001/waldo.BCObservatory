@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 5126b453021b46641f864d9d8e9ef75af6683f2f4911a3fa921f35023e3d6895
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/CompanyHub/app/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedCOHUB.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/CompanyHub/app/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedCOHUB.Entitlement.al
     title: src/Apps/W1/CompanyHub/app/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedCOHUB.Entitlement.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Essential - Embedded COHUB" in CompanyHub (Mirosoft.Integration.CompanyHub). Introduced in BC29, still in BC30.
 
-CompanyHub · Mirosoft.Integration.CompanyHub · BC29-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/CompanyHub/app/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedCOHUB.Entitlement.al) · facts from BC29
+CompanyHub · Mirosoft.Integration.CompanyHub · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/CompanyHub/app/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedCOHUB.Entitlement.al) · facts from BC29
 
 ## Across versions
 

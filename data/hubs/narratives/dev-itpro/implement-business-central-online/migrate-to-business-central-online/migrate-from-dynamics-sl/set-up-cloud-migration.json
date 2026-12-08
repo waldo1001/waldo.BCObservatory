@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/set-up-cloud-migration",
+  "input_hash": "e0b93569beb7bed3685f88ce8860192472cbe2c7f1b474f1a89f92b9929d1305",
+  "summary": "Setup of cloud migration from Dynamics SL on-premises to Business Central online. It answers questions about the Cloud Migration Setup guide, the SQL connection and integration runtime, company selection, and the SL Company Migration Configuration page settings.",
+  "overview": "This section covers the setup steps for moving Dynamics SL data to Business Central online. Cloud Migration Setup creates the connection and pipelines between the on-premises database and the online tenant, creates the selected companies, and prepares the environment for replication. It does not migrate business data itself.\n\nThe pages fit together in order. Start with the overview to see what the setup does (SQL database connection, integration runtime, preparation and replication pipelines, compatibility checks). Then follow the setup page for Dynamics SL, which walks through the Cloud Migration Setup guide. Finally, use the SL Company Migration Configuration page to set global and per-company options for the data to migrate.",
+  "key_points": [
+    "Cloud Migration Setup connects the on-premises and online tenant databases and sets up the pipelines, but does not migrate business data.",
+    "The setup guide covers SQL database connection configuration, integration runtime setup, and company selection.",
+    "Related steps include delegated administrator approval and runtime service key reset.",
+    "The overview mentions a preparation pipeline, a replication pipeline, and compatibility checks.",
+    "The SL Company Migration Configuration page sets global and per-company settings.",
+    "Configuration options include module selection, global dimensions, and master data only migration.",
+    "Further options control auto posting, inactive records migration, and posting groups migration.",
+    "The page also sets historical data cutoffs."
+  ],
+  "members_used": 3,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:20.049Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.010073
+  }
+}

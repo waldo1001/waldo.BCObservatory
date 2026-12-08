@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e17a28561c2270ecfe48453060972e301f1b58f36c5634acd1bbf45230a395a3
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseDocumentInfoProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseDocumentInfoProvider.Interface.al
     title: src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseDocumentInfoProvider.Interface.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "PEPPOL Purchase Document Info Provider" in PEPPOL (Microsoft.Peppol). 1 public procedures. Introduced in BC29, still in BC30.
 
-PEPPOL · Microsoft.Peppol · BC29-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseDocumentInfoProvider.Interface.al) · facts from BC29
+PEPPOL · Microsoft.Peppol · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseDocumentInfoProvider.Interface.al) · facts from BC29
 
 ## Procedures
 

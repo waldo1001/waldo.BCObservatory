@@ -6,12 +6,11 @@
   "systems_joined": [
     "inventory"
   ],
-  "summary": "Manufacturing journal posting no longer fails with a \"Production Blocked is Output\" error when creating rounding adjustments for existing output entries.",
+  "summary": "Adjust Cost - Item Entries no longer fails with a \"Production Blocked is Output\" error when it creates a rounding adjustment for existing output entries. The fix is in the Mfg. Item Jnl.-Post Line codeunit.",
   "key_points": [
-    "Fixes incorrect handling of production blocked status during rounding adjustments",
-    "Affects manufacturing item journal posting logic",
-    "Includes test coverage for the specific scenario",
-    "Resolves blocker in cost adjustment workflow"
+    "Cost adjustment could fail while posting rounding adjustments for existing output entries",
+    "Fix made in codeunit Mfg. Item Jnl.-Post Line",
+    "New test added in the SCM production journal tests"
   ],
   "change_kind": "fix",
   "behavior_change": true,

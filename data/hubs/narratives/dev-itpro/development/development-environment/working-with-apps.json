@@ -1,24 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/development-environment/working-with-apps",
-  "input_hash": "0dabae7321bc09be58f4953cfb345f7f56436159c84785bb47af80f317b72fcc",
-  "summary": "Working with apps covers how to build and manage Business Central AL extensions: app identity in app.json, runtime version choice, packaging resources, adding data to install, and library and dependency apps. It answers questions about manifest settings, versioning, and what ships with an extension.",
-  "overview": "This section collects practical topics for developers who manage AL apps beyond writing code. Most of them revolve around the app.json manifest: the app's identity (ID, version, name, publisher, scope), the AL runtime version, and the resource folders an extension packages or exposes.\n\nStart with the app identity page to learn when the app ID, version, name and publisher can be changed. Then read the runtime version page to pick a runtime that all your target environments, including Business Central online, support. The resources page and the page on adding data cover what an extension can carry and read at run time or import at install. The library and dependency apps FAQ covers shared code apps that other apps depend on, including packaging, installing, validating and updating them.",
+  "input_hash": "cbc28cc2bbd220fa99695b6f0b15dd469ae8184958ec5b6e9eaf5adb520f97f6",
+  "summary": "Working with apps covers how to build and manage AL extensions for Business Central: app identity in app.json, runtime version choice, packaged resources, bundled data, and library or dependency apps. It answers questions about manifest settings, what to ship inside an extension, and how shared code apps behave.",
+  "overview": "This section collects practical topics for developers who package AL apps. The core file is app.json. It holds the app ID, version, name, publisher, runtime version and resource folder settings, so most pages come back to it.\n\nStart with the app identity page to learn when to change the app ID, version, name or publisher. Then read the runtime version page to pick a runtime that every target environment supports, including Business Central online. After that, use the resources page and the data page to decide what to ship inside the extension: files other extensions can read, permission sets, web services, table data and report layouts.\n\nIf your app is shared code that other apps depend on, read the library and dependency apps FAQ. It covers packaging, installing, validating and updating such apps, plus marketplace offers and version requirements.",
   "key_points": [
-    "App identity is managed in app.json. The identity page explains when and how to change app ID, version, name, publisher and scope.",
-    "The AL runtime version is set in app.json and determines which AL capabilities you can use. Choose one supported by all target environments, including Business Central online.",
-    "The runtime version page lists the version history and the compiler defaults, and mentions IntelliSense support.",
-    "Resources are packaged with resourceFolders in app.json. publicResourceFolders exposes resources so other extensions can read them. This is documented for runtime version 18.0.",
-    "Resource limits are 16 MB per file, 128 MB per folder and 256 files.",
-    "Extensions can include permission sets, web services, table data and custom report layouts, which are imported during installation. The NavApp.LoadPackageData procedure is mentioned for the table data.",
-    "The library and dependency apps FAQ covers distribution, dependency resolution, marketplace offers, version requirements, technical validation and update behavior."
+    "App identity is managed in app.json. The identity page explains when and how to change app ID, version, name and publisher.",
+    "The AL runtime version is set in app.json and determines which AL capabilities are available. Choose one supported by all target environments, including Business Central online.",
+    "The runtime version page covers compiler defaults, runtime version history and IntelliSense support, with releases from 2024 release wave 2 to 2026 release wave 2.",
+    "Resources are packaged with resourceFolders in app.json. publicResourceFolders exposes resources to other extensions (runtime version 18.0).",
+    "Resource limits: 16 MB per file, 128 MB per folder, 256 files.",
+    "Extensions can include data such as permission sets, web services, starting table data and custom report layouts, exported with export commands and used during installation (version 18).",
+    "The library and dependency apps FAQ covers dependency resolution, manifest settings, version requirements, marketplace offers, technical validation and update behavior."
   ],
   "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-02T01:08:25.953Z",
+  "at": "2026-12-08T01:05:35.052Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012303
+    "cost_usd": 0.024363999999999997
   }
 }

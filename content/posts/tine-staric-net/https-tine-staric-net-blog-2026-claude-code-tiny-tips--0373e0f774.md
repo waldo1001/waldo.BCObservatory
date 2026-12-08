@@ -19,7 +19,7 @@ review:
   at: "2026-10-07T23:46:46.128Z"
   flags: []
 generated:
-  at: "2026-11-07T00:15:21.625Z"
+  at: "2026-12-08T00:12:59.335Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -73,7 +73,7 @@ preview:
   image_h: null
   site_name: Tech Adventures in Business Central | AL Development & AI Solutions
   favicon: https://tine.staric.net/favicon.ico
-  probed_at: "2026-11-07T00:57:19.817Z"
+  probed_at: "2026-12-08T00:59:55.803Z"
 ---
 
 # Claude Code: Tiny Tips

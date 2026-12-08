@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14639",
+  "input_hash": "9ad45fc972d922b042aefa7f6642002595d0d99378d4694a7fd4e825234dabe3",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:04:14.789Z",
+  "issues": [
+    "Summary says the journal opens on the approver's correct batch; per description it opens on the line's own batch instead of the approver's last-used batch.",
+    "Change applies to W1 and APAC, CH, ES, FR, GB, IT, RU versions of Item Journal Line."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020131,
+    "changes_in_call": 6
+  }
+}

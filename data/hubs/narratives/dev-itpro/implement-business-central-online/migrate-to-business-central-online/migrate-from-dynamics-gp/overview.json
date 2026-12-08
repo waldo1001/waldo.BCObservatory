@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
+  "input_hash": "a87e3aef819767889c506f2bab5b627c4e6b76f2f3de0a7b67262d07384eb676",
+  "summary": "Overview of migrating Dynamics GP on-premises data to Business Central online. It covers the end-to-end migration process, which GP data is migrated, how to manage migration runs in the Cloud Migration Management page, and how daily GP work maps to Business Central.",
+  "overview": "This section introduces the migration of Dynamics GP data to Business Central online. The main overview page describes the full process: assessment, preparation, setup, data replication, upgrade, validation, and completion. It also mentions Azure Data Factory integration.\n\nThe data migration page explains what moves across: fiscal periods (converted to accounting periods), chart of accounts with segment mapping, dimensions and shortcut dimensions, statistical accounts, customer and vendor master records with outstanding transactions, inventory items, checkbook data, and historical snapshots. These are configured on the GP Company Migration Configuration page.\n\nOnce migration is running, the Cloud Migration Management page is the central place to monitor runs, view replication statistics, trigger data replication and upgrade, and manage the runtime service key. A video compares daily work in GP and Business Central (receivables, payables, cash receipts, dimensions, journals, reporting) for users who are changing systems. Start with the migration overview, then read the data migration page before configuring.",
+  "key_points": [
+    "The migration process runs through assessment, preparation, setup, data replication, upgrade, validation, and completion.",
+    "Azure Data Factory is part of the migration integration.",
+    "GP fiscal periods are converted to Business Central accounting periods.",
+    "The chart of accounts is migrated with segment mapping, plus dimensions, shortcut dimensions, and statistical accounts.",
+    "Customer and vendor master records come with outstanding transactions; inventory items, checkbook data, and historical snapshots are also covered.",
+    "Migration is configured on the GP Company Migration Configuration page.",
+    "The Cloud Migration Management page tracks migration runs and replication statistics, and runs data replication and upgrade.",
+    "The Cloud Migration Management page also handles runtime service key management."
+  ],
+  "members_used": 4,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:14.080Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012657
+  }
+}

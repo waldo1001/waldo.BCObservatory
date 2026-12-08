@@ -12,7 +12,7 @@ review:
   at: "2026-12-07T00:55:29.081Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,8 +139,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-export-data-for-extension
-    title: Adding data for Extensions
-    date: "2021-04-01"
+    title: Adding Data for Business Central Extensions
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -236,6 +236,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-example
+    title: AL Event Example in Business Central
+    date: "2026-11-30"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-explorer
     title: AL Explorer
     date: "2024-09-18"
@@ -288,13 +295,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/properties/devenv-properties
     title: AL Properties Overview for Business Central
     date: "2026-10-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-simple-statements
-    title: AL simple statements
-    date: "2025-01-24"
     commit: null
     t: null
     quote: null

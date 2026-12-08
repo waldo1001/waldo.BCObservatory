@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:03.316Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,6 +74,7 @@ links:
     - post/aardvarklabs-blog/3579
     - post/aardvarklabs-blog/3631
     - post/aardvarklabs-blog/3704
+    - post/demiliani-com/17748
     - post/yzhums-com/61951
     - post/yzhums-com/68672
   guidelines: []
@@ -90,7 +91,7 @@ coverage:
   learn: 5
   code: 0
   video: 4
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: d83985e3f53052e05e48c65c878b806990be809f7b8b581f42a7ef7809a3e59f
@@ -135,6 +136,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Creating a Low-Cost RFID System with Business Central and Power Automate](../../../../posts/aardvarklabs-blog/3579.md) (community post): "Power Automate sits in the middle so the device avoids OAuth; its HTTP trigger"
 - [Using Power Automate for Business Central SFTP](../../../../posts/aardvarklabs-blog/3631.md) (community post): "Use Power Automate to retrieve SFTP files and post them to Business Central"
 - [Push Documents from Business Central to SFTP via Power Automate](../../../../posts/aardvarklabs-blog/3704.md) (community post): "Power Automate listens for the business event, retrieves the file and metadata"
+- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../../posts/demiliani-com/17748.md) (community post): "On Azure these become a Service Bus queue with one session per user"
 - [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../posts/yzhums-com/61951.md) (community post): "Disable the Power Automate action group for all Business Central users"
 - [Dynamics 365 Business Central Blog Series: Handle CSV (comma-separated values) files](../../../../posts/yzhums-com/68672.md) (community post): "Power Automate can export BC data to CSV (JSON to CSV) and import CSV into BC (CSV to JSON)."
 - [What's New: Business Central Integration with Power Platform including Power BI(2024 release wave 2)](../../../../videos/6Zb7VAvLVm4.md) (video): "Power Automate New Designer Support; Copilot-Assisted Flow Building in Business Central"

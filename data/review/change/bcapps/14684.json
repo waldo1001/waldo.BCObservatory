@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14684",
+  "input_hash": "322a2c697d6957c2c3071e6c7aa3c0edf55e5a379947a2076c0e4f107bced2e5",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-08T01:04:10.591Z",
+  "issues": [
+    "Summary and key points match the dataset and RDLC layout changes in the description."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020697,
+    "changes_in_call": 6
+  }
+}

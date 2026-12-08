@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/prepare",
+  "input_hash": "acfed2c1f641b3e604fa95f2901afe7e353b34b307d73213cdec407eaf1a0c42",
+  "summary": "Preparation steps for migrating Business Central on-premises to Business Central online. It answers questions on planning, matching SQL table definitions, cleaning data, estimating compressed size, improving migration performance, and the risks of migrating companies into live tenants.",
+  "overview": "This section covers what to do before starting a cloud migration from Business Central on-premises. It begins with a planning page that helps you assess your current state, decide which company and extension data to migrate, estimate data size, prepare the database, and set up a governance plan with runbooks and a dry run cadence.\n\nThe other pages go deeper on single tasks. Some prepare the source: aligning SQL table definitions (primary keys, field names, data types, lengths), cleaning corrupted code fields and company names, and archiving or compressing old data. One page explains how to estimate compressed size, since online tables use page compression. Another gives performance steps for large databases. A separate page warns about migrating companies into a tenant that is already live.\n\nStart with the planning page, then work through the data cleaning, table alignment and size estimation pages before a dry run. Read the performance page if the database is large. Read the live tenant page before moving companies into a tenant already in use. The upgrade planning page applies when coming from Dynamics NAV.",
+  "key_points": [
+    "Source and destination table definitions must match for replication: primary keys, field names, data types and field lengths.",
+    "Clean data first: the Invoke-NAVSanitizeField cmdlet fixes corrupted code fields, corrupted company names must be identified, and old data can be compressed or archived.",
+    "All Business Central online tables use page compression, so on-premises database size can differ after migration. Use SQL Server compression estimates to plan.",
+    "For large databases, deploy to Azure SQL, upscale the database, reduce companies per batch, reorganize indexes, update statistics and manage API data upgrades.",
+    "Migrating on-premises companies into a live tenant is not officially supported and risks data loss. Known problems include permission replacement (INTELLIGENT CLOUD permission set), per-database tables such as Tenant Media, number sequences and duplicate upgrades.",
+    "The planning page recommends assessing current state, choosing company and extension data, using change tracking, and validating with dry runs (it mentions Business Central 14).",
+    "NAV upgrade considerations include converting extensions from V1 to V2, upgrade codeunits, per-tenant extensions, schema changes, MenuSuite searches and CRM integration upgrade (Spring 2019, version 14)."
+  ],
+  "members_used": 7,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:09.106Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.019052
+  }
+}

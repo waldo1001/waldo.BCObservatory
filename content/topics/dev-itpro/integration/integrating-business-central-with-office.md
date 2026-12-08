@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.881Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -54,16 +54,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams
-    title: Developing for Microsoft Teams Integration
-    date: "2022-11-23"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards
+    title: Customize Business Central Cards in Microsoft Teams
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards
-    title: Developing for Microsoft Teams Using Metadata
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams
+    title: Developing for Microsoft Teams Integration
+    date: "2022-11-23"
     commit: null
     t: null
     quote: null

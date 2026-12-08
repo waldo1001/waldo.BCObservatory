@@ -2,21 +2,21 @@
 id: topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-teams
 type: topic
 title: Integrating with Microsoft Teams
-summary: Integration of Business Central with Microsoft Teams, aimed at AL developers. It covers Teams cards, card details and tabs, customizing cards with the Brick field group and AL events, detecting Teams sessions, and FAQs on link unfurling, stage view, licensing and permissions.
+summary: "Developer-focused coverage of Business Central integration with Microsoft Teams: customizing cards and card fields, creating tabs through the Graph API, detecting Teams sessions in AL, and FAQs on link unfurling, licensing and permissions. It answers how-to and extension questions for Teams features."
 tier: official
 language: en
 system: integration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:23:36.352Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 583c693863511cf7abc74110ae0fcf6e384e6166cc9d80d48334314fa800a3f7
+  input_hash: 1d2bc96c7bc39d34f934f540b3161d4d6ec93f0a3c7c8296873bc2c706ec08bb
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-tab-content
@@ -33,16 +33,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams
-    title: Developing for Microsoft Teams Integration
-    date: "2022-11-23"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards
+    title: Customize Business Central Cards in Microsoft Teams
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards
-    title: Developing for Microsoft Teams Using Metadata
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams
+    title: Developing for Microsoft Teams Integration
+    date: "2022-11-23"
     commit: null
     t: null
     quote: null
@@ -62,8 +62,8 @@ evidence:
     quote: null
 links:
   learn:
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dev-faq-teams
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-check-session
   objects: []
@@ -97,27 +97,27 @@ narrative: generated
 
 # Integrating with Microsoft Teams
 
-> Integration of Business Central with Microsoft Teams, aimed at AL developers. It covers Teams cards, card details and tabs, customizing cards with the Brick field group and AL events, detecting Teams sessions, and FAQs on link unfurling, stage view, licensing and permissions.
+> Developer-focused coverage of Business Central integration with Microsoft Teams: customizing cards and card fields, creating tabs through the Graph API, detecting Teams sessions in AL, and FAQs on link unfurling, licensing and permissions. It answers how-to and extension questions for Teams features.
 
-Path: [Integration](../../integration.md) > [Integrating Business Central with Office apps and Microsoft 365](../integrating-business-central-with-office.md) > Integrating with Microsoft Teams · tier official · system integration · narrative reviewed (checked by Opus)
+Path: [Integration](../../integration.md) > [Integrating Business Central with Office apps and Microsoft 365](../integrating-business-central-with-office.md) > Integrating with Microsoft Teams · tier official · system integration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how Business Central works inside Microsoft Teams and how to develop for it. The main development page introduces the building blocks: Teams cards, card details, Business Central tabs, the Brick field group, Teams-specific AL events and Graph API integration.
+This section explains how developers extend and adapt the way Business Central data appears in Microsoft Teams. The main building blocks are cards (shown when Business Central links are shared), card details, and tabs that embed Business Central pages in Teams channels and chats.
 
-The other pages go deeper. One covers customizing which fields appear on cards shared in Teams, using field groups or event subscribers. Another shows how to get session and environment information, such as whether code runs in a Teams context. The FAQ covers link unfurling, stage view, licensing and permissions. The Tabs subtopic covers creating tabs programmatically through the Microsoft Graph API and customizing the recommended list pages.
+Start with "Developing for Microsoft Teams Integration" for the overview of cards, tabs, and Teams-specific events. Then go to "Customize Business Central Cards in Microsoft Teams" to define which fields show on a card, either with the Brick field group on tables or with page summary provider events for advanced cases. The Tabs subtopic covers creating tabs programmatically with the Microsoft Graph API and customizing the recommended list pages shown when users configure a tab.
 
-Start with the development overview to see the pieces, then move to the metadata page for card customization or the Tabs subtopic for tab setup. Use the FAQ for licensing and permission questions.
+Two pages support the work. The session and environment page shows how to use AL to detect whether a session runs in Teams, check Microsoft 365 licensing, and see if M365 collaboration is enabled, so pages can adapt to the Teams context. The FAQ covers link unfurling, stage view, licensing, and permissions.
 
 ## Key points
 
-- Teams cards show Business Central records shared in Teams; the FAQ describes the link unfurling technology and adaptive cards behind them.
-- The platform automatically selects card fields from the Brick field group, the Dropdown field group, or primary key fields.
-- Cards can be customized with the Brick field group or with the OnBeforeGetPageSummary and OnAfterGetSummaryFields events; media fields are also covered.
-- Business Central tabs can be created programmatically in channels and chats through the Microsoft Graph API.
+- Teams integration lets Business Central data appear as cards, card details, and tabs in Teams channels and chats.
+- Card fields can be customized with the Brick field group (and DropDown field group) on tables; the card customization page references 2023 release wave 2.
+- Advanced card customization uses the OnBeforeGetPageSummary, OnAfterGetSummaryFields, and OnAfterGetPageSummary events.
+- Tabs can be created programmatically in channels and chats through the Microsoft Graph API.
 - The recommended list pages shown when users configure a tab can be customized.
-- Code can check CurrentClientType to know if it runs in Teams, and can detect Microsoft 365 license usage and whether M365 collaboration is enabled.
-- The FAQ covers stage view, licensing requirements and permissions for cards and tabs.
+- In AL, CurrentClientType can detect a Teams client, and checks exist for Microsoft 365 licensing and M365 collaboration enablement.
+- The FAQ explains link unfurling with adaptive cards, stage view, and the licensing and permissions needed for cards and tabs.
 
 ## Subtopics
 
@@ -125,10 +125,12 @@ Start with the development overview to see the pieces, then move to the metadata
 
 ## More Learn pages
 
+- [Customize Business Central Cards in Microsoft Teams](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards): Learn how to customize Business Central cards in Microsoft Teams with field groups and events, including field order, images, captions, and values.
+  - In the observatory: [Codeunit 2718 "Page Summary Provider"](../../../../objects/codeunit/2718.md)
 - [Developing for Microsoft Teams Integration](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams): Provides an introduction to developing pages for Microsoft Teams integration.
-- [Developing for Microsoft Teams Using Metadata](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards): Explains how to use metadata to add custom fields to a Business Central card in Teams
 - [Frequently asked questions about Microsoft Teams integration with Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dev-faq-teams): Answers to typical questions about Teams and Business Central
 - [Get session and environment information relevant to Teams development](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-check-session): Learn about AL code for getting session information that you cn use to influence runtime behavior of a Business Central card or tab in Teams.
+  - In the observatory: [Codeunit 9027 "Plan Ids"](../../../../objects/codeunit/9027.md), [Query 774 "Users in Plans"](../../../../objects/query/774.md)
 
 ## Videos and posts
 

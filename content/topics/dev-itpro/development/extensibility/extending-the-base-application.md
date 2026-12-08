@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8c438475be31a82b5ecc70dd46ca9a719ca65424fa05e1169543a2730c6789d0
@@ -75,15 +75,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges
-    title: Extending Item Charges Distribution Methods
-    date: "2021-04-01"
+    title: Extending Item Charge Distribution in Business Central
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations
-    title: Extending Price Calculations
-    date: "2021-04-01"
+    title: Extending Price Calculations in Business Central
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null

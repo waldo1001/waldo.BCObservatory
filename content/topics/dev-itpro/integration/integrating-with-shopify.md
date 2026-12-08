@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:29.802Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -120,6 +120,7 @@ links:
     - change/bcapps/12215
     - change/bcapps/12260
     - change/bcapps/12691
+    - change/bcapps/13678
     - change/bcapps/13883
     - change/bcapps/13899
     - change/bcapps/14060
@@ -252,6 +253,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12215 [Shopify] Link grouped invoice to all originating orders](../../../changes/bcapps/12215.md) (code change): "Invoice document linking to Shopify orders now correctly associates"
 - [#12260 [Shopify] Fix shop card transaction navigation](../../../changes/bcapps/12260.md) (code change): "Shopify Shop Card payment transaction navigation now opens the correct"
 - [#12691 Support customer registration number as e-document party identifier for DE](../../../changes/bcapps/12691.md) (code change): "German customers can now use their registration number as the buyer identifier"
+- [#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company](../../../changes/bcapps/13678.md) (code change): "Shopify customer creation from companies now correctly applies payment terms"
 - [#13883 [Shopify] Initialize return processing for existing shops on upgrade](../../../changes/bcapps/13883.md) (code change): "Initialize return processing for existing shops on upgrade"
 - [#13899 Bugfix/issue 13425 shopify wrong curr amount refund](../../../changes/bcapps/13899.md) (code change): "Fixed Shopify refund sales line creation to use the correct amount"
 - [#14060 [Shopify] Automatically move negative exchange lines](../../../changes/bcapps/14060.md) (code change): "Shopify shop configurations now offer an option to automatically move negative exchange lines"

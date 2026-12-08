@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/extensibility",
-  "input_hash": "4e48195c4f472ece03ade53c6893bb8c56b0c978731e8764517b7f41c31d4a40",
-  "summary": "Extensibility in Business Central AL development: extending tables, pages, reports, enums, permission sets and code flows, using events, building client add-ins, embedding Power BI, and requesting or contributing extensibility points. It answers how to change or extend application behavior without modifying base code.",
-  "overview": "Extensibility is the section for AL developers who need to add to Business Central without changing the base code. The overview page lists what can be extended: tables, pages, reports, code flows, enumerations, application areas and the security model. It gives examples such as item charges, pricing, data archiving and document sharing.\n\nThe pages fit together in layers. \"Extension Objects Overview in AL\" explains the extension object types (table, page, report, permission set and profile extensions, plus extensible enums). \"Extending AL objects\" goes into syntax and keywords. \"Using events\" covers publishing, raising and subscribing to events, and \"Extending the base application\" is the larger subtopic for base app work. When an extensibility point is missing, \"Extensibility requests\" explains how to ask for one or contribute it through the BCApps repository.\n\nStart with the extensibility overview, then the extension objects overview. Go to \"Using events\" for event-based changes. Use \"Get started with modules\" if you work on the System Application. Client add-ins and Power BI embedding are separate topics for UI and reporting scenarios.",
+  "input_hash": "eb7bce2ef8eae096f3ed45e7cfb258ae70fa67b1e4d75647462e1c0a334b3812",
+  "summary": "Extensibility in Business Central AL development: how extensions add to or change base application behavior without modifying base code. It answers questions about extending tables, pages, reports, enums and permission sets, using events, requesting extensibility points, building client add-ins, embedding Power BI, and working with System Application modules.",
+  "overview": "Extensibility covers the ways AL developers add to Business Central without changing base code. The overview page introduces the main options: extending tables, pages, reports, code flows, enumerations, application areas and the security model. It gives examples such as item charges, pricing, data archiving and document sharing.\n\nThe Extension Objects Overview page explains the object-level approach: adding fields, actions, layouts and other properties to existing tables, pages, reports, enums, permission sets and profiles. Subtopics then go deeper. They cover extending AL objects, extending the base application, and using events (publishing, raising and subscribing). Extensibility requests explain what to do when a needed extension point is missing.\n\nOther subtopics handle client add-ins (performance and styling) and embedding Power BI. The Get started with modules page covers the requirements for creating or changing modules in the System Application. Start with the overview, then move to extending AL objects or events, depending on whether you need to add structure or react to code flow.",
   "key_points": [
-    "The overview covers extending tables, pages, reports, code flows, enumerations, application areas and the security model.",
-    "Extension objects add fields, actions, layouts and other properties to existing tables, pages, reports, enums and permission sets. Profile extensions and extensible enums are also covered, with runtime 14.0 noted.",
-    "Events are the main way to change application behavior. The pages cover event types, publishing, raising, subscribing, isolated events and finding events with Event Recorder.",
-    "Other event topics are deprecating external business events, UI notifications and a workflow events walkthrough.",
-    "Missing extensibility points can be requested or contributed through the BCApps repository. Requests can be for events, public APIs and enums, and the pages explain IsHandled events.",
-    "Get started with modules lists the requirements for working on System Application modules: AL development, Git, environment setup, and creating or changing modules. It also points to contribution guidelines.",
-    "Client add-in guidance covers performance practices for AL triggers and payloads, and CSS styling (colors, fonts, text sizes) to match the Business Central look.",
-    "Embedding Power BI covers getting Business Central data into Power BI and embedding reports, scorecards and dashboards in Business Central pages."
+    "Extensions can extend tables, pages, reports, code flows, enumerations, application areas and the security model.",
+    "Extension objects add fields, actions, layouts and other properties to existing tables, pages, reports, enums, permission sets and profiles (runtime 14.0 is mentioned).",
+    "Events are the main route for changing behavior: the pages cover event types, publishing, raising, subscribing, isolated events and the Event Recorder for discovering events.",
+    "Missing extensibility points (events, public APIs, enums, IsHandled events) can be requested or contributed through the BCApps repository.",
+    "Client add-in guidance covers performance when calling AL triggers and handling payloads, and CSS styling (colors, fonts, text sizes) to match the Business Central look.",
+    "Power BI integration covers getting Business Central data into reports and embedding reports, scorecards and dashboards in pages.",
+    "Get started with modules lists the requirements for System Application work: AL development, Git, environment setup, and creating or modifying modules, with contribution guidelines.",
+    "Other topics include deprecating external business events, UI notifications and custom workflow events."
   ],
   "members_used": 3,
   "subtopics_used": 5,
   "prompt_version": 1,
-  "at": "2026-12-03T01:08:56.501Z",
+  "at": "2026-12-08T01:05:48.210Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015233
+    "cost_usd": 0.014647
   }
 }

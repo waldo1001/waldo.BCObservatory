@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -160,7 +160,10 @@ links:
   guidelines: []
   changes:
     - change/bcapps/10408
+    - change/bcapps/14389
     - change/bcapps/14540
+    - change/bcapps/14784
+    - change/bcapps/14802
     - change/bcapps/14848
 learn_toc_path:
   - Responsible AI
@@ -228,7 +231,10 @@ Start with the index page, "Responsible AI FAQs for Dynamics 365 Business Centra
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../changes/bcapps/10408.md) (code change): "Tracks provenance Created by Agent Verified and handles low-confidence matches deterministically"
+- [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../changes/bcapps/14389.md) (code change): "Implements the approval workflow for travel requests"
 - [#14540 Add read-only troubleshooting session pages](../../changes/bcapps/14540.md) (code change): "saved AI troubleshooting sessions filtered by status, with the ability to show all sessions"
+- [#14784 [Payables Agent] Enable V2 preview for shared production tenant](../../changes/bcapps/14784.md) (code change): "No automatic V2 activation, schema changes, or permission modifications"
+- [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../changes/bcapps/14802.md) (code change): "Changes affect Expense Agent's validation workflow"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs from Copilot processing geography"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -294,7 +294,8 @@ links:
   topics:
     - topic/business-central/development-and-administration/customize-business-central
   localizations: []
-  videos: []
+  videos:
+    - video/FzsedSHN6iA
   posts:
     - post/aardvarklabs-blog/4234
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368
@@ -313,7 +314,7 @@ children: []
 coverage:
   learn: 26
   code: 61
-  video: 0
+  video: 1
   blog: 3
   guideline: 0
 bc_forms:
@@ -506,6 +507,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../../posts/aardvarklabs-blog/4234.md) (community post): "Extension management in Business Central is shifting from the client-side Extension Management page to the Apps experience"
 - [Managing Apps in the Business Central Admin Center](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "per-tenant extensions, all reviewed on the admin center Manage Apps page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
+- [What happens if you install all the apps in Business Central?](../../../../videos/FzsedSHN6iA.md) (video): "app installation; appsource; dependency resolution; installation duration"
 
 ## Business Central pages and reports
 

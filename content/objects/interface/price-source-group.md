@@ -18,21 +18,20 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2152f6270e368a711cf7a4b53e50081a8c002d103513ac19de87c51057cf57bc
+  input_hash: 69c5ef7e4e058675292fb11ffb25512a4189cfc586bca9dbdffe61c09ac4a2b1
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Layers/W1/BaseApp/Pricing/Source/PriceSourceGroup.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Layers/W1/BaseApp/Pricing/Source/PriceSourceGroup.Interface.al
     title: src/Layers/W1/BaseApp/Pricing/Source/PriceSourceGroup.Interface.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
-  learn:
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations
+  learn: []
   objects: []
   features: []
   topics: []
@@ -83,7 +82,7 @@ relations:
 
 > Interface "Price Source Group" in Base Application (Microsoft.Pricing.Source). 2 public procedures. Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Pricing.Source · BC23-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/Layers/W1/BaseApp/Pricing/Source/PriceSourceGroup.Interface.al) · facts from BC29
+Base Application · Microsoft.Pricing.Source · BC23-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Layers/W1/BaseApp/Pricing/Source/PriceSourceGroup.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -94,10 +93,6 @@ Base Application · Microsoft.Pricing.Source · BC23-30 · [source at d0b10d7a](
 
 - Present in: BC23-30
 - Changed (declaration) in: none
-
-## Documented on Microsoft Learn
-
-- [Extending Price Calculations](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations) (names this object)
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

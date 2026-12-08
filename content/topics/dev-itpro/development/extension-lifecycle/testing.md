@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -114,6 +114,7 @@ links:
     - change/al-go/2343
     - change/al-go/2457
     - change/al-go/2479
+    - change/al-go/2485
     - change/bcapps/10055
     - change/bcapps/10065
     - change/bcapps/11637
@@ -201,6 +202,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2343 RunTests action](../../../../changes/al-go/2343.md) (code change): "new RunTests action that runs tests with AlTool"
 - [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../../../../changes/al-go/2457.md) (code change): "Fixed codeunit discovery in the RunTests action"
 - [#2479 Harden PR file validation and refresh E2E coverage](../../../../changes/al-go/2479.md) (code change): "PR file validation in VerifyPRChanges.ps1 is tightened"
+- [#2485 Recognize Application Test Library dependencies](../../../../changes/al-go/2485.md) (code change): "Application Test Library is now detected as a valid test dependency"
 - [#10055 Fix: migrating a document attachment deletes shared Tenant Media](../../../../changes/bcapps/10055.md) (code change): "Introduces three new unit tests verifying shared media protection"
 - [#10065 [Quality Management] Quality Inspection User assignment fixes](../../../../changes/bcapps/10065.md) (code change): "Tests for user assignment added to the misc test codeunit"
 - [#11637 [Master]- Create Documents on Recurring Billing ignores the Partner filter and fails when a vendor billing proposal exists](../../../../changes/bcapps/11637.md) (code change): "Create Documents on Recurring Billing now respects the Partner filter. New tests added"

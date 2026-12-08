@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/overview",
+  "input_hash": "38224669353a15f2f55aa7df83f2c6ebcc3cd39e01febd2fa3d81fa4dfce271e",
+  "summary": "Dynamics SL migration to Business Central online: the process phases, which data is supported, how to monitor and manage a migration in the Cloud Migration Management page, and how SL work processes map to Business Central. It answers what migrates, how to run it, and how to troubleshoot it.",
+  "overview": "This section introduces moving from Dynamics SL on-premises to Business Central online. The main overview page explains the basics of data migration, its components, the end-to-end phases (assessment, preparation, cloud migration setup, data replication, data upgrade, completion) and how to work with environments during migration. Start there.\n\nThe supported data page lists what moves: general ledger, customers, vendors, inventory, projects, purchase and sales orders, and cash accounts, with configuration options per company. Use it to plan scope before you start.\n\nOnce a migration is running, the Cloud Migration Management page is the working tool. It shows migration runs, replication results and errors, and lets you run replication, upgrade and completion. A separate page with video comparisons helps SL users learn how receivables, payables, cash receipts, dimensions, journals and reporting work in Business Central.",
+  "key_points": [
+    "The overview covers migration phases: assessment, preparation, cloud migration setup, data replication, data upgrade and completion.",
+    "Supported data includes general ledger, customers, vendors, inventory items, projects, purchase and sales orders, and cash accounts.",
+    "Fiscal periods migrate, and subaccount segments are migrated to dimensions.",
+    "Customer and vendor master records and outstanding transactions are migrated.",
+    "Configuration options apply per company.",
+    "The Cloud Migration Management page tracks migration runs, the migration log, and tables that succeeded, remain or failed.",
+    "Errors can be investigated through SL Cloud Migration Errors, Failed Companies, and Posting Errors and Warnings.",
+    "From the same page you can run data replication, upgrade and completion."
+  ],
+  "members_used": 4,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:18.185Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012213
+  }
+}

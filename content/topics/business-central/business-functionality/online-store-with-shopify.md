@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:31.349Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,6 +206,7 @@ links:
   changes:
     - change/bcapps/11400
     - change/bcapps/11407
+    - change/bcapps/13678
     - change/bcapps/9317
     - change/bcapps/9581
     - change/bcapps/9959
@@ -331,6 +332,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11400 [Shopify] Handle missing variant mapping in product action](../../../changes/bcapps/11400.md) (code change): "Show product in Shopify action on the Item Card and Item List is now enabled only when"
 - [#11407 [Shopify] Keep exchange shipments eligible for synchronization](../../../changes/bcapps/11407.md) (code change): "Exchange-refund Shopify orders now sync their shipments correctly"
+- [#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company](../../../changes/bcapps/13678.md) (code change): "Fixes missing payment terms when syncing B2B Shopify companies with auto-create enabled"
 - [#9317 [Shopify] Add Companies to Shopify navigation menu](../../../changes/bcapps/9317.md) (code change): "The Shopify Companies list is now accessible from the Shopify navigation group"
 - [#9581 [Shopify] Add Unlisted to Status for Created Products and update status tooltip](../../../changes/bcapps/9581.md) (code change): "Add Unlisted to Status for Created Products and update status tooltip"
 - [#9959 [Shopify] Add catalog filters to Sync Catalog Prices report](../../../changes/bcapps/9959.md) (code change): "Sync Catalog Prices report now supports filtering by individual catalogs"

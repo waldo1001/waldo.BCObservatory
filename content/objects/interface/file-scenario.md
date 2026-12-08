@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a6517a689f2ab3adff33c83711592ef137554830fd8a4191c1c244199d55e658
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/System%20Application/App/External%20File%20Storage/src/Scenario/FileScenario.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/External%20File%20Storage/src/Scenario/FileScenario.Interface.al
     title: src/System Application/App/External File Storage/src/Scenario/FileScenario.Interface.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
@@ -77,7 +77,7 @@ relations:
 
 > Interface "File Scenario" in System Application (System.ExternalFileStorage). 4 public procedures. Introduced in BC28, still in BC30.
 
-System Application · System.ExternalFileStorage · BC28-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/System%20Application/App/External%20File%20Storage/src/Scenario/FileScenario.Interface.al) · facts from BC29
+System Application · System.ExternalFileStorage · BC28-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/External%20File%20Storage/src/Scenario/FileScenario.Interface.al) · facts from BC29
 
 ## Procedures
 

@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-nav",
+  "input_hash": "bc47801209c4613462f7eeea5acad7fba8ed3eaed657462079fdf95ee03de3c7",
+  "summary": "Migration from Dynamics NAV on-premises to Business Central online. It covers the overall migration path through BC14 and the conversion of C/AL customizations to AL extensions. It answers questions about route choice, data preparation and code conversion.",
+  "overview": "This section describes how to move a Dynamics NAV on-premises solution to Business Central online. It has two pages and no subtopics. One covers the overall migration path, and the other covers how to convert customizations.\n\nThe migration page describes the main route: upgrade to BC14 first, then move to Business Central online. Customizations written in C/AL are converted to AL extensions. As an alternative, the BC14 reimplementation tool can be used. The page also mentions data preparation and localization support.\n\nThe customization guide covers the code side. It explains the conversion workflow from C/AL to AL, the Txt2Al tool, and how different object types are handled, including page extensions, table extensions, codeunit refactoring and event subscribers. Start with the migration page to pick a route, then use the customization guide when you plan the code conversion.",
+  "key_points": [
+    "Standard path: upgrade Dynamics NAV on-premises to BC14, then migrate to Business Central online.",
+    "C/AL customizations must be converted to AL extensions.",
+    "The BC14 reimplementation tool is an alternative to the full upgrade route.",
+    "The Txt2Al tool is part of the C/AL to AL conversion workflow.",
+    "The customization guide covers page extensions, table extensions, codeunit refactoring and event subscribers.",
+    "The pages mention data preparation and localization support as part of the migration.",
+    "The pages reference version 14 and version 20 for the customization guide, and version 14 and version 25 for the migration overview."
+  ],
+  "members_used": 2,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:39.667Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.009769
+  }
+}

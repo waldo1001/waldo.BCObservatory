@@ -1,36 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/using-net-on-premises-only",
-  "input_hash": "c047a79a86e18ff5a1caa287b41205f700dc33bbb035ef66a62270ec8b1f4aeb",
-  "summary": ".NET interoperability from AL in on-premises Business Central: declaring dotnet packages and types, using control add-ins, serializing types, subscribing to events, and migrating from .NET Framework to .NET Standard. It answers how-to and compatibility questions for on-premises deployments only.",
-  "overview": "This section covers how AL code works with .NET in on-premises Business Central. It applies only when the deployment target is on-premises. The pages explain how to declare .NET assemblies and types and then use them from AL.\n\nStart with \"Get started with Microsoft .NET Interoperability from AL\", which covers dotnet package declarations, assembly references, type aliases and assembly probing paths. From there, the other pages handle specific tasks: using .NET and JavaScript control add-ins, making .NET types serializable between client and server, and handling events from .NET types with DotNet variables.\n\nThe migration page is for anyone with existing .NET add-ins. It describes the move from .NET Framework to .NET Standard, the compatibility changes in v21 and v22, and the analysis tools that help check compatibility.",
+  "input_hash": "bcca392086fff1b70acd0add1c5cc93cbc73829b52351382ef726974c99b4f91",
+  "summary": ".NET interoperability from AL in Business Central on-premises. It answers questions about declaring and calling .NET types from AL, subscribing to .NET events, using .NET control add-ins, migrating to .NET Standard, and the legacy serialization guidance.",
+  "overview": "This section covers how AL code in on-premises Business Central uses .NET. It is not available for cloud. The core page explains how to declare dotnet packages, reference assemblies and types, set type aliases and assembly probing paths, and call methods, properties and constructors from AL extensions.\n\nTwo pages build on that base. One shows how to subscribe to events published by .NET types, using global DotNet variables with the WithEvents attribute and AL triggers as handlers. The other covers .NET control add-ins, which let existing .NET and JavaScript add-ins run on-premises through AL interoperability. Converting them to native AL control add-ins is recommended if you want cloud support.\n\nThe remaining pages deal with platform change. The migration page explains moving add-ins from .NET Framework to .NET Standard for server version 21 and later, with the server moving to .NET 6.0 in v22. The serialization page is historical, because the legacy Windows client it served was removed in version 15.0. Start with the getting started page, then read the migration page if you maintain older add-ins.",
   "key_points": [
-    "All .NET interoperability from AL requires an on-premises deployment target.",
-    "Types are declared in a dotnet package with assembly references and optional type aliases, then used in AL code; assembly probing paths control where assemblies are found.",
-    "Control add-ins are declared with assembly, type and class information, using attributes such as ControlAddInExport and ApplicationVisible.",
-    "Serializing .NET types between client and server uses SerializableAttribute or the ISerializable interface; NonSerializedAttribute excludes members.",
-    "Events from .NET types are handled with DotNet variables that use the WithEvents attribute and trigger syntax.",
-    "The migration guide covers .NET Standard support, a .NET Framework compatibility mode, and the .NET 6.0 runtime, with compatibility changes in v21 and v22.",
-    "The .NET Portability Analyzer and the ApiPort tool help check add-ins for compatibility during migration."
+    "Use .NET interoperability from AL only in on-premises deployments. It runs server-side.",
+    "Getting started: declare dotnet packages, reference assemblies and types, and optionally set type aliases and assembly probing paths.",
+    "AL code can call .NET methods, properties and constructors.",
+    "Subscribe to .NET events with a global DotNet variable that has the WithEvents attribute, and handle them in AL triggers.",
+    ".NET control add-ins (and JavaScript add-ins) work on-premises through AL interoperability. Convert them to native AL control add-ins for cloud support.",
+    "Control add-in pages cover the declaration, the ApplicationVisible and ControlAddInExport attributes, and assembly probing paths.",
+    "The server supports the .NET Standard runtime from v21, and the server executable moves to .NET 6.0 in v22. A .NET Framework compatibility mode exists, and the Visual Studio .NET Portability Analyzer and ApiPort help check migration.",
+    "Serialization guidance (SerializableAttribute, ISerializable, GetObjectData) applied to the legacy Windows client, which was removed in version 15.0."
   ],
   "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-07T02:09:46.399Z",
+  "at": "2026-12-08T01:05:32.124Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012452999999999999
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T02:25:03.623Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point 6 says \"changes in v21 and v22 (2022 release wave 2)\", which suggests both versions belong to 2022 release wave 2. The migration page summary only lists 2022 release wave 2, v21 and v22 as separate version tags. It doesn't link them that way, and v22 isn't from 2022 release wave 2. I removed the parenthetical.",
-      "The other claims in the summary, overview and key points match the page summaries: dotnet packages, assembly probing paths, control add-in attributes, serialization attributes, WithEvents, and the migration analysis tools."
-    ],
-    "input_hash": "c047a79a86e18ff5a1caa287b41205f700dc33bbb035ef66a62270ec8b1f4aeb",
-    "cost_usd": 0.0388072
+    "cost_usd": 0.014739
   }
 }

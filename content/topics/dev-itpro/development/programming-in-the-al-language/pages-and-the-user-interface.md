@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface
 type: topic
 title: Pages and the user interface
-summary: Pages and the user interface in Business Central AL development covers designing and building pages, role centers, actions, views, profiles, deep links and mobile app extensions. It answers how to design, extend, customize, inspect and link to the client UI, including control add-in styling.
+summary: "Pages and the user interface in Business Central AL development: designing pages, role centers, actions, views, profiles, deep links and mobile app extensions. It also covers page inspection, control add-in styling and role-based customization layers. Use it for questions on building, laying out, extending and tailoring the client UI."
 tier: official
 language: en
 system: development
 review:
   state: reviewed
   by: opus
-  at: "2026-11-12T00:57:39.316Z"
+  at: "2026-12-08T01:06:00.791Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 32d808ff2693e5e62fd5a941fc5daac7f62305ad190f6f6ae153a5d228369f49
+  input_hash: 051f2cd6dbe36893187896997d85951f535c16f7f65970a5115476eac489342e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-action-bar-improvements
@@ -173,13 +173,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists
-    title: Designing Indented Hierarchy Lists
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-designing-list-pages
     title: Designing List Pages for Business Central
     date: "2026-11-05"
@@ -278,6 +271,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists
+    title: Indented Hierarchy Lists in Business Central
+    date: "2026-12-04"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-inspecting-pages
     title: Inspecting pages
     date: "2026-09-18"
@@ -368,25 +368,25 @@ narrative: generated
 
 # Pages and the user interface
 
-> Pages and the user interface in Business Central AL development covers designing and building pages, role centers, actions, views, profiles, deep links and mobile app extensions. It answers how to design, extend, customize, inspect and link to the client UI, including control add-in styling.
+> Pages and the user interface in Business Central AL development: designing pages, role centers, actions, views, profiles, deep links and mobile app extensions. It also covers page inspection, control add-in styling and role-based customization layers. Use it for questions on building, laying out, extending and tailoring the client UI.
 
 Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Pages and the user interface · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section is about everything a user sees in the Business Central client and how AL developers shape it. It starts with general UI design guidance on page types, components and layouts, then goes into subtopics for pages, role centers, actions, views and profiles.
-Customization works in layers: role centers, page extensions, profiles with page customizations, and individual personalization. The Role-Based Customization page explains how these layers relate. Profiles let you change layout and actions per role in AL or in the web client without code.
-Supporting pages cover Page Inspection, a web client feature for seeing page structure, source tables, extensions and filters when debugging, and a Control Add-in Style Guide with colors, fonts and sizes. Separate subtopics cover deep link URLs and developing for the mobile app. Start with "Designing the User Interface in Business Central" and the Pages subtopic, then move to the area you need.
+This section covers how to build and tailor the Business Central user interface in AL. The overview page, "Designing the User Interface in Business Central", introduces page types, components and layout options, and points to role centers, pages, actions, views, queries and profiles. It is the best place to start.
+The subtopics go into detail. Pages covers page objects, extensions, page types, layout controls, FactBoxes and user assistance. Actions covers the action bar and promotion rules. Role centers covers home pages with headlines, cues and onboarding checklists. Views covers alternative list filtering and sorting. Profiles covers per-role customization in AL or in the web client. Deep links and the mobile app subtopic cover URLs and tablet and phone development.
+Three standalone pages add supporting guidance. "Role-Based Customization" explains the layers from role centers and page extensions to profiles, page customizations and personalization. "Inspecting pages" describes the Page Inspection pane for debugging page structure. The control add-in style guide gives CSS colors, fonts and sizes for consistent add-ins.
 
 ## Key points
 
-- Designing the User Interface in Business Central introduces page types, layouts, role centers, actions, views, queries and profiles (version 23).
-- Customization layers: role centers, page extensions, profiles with page customizations, and personalization.
-- Pages subtopic (33 pages) covers card, list, part and dialog pages, FactBoxes, tooltips, page extensions and Copilot PromptDialog pages.
-- Actions subtopic covers action bar, split buttons, actionref syntax, promoted groups and Copilot prompt actions.
-- Views define alternative filtering, sorting and layout for list pages, and legacy Role Center views can be migrated to modern list views.
-- Page Inspection (2023 release wave 2) shows page structure, source table fields, extensions and filters in the web client.
-- Control Add-in Style Guide gives CSS color palettes, fonts, sizes, status and chart colors, contrast and focus guidance.
+- Page types covered include Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog and ConfigurationDialog, with layout controls, FactBoxes and tiles.
+- Actions guidance covers adding, organizing and promoting actions, split buttons, the Home tab, actionref syntax and prompt actions for Copilot.
+- Role centers: design the page, add navigation menus, headlines and cues, and onboarding checklists.
+- Views define alternative filtering, sorting and layout on list pages; legacy Role Center views can be migrated to modern list views.
+- Profiles can be defined in AL (profile, profile extension, page customization objects) or in the web client without code, and moved between environments.
+- Role-based customization works in layers: role centers, page extensions, profiles with page customizations, and personalization.
+- Page Inspection in the web client shows page structure, source table fields, extensions and filters, and is noted for 2023 release wave 2.
 - Deep links use URL parameters such as company, page, report, table, mode, profile, filter and bookmark, plus the ms-businesscentral URI scheme for the mobile app.
 
 ## Subtopics

@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14803",
+  "input_hash": "3dd7d4d1599b8cd2924cf1c7cdbd9fd4909c0984a093b9a121f5adb428a7337a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:04:10.591Z",
+  "issues": [
+    "Summary attributed the failure to manufacturing journal posting; the title says Adjust Cost - Item Entries fails, with the fix in Mfg. Item Jnl.-Post Line.",
+    "Key point about incorrect handling of production blocked status is speculative; the description gives no root cause."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020697,
+    "changes_in_call": 6
+  }
+}

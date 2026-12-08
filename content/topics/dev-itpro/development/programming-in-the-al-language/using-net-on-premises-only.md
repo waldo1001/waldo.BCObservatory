@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/using-net-on-premises-only
 type: topic
 title: Using .NET (on-premises only)
-summary: ".NET interoperability from AL in on-premises Business Central: declaring dotnet packages and types, using control add-ins, serializing types, subscribing to events, and migrating from .NET Framework to .NET Standard. It answers how-to and compatibility questions for on-premises deployments only."
+summary: .NET interoperability from AL in Business Central on-premises. It answers questions about declaring and calling .NET types from AL, subscribing to .NET events, using .NET control add-ins, migrating to .NET Standard, and the legacy serialization guidance.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:25:03.623Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-12T00:57:40.556Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: c047a79a86e18ff5a1caa287b41205f700dc33bbb035ef66a62270ec8b1f4aeb
+  input_hash: bcca392086fff1b70acd0add1c5cc93cbc73829b52351382ef726974c99b4f91
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins
@@ -41,15 +41,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types
-    title: Serializing .NET framework types
-    date: "2021-04-01"
+    title: Serialize .NET Framework Types for Legacy Clients
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-subscribe-to-events
-    title: Subscribing to Events in a .NET Framework Type
-    date: "2021-04-01"
+    title: Subscribe to .NET Events from AL On-Premises
+    date: "2026-11-30"
     commit: null
     t: null
     quote: null
@@ -92,35 +92,36 @@ narrative: generated
 
 # Using .NET (on-premises only)
 
-> .NET interoperability from AL in on-premises Business Central: declaring dotnet packages and types, using control add-ins, serializing types, subscribing to events, and migrating from .NET Framework to .NET Standard. It answers how-to and compatibility questions for on-premises deployments only.
+> .NET interoperability from AL in Business Central on-premises. It answers questions about declaring and calling .NET types from AL, subscribing to .NET events, using .NET control add-ins, migrating to .NET Standard, and the legacy serialization guidance.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Using .NET (on-premises only) · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Using .NET (on-premises only) · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how AL code works with .NET in on-premises Business Central. It applies only when the deployment target is on-premises. The pages explain how to declare .NET assemblies and types and then use them from AL.
+This section covers how AL code in on-premises Business Central uses .NET. It is not available for cloud. The core page explains how to declare dotnet packages, reference assemblies and types, set type aliases and assembly probing paths, and call methods, properties and constructors from AL extensions.
 
-Start with "Get started with Microsoft .NET Interoperability from AL", which covers dotnet package declarations, assembly references, type aliases and assembly probing paths. From there, the other pages handle specific tasks: using .NET and JavaScript control add-ins, making .NET types serializable between client and server, and handling events from .NET types with DotNet variables.
+Two pages build on that base. One shows how to subscribe to events published by .NET types, using global DotNet variables with the WithEvents attribute and AL triggers as handlers. The other covers .NET control add-ins, which let existing .NET and JavaScript add-ins run on-premises through AL interoperability. Converting them to native AL control add-ins is recommended if you want cloud support.
 
-The migration page is for anyone with existing .NET add-ins. It describes the move from .NET Framework to .NET Standard, the compatibility changes in v21 and v22, and the analysis tools that help check compatibility.
+The remaining pages deal with platform change. The migration page explains moving add-ins from .NET Framework to .NET Standard for server version 21 and later, with the server moving to .NET 6.0 in v22. The serialization page is historical, because the legacy Windows client it served was removed in version 15.0. Start with the getting started page, then read the migration page if you maintain older add-ins.
 
 ## Key points
 
-- All .NET interoperability from AL requires an on-premises deployment target.
-- Types are declared in a dotnet package with assembly references and optional type aliases, then used in AL code; assembly probing paths control where assemblies are found.
-- Control add-ins are declared with assembly, type and class information, using attributes such as ControlAddInExport and ApplicationVisible.
-- Serializing .NET types between client and server uses SerializableAttribute or the ISerializable interface; NonSerializedAttribute excludes members.
-- Events from .NET types are handled with DotNet variables that use the WithEvents attribute and trigger syntax.
-- The migration guide covers .NET Standard support, a .NET Framework compatibility mode, and the .NET 6.0 runtime, with compatibility changes in v21 and v22.
-- The .NET Portability Analyzer and the ApiPort tool help check add-ins for compatibility during migration.
+- Use .NET interoperability from AL only in on-premises deployments. It runs server-side.
+- Getting started: declare dotnet packages, reference assemblies and types, and optionally set type aliases and assembly probing paths.
+- AL code can call .NET methods, properties and constructors.
+- Subscribe to .NET events with a global DotNet variable that has the WithEvents attribute, and handle them in AL triggers.
+- .NET control add-ins (and JavaScript add-ins) work on-premises through AL interoperability. Convert them to native AL control add-ins for cloud support.
+- Control add-in pages cover the declaration, the ApplicationVisible and ControlAddInExport attributes, and assembly probing paths.
+- The server supports the .NET Standard runtime from v21, and the server executable moves to .NET 6.0 in v22. A .NET Framework compatibility mode exists, and the Visual Studio .NET Portability Analyzer and ApiPort help check migration.
+- Serialization guidance (SerializableAttribute, ISerializable, GetObjectData) applied to the legacy Windows client, which was removed in version 15.0.
 
 ## Learn pages
 
 - [.NET control add-ins](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins): Description of the process of declaring the usage of a .NET or JavaScript add-ins in AL.
 - [Get started with Microsoft .NET Interoperability from AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-get-started-call-dotnet-from-al): Description of the process of referencing and using .NET types
 - [Migrating from .NET Framework to .NET Standard](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-migrate-from-dotnet-framework-to-dotnet-standard): Describes of the process of migrating DLLs used from AL from .NET Framework to .NET Standard.
-- [Serializing .NET framework types](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types): How to serialize .NET framework types
-- [Subscribing to Events in a .NET Framework Type](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-subscribe-to-events): How to subscribe to event in a .NET Framework Type
+- [Serialize .NET Framework Types for Legacy Clients](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types): Review historical .NET Framework serialization for the Windows client, including serializable types, custom serialization, and server-side assignment.
+- [Subscribe to .NET Events from AL On-Premises](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-subscribe-to-events): Learn how to subscribe to .NET events from AL in Business Central on-premises by using global DotNet variables, WithEvents, and an asynchronous timer.
 
 ## Videos, posts and code changes
 

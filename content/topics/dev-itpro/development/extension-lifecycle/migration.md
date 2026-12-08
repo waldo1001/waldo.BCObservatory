@@ -2,26 +2,26 @@
 id: topic/dev-itpro/development/extension-lifecycle/migration
 type: topic
 title: Migration
-summary: "Migration in the Business Central extension lifecycle: generating .delta files with Compare-NAVApplicationObject for conversion to extensions, and moving table and field data between extensions on-premises. It answers questions about delta generation, migration.json, dependency direction, transition extensions and synchronization order."
+summary: "Migration in the Business Central extension lifecycle: generating legacy delta files for C/AL conversion (version 14 and earlier) and moving table and field data between extensions on-premises. It answers questions about Compare-NAVApplicationObject, migration.json, dependency direction, transition extensions, and synchronization order."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:24:51.613Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: fae3662aa0b355610e04522de7a8dceff0d4fed25085e982b3c65b8e05b2ef62
+  input_hash: 160a149a8623ee219b2ffe099f5edded38beac8680044b853d5e3799c87fdad6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files
-    title: Generating Delta files
-    date: "2021-04-01"
+    title: Generate Legacy Delta Files for C/AL Conversion
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -95,24 +95,27 @@ narrative: generated
 
 # Migration
 
-> Migration in the Business Central extension lifecycle: generating .delta files with Compare-NAVApplicationObject for conversion to extensions, and moving table and field data between extensions on-premises. It answers questions about delta generation, migration.json, dependency direction, transition extensions and synchronization order.
+> Migration in the Business Central extension lifecycle: generating legacy delta files for C/AL conversion (version 14 and earlier) and moving table and field data between extensions on-premises. It answers questions about Compare-NAVApplicationObject, migration.json, dependency direction, transition extensions, and synchronization order.
 
-Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Migration · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Extension lifecycle](../extension-lifecycle.md) > Migration · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers two migration tasks in the extension lifecycle. The first is producing delta files from application object versions, using the Compare-NAVApplicationObject PowerShell cmdlet. The second, in a subtopic, is moving table and field data from a releasing extension to a receiving extension in on-premises Business Central.
+This section covers two migration tasks for developers. The first is a legacy path for converting C/AL application objects to AL extensions. It uses the Compare-NAVApplicationObject PowerShell command to generate delta files, and it applies only to exports from Business Central version 14 and earlier.
 
-Start with the "Generating Delta files" page if you are converting existing application objects to extensions, since the delta output feeds the Txt2Al conversion tool. Go to the subtopic on migrating tables and fields between extensions when data must move from one extension to another. It explains the migration.json file, the direction of the dependency graph, transition extensions and synchronization ordering.
+The second is a subtopic on migrating tables and fields between extensions in on-premises Business Central. It explains how data moves from a releasing extension to a receiving extension. It covers the migration.json file, the direction of the dependency graph, transition extensions, and the order of synchronization.
+
+Start with the legacy delta page if you are converting an old C/AL customization. Start with the subtopic if you need to move table or field data from one extension to another on-premises.
 
 ## Key points
 
-- Compare-NAVApplicationObject generates .delta files from application object versions.
-- The ExportToNewSyntax flag is required when the deltas will be converted to extensions with the Txt2Al conversion tool.
-- The subtopic covers moving table and field data from a releasing extension to a receiving extension.
-- Table and field migration between extensions applies to on-premises Business Central.
-- The subtopic explains the migration.json file, dependency graph direction, transition extensions and synchronization ordering.
-- The subtopic has 4 pages; the hub has 1 own page on delta files.
+- Delta file generation for C/AL conversion uses the Compare-NAVApplicationObject PowerShell command.
+- The ExportToNewSyntax parameter and application object comparison are part of the legacy delta workflow.
+- The legacy delta workflow applies only to Business Central version 14 and earlier exports.
+- The page also references Business Central 2022 release wave 2 (version 21).
+- Moving table and field data between extensions is an on-premises topic with a releasing extension and a receiving extension.
+- The table and field migration subtopic covers migration.json, dependency graph direction, transition extensions, and synchronization ordering.
+- The table and field migration subtopic has 4 pages.
 
 ## Subtopics
 
@@ -120,7 +123,7 @@ Start with the "Generating Delta files" page if you are converting existing appl
 
 ## More Learn pages
 
-- [Generating Delta files](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files): Description of how to generate delta files with the ExportToNewSyntax flag.
+- [Generate Legacy Delta Files for C/AL Conversion](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files): Generate legacy C/AL delta files with Compare-NAVApplicationObject and ExportToNewSyntax for Txt2Al conversion. Review version limits and command parameters.
 
 ## Videos, posts and code changes
 

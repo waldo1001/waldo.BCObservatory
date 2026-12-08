@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14915",
+  "input_hash": "0ae78963c6db929a0c65fe28a9e32b26763acb85f59bca1c2e49701ff11a2062",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:04:10.591Z",
+  "issues": [
+    "Key point said table fields are hidden from users; only page controls are hidden, while page, table and beta API fields are marked pending obsolete.",
+    "Key point mentioned API objects being obsoleted; the description only mentions beta API fields."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020697,
+    "changes_in_call": 6
+  }
+}

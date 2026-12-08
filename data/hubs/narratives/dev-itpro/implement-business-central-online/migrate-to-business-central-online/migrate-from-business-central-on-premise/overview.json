@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/overview",
+  "input_hash": "eb9cbdb9cb4ff4601e10221bd1fe63ef1f1280bdb7d52552d056f5b728d20578",
+  "summary": "Overview of migrating Business Central on-premises data to Business Central online. It covers the migration process and components, the five-phase roadmap, managing runs on the Cloud Migration Management page, and the Business Central 14 Reimplementation tool for a clean start.",
+  "overview": "This section introduces cloud migration from Business Central on-premises to online. The main overview page explains how the migration works, which components take part (Azure Data Factory, Integration Runtime, pipelines), and a five-phase roadmap: preparation, setup, data replication, upgrade, and completion. It also mentions Cloud Migration Setup, the Intelligent Cloud permission set, and migration of record links and notes.\n\nOnce a migration is set up, the Cloud Migration Management page is the central place to run and track it. It offers actions for data replication, data upgrade, table mappings and user mappings, and it helps you resolve errors and finish the migration.\n\nA separate page covers the Business Central 14 Reimplementation tool. It is for version 14 customers who want a clean start and migrate only selected business data instead of all legacy data and customizations. Start with the overview page for the process and roadmap, then use the management page during the run. Read the reimplementation page if you are on version 14 and do not want a full migration.",
+  "key_points": [
+    "The migration uses Azure Data Factory, Integration Runtime and pipelines to move data from on-premises to online.",
+    "The roadmap has five phases: preparation, setup, data replication, upgrade, and completion.",
+    "Cloud Migration Setup configures the migration, and the Intelligent Cloud permission set is part of the process.",
+    "Record links and notes can be migrated.",
+    "Cloud Migration Management lets you run data replication, run data upgrade, refresh status, complete, pause or abandon the migration.",
+    "The same page handles table mappings and user mappings, and helps you track runs and resolve errors.",
+    "The Business Central 14 Reimplementation tool is for version 14 customers who want a clean start with selected data only.",
+    "The reimplementation tool can migrate master data, transactional data, opening balances, setup data and historical data, and it needs the migration module configured."
+  ],
+  "members_used": 3,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:05.825Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.014928
+  }
+}

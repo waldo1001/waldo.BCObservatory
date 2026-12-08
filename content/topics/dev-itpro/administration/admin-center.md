@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -299,6 +299,7 @@ links:
     - post/yzhums-com/75370
     - post/yzhums-com/76631
     - post/yzhums-com/76863
+    - post/yzhums-com/77813
   guidelines: []
 learn_toc_path:
   - Administration
@@ -311,7 +312,7 @@ coverage:
   learn: 31
   code: 0
   video: 13
-  blog: 25
+  blog: 26
   guideline: 0
 bc_forms: []
 member_hash: 930971b86417f2cb2b2eec1be9a17360eecf5bc00c57b0be177b1f74f8f8c24d
@@ -505,6 +506,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Database exports are now significantly faster and more reliable](../../../posts/yzhums-com/75370.md) (community post): "Business Central database exports much faster and more reliable"
 - [Major update of Dynamics 365 Business Central 2026 release wave 2 (BC29) is available for existing customers](../../../posts/yzhums-com/76631.md) (community post): "schedule their environment updates through the Business Central Admin Center"
 - [The Early Access Preview for Dynamics 365 Business Central 2027 release wave 1 (BC30) is available](../../../posts/yzhums-com/76863.md) (community post): "Sandboxes can be created in US, DE, or GB regions from the Business Central admin center"
+- [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../../../posts/yzhums-com/77813.md) (community post): "Admin Center Environments page now includes filtering options for name"
 - [Upgrade Business Central Sandbox to Preview Version](../../../videos/_6bYqpKzL8s.md) (video): "Schedule preview version update from admin center"
 - [Introducing: PTEs in Admin Center (2025 release wave 1)](../../../videos/_nmA6xJXKiY.md) (video): "Uninstall Apps from Admin Center"
 - [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "Environment transfers between Entra tenants; Transfer scheduling; Pending transfer cancellation"

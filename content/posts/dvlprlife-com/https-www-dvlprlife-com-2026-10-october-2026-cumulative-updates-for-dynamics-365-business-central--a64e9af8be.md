@@ -19,7 +19,7 @@ review:
   at: "2026-10-07T23:46:09.790Z"
   flags: []
 generated:
-  at: "2026-11-07T00:15:21.625Z"
+  at: "2026-12-08T00:12:59.335Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -92,13 +92,13 @@ cautions:
 preview:
   embeddable: true
   frame_url: null
-  image: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  image_alt: DvlprLife.com
-  image_w: 270
-  image_h: 270
+  image: https://www.dvlprlife.com/wp-content/uploads/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central-social.jpg
+  image_alt: October 2026 Cumulative Updates for Dynamics 365 Business Central – DvlprLife.com
+  image_w: 1200
+  image_h: 630
   site_name: DvlprLife.com
   favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  probed_at: "2026-11-07T00:57:12.620Z"
+  probed_at: "2026-12-08T00:59:48.813Z"
 ---
 
 # October 2026 Cumulative Updates for Dynamics 365 Business Central

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -124,6 +124,7 @@ links:
     - post/yzhums-com/76147
     - post/yzhums-com/76205
     - post/yzhums-com/76231
+    - post/yzhums-com/77067
   guidelines: []
 learn_toc_path:
   - Analytics, business intelligence, and reporting
@@ -136,7 +137,7 @@ coverage:
   learn: 9
   code: 7
   video: 8
-  blog: 10
+  blog: 11
   guideline: 0
 bc_forms:
   - 9650
@@ -201,6 +202,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../posts/yzhums-com/76147.md) (community post): "Brand document reports with composable layout themes"
 - [Business Central 2026 release wave 2 (BC29): Report layout subtype on Word layouts](../../../../posts/yzhums-com/76205.md) (community post): "Word layout report design introduces a new Subtype property"
 - [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../posts/yzhums-com/76231.md) (community post): "reuse and apply consistent header/footer layouts across document reports"
+- [Dynamics 365 Business Central Blog Series: Word Add-in](../../../../posts/yzhums-com/77067.md) (community post): "Word add-in features for designing and customizing report layouts"
 - [Introducing: Composite Document Layouts (2026 release wave 2)](../../../../videos/-vdhfNMNZQk.md) (video): "Composite layouts for documents; Body layout; Theme application"
 - [20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting](../../../../videos/1ft4o9lQzsU.md) (video): "Excel report layouts; Power Query integration for refreshable reports"
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../../videos/BofJJPqgrTI.md) (video): "Translatable Excel Layouts; Refreshable Excel Reports via Power Query"

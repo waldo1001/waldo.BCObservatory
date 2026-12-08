@@ -2,7 +2,7 @@
 id: app/expenseagent
 type: app
 title: ExpenseAgent
-summary: "ExpenseAgent (Microsoft.ExpenseAgent): 499 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
+summary: "ExpenseAgent (Microsoft.ExpenseAgent): 500 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:03:23.088Z"
+  at: "2026-12-08T00:58:46.667Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7ebb5c0b56c19c5617814ef2170daaaf8ad7fc235d2f5b21a07a9984b3504d8d
+  input_hash: 34f2dc333308e2c21dde08db01f1ad1615394c906ac4db13eade60d816d930cb
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app
@@ -254,7 +254,7 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 499
+  objects: 500
   by_type:
     page: 183
     codeunit: 102
@@ -265,7 +265,7 @@ counts:
     pageextension: 13
     permissionset: 11
     query: 9
-    report: 5
+    report: 6
     enumextension: 5
     interface: 4
     permissionsetextension: 4
@@ -277,7 +277,7 @@ counts:
 
 # ExpenseAgent
 
-> ExpenseAgent (Microsoft.ExpenseAgent): 499 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
+> ExpenseAgent (Microsoft.ExpenseAgent): 500 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
 
 First-party app · folder `src/Apps/W1/ExpenseAgent/app` · namespace `Microsoft.ExpenseAgent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -294,7 +294,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-499 objects, by type.
+500 objects, by type.
 
 ### Tables (73)
 
@@ -602,11 +602,12 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7441 | [EA Bank Account Stmt. Lines](../objects/pageextension/7441.md) |  |
 | 7442 | [EA Bank Acc. Ledger Entries](../objects/pageextension/7442.md) |  |
 
-### Reports (5)
+### Reports (6)
 
 | Id | Name | Caption |
 |---|---|---|
 | 6900 | [Delegate Expense Approval Req](../objects/report/6900.md) | Delegate Expense Approval Request |
+| 6901 | [Delegate Travel Approval Req](../objects/report/6901.md) | Delegate Travel Approval Request |
 | 6950 | [Expense Report Details](../objects/report/6950.md) |  |
 | 6951 | [Expense Report Cover Page](../objects/report/6951.md) |  |
 | 6952 | [Expense Report Summary Page](../objects/report/6952.md) |  |

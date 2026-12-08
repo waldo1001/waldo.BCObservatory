@@ -1,0 +1,24 @@
+{
+  "week": "2026-W50",
+  "input_hash": "50be7fb49281d6a8cc6f07a8de7eadd83e2b161feffd0c9173e024572cd3ae9b",
+  "text": "The Expense Agent saw the most movement in BCApps this week. #14915 hides unused prepayment, cash advance and transaction grouping settings in Expense Agent Setup and marks them pending obsolete, so extensions that use them should plan for removal. #14804 removes the Preview badge from the setup wizard now that the agent is generally available, and #14802 reduces deadlocks from concurrent expense API calls by using read isolation for an IsEmpty check on Expense Rule Violation. #14784 extends the Payables Agent V2 preview to another shared production tenant through an explicit allowlist. Several fixes change posting and document behaviour. #14803 stops Adjust Cost - Item Entries failing with a \"Production Blocked is Output\" error on rounding adjustments, and #12494 corrects the deferral amount sign for negative lines in Subscription Billing contract invoices and credit memos. #14639 makes Item Journal approval links open correctly after an approver switches batches. #13678 sets the shop before the payment terms lookup when Shopify creates a customer from a company. #14684 shows the EET acknowledgement code (POK) on the Posted Wdrl. Cash Document CZP report, and #14882 improves filtering in Create Expense GL Account. In AL-Go, #2485 recognizes Application Test Library dependencies as test dependencies, and #2460 keeps non-ASCII characters in generated release notes.",
+  "changes": 12,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.019858,
+  "at": "2026-12-08T00:12:59.335Z",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-08T01:04:34.485Z",
+    "verdict": "approve",
+    "issues": [
+      "#14684 also replaces BKP with POK and removes the FIK/PKP and sales regime rows from the EET section; the paragraph mentions only the added POK display, which is an acceptable simplification.",
+      "#14802 is not flagged as a behaviour change; the paragraph correctly describes it as reducing deadlocks rather than as a functional change, so this is fine.",
+      "The sentence 'Several fixes change posting and document behaviour' loosely groups the Item Journal approval link and Shopify customer fixes, which are not strictly posting or document changes; minor wording only."
+    ],
+    "input_hash": "50be7fb49281d6a8cc6f07a8de7eadd83e2b161feffd0c9173e024572cd3ae9b",
+    "cost_usd": 0.063696,
+    "applied": [],
+    "rejected_edits": []
+  }
+}

@@ -5386,86 +5386,104 @@
     "topic/business-central/responsible-ai": {
       "post/aardvarklabs-blog/3081@04921797f1d10980": {
         "verdict": "drop",
-        "reason": "About using AI for card game design; nothing on Business Central responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "About using AI for card game design, not responsible AI in Business Central.",
+        "at": "2026-12-08T01:03:26.539Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3099@8a2b383955b44aa0": {
         "verdict": "drop",
-        "reason": "Hackathon event announcement; does not discuss responsible AI practices or documentation.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "An event announcement for a hackathon, with nothing on responsible AI practices.",
+        "at": "2026-12-08T01:03:26.539Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3227@dcd68c71a907a0c2": {
         "verdict": "drop",
-        "reason": "Workforce strategy commentary on AI; not about Business Central responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "General workforce strategy on human-AI teams, not Business Central's responsible AI documentation.",
+        "at": "2026-12-08T01:03:26.539Z",
         "v": 2
       },
       "post/demiliani-com/15935@c0d6ceb9dcbef380": {
         "verdict": "keep",
-        "reason": "Explains Copilot data movement across geographies and the consent toggle, which is part of responsible AI data governance.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "Covers Copilot data movement across geographies, consent and compliance, which are part of responsible AI data handling in Business Central.",
+        "at": "2026-12-08T01:03:26.539Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@52f761fbdfcca7c5": {
+        "verdict": "drop",
+        "reason": "A series on building custom agents; agent development and capability sections cover this more exactly.",
+        "at": "2026-12-08T01:03:26.539Z",
+        "v": 2
+      },
+      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
+        "verdict": "drop",
+        "reason": "Azure architecture for always-on agents is an integration and development topic, not responsible AI documentation.",
+        "at": "2026-12-08T01:03:26.539Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/07/directions-emea-2026@c0f1843cfd04ffbc": {
         "verdict": "drop",
-        "reason": "Conference reflections; the AI-written code remark is not about Business Central responsible AI documentation.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "Conference reflections that only mention AI in passing.",
+        "at": "2026-12-08T01:03:26.539Z",
         "v": 2
       },
       "post/vjeko-com/https://vjeko.com/2026/05/28/the-lump-of-labour-fallacy-fallacy/@e8f160d0029ec643": {
         "verdict": "drop",
-        "reason": "Essay on AI and employment; not about Business Central responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "An economic essay on automation and jobs, not about Business Central's responsible AI.",
+        "at": "2026-12-08T01:03:26.539Z",
         "v": 2
       },
       "post/waldo-be/318712@c1c2e2e75f8d3e2f": {
         "verdict": "drop",
-        "reason": "Release-video navigation tool built with AI; unrelated to responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "A tool for navigating release-wave videos, unrelated to responsible AI.",
+        "at": "2026-12-08T01:03:26.539Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
+        "verdict": "drop",
+        "reason": "A yearly roundup of community content statistics, not about responsible AI.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "post/yzhums-com/71694@89057afde8e81e57": {
         "verdict": "drop",
-        "reason": "Event photo diary with no responsible AI content.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "Event photos with no responsible AI content in the evidence.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "video/bCIcq1zESKk@d2a605f0f6c1dfe1": {
         "verdict": "drop",
-        "reason": "Feature demo of item substitution with Copilot, which the Copilot capabilities section covers more exactly.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "About the item substitution Copilot feature itself, which the Copilot capabilities section covers better; responsible AI is only a tag.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "video/cWVhWBMbXb4@af70657ee81d869b": {
         "verdict": "drop",
-        "reason": "Expense agent mileage settings; not about responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "Mileage rate setup for the Expense Agent has nothing to do with responsible AI.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "video/eA7CENx7se0@8e6f234036c87407": {
         "verdict": "keep",
-        "reason": "Covers testing Copilot features for accuracy and quality, a responsible AI practice.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "Testing Copilot for accuracy and quality is a responsible AI practice for Copilot features.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "video/jWJc_D67Vfw@ded634f4df1fffa4": {
         "verdict": "drop",
-        "reason": "Personal account of learning AI tools; not about Business Central responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "A personal approach to learning AI tools; privacy comes up only in passing, not as Business Central responsible AI.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "video/oFG9gBkd2NU@fbc33232b0c863ad": {
         "verdict": "keep",
-        "reason": "Includes Copilot safety and data handling, which falls under responsible AI.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "Covers Copilot safety and data handling, which this section documents.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       },
       "video/Wc8WlLZUCJc@31383a919e466b7f": {
         "verdict": "drop",
-        "reason": "A partner's AI transformation story; not about responsible AI in Business Central.",
-        "at": "2026-11-30T15:03:26.739Z",
+        "reason": "A partner's story of adopting AI in its own organisation, not about responsible AI.",
+        "at": "2026-12-08T01:03:26.637Z",
         "v": 2
       }
     },
@@ -8318,242 +8336,248 @@
     "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts": {
       "post/aardvarklabs-blog/1824@a2915d8ef8687e99": {
         "verdict": "keep",
-        "reason": "Shows how to build an Excel layout for a report and upload it, which is part of report layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Shows how to build an Excel report layout in AL and upload a customised version as the default layout.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2107@7e7622566e2b12cf": {
         "verdict": "keep",
-        "reason": "Covers Word layouts: the DefaultLayout and WordLayout properties and XML mapping.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers creating Word layouts with the DefaultLayout and WordLayout properties and XML mapping.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2196@7e25b617b4b406aa": {
         "verdict": "keep",
-        "reason": "Walks through exporting, editing and uploading Word report layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Explains how to export, edit and upload Word report layouts.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2271@de7854386541a124": {
         "verdict": "keep",
-        "reason": "Explains RDLC layouts and how to edit them, and compares them with Word and Excel layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers RDLC layouts, how to edit them and when to choose RDLC over Word or Excel.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3544@a54ef864e981de53": {
         "verdict": "keep",
-        "reason": "Covers the new statuses for managing report layout versions on the Report Layouts page.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers the new lifecycle statuses for report layouts, which control which layout versions users can see.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/04/bc-word-layout-mcp-introduction/@16eedde4210d9025": {
         "verdict": "keep",
-        "reason": "Introduces a tool that edits and validates Word report layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Introduces an AI-assisted tool for editing Word report layouts.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/@99482879dddcf915": {
         "verdict": "keep",
-        "reason": "Builds a custom Word layout bound to a report dataset, using a tool that works on layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Walks through building a Word layout with field binding and repeating line tables.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/24/bc-word-layout-mcp-totals-and-page-numbers/@6f4d9028e0b3cc2c": {
         "verdict": "keep",
-        "reason": "Shows how to add totals and page numbers to Word report layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers adding totals and page numbers to Word report layouts.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/10/18/bc-word-layout-mcp-body-repeaters/@b44487ced9fe0191": {
         "verdict": "keep",
-        "reason": "Explains repeating content in Word layouts for statements and work-description lines.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers repeating body content in Word layouts, such as one page per customer in statements.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/10/24/bc-word-layout-mcp-formatting-and-templates/@4ed477daee6b09a3": {
         "verdict": "keep",
-        "reason": "Covers formatting Word layouts while keeping their field bindings.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers formatting Word layouts without breaking their data bindings.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/11/22/bc-word-layout-mcp-2-1-0/@5d01fcf680659c4c": {
         "verdict": "keep",
         "reason": "Covers report themes and theme colours in Word layouts.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/miljan-rs/698@bec4356f9f787950": {
         "verdict": "keep",
-        "reason": "Discusses page-break behaviour in Word layouts compared with RDLC.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Discusses the limits of conditional page breaks in Word layouts compared with RDLC.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@9e099687770af155": {
         "verdict": "keep",
-        "reason": "Walks through composite Word layouts and the AL properties Subtype, HeaderFooterPart and ThemePart.",
-        "at": "2026-12-04T01:06:03.061Z",
+        "reason": "Covers composite Word layouts and the Subtype, HeaderFooterPart and ThemePart properties in AL.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/nataliekarolak-com/4179@41859792343e7bbe": {
         "verdict": "keep",
-        "reason": "A broad release roundup, but part of it covers composite Word layouts and the Word add-in for reports.",
-        "at": "2026-12-04T01:06:03.061Z",
-        "v": 2
-      },
-      "post/yzhums-com/75007@6782251d64f09f96": {
-        "verdict": "keep",
-        "reason": "Shows how to export Word, RDLC and Excel layout files and covers which fonts layouts can use, both of which belong to report layouts.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/76367@c5ed89eec67d6a80": {
-        "verdict": "keep",
-        "reason": "Covers the new Company Information dataitem that Word layouts now get automatically, a change to report layout development.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/76655@7f3cc79e662dcc94": {
-        "verdict": "keep",
-        "reason": "Covers the new show/hide controls in Word layouts, which are part of designing a layout.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/76696@99133c573b27fc60": {
-        "verdict": "keep",
-        "reason": "Covers the new Word add-in components that speed up building Word report layouts.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/76756@8880c276306723b1": {
-        "verdict": "keep",
-        "reason": "Covers themes, headers and footers, and the Body layout subtype for Word layouts.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/76763@364a862f2a91ff4e": {
-        "verdict": "keep",
-        "reason": "Shows how to copy a layout and lists the four layout types: Word, RDLC, Excel and External.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/77038@be016f5dadc0fd79": {
-        "verdict": "keep",
-        "reason": "Covers the removal of the old Custom Report Layouts page and moving existing layouts to the newer Report Layouts feature.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "post/yzhums-com/77717@21fcdd56f2d1fb50": {
-        "verdict": "drop",
-        "reason": "Its subject is a Sales & Receivables Setup field for logo position, not how report layouts are built.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "video/2u5_F9Ztt7U@0842f8159c7f6988": {
-        "verdict": "keep",
-        "reason": "Includes the Word add-in update for document reports and a new feature for controlling the lifecycle of report layouts.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "video/9ZmmQEpPyB4@63379933c2959f13": {
-        "verdict": "keep",
-        "reason": "Shows themeable Word layouts and watermark support in report layouts.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "video/V8CSor5qBRE@e2804b6f1dc77109": {
-        "verdict": "keep",
-        "reason": "Covers the Word layout engine and its layout controls for developers.",
-        "at": "2026-12-04T01:06:05.890Z",
-        "v": 2
-      },
-      "video/W003w36Isto@26d209fa164e7040": {
-        "verdict": "keep",
-        "reason": "Covers developer changes to layouts: Excel layout properties, marking layouts obsolete in AL, layout validation, and Word layout metadata.",
-        "at": "2026-12-04T01:06:05.890Z",
+        "reason": "A broad release-notes post, but part of it covers composite Word layouts and the Word add-in.",
+        "at": "2026-12-08T01:03:23.549Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-67-reset-page-number-in-rdlc/@8999d843a3c1fbe8": {
         "verdict": "keep",
-        "reason": "Covers an RDLC layout design property (ResetPageNumber), which is part of authoring report layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Covers a design property in RDLC layouts (resetting page numbers), which is part of authoring report layouts.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-76-barcode-fonts-in-rdl/@294934c7c4417e96": {
         "verdict": "keep",
-        "reason": "Shows how to set barcode fonts in RDL layout text boxes, a practical RDLC layout design technique.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Shows how to set barcode fonts in RDL layouts, which is part of designing a layout.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/9051@471c2be7ed7387ba": {
         "verdict": "keep",
-        "reason": "Walks through building Business Central Word layouts by importing, exporting and mapping fields, which is Word layout work.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Walks through importing and editing Word layouts on the Report Layouts page.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thinkaboutit-be/7181@719b2559a0395732": {
         "verdict": "keep",
-        "reason": "Discusses choosing between Word, RDLC and Excel layouts and how layouts relate to datasets.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Discusses choosing between Word, RDLC and Excel layout types and designing them.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thinkaboutit-be/7266@0e18471063e5538b": {
         "verdict": "keep",
-        "reason": "Covers the hyperlink requirement for RDLC layouts and a workaround for report extension layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Covers a requirement for hyperlinks in RDLC layouts and a workaround applied inside the layout.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thinkaboutit-be/7750@935c301db7e184b7": {
         "verdict": "keep",
         "reason": "Explains the Word add-in used to design Word report layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thinkaboutit-be/8096@af9a75e67b746936": {
         "verdict": "keep",
-        "reason": "Recommends the Word add-in data picker for mapping fields in Word layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Covers adding fields to Word layouts with the XML Mapping pane versus the add-in data picker.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thinkaboutit-be/8272@dc891335971dc49b": {
         "verdict": "keep",
-        "reason": "Covers lifecycle management for layouts from Microsoft and extensions, which affects layouts developers ship.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Its main subject is managing the layout lifecycle (status) for extension-provided layouts, even though it also covers the Report Inbox APIs.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/thinkaboutit-be/8291@1316b1e71d5faae1": {
         "verdict": "keep",
-        "reason": "Describes new Word add-in features for building Word report layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Covers new Word add-in features for building Word report layouts.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8442@d7e483a2c9994928": {
+      "post/thinkaboutit-be/8442@5e5191bc85c9feac": {
         "verdict": "keep",
-        "reason": "Troubleshoots an editing error caused by external template references in Word layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Troubleshoots an error when editing standard Word layouts.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/yzhums-com/67838@978efbe248a7a3c4": {
         "verdict": "keep",
-        "reason": "Describes new metadata fields in Excel layout templates.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Covers new metadata fields in Excel layout templates.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/yzhums-com/67892@ce42afd8813c3135": {
         "verdict": "keep",
-        "reason": "Covers the Word add-in data picker for adding dataset fields to Word report layouts.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Shows the Word add-in data picker for adding fields to report layouts.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/yzhums-com/72933@4d23ab5425b8403d": {
         "verdict": "keep",
-        "reason": "Covers layout status lifecycle on report layouts; it overlaps with user docs but is still layout-related.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Covers controlling which report layouts users can select through approval statuses.",
+        "at": "2026-12-08T01:03:26.941Z",
         "v": 2
       },
       "post/yzhums-com/74638@3dc144b717cccc50": {
         "verdict": "keep",
-        "reason": "Explains using the rendering section to include layout files in report extensions, which is core to layout development.",
-        "at": "2026-12-04T01:06:08.652Z",
+        "reason": "Explains how to ship layout files with the rendering section in AL report extensions.",
+        "at": "2026-12-08T01:03:26.941Z",
+        "v": 2
+      },
+      "post/yzhums-com/75007@6782251d64f09f96": {
+        "verdict": "keep",
+        "reason": "Covers exporting Word, RDLC and Excel report layout files to inspect fonts, which falls under report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/76367@c5ed89eec67d6a80": {
+        "verdict": "keep",
+        "reason": "Covers the new Company Information dataitem that is available in Word report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/76655@7f3cc79e662dcc94": {
+        "verdict": "keep",
+        "reason": "Covers the conditional visibility controls for Word layouts in the Word add-in.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/76696@99133c573b27fc60": {
+        "verdict": "keep",
+        "reason": "Covers the new design components for building Word report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/76756@8880c276306723b1": {
+        "verdict": "keep",
+        "reason": "Covers themes, headers, footers and layout subtypes for Word report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/76763@364a862f2a91ff4e": {
+        "verdict": "keep",
+        "reason": "Covers copying a layout on the Report Layouts page and lists the four layout types.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/77038@be016f5dadc0fd79": {
+        "verdict": "keep",
+        "reason": "Covers removing the legacy Custom Report Layouts and moving to the Report Layouts feature.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/77067@fceccfc07cf7695a": {
+        "verdict": "keep",
+        "reason": "A blog series on Word add-in features for designing report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "post/yzhums-com/77717@21fcdd56f2d1fb50": {
+        "verdict": "drop",
+        "reason": "Its subject is a Sales & Receivables Setup setting for logo position, not report layout development.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "video/2u5_F9Ztt7U@0842f8159c7f6988": {
+        "verdict": "keep",
+        "reason": "Includes the Word add-in enhancements and layout lifecycle control for report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "video/9ZmmQEpPyB4@63379933c2959f13": {
+        "verdict": "keep",
+        "reason": "Demonstrates themeable Word report layouts and watermark support.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "video/V8CSor5qBRE@e2804b6f1dc77109": {
+        "verdict": "keep",
+        "reason": "Covers Word layout controls and Word add-in features for report layouts.",
+        "at": "2026-12-08T01:03:35.579Z",
+        "v": 2
+      },
+      "video/W003w36Isto@26d209fa164e7040": {
+        "verdict": "keep",
+        "reason": "Covers report layout properties, validation and obsoleting layouts in AL.",
+        "at": "2026-12-08T01:03:35.579Z",
         "v": 2
       }
     },
@@ -10875,172 +10899,184 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview": {
+      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
+        "verdict": "drop",
+        "reason": "Yearly community content statistics; it does not explain designing or coding agents.",
+        "at": "2026-12-08T01:03:29.336Z",
+        "v": 2
+      },
       "post/yzhums-com/70502@90efeb6abdf13c52": {
         "verdict": "keep",
-        "reason": "Covers the agent designer for custom agents, which this section documents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Covers the agent designer preview, its wizard, profiles, permissions and instructions, which this section documents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "post/yzhums-com/74431@5bbbce420cd34472": {
         "verdict": "keep",
-        "reason": "Choosing the AI model for each agent is part of setting up an agent you design.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Choosing the AI model per agent is part of configuring and designing custom agents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/1IIlArcHpOY@44a0785f08cf471c": {
         "verdict": "keep",
-        "reason": "Agent instructions are a core part of designing agents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Agent instructions, including page-specific syntax, are a core part of designing agents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/9zQZHfXK-PQ@b7f21fd4306dffe6": {
         "verdict": "drop",
-        "reason": "Its subject is GitHub Copilot agents that write documentation, not designing or coding Business Central agents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "About GitHub Copilot agents that automate documentation, not about designing or coding Business Central agents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/juUBVPfIp8A@f0534b54c2a95d2f": {
         "verdict": "keep",
-        "reason": "The AI Development Toolkit is the tool for developing, designing and evaluating agents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "The AI Development Toolkit supports agent development, design and evaluation in AL.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/jWqjDTbqjeE@dfa05d51d925a8ea": {
         "verdict": "keep",
-        "reason": "Directly covers envisioning, designing and coding Business Central agents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Directly covers how to envision, design and code Business Central agents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/MNwTt06ZxwY@84b9b76fb70d705a": {
         "verdict": "keep",
-        "reason": "Covers building agents, exporting them to AL extensions, AL interfaces and testing.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Covers building agents, exporting them to AL extensions, agent interfaces and testing.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/moPzf04Mwlc@4c8411058bdb3ae6": {
         "verdict": "keep",
-        "reason": "Shows the agent creation wizard and how to configure an agent.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Shows the agent creation wizard and how to configure instructions and permissions.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/nbGw2g3KMXI@61321df23330d53b": {
         "verdict": "keep",
-        "reason": "Covers building custom agents, including the AL agent codeunits and project template.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Covers building custom agents in the designer and in AL, using the agent factory and project template.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/nPF84Ufkn4k@dee0569db1149362": {
         "verdict": "keep",
-        "reason": "Explains the agent runtime that designed and coded agents run on.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Explains the agent runtime and SDK behaviour that matter when designing and coding agents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/V4zCPAsYi_Y@49f1df97bbf72b54": {
         "verdict": "keep",
-        "reason": "Testing AL-coded agents with the evaluation toolkit supports coding agents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Covers setting up tests for agents coded in AL with the AI Development Toolkit.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/Vq9Nk6_uxmQ@675a1c7533323a91": {
         "verdict": "keep",
-        "reason": "Covers building custom agents: instructions, profiles, permissions and the Agent SDK.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Covers building custom agents with instructions, profiles, permissions and the Agent SDK.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/WFAZLsUTk20@b5038b1844a7c226": {
         "verdict": "keep",
-        "reason": "Instruction history and versioning are part of designing an agent's instructions.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Instruction history and download are features of the agent designer.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "video/WjF_sESaIPo@1172f3f72a2ca043": {
         "verdict": "drop",
-        "reason": "A customer story about one agent's results, with nothing on how to design or code agents.",
-        "at": "2026-11-30T15:02:40.795Z",
+        "reason": "Customer showcase of a manifest-processing agent; the evidence covers nothing about designing or coding agents.",
+        "at": "2026-12-08T01:03:29.336Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3097@3427df6d2cab4147": {
         "verdict": "keep",
-        "reason": "Step-by-step guide to building a custom agent in AL with IAgentFactory, IAgentMetadata and AgentTaskBuilder.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Step-by-step guide to coding a custom agent in AL with IAgentFactory/IAgentMetadata and AgentTaskBuilder.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3348@8dd698d018a4b006": {
         "verdict": "keep",
-        "reason": "Shows how to secure AL-coded agents with profiles, page customizations and permission sets assigned in setup code.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Shows AL code to restrict agent profiles and permission sets, part of coding agents.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3388@e3f629c1c1435ebe": {
         "verdict": "drop",
-        "reason": "Conference schedule post about AI extensions in general, telemetry and OData, not about coding agents.",
-        "at": "2026-11-30T15:02:40.973Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/4198@c530cc31a757c752": {
-        "verdict": "drop",
-        "reason": "About managing developer AI agents such as GitHub Copilot for productivity, not Business Central agents in AL.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Tradeshow schedule about general AI extensions and other topics, not agent coding.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/bertverbeek-nl/1219@9a6a47bd468ac69d": {
         "verdict": "keep",
-        "reason": "Explains the custom agent architecture, Agent Task Builder and message handling in AL.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Explains custom agent architecture, task builder and message handling in AL.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/bertverbeek-nl/1237@d5c6960170d66c40": {
         "verdict": "keep",
-        "reason": "Covers writing agent instructions, which is part of designing Business Central agents.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Covers writing agent instructions, a core part of designing agents.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/bertverbeek-nl/1272@5592e82161ab5c60": {
         "verdict": "keep",
-        "reason": "Creating and registering agents in AL code using the agent interfaces, setup pages and KPIs.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Covers creating and registering agents programmatically in AL with the agent interfaces.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/bertverbeek-nl/1290@867814ab677e6775": {
         "verdict": "keep",
-        "reason": "Compares agents built in Business Central with Copilot Studio, which helps readers choose a design approach.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Discusses BC-built agents and when to choose them over Copilot Studio.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/demiliani-com/12644@f3c1ed483aecb970": {
         "verdict": "keep",
-        "reason": "Debugging agent sessions from VS Code directly supports coding agents in AL.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Debugging agent sessions from VS Code supports developing AL agents.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/demiliani-com/13611@e3c49892fed21054": {
         "verdict": "drop",
-        "reason": "About Azure OpenAI Responses API versus System.AI Chat Completions; better suited to the developer tools for Copilot section.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "About Azure OpenAI Responses API vs System.AI chat completions, not designing BC agents.",
+        "at": "2026-12-08T01:03:29.484Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@52f761fbdfcca7c5": {
+        "verdict": "keep",
+        "reason": "Introduces designing custom BC agents, boundaries and testing; related enough to keep.",
+        "at": "2026-12-08T01:03:29.484Z",
+        "v": 2
+      },
+      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
+        "verdict": "drop",
+        "reason": "Builds an external agent on Azure services, not a BC agent designed or coded in AL.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@725ff6d48f2cc3e1": {
         "verdict": "drop",
         "reason": "General AI model trust and fraud controls, not about designing or coding agents.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/kauffmann-nl/8436@159cad033a1bf8c6": {
         "verdict": "keep",
-        "reason": "Covers the Agent Design Experience and converting a designed agent into AL code with the Agent template.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Covers the Agent Design Experience and converting designs to AL agent code.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/thinkaboutit-be/8170@9bc92d049fc1a4e7": {
         "verdict": "drop",
-        "reason": "About VS Code Copilot Chat custom agent modes for coding, not Business Central agents.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "About VS Code Copilot Chat custom agents for development, not BC agents.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       },
       "post/thinkaboutit-be/8359@a5ae375c81391f51": {
         "verdict": "drop",
-        "reason": "Conference recap about Cowork, AI-assisted AL coding and Fabric, not about designing agents in AL.",
-        "at": "2026-11-30T15:02:40.973Z",
+        "reason": "Conference recap on AI-assisted AL coding and Cowork, not agent design/coding in AL.",
+        "at": "2026-12-08T01:03:29.484Z",
         "v": 2
       }
     },

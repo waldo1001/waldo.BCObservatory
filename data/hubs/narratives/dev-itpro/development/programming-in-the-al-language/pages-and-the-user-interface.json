@@ -1,37 +1,38 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-  "input_hash": "32d808ff2693e5e62fd5a941fc5daac7f62305ad190f6f6ae153a5d228369f49",
-  "summary": "Pages and the user interface in Business Central AL development covers designing and building pages, role centers, actions, views, profiles, deep links and mobile app extensions. It answers how to design, extend, customize, inspect and link to the client UI, including control add-in styling.",
-  "overview": "This section is about everything a user sees in the Business Central client and how AL developers shape it. It starts with general UI design guidance on page types, components and layouts, then goes into subtopics for pages, role centers, actions, views and profiles.\nCustomization works in layers: role centers, page extensions, profiles with page customizations, and individual personalization. The Role-Based Customization page explains how these layers relate. Profiles let you change layout and actions per role in AL or in the web client without code.\nSupporting pages cover Page Inspection, a web client feature for seeing page structure, source tables, extensions and filters when debugging, and a Control Add-in Style Guide with colors, fonts and sizes. Separate subtopics cover deep link URLs and developing for the mobile app. Start with \"Designing the User Interface in Business Central\" and the Pages subtopic, then move to the area you need.",
+  "input_hash": "051f2cd6dbe36893187896997d85951f535c16f7f65970a5115476eac489342e",
+  "summary": "Pages and the user interface in Business Central AL development: designing pages, role centers, actions, views, profiles, deep links and mobile app extensions. It also covers page inspection, control add-in styling and role-based customization layers. Use it for questions on building, laying out, extending and tailoring the client UI.",
+  "overview": "This section covers how to build and tailor the Business Central user interface in AL. The overview page, \"Designing the User Interface in Business Central\", introduces page types, components and layout options, and points to role centers, pages, actions, views, queries and profiles. It is the best place to start.\nThe subtopics go into detail. Pages covers page objects, extensions, page types, layout controls, FactBoxes and user assistance. Actions covers the action bar and promotion rules. Role centers covers home pages with headlines, cues and onboarding checklists. Views covers alternative list filtering and sorting. Profiles covers per-role customization in AL or in the web client. Deep links and the mobile app subtopic cover URLs and tablet and phone development.\nThree standalone pages add supporting guidance. \"Role-Based Customization\" explains the layers from role centers and page extensions to profiles, page customizations and personalization. \"Inspecting pages\" describes the Page Inspection pane for debugging page structure. The control add-in style guide gives CSS colors, fonts and sizes for consistent add-ins.",
   "key_points": [
-    "Designing the User Interface in Business Central introduces page types, layouts, role centers, actions, views, queries and profiles (version 23).",
-    "Customization layers: role centers, page extensions, profiles with page customizations, and personalization.",
-    "Pages subtopic (33 pages) covers card, list, part and dialog pages, FactBoxes, tooltips, page extensions and Copilot PromptDialog pages.",
-    "Actions subtopic covers action bar, split buttons, actionref syntax, promoted groups and Copilot prompt actions.",
-    "Views define alternative filtering, sorting and layout for list pages, and legacy Role Center views can be migrated to modern list views.",
-    "Page Inspection (2023 release wave 2) shows page structure, source table fields, extensions and filters in the web client.",
-    "Control Add-in Style Guide gives CSS color palettes, fonts, sizes, status and chart colors, contrast and focus guidance.",
+    "Page types covered include Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog and ConfigurationDialog, with layout controls, FactBoxes and tiles.",
+    "Actions guidance covers adding, organizing and promoting actions, split buttons, the Home tab, actionref syntax and prompt actions for Copilot.",
+    "Role centers: design the page, add navigation menus, headlines and cues, and onboarding checklists.",
+    "Views define alternative filtering, sorting and layout on list pages; legacy Role Center views can be migrated to modern list views.",
+    "Profiles can be defined in AL (profile, profile extension, page customization objects) or in the web client without code, and moved between environments.",
+    "Role-based customization works in layers: role centers, page extensions, profiles with page customizations, and personalization.",
+    "Page Inspection in the web client shows page structure, source table fields, extensions and filters, and is noted for 2023 release wave 2.",
     "Deep links use URL parameters such as company, page, report, table, mode, profile, filter and bookmark, plus the ms-businesscentral URI scheme for the mobile app."
   ],
   "members_used": 4,
   "subtopics_used": 7,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:46.022Z",
+  "at": "2026-12-08T01:05:32.915Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.016349
+    "cost_usd": 0.017757000000000002
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-11-12T00:57:39.316Z",
+    "at": "2026-12-08T01:06:00.791Z",
     "verdict": "approve",
     "issues": [
-      "Minor: the version tags 'version 23' (Designing the User Interface) and '2023 release wave 2' (Page Inspection) match the page metadata. But in parentheses they could be read as the release that introduced the feature, which the summaries do not say.",
-      "Minor: the key points leave out the Role centers subtopic (navigation menus, headlines, cues, onboarding checklists) and the mobile app subtopic details (barcode scanning, screen size design, browser-based testing). The overview does mention both subtopics."
+      "Key points do not cover the mobile app subtopic (8 pages: screen size design, page limitations, barcode scanning, browser-based testing); it is only mentioned in the overview. Minor gap.",
+      "\"Noted for 2023 release wave 2\" on Page Inspection is vague phrasing; the version comes from that page's version data and no status word is claimed, so it is acceptable.",
+      "\"It is the best place to start\" is an editorial judgement, but it is reasonable for the overview page."
     ],
-    "input_hash": "32d808ff2693e5e62fd5a941fc5daac7f62305ad190f6f6ae153a5d228369f49",
-    "cost_usd": 0.047308
+    "input_hash": "051f2cd6dbe36893187896997d85951f535c16f7f65970a5115476eac489342e",
+    "cost_usd": 0.054124
   }
 }

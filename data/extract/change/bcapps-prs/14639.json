@@ -6,13 +6,13 @@
   "systems_joined": [
     "inventory"
   ],
-  "summary": "Fixed approval links for item journal lines by ensuring the journal opens on the approver's correct batch when no filters are set, matching the behavior of general journals.",
+  "summary": "Approval email links to Item Journal lines now open correctly even when the approver last used another batch. IsOpenedFromBatch in Item Journal Line (W1 and several localized versions) now falls back to the line's own template and batch when no filters are set, as the General Journal already does.",
   "key_points": [
-    "IsOpenedFromBatch() now uses SetRange to find the record's own batch and template when no filters are applied",
-    "Batch names with filter characters are treated literally instead of as wildcards",
-    "Template filter is set in filter group 2 to prevent user override and cross-template confusion",
-    "Approval email links now correctly resolve to the requested line regardless of the approver's last-used batch",
-    "Added comprehensive tests for filter handling and batch resolution scenarios"
+    "IsOpenedFromBatch() falls back to the record's own batch and template when no filters are set",
+    "Batch names containing filter characters are matched literally via SetRange",
+    "Template filter is applied in filter group 2 so users cannot remove it",
+    "Approval links open the journal on the line's own batch, not the user's saved batch",
+    "New tests in SCMItemJournal cover filter handling and page opening"
   ],
   "change_kind": "fix",
   "behavior_change": true,

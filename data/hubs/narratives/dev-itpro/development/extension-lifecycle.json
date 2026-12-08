@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/extension-lifecycle",
-  "input_hash": "78cd158d92973ff3efee4ef1c7a96ef001abee38f69695b0e80e050146c67e50",
-  "summary": "Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes (global, per-tenant, DEV), and moving apps between scopes. It answers questions about testing, translation, deployment, updates, hotfixes, migration and deprecating code.",
-  "overview": "The extension lifecycle section describes the full path of a Business Central extension: planning, development, testing, deployment, operations and monitoring, through to deprovisioning. The overview page gives the big picture. Start there, then read the pages on extension types and scope.\n\nExtension types define where an app can run. Global apps are installed from Marketplace, per-tenant extensions (PTE) go to specific environments, and DEV extensions are for sandbox development only. A further page explains how to move an app between PTE, DEV and Marketplace scopes, including identity, naming and ID range requirements.\n\nThe subtopics cover each stage in more detail: testing, translation with XLIFF, deploying and installing, updating and hotfixing, and deprecating code. Two more cover migration: generating .delta files for conversion to extensions, and moving tables and fields between extensions on-premises.",
+  "input_hash": "404b84197030b66a4385a4effdf0afd9b74c850fa026d1e199fca453f4fb22e8",
+  "summary": "Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes, and moving apps between scopes. It points to subtopics on migration, translation, testing, deployment, updating, hotfixing and deprecating code.",
+  "overview": "The extension lifecycle section describes what happens to a Business Central app from first development through planning, testing, deployment, operations, monitoring and deprovisioning. Its own pages give the overview, define the extension types (global apps from Marketplace, per-tenant extensions, and DEV extensions used only in sandbox), and explain how to move an app between those scopes.\n\nThe subtopics go deeper on each phase. Testing covers AL test codeunits, test pages, handlers, runners and the Performance Toolkit. Translation covers XLIFF files. Deploying and installing covers publish, sync, install, upgrade and uninstall. Updating and hotfixing covers upgrade code and Marketplace updates. Deprecating code covers obsolete markers and removal timelines. Migration and the on-premises table and field moves cover data and ownership changes between extensions.\n\nStart with the lifecycle overview, then read extension types and scope to see which model applies to your app. After that, go to the subtopic for the phase you are working on.",
   "key_points": [
-    "Extension types: global apps from Marketplace, per-tenant extensions for specific environments, and DEV extensions for sandbox development only.",
+    "The lifecycle runs through planning, development, testing, deployment, operations, monitoring and deprovisioning.",
+    "Extension types are global apps from Marketplace, per-tenant extensions for specific environments, and DEV extensions for sandbox development only.",
     "Moving between scopes (PTE, DEV, Marketplace) has identity, naming and ID range requirements for each transition. The page lists 2023 release wave 2.",
-    "Testing uses AL test codeunits, test methods, test pages, handler methods and test runners. It also covers the Performance Toolkit and Marketplace testing expectations.",
-    "Deploying and installing covers publish, sync, install, upgrade, unpublish and uninstall, install code, and submitting offers in Partner Center.",
-    "Updating and hotfixing covers versioning, validation, breaking changes, upgrade code, data migration during upgrades, and Marketplace update submission.",
-    "Deprecating code uses preprocessor directives and Obsolete properties. It covers CLEAN symbols, warnings AL0604 and AL0606, the removal timeline, and deprecation of 'with' statements.",
-    "Translation uses XLIFF files. Layered sources override each other by language priority and app dependencies.",
-    "On-premises migration covers Compare-NAVApplicationObject for .delta files, and moving tables and fields with MovedTo and MovedFrom (move-down, move-up and lateral moves)."
+    "Migration covers legacy delta files for C/AL conversion (version 14 and earlier), Compare-NAVApplicationObject, migration.json and transition extensions.",
+    "On-premises moves of tables and fields between extensions use MovedTo and MovedFrom, with move-down, move-up and lateral patterns.",
+    "Translation uses XLIFF files, with layered sources that override each other by language priority and app dependencies.",
+    "Testing covers test codeunits, test pages, handler methods, test runners, the Performance Toolkit and Marketplace testing expectations.",
+    "Deprecating code uses preprocessor directives and Obsolete properties, with warnings AL0604 and AL0606 and the deprecation of 'with' statements."
   ],
   "members_used": 3,
   "subtopics_used": 7,
   "prompt_version": 1,
-  "at": "2026-12-03T01:08:45.878Z",
+  "at": "2026-12-08T01:05:47.922Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.016299
+    "cost_usd": 0.016227
   }
 }

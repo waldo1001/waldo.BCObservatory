@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:48:00.819Z"
+  at: "2026-12-08T00:56:18.565Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 22fab7feb3f78309fa6ecaa492852818a73b6e6cdca4ba6d14579ff62c481b42
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/System%20Application/App/ControlAddIns/src/RoleCenterSelector.ControlAddin.al
+    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/ControlAddIns/src/RoleCenterSelector.ControlAddin.al
     title: src/System Application/App/ControlAddIns/src/RoleCenterSelector.ControlAddin.al (releases/29.x)
     date: null
-    commit: d0b10d7adf2a73f67eded633a928e5fd34570547
+    commit: ee4078bb1161a7390af4829a515897c475d21d69
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Control add-in "RoleCenterSelector" in System Application (System.Environment). 3 public procedures. Introduced in BC24, still in BC30, changed in BC26.
 
-System Application · System.Environment · BC24-30 · [source at d0b10d7a](https://github.com/microsoft/BCApps/blob/d0b10d7adf2a73f67eded633a928e5fd34570547/src/System%20Application/App/ControlAddIns/src/RoleCenterSelector.ControlAddin.al) · facts from BC29
+System Application · System.Environment · BC24-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/ControlAddIns/src/RoleCenterSelector.ControlAddin.al) · facts from BC29
 
 ## Procedures
 

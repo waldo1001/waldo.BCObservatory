@@ -5,13 +5,12 @@
   "source": "yzhums-com",
   "published_at": "2026-12-07T00:31:20.000Z",
   "words": 503,
-  "summary": "A blog series covering Word add-in features for designing and customizing report layouts in Business Central, including improvements across versions BC25 through BC29 for metadata access, conditional visibility, design components, and report theming.",
+  "summary": "This is an index post for a series on the Word add-in used for Business Central report layouts. It links articles from BC25 to BC29 on metadata access, the data field picker, conditional visibility, design components, themes, headers and footers, layout subtypes and the company information dataitem.",
   "key_points": [
-    "Word add-in evolved through multiple releases with improved report design capabilities from BC25 to BC29",
-    "New features include data field picker, conditional visibility (Hide If Empty/False), and design components for layout customization",
-    "Support for accessing report and request metadata in Word layouts enables more complex report designs",
-    "Report theming, headers, footers, and company information dataitem features reduce dataset complexity",
-    "Layout subtypes can now be specified for Word layouts to organize different report variations"
+    "The post lists linked Word add-in articles from the BC25 through BC29 releases.",
+    "BC26 added access to report and request metadata in Word layouts. BC27 added a new data picker for adding fields.",
+    "BC29 brought conditional visibility (Hide If Empty/False), new design components, themes, headers and footers, and report themes for branding.",
+    "BC29 also added layout subtypes on Word layouts and a company information dataitem to reduce dataset complexity."
   ],
   "systems": [
     "reporting",

@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/yzhums-com/77067",
+  "input_hash": "cf7ee0237595d068edccec1ebd183f0e17b3ac57f86f7caa5f3955d23f7d6dbe",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:03:51.939Z",
+  "issues": [
+    "The post is only an index of links to earlier Word add-in articles.",
+    "One key point says theming, headers and footers reduce dataset complexity. The post ties that only to the company information dataitem.",
+    "Other key points add purposes the post does not state, such as more complex designs and organizing report variations."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.031271,
+    "posts_in_call": 3
+  }
+}

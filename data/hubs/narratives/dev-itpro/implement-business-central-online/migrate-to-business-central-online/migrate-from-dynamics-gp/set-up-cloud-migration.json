@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/set-up-cloud-migration",
+  "input_hash": "a4b0de84909bd5ff3cbc61de96cc2c7c161332529af053c8625a33a0b03dbfa4",
+  "summary": "Set up cloud migration from Dynamics GP to Business Central online: the Cloud Migration Setup assisted setup, SQL connection and integration runtime, company selection, GP migration settings, and user permission handling. It answers questions about preparing and configuring a GP migration before data is replicated.",
+  "overview": "This section covers the configuration steps that come before data moves when migrating from Dynamics GP to Business Central online. Cloud Migration Setup creates the connection and pipelines between the on-premises and online tenant databases, creates the selected companies, and prepares the environment for replication. It does not migrate business data itself.\n\nThe pages fit together in order. Start with the overview of Cloud Migration Setup, then follow the GP-specific setup guide, which walks administrators through the assisted setup, SQL database connection, integration runtime and company selection. Next, use the company migration configuration page to set global and per-company options such as dimensions, modules, and posting behavior. Finally, review the page on user permissions to decide whether to keep original permissions after migration.",
+  "key_points": [
+    "Cloud Migration Setup connects on-premises and online tenant databases, sets up the preparation and replication pipelines, and runs compatibility checks, but does not migrate business data.",
+    "The GP setup guide covers the assisted setup, SQL database connection, integration runtime configuration, and company selection.",
+    "The setup guide also mentions delegated administrator approval and Automatic Validation.",
+    "Global and per-company GP settings include dimensions, modules to migrate, master data only migration, and disabling auto posting.",
+    "Other GP options cover inactive records, discontinued items, and recurring sales and purchasing lines.",
+    "By default, migration removes system-scope permission sets from non-SUPER users and assigns the INTELLIGENT CLOUD permission set.",
+    "Administrators can keep original permissions through Cloud Migration Management page settings or a custom extension using the OnBeforeResetUsersToIntelligentCloudPermissions event.",
+    "The permissions page references Business Central 14."
+  ],
+  "members_used": 4,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:16.027Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012348999999999999
+  }
+}

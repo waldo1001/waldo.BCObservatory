@@ -1,0 +1,22 @@
+{
+  "item_id": "blog/demiliani-com/17741",
+  "input_hash": "41694cebe51066c36b2a4cc987872a5b0aca3acb92d18e931865551811fd8e15",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-08T01:03:51.939Z",
+  "issues": [
+    "The last key point says custom agents suit problems with clear ownership. The post does not say that. It says custom agents suit room assignment, with the organizer still in control.",
+    "The rest is supported. The objects are non-AL items, but the post names each of them."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.031271,
+    "posts_in_call": 3
+  }
+}

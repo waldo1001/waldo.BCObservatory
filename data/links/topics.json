@@ -516,6 +516,15 @@
         }
       ]
     },
+    "change/al-go/2460": {
+      "kind": "change",
+      "key": "change/al-go/2460",
+      "hash": "6a26101f56ce2d9af56a2a382adf64aeea0db4238b4f3efc1e7b4639eafe8863",
+      "title": "#2460 Fix non-ASCII characters in generated release notes",
+      "source": "al-go-prs",
+      "at": "2026-12-08T01:02:07.079Z",
+      "matches": []
+    },
     "change/al-go/2465": {
       "kind": "change",
       "key": "change/al-go/2465",
@@ -541,6 +550,20 @@
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
           "quote": "PR file validation in VerifyPRChanges.ps1 is tightened"
+        }
+      ]
+    },
+    "change/al-go/2485": {
+      "kind": "change",
+      "key": "change/al-go/2485",
+      "hash": "25ba5aee38bf51901e9090512abdc703fb849283fd95cd76bbf9c1e9809bdee2",
+      "title": "#2485 Recognize Application Test Library dependencies",
+      "source": "al-go-prs",
+      "at": "2026-12-08T01:02:07.079Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Application Test Library is now detected as a valid test dependency"
         }
       ]
     },
@@ -9533,6 +9556,20 @@
         }
       ]
     },
+    "change/bcapps/12494": {
+      "kind": "change",
+      "key": "change/bcapps/12494",
+      "hash": "6fbb3bfc434f8d641e508231b46edc0f31c71a9c0698519e96497688d00ff36c",
+      "title": "#12494 [Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:06.142Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "Incorrect deferral amount sign for negative lines in contract invoices and credit memos"
+        }
+      ]
+    },
     "change/bcapps/12507": {
       "kind": "change",
       "key": "change/bcapps/12507",
@@ -12995,6 +13032,28 @@
         }
       ]
     },
+    "change/bcapps/13678": {
+      "kind": "change",
+      "key": "change/bcapps/13678",
+      "hash": "b6f49859fa5482c4e8b65faf55b5a658194fd70e1a2ed1edc2ebf1d6bcd21d5a",
+      "title": "#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:09.983Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Shopify customer creation from companies now correctly applies payment terms"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Payment terms lookup for Shopify customers created from companies now uses the correct shop code filter"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Fixes missing payment terms when syncing B2B Shopify companies with auto-create enabled"
+        }
+      ]
+    },
     "change/bcapps/13679": {
       "kind": "change",
       "key": "change/bcapps/13679",
@@ -14884,14 +14943,18 @@
     "change/bcapps/14389": {
       "kind": "change",
       "key": "change/bcapps/14389",
-      "hash": "f4db7fd9e3428ea48eb9fab89294d77791fc74d993591abb9d9bb94ec7ac5f78",
+      "hash": "2496b01cacb3554376e81535dd514ca8d6cc9f4c90639e5b2ec65c81285fad01",
       "title": "#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals",
       "source": "bcapps-prs",
-      "at": "2026-12-07T00:52:13.238Z",
+      "at": "2026-12-08T01:02:07.576Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent now supports travel request approvals, allowing vendors to manage approval workflows"
+          "quote": "Expense Agent gains a travel request approval workflow"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Implements the approval workflow for travel requests"
         }
       ]
     },
@@ -15620,6 +15683,20 @@
         }
       ]
     },
+    "change/bcapps/14639": {
+      "kind": "change",
+      "key": "change/bcapps/14639",
+      "hash": "ce56fcba479a53cb2a7a36209b14d4cc5dcb3c88f9cc3c4bcaebf340f27b8574",
+      "title": "#14639 [29.x]- Item Journal approval link fails after approver switches batches",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:11.277Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "quote": "Item Journal approval link fails after approver switches batches"
+        }
+      ]
+    },
     "change/bcapps/14645": {
       "kind": "change",
       "key": "change/bcapps/14645",
@@ -15700,6 +15777,20 @@
         {
           "topic": "topic/dev-itpro/integration",
           "quote": "PEPPOL unit-code resolver now handles extension-defined subscription sales line types"
+        }
+      ]
+    },
+    "change/bcapps/14684": {
+      "kind": "change",
+      "key": "change/bcapps/14684",
+      "hash": "d223f73016ae4351c54f7a9670d7f04da1e2a09ff55174ba64a1a0731ed6a86e",
+      "title": "#14684 [main] bug 661269 - Add Acknowledgement Code field to Posted Wdrl Cash Document report",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:12.564Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/core-finance",
+          "quote": "Affects Czech localization for cash desk withdrawal documents"
         }
       ]
     },
@@ -15839,6 +15930,70 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-receivables",
           "quote": "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
+        }
+      ]
+    },
+    "change/bcapps/14784": {
+      "kind": "change",
+      "key": "change/bcapps/14784",
+      "hash": "3eb579c975703450fac9d422b0414ad10b740c034ae7796c01b6e6bab5802591",
+      "title": "#14784 [Payables Agent] Enable V2 preview for shared production tenant",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:07.576Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "No automatic V2 activation, schema changes, or permission modifications"
+        }
+      ]
+    },
+    "change/bcapps/14802": {
+      "kind": "change",
+      "key": "change/bcapps/14802",
+      "hash": "bf9b2d0af1fc9154d9afd28964d3697d8f730d09095e850c9df5c45ec0b53b39",
+      "title": "#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:07.576Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Concurrent expense API requests no longer cause blocking on Expense Rule Violation table"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Changes affect Expense Agent's validation workflow"
+        }
+      ]
+    },
+    "change/bcapps/14803": {
+      "kind": "change",
+      "key": "change/bcapps/14803",
+      "hash": "4c191aec0dea4ec59b857cd02fbb7d995f1b210d234d0dcf3d4a5bb193c3a881",
+      "title": "#14803 [Master]-Adjust Cost - Item Entries fails with \"Production Blocked is Output\" error when creating a Rounding adjustment for existing output entries",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:11.277Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Adjust Cost - Item Entries fails with Production Blocked is Output error"
+        }
+      ]
+    },
+    "change/bcapps/14804": {
+      "kind": "change",
+      "key": "change/bcapps/14804",
+      "hash": "8829c7ba944ad764fd011a543214db0bb29b2c7874b906d7831a688f914e5336",
+      "title": "#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:07.726Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent setup wizard page since the agent is now generally available"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Remove Preview badge from setup wizard affecting badge display"
         }
       ]
     },
@@ -15998,6 +16153,15 @@
         }
       ]
     },
+    "change/bcapps/14882": {
+      "kind": "change",
+      "key": "change/bcapps/14882",
+      "hash": "8a586feb6ad0e1620af364b9c2d65084f015ea48b1ed130b9a0af4d6be420283",
+      "title": "#14882 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:07.726Z",
+      "matches": []
+    },
     "change/bcapps/14884": {
       "kind": "change",
       "key": "change/bcapps/14884",
@@ -16015,10 +16179,10 @@
     "change/bcapps/14894": {
       "kind": "change",
       "key": "change/bcapps/14894",
-      "hash": "db16661e0025547de02147e610fe795a1d460e0eef51a2798ecec6637a136921",
+      "hash": "4db3f7c7acf5f8ddd51022aeed124faa902a11b939fce6f184b046e7d506c8d8",
       "title": "#14894 [SOA] Rename Contextual intelligence setup heading to Business Skills",
       "source": "bcapps-prs",
-      "at": "2026-12-07T00:52:13.238Z",
+      "at": "2026-12-08T01:02:07.726Z",
       "matches": []
     },
     "change/bcapps/14903": {
@@ -16036,6 +16200,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-payables",
           "quote": "Unit cost (LCY) was being recalculated incorrectly after manual VAT amount adjustments in purchase documents"
+        }
+      ]
+    },
+    "change/bcapps/14915": {
+      "kind": "change",
+      "key": "change/bcapps/14915",
+      "hash": "f7a5bd36087d6c2c87eed389262ab1b9e2ed8c38ac0111a020133c54c38bebc7",
+      "title": "#14915 [Main] - Bug 661937: Deprecate unused Expense Agent setup settings",
+      "source": "bcapps-prs",
+      "at": "2026-12-08T01:02:07.726Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Unused prepayment, cash advance, and transaction grouping settings in Expense Agent Setup"
         }
       ]
     },
@@ -27366,21 +27544,43 @@
         }
       ]
     },
-    "post/demiliani-com/17748": {
+    "post/demiliani-com/17741": {
       "kind": "post",
-      "key": "post/demiliani-com/17748",
-      "hash": "520506f809cda62b3c364984c59a30497e807df5f1e2a1e3a5d4c9bbe092f888",
-      "title": "Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.",
+      "key": "post/demiliani-com/17741",
+      "hash": "52f761fbdfcca7c537fba56c38411d9291dcdd442c0d65d9f3bc4c0cb5af19b8",
+      "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
       "source": "demiliani-com",
-      "at": "2026-12-07T00:52:13.238Z",
+      "at": "2026-12-08T01:02:07.576Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Always-on agents wrap the standard agent loop in event handling, persistent state management"
+          "quote": "AI agents in BC need tools to access data and take actions"
         },
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
-          "quote": "Azure architecture uses Service Bus sessions for per-user event lanes, Cosmos DB for state"
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Real-world testing must verify business outcomes in BC"
+        }
+      ]
+    },
+    "post/demiliani-com/17748": {
+      "kind": "post",
+      "key": "post/demiliani-com/17748",
+      "hash": "08f0fa61e9ccc6f0033385a80a09dc048cb80eb239f10ec2159a0452c7ab0955",
+      "title": "Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.",
+      "source": "demiliani-com",
+      "at": "2026-12-08T01:02:07.576Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "An always-on agent keeps working without user prompts by reacting to events"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-automat",
+          "quote": "On Azure these become a Service Bus queue with one session per user"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Permissions have three layers: a risk table for each tool"
         }
       ]
     },
@@ -37924,11 +38124,20 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html",
-      "hash": "1d7a41d6384fd2d53ac665d6503910ad91c03845ddba3c0965991e2c57e8d102",
+      "hash": "415bb1a56e98273427ff69712ea4d749fbb59033aeb6cd594c44583a017ecbf1",
       "title": "BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits",
       "source": "wingate365-com",
-      "at": "2026-12-07T00:52:13.238Z",
-      "matches": []
+      "at": "2026-12-08T01:02:07.576Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "AI and agents were the top community topic in every quarter"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "AI and agents led community topics every quarter"
+        }
+      ]
     },
     "post/yzhums-com/12967": {
       "kind": "post",
@@ -44594,6 +44803,24 @@
         }
       ]
     },
+    "post/yzhums-com/77067": {
+      "kind": "post",
+      "key": "post/yzhums-com/77067",
+      "hash": "fceccfc07cf7695a935e48758cc98038ef0f741fbb3a23f0ec9ee807373e6f5a",
+      "title": "Dynamics 365 Business Central Blog Series: Word Add-in",
+      "source": "yzhums-com",
+      "at": "2026-12-08T01:02:06.971Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Word add-in features for designing and customizing report layouts"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
+          "quote": "New features include data field picker, conditional visibility"
+        }
+      ]
+    },
     "post/yzhums-com/77070": {
       "kind": "post",
       "key": "post/yzhums-com/77070",
@@ -44845,6 +45072,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
           "quote": "Auto paste is a new enhancement to the existing Autofill Fields with Copilot"
+        }
+      ]
+    },
+    "post/yzhums-com/77813": {
+      "kind": "post",
+      "key": "post/yzhums-com/77813",
+      "hash": "d931f65fe9b8d53110166645f041d1b8e51c248bd7cf8ccef0b709d2bfad1f6f",
+      "title": "Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)",
+      "source": "yzhums-com",
+      "at": "2026-12-08T01:02:05.026Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "Admin Center Environments page now includes filtering options for name"
         }
       ]
     },
@@ -48932,6 +49173,24 @@
         {
           "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
           "quote": "Automatic mileage rate calculation; Round trip toggle; Mileage rate configuration"
+        }
+      ]
+    },
+    "video/FzsedSHN6iA": {
+      "kind": "video",
+      "key": "video/FzsedSHN6iA",
+      "hash": "741c3d58230db09a6a01835f89b649a67660af17f4c08955c1f5157caa72723c",
+      "title": "What happens if you install all the apps in Business Central?",
+      "source": "yt-hougaard",
+      "at": "2026-12-08T01:02:05.026Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "app installation; appsource; dependency resolution; installation duration"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle",
+          "quote": "extension behavior; obsolete events; license validation; global triggers"
         }
       ]
     },

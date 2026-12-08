@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14804",
+  "input_hash": "9fb7ec4363d25e8154d07af09fcc948f9154dfc91b612376305b600423584517",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-08T01:04:10.591Z",
+  "issues": [
+    "Summary and key points match the single-line IsPreview removal on page 6991 described in the PR."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020697,
+    "changes_in_call": 6
+  }
+}

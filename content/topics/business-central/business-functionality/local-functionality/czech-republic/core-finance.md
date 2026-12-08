@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:55.264Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -146,6 +146,7 @@ links:
     - change/bcapps/13107
     - change/bcapps/13631
     - change/bcapps/14139
+    - change/bcapps/14684
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -219,5 +220,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13107 CZ Registration No. verification must do integrity and schema check of the response](../../../../../changes/bcapps/13107.md) (code change): "CZ Registration No. verification must do integrity and schema check"
 - [#13631 [main] bug 646068 - Add support for disabling incremental exchange gain/loss posting in General Ledger Setup](../../../../../changes/bcapps/13631.md) (code change): "Czech localization now allows disabling incremental exchange gain/loss posting"
 - [#14139 [main] bug - Fix incorrect source entry lookup event in Czech compensations](../../../../../changes/bcapps/14139.md) (code change): "Czech compensations now expose separate customer and vendor source entry lookup events"
+- [#14684 [main] bug 661269 - Add Acknowledgement Code field to Posted Wdrl Cash Document report](../../../../../changes/bcapps/14684.md) (code change): "Affects Czech localization for cash desk withdrawal documents"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

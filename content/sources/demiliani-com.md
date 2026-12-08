@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 101 posts in the knowledge base, 2025-04-07 to 2026-12-06, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 102 posts in the knowledge base, 2025-04-07 to 2026-12-07, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:14:20.660Z"
+  at: "2026-12-08T00:12:59.335Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: dd37cca7dbbd3e4f66043822aaf88d72295ed69d1fcba28a0e52330384399780
+  input_hash: 2df96892ce5a67cec3212554f58faaa75281d471a3ce26b000e34eaf30136bb9
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -134,6 +134,7 @@ links:
     - post/demiliani-com/17696
     - post/demiliani-com/17710
     - post/demiliani-com/17748
+    - post/demiliani-com/17741
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -141,7 +142,7 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 101
+item_count: 102
 footprint:
   systems:
     - id: development
@@ -153,7 +154,7 @@ footprint:
     - id: administration
       weight: 51
     - id: copilot
-      weight: 47
+      weight: 49
     - id: purchasing
       weight: 3
   topics:
@@ -165,10 +166,10 @@ footprint:
       weight: 11
     - id: agents
       weight: 7
+    - id: ai agents
+      weight: 7
     - id: on-premises
       weight: 7
-    - id: ai agents
-      weight: 6
     - id: automation
       weight: 6
     - id: azure logic apps
@@ -204,12 +205,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-12-06"
+last_item: "2026-12-07"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 101 posts in the knowledge base, 2025-04-07 to 2026-12-06, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 102 posts in the knowledge base, 2025-04-07 to 2026-12-07, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -221,8 +222,8 @@ last_item: "2026-12-06"
 | platform (77) | security (13) | api Dynamics 365 Business Central connector (1) |
 | integration (70) | al development (11) | codeunit Agent (1) |
 | administration (51) | agents (7) | codeunit AOAI Chat Completion Params (1) |
-| copilot (47) | on-premises (7) | codeunit AOAI Chat Messages (1) |
-| purchasing (3) | ai agents (6) | codeunit AOAI Operation Response (1) |
+| copilot (49) | ai agents (7) | codeunit AOAI Chat Messages (1) |
+| purchasing (3) | on-premises (7) | codeunit AOAI Operation Response (1) |
 |  | automation (6) | codeunit AOAI Token (1) |
 |  | azure logic apps (6) | codeunit AzureOpenAI (1) |
 |  | governance (6) | codeunit Copilot Notifications (1) |
@@ -240,10 +241,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: ************** 14
+- 2026-Q4: *************** 15
 
 ## Most recent
 
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../posts/demiliani-com/17741.md) (2026-12-07)
 - [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../posts/demiliani-com/17748.md) (2026-12-06)
 - [Copilot Quota and AI consumption in Business Central.](../posts/demiliani-com/17710.md) (2026-12-03)
 - [YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.](../posts/demiliani-com/17696.md) (2026-11-17)
@@ -263,6 +265,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../posts/demiliani-com/15935.md) (2026-09-22)
 - [Azure Functions: rolling updates are now generally available on Flex consumption.](../posts/demiliani-com/15923.md) (2026-09-17)
 - [Dynamics 365 Business Central: locking down IsolatedStorage reads.](../posts/demiliani-com/15914.md) (2026-09-14)
-- [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../posts/demiliani-com/15895.md) (2026-09-10)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

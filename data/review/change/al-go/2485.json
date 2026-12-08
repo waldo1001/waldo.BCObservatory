@@ -1,0 +1,19 @@
+{
+  "item_id": "change/al-go-prs/2485",
+  "input_hash": "b0d1564aed14fc1793667f060cad5dd5ea380f4898cb674391855227835ddb87",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-08T01:04:10.591Z",
+  "issues": [
+    "Summary and key points match the description, release notes update and added regression tests."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020697,
+    "changes_in_call": 6
+  }
+}

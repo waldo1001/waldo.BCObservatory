@@ -18,7 +18,7 @@ review:
   at: "2026-10-07T23:46:22.313Z"
   flags: []
 generated:
-  at: "2026-11-07T00:15:21.625Z"
+  at: "2026-12-08T00:12:59.335Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -97,7 +97,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-07T00:57:19.365Z"
+  probed_at: "2026-12-08T00:59:55.172Z"
 ---
 
 # BC Friday Tips #82 Excel Buffer Character Limit

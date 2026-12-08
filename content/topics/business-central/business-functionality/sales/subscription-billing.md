@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.703Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -355,6 +355,7 @@ links:
     - change/bcapps/10445
     - change/bcapps/10446
     - change/bcapps/10477
+    - change/bcapps/12494
     - change/bcapps/12519
     - change/bcapps/12796
     - change/bcapps/12857
@@ -466,6 +467,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10445 [Bug][Subscription Billing] Contract Renewal Quote total ignores the Billing Base Period and shows the base-period amount instead of the renewal-term amount](../../../../changes/bcapps/10445.md) (code change): "Contract Renewal Quote total ignores the Billing Base Period"
 - [#10446 [Bug][Subscription Billing] "Subscription Lines - Overdue" cue counts lines of contracts that already ended](../../../../changes/bcapps/10446.md) (code change): "Fixed the Overdue Subscription Lines cue and page to exclude subscription lines"
 - [#10477 [Bug Fix] #249: Raise populated ErrorInfo for Subscription Billing failures](../../../../changes/bcapps/10477.md) (code change): "Subscription Billing error handlers now raise the fully populated ErrorInfo"
+- [#12494 [Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos](../../../../changes/bcapps/12494.md) (code change): "Incorrect deferral amount sign for negative lines in contract invoices and credit memos"
 - [#12519 [29.X]- Create Documents on Recurring Billing ignores the Partner filter and fails when a vendor billing proposal exists- #11637](../../../../changes/bcapps/12519.md) (code change): "subscription billing document creation process now respects the partner filter"
 - [#12796 [29.X]-Subscription Billing: Recurring Billing (Document Per = Contract Partner) Overwrites Contract Currency with Customer Currency Without Amount Conversion.653480 initial commit](../../../../changes/bcapps/12796.md) (code change): "Fixes recurring billing in Subscription Billing with Document Per"
 - [#12857 [master]Incorrect Purchase Credit Memo created when Customer and Vendor Subscription Contracts have the same Contract Number.](../../../../changes/bcapps/12857.md) (code change): "Billing totals now filter by both Subscription Contract No. and Partner type"

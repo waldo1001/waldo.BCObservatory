@@ -12,7 +12,7 @@ review:
   at: "2026-12-03T01:09:27.544Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -312,7 +312,6 @@ links:
     - object/page/1807
     - object/page/2500
     - object/page/3563
-    - object/page/4003
     - object/page/4750
     - object/page/4751
     - object/page/8610
@@ -334,7 +333,6 @@ links:
     - topic/dev-itpro/administration/manage-technical-support
     - topic/dev-itpro/administration/automation-api
     - topic/dev-itpro/administration/cloud-migration-api
-    - topic/dev-itpro/administration/migrate-to-business-central-online
   localizations: []
   videos: []
   posts:
@@ -357,10 +355,9 @@ children:
   - topic/dev-itpro/administration/manage-technical-support
   - topic/dev-itpro/administration/automation-api
   - topic/dev-itpro/administration/cloud-migration-api
-  - topic/dev-itpro/administration/migrate-to-business-central-online
 coverage:
-  learn: 274
-  code: 21
+  learn: 227
+  code: 20
   video: 0
   blog: 4
   guideline: 0
@@ -376,7 +373,6 @@ bc_forms:
   - 2500
   - 2502
   - 3563
-  - 4003
   - 4750
   - 4751
   - 8610
@@ -387,7 +383,7 @@ bc_forms:
   - 8632
   - 9882
   - 20350
-member_hash: 50e9738c56e0b9f2f21b3b0d3e72377b8c255dbf3447f915c7c1994b5032cf84
+member_hash: 3a60b4f5a717f5464fd6103a90629c8632e3f8187c3294edfe93c819ea18adcc
 narrative: generated
 ---
 
@@ -427,7 +423,6 @@ Partner and setup work is in "Prepare Business Central" (configuration packages,
 - [Manage technical support](administration/manage-technical-support.md) (5 pages)
 - [Automation API](administration/automation-api.md) (55 pages)
 - [Cloud Migration API](administration/cloud-migration-api.md) (26 pages)
-- [Migrate to Business Central online](administration/migrate-to-business-central-online.md) (47 pages)
 
 ## More Learn pages
 
@@ -466,7 +461,6 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 1807 "Data Migration Settings"](../../objects/page/1807.md) · on [Table 1806 "Data Migration Setup"](../../objects/table/1806.md) · via [Prepare Business Central](administration/prepare-business-central.md)
 - [Page 2500 "Extension Management"](../../objects/page/2500.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
 - [Page 3563 "Allowed Languages"](../../objects/page/3563.md) · on [Table 3563 "Allowed Language"](../../objects/table/3563.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
-- [Page 4003 "Intelligent Cloud Management"](../../objects/page/4003.md) · captioned "Cloud Migration Management" · on [Table 4001 "Hybrid Replication Summary"](../../objects/table/4001.md) · via [Migrate to Business Central online](administration/migrate-to-business-central-online.md)
 - [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](administration/prepare-business-central.md)
 - [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](administration/prepare-business-central.md)
 - [Page 8610 "Config. Questionnaire"](../../objects/page/8610.md) · captioned "Configuration Questionnaire" · on [Table 8610 "Config. Questionnaire"](../../objects/table/8610.md) · via [Prepare Business Central](administration/prepare-business-central.md)

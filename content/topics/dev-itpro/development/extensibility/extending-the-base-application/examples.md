@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/extensibility/extending-the-base-application/examples
 type: topic
 title: Examples
-summary: Worked examples for extending the Business Central base application. They cover pages on buffer tables, exchange rate adjustments, templates, document sharing, email, error messages, invoice posting, item charges, price calculation, Shopify, Data Archive and e-documents. Use them to find which events, interfaces and codeunits to extend for a given area.
+summary: Worked examples for extending the Business Central base application in AL. They cover pages on buffer tables, exchange rate adjustments, templates, document sharing, email, error messages, invoice posting, item charges, price calculation, Shopify, Data Archive and e-documents.
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 087eb2b50b151c4c4aea441a5ae950dc452e7e48f2b51e61c9596f8026ae5581
+  input_hash: 3f5521b316c253f6ca9e83542584fe1c8e93b9f5fdd9bd51e1b32c4838c0b583
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extend-pages-based-on-date-virtual-table
@@ -69,15 +69,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges
-    title: Extending Item Charges Distribution Methods
-    date: "2021-04-01"
+    title: Extending Item Charge Distribution in Business Central
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations
-    title: Extending Price Calculations
-    date: "2021-04-01"
+    title: Extending Price Calculations in Business Central
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -159,28 +159,28 @@ narrative: generated
 
 # Examples
 
-> Worked examples for extending the Business Central base application. They cover pages on buffer tables, exchange rate adjustments, templates, document sharing, email, error messages, invoice posting, item charges, price calculation, Shopify, Data Archive and e-documents. Use them to find which events, interfaces and codeunits to extend for a given area.
+> Worked examples for extending the Business Central base application in AL. They cover pages on buffer tables, exchange rate adjustments, templates, document sharing, email, error messages, invoice posting, item charges, price calculation, Shopify, Data Archive and e-documents.
 
 Path: [Development](../../../development.md) > [Extensibility](../../extensibility.md) > [Extending the base application](../extending-the-base-application.md) > Examples · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is a set of standalone how-to pages. Each one shows how to extend one area of the base application. They use table and page extensions, event subscribers, interfaces and enums. The pages don't depend on each other, so pick the one that matches your scenario.
+This section is a set of task-focused examples that show how to extend specific areas of the base application. Each page covers one area and names the objects, interfaces, codeunits or events to use. Examples are table and page extensions for former Date virtual table pages, interface implementations for invoice posting, price calculation and error message fixes, and event subscribers for item charge distribution.
 
-Some pages describe extension points through interfaces and enums. Examples are Invoice Posting for G/L entry aggregation, the ErrorMessageFix interface for actionable errors, and the price calculation setup. Others rely on events. Examples are OnAfterCalcLine for pages that used the Date virtual table, and the Item Charge Assignment codeunits for new distribution methods. Several pages target larger frameworks: email (scenarios, connectors, view policies), document sharing with OneDrive, Shopify, and e-documents for localization and ISV apps.
+The pages are independent, so you can go straight to the one that matches your scenario. Some cover larger frameworks: email (scenarios, address book lookup, view policies, connectors), e-documents (formats, services, async sending, receiving), Shopify (per-tenant, hybrid or co-development), and document sharing with OneDrive. Others are narrow: the Data Archive codeunit methods, or adding fields to customer, vendor and item templates.
 
-Start with the page for the area you want to change. Check the version notes where they exist, such as 2023 release wave 2 for currency exchange rate adjustments and 2025 release wave 1 for e-documents.
+Start with the page for your area, and check the release wave or version it mentions. Several pages tie a capability to a specific release.
 
 ## Key points
 
 - Pages formerly based on the Date virtual table now use buffer tables. Extend the buffer table and subscribe to OnAfterCalcLine.
-- Currency exchange rate adjustment has new objects since 2023 release wave 2. They add preview entries, detailed history and support for regional compliance.
-- Customer, vendor and item templates can be extended by adding fields and creating new templates for the primary tables.
-- Document Sharing and OneDrive for Business use the Document Sharing module and the Document Service Management codeunit. You can plug in OneDrive or a custom document service.
+- Currency exchange rate adjustment extensibility was introduced in 2023 release wave 2. It adds preview entries, detailed history and support for local regulations.
+- Invoice posting: implement the Invoice Posting interface to customize G/L entry aggregation for sales, purchase and service documents.
+- Item charge distribution: add custom methods beyond Equally, By Amount, By Weight and By Volume. Use the OnBeforeShowSuggestItemChargeAssignStrMenu and OnAssignItemCharges events.
+- Price calculation: use the Price Calculation and Line With Price interfaces plus source and asset interfaces. The page mentions 2020 release wave 1 and versions 15.0 and 16.0.
+- Actionable error messages use the ErrorMessageManagement codeunit and the ErrorMessageFix interface. They can be resolved from the Error Messages page.
 - Email can be extended with custom scenarios, address book lookups, view policies and connectors. The Microsoft 365 and Current User connectors are named.
-- Actionable error messages use the ErrorMessageManagement codeunit and the ErrorMessageFix interface. They support drill-down and bulk actions on the Error Messages page.
-- G/L entry aggregation when posting invoices is customized by implementing the Invoice Posting interface for sales, purchase and service documents.
-- Item charge distribution methods (equally, by amount, by weight) are extended through events in the Item Charge Assignment codeunits.
+- Data Archive extension: use SaveRecord, SaveRecords, StartSubscriptionToDelete, StopSubscriptionToDelete and DataArchiveProviderExists.
 
 ## Learn pages
 
@@ -198,10 +198,9 @@ Start with the page for the area you want to change. Check the version notes whe
   - In the observatory: [Codeunit 28 "Error Message Management"](../../../../../objects/codeunit/28.md), [Codeunit 7900 "ErrorMessagesActionHandler"](../../../../../objects/codeunit/7900.md), [Codeunit 7901 "Execute Error Action"](../../../../../objects/codeunit/7901.md), [Codeunit 7903 "Dimension Code Same Error"](../../../../../objects/codeunit/7903.md), [Codeunit 7904 "Dimension Code Must Be Blank"](../../../../../objects/codeunit/7904.md), [Enum 7901 "Error Msg. Fix Implementation"](../../../../../objects/enum/7901.md)
 - [Extending G/L entry aggregations when posting invoices](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-invoice-posting-example): Explore an example of how to extend the posting process for sales, purchase, and service documents.
   - In the observatory: [Codeunit 815 "Sales Post Invoice"](../../../../../objects/codeunit/815.md), [Enum 815 "Sales Invoice Posting"](../../../../../objects/enum/815.md), [Enum 816 "Purchase Invoice Posting"](../../../../../objects/enum/816.md), [Enum 817 "Service Invoice Posting"](../../../../../objects/enum/817.md), [Interface "Invoice Posting"](../../../../../objects/interface/invoice-posting.md), [Table 55 "Invoice Posting Buffer"](../../../../../objects/table/55.md)
-- [Extending Item Charges Distribution Methods](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges): How you extend item charges in Dynamics 365 Business Central.
-  - In the observatory: [Codeunit 5805 "Item Charge Assgnt. (Purch.)"](../../../../../objects/codeunit/5805.md), [Codeunit 5807 "Item Charge Assgnt. (Sales)"](../../../../../objects/codeunit/5807.md), [Table 39 "Purchase Line"](../../../../../objects/table/39.md), [Table 5805 "Item Charge Assignment (Purch)"](../../../../../objects/table/5805.md)
-- [Extending Price Calculations](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations): How you extend the price calculations in Dynamics 365 Business Central.
-  - In the observatory: [Enum 7000 "Price Calculation Method"](../../../../../objects/enum/7000.md), [Enum 7004 "Price Asset Type"](../../../../../objects/enum/7004.md), [Enum 7009 "Price Type"](../../../../../objects/enum/7009.md), [Enum 7011 "Price Calculation Handler"](../../../../../objects/enum/7011.md), [Interface "Line With Price"](../../../../../objects/interface/line-with-price.md), [Interface "Price Calculation"](../../../../../objects/interface/price-calculation.md)
+- [Extending Item Charge Distribution in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges): Add custom item-charge distribution methods in Business Central with AL events. Extend the suggestion menu and allocate charges using a custom weighting rule.
+  - In the observatory: [Codeunit 5805 "Item Charge Assgnt. (Purch.)"](../../../../../objects/codeunit/5805.md), [Codeunit 5807 "Item Charge Assgnt. (Sales)"](../../../../../objects/codeunit/5807.md), [Table 111 "Sales Shipment Line"](../../../../../objects/table/111.md), [Table 121 "Purch. Rcpt. Line"](../../../../../objects/table/121.md), [Table 39 "Purchase Line"](../../../../../objects/table/39.md), [Table 5747 "Transfer Receipt Line"](../../../../../objects/table/5747.md)
+- [Extending Price Calculations in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations): Extend Business Central price calculations with AL interfaces and events. Explore setup, bundled prices, fixed assets, location sources, and source priorities.
 - [Extending Shopify](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify): Discover extensibility options for the Shopify Connector, including event subscriptions, API interactions, and co-development contributions.
   - In the observatory: [Codeunit 30115 "Shpfy Customer Events"](../../../../../objects/codeunit/30115.md), [Codeunit 30162 "Shpfy Order Events"](../../../../../objects/codeunit/30162.md), [Codeunit 30177 "Shpfy Product Events"](../../../../../objects/codeunit/30177.md), [Codeunit 30199 "Shpfy Authentication Mgt."](../../../../../objects/codeunit/30199.md), [Enum 30101 "Shpfy Mapping Direction"](../../../../../objects/enum/30101.md), [Enum 30135 "Shpfy Stock Calculation"](../../../../../objects/enum/30135.md)
 - [Extending the Data Archive extension](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-data-archive-extension): Overview and examples of how to enable your app to archive data.

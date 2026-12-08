@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
+  "input_hash": "8405bb2af01d29e77206c7fde92d99f7ea2f20ad1bb1da5ab717e1f738b9b316",
+  "summary": "Preparation for migrating Dynamics GP to Business Central online: prerequisites for the destination tenant, source environment and SQL Server, plus planning of readiness, company and data scope, and a low-downtime strategy. It answers what must be in place before starting a GP cloud migration.",
+  "overview": "This section covers the work to do before running a cloud migration from Dynamics GP to Business Central online. It has two pages: one on prerequisites and one on planning.\n\nThe prerequisites page lists what the destination tenant, permissions, migration apps, source environment, SQL Server databases and integration runtime need. The planning page covers assessing readiness, choosing which companies and data to migrate, and setting a strategy that keeps downtime low.\n\nStart with the planning page to decide scope and approach. Then use the prerequisites page as a checklist to confirm the tenant, permissions and source setup before you configure the migration.",
+  "key_points": [
+    "Two pages: prerequisites and planning for a Dynamics GP to Business Central online migration.",
+    "Prerequisites include destination tenant requirements, the SUPER permission set and the Intelligent Cloud permission set.",
+    "Migration apps and setup named include the Intelligent Cloud Base app and Cloud Migration Setup.",
+    "Source requirements cover environment specifications and SQL Server database requirements, including SQL Server authentication.",
+    "A self-hosted integration runtime must be set up for the migration.",
+    "Planning uses a migration assessment tool to check readiness.",
+    "Planning decides which companies and data to migrate through company migration configuration.",
+    "The strategy aims to minimize downtime and touches replication, data upgrade, data validation and Azure Data Lake copy."
+  ],
+  "members_used": 2,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:15.636Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.009627
+  }
+}

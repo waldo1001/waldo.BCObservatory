@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/13678",
+  "input_hash": "367d494efae193316ea8e5a1869514406603645a5a7110a78b5be9362a67ea12",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-08T01:04:14.789Z",
+  "issues": [
+    "Summary, key points and flags match the description: create path now calls SetShop before the payment terms lookup, test updated."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020131,
+    "changes_in_call": 6
+  }
+}

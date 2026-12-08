@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl",
+  "input_hash": "04e10f750150afca1c22d54874c848ba791ba5623655d4d6fb7986b18e8db02d",
+  "summary": "Migration from Dynamics SL on-premises to Business Central online: what data migrates, how to prepare, set up, replicate, upgrade and complete a cloud migration. It answers questions on prerequisites, setup settings, replication monitoring, data upgrade, error handling and post-migration users and permissions.",
+  "overview": "This section covers the full path of moving Dynamics SL data into Business Central online using cloud migration. The subtopics follow the order of the work: an overview of phases and supported data, preparation, cloud migration setup, and data replication. The pages directly in this hub cover the last two stages: upgrading data and completing the migration.\n\nStart with the Overview to see which data is supported, how SL work processes map to Business Central, and how the Cloud Migration Management page is used. Then check the prerequisites and planning pages (destination environment, source database, integration runtime, assessment tools, migration approach). Next, run the Cloud Migration Setup guide and configure the companies. After that, run and monitor replication.\n\nWhen replication is done, run the data upgrade from the Cloud Migration Management page. It transforms SL tables into Business Central tables. Finally, disable cloud migration, resolve errors, and set up users and permissions in the new environment.",
+  "key_points": [
+    "The Overview explains the migration phases, which Dynamics SL data is supported, and how SL work processes map to Business Central.",
+    "Preparation covers prerequisites: destination environment, source database and integration runtime, plus assessment tools and the migration approach.",
+    "Setup uses the Cloud Migration Setup guide, covering the SQL connection, integration runtime, company selection and the SL Company Migration Configuration page.",
+    "Replication can be run, monitored, paused, abandoned and rerun, with diagnostic runs and troubleshooting available.",
+    "Data upgrade runs in the Cloud Migration Management page after replication finishes and transforms SL tables into Business Central tables.",
+    "Upgrade runs as background tasks, and the pages describe error recovery and posting errors.",
+    "To complete the migration, disable cloud migration and resolve errors listed under SL Cloud Migration Errors.",
+    "After migration, set up user accounts and permission sets in the new Business Central environment."
+  ],
+  "members_used": 2,
+  "subtopics_used": 4,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:39.870Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012943
+  }
+}

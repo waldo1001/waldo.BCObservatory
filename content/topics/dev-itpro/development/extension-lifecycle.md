@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/extension-lifecycle
 type: topic
 title: Extension lifecycle
-summary: Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes (global, per-tenant, DEV), and moving apps between scopes. It answers questions about testing, translation, deployment, updates, hotfixes, migration and deprecating code.
+summary: Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes, and moving apps between scopes. It points to subtopics on migration, translation, testing, deployment, updating, hotfixing and deprecating code.
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-08T01:06:00.792Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 78cd158d92973ff3efee4ef1c7a96ef001abee38f69695b0e80e050146c67e50
+  input_hash: 404b84197030b66a4385a4effdf0afd9b74c850fa026d1e199fca453f4fb22e8
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-test-application-example-purchase-invoice-discounts
@@ -90,8 +90,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files
-    title: Generating Delta files
-    date: "2021-04-01"
+    title: Generate Legacy Delta Files for C/AL Conversion
+    date: "2026-12-04"
     commit: null
     t: null
     quote: null
@@ -282,6 +282,7 @@ links:
   localizations: []
   videos:
     - video/dSPRY1_f1S0
+    - video/FzsedSHN6iA
     - video/Gjs00Wy0HlI
     - video/vDGrVHQHLA0
     - video/weDf53bJOL4
@@ -316,7 +317,7 @@ children:
 coverage:
   learn: 35
   code: 0
-  video: 5
+  video: 6
   blog: 3
   guideline: 0
 bc_forms:
@@ -335,28 +336,28 @@ narrative: generated
 
 # Extension lifecycle
 
-> Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes (global, per-tenant, DEV), and moving apps between scopes. It answers questions about testing, translation, deployment, updates, hotfixes, migration and deprecating code.
+> Extension lifecycle in Business Central covers the phases of an extension from development to deprovisioning, extension types and scopes, and moving apps between scopes. It points to subtopics on migration, translation, testing, deployment, updating, hotfixing and deprecating code.
 
 Path: [Development](../development.md) > Extension lifecycle · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The extension lifecycle section describes the full path of a Business Central extension: planning, development, testing, deployment, operations and monitoring, through to deprovisioning. The overview page gives the big picture. Start there, then read the pages on extension types and scope.
+The extension lifecycle section describes what happens to a Business Central app from first development through planning, testing, deployment, operations, monitoring and deprovisioning. Its own pages give the overview, define the extension types (global apps from Marketplace, per-tenant extensions, and DEV extensions used only in sandbox), and explain how to move an app between those scopes.
 
-Extension types define where an app can run. Global apps are installed from Marketplace, per-tenant extensions (PTE) go to specific environments, and DEV extensions are for sandbox development only. A further page explains how to move an app between PTE, DEV and Marketplace scopes, including identity, naming and ID range requirements.
+The subtopics go deeper on each phase. Testing covers AL test codeunits, test pages, handlers, runners and the Performance Toolkit. Translation covers XLIFF files. Deploying and installing covers publish, sync, install, upgrade and uninstall. Updating and hotfixing covers upgrade code and Marketplace updates. Deprecating code covers obsolete markers and removal timelines. Migration and the on-premises table and field moves cover data and ownership changes between extensions.
 
-The subtopics cover each stage in more detail: testing, translation with XLIFF, deploying and installing, updating and hotfixing, and deprecating code. Two more cover migration: generating .delta files for conversion to extensions, and moving tables and fields between extensions on-premises.
+Start with the lifecycle overview, then read extension types and scope to see which model applies to your app. After that, go to the subtopic for the phase you are working on.
 
 ## Key points
 
-- Extension types: global apps from Marketplace, per-tenant extensions for specific environments, and DEV extensions for sandbox development only.
+- The lifecycle runs through planning, development, testing, deployment, operations, monitoring and deprovisioning.
+- Extension types are global apps from Marketplace, per-tenant extensions for specific environments, and DEV extensions for sandbox development only.
 - Moving between scopes (PTE, DEV, Marketplace) has identity, naming and ID range requirements for each transition. The page lists 2023 release wave 2.
-- Testing uses AL test codeunits, test methods, test pages, handler methods and test runners. It also covers the Performance Toolkit and Marketplace testing expectations.
-- Deploying and installing covers publish, sync, install, upgrade, unpublish and uninstall, install code, and submitting offers in Partner Center.
-- Updating and hotfixing covers versioning, validation, breaking changes, upgrade code, data migration during upgrades, and Marketplace update submission.
-- Deprecating code uses preprocessor directives and Obsolete properties. It covers CLEAN symbols, warnings AL0604 and AL0606, the removal timeline, and deprecation of 'with' statements.
-- Translation uses XLIFF files. Layered sources override each other by language priority and app dependencies.
-- On-premises migration covers Compare-NAVApplicationObject for .delta files, and moving tables and fields with MovedTo and MovedFrom (move-down, move-up and lateral moves).
+- Migration covers legacy delta files for C/AL conversion (version 14 and earlier), Compare-NAVApplicationObject, migration.json and transition extensions.
+- On-premises moves of tables and fields between extensions use MovedTo and MovedFrom, with move-down, move-up and lateral patterns.
+- Translation uses XLIFF files, with layered sources that override each other by language priority and app dependencies.
+- Testing covers test codeunits, test pages, handler methods, test runners, the Performance Toolkit and Marketplace testing expectations.
+- Deprecating code uses preprocessor directives and Obsolete properties, with warnings AL0604 and AL0606 and the deprecation of 'with' statements.
 
 ## Subtopics
 
@@ -390,6 +391,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "extensions must be compiled with .NET Standard assemblies when published to service tiers"
 - [Dynamics 365 Business Central on-premises: accessing embedded in-app resources from runtime packages.](../../../posts/demiliani-com/12422.md) (community post): "Extensions can declare resource folders using the resourceFolders property"
 - [AL Go for GitHub February Office Hour](../../../videos/dSPRY1_f1S0.md) (video): "Private repository support in AL-Go"
+- [What happens if you install all the apps in Business Central?](../../../videos/FzsedSHN6iA.md) (video): "extension behavior; obsolete events; license validation; global triggers"
 - [What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)](../../../videos/Gjs00Wy0HlI.md) (video): "What's New: AL-Go for GitHub on Build and Performance"
 - [AL-Go for Github May Office Hour](../../../videos/vDGrVHQHLA0.md) (video): "AL-Go for Github May Office Hour"
 - [What's New in AL: Go for GitHub (2024 release wave 2)](../../../videos/weDf53bJOL4.md) (video): "What's New in AL: Go for GitHub (2024 release wave 2)"

@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data",
+  "input_hash": "35928595e30e908dd47f5a148cba53d566708e625572222310f864cfd4af9986",
+  "summary": "Replicating Dynamics GP data to Business Central online: how the replication pipeline works, how to run and manage replication runs, and how to validate migrated data. It answers questions about running, monitoring, pausing, rerunning and troubleshooting replication, and about checking results for discrepancies.",
+  "overview": "This section covers the replication stage of a Dynamics GP cloud migration, after setup is done. It has three pages: one explains how replication works, one explains how to run and manage it, and one explains how to validate the result.\n\nStart with the Cloud Migration Data Replication Overview. It describes the replication pipeline, the large table and small table flows, the use of Azure blob storage and a self-hosted integration runtime, company initialization, and change tracking for later runs. Then use the page on running and managing replication for the practical steps: diagnostics runs, starting replication, monitoring the migration log, pausing, abandoning and rerunning.\n\nAfter data has moved, the Dynamics GP Migration Validation Overview shows how to compare replicated source data with migrated data. Validation covers entities such as G/L accounts, customers, vendors and items. It can run automatically during data upgrade or manually afterward. Review the results and fix data issues before you use Business Central.",
+  "key_points": [
+    "Replication copies on-premises data to Business Central online after migration setup is complete.",
+    "The pipeline uses a large table flow and a small table flow, with Azure blob storage and a self-hosted integration runtime.",
+    "Company initialization and change tracking support the first run and later runs.",
+    "A diagnostics run can be done before the actual data replication.",
+    "Progress is monitored through the migration log; a migration can be paused, abandoned, or rerun.",
+    "Validation compares replicated source data with migrated data for G/L accounts, customers, vendors, and items.",
+    "Validation runs automatically during data upgrade or manually after migration.",
+    "Validation results give a summary and detailed error investigation, with test suppression and 1099 vendor validation available."
+  ],
+  "members_used": 3,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-08T01:05:17.804Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.011225
+  }
+}
