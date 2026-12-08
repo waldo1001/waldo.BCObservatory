@@ -6,10 +6,35 @@
   "title": "[Payables Agent] Enable V2 preview for shared production tenant",
   "url": "https://github.com/microsoft/BCApps/pull/14784",
   "published_at": "2026-12-07T09:37:37Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:16:08.459Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:16:18.483Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.004141
+    },
+    "linked": {
+      "at": "2026-12-08T00:16:18.706Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-08T00:16:18.713Z",
+      "path": "content/changes/bcapps/14784.md"
     }
   },
   "input_hash": "be00c80bf9a26362da377c214006950e650af413:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "payables agent enable v2 preview for shared production tenant"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5bd17da1524b49fe54c1a99eded4b804c43e7182e0e50649eecf1ca477539702"
 }

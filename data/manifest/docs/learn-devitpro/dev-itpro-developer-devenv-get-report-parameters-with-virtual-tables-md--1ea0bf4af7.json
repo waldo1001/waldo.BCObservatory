@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Get Report Parameters using Virtual Tables",
+  "title": "Report Parameters Using Virtual Tables in AL",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-get-report-parameters-with-virtual-tables",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.746Z",
-      "blob": "b162602d72f5e13da827d9162f745e53285e32aa",
-      "words": 169,
+      "at": "2026-12-08T00:15:51.808Z",
+      "blob": "2b0476627e6701cfba4161a418267b5356573d53",
+      "words": 368,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:35:34.690Z",
+      "at": "2026-12-08T00:16:08.227Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 3,
-      "cost_usd": 0.003194
+      "cost_usd": 0.004472
     },
     "summarized": {
-      "at": "2026-10-06T19:35:36.455Z",
+      "at": "2026-12-08T00:16:08.229Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:35:36.455Z",
+      "at": "2026-12-08T00:16:08.230Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:35:36.456Z",
+      "at": "2026-12-08T00:16:08.231Z",
       "page": false
     }
   },
@@ -44,17 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-get-report-parameters-with-virtual-tables.md",
-    "description": "A virtual table allows you to generate report parameters, XML string without invoking the report request page.",
-    "ms_date": "2021-04-01",
-    "ms_topic": "article",
+    "description": "Inspect fields on report request pages and definitions of data items with AL virtual tables. Build an XML skeleton without opening the request page.",
+    "ms_date": "2026-12-04",
+    "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 169,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 368,
+    "identifiers": [
+      "XMLport",
+      "GetReportPageStructureAsXml"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "56f5f4836684a5b69929897ead2c9cad6d357084430b2f39ad11281cbf3dd625"
+  "output_hash": "85f640bd441c7ce0b63d30df00391d51b83a254c1245d391a84cd4349f9b539e"
 }

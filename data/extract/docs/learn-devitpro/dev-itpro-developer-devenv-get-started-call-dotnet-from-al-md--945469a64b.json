@@ -2,25 +2,30 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-get-started-call-dotnet-from-al.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-get-started-call-dotnet-from-al",
   "title": "Get started with Microsoft .NET Interoperability from AL",
-  "blob": "7388ffaef1c30bee296651eba2debde96cb0b20c",
-  "summary": "Getting started with .NET interoperability from AL explains how to declare .NET types in dotnet packages and use them from AL code, requiring on-premises deployment target.",
+  "blob": "7bdcff0f3ec2ec9373993d8b95a40f7a50e8b349",
+  "summary": ".NET Interoperability allows calling .NET type members from AL code in on-premises deployments. Learn how to declare dotnet packages, reference assemblies and types, and use them in AL extensions.",
   "systems": [
-    "development"
+    "development",
+    "platform",
+    "integration"
   ],
   "topics": [
     ".net interoperability",
     "al development",
-    "assembly references",
-    "type declaration",
-    "dotnet"
+    "assemblies",
+    "dotnet packages",
+    "on-premises",
+    "extensions"
   ],
   "objects": [],
   "features": [
-    "dotnet package declaration",
+    ".NET type members (methods, properties, constructors)",
+    "dotnet package declarations",
     "assembly references",
+    "DotNet type declarations",
     "type aliases",
-    ".NET type usage",
-    "assembly probing paths"
+    "assembly probing paths",
+    "Global Assembly Cache (GAC) resolution"
   ],
   "versions": [],
   "parts": 1,
@@ -29,8 +34,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005156,
-      "pages_in_call": 8
+      "cost_usd": 0.004076,
+      "pages_in_call": 1
     }
   ]
 }

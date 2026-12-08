@@ -1,0 +1,27 @@
+{
+  "video_id": "FzsedSHN6iA",
+  "item_id": "video/yt-hougaard/FzsedSHN6iA",
+  "summary": "Eric runs a custom app that pulls the AppSource list (5,636 apps installable on a 29.1 US environment) and installs randomly selected apps one by one over about 30 hours. Roughly 100 apps installed, pulling in about 166 dependency apps. The run showed install times from minutes to hours, failures from obsolete events and region mismatches, and license checks on global database triggers that blocked all record modifications. It concludes that you cannot install all the apps.",
+  "overview": "Erik Hougaard built a custom app that installs, one after another, the apps AppSource lists as installable on a 29.1 US environment (5,636 apps). He let it run for days and checked in at intervals, including 9, 24 and 30 hours in.\nAlong the way, dependencies pulled in many extra apps: 68 selected apps led to 320 installed in total, and at 30 hours 99 apps plus 166 dependencies were installed. Installation times varied widely, and some apps timed out at the 80-minute limit. Other problems included apps not updated for version 29 that use obsolete events, region mismatches between AppSource listings and extension metadata, login notifications, and errors opening the Customer page. License checks on global database triggers blocked database modifications, including access to the job queue, and one app had to be uninstalled to continue. He ended with about 250 apps installed rather than the 500 he expected, concluded that you cannot install all the apps, and reconsidered splitting his own apps into many modules.",
+  "key_points": [
+    "The test environment was a US 29.1 environment with 5,636 apps that should be installable. The installer was a custom app that picked random apps from the AppSource list, not a standard feature.",
+    "Dependencies multiply the app count. After 9 hours, 68 apps had pulled in 135 additional apps, with 320 apps installed in total. At 30 hours, 99 apps had pulled in 166 dependency apps.",
+    "Install times varied widely: most apps took minutes, some took 52 to 53 minutes. The installer timed out after 80 minutes. Origins Finance Extended took about 3 hours.",
+    "AppSource listings can disagree with the extension's available regions, so some selected apps fail with a not-available-for-your-country error.",
+    "Some apps are not updated for version 29 and use obsolete events or the old document attachment fact box, so they fail to install.",
+    "Apps that run license checks on global database triggers blocked modifications on any table, including the job queue. The presenter started uninstalling the blocking app.",
+    "Splitting an app into many modular apps multiplies installation time (15 apps at 3 minutes each is 45 minutes)."
+  ],
+  "audience": [
+    "developer",
+    "administrator",
+    "partner"
+  ],
+  "extraction_hash": "8e33b823e790ad854cd2a95509e5c2d4000bfcdb03103911a3a090a6e83ae716",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.03072
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14639,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14639",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-07T11:21:13Z",
+  "merge_commit_sha": "bd8511f20672c9733c4b4e292b1637ac716cb50b",
+  "author": "DhavalMore88",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: SCM"
+  ],
+  "community_contribution": true,
+  "title": "[29.x]- Item Journal approval link fails after approver switches batches",
+  "body_hash": "83ac51e44a4773abfab7877ae7ed711c7cee47e9c0413a8fe0acc5baf88da549",
+  "fixes_issues": [],
+  "work_items": [
+    660509
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/APAC/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM/SCMItemJournal.Codeunit.al",
+      "status": "modified",
+      "additions": 102,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "additions": 254,
+    "deletions": 40,
+    "al": 8
+  },
+  "join": {
+    "major": "29",
+    "commit": "ee4078bb1161a7390af4829a515897c475d21d69",
+    "objects": [
+      {
+        "path": "src/Layers/APAC/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "au",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "ch",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "gb",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "table/83"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Journal/ItemJournalLine.Table.al",
+        "status": "modified",
+        "key": "table/83",
+        "type": "table",
+        "id": 83,
+        "name": "Item Journal Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/83"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

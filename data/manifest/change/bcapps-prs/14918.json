@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "1ad2473f3e5fba4322c3c027638639ee394d18f9:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 14918,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "bug 660833 subcontracting create return reports nothing to return when an open return order exists"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-08T02:15:51.815Z"
 }

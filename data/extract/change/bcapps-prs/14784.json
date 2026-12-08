@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14784",
+  "number": 14784,
+  "title": "[Payables Agent] Enable V2 preview for shared production tenant",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Payables Agent V2 preview opt-in now supports an additional shared production tenant by replacing the single preview-tenant constant with an explicit comma-separated allowlist that retains the original engineering tenant and common development exception.",
+  "key_points": [
+    "Shared production tenant 7bfacc13-5977-43eb-ae75-63e4cbf78029 can now opt in to Payables Agent V2 preview",
+    "Single preview-tenant constant replaced with explicit allowlist and exact membership check",
+    "Original engineering tenant and common local-development exception preserved",
+    "Rejection message updated to reflect multiple designated tenants",
+    "No automatic V2 activation, schema changes, or permission modifications"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004141,
+    "changes_in_call": 1
+  }
+}

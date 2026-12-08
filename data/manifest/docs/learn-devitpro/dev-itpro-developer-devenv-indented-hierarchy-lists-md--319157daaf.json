@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Designing Indented Hierarchy Lists",
+  "title": "Indented Hierarchy Lists in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.375Z",
-      "blob": "248094f30b3a8d6bccd3fe0b2fed979dbd51f431",
-      "words": 913,
+      "at": "2026-12-08T00:16:25.502Z",
+      "blob": "70b2ef9e1fbb6bf0326009582b80cfa7011f1cfd",
+      "words": 928,
       "forms": 0
     },
     "extracted": {
@@ -44,17 +44,25 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-indented-hierarchy-lists.md",
-    "description": "This article explains how to indent rows in a repeater control to design hierarchical lists. You can nest records that users can navigate, expand, and collapse.",
-    "ms_date": "2021-04-01",
+    "description": "Design fixed and collapsible hierarchy lists with AL repeater properties. Configure indentation, initial tree state, and editable examples in Business Central.",
+    "ms_date": "2026-12-04",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 913,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 928,
+    "identifiers": [
+      "ListPart",
+      "IndentationColumn",
+      "IndentationControls",
+      "OnAfterGetRecord",
+      "IndentVariable",
+      "ShowAsTree",
+      "TreeInitialState"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6cb7ccca02c15b54974f997774592dd2e1f17774633236b5db24e7cf891ca563"
+  "output_hash": "70b2ef9e1fbb6bf0326009582b80cfa7011f1cfd"
 }

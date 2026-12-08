@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-get-started-call-dotnet-from-al",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.434Z",
-      "blob": "7388ffaef1c30bee296651eba2debde96cb0b20c",
-      "words": 573,
+      "at": "2026-12-08T00:16:09.241Z",
+      "blob": "7bdcff0f3ec2ec9373993d8b95a40f7a50e8b349",
+      "words": 572,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:33:05.525Z",
+      "at": "2026-12-08T00:16:25.496Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005156
+      "cost_usd": 0.004076
     },
     "summarized": {
-      "at": "2026-10-06T19:33:26.435Z",
+      "at": "2026-12-08T00:16:25.497Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:33:26.436Z",
+      "at": "2026-12-08T00:16:25.497Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:33:26.437Z",
+      "at": "2026-12-08T00:16:25.498Z",
       "page": false
     }
   },
@@ -50,7 +50,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 573,
+    "words": 572,
     "identifiers": [
       "MyDateTime"
     ],
@@ -58,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "066df491a7bfae13e5698c09a0bca1a005e119184d0f3c1f5e99733ab403d16d"
+  "output_hash": "af648ff94720695b0d98c50289006059b3d0e858f71dba0b923fc8cc7a1b1385"
 }

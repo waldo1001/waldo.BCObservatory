@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14639",
+  "number": 14639,
+  "title": "[29.x]- Item Journal approval link fails after approver switches batches",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Fixed approval links for item journal lines by ensuring the journal opens on the approver's correct batch when no filters are set, matching the behavior of general journals.",
+  "key_points": [
+    "IsOpenedFromBatch() now uses SetRange to find the record's own batch and template when no filters are applied",
+    "Batch names with filter characters are treated literally instead of as wildcards",
+    "Template filter is set in filter group 2 to prevent user override and cross-template confusion",
+    "Approval email links now correctly resolve to the requested line regardless of the approver's last-used batch",
+    "Added comprehensive tests for filter handling and batch resolution scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004293,
+    "changes_in_call": 1
+  }
+}

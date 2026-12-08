@@ -1,0 +1,32 @@
+{
+  "video_id": "FzsedSHN6iA",
+  "item_id": "video/yt-hougaard/FzsedSHN6iA",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "The summary used the surname 'Hougaard', which is not in the transcript. The speaker only says 'I'm Eric'.",
+    "The summary implied every AppSource app was installed. The transcript says the installer picked random apps from the AppSource list and about 100 got installed.",
+    "The key point '68 selected apps became 320 installed' misread the numbers. The transcript says the 68 apps pulled in 135 additional apps and 320 apps were installed in total. The apps were picked at random, not chosen by hand, although the Dependency resolution feature description still says 'manually selected'.",
+    "Dropped 'Print with Copilot feature' and 'App database errors during installation'. Each is a single error message from an app, not a feature, and the descriptions are thin.",
+    "The page was missing two points from the transcript: apps were selected at random, and publishers have no way to declare that their app is incompatible with another. Added quotes for both.",
+    "All feature statuses are unclear, which is right: these are observations from the experiment, not product release states.",
+    "The quote at t=1913.7 is under 8 words, but it is the video's conclusion, so it stays."
+  ],
+  "input_hash": "38497fe26996f4fce27b9b8aaa782f8a8f3d978aa3f76a1f83a0bdd31d7951bc",
+  "by": "opus",
+  "at": "2026-12-08T00:16:43.120Z",
+  "applied": [
+    "dropped 2 feature(s)",
+    "quote at 1730s",
+    "quote at 2040s",
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.18935200000000002
+  }
+}

@@ -6,10 +6,35 @@
   "title": "[29.x]- Item Journal approval link fails after approver switches batches",
   "url": "https://github.com/microsoft/BCApps/pull/14639",
   "published_at": "2026-12-07T11:21:13Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:15:12.979Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 8,
+      "objects": 8,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-08T00:15:28.405Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004293
+    },
+    "linked": {
+      "at": "2026-12-08T00:15:32.207Z",
+      "objects": 8,
+      "unjoined": 0,
+      "commit": "ee4078bb1161a7390af4829a515897c475d21d69"
+    },
+    "published": {
+      "at": "2026-12-08T00:15:32.211Z",
+      "path": "content/changes/bcapps/14639.md"
     }
   },
   "input_hash": "bd8511f20672c9733c4b4e292b1637ac716cb50b:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": true,
     "title_key": "item journal approval link fails after approver switches batches"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d084e672ec249bf34ffcdeca4b21eb311c6879edc7bbe5b11cdd72718e47498d"
 }

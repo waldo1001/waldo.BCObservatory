@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14802",
+  "number": 14802,
+  "title": "Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Rule Violation table and validation codeunit set read isolation to reduce deadlocking during concurrent expense API calls when applying validation rules.",
+  "key_points": [
+    "Read isolation added to isEmpty() calls to minimize lock contention",
+    "Addresses deadlock scenario in pre-insert ApplyRule processing",
+    "Concurrent expense API requests no longer cause blocking on Expense Rule Violation table",
+    "Changes affect Expense Agent's validation workflow"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Reduce locking and deadlocking by setting readisolation for the isempty().",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003303,
+    "changes_in_call": 1
+  }
+}

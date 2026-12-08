@@ -1,34 +1,39 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-generating-delta-files.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files",
-  "title": "Generating Delta files",
-  "blob": "8fc63181f5b275ce386e4998fd29cd5db04fa2f6",
-  "summary": "The Compare-NAVApplicationObject PowerShell cmdlet generates .delta files from application object versions, with the ExportToNewSyntax flag required for converting to extensions via the Txt2Al conversion tool.",
+  "title": "Generate Legacy Delta Files for C/AL Conversion",
+  "blob": "06e522ff97b52a43f5d1e280ffe32a0d8405c27a",
+  "summary": "Legacy workflow for converting C/AL application objects to AL extensions using the Compare-NAVApplicationObject PowerShell command to generate delta files, applicable only to Business Central version 14 and earlier exports.",
   "systems": [
     "development"
   ],
   "topics": [
+    "legacy conversion",
+    "c/al to al",
     "delta files",
     "powershell",
-    "extensions",
-    "conversion",
+    "application objects",
     "txt2al"
   ],
   "objects": [],
   "features": [
-    "Compare-NAVApplicationObject cmdlet",
-    "ExportToNewSyntax flag",
-    "delta file generation"
+    "Compare-NAVApplicationObject command",
+    "ExportToNewSyntax parameter",
+    "delta file generation",
+    "application object comparison"
   ],
-  "versions": [],
+  "versions": [
+    "Business Central version 14",
+    "Business Central 2022 release wave 2 version 21"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003194,
-      "pages_in_call": 8
+      "cost_usd": 0.00337,
+      "pages_in_call": 1
     }
   ]
 }

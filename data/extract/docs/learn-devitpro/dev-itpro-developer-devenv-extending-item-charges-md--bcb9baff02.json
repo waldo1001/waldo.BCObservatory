@@ -1,20 +1,20 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-extending-item-charges.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges",
-  "title": "Extending Item Charges Distribution Methods",
-  "blob": "8d90a9924c6a1f364c08d44ed2f0a5378462a334",
-  "summary": "Extending Item Charges Distribution Methods describes how to add custom distribution methods for item charges in purchase and sales documents by subscribing to events in Item Charge Assignment codeunits.",
+  "title": "Extending Item Charge Distribution in Business Central",
+  "blob": "3ce292608eff3051e4fd683a19daca704d4121d5",
+  "summary": "Extending item charge distribution explains how to add custom distribution methods for allocating purchase and sales charges (freight, insurance, etc.) across document lines beyond the built-in options (Equally, By Amount, By Weight, By Volume).",
   "systems": [
     "purchasing",
-    "sales",
-    "inventory"
+    "inventory",
+    "development"
   ],
   "topics": [
     "item charges",
     "distribution methods",
-    "extension",
-    "events",
-    "freight costs"
+    "extension events",
+    "purchase documents",
+    "custom allocation"
   ],
   "objects": [
     {
@@ -31,17 +31,36 @@
     },
     {
       "type": "table",
+      "name": "Purch. Rcpt. Line"
+    },
+    {
+      "type": "table",
+      "name": "Return Shipment Line"
+    },
+    {
+      "type": "table",
+      "name": "Transfer Receipt Line"
+    },
+    {
+      "type": "table",
+      "name": "Sales Shipment Line"
+    },
+    {
+      "type": "table",
+      "name": "Return Receipt Line"
+    },
+    {
+      "type": "table",
       "name": "Item Charge Assignment (Purch)"
     }
   ],
   "features": [
-    "distribution methods",
-    "event subscribers",
-    "charge assignment",
-    "equally distribution",
-    "by amount distribution",
-    "by weight distribution",
-    "by volume distribution"
+    "OnBeforeShowSuggestItemChargeAssignStrMenu event",
+    "OnAssignItemCharges event",
+    "custom distribution menu",
+    "custom allocation method",
+    "purchase charge assignment",
+    "sales charge assignment"
   ],
   "versions": [],
   "parts": 1,
@@ -50,8 +69,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005911,
-      "pages_in_call": 8
+      "cost_usd": 0.013242,
+      "pages_in_call": 1
     }
   ]
 }

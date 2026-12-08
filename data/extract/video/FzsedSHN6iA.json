@@ -1,0 +1,723 @@
+{
+  "video_id": "FzsedSHN6iA",
+  "item_id": "video/yt-hougaard/FzsedSHN6iA",
+  "title": "What happens if you install all the apps in Business Central?",
+  "duration_s": 2085,
+  "systems": [
+    "administration",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "app installation",
+    "appsource",
+    "dependency resolution",
+    "installation duration",
+    "deployment errors",
+    "user setup",
+    "module assignments",
+    "extension behavior",
+    "obsolete events",
+    "license validation",
+    "global triggers",
+    "app conflicts"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction and experiment setup",
+      "t_start": 0,
+      "t_end": 44.2
+    },
+    {
+      "title": "Building the app installer and initial conditions",
+      "t_start": 44.2,
+      "t_end": 157.5
+    },
+    {
+      "title": "Starting the mass installation process",
+      "t_start": 157.5,
+      "t_end": 206.3
+    },
+    {
+      "title": "First checkpoint - 9 hours in, issues emerging",
+      "t_start": 206.3,
+      "t_end": 500.2
+    },
+    {
+      "title": "Second checkpoint - continuing installations and errors",
+      "t_start": 500.2,
+      "t_end": 609.5
+    },
+    {
+      "title": "Third checkpoint - 24 hours in, analyzing results",
+      "t_start": 609.5,
+      "t_end": 895.1
+    },
+    {
+      "title": "Long-running installations and app failures",
+      "t_start": 895.1,
+      "t_end": 1050.4
+    },
+    {
+      "title": "Obsolete events and version compatibility",
+      "t_start": 1050.4,
+      "t_end": 1152.3
+    },
+    {
+      "title": "30-hour status check, module assignments, and license validation",
+      "t_start": 1152.3,
+      "t_end": 1363.8
+    },
+    {
+      "title": "Global database triggers, license checks, and uninstalling blocking apps",
+      "t_start": 1363.8,
+      "t_end": 1718
+    },
+    {
+      "title": "Reaching 100 Apps and analyzing installation performance",
+      "t_start": 1718,
+      "t_end": 1859.1
+    },
+    {
+      "title": "Lessons on modularity, job queue issues, and app compatibility",
+      "t_start": 1859.1,
+      "t_end": 2053
+    },
+    {
+      "title": "Final remarks and closing",
+      "t_start": 2053,
+      "t_end": 2085
+    }
+  ],
+  "features": [
+    {
+      "name": "Mass app installer",
+      "description": "A custom app built to automatically install all available apps from AppSource. Pulls a list of installable apps for the target environment and attempts to install them sequentially.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 44.2,
+      "t_end": 135,
+      "is_demoed": true,
+      "caveats": [
+        "Custom-built, not a standard Business Central feature",
+        "Success depends on app compatibility and dependencies"
+      ],
+      "tags": [
+        "appsource",
+        "app management",
+        "automation"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Dependency resolution in app installation",
+      "description": "Apps automatically pull in additional library apps as dependencies. The installer observed that 68 manually selected apps resulted in 320 total apps installed, with 135 additional apps pulled in as side effects. After 30 hours, 99 apps are installed with 166 apps pulled in as dependencies, totaling 265 apps.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 260.6,
+      "t_end": 1257.5,
+      "is_demoed": true,
+      "caveats": [
+        "Multiple apps can pull the same dependencies, creating a complex dependency tree",
+        "Some developers pull 10 or more additional apps per installation",
+        "dependency cascade increases total app count"
+      ],
+      "tags": [
+        "dependencies",
+        "app installation",
+        "appsource"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Variable installation duration across apps",
+      "description": "Apps exhibit widely varying installation times, ranging from 1 to 53 minutes per app. Some apps like Dealer Amendment Solution (53 minutes) and Dice Project Building (52 minutes) take significantly longer than typical.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 306.6,
+      "t_end": 387.3,
+      "is_demoed": true,
+      "caveats": [
+        "Installation time depends on app complexity and database operations",
+        "High variability makes predicting total installation time difficult"
+      ],
+      "tags": [
+        "app installation",
+        "performance",
+        "appsource"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "App installation timeout handling",
+      "description": "The installer was configured to wait up to 80 minutes for an app installation before timing out and moving to the next one. Some apps never successfully installed due to timeout.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 705.5,
+      "t_end": 745.2,
+      "is_demoed": true,
+      "caveats": [
+        "Long timeouts can block subsequent installations",
+        "Some apps may genuinely require more than 80 minutes"
+      ],
+      "tags": [
+        "app installation",
+        "timeout",
+        "error handling"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Geographic availability mismatch",
+      "description": "Some apps are listed on AppSource with availability for specific regions, but the installation fails because the actual extension metadata specifies different available regions than what is shown in the AppSource listing.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 776.8,
+      "t_end": 825.6,
+      "is_demoed": true,
+      "caveats": [
+        "AppSource listing does not always match the actual extension metadata",
+        "Users may be surprised when apps they selected fail to install"
+      ],
+      "tags": [
+        "app installation",
+        "localization",
+        "appsource",
+        "metadata"
+      ],
+      "system": "localization"
+    },
+    {
+      "name": "Module assignment notifications",
+      "description": "Some apps generate notifications reminding users that the current user is not assigned the required module for that app to function properly.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 836.8,
+      "t_end": 864.2,
+      "is_demoed": true,
+      "caveats": [
+        "User setup may be incomplete after bulk installations",
+        "Apps may require module assignments that conflict with multi-app usage"
+      ],
+      "tags": [
+        "user setup",
+        "permissions",
+        "app behavior",
+        "modules",
+        "notifications",
+        "user assignment"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Automatic registration prompts on login",
+      "description": "Some apps call registration functionality as soon as a user logs in, requesting configuration or setup actions before the user can proceed with many notifications telling users they should do various tasks.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 849.5,
+      "t_end": 874.3,
+      "is_demoed": true,
+      "caveats": [
+        "Multiple apps with auto-registration can degrade login experience",
+        "May block user access until configuration is complete",
+        "creates notification clutter"
+      ],
+      "tags": [
+        "app behavior",
+        "user experience",
+        "configuration",
+        "registration",
+        "login",
+        "notifications"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "App extension errors on page open",
+      "description": "Some extensions throw errors when users attempt to open standard pages like Customer, preventing normal business operations.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 874.3,
+      "t_end": 884.6,
+      "is_demoed": true,
+      "caveats": [
+        "Extensions may have bugs that break core functionality",
+        "Difficult to identify which app is causing the error"
+      ],
+      "tags": [
+        "app behavior",
+        "error handling",
+        "compatibility",
+        "customer page",
+        "app error",
+        "stability"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "GP to BC migration installation",
+      "description": "GP to BC migration package taking over an hour to install with package deployment in process.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 905.2,
+      "t_end": 946.4,
+      "is_demoed": true,
+      "caveats": [
+        "slow installation possibly due to other installed apps"
+      ],
+      "tags": [
+        "gp migration",
+        "installation",
+        "performance"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Obsolete document attachment fact box",
+      "description": "An app failed to install because it uses the old document attachment fact box and not the new one, indicating it was never updated for version 29.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 967.8,
+      "t_end": 981.5,
+      "is_demoed": true,
+      "caveats": [
+        "indicates version 29 compatibility issues"
+      ],
+      "tags": [
+        "version 29",
+        "fact box",
+        "compatibility"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Long-running Origins Finance Extended installation",
+      "description": "Origins Finance Extended app took over 80 to 90 minutes to install in some cases, with one instance taking around 3 hours. This created breaking dependencies that forced uninstallation.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1021.9,
+      "t_end": 1669.5,
+      "is_demoed": true,
+      "caveats": [
+        "extremely long installation time",
+        "created breaking dependencies",
+        "caused license check issues"
+      ],
+      "tags": [
+        "finance",
+        "third-party app",
+        "performance",
+        "dependencies"
+      ],
+      "system": "finance"
+    },
+    {
+      "name": "Obsolete event usage by apps",
+      "description": "Multiple apps are using events that no longer exist, causing obsolete event errors. Apps are not updated for version 29.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1075.4,
+      "t_end": 1113.1,
+      "is_demoed": true,
+      "caveats": [
+        "Microsoft stopped compiling apps and validating compatibility with next version"
+      ],
+      "tags": [
+        "obsolete events",
+        "version 29",
+        "compatibility"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Language ID to culture name feature on Type Helper",
+      "description": "An app references language ID to culture name feature on Type Helper that may not exist in the current version.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1100.1,
+      "t_end": 1113.1,
+      "is_demoed": true,
+      "caveats": [
+        "specific error context unclear"
+      ],
+      "tags": [
+        "type helper",
+        "culture",
+        "compatibility"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "License validation on database modify",
+      "description": "An app checks license on every database modify operation with validate attribute set, triggering license validation errors even on non-app tables. This blocks all database modifications.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1301.3,
+      "t_end": 1363.8,
+      "is_demoed": true,
+      "caveats": [
+        "license check is not masked to app tables only",
+        "blocks all database modifications"
+      ],
+      "tags": [
+        "license validation",
+        "database modify",
+        "blocking"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Global database triggers for license checks",
+      "description": "Multiple apps use global database triggers to perform license validation on all table modifications, causing performance impact. Global triggers seem to be misused and are breaking app installation, preventing completion of tasks, and causing license check performance issues.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1495.7,
+      "t_end": 1593.6,
+      "is_demoed": true,
+      "caveats": [
+        "performance impact on high-activity events",
+        "triggers were breaking app installation",
+        "preventing completion of tasks"
+      ],
+      "tags": [
+        "global triggers",
+        "license validation",
+        "performance",
+        "licensing",
+        "configuration"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Compliance app with configurable triggers",
+      "description": "A compliance app uses global database triggers to track data compliance status with configurable trigger activation only when specific cases are present and users accept it.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1545.6,
+      "t_end": 1582.3,
+      "is_demoed": true,
+      "caveats": [
+        "designed with performance consciousness"
+      ],
+      "tags": [
+        "compliance",
+        "global triggers",
+        "configuration"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Job Queue Management",
+      "description": "Job queue system that became inaccessible due to license restrictions caused by app conflicts. The presenter was unable to stop or modify job queue entries due to license check failures.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1605,
+      "t_end": 1882.1,
+      "is_demoed": true,
+      "caveats": [
+        "became inaccessible due to app conflicts",
+        "license restrictions prevented modification"
+      ],
+      "tags": [
+        "job queue",
+        "blocking",
+        "license validation",
+        "administration"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "App Modularity Architecture",
+      "description": "Discussion of splitting apps into multiple modular components, with the observation that this approach significantly increases installation time, multiplying by the number of modules. If an app is split into 15 modular apps, instead of 3 minutes per app, the total installation time becomes 45 minutes.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1784.4,
+      "t_end": 1851.5,
+      "is_demoed": false,
+      "caveats": [
+        "extreme modularity creates poor user experience",
+        "presenter reconsidered this approach for their own apps"
+      ],
+      "tags": [
+        "modularity",
+        "performance",
+        "architecture",
+        "user experience"
+      ],
+      "system": "development"
+    }
+  ],
+  "objects": [
+    {
+      "type": "other",
+      "name": "Inventory Aging and Analytics",
+      "t": 173.9
+    },
+    {
+      "type": "other",
+      "name": "Navision",
+      "t": 289.2
+    },
+    {
+      "type": "other",
+      "name": "Dealer Amendment Solution",
+      "t": 359.4
+    },
+    {
+      "type": "other",
+      "name": "Dice Project Building",
+      "t": 370.4
+    },
+    {
+      "type": "other",
+      "name": "Nine Altitudes Advanced Manufacturing",
+      "t": 370.4
+    },
+    {
+      "type": "other",
+      "name": "Origins Finance Enhanced",
+      "t": 590.5
+    },
+    {
+      "type": "page",
+      "name": "Customer",
+      "t": 874.3
+    },
+    {
+      "type": "table",
+      "name": "50,100 something table",
+      "t": 1392.3
+    },
+    {
+      "type": "other",
+      "name": "Job Queue",
+      "t": 1605
+    },
+    {
+      "type": "other",
+      "name": "Origins Finance Extended",
+      "t": 1628.9
+    },
+    {
+      "type": "other",
+      "name": "Toolbox",
+      "t": 1823.7
+    }
+  ],
+  "presenters": [
+    {
+      "name": "Eric",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 125.5,
+      "text": "This is a US environment and there's 5,636 apps here that should be installable on a 29.1 US version.",
+      "why_it_matters": "Establishes the baseline - there are thousands of apps available on AppSource for a standard Business Central environment",
+      "check": "exact"
+    },
+    {
+      "t": 260.6,
+      "text": "apps pulled in as side effect so in reality there's now 320 apps installed in this business central",
+      "why_it_matters": "Reveals that dependency chains multiply the number of installed apps significantly beyond user selection",
+      "check": "fuzzy"
+    },
+    {
+      "t": 326.9,
+      "text": "52 minutes to install an app. 34 minutes, 14 minutes, 20, 23, 53 minutes.",
+      "why_it_matters": "Demonstrates the wide variability in app installation times, making bulk installation unpredictable",
+      "check": "exact"
+    },
+    {
+      "t": 467.6,
+      "text": "we're trying to install an app and then we get 20 other apps not not not 10",
+      "why_it_matters": "Shows a pattern where some developers pull in many dependencies per app, impacting overall installation complexity",
+      "check": "fuzzy"
+    },
+    {
+      "t": 776.8,
+      "text": "this extension is not available for your country even though i pulled the one for",
+      "why_it_matters": "Reveals a data quality issue where AppSource listings do not match actual app metadata regarding regional availability",
+      "check": "fuzzy"
+    },
+    {
+      "t": 797.9,
+      "text": "what you write on the App Source listing does not necessarily match what you put in available regions, which is an interesting thing",
+      "why_it_matters": "Reveals inconsistency in how app metadata is maintained between App Source and Business Central region configuration.",
+      "check": "exact"
+    },
+    {
+      "t": 836.8,
+      "text": "reminds a user that is not assigned a module that it should be assigned a module.",
+      "why_it_matters": "Indicates user setup requirements that may not be met when bulk installing many diverse apps",
+      "check": "exact"
+    },
+    {
+      "t": 905.2,
+      "text": "GP to BC migration the system from brand has been running for for over an hour at this point",
+      "why_it_matters": "Documents severe installation performance issue with migration packages affecting user experience and system deployment time.",
+      "check": "exact"
+    },
+    {
+      "t": 1021.9,
+      "text": "it gave up on something that took over 80 minutes to install, which I think was actually Oregon's finance extended",
+      "why_it_matters": "Shows that long-running app installations cause dependent installations to fail, creating cascading problems in multi-app environments.",
+      "check": "exact"
+    },
+    {
+      "t": 1235.7,
+      "text": "We're at 99 apps installed in 30 hours. We are in Well, and then we have 166 apps pulled in as dependencies",
+      "why_it_matters": "Demonstrates how dependency chains multiply the app installation burden, reaching 265 total apps from less than 100 explicit installations.",
+      "check": "exact"
+    },
+    {
+      "t": 1301.3,
+      "text": "Extensions require valid license. Please insert the required licenses or uninstall extensions",
+      "why_it_matters": "Shows how aggressive license validation checks block core system operations, preventing even basic database modifications.",
+      "check": "exact"
+    },
+    {
+      "t": 1495.7,
+      "text": "a bunch of apps that are on the global database triggers and and there's a bunch of apps that license stuff that",
+      "why_it_matters": "Reveals problematic performance pattern where multiple apps attach license checks to high-volume database events.",
+      "check": "fuzzy"
+    },
+    {
+      "t": 1593.6,
+      "text": "in order to complete this uh I think we have to get rid of that one app because that is breaking a lot of",
+      "why_it_matters": "Demonstrates that app conflicts can completely block system functionality and require removal of problematic extensions.",
+      "check": "exact"
+    },
+    {
+      "t": 1628.9,
+      "text": "This one by the way was one of the apps that took forever to install the Origins Finance Extended. Uh that one took three",
+      "why_it_matters": "Identifies specific performance issues with third-party apps and their extreme installation times.",
+      "check": "exact"
+    },
+    {
+      "t": 1730.1,
+      "text": "The app downloaded the the list from from App Source and selected each time just selected a random app.",
+      "why_it_matters": "Shows that the installed apps were picked at random, not chosen by hand.",
+      "check": "exact"
+    },
+    {
+      "t": 1774.2,
+      "text": "I thought I would have at least 500 apps installed over a weekend. And yeah I got 250",
+      "why_it_matters": "Shows that the experiment reached only 250 apps instead of the anticipated 500, indicating system saturation or failure points.",
+      "check": "exact"
+    },
+    {
+      "t": 1784.4,
+      "text": "if you decide hey my app is super modular so my app is actually 15 apps then instead of your app installs in 3",
+      "why_it_matters": "Quantifies the negative impact of excessive modularity on user experience, showing 15x longer installation times.",
+      "check": "exact"
+    },
+    {
+      "t": 1913.7,
+      "text": "you cannot install all the apps",
+      "why_it_matters": "Core conclusion that demonstrates a practical limit to app installation in Business Central.",
+      "check": "exact"
+    },
+    {
+      "t": 1945.4,
+      "text": "those global database triggers seems to be misused. And I can I can only imagine the the performance impact of a license check on",
+      "why_it_matters": "Identifies a critical performance anti-pattern where license checks run on every record modification globally.",
+      "check": "exact"
+    },
+    {
+      "t": 2040.1,
+      "text": "there's no way for you as an app publisher to say, hang on, I will not allow to be installed",
+      "why_it_matters": "Explains why conflicting apps can be installed together: publishers cannot declare incompatibility.",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 528.2,
+      "kind": "other",
+      "text": "user setup for user error cannot be found please contact your IC department for user setup to be created"
+    },
+    {
+      "t": 1075.4,
+      "kind": "not-in-this-release",
+      "text": "apps that are clearly not updated for 29 yet"
+    },
+    {
+      "t": 2015.8,
+      "kind": "other",
+      "text": "some apps are never designed to work together with other apps"
+    },
+    {
+      "t": 2040.1,
+      "kind": "other",
+      "text": "there's no way for you as an app publisher to say, hang on, I will not allow to be installed ..."
+    }
+  ],
+  "checks": {
+    "quotes_kept": 18,
+    "quotes_dropped": 2,
+    "evidence_verified": 0,
+    "evidence_unverified": 20
+  },
+  "windows": 3,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.026851
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.032
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.019602
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.037987999999999994
+    }
+  ]
+}

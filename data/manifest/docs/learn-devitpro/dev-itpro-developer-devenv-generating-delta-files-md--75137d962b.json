@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Generating Delta files",
+  "title": "Generate Legacy Delta Files for C/AL Conversion",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.742Z",
-      "blob": "8fc63181f5b275ce386e4998fd29cd5db04fa2f6",
-      "words": 150,
+      "at": "2026-12-08T00:15:50.678Z",
+      "blob": "06e522ff97b52a43f5d1e280ffe32a0d8405c27a",
+      "words": 267,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:35:34.689Z",
+      "at": "2026-12-08T00:16:06.419Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003194
+      "cost_usd": 0.00337
     },
     "summarized": {
-      "at": "2026-10-06T19:35:36.451Z",
+      "at": "2026-12-08T00:16:06.421Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:35:36.452Z",
+      "at": "2026-12-08T00:16:06.422Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:35:36.453Z",
+      "at": "2026-12-08T00:16:06.423Z",
       "page": false
     }
   },
@@ -44,19 +44,19 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-generating-delta-files.md",
-    "description": "Description of how to generate delta files with the ExportToNewSyntax flag.",
-    "ms_date": "2021-04-01",
+    "description": "Generate legacy C/AL delta files with Compare-NAVApplicationObject and ExportToNewSyntax for Txt2Al conversion. Review version limits and command parameters.",
+    "ms_date": "2026-12-04",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 150,
+    "ai_usage": "ai-assisted",
+    "words": 267,
     "identifiers": [
-      "ExportToNewSyntax"
+      "SwitchParameter"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3bf9c898282df5d1aac6668b28219f45cfecc818c6db6e3c54535dd632ec7b11"
+  "output_hash": "267d8f5bfede6bee95982df3c5f63b438dd4f418efa4c7cfb6799f62b18fda75"
 }

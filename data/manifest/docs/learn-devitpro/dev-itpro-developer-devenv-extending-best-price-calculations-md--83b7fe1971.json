@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Extending Price Calculations",
+  "title": "Extending Price Calculations in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:24.995Z",
-      "blob": "a89772c8e881eb2ef17f7ce24f5f92fdd754e725",
-      "words": 3561,
+      "at": "2026-12-08T00:15:09.982Z",
+      "blob": "106eb0e7eeb42aebae16570665512114fac6131d",
+      "words": 3557,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:10:08.857Z",
+      "at": "2026-12-08T00:15:39.349Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 17,
-      "cost_usd": 0.01311
+      "objects": 43,
+      "cost_usd": 0.029428
     },
     "summarized": {
-      "at": "2026-10-06T18:10:17.001Z",
+      "at": "2026-12-08T00:15:39.351Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:10:17.003Z",
+      "at": "2026-12-08T00:15:39.352Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:10:17.003Z",
+      "at": "2026-12-08T00:15:39.353Z",
       "page": false
     }
   },
@@ -44,17 +44,43 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-extending-best-price-calculations.md",
-    "description": "How you extend the price calculations in Dynamics 365 Business Central.",
-    "ms_date": "2021-04-01",
+    "description": "Extend Business Central price calculations with AL interfaces and events. Explore setup, bundled prices, fixed assets, location sources, and source priorities.",
+    "ms_date": "2026-12-04",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 3561,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 3557,
+    "identifiers": [
+      "OnFindSupportedSetup",
+      "OnAfterDefineCode",
+      "CopyFromToPriceListLine",
+      "OnCopyFromSalesPrice",
+      "GetHandler",
+      "SalesLinePrice",
+      "SetLine",
+      "PriceCalculation",
+      "LookupNo",
+      "IsLookupOK",
+      "OnAfterSetFilters",
+      "OnAfterFillBuffer",
+      "FindItemToAttachToInLine",
+      "GetNo",
+      "GetId",
+      "IsAssetNoRequired",
+      "FilterPriceLines",
+      "FillFromBuffer",
+      "FillAdditionalFields",
+      "OnBeforeUpdateUnitPrice",
+      "UpdateUnitPriceByField",
+      "OnAfterGetAssetType",
+      "OnValidateLocationCodeOnAfterSetOutboundWhseHandlingTime",
+      "UpdateUnitPriceByLocationCode",
+      "OnAfterAddSources"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c0d62a55f191ea2fdabb26e3d5a3df60dd678afdce0e0624e193e08ddb3689cb"
+  "output_hash": "203f41f389ba67b7efd8a9dd7ecc316a4e06101ef16c0db19a3ae8a0f8c28ee7"
 }

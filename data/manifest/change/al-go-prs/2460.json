@@ -6,10 +6,35 @@
   "title": "Fix non-ASCII characters in generated release notes",
   "url": "https://github.com/microsoft/AL-Go/pull/2460",
   "published_at": "2026-12-07T08:25:47Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-08T00:16:41.928Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-08T00:16:51.423Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004198
+    },
+    "linked": {
+      "at": "2026-12-08T00:16:51.424Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-08T00:16:51.430Z",
+      "path": "content/changes/al-go/2460.md"
     }
   },
   "input_hash": "469888851d8aed0c8bf0c93dac9c7f40cf52d07a:c1",
@@ -26,5 +51,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "fix non ascii characters in generated release notes"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "413a99ff971e77954eaf8877cc81660c975f0d3448821d456fcb88448807869f"
 }
