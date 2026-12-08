@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-lists-as-tiles.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-lists-as-tiles",
   "title": "Display Data as Tiles",
-  "blob": "9da10b2ac3766d7ffb119ccfff3eb36b59412717",
-  "summary": "Display Data as Tiles describes how to customize tile view for list pages by defining a Brick field group in the source table.",
+  "blob": "322dbd8a07b24c3f0c72b223f0a2a7eeee7014ca",
+  "summary": "Display Data as Tiles customizes tile view on List pages by defining a Brick fieldgroup in the source table to show records as tiles instead of rows, with support for images, media fields, and verbose text.",
   "systems": [
     "development",
     "platform"
@@ -11,9 +11,10 @@
   "topics": [
     "tile view",
     "list pages",
-    "field groups",
-    "ui customization",
-    "al development"
+    "brick fieldgroup",
+    "media fields",
+    "layout customization",
+    "teams integration"
   ],
   "objects": [
     {
@@ -26,13 +27,13 @@
     }
   ],
   "features": [
-    "Brick field group",
-    "Tile view customization",
-    "Tall Tiles",
-    "Media display in tiles",
-    "Verbose text in tiles",
-    "Tile styling",
-    "Interactive tiles"
+    "Brick fieldgroup definition",
+    "Tile and Tall Tiles view options",
+    "Media field support",
+    "Verbose text display",
+    "Style and StyleExpr properties",
+    "Teams card integration",
+    "Field layout customization"
   ],
   "versions": [],
   "parts": 1,
@@ -41,8 +42,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003637,
-      "pages_in_call": 8
+      "cost_usd": 0.004971,
+      "pages_in_call": 1
     }
   ]
 }

@@ -2,16 +2,20 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-publishing-events.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
   "title": "Publishing Events",
-  "blob": "3a8233a28d6eb8363ee39b60aa932790e5ef1472",
-  "summary": "Describes publishing business and integration events by creating event publisher methods in AL objects like codeunits, pages, and tables.",
+  "blob": "2b7786e3c33c95d1fc0699979fcbd7c4fb2aedf6",
+  "summary": "Publishing events exposes them in the application by creating event publisher methods that declare events and make them available for subscription. Event publishers must follow specific AL requirements and can be declared in any object type.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
     "events",
-    "event publishing",
+    "event publisher",
+    "integration events",
     "business events",
-    "integration events"
+    "trigger events",
+    "al development",
+    "event subscription"
   ],
   "objects": [
     {
@@ -20,10 +24,12 @@
     }
   ],
   "features": [
-    "event publisher methods",
+    "event publisher method",
     "integration event attribute",
     "business event attribute",
-    "event parameters"
+    "event parameters",
+    "trigger events",
+    "local event publishers"
   ],
   "versions": [],
   "parts": 1,
@@ -32,8 +38,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.006418,
-      "pages_in_call": 7
+      "cost_usd": 0.004078,
+      "pages_in_call": 1
     }
   ]
 }

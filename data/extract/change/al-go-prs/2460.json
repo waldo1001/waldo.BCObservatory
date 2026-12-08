@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2460",
+  "number": 2460,
+  "title": "Fix non-ASCII characters in generated release notes",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "Release notes generation now preserves non-ASCII characters like umlauts instead of replacing them with question marks by returning the response content directly from GetReleaseNotes.",
+  "key_points": [
+    "GetReleaseNotes helper changed to return .Content instead of the response object to prevent non-ASCII character corruption",
+    "Non-ASCII characters were being damaged by ToString() conversion before reaching GitHub output",
+    "New unit test added to verify umlauts and typographic quotes survive the process",
+    "Both callers already pipe into ConvertFrom-Json so no changes needed to CreateReleaseNotes.ps1 or BuildReferenceDocumentation.ps1",
+    "Aligns with the pattern used by other JSON-parsing helpers in Github-Helper.psm1"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004198,
+    "changes_in_call": 1
+  }
+}

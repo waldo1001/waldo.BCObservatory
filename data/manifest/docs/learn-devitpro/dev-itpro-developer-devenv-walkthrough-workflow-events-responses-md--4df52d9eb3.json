@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:26.062Z",
-      "blob": "672f32a931a868e9aa5cc52f1283b9b28c57b565",
+      "at": "2026-12-08T00:17:20.754Z",
+      "blob": "3b2456f3ccd9738255038dd91a67ebd076f83788",
       "words": 2313,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:41:53.349Z",
+      "at": "2026-12-08T00:17:54.748Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 17,
-      "cost_usd": 0.01505
+      "objects": 20,
+      "cost_usd": 0.018878
     },
     "summarized": {
-      "at": "2026-10-06T18:41:53.373Z",
+      "at": "2026-12-08T00:17:54.749Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:41:53.374Z",
+      "at": "2026-12-08T00:17:54.750Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:41:53.375Z",
+      "at": "2026-12-08T00:17:54.751Z",
       "page": false
     }
   },
@@ -77,5 +77,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c7bf51b4da62ac77b659fb259bd504629f6c759be274e01077894c34e730fee3"
+  "output_hash": "0307eb5af093d9d5b6973561a5efc4123e32cb02a665101c8b518142793a2be9"
 }

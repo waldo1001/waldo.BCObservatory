@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.830Z",
-      "blob": "08da913c829b281dca3f1ce5c9aa7a77be329060",
+      "at": "2026-12-08T00:17:19.770Z",
+      "blob": "446f3eef6a923a1d0b98ad9ede10d3612a68c435",
       "words": 412,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:36:25.045Z",
+      "at": "2026-12-08T00:17:47.220Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 1,
-      "cost_usd": 0.006418
+      "objects": 3,
+      "cost_usd": 0.00801
     },
     "summarized": {
-      "at": "2026-10-06T19:36:25.059Z",
+      "at": "2026-12-08T00:17:47.222Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:36:25.060Z",
+      "at": "2026-12-08T00:17:47.222Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:36:25.061Z",
+      "at": "2026-12-08T00:17:47.223Z",
       "page": false
     }
   },
@@ -59,5 +59,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ffb3c052e9ec5bd8900268f8d989075fc947d649d9f9a443c06b3c3b931fa151"
+  "output_hash": "6b62d4f8ef98a73ccb7085c1a6b29f6da738f82b7e3303143e676c34a10dd2dc"
 }

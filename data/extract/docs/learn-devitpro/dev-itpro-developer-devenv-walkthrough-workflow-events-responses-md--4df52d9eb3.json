@@ -2,21 +2,20 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-walkthrough-workflow-events-responses.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses",
   "title": "Walkthrough: Implementing New Workflow Events and Responses",
-  "blob": "672f32a931a868e9aa5cc52f1283b9b28c57b565",
-  "summary": "This walkthrough describes how to implement new workflow events and workflow responses in Business Central by extending application code and registering the involved objects through event subscribers. Use this when a business scenario requires workflow functionality not supported by default.",
+  "blob": "3b2456f3ccd9738255038dd91a67ebd076f83788",
+  "summary": "This walkthrough shows how to implement custom workflow events and workflow responses in AL code when built-in scenarios don't meet business requirements. It covers creating workflow events, responses, and registering their combinations and table relations.",
   "systems": [
     "development",
-    "administration",
-    "integration"
+    "platform"
   ],
   "topics": [
     "workflow",
-    "event",
-    "response",
+    "events",
+    "responses",
+    "al development",
     "extension",
-    "codeunit",
-    "table relation",
-    "event subscriber"
+    "workflow management",
+    "event subscribers"
   ],
   "objects": [
     {
@@ -28,12 +27,8 @@
       "name": "Workflow Response Handling"
     },
     {
-      "type": "codeunit",
-      "name": "Workflow Management"
-    },
-    {
-      "type": "codeunit",
-      "name": "Workflow Setup"
+      "type": "table",
+      "name": "Purchase Header"
     },
     {
       "type": "table",
@@ -45,11 +40,11 @@
     },
     {
       "type": "table",
-      "name": "Workflow Step Instance"
+      "name": "Workflow Step Argument"
     },
     {
       "type": "table",
-      "name": "Workflow Step Argument"
+      "name": "Workflow Step Instance"
     },
     {
       "type": "table",
@@ -58,10 +53,6 @@
     {
       "type": "table",
       "name": "Workflow Table Relation"
-    },
-    {
-      "type": "table",
-      "name": "Purchase Header"
     },
     {
       "type": "page",
@@ -77,6 +68,14 @@
     },
     {
       "type": "page",
+      "name": "Workflow Events"
+    },
+    {
+      "type": "page",
+      "name": "Workflow Responses"
+    },
+    {
+      "type": "page",
       "name": "Workflow-Event-Response-Combinations"
     },
     {
@@ -86,17 +85,29 @@
     {
       "type": "page",
       "name": "Workflow Table-Relations"
+    },
+    {
+      "type": "codeunit",
+      "name": "Workflow Management"
+    },
+    {
+      "type": "codeunit",
+      "name": "Workflow Setup"
+    },
+    {
+      "type": "table",
+      "name": "Approval Entry"
     }
   ],
   "features": [
-    "workflow event creation",
-    "workflow response creation",
+    "custom workflow events",
+    "custom workflow responses",
     "event subscription",
-    "event raising",
-    "workflow event/response combinations",
     "workflow event hierarchies",
     "workflow table relations",
-    "response options"
+    "response options",
+    "workflow step arguments",
+    "event/response combinations"
   ],
   "versions": [],
   "parts": 1,
@@ -105,8 +116,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01505,
-      "pages_in_call": 2
+      "cost_usd": 0.018878,
+      "pages_in_call": 1
     }
   ]
 }

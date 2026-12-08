@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists",
   "published_at": "2026-12-07T08:40:14.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:17.981Z",
+      "at": "2026-12-08T00:16:59.639Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.00602
+      "objects": 2,
+      "cost_usd": 0.005204
     },
     "summarized": {
-      "at": "2026-10-06T19:38:20.698Z",
+      "at": "2026-12-08T00:16:59.641Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:20.699Z",
+      "at": "2026-12-08T00:16:59.644Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:20.700Z",
+      "at": "2026-12-08T00:16:59.646Z",
       "page": false
     }
   },
@@ -64,5 +64,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "70b2ef9e1fbb6bf0326009582b80cfa7011f1cfd"
+  "output_hash": "e5005ef7e99866c6b4b4341e544e58e799952434f21c7ed33e04df6399677124"
 }
