@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:15.969Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 69aa1d2a2aaf88e16b101b503c6aa031622216f7
@@ -126,7 +126,7 @@ Before each insert, the codeunits raise `OnBeforeCreateGeneralJournalLine`, `OnB
 
 For journals, rely on `TransferFields` for values that are the same on every allocated line. The value must be saved on the source line, because the codeunit reads the line again by `SystemId`. For sales and purchase lines, copy the field from the source line in `OnBeforeCreateSalesLine` or `OnBeforeCreatePurchaseLine`. When the value depends on the destination, set it from the `AllocationLine` parameter in the same events. The generated lines then post like any other line; see carry sales and purchase line fields through the invoice posting buffer.
 
-Recurring journal allocations are a different feature; see [carry fields through recurring journal allocations](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-fields-through-recurring-journal-allocations.md).
+Recurring journal allocations are a different feature; see [carry fields through recurring journal allocations](carry-fields-through-recurring-journal-allocations.md).
 
 See sample: [`carry-fields-through-allocation-account-lines.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-fields-through-allocation-account-lines.good.al).
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:18.690Z"
   flags: []
 generated:
-  at: "2026-11-13T01:01:22.016Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -166,6 +166,6 @@ Start with the AL Language extension configuration page to learn the available s
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central is transitioning to .NET 10](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b.md) (community post): "AL Language extension requires .NET 10 and now uses .NET Install Tool for VS Code"
+- [Business Central is transitioning to .NET 10](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b.md) (community post): "AL Language extension requires .NET 10 and now uses .NET Install Tool"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

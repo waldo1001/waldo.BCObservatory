@@ -1,0 +1,25 @@
+{
+  "item_id": "change/bcapps-prs/14818",
+  "input_hash": "d7f77a0e053c53ef3517a7dab681e4a092bbf62b741507a8a66639f1b101ecdb",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-09T01:03:26.272Z",
+  "issues": [
+    "behavior_change should be true: upgrade now drops IC Partner Code indexes at runtime and a new subscriber re-enables them.",
+    "Key point 4 misstates causality: it is the IsEmpty check on IC Partner that avoids expensive scans, not disabling indexes.",
+    "Re-enabling only queues the index for the next maintenance window."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019335,
+    "changes_in_call": 6
+  }
+}

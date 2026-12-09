@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:15.872Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c0f64ef805d15ddfacab37d6e770911d50237f54
@@ -115,7 +115,7 @@ The commit order differs from document posting. `OnAfterFinalizePost` runs at th
 
 ## Best Practice
 
-To carry a custom line field to the customer, vendor or bank ledger entries created by payment application, add it to `Gen. Journal Line` and set it in `OnPostPaymentApplicationsOnAfterInitGenJnlLine`, leaving `IsHandled` false. From there the standard journal-line events take it to the entries; see [carry Gen. Journal Line fields to G/L, VAT and bank entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md). To keep the value in the posted statement or posted payment reconciliation, mirror the field with the same number and type on those tables, as for any `TransferFields` target.
+To carry a custom line field to the customer, vendor or bank ledger entries created by payment application, add it to `Gen. Journal Line` and set it in `OnPostPaymentApplicationsOnAfterInitGenJnlLine`, leaving `IsHandled` false. From there the standard journal-line events take it to the entries; see [carry Gen. Journal Line fields to G/L, VAT and bank entries](carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md). To keep the value in the posted statement or posted payment reconciliation, mirror the field with the same number and type on those tables, as for any `TransferFields` target.
 
 To change which open entries automatic matching considers, use the filter events of `"Match Bank Payments"` (1255), such as `OnInitCustomerLedgerEntriesMatchingBufferSetFilter` and `OnInitVendorLedgerEntriesMatchingBufferSetFilter`, rather than a copy of the matching codeunit. Applications themselves go through the standard application path; see [apply ledger entries through application codeunits](../finance/apply-ledger-entries-through-application-codeunits.md).
 

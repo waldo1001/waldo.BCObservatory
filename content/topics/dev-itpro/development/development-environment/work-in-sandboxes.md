@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:18.791Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -115,14 +115,14 @@ A third page explains how to set up a development sandbox with different user pl
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central: update sandbox environments to preview versions.](../../../../posts/demiliani-com/12482.md) (community post): "Partners can now update existing sandbox environments to preview versions of Dynamics"
+- [Dynamics 365 Business Central: update sandbox environments to preview versions.](../../../../posts/demiliani-com/12482.md) (community post): "Partners can now update existing sandbox environments to preview versions of Dynamics 365 Business Central"
 - [Dynamics 365 Business Central: accessing Early Access Preview in online sandboxes.](../../../../posts/demiliani-com/12613.md) (community post): "Partners with sandbox licenses can create early access preview environments"
 - [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../../../../posts/demiliani-com/17552.md) (community post): "sandbox environment's database configuration to production-level performance for 72 hours"
 - [bcdb restore: Write a Cloud Export Into a Container](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bcdb-restore-write-a-cloud-export-into-a-container--0d94b20d91.md) (community post): "The bcdb restore tool writes cloud exports directly into a running Docker container"
 - [Quick Tip: You Can Now Create a Business Central 29.0 (Preview) Sandbox](../../../../posts/thinkaboutit-be/8111.md) (community post): "Preview sandboxes are automatically deleted 30 days after general availability"
 - [Business Central 29: Match Production Database Configuration in Sandbox Environments](../../../../posts/thinkaboutit-be/8379.md) (community post): "Sandbox databases can be configured to match production database settings in the Admin Center for 72-hour periods"
 - [Business Central 2025 wave 2 (BC27): Update sandbox environments to preview versions](../../../../posts/yzhums-com/67592.md) (community post): "Sandbox environments can now be updated to the public preview of the next major version"
-- [Business Central 2025 wave 2 (BC27): Get early access preview versions as a partner – Early Access Preview (Next Major) environment in Cloud/SaaS](../../../../posts/yzhums-com/68438.md) (community post): "Early Access Preview (EAP) environments for BC27 before general availability"
+- [Business Central 2025 wave 2 (BC27): Get early access preview versions as a partner – Early Access Preview (Next Major) environment in Cloud/SaaS](../../../../posts/yzhums-com/68438.md) (community post): "Early Access Preview environments for BC27 before general availability"
 - [Dynamics 365 Business Central Cloud: Production vs. Sandbox Environments – Key Differences](../../../../posts/yzhums-com/74594.md) (community post): "Sandbox environments support direct Visual Studio Code debugging and extension deployment"
 - [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../../../../posts/yzhums-com/77070.md) (community post): "temporarily aligns a sandbox environment's database settings with production"
 - [What's Cooking in Business Central: Early Access Preview](../../../../videos/qYW5wo0fKgA.md) (video): "Early Access Preview Sandbox Environments"

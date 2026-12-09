@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15041",
+  "input_hash": "73824d0423e018394957bdf8ed69dd10166dd680f5ca3f662acf046bb4ec1aa4",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:31.251Z",
+  "issues": [
+    "This is a 29.x backport of #13822. The page matches the description: the CopyStr to 40 characters is removed, full descriptions up to 100 characters are exported, and tests are added. Service documents are covered because they share the same code."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024351,
+    "changes_in_call": 6
+  }
+}

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: caa557c3a1e91db967d1994f737a4f4d535999a91e835e7f11f68a1bfa71e5d5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/MicrosoftGraph/src/Authorization/GraphAuthorization.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/MicrosoftGraph/src/Authorization/GraphAuthorization.Interface.al
     title: src/System Application/App/MicrosoftGraph/src/Authorization/GraphAuthorization.Interface.al (releases/29.x)
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Graph Authorization" in System Application (System.Integration.Graph.Authorization). 1 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Integration.Graph.Authorization · BC23-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/MicrosoftGraph/src/Authorization/GraphAuthorization.Interface.al) · facts from BC29
+System Application · System.Integration.Graph.Authorization · BC23-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/MicrosoftGraph/src/Authorization/GraphAuthorization.Interface.al) · facts from BC29
 
 ## Procedures
 

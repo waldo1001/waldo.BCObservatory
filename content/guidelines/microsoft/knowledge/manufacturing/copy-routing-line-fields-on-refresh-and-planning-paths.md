@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:33.593Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dc0497faa463dfe756af12164c0be568fa12ed37
@@ -126,7 +126,7 @@ Add the field to `Routing Line`, `Planning Routing Line` and `Prod. Order Routin
 - `OnAfterTransferFromRoutingLine` on `Planning Routing Line`, for planning.
 - `OnAfterCopyFromPlanningRoutingLine` on `Prod. Order Routing Line`, for carry-out.
 
-All three run before the insert, so no `Modify` is needed. Status changes later copy the routing line by record assignment; see [production order status change copies whole records](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/production-order-status-change-copies-whole-records.md).
+All three run before the insert, so no `Modify` is needed. Status changes later copy the routing line by record assignment; see [production order status change copies whole records](production-order-status-change-copies-whole-records.md).
 
 If users must be able to change the value per order, say so in the design. A refresh that recalculates routings resets it to the routing value.
 

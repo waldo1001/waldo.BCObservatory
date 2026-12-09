@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:35.010Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ca47453968e899139796d8a799fb3864ad29749
@@ -135,7 +135,7 @@ The archive uses `TransferFields`, unlike posting. It copies `Time Sheet Header`
 
 Give each archive table the same field, with the same number and type, as the time sheet table it mirrors. `TransferFields` then archives the value with no code. Use the `OnBefore...ArchiveInsert` events only for values that are computed or have no matching field. Assign them without `Modify`, because the record is not inserted yet.
 
-Plan for the archive check. A feature that adds unposted or unapproved lines blocks archiving until those lines are posted. Reports that read history by time sheet number must read both the live and the archive tables, and can join to `Time Sheet Posting Entry`. For how lines become posted, see [time sheet posting runs in Res. Jnl.-Post Line](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-posting-runs-in-res-jnl-post-line.md).
+Plan for the archive check. A feature that adds unposted or unapproved lines blocks archiving until those lines are posted. Reports that read history by time sheet number must read both the live and the archive tables, and can join to `Time Sheet Posting Entry`. For how lines become posted, see [time sheet posting runs in Res. Jnl.-Post Line](time-sheet-posting-runs-in-res-jnl-post-line.md).
 
 See sample: [`time-sheet-archive-copies-fields-by-field-number.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-archive-copies-fields-by-field-number.good.al).
 

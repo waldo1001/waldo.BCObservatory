@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f6407bf68f866d81da8dc15411429a192416b1a40ab833278d62c294b560b692
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/Entitlements/Dynamics365AdminPartner.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/Entitlements/Dynamics365AdminPartner.Entitlement.al
     title: src/System Application/App/Entitlements/Dynamics365AdminPartner.Entitlement.al (releases/29.x)
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Entitlement "Dynamics 365 Admin - Partner" in System Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC25.
 
-System Application · System.Security.AccessControl · BC23-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/System%20Application/App/Entitlements/Dynamics365AdminPartner.Entitlement.al) · facts from BC29
+System Application · System.Security.AccessControl · BC23-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/Entitlements/Dynamics365AdminPartner.Entitlement.al) · facts from BC29
 
 ## Across versions
 

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 999a360241b05010d44d0d8c1351103a6b467a65508dcdc3e078b79abf37582a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Layers/W1/BaseApp/System/AI/ImageAnalysis/ImageAnalysisProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Layers/W1/BaseApp/System/AI/ImageAnalysis/ImageAnalysisProvider.Interface.al
     title: src/Layers/W1/BaseApp/System/AI/ImageAnalysis/ImageAnalysisProvider.Interface.al (releases/29.x)
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -84,7 +84,7 @@ relations:
 
 > Interface "Image Analysis Provider" in Base Application (System.AI). 5 public procedures. Present since at least BC23, still in BC30, changed in BC24, BC27.
 
-Base Application · System.AI · BC23-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Layers/W1/BaseApp/System/AI/ImageAnalysis/ImageAnalysisProvider.Interface.al) · facts from BC29
+Base Application · System.AI · BC23-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Layers/W1/BaseApp/System/AI/ImageAnalysis/ImageAnalysisProvider.Interface.al) · facts from BC29
 
 ## Properties
 

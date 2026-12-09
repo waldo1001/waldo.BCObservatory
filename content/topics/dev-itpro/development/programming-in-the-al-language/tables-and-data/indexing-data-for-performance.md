@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,17 +98,18 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
   localizations: []
   videos:
+    - video/1x3QyBX3swg
+    - video/bVPFIhkvZEA
     - video/qABlX4AL3GM
     - video/Sh3ySQSTw-o
   posts:
     - post/aardvarklabs-blog/4056
     - post/demiliani-com/12836
-    - post/duiliotacconi-com/1983
     - post/duiliotacconi-com/2201
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
-    - post/waldo-be/318212
     - post/yzhums-com/76518
   guidelines: []
   changes:
@@ -126,8 +127,8 @@ children: []
 coverage:
   learn: 9
   code: 0
-  video: 2
-  blog: 9
+  video: 4
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 35d16713950930e7d6df2a51e27b0d618b69b36f632ac1361932d9d0e629cddb
@@ -179,14 +180,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13953 Add key on Email Message Attachment Data to speed up email deletion (backport to releases/29.x)](../../../../../changes/bcapps/13953.md) (code change): "A database key was added to the Data field of the Email Message Attachment table"
 - [#226 Performance knowledge: justify low-selectivity fields in key columns](../../../../../changes/bcquality/226.md) (code change): "low-selectivity fields in table keys requiring evidence such as filtered reads"
 - [Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates](../../../../../posts/aardvarklabs-blog/4056.md) (community post): "administrators to manage indexes and SIFT keys directly through the Index Management page"
-- [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs insert data in order, keeping related records clustered"
-- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../../../../posts/duiliotacconi-com/1983.md) (community post): "Removing unused indexes can speed up writes, and enabling needed ones can speed up reads"
+- [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs provide significant performance advantages over random GUIDs"
 - [Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2](../../../../../posts/duiliotacconi-com/2201.md) (community post): "The 8KB SQL Server limit applies only to primitive data types"
 - [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "Business Central 29 allows table extension keys to span both base table and extension fields in a single index"
+- [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "SIFT indexes maintain pre-calculated aggregate information using SQL indexed views"
 - [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "cross-table indexes, can improve query performance"
-- [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "Clustered indexes define physical row ordering and are used by Get()"
-- [Troubleshooting Series – Ep3 – Missing Indexes](../../../../../posts/waldo-be/318212.md) (community post): "Indexes can only be added by development, through an AppSource app"
+- [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "table indexes in Business Central: clustered and non-clustered indexes, covering indexes"
 - [Business Central 2026 release wave 2 (BC29): AL developers can turn indexes on/off in AL code](../../../../../posts/yzhums-com/76518.md) (community post): "AL developers can now programmatically enable and disable database indexes"
+- [Microsoft presents: Index management](../../../../../videos/1x3QyBX3swg.md) (video): "Index management; sql server indexes; storage optimization; index usage statistics"
+- [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "Turn SIFT Indexes on or off from Business Central client"
 - [Business Central 29.0: Major Change to Table Extensions & SQL.](../../../../../videos/qABlX4AL3GM.md) (video): "Unified table storage for extensions; Cross-field indexes spanning base and extension tables"
 - [What's new: Server and Database (2026 release wave 2)](../../../../../videos/Sh3ySQSTw-o.md) (video): "Runtime-controlled index enablement; Cross-table indexes"
 

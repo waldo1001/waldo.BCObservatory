@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:16:53.630Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 75f8247624399852b9e49b967c906a37213ad5e0
@@ -96,7 +96,7 @@ Codeunit `"ServLedgEntries-Post"` builds `Service Ledger Entry` rows field by fi
 
 `Warranty Ledger Entry` rows are built in the same codeunit and raise `OnBeforeWarrantyLedgerEntryInsert(var WarrantyLedgerEntry; ServiceLine)`. The parameter order differs between the events, so a subscriber written for one does not match another.
 
-These hooks cover ordinary service-document posting. `ServContractManagement` can insert service ledger entries before contract invoicing; invoicing later closes those existing entries, so the four hooks do not populate them. See [service contract invoices are built from contract service ledger entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.md) for contract creation and credit paths.
+These hooks cover ordinary service-document posting. `ServContractManagement` can insert service ledger entries before contract invoicing; invoicing later closes those existing entries, so the four hooks do not populate them. See [service contract invoices are built from contract service ledger entries](service-contract-invoices-are-built-from-contract-service-ledger-entries.md) for contract creation and credit paths.
 
 ## Best Practice
 

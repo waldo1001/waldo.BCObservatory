@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.749Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -377,8 +377,6 @@ links:
   videos:
     - video/efoFM5uiCxg
   posts:
-    - post/duiliotacconi-com/1983
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
     - post/thinkaboutit-be/8428
     - post/yzhums-com/71559
@@ -401,7 +399,7 @@ coverage:
   learn: 34
   code: 92
   video: 1
-  blog: 7
+  blog: 5
   guideline: 0
 bc_forms:
   - 1
@@ -563,8 +561,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9400 Route early preview feedback to the correct OCV area](../../../changes/bcapps/9400.md) (code change): "Early Access Preview feedback now routes to the correct OCV feedback area"
 - [#9716 Expose AppService location and EUDB membership on Environment Information for internal consumption](../../../changes/bcapps/9716.md) (code change): "Environment Information now exposes App Service location and EU Data Boundary membership"
-- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../../posts/duiliotacconi-com/1983.md) (community post): "enable or disable database indexes directly in the UI, available per company"
-- [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "administrators can now turn SIFT indexes on or off directly"
 - [Manage Database Index Usage in Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "Administrators can view index details (name, size, usage statistics, enabled status)"
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../posts/thinkaboutit-be/8428.md) (community post): "capture the failure details from the Operations log, reproduce the error in a sandbox"
 - [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "New optional features are initially disabled and can be individually enabled by administrators"

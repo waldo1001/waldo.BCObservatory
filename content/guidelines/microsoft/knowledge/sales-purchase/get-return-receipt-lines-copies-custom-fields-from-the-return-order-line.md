@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:46.844Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a62cffb438380770a09e82641ec15f8b6f8e4f44
@@ -103,7 +103,7 @@ identifiers:
 
 ## Description
 
-Posting a return order with receive only creates a `Return Receipt Line`; for purchases, ship only creates a `Return Shipment Line`. Those posted lines get custom fields by `TransferFields`, as [mirror sales fields on every TransferFields target](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-sales-fields-on-every-transferfields-target.md) explains. The credit memo is created later with `Get Return Receipt Lines` (`Sales-Get Return Receipts`) or `Get Return Shipment Lines` (`Purch.-Get Return Shipments`).
+Posting a return order with receive only creates a `Return Receipt Line`; for purchases, ship only creates a `Return Shipment Line`. Those posted lines get custom fields by `TransferFields`, as [mirror sales fields on every TransferFields target](mirror-sales-fields-on-every-transferfields-target.md) explains. The credit memo is created later with `Get Return Receipt Lines` (`Sales-Get Return Receipts`) or `Get Return Shipment Lines` (`Purch.-Get Return Shipments`).
 
 That second step does not copy from the posted line. `InsertInvLineFromRetRcptLine` on `Return Receipt Line` reads the open return order line with `Get` and assigns it to the new credit memo line. It then sets a fixed list of fields from the posted line, such as `Variant Code`, `Location Code` and `Return Reason Code`, and resets the quantities. `InsertInvLineFromRetShptLine` on `Return Shipment Line` does the same for purchases.
 

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:16:00.527Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 52498ee569a091194fc17476c29d1022094ff26b
@@ -120,7 +120,7 @@ When the flags are on, at a location that requires picking, the source line's tr
 
 When a feature needs lot or serial information in bins, picks or put-aways, include warehouse tracking on the item tracking code in the plan. Check it in setup validation. In code, branch on `GetWhseItemTrkgSetup` and the `Lot No. Required` and `Serial No. Required` fields it returns. Do not branch on `Item."Item Tracking Code" <> ''` or `Lot Specific Tracking`.
 
-Decide the setting before the first warehouse posting, because it cannot change afterwards. For document-level assignment, see [assign lots on warehouse documents](assign-lots-on-warehouse-documents-through-the-table-each-document-reads.md). For picks, see [lot and serial on picks](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
+Decide the setting before the first warehouse posting, because it cannot change afterwards. For document-level assignment, see [assign lots on warehouse documents](assign-lots-on-warehouse-documents-through-the-table-each-document-reads.md). For picks, see [lot and serial on picks](lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
 
 See sample: [`enable-lot-warehouse-tracking-before-relying-on-lots-in-wms-locations.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/enable-lot-warehouse-tracking-before-relying-on-lots-in-wms-locations.good.al).
 

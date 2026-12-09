@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14996",
+  "input_hash": "000ae77f0a67841985352b660bed3c254e1a06c7b7f4f425252c8b05ae863d88",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-09T01:03:27.617Z",
+  "issues": [
+    "Last key point muddles the rules: G/L accounts with no lines are skipped, and a Begin-Total is shown only when its End-Total is shown.",
+    "Page leaves out that Global Dimension filters were added to the request page and that Trial Balance (Excel) was aligned, including the fix for the filter left in place after a skip."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025481,
+    "changes_in_call": 6
+  }
+}

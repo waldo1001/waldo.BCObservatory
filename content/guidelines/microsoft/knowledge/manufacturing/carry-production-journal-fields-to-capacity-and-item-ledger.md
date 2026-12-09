@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:33.233Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bf59ed3ee9f70db296e56cec7695d462e3cae2f1
@@ -96,7 +96,7 @@ Posting an output line creates a `Capacity Ledger Entry` for the operation and, 
 
 ## Best Practice
 
-Once the value is on the journal line (see [carry production order fields to output and consumption lines](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-production-order-fields-to-output-and-consumption-journal-lines.md)), add the field to the entry tables the feature needs and copy it in those two events. Both are published by `"Item Jnl.-Post Line"`. The item ledger subscriber is shared with every other item posting, including sales, purchases and transfers, so read the journal line's value and leave the entry empty when the line carries none; see carry sales line fields to the item ledger.
+Once the value is on the journal line (see [carry production order fields to output and consumption lines](carry-production-order-fields-to-output-and-consumption-journal-lines.md)), add the field to the entry tables the feature needs and copy it in those two events. Both are published by `"Item Jnl.-Post Line"`. The item ledger subscriber is shared with every other item posting, including sales, purchases and transfers, so read the journal line's value and leave the entry empty when the line carries none; see carry sales line fields to the item ledger.
 
 Store the field on the entry only when users filter or report on it there; a related table keyed by the entry number avoids the cost on these high-volume tables, as [prefer a related table over stored fields on hot ledgers](../performance/prefer-related-table-over-extension-on-hot-ledgers.md) explains.
 

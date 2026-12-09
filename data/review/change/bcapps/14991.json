@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14991",
+  "input_hash": "57230861cde1d3a79924fb92028f910703c3de546e49d071c78baff6697eaf29",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-09T01:03:15.116Z",
+  "issues": [
+    "The PR description comes from a different bug (AB#652327, extended text lost when copying a posted sales invoice to a credit memo). It does not match the title, the bug number (660833) or the changed files.",
+    "The page mixes the two. It says the Subcontracting Create Return report handles extended text for sales credit memos, which nothing given supports.",
+    "Rewrote the summary and key points using only the title and the changed files: the Subc. Create SubCReturnOrder report and subcontracting tests."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025152,
+    "changes_in_call": 2
+  }
+}

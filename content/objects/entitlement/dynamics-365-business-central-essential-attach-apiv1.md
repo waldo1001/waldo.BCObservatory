@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d0b1d991b7adc23fea267944c11b8fe5b529ba2cb999e744397c1e66dcec3f0b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralEssentialAttachAPIV1.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralEssentialAttachAPIV1.Entitlement.al
     title: src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralEssentialAttachAPIV1.Entitlement.al (releases/29.x)
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Essential - Attach APIV1" in APIV1 (Microsoft.API.V1). Introduced in BC29, still in BC30.
 
-APIV1 · Microsoft.API.V1 · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralEssentialAttachAPIV1.Entitlement.al) · facts from BC29
+APIV1 · Microsoft.API.V1 · BC29-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralEssentialAttachAPIV1.Entitlement.al) · facts from BC29
 
 ## Across versions
 

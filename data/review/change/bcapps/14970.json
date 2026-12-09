@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/14970",
+  "input_hash": "8a78d2f699f712a7b27beceb2f18405a4ae7a5002dcc119b8a2dfaf1a70e0bdb",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:31.251Z",
+  "issues": [
+    "The page matches the description: the field ID moves from 11400 to 70, behavior is unchanged, and the AS0136 pragma is guarded by not CLEAN30.",
+    "Extensions that address field 11400 by number would be affected. The description found no such usage in AL sources, so breaking=false is kept."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024351,
+    "changes_in_call": 6
+  }
+}

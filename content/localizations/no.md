@@ -2,7 +2,7 @@
 id: localization/no
 type: localization
 title: Norway (NO)
-summary: Norway (NO) localization of Business Central 29. It covers Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID banking, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on Norway-specific setup, fields and objects.
+summary: Norway (NO) localization of Business Central covering Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID bank payments, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on local setup, fields and reports.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-11-30T14:48:44.505Z"
+  at: "2026-12-09T00:55:17.352Z"
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: a5a708ed00e064b1ea224fa19755322b46d4bfd80b81a807faa70c11c88e6935
+  input_hash: fd008a2c9c22cca307508d6ff8d75620627892b67292155ce5c658d072de3a16
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-no
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -117,7 +117,7 @@ links:
 country: "NO"
 version: "29"
 w1_version: "29"
-added_objects: 280
+added_objects: 281
 replaced_objects: 77
 removed_objects: 0
 added_fields: 240
@@ -127,36 +127,36 @@ learn_folder: LocalFunctionality/Norway
 
 # Norway (NO)
 
-> Norway (NO) localization of Business Central 29. It covers Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID banking, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on Norway-specific setup, fields and objects.
+> Norway (NO) localization of Business Central covering Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID bank payments, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on local setup, fields and reports.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/norway.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The Norwegian layer adds a one-field VAT code model (VAT Code and VAT Number fields on journals, ledger entries, document lines and VAT Posting Setup, driven by VAT Reporting Codes), proportional VAT deduction posted through extra procedures in Gen. Jnl.-Post Line, and reporting objects: SAF-T export (versions 1.20 and 1.30, with G/L and VAT mapping) and electronic VAT return submission with ID-Porten OAuth 2.0.
+The Norwegian layer is built around VAT and payments. VAT Reporting Codes and a single VAT Number/VAT Code field on journals and documents let users fill in the VAT posting group information from one field instead of entering the VAT business and product posting groups separately. Proportional deduction is set on VAT Posting Setup and handled in Gen. Jnl.-Post Line. SAF-T export (Learn documents versions 1.20 and 1.30; the code has file generators for 1.3 and 1.4) uses G/L and VAT mapping, data checks and background jobs. Electronic VAT returns use ID-Porten authentication with OAuth 2.0.
 
-Payments are the largest local block. The remittance module (object range 15000000) covers remittance accounts and agreements, payment suggestions, export to bank in SEPA, Telepay or BBS formats, return file import, error tracking and the waiting journal. Vendor, Vendor Ledger Entry, Gen. Journal Line and Purchase Header gain remittance, KID and Norges Bank fields. OCR import, KID numbers on sales documents and giro printing support customer payments.
+Payments rest on a large remittance module (object range 15000000), with agreements, remittance accounts, a waiting journal, return files and error handling. KID and OCR giro handling, SEPA import (Pain002, CAMT054) and regulatory reporting codes add to it. Vendor, vendor ledger entry, journal line and Sales & Receivables Setup tables get added fields.
 
-On the sales side, EHF e-invoicing codeunits and reports, PEPPOL 3.0 Norway objects, GLN and Account Code fields, and recurring orders from blanket orders are added. Service documents get matching extensions. Learn documents the local features on pages such as "Norway Local Functionality [NO]", "Set Up and Export Norwegian SAF-T Files" and "Norwegian VAT Reporting in Business Central". The EHF pages say the legacy EHF workflow is being superseded by the E-Documents framework.
+Sales gets EHF e-invoicing for invoices, credit memos, reminders and finance charge memos. Learn describes this as a legacy workflow being superseded by the E-Documents framework. The code also adds PEPPOL 3.0 NO export objects. Recurring sales orders run through recurring groups, and service documents get Norwegian extensions. Learn documents each feature under "Norway Local Functionality".
 
 ## Key points
 
-- VAT codes: VAT Reporting Code, VAT Code and VAT Number fields let users fill VAT posting groups with one code in journals and documents.
-- Proportional VAT: Calc. Prop. Deduction VAT and Proportional Deduction VAT % on VAT Posting Setup, with posting logic added to Gen. Jnl.-Post Line.
-- SAF-T: export codeunits, mapping setup pages, data check and versions 1.20 and 1.30, with background job processing.
-- Electronic VAT return: submit and validate codeunits using ID-Porten and OAuth 2.0.
-- Remittance payments: accounts, agreements, suggestions, export (SEPA, Telepay, BBS), return files, waiting journal and error pages.
-- OCR and KID: OCR import into the cash receipt journal, OCR Journal - Test report, KID setup on Sales & Receivables Setup.
-- E-invoicing: EHF export and check codeunits, reminders and finance charge memos, and PEPPOL 3.0 NO objects, with GLN and Account Code on customers.
-- Recurring sales orders from blanket orders using recurring groups, and payroll import for Huldt & Lillevik Lønn - Visma.
+- VAT: VAT Reporting Codes with VAT Number/VAT Code fields on journals, documents and VAT entries; Gen. Posting Type restrictions; the VAT Statement handles non-deductible VAT. Application always Allowed on General Ledger Setup and User Setup lets users apply entries in closed VAT periods.
+- Proportional VAT: Calc. Prop. Deduction VAT and Proportional Deduction VAT % on VAT Posting Setup, processed by new procedures in Gen. Jnl.-Post Line and used in Calc. and Post VAT Settlement.
+- SAF-T: mapping of G/L accounts and VAT setup, setup wizard, data check, export pages and background job generation, with 1.3 and 1.4 file generators.
+- Electronic VAT return: setup card, OAuth 2.0, validate, submit and get-response codeunits, with ID-Porten authentication.
+- Remittance: vendor and journal fields, remittance agreements and accounts, suggest, export (Bank, BBS), import of return files, waiting journal, error handling, cancel and delete payment orders.
+- KID and OCR: KID setup on Sales & Receivables Setup, OCR Setup, OCR payment import (BBS, Data Dialog) into cash receipt journals, OCR Journal - Test report.
+- E-invoicing: legacy EHF export for invoices, credit memos, reminders, finance charges and service documents (Learn points new setups to E-Documents); PEPPOL30 NO codeunits and xmlports; GLN, Account Code and E-Invoice fields.
+- Recurring sales orders (Recurring Group, Create Recurring Orders) and payroll import from Huldt & Lillevik Lønn - Visma via the Payroll Data Import Definition (NO) extension.
 
-Narrative written by Sonnet from the code diff and 42 Learn page summaries. In numbers: Norway (NO) localization of Business Central in BC29: 280 objects of its own, 77 W1 objects changed (240 fields and 5 events added). From the code; country apps outside the Base Application are not included yet.
+Narrative written by Sonnet from the code diff and 42 Learn page summaries. In numbers: Norway (NO) localization of Business Central in BC29: 281 objects of its own, 77 W1 objects changed (240 fields and 5 events added). From the code; country apps outside the Base Application are not included yet.
 
 ## By area
 
 | Area | W1 objects changed | Own objects | Fields added |
 |---|---|---|---|
-| [Finance](#finance) | 19 | 110 | 94 |
+| [Finance](#finance) | 19 | 111 | 94 |
 | [Purchases](#purchases) | 9 | 45 | 79 |
 | [Sales](#sales) | 35 | 16 | 59 |
 | [Service](#service) | 0 | 36 | 0 |
@@ -167,113 +167,123 @@ Narrative written by Sonnet from the code diff and 42 Learn page summaries. In n
 | [Security](#security) | 3 | 2 | 1 |
 | [Payroll](#payroll) | 0 | 4 | 0 |
 | Microsoft | 0 | 3 | 0 |
-| (no namespace) | 0 | 2 | 0 |
+| [(no namespace)](#no-namespace) | 0 | 2 | 0 |
 | [Utilities](#utilities) | 1 | 1 | 0 |
 | Upgrade | 1 | 0 | 0 |
 
 ### Finance
 
-Adds the Norwegian VAT code model and fields on journal lines, VAT entries, VAT Posting Setup and VAT Reporting Code. It adds proportional VAT deduction procedures in Gen. Jnl.-Post Line, VAT Statement changes, and a full SAF-T export and electronic VAT return stack of codeunits, enums and pages.
+Adds Norwegian VAT codes and numbers on journal lines, VAT entries, VAT posting setup and VAT reporting codes. Adds proportional deduction posting, SAF-T export with mapping and checks, and electronic VAT return submission. VAT Statement and VAT settlement handle non-deductible VAT.
 
-Why: Learn describes Norwegian VAT codes, proportional VAT, SAF-T files with version 1.20 and 1.30, and electronic VAT submission through ID-Porten.
+Why: Learn explains that VAT codes let users pick posting group information with one field, and that proportional VAT limits deduction to a percentage agreed with the tax authority.
 
-Objects: [table/325 "VAT Posting Setup"](../objects/table/325.md), [table/344 "VAT Reporting Code"](../objects/table/344.md), [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [table/81 "Gen. Journal Line"](../objects/table/81.md), [codeunit/10673 "Generate SAF-T File"](../objects/codeunit/10673-no.md) (own), [codeunit/10675 "SAF-T Export Mgt."](../objects/codeunit/10675-no.md) (own), [codeunit/10685 "Elec. VAT Submit Return"](../objects/codeunit/10685-no.md) (own), [report/12 "VAT Statement"](../objects/report/12.md).
+Objects: [table/81 "Gen. Journal Line"](../objects/table/81.md), [table/325 "VAT Posting Setup"](../objects/table/325.md), [table/344 "VAT Reporting Code"](../objects/table/344.md), [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [codeunit/10600 "Norwegian VAT Tools"](../objects/codeunit/10600-no.md) (own), [codeunit/10673 "Generate SAF-T File"](../objects/codeunit/10673-no.md) (own), [codeunit/10685 "Elec. VAT Submit Return"](../objects/codeunit/10685-no.md) (own), [report/12 "VAT Statement"](../objects/report/12.md).
 
-[All 129 objects of Finance in the diff](?ns=Finance#country-diff)
+[All 130 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Purchases
 
-Adds the remittance module for vendor payments: remittance accounts and agreements, payment orders, waiting journal, return files, suggestion and export reports. Vendor, Vendor Ledger Entry and Purchase Header get remittance, KID and payment type fields. Also adds local vendor reports.
+Adds the remittance module for electronic vendor payments: agreements, accounts, waiting journal, payment orders, export and return file import, with remittance, KID and recipient reference fields on vendor, ledger entry and purchase header. Includes local vendor reports.
 
-Why: Learn covers remittance setup, suggestions, export, return files, error codes and recipient reference codes.
+Why: Learn describes remittance and TelePay payments with return receipts and settlement returns.
 
-Objects: [table/23 "Vendor"](../objects/table/23.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md), [table/38 "Purchase Header"](../objects/table/38.md), [codeunit/15000002 "Remittance Tools"](../objects/codeunit/15000002-no.md) (own), [codeunit/15000031 "Export Remittance"](../objects/codeunit/15000031-no.md) (own), [report/15000001 "Suggest Remittance Payments"](../objects/report/15000001-no.md) (own), [page/15000005 "Waiting Journal"](../objects/page/15000005-no.md) (own), [page/15000007 "Remittance Agreement Card"](../objects/page/15000007-no.md) (own).
+Objects: [table/23 "Vendor"](../objects/table/23.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md), [codeunit/15000002 "Remittance Tools"](../objects/codeunit/15000002-no.md) (own), [codeunit/15000031 "Export Remittance"](../objects/codeunit/15000031-no.md) (own), [page/15000002 "Remittance Payment Order"](../objects/page/15000002-no.md) (own), [page/15000005 "Waiting Journal"](../objects/page/15000005-no.md) (own), [report/15000001 "Suggest Remittance Payments"](../objects/report/15000001-no.md) (own), [report/15000061 "Rem. Payment Order - Export"](../objects/report/15000061-no.md) (own).
 
 [All 54 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Sales
 
-Adds GLN, Account Code and E-Invoice fields to sales, reminder and finance charge documents, KID and EHF path settings on Sales & Receivables Setup, and PEPPOL changes for reminders. Adds recurring orders (recurring groups, repeating order to order) and local customer reports.
+Adds GLN, Account Code and E-Invoice fields to sales, reminder and finance charge documents, KID and giro settings on Sales & Receivables Setup, and PEPPOL extensions for reminders. Adds recurring sales orders with recurring groups and local customer reports.
 
-Why: Learn covers KID setup, EHF customer setup and recurring sales orders.
+Why: Learn covers KID numbers on sales documents, EHF customer setup and recurring orders from blanket orders.
 
-Objects: [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [table/36 "Sales Header"](../objects/table/36.md), [codeunit/1605 "PEPPOL Management"](../objects/codeunit/1605.md), [codeunit/1620 "PEPPOL Validation"](../objects/codeunit/1620.md), [codeunit/15000300 "Repeating Order to Order"](../objects/codeunit/15000300-no.md) (own), [table/15000300 "Recurring Group"](../objects/table/15000300-no.md) (own), [report/15000300 "Create Recurring Orders"](../objects/report/15000300-no.md) (own), [table/18 "Customer"](../objects/table/18.md).
+Objects: [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [table/36 "Sales Header"](../objects/table/36.md), [codeunit/1605 "PEPPOL Management"](../objects/codeunit/1605.md), [codeunit/1620 "PEPPOL Validation"](../objects/codeunit/1620.md), [table/15000300 "Recurring Group"](../objects/table/15000300-no.md) (own), [codeunit/15000300 "Repeating Order to Order"](../objects/codeunit/15000300-no.md) (own), [report/15000300 "Create Recurring Orders"](../objects/report/15000300-no.md) (own), [table/18 "Customer"](../objects/table/18.md).
 
 [All 51 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Service
 
-Adds Norwegian extensions to service headers, lines, archives and posted documents, plus service shipment, invoice and credit memo reports and event subscribers for e-invoice and print handling.
+Adds Norwegian extensions to service documents, archives and setup, with NO service invoice, credit memo and shipment reports and posting codeunits.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/10650 "Serv. Document Mgt. NO"](../objects/codeunit/10650-no.md) (own), [codeunit/10640 "Serv. Event Subscribers NO"](../objects/codeunit/10640-no.md) (own), [codeunit/10602 "Service Post Print NO"](../objects/codeunit/10602-no.md) (own), [tableextension/10602 "Service Header NO"](../objects/tableextension/10602-no.md) (own), [tableextension/10611 "Service Mgt. Setup NO"](../objects/tableextension/10611-no.md) (own), [report/10631 "Service - Invoice (NO)"](../objects/report/10631-no.md) (own), [report/10632 "Service - Credit Memo (NO)"](../objects/report/10632-no.md) (own), [report/10613 "Service - Shipment (NO)"](../objects/report/10613-no.md) (own).
+Objects: [codeunit/10602 "Service Post Print NO"](../objects/codeunit/10602-no.md) (own), [codeunit/10650 "Serv. Document Mgt. NO"](../objects/codeunit/10650-no.md) (own), [report/10631 "Service - Invoice (NO)"](../objects/report/10631-no.md) (own), [report/10632 "Service - Credit Memo (NO)"](../objects/report/10632-no.md) (own), [report/10613 "Service - Shipment (NO)"](../objects/report/10613-no.md) (own), [tableextension/10602 "Service Header NO"](../objects/tableextension/10602-no.md) (own), [tableextension/10611 "Service Mgt. Setup NO"](../objects/tableextension/10611-no.md) (own), [pageextension/10621 "Service Mgt. Setup NO"](../objects/pageextension/10621-no.md) (own).
 
 [All 36 objects of Service in the diff](?ns=Service#country-diff)
 
 ### EServices
 
-Adds EHF e-invoice check and export codeunits for sales and service invoices, credit memos, reminders and finance charge memos, with batch creation reports and export tables. Also holds OCR payment setup, import reports and the OCR test report.
+Adds EHF e-invoice checks and exports for sales and service invoices, credit memos, reminders and finance charge memos, with create-electronic-document reports. Also holds OCR setup and OCR payment import reports.
 
-Why: Learn describes EHF document creation and OCR payment import and setup. It notes that the EHF workflow is being superseded by the E-Documents framework.
+Why: Learn states that Norwegian companies send invoices and credit memos to the public sector in EHF/UBL format, and notes the legacy workflow is being superseded by E-Documents.
 
-Objects: [codeunit/10628 "E-Invoice Export Common"](../objects/codeunit/10628-no.md) (own), [codeunit/10629 "E-Invoice Check Common"](../objects/codeunit/10629-no.md) (own), [codeunit/10619 "E-Invoice Export Sales Invoice"](../objects/codeunit/10619-no.md) (own), [report/10640 "Create Electronic Invoices"](../objects/report/10640-no.md) (own), [report/10642 "Create Electronic Reminders"](../objects/report/10642-no.md) (own), [table/10604 "E-Invoice Export Header"](../objects/table/10604-no.md) (own), [table/15000100 "OCR Setup"](../objects/table/15000100-no.md) (own), [report/15000100 "OCR Journal - Test"](../objects/report/15000100-no.md) (own).
+Objects: [codeunit/10610 "E-Invoice Document Encode"](../objects/codeunit/10610-no.md) (own), [codeunit/10628 "E-Invoice Export Common"](../objects/codeunit/10628-no.md) (own), [codeunit/10629 "E-Invoice Check Common"](../objects/codeunit/10629-no.md) (own), [report/10640 "Create Electronic Invoices"](../objects/report/10640-no.md) (own), [report/10642 "Create Electronic Reminders"](../objects/report/10642-no.md) (own), [table/10604 "E-Invoice Export Header"](../objects/table/10604-no.md) (own), [table/15000100 "OCR Setup"](../objects/table/15000100-no.md) (own), [report/15000064 "OCR Payment - BBS"](../objects/report/15000064-no.md) (own).
 
 [All 35 objects of EServices in the diff](?ns=EServices#country-diff)
 
 ### Bank
 
-Extends SEPA credit transfer export with waiting journal handling and two new events. Adds regulatory reporting codes, threshold fields on bank export setup, and import of Pain002 and CAMT054 files.
+Changes SEPA credit transfer export to feed the remittance waiting journal, with events around journal field updates. Adds import of Pain002 and CAMT054 files and regulatory reporting codes with a threshold on bank export setup.
 
-Why: Learn covers remittance export through SEPA, Telepay and BBS.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/1221 "SEPA CT-Fill Export Buffer"](../objects/codeunit/1221.md), [table/1226 "Payment Export Data"](../objects/table/1226.md), [table/1200 "Bank Export/Import Setup"](../objects/table/1200.md), [codeunit/10636 "Import Pain002"](../objects/codeunit/10636-no.md) (own), [codeunit/10637 "Import CAMT054"](../objects/codeunit/10637-no.md) (own), [codeunit/10638 "Norge SEPA CC-Export File"](../objects/codeunit/10638-no.md) (own), [table/10607 "Regulatory Reporting Code"](../objects/table/10607-no.md) (own), [xmlport/1000 "SEPA CT pain.001.001.03"](../objects/xmlport/1000.md).
+Objects: [codeunit/1221 "SEPA CT-Fill Export Buffer"](../objects/codeunit/1221.md), [table/1226 "Payment Export Data"](../objects/table/1226.md), [table/1200 "Bank Export/Import Setup"](../objects/table/1200.md), [codeunit/10636 "Import Pain002"](../objects/codeunit/10636-no.md) (own), [codeunit/10637 "Import CAMT054"](../objects/codeunit/10637-no.md) (own), [table/10607 "Regulatory Reporting Code"](../objects/table/10607-no.md) (own), [xmlport/1000 "SEPA CT pain.001.001.03"](../objects/xmlport/1000.md), [xmlport/1001 "SEPA CT pain.001.001.09"](../objects/xmlport/1001.md).
 
 [All 14 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### Peppol
 
-Adds PEPPOL BIS 3.0 support for Norway: management, subscribers, install and upgrade codeunits, export codeunits for sales and service documents, XML ports and a format enum extension.
+Adds PEPPOL 3.0 Norwegian format with management, subscribers, payment and export codeunits for sales and service invoices and credit memos, plus xmlports and a format enum extension.
 
-Why: Learn describes PEPPOL BIS Billing 3.0 requirements for Norwegian electronic invoicing.
+Why: Learn mentions PEPPOL BIS Billing 3.0 requirements for Norwegian electronic invoicing.
 
-Objects: [codeunit/37350 "PEPPOL30 NO Management"](../objects/codeunit/37350-no.md) (own), [codeunit/37351 "PEPPOL30 NO Subscribers"](../objects/codeunit/37351-no.md) (own), [codeunit/37357 "Exp. Sales Inv. PEPPOL30 NO"](../objects/codeunit/37357-no.md) (own), [codeunit/37358 "Exp. Sales CrM. PEPPOL30 NO"](../objects/codeunit/37358-no.md) (own), [xmlport/37355 "Sales Invoice - PEPPOL30 NO"](../objects/xmlport/37355-no.md) (own), [xmlport/37356 "Sales Cr.Memo - PEPPOL30 NO"](../objects/xmlport/37356-no.md) (own), [enumextension/37350 "PEPPOL 3.0 Format NO"](../objects/enumextension/37350-no.md) (own).
+Objects: [codeunit/37350 "PEPPOL30 NO Management"](../objects/codeunit/37350-no.md) (own), [codeunit/37351 "PEPPOL30 NO Subscribers"](../objects/codeunit/37351-no.md) (own), [codeunit/37354 "PEPPOL30 NO Payment"](../objects/codeunit/37354-no.md) (own), [codeunit/37357 "Exp. Sales Inv. PEPPOL30 NO"](../objects/codeunit/37357-no.md) (own), [codeunit/37358 "Exp. Sales CrM. PEPPOL30 NO"](../objects/codeunit/37358-no.md) (own), [xmlport/37355 "Sales Invoice - PEPPOL30 NO"](../objects/xmlport/37355-no.md) (own), [xmlport/37356 "Sales Cr.Memo - PEPPOL30 NO"](../objects/xmlport/37356-no.md) (own), [enumextension/37350 "PEPPOL 3.0 Format NO"](../objects/enumextension/37350-no.md) (own).
 
 [All 12 objects of Peppol in the diff](?ns=Peppol#country-diff)
 
 ### Foundation
 
-Adds Enterpriseregister on Company Information, sales order print procedures in Document-Print, a Norwegian SEPA CT code in Company-Initialize, and SAF-T extensions on source codes and company contact.
+Adds enterprise register and related fields on Company Information, local sales order print procedures and report selection usage, Norwegian SEPA code initialization, and SAF-T fields on source codes and company contact.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/79 "Company Information"](../objects/table/79.md), [codeunit/229 "Document-Print"](../objects/codeunit/229.md), [codeunit/2 "Company-Initialize"](../objects/codeunit/2.md), [enum/77 "Report Selection Usage"](../objects/enum/77.md), [tableextension/10680 "SAF-T Source Code"](../objects/tableextension/10680-no.md) (own), [tableextension/10684 "SAF-T Company Contact"](../objects/tableextension/10684-no.md) (own).
+Objects: [table/79 "Company Information"](../objects/table/79.md), [codeunit/229 "Document-Print"](../objects/codeunit/229.md), [codeunit/2 "Company-Initialize"](../objects/codeunit/2.md), [enum/77 "Report Selection Usage"](../objects/enum/77.md), [tableextension/10680 "SAF-T Source Code"](../objects/tableextension/10680-no.md) (own), [tableextension/10684 "SAF-T Company Contact"](../objects/tableextension/10684-no.md) (own), [codeunit/10603 "Serv. Report Selection Mgt. NO"](../objects/codeunit/10603-no.md) (own).
 
 [All 9 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### Security
 
-Adds the Application always Allowed field on User Setup (and General Ledger Setup), electronic VAT OAuth 2.0 setup extensions, and changes to the LOCAL permission sets.
+Adds Application always Allowed on User Setup, extends LOCAL permission sets, and adds OAuth 2.0 setup extensions for electronic VAT.
 
-Why: Learn explains that these settings let users apply entries in closed VAT periods.
+Why: Learn explains this setting allows users to apply entries in closed VAT periods.
 
-Objects: [table/91 "User Setup"](../objects/table/91.md), [tableextension/10688 "Elec. VAT OAuth 2.0. Setup"](../objects/tableextension/10688-no.md) (own), [pageextension/10698 "Electronic VAT OAuth 2.0 Setup"](../objects/pageextension/10698-no.md) (own), [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md), [permissionset/1002 "LOCAL READ"](../objects/permissionset/1002.md).
+Objects: [table/91 "User Setup"](../objects/table/91.md), [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md), [permissionset/1002 "LOCAL READ"](../objects/permissionset/1002.md), [tableextension/10688 "Elec. VAT OAuth 2.0. Setup"](../objects/tableextension/10688-no.md) (own), [pageextension/10698 "Electronic VAT OAuth 2.0 Setup"](../objects/pageextension/10698-no.md) (own).
 
 [All 5 objects of Security in the diff](?ns=Security#country-diff)
 
 ### Payroll
 
-Adds payroll integration for importing payroll transactions into general journals, with journal page extensions and an import dimension codes setting.
+Adds payroll integration for importing payroll transactions into general journals, with an import dimension codes option and journal setup extensions.
 
-Why: Learn describes import from Huldt & Lillevik Lønn - Visma through the Payroll Data Import Definition (NO) extension.
+Why: Learn describes import from Huldt & Lillevik Lønn - Visma via the Payroll Data Import Definition (NO) extension.
 
 Objects: [codeunit/10609 "Payroll Integration (NO)"](../objects/codeunit/10609-no.md) (own), [pageextension/10609 "NO General Journal"](../objects/pageextension/10609-no.md) (own), [pageextension/10610 "NO General Journal Setup"](../objects/pageextension/10610-no.md) (own), [tableextension/10609 "ImportDimCodes"](../objects/tableextension/10609-no.md) (own).
 
 [All 4 objects of Payroll in the diff](?ns=Payroll#country-diff)
 
+### (no namespace)
+
+Holds the country upgrade tag definitions and a query for SAF-T G/L entries by transaction.
+
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
+
+Objects: [query/10670 "SAF-T G/L Entry By Trans."](../objects/query/10670-no.md) (own).
+
+[All 2 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
+
 ### Utilities
 
-Adds the DocumentTools codeunit and a SAF-T data classification procedure in Data Class. Eval. Data Country.
+Adds a document tools codeunit and SAF-T data classification in the country data classification codeunit.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -365,7 +375,7 @@ Objects: [codeunit/10601 "DocumentTools"](../objects/codeunit/10601-no.md) (own)
 
 ## Objects of its own
 
-280 objects only this country has.
+281 objects only this country has.
 
 - [codeunit/9997 "Upgrade Tag Def - Country"](../objects/codeunit/9997-no.md)
 - [codeunit/10600 "Norwegian VAT Tools"](../objects/codeunit/10600-no.md)
@@ -421,6 +431,7 @@ Objects: [codeunit/10601 "DocumentTools"](../objects/codeunit/10601-no.md) (own)
 - [codeunit/10690 "Elec. VAT Get Response"](../objects/codeunit/10690-no.md)
 - [codeunit/10691 "Elec. VAT Upgrade"](../objects/codeunit/10691-no.md)
 - [codeunit/10692 "Generate SAF-T 1.3 File"](../objects/codeunit/10692-no.md)
+- [codeunit/10695 "Generate SAF-T 1.4 File"](../objects/codeunit/10695-no.md)
 - [codeunit/37350 "PEPPOL30 NO Management"](../objects/codeunit/37350-no.md)
 - [codeunit/37351 "PEPPOL30 NO Subscribers"](../objects/codeunit/37351-no.md)
 - [codeunit/37352 "PEPPOL30 NO Install"](../objects/codeunit/37352-no.md)

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:08.544Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c26181c0d0f5111d008dddd20b171e326cef3a9
@@ -127,7 +127,7 @@ Add the field to `Cust. Sub. Contract Line`, `Billing Line`, `Sales Line` and `S
 - `OnBeforeInsertTempBillingLine`: copy the value from the billing line to the temporary line.
 - `OnBeforeInsertSalesLineFromContractLine`: copy it from the temporary line to the sales line.
 
-No `Modify` is needed, because each event runs before its insert. Credit memos follow the same path. Vendor contracts follow it with `OnBeforeInsertPurchaseLineFromContractLine`. Mirror the field on the posted tables as mirror sales fields on every TransferFields target describes. Header values follow their own path: see [carry customer contract header fields to contract invoices](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.md).
+No `Modify` is needed, because each event runs before its insert. Credit memos follow the same path. Vendor contracts follow it with `OnBeforeInsertPurchaseLineFromContractLine`. Mirror the field on the posted tables as mirror sales fields on every TransferFields target describes. Header values follow their own path: see [carry customer contract header fields to contract invoices](carry-customer-contract-header-fields-to-contract-invoices.md).
 
 The temporary line groups billing lines by subscription line and rebilling flag. `OnBeforeInsertTempBillingLine` runs only when a group is created, so the first grouped row supplies the custom value. If later rows can differ, define how to handle those differences instead of relying on the first row implicitly.
 
@@ -135,7 +135,7 @@ See sample: [`carry-contract-line-fields-to-billing-lines-and-contract-invoices.
 
 ## Anti Pattern
 
-Copy the value from the billing line to the sales line in `OnBeforeInsertSalesLineFromContractLine` without also filling the temporary line. Or look up `Billing Line` by the sales line's document number inside that event. The temporary line does not carry custom fields, and the billing line gets its `Document No.` only after the sales line is inserted. Either way the invoice line stays blank. Patching the sales line later with `Modify(true)` adds a write per line. It also runs into the app's change checks on contract invoices; see [contract invoice lines are locked once created](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.md).
+Copy the value from the billing line to the sales line in `OnBeforeInsertSalesLineFromContractLine` without also filling the temporary line. Or look up `Billing Line` by the sales line's document number inside that event. The temporary line does not carry custom fields, and the billing line gets its `Document No.` only after the sales line is inserted. Either way the invoice line stays blank. Patching the sales line later with `Modify(true)` adds a write per line. It also runs into the app's change checks on contract invoices; see [contract invoice lines are locked once created](contract-invoice-documents-are-locked-set-values-before-insert.md).
 
 See sample: [`carry-contract-line-fields-to-billing-lines-and-contract-invoices.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.bad.al).
 

@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:16.126Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 86e97470ae97f42fb67f1f09548ffd181ab75a3f
@@ -92,7 +92,7 @@ This is separate from the Allocation Account feature, which generates journal li
 
 ## Best Practice
 
-For a value that comes from the recurring line, set it in `OnPostAllocationsOnBeforeCopyFromGenJnlAlloc` from `AllocateGenJournalLine`. It then stays on the reused line for every allocation. For a value that differs per allocation, add the field to `Gen. Jnl. Allocation` and set it in `OnAfterCopyGenJnlLineFromGenJnlAllocation`. Assign it on every call, including blank values, so one allocation's value does not carry over to the next. From the journal line, the standard events take the value to the entries; see [carry general journal line fields to G/L, VAT and bank entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md).
+For a value that comes from the recurring line, set it in `OnPostAllocationsOnBeforeCopyFromGenJnlAlloc` from `AllocateGenJournalLine`. It then stays on the reused line for every allocation. For a value that differs per allocation, add the field to `Gen. Jnl. Allocation` and set it in `OnAfterCopyGenJnlLineFromGenJnlAllocation`. Assign it on every call, including blank values, so one allocation's value does not carry over to the next. From the journal line, the standard events take the value to the entries; see [carry general journal line fields to G/L, VAT and bank entries](carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md).
 
 See sample: [`carry-fields-through-recurring-journal-allocations.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-fields-through-recurring-journal-allocations.good.al).
 

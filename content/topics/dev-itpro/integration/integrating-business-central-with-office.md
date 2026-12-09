@@ -2,21 +2,21 @@
 id: topic/dev-itpro/integration/integrating-business-central-with-office
 type: topic
 title: Integrating Business Central with Office apps and Microsoft 365
-summary: "Integration of Business Central with Office apps and Microsoft 365: Excel, OneDrive, Outlook, Teams and Word. It answers questions about editing data in Excel, document sharing, the Outlook add-in, Teams cards and tabs, and Word report layouts and mail merge."
+summary: "Integration of Business Central with Microsoft 365 and Office apps: Excel, Word, OneDrive, Teams and the Outlook add-in. It answers questions about editing data in Excel, report layouts, document sharing, Teams customization and deploying the Outlook add-in."
 tier: official
 language: en
 system: integration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.881Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 16c031702173c5b588ea91d89164b84940b2bec7fad4fa21621f65932e03dea6
+  input_hash: e99f839b264d1a2d310907cbfda8dee4d20e83759a575f72230e6179910925a6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-tab-content
@@ -151,6 +151,7 @@ links:
   videos:
     - video/_OClSlushOU
   posts:
+    - post/yzhums-com/63730
     - post/yzhums-com/69433
   guidelines: []
   changes:
@@ -170,7 +171,7 @@ coverage:
   learn: 16
   code: 5
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 1480
@@ -184,27 +185,28 @@ narrative: generated
 
 # Integrating Business Central with Office apps and Microsoft 365
 
-> Integration of Business Central with Office apps and Microsoft 365: Excel, OneDrive, Outlook, Teams and Word. It answers questions about editing data in Excel, document sharing, the Outlook add-in, Teams cards and tabs, and Word report layouts and mail merge.
+> Integration of Business Central with Microsoft 365 and Office apps: Excel, Word, OneDrive, Teams and the Outlook add-in. It answers questions about editing data in Excel, report layouts, document sharing, Teams customization and deploying the Outlook add-in.
 
-Path: [Integration](../integration.md) > Integrating Business Central with Office apps and Microsoft 365 · tier official · system integration · narrative reviewed (checked by Opus)
+Path: [Integration](../integration.md) > Integrating Business Central with Office apps and Microsoft 365 · tier official · system integration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This area describes how Business Central works with Microsoft Office apps and Microsoft 365 services. An overview page covers the integration capabilities with Excel (Edit in Excel, Open in Excel, Excel report layouts), OneDrive, the Outlook add-in, SharePoint, Teams, Word and Microsoft Graph.
+This area covers how Business Central works with Office apps and Microsoft 365. The landing page lists the integration points: Excel, OneDrive, Outlook, SharePoint, Teams, Word and Microsoft Graph. They support data management and document processing.
 
-The section has one page of its own on the Outlook add-in and four subtopics: Excel, OneDrive, Teams and Word. The Outlook page covers contact insights, document view, email-based document linking and creating business documents. Admins can deploy the add-in organization-wide through centralized deployment, or users can install it themselves. The page also covers XML manifest installation.
+Outlook is covered by pages in this section. The Outlook add-in lets users see customer and vendor financial data and create business documents from within Outlook. Admins can deploy it to the whole organization through centralized deployment, or users can install it themselves.
 
-Start with the overview page to find the right integration, then go to the matching subtopic. Excel covers data editing, data import and report layouts. Word covers report layout content controls and mail merge templates. OneDrive covers admin setup and how developers extend document sharing. Teams is aimed at AL developers.
+The other products have their own subtopics. Excel covers editing list data, controlling Edit in Excel, importing data and Excel report layouts. Word covers report layouts with content controls and mail merge templates. OneDrive covers admin setup and the Document Sharing module for developers. Teams is mostly developer-focused, with cards, tabs, session detection and FAQs. Start with the landing page for an overview, then go to the subtopic for the product you need.
 
 ## Key points
 
-- The Outlook add-in shows customer and vendor financial data and lets users create business documents from Outlook.
-- Admins can deploy the Outlook add-in organization-wide through centralized deployment, or users can install it themselves. XML manifest installation is also covered.
-- Excel integration covers viewing and editing list data, controlling the Edit in Excel action, importing business data and building Excel report layouts.
-- OneDrive integration covers cloud storage and file sharing, with admin setup and developer extension through the Document Sharing module.
-- Teams integration for AL developers covers cards, card details, tabs, customizing cards with the Brick field group and AL events, and detecting Teams sessions.
-- Teams FAQs address link unfurling, stage view, licensing and permissions.
-- Word integration maps report data fields to content controls in report layouts and uses Word templates for mail merge with contacts, customers and vendors.
+- The integration points listed are Excel, OneDrive, Outlook, SharePoint, Teams, Word and Microsoft Graph.
+- The Outlook add-in shows customer and vendor financial data and lets users create business documents in Outlook.
+- Admins can deploy the Outlook add-in organization-wide through centralized deployment. Users can also install it themselves from an XML manifest.
+- Excel integration includes Edit in Excel and Open in Excel, control over the Edit in Excel action, data import and Excel report layouts.
+- Word integration maps report data fields to content controls in layouts. It also supports Word templates for mail merge with contacts, customers and vendors.
+- OneDrive for Business integration is set up by admins. Developers extend document sharing with the Document Sharing module.
+- Teams coverage is developer-focused: customizing cards and card fields, creating tabs through the Graph API and detecting Teams sessions in AL.
+- Teams FAQs cover link unfurling, licensing and permissions.
 
 ## Subtopics
 
@@ -224,6 +226,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#8742 Enhance SharePoint error handling and add tests](../../../changes/bcapps/8742.md) (code change): "SharePoint error handling and add tests"
 - [#9454 Fix site scoped contextinfo](../../../changes/bcapps/9454.md) (code change): "SharePoint request-digest calls now correctly target site-scoped URLs"
+- [Dynamics 365 Business Central Blog Series: Preview files directly in the web client](../../../posts/yzhums-com/63730.md) (community post): "preview various file types PDF, images, Word, Excel, PowerPoint, video directly in the Business Central web client"
 - [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../posts/yzhums-com/69433.md) (community post): "Open in Excel action lets users view and edit Business Central records in Excel."
 - [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../videos/_OClSlushOU.md) (video): "Work Seamlessly with Microsoft Outlook, Excel, and Teams"
 

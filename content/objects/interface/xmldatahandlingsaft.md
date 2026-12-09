@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fd3df27eb56cc6ff9347be10ac26743f4bab8c1831fe5e9cb3c3fdac523e6079
+  input_hash: cd4fcff4a573b0018dbdfd3b183877e29275c63ea31efe7066ba2c18e15a7e2e
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al
     title: src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al (releases/29.x)
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/14860
 object_type: interface
 object_id: null
 name: XmlDataHandlingSAFT
@@ -76,7 +78,7 @@ relations:
 
 > Interface "XmlDataHandlingSAFT" in SAF-T. 8 public procedures. Introduced in BC29, still in BC30.
 
-SAF-T · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al) · facts from BC29
+SAF-T · BC29-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -94,6 +96,10 @@ SAF-T · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blo
 - [Codeunit 13689 "Xml Data Handling SAF-T DK"](../codeunit/13689.md)
 - [Codeunit 5282 "Xml Data Handling SAF-T"](../codeunit/5282.md)
 - [Enum 5280 "SAF-T Modification"](../enum/5280.md)
+
+## Recent changes
+
+- 2026-12-08 [#14860 [DK] Support SAF-T Financial format version 2.1](../../changes/bcapps/14860.md) (main, BC30, feature)
 
 ## Across versions
 

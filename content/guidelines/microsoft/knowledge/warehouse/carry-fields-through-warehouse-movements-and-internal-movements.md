@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:06.016Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4c31e063f228f63aa37dbe9a1be68eaf0ba1f989
@@ -129,7 +129,7 @@ Decide which movement documents the feature covers. For each one, add the field 
 - Internal movements: subscribe to `OnCreateInvtMvntWithoutSourceOnAfterTransferFields` on `"Create Inventory Pick/Movement"`.
 - Movement worksheets: subscribe to `OnAfterTransferFromMovWkshLine` on `Warehouse Activity Line`.
 
-Registration then copies the value by `TransferFields`. For warehouse entries, copy it to the warehouse journal line in `OnBeforeWhseJnlRegisterLine`; see [carry fields to warehouse picks, put-aways and registered activities](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-to-warehouse-picks-put-aways-and-registered-activities.md). Use the activity type, not the location, to choose which registered table a report or page reads.
+Registration then copies the value by `TransferFields`. For warehouse entries, copy it to the warehouse journal line in `OnBeforeWhseJnlRegisterLine`; see [carry fields to warehouse picks, put-aways and registered activities](carry-fields-to-warehouse-picks-put-aways-and-registered-activities.md). Use the activity type, not the location, to choose which registered table a report or page reads.
 
 See sample: [`carry-fields-through-warehouse-movements-and-internal-movements.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-through-warehouse-movements-and-internal-movements.good.al).
 

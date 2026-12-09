@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:33.340Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 08ea1de9253a4e544b0c36f17f3b88ed57879d80
@@ -133,7 +133,7 @@ Copy routing or production order values at the make-order step, where every path
 
 Then read the routing line with `Get(Status::Released, "Prod. Order No.", "Routing Reference No.", "Routing No.", "Operation No.")` from the requisition line, as `TransferFromReqLineToPurchLine` does. Set the purchase line field before the insert. The Subcontracting app uses the same event for its own price logic.
 
-Add the field to `Requisition Line` too only if planners must see it in the worksheet. Fill it from `OnAfterTransferProdOrderRoutingLine` on the report your version uses, and remember the direct path does not fill it. Routing lines get their own fields from the master routing; see [copy routing line fields on the refresh and planning paths](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/copy-routing-line-fields-on-refresh-and-planning-paths.md).
+Add the field to `Requisition Line` too only if planners must see it in the worksheet. Fill it from `OnAfterTransferProdOrderRoutingLine` on the report your version uses, and remember the direct path does not fill it. Routing lines get their own fields from the master routing; see [copy routing line fields on the refresh and planning paths](copy-routing-line-fields-on-refresh-and-planning-paths.md).
 
 See sample: [`carry-routing-fields-to-subcontracting-purchase-lines.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-routing-fields-to-subcontracting-purchase-lines.good.al).
 

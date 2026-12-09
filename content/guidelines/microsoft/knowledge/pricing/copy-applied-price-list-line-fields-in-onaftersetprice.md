@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:19.537Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6df71f3d8cf220d6ee68b69b4dcd6faaa1f738e7
@@ -122,7 +122,7 @@ The event needs guards. It runs once for `AmountType` `Discount` and once for `P
 
 ## Best Practice
 
-Add the field to `Price List Line` and to the document line, and copy it in `OnAfterSetPrice`. Copy only for the amount type the field belongs to, check `PriceListLine."Price Type"` on documents that compute costs too, and decide what a fallback line (`IsRealLine` false) means. Usually it means "clear the value", because the price no longer comes from a price list. Add the same field with the same number to `Price Worksheet Line`, so the worksheet keeps it; see [price worksheet and copy lines carry custom fields](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md).
+Add the field to `Price List Line` and to the document line, and copy it in `OnAfterSetPrice`. Copy only for the amount type the field belongs to, check `PriceListLine."Price Type"` on documents that compute costs too, and decide what a fallback line (`IsRealLine` false) means. Usually it means "clear the value", because the price no longer comes from a price list. Add the same field with the same number to `Price Worksheet Line`, so the worksheet keeps it; see [price worksheet and copy lines carry custom fields](price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md).
 
 See sample: [`copy-applied-price-list-line-fields-in-onaftersetprice.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/copy-applied-price-list-line-fields-in-onaftersetprice.good.al).
 

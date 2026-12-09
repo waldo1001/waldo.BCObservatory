@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:30.515Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0327558bed1f88d92c3751b90d1db8ba98dddf5f
@@ -120,7 +120,7 @@ Extend `"E-Document Format"` with a value whose `Implementation` binds `"E-Docum
 
 In `Create`, read the data from the `SourceDocumentHeader` and `SourceDocumentLines` record refs passed in. They hold the mapped values, and `RecordRef.Copy` carries extension fields too. Branch on `EDocument."Document Type"` and log unsupported types with `"E-Document Error Helper".LogSimpleErrorMessage`. Implement `CreateBatch` too, even if it only logs an error, because the interface requires it.
 
-Put rules that must stop posting in `Check`. Errors in `Create` do not stop posting; see [e-document creation runs after the posting commit](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md).
+Put rules that must stop posting in `Check`. Errors in `Create` do not stop posting; see [e-document creation runs after the posting commit](e-document-creation-runs-after-the-posting-commit.md).
 
 Tell the setup or the install code to add the outgoing document types to the service's supported types.
 

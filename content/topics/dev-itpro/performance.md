@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -80,8 +80,6 @@ links:
   topics: []
   localizations: []
   videos:
-    - video/1x3QyBX3swg
-    - video/D7GxnNiGQ14
     - video/LW2JNV01sJo
     - video/snVsG69X-kw
     - video/XcQFvNnKpxk
@@ -92,14 +90,14 @@ links:
     - post/demiliani-com/17552
     - post/duiliotacconi-com/1457
     - post/duiliotacconi-com/1624
+    - post/duiliotacconi-com/1983
     - post/duiliotacconi-com/2001
-    - post/duiliotacconi-com/2238
-    - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
-    - post/waldo-be/318212
+    - post/duiliotacconi-com/2074
+    - post/waldo-be/317739
     - post/yzhums-com/77070
   guidelines: []
   changes:
-    - change/al-go/2229
+    - change/al-go/2444
     - change/bcapps/13952
     - change/bcapps/13953
 learn_toc_path:
@@ -110,7 +108,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 5
+  video: 3
   blog: 11
   guideline: 0
 bc_forms: []
@@ -140,22 +138,20 @@ Path: Performance · tier official · system platform · no narrative yet
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2229 Surface empty BCPT results as a warning instead of silent success](../../changes/al-go/2229.md) (code change): "BCPT performance tests produce a results file with no entries"
+- [#2444 Implement retry logic for GitHub App token requests to handle transient errors](../../changes/al-go/2444.md) (code change): "Implement retry logic for GitHub App token requests to handle transient errors"
 - [#13952 Add key on Email Message Attachment Data to speed up email deletion](../../changes/bcapps/13952.md) (code change): "database key is added on the Data field to significantly improve performance"
 - [#13953 Add key on Email Message Attachment Data to speed up email deletion (backport to releases/29.x)](../../changes/bcapps/13953.md) (code change): "Speeds up email deletion on large tenants"
 - [Dynamics 365 Business Central UI performance: what about the browser and the local machine?](../../posts/demiliani-com/13096.md) (community post): "Business Central UI performance depends on network latency, browser capabilities, and local machine hardware"
-- [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "Understanding wait categories, task counts, wait times, signal waits helps identify performance bottlenecks"
-- [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../posts/demiliani-com/13369.md) (community post): "New deviceHardware telemetry node contains CPU cores, memory, network downlink speed and round-trip time"
+- [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "Understanding wait categories helps identify performance bottlenecks like CPU pressure, lock contention, or I/O delays"
+- [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../posts/demiliani-com/13369.md) (community post): "These metrics help diagnose whether slow page performance is caused by client infrastructure issues"
 - [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../../posts/demiliani-com/17552.md) (community post): "It helps with performance testing, Performance Toolkit and Cloud Migration"
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Dynamics 365 Business Central 2025 Wave 2. What’s New in Performance.](../../posts/duiliotacconi-com/1624.md) (community post): "performance gains are cumulative across versions"
+- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../posts/duiliotacconi-com/1983.md) (community post): "enable or disable database indexes directly in the UI"
 - [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2001.md) (community post): "disable and enable indexes on demand, allowing organizations to improve write performance"
-- [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../posts/duiliotacconi-com/2238.md) (community post): "Storing large BLOB objects in the database instead of external storage dramatically slows upgrades"
-- [Planning Table Indexes for the Best Performance](../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "justify each index by confirming it's actually needed and used"
-- [Troubleshooting Series – Ep3 – Missing Indexes](../../posts/waldo-be/318212.md) (community post): "careful analysis using telemetry to track missing indexes over time"
+- [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2074.md) (community post): "can be traced through RT0005 to find the offending AL session and method"
+- [Troubleshooting Series – Ep2 – Admin Center – Sessions](../../posts/waldo-be/317739.md) (community post): "to improve system performance and resolve resource issues"
 - [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../../posts/yzhums-com/77070.md) (community post): "Enables more accurate performance testing using the Performance Toolkit"
-- [Microsoft presents: Index management](../../videos/1x3QyBX3swg.md) (video): "index management; sql server indexes; storage optimization; index usage statistics"
-- [20260223 - If You Can’t Make It Fast, Make It Feel Fast](../../videos/D7GxnNiGQ14.md) (video): "If You Can't Make It Fast, Make It Feel Fast"
 - [Meet the OptimAL Performance Initiative](../../videos/LW2JNV01sJo.md) (video): "performance optimization; continuous improvement; proactive management; code modernization"
 - [Business Central Under the Hood episode 3: How Many Users Can Business Central Handle in the Cloud?](../../videos/snVsG69X-kw.md) (video): "User scalability in Business Central cloud"
 - [What's New: Performance Testing before Go-Live with Performance Toolkit (2023 release wave 2)](../../videos/XcQFvNnKpxk.md) (video): "Performance Testing before Go-Live with Performance Toolkit"

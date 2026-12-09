@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:14:57.298Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f74f46f77dd1d1704a4cb2a6c80675fc40a5c3ce
@@ -86,7 +86,7 @@ Standalone item reclassification journals and bin movements are legitimate separ
 
 See sample: [`post-transfers-through-shipment-and-receipt-codeunits.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/post-transfers-through-shipment-and-receipt-codeunits.good.al).
 
-To design a feature that carries its own data through this process, see [carry transfer line fields to the item ledger through the posting codeunits](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-transfer-line-fields-to-item-ledger.md) and [posted transfer documents copy fields one by one, not by field number](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/posted-transfer-documents-copy-fields-one-by-one.md).
+To design a feature that carries its own data through this process, see [carry transfer line fields to the item ledger through the posting codeunits](../warehouse/carry-transfer-line-fields-to-item-ledger.md) and [posted transfer documents copy fields one by one, not by field number](../warehouse/posted-transfer-documents-copy-fields-one-by-one.md).
 
 ## Anti Pattern
 

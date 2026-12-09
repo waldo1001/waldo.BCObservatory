@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -289,7 +289,6 @@ links:
     - video/WU2fLjIQSuU
   posts:
     - post/demiliani-com/12116
-    - post/demiliani-com/12123
     - post/demiliani-com/12422
   guidelines: []
   changes:
@@ -318,7 +317,7 @@ coverage:
   learn: 35
   code: 0
   video: 6
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms:
   - 149000
@@ -388,7 +387,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#177 Add retention policy knowledge to the privacy domain](../../../changes/bcquality/177.md) (code change): "Added guidance to the privacy domain in BCQuality about registering extension-owned tables"
 - [#93 Fix lifecycle compatibility guidance](../../../changes/bcquality/93.md) (code change): "Knowledge articles and samples on error handling, events, interfaces, upgrade, testing, web services"
 - [Dynamics 365 Business Central: automatic PTE unpublishing after update.](../../../posts/demiliani-com/12116.md) (community post): "automatically unpublishes PTE versions that are no longer installed"
-- [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "extensions must be compiled with .NET Standard assemblies when published to service tiers"
 - [Dynamics 365 Business Central on-premises: accessing embedded in-app resources from runtime packages.](../../../posts/demiliani-com/12422.md) (community post): "Extensions can declare resource folders using the resourceFolders property"
 - [AL Go for GitHub February Office Hour](../../../videos/dSPRY1_f1S0.md) (video): "Private repository support in AL-Go"
 - [What happens if you install all the apps in Business Central?](../../../videos/FzsedSHN6iA.md) (video): "extension behavior; obsolete events; license validation; global triggers"

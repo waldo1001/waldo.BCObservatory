@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:10.486Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 5888b8c5cfaff65209a1cd1b665cd76e856b2e83
@@ -166,7 +166,7 @@ See sample: [`carry-usage-data-values-to-contract-invoices-through-usage-data-bi
 
 ## Anti Pattern
 
-Give the field the same number on `Usage Data Generic Import` and `Usage Data Billing` and expect it to be copied. Nothing copies by field number in this path. Or assign the value in `OnAfterCreateUsageDataBillingFromTempSubscriptionLine`, where the row is already inserted, without `Modify`. Reading the usage rows by the sales line's `Document No.` in the pre-insert event finds nothing, because the link is written after the insert. Changing the invoice line afterwards runs into the locks described in [contract invoices are locked once created](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.md).
+Give the field the same number on `Usage Data Generic Import` and `Usage Data Billing` and expect it to be copied. Nothing copies by field number in this path. Or assign the value in `OnAfterCreateUsageDataBillingFromTempSubscriptionLine`, where the row is already inserted, without `Modify`. Reading the usage rows by the sales line's `Document No.` in the pre-insert event finds nothing, because the link is written after the insert. Changing the invoice line afterwards runs into the locks described in [contract invoices are locked once created](contract-invoice-documents-are-locked-set-values-before-insert.md).
 
 See sample: [`carry-usage-data-values-to-contract-invoices-through-usage-data-billing.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.bad.al).
 

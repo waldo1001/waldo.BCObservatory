@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,6 +99,7 @@ links:
     - topic/business-central/analytics-business-intelligence-and-repo
   localizations: []
   videos:
+    - video/F_pssS0FtUc
     - video/z7UTBiCNOo8
   posts:
     - post/yzhums-com/76763
@@ -112,7 +113,7 @@ children: []
 coverage:
   learn: 8
   code: 9
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -173,6 +174,7 @@ Start with the overview page, then "Run and Print Reports". Move to layouts, sav
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: How to quickly copy a report layout (Create a copy of the selected layout)](../../../posts/yzhums-com/76763.md) (community post): "Users can quickly copy an existing layout by selecting it, toggling 'Save Changes to Copy'"
+- [Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data](../../../videos/F_pssS0FtUc.md) (video): "power bi reporting; go-live optimization; user acceptance testing"
 - [What's Cooking in Business Central: Excel Reports that Become Generally Available](../../../videos/z7UTBiCNOo8.md) (video): "Report Customization in Excel; Slicer Controls for Report Filtering"
 
 ## Business Central pages and reports

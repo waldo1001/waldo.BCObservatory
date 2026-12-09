@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -294,6 +294,7 @@ links:
     - post/aardvarklabs-blog/1756
     - post/aardvarklabs-blog/2063
     - post/aardvarklabs-blog/2936
+    - post/aardvarklabs-blog/3837
     - post/demiliani-com/12439
     - post/gerardorenteria-blog/14993
     - post/yzhums-com/25134
@@ -310,6 +311,7 @@ links:
     - post/yzhums-com/75931
   guidelines: []
   changes:
+    - change/bcapps/10134
     - change/bcapps/10377
     - change/bcapps/11901
     - change/bcapps/11920
@@ -329,7 +331,7 @@ coverage:
   learn: 33
   code: 0
   video: 0
-  blog: 17
+  blog: 18
   guideline: 0
 bc_forms: []
 member_hash: 181f7afb514c5280b30dcfe6b295f39a7433117d6ea6eddd11fd76cbbb17916a
@@ -420,6 +422,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10134 [Bug 646487] Composite layout: focus fix, body-layout gating, and setup UI](../../../../../changes/bcapps/10134.md) (code change): "Theme and header/footer assignment is limited to body layouts in the UI"
 - [#10377 [Main][ALL-E] Sales Price from customer card and Purcase Price from vendor card is showing "All Customers/All Vendors" as header instead of the specific customer/vendor informationInitial commit](../../../../../changes/bcapps/10377.md) (code change): "Price List Lines page now displays the correct customer or vendor name"
 - [#11901 Fix expense policy category mode](../../../../../changes/bcapps/11901.md) (code change): "The category field is locked when the Expense Policies page is opened"
 - [#11920 Add title to field monitoring feature pages](../../../../../changes/bcapps/11920.md) (code change): "Field Monitoring Setup, Monitored Field Log Entries and Monitored Fields Worksheet pages now have a title"
@@ -430,6 +433,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Effortless Layout Editing in Business Central](../../../../../posts/aardvarklabs-blog/1756.md) (community post): "Pressing F6 in VS Code starts Business Central in Designer Mode"
 - [Understanding User Control Host in Business Central](../../../../../posts/aardvarklabs-blog/2063.md) (community post): "User Control Host is a simplified page type that requires no source table"
 - [Integrating Analysis Views in Business Central Extensions](../../../../../posts/aardvarklabs-blog/2936.md) (community post): "AL runtime 17.0 adds an analysisviews section to pages and page extensions"
+- [Background Page Tasks in Business Central Explained](../../../../../posts/aardvarklabs-blog/3837.md) (community post): "OnPageBackgroundTaskCompleted fires for any completed page background task"
 - [Dynamics 365 Business Central: controlling the Summary system part.](../../../../../posts/demiliani-com/12439.md) (community post): "Developers can control the Summary part using the DefaultSummaryPart identifier on Card, Document, and ListPlus pages"
 - [🧭 Page Explorer for Business Central: everything a page hides, in plain sight](../../../../../posts/gerardorenteria-blog/14993.md) (community post): "It uses the native Page Summary Provider codeunit to parse page metadata"
 - [Dynamics 365 Business Central: How to note the records that the user has selected on the Subpage/Lines (Page.SetSelectionFilter in part)](../../../../../posts/yzhums-com/25134.md) (community post): "Page.SetSelectionFilter gets user-selected records and applies a 'marked only' filter"

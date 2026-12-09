@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/12296",
+  "input_hash": "807fb34889612385baeaec7b7c0dcabbcf141e8e55b139e5c3f23b3ca8939c75",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:26.272Z",
+  "issues": [
+    "Page matches description: restores bill-to customer blocked check on Job and Job Task with tests; risk scope taken from description."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019335,
+    "changes_in_call": 6
+  }
+}

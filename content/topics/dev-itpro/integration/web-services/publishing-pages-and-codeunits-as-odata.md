@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.157Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,7 +70,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/10992
-    - change/bcapps/11342
 learn_toc_path:
   - Integration
   - Web services
@@ -129,6 +128,5 @@ Start with the publishing page to understand the endpoints. Then read the UI han
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10992 [Extensibility Request] issue 30420: add service post and send events](../../../../changes/bcapps/10992.md) (code change): "extension points that allow integrations to support additional service"
-- [#11342 [29.x][ALL-E] Document Type is Quote in Document Attachment table (1173) after posting a Sales Invoice with attachmentsIntial Commit](../../../../changes/bcapps/11342.md) (code change): "Document attachments transferred after posting a sales invoice"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

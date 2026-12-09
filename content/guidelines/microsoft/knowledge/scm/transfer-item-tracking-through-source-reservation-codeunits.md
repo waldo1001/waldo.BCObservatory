@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:02.228Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 719a9d776bf3db31ae2a1d55e8420468639672b6
@@ -91,7 +91,7 @@ The caller still owns document conversion and destination-line preparation; this
 
 See sample: [`transfer-item-tracking-through-source-reservation-codeunits.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.good.al).
 
-To design a feature that carries its own data through this process, see [assign lot and serial tracking from code through Create Reserv. Entry](../inventory/assign-lot-and-serial-tracking-from-code-through-create-reserv-entry.md) and [lot and serial on warehouse picks come from warehouse tracking and reach warehouse entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
+To design a feature that carries its own data through this process, see [assign lot and serial tracking from code through Create Reserv. Entry](../inventory/assign-lot-and-serial-tracking-from-code-through-create-reserv-entry.md) and [lot and serial on warehouse picks come from warehouse tracking and reach warehouse entries](../warehouse/lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
 
 ## Anti Pattern
 

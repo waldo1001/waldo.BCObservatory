@@ -1,37 +1,37 @@
 {
   "hub_id": "topic/dev-itpro/development",
-  "input_hash": "29e93762721cb903a470db28f73f4f1fe62d9841534ce6a7100f0ee02275744f",
-  "summary": "Development for Business Central covers AL extension development: setting up VS Code, the AL language, extensibility, data analytics, best practices, extension lifecycle, AL-Go for GitHub DevOps, and troubleshooting. It helps an agent route questions on building, extending, deploying and diagnosing extensions.",
-  "overview": "Development is the entry point for building Business Central extensions in AL with Visual Studio Code. Its own pages give the basics: an overview of the AL language reference (data types, methods, properties, triggers, diagnostics, code analyzers), an introduction to developing extensions in AL (tables, pages, codeunits, reports, table and page extensions), and an overview of AL-Go for GitHub, which supplies templates and actions for CI/CD, automated testing and version control.\n\nThe subtopics split the work by stage. Get started and Development environment cover setup, first extension, compiling, publishing, debugging, testing and sandboxes. Programming in the AL language and The AL programming language cover syntax, data, pages, reports, events, security, APIs and code analysis. Extensibility, Data analytics and reporting, and System and application reference documentation cover how to change or analyze application behavior and how the application is layered.\n\nRules, guidelines, and best practices, Extension lifecycle and Troubleshooting cover quality and operations: deprecation, performance, Marketplace validation, deployment, updates, hotfixes, and diagnosing errors with debugging, profiling and telemetry. New developers should start with Get started, then Development environment, and move to the AL language and Extensibility pages as needed.",
+  "input_hash": "a660e34c120d43aed2d98044453279b95a1fd666f7398eec57ccd93262de9a59",
+  "summary": "Development in Business Central covers building extensions in AL with Visual Studio Code: setup, the AL language, extensibility, data analytics, lifecycle, best practices, AL-Go for GitHub and troubleshooting. It answers how-to, syntax, design, deployment and diagnostic questions for AL developers.",
+  "overview": "Development in Business Central centers on AL, the language used to build extensions with Visual Studio Code. The section's own pages introduce extension development (tables, pages, codeunits and reports that can be created or extended), the AL Language reference (data types, methods, properties, triggers, diagnostics, code analyzers), and AL-Go for GitHub, which provides templates and actions for DevOps.\n\nThe subtopics follow a typical path. Get started and Development environment cover setup, a first extension, projects, sandboxes, compiling, debugging and testing. Programming in the AL language and The AL programming language cover syntax, objects and code structure. Extensibility explains how to extend base behavior without changing base code. Data analytics and reporting, and System and application reference documentation, cover specific areas.\n\nFor shipping and maintaining code, Rules, guidelines, and best practices, Extension lifecycle and Troubleshooting apply. New developers should start with Get started, then the Development environment. Experienced developers can go straight to the language reference, Extensibility or Troubleshooting.",
   "key_points": [
-    "Own pages: AL language reference overview, Developing extensions in AL, and Overview of AL-Go.",
-    "Get started covers VS Code and the AL Language extension, a first extension, editor tools such as the Designer, telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation.",
-    "Development environment covers projects and workspaces, compiling, publishing, debugging, testing, sandboxes and app manifests.",
-    "Programming in the AL language is the largest area (340 pages): syntax, tables, pages, reports, events, error handling, security, background tasks, APIs and external services.",
-    "Extensibility explains extending tables, pages, reports, enums and permission sets, using events, building client add-ins, and requesting extensibility points.",
-    "Data analytics and reporting covers data analysis mode, Excel report layouts, Power BI embedding, and queries as datasets or OData web services.",
-    "AL-Go for GitHub provides templates and actions for CI/CD, automated testing and version control, for per-tenant extensions or Marketplace apps.",
-    "Extension lifecycle covers extension types and scopes (global, per-tenant, DEV), deployment, updates, hotfixes, migration and deprecation; Troubleshooting covers debugging, profiling, Application Insights telemetry and TSGs."
+    "Extensions are written in AL with Visual Studio Code and the AL Language extension, and can create or extend tables, pages, codeunits and reports.",
+    "Get started covers a first extension, editor tools such as the Designer, telemetry, translations, runtime packages, ALTool and AppSource publishing and validation.",
+    "The Development environment covers app.json settings, sandboxes, debugging, profiling and automated tests.",
+    "The language sections cover syntax, variables and types, object types, preprocessor directives, error handling, events, APIs and code analysis.",
+    "Extensibility covers extending tables, pages, reports, enums and permission sets, events, client add-ins and requesting extensibility points.",
+    "Data analytics covers data analysis mode, Excel report layouts, Power BI embedding, and queries as datasets or OData web services.",
+    "AL-Go for GitHub offers templates and actions for CI/CD, automated testing and version control for per-tenant extensions or Marketplace apps.",
+    "Best practices, extension lifecycle and troubleshooting pages cover deprecation, deployment, hotfixing, telemetry in Application Insights and troubleshooting guides."
   ],
   "members_used": 3,
   "subtopics_used": 10,
   "prompt_version": 1,
-  "at": "2026-12-07T00:55:19.336Z",
+  "at": "2026-12-09T01:04:41.766Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.019095
+    "cost_usd": 0.017913
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-07T00:55:29.081Z",
+    "at": "2026-12-09T01:04:53.407Z",
     "verdict": "approve",
     "issues": [
-      "The overview's advice that new developers start with Get started, then Development environment, is inferred from the subtopic summaries, not stated in any source. It is reasonable and harmless.",
-      "No key point covers the System and application reference documentation subtopic (the System Application and Business Foundation layers, and contributing to the BCApps repository). The overview mentions it only briefly."
+      "Minor: the overview says System and application reference documentation covers 'specific areas', which is vague. The source says it describes the layered architecture (System Application, which is ERP agnostic, and Business Foundation, which is ERP related) and how to contribute System Application modules in the BCApps repository. One short clause or key point would make this more useful.",
+      "Minor: the advice on where new and experienced developers should start is a reasonable inference from the subtopic structure, but no source states it directly."
     ],
-    "input_hash": "29e93762721cb903a470db28f73f4f1fe62d9841534ce6a7100f0ee02275744f",
-    "cost_usd": 0.050544000000000006
+    "input_hash": "a660e34c120d43aed2d98044453279b95a1fd666f7398eec57ccd93262de9a59",
+    "cost_usd": 0.0441178
   }
 }

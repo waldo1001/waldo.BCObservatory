@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.848Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -170,8 +170,6 @@ links:
     - post/wingate365-com/https-blog-wingate365-com-2025-08-dynamicsminds-2025-portoroz-slovenia-html--fc223b1359
   guidelines: []
   changes:
-    - change/al-go/2346
-    - change/bcapps/10295
     - change/bcapps/12947
     - change/bcapps/13692
 learn_toc_path:
@@ -236,8 +234,6 @@ A separate page covers Power Pages on virtual tables (preview), which lets unlic
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2346 Pin all actions that are not currently pinned](../../../changes/al-go/2346.md) (code change): "Unpinned action references are pinned in Power Platform action.yaml files"
-- [#10295 #10288 - Always load attachments](../../../changes/bcapps/10295.md) (code change): "Email retrieval from Outlook now processes inline attachments"
 - [#12947 [MCP] Provide environment and company descriptions to the platform](../../../changes/bcapps/12947.md) (code change): "The MCP server's list_companies tool can then return company descriptions"
 - [#13692 Fix SharePoint REST upload 404 caused by trailing slash in parent folder](../../../changes/bcapps/13692.md) (code change): "SharePoint REST upload 404 caused by trailing slash"
 - [DynamicsMinds 2025 - PortoroÅ¾, Slovenia](../../../posts/wingate365-com/https-blog-wingate365-com-2025-08-dynamicsminds-2025-portoroz-slovenia-html--fc223b1359.md) (community post): "BC to PP integration talk compared lo-code, Virtual Tables, BC Data Sync and API calls"

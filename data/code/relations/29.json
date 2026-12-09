@@ -2,12 +2,12 @@
   "inputs": [
     7,
     [
-      "ee4078bb1161a7390af4829a515897c475d21d69",
+      "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
       "5",
       9478,
-      "ee4078bb1161a7390af4829a515897c475d21d69",
+      "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
       "5",
-      7092
+      7095
     ]
   ],
   "schema": "al-relations@1",
@@ -19850,6 +19850,11 @@
     },
     {
       "s": "page/7431",
+      "t": "page/7453",
+      "k": "card_page"
+    },
+    {
+      "s": "page/7431",
       "t": "table/7421",
       "k": "source_table"
     },
@@ -19960,6 +19965,11 @@
     },
     {
       "s": "page/7451",
+      "t": "table/7421",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7453",
       "t": "table/7421",
       "k": "source_table"
     },
@@ -99929,6 +99939,12 @@
       "s": "table/7421",
       "t": "page/7431",
       "k": "lookup_page"
+    },
+    {
+      "s": "table/7421",
+      "t": "table/6923",
+      "k": "calc_formula",
+      "via": "Expense User Full Name"
     },
     {
       "s": "table/7421",
@@ -207848,7 +207864,13 @@
       "OnBeforeUnfoldItemTracking": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000869",
+            "proc": "ExcludeRetainedInvtReservFromItemTrackingUnfolding",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnBeforeUpdateActionMessageOnReschedule": {
         "kind": "integration",
@@ -208676,7 +208698,13 @@
       "OnAfterTransferInventoryProfileFromPlanningComponent": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000869",
+            "proc": "ExcludeRetainedInvtReservFromPlanningComponentDemand",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnBeforeTransPlanningCompToProfile": {
         "kind": "integration",
@@ -208825,7 +208853,13 @@
       "OnAfterTransferInventoryProfileFromProdOrderComponent": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000869",
+            "proc": "ExcludeRetainedInvtReservFromComponentDemand",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnBeforeTransProdOrderCompToProfile": {
         "kind": "integration",
@@ -283814,7 +283848,13 @@
       "OnAfterTransferFromItemLedgerEntry": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000869",
+            "proc": "ExcludeRetainedInvtReservFromInventorySupply",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnAfterTransferFromOutboundTransfer": {
         "kind": "integration",
@@ -284813,7 +284853,7 @@
     }
   },
   "dead_events": {
-    "count": 22508
+    "count": 22504
   },
   "unresolved": [
     {
@@ -293013,6 +293053,12 @@
       "reason": "clipped"
     },
     {
+      "s": "table/7340",
+      "k": "calc_formula",
+      "raw": "lookup(Location.\"Bin Mandatory\" where(Code = field(\"Location Code\")))",
+      "reason": "unknown"
+    },
+    {
       "s": "table/7341",
       "k": "table_relation",
       "raw": "if (\"Action Type\" = filter(<> Take)) Bin.Code where(\"Location Code\" = field(\"Location Code\"), \"Zone Code\" = field(\"Zone Code\")) else if (\"Action Type\" = filter(<> Take), \"Zone Code\" = filter('')) Bin.Code where(\"Location Code\" = field(\"Location Code\")) else if (\"Action Type\" = const(Take)) \"Bin Cont...",
@@ -293035,6 +293081,12 @@
       "k": "table_relation",
       "raw": "if (\"Source Type\" = const(120)) \"Purch. Rcpt. Header\" where(\"No.\" = field(\"Source No.\")) else if (\"Source Type\" = const(110)) \"Sales Shipment Header\" where(\"No.\" = field(\"Source No.\")) else if (\"Source Type\" = const(6650)) \"Return Shipment Header\" where(\"No.\" = field(\"Source No.\")) else if (\"Source ...",
       "reason": "clipped"
+    },
+    {
+      "s": "table/7342",
+      "k": "calc_formula",
+      "raw": "lookup(Location.\"Bin Mandatory\" where(Code = field(\"Location Code\")))",
+      "reason": "unknown"
     },
     {
       "s": "table/7343",
@@ -293103,10 +293155,22 @@
       "reason": "unknown"
     },
     {
+      "s": "table/7421",
+      "k": "table_relation",
+      "raw": "No. Series",
+      "reason": "ambiguous"
+    },
+    {
       "s": "table/7422",
       "k": "table_relation",
       "raw": "Currency.Code",
       "reason": "unknown"
+    },
+    {
+      "s": "table/7426",
+      "k": "table_relation",
+      "raw": "No. Series",
+      "reason": "ambiguous"
     },
     {
       "s": "table/7428",
@@ -295073,19 +295137,19 @@
   ],
   "stats": {
     "runs_on": 740,
-    "unresolved_unknown": 1500,
+    "unresolved_unknown": 1502,
     "extends": 1852,
-    "source_table": 3647,
-    "card_page": 320,
+    "source_table": 3648,
+    "card_page": 321,
     "lookup_page": 829,
     "table_relation": 10241,
-    "calc_formula": 2564,
+    "calc_formula": 2565,
     "drilldown_page": 526,
     "unresolved_clipped": 133,
-    "unresolved_ambiguous": 76,
-    "subscribes": 5202,
-    "edges": 20719,
+    "unresolved_ambiguous": 78,
+    "subscribes": 5206,
+    "edges": 20722,
     "published_events": 26344,
-    "dead_events": 22508
+    "dead_events": 22504
   }
 }

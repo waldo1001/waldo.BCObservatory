@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:17:38.548Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: cfe47f51ef1e7e0d47e6a63e7c0fbbac726838dc
@@ -124,7 +124,7 @@ Add the field to `Sales Header` (or `Sales Line`). Subscribe to `OnAfterCreateSa
 
 Values that come from the Shopify tables themselves can also be shown with a FlowField that looks up `Shpfy Order Header` through `Sales Header."Shpfy Order Id"`. That needs no subscriber, but the value is not stored and is not copied when the document is posted. A stored field reaches the posted documents through the standard `TransferFields`. See mirror sales fields on every TransferFields target.
 
-The connector runs `Shpfy Process Order` with `Codeunit.Run`. If your subscriber raises an error, the order gets `Has Error` and the error text, and the sales document already created is deleted. So an error in a subscriber blocks the order but leaves no half-filled document. Do not `Commit` in the subscriber. Processing often runs in a job queue session, so do not use `Confirm` or pages; see [Shopify connector extension points](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.md).
+The connector runs `Shpfy Process Order` with `Codeunit.Run`. If your subscriber raises an error, the order gets `Has Error` and the error text, and the sales document already created is deleted. So an error in a subscriber blocks the order but leaves no half-filled document. Do not `Commit` in the subscriber. Processing often runs in a job queue session, so do not use `Confirm` or pages; see [Shopify connector extension points](extend-the-shopify-connector-through-integration-events-and-public-objects.md).
 
 See sample: [`carry-shopify-order-values-to-the-created-sales-document.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.good.al).
 

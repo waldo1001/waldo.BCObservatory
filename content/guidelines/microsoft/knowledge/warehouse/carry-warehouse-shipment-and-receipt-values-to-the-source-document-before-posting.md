@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:57.770Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9f5735d9be7c82e486ab04da88bc0855b31568a4
@@ -180,7 +180,7 @@ The sales-specific shipment events are published by `"Sales Whse. Post Shipment"
 
 For a header value that is needed only on item ledger entries, `OnPostItemJnlLineOnAfterCopyDocumentFields` on `Sales-Post` and on `Purch.-Post` passes the warehouse shipment and receipt headers directly. They are empty when the document is not posted from a warehouse document.
 
-The posted warehouse documents are a separate path; see [carry warehouse document fields to posted warehouse documents](carry-warehouse-document-fields-to-posted-warehouse-documents.md). The warehouse lines get source line values on creation; see [carry source line fields to warehouse receipt and shipment lines](carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md). Commits and errors are covered in [warehouse shipment and receipt posting commits per source document](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/warehouse-shipment-and-receipt-posting-commits-per-source-document.md).
+The posted warehouse documents are a separate path; see [carry warehouse document fields to posted warehouse documents](carry-warehouse-document-fields-to-posted-warehouse-documents.md). The warehouse lines get source line values on creation; see [carry source line fields to warehouse receipt and shipment lines](carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md). Commits and errors are covered in [warehouse shipment and receipt posting commits per source document](warehouse-shipment-and-receipt-posting-commits-per-source-document.md).
 
 See sample: [`carry-warehouse-shipment-and-receipt-values-to-the-source-document-before-posting.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-warehouse-shipment-and-receipt-values-to-the-source-document-before-posting.good.al).
 

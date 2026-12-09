@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,6 +44,9 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/11733
+    - change/bcapps/12307
 learn_toc_path:
   - Implement Business Central online
   - Migrate to Business Central online
@@ -109,5 +112,12 @@ Read the run page first to understand the normal flow. Then read the skip page i
   - In the observatory: [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md), [Page 9994 "API Data Upgrade List"](../../../../../objects/page/9994.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#11733 Fix external storage migration for unsafe attachment filenames](../../../../../changes/bcapps/11733.md) (code change): "Attachments with unsafe filenames now migrate to external storage"
+- [#12307 Make UpgradeDefaultDimensions ParentId backfill set-based (via DataTransfer)](../../../../../changes/bcapps/12307.md) (code change): "significantly reducing upgrade runtime on large tables"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

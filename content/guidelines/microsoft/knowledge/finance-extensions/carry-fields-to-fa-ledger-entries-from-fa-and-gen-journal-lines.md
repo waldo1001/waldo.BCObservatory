@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:16.206Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0740e433a0c01d0555006ac964dbb73135dcf3c9
@@ -126,7 +126,7 @@ The events have the same names on both codeunits and differ only by publisher: `
 
 ## Best Practice
 
-Add the field to `FA Journal Line`, `Gen. Journal Line`, `FA Ledger Entry` and, when maintenance is in scope, `Maintenance Ledger Entry`. Subscribe to both copy events of each Make codeunit the plan needs. Which source is used depends on the depreciation book's G/L integration settings, so a design that covers one source covers only some companies. How the field gets onto `Gen. Journal Line` and on to `G/L Entry` is described in [carry Gen. Journal Line fields to G/L, VAT and bank entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md).
+Add the field to `FA Journal Line`, `Gen. Journal Line`, `FA Ledger Entry` and, when maintenance is in scope, `Maintenance Ledger Entry`. Subscribe to both copy events of each Make codeunit the plan needs. Which source is used depends on the depreciation book's G/L integration settings, so a design that covers one source covers only some companies. How the field gets onto `Gen. Journal Line` and on to `G/L Entry` is described in [carry Gen. Journal Line fields to G/L, VAT and bank entries](carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md).
 
 See sample: [`carry-fields-to-fa-ledger-entries-from-fa-and-gen-journal-lines.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-fields-to-fa-ledger-entries-from-fa-and-gen-journal-lines.good.al).
 

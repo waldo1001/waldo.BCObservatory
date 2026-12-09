@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 845a0db582a22e9d21ee7a6bf036732ee978ea62
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/error-handling/fielderror-vs-testfield.md
     title: "microsoft/BCQuality: Choose `TestField` For Conditional Checks And `FieldError` For Already-Failed Validation"
     date: "2026-09-09"
-    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -103,4 +103,4 @@ See sample: [`fielderror-vs-testfield.bad.al`](https://github.com/microsoft/BCQu
 
 ---
 
-From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:16:52.218Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6756296ff336c7f26b980121efbfb95689564db0
@@ -106,7 +106,7 @@ Every posting routine has its own "after posting" event, and each one sits at a 
 
 Sales and purchase finalization stop direct preview before the after-posting event (`CalledBy = 0`). Warehouse posting can set a nonzero caller and continue past that preview stop. Test the actual posting path, not only direct document preview.
 
-- Service: [mirror service fields and follow up after service posting](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.md).
+- Service: [mirror service fields and follow up after service posting](../service/mirror-service-fields-and-follow-up-after-service-posting.md).
 - E-documents: E-Document Core has its own `OnAfterPostSalesDoc` subscriber. Do not rely on the relative order of that subscriber and yours; check the target version's creation guards and the service setup.
 
 Bank reconciliation is the opposite case. `Bank Acc. Reconciliation Post` raises `OnAfterFinalizePost` at the end of `FinalizePost` and calls `Commit()` only after it returns. The subscriber still runs inside the posting transaction, so an error there rolls back the whole posting. By then the reconciliation and its lines are already deleted, so the subscriber can use the record it receives but cannot read the lines from the database. In preview, `FinalizePost` exits before the event.

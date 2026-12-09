@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:14:53.899Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a46033959b8cdfd1549d51414bc06d77a09fe178
@@ -104,7 +104,7 @@ For a value that is the same on both sides, add the field to `Item Journal Line`
 
 For a value that the reclassification changes, follow the standard `New ...` pattern. Add a second journal field, for example `New Storage Zone`. Copy the old value in `OnAfterInitItemLedgEntry`, then overwrite it with the new value in `OnBeforeInsertTransferEntry`, which runs only for the positive entries.
 
-Transfer orders post through other codeunits but reach the same events; see [carry transfer line fields to the item ledger](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-transfer-line-fields-to-item-ledger.md).
+Transfer orders post through other codeunits but reach the same events; see [carry transfer line fields to the item ledger](../warehouse/carry-transfer-line-fields-to-item-ledger.md).
 
 See sample: [`item-reclassification-posts-two-entries-from-one-journal-line.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/item-reclassification-posts-two-entries-from-one-journal-line.good.al).
 

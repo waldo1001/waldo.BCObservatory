@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14890",
+  "input_hash": "54470e97e117ba1a8afcfb3af852463c40dfe0884cb0e3f4342df6e5c0649670",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:27.617Z",
+  "issues": [
+    "Page matches the description: the install check now uses NavApp.GetModuleInfo, the Install action still needs permissions, and tests were added."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025481,
+    "changes_in_call": 6
+  }
+}

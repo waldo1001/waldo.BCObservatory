@@ -8,11 +8,11 @@
   ],
   "summary": "Trial Balance by Period (Excel) now respects Global Dimension filters and correctly hides lines with zero net change, fixing issues where dimension filters were overwritten and unwanted zero-value lines appeared in reports.",
   "key_points": [
-    "Global Dimension filters are now applied to queries instead of being overwritten by per-line filters",
-    "Hide Lines with Zero Values option now hides lines based on net change only, matching the report layout",
-    "Begin-Total and End-Total pairs are shown or hidden together as a block",
-    "Report performance improved by using one grouped query per account and period instead of two",
-    "Accounts with no activity and their Begin-Totals are properly skipped when hiding zero values"
+    "Global Dimension 1 and 2 filters added to the request page and applied to the query instead of being overwritten per line",
+    "Hide Lines with Zero Values now hides lines with zero net change and skips G/L accounts that end up with no lines",
+    "Begin-Total and End-Total blocks are shown or hidden together",
+    "Trial Balance (Excel) follows the same block rule and removes its account filter before skipping",
+    "Balance query removed, so one grouped query runs per account and period"
   ],
   "change_kind": "fix",
   "behavior_change": true,

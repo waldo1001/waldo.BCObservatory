@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14860",
+  "input_hash": "cb4abcae7ba1c6356f8245b88255cdba44d0b2326537cbf70b07858b277e91f2",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-09T01:03:27.617Z",
+  "issues": [
+    "Summary says users choose the version through the new interface; the version is actually selected in the SAF-T Version field on Audit File Export Setup.",
+    "EnforceSchemaCompliance makes the output follow the schema; the page wrongly calls it validation.",
+    "XmlDataHandlingSAFT interface was modified; that could affect implementers if it is public, but nothing given confirms it, so breaking stays false."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025481,
+    "changes_in_call": 6
+  }
+}

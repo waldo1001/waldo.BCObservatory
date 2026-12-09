@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 40c7200db8639e81976c3e0e1a14edf918ef8648
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/upgrade/datatransfer-skips-triggers-and-subscribers.md
     title: "microsoft/BCQuality: `DataTransfer` does not fire validation triggers or event subscribers"
     date: "2026-11-05"
-    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -122,4 +122,4 @@ See sample: [`datatransfer-skips-triggers-and-subscribers.bad.al`](https://githu
 
 ---
 
-From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

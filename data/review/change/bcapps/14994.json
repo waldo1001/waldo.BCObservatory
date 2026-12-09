@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14994",
+  "input_hash": "93a6b9e38b3d02d6bfd23b8470a79d88999f83a6c2145a0b10f4620094b6d673",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:15.116Z",
+  "issues": [
+    "Summary and key points match the description: the temporary pick reservation number was decremented before being assigned, and that is fixed in codeunit 6501.",
+    "The title also mentions a 'Reservation Entry already exists' error, which the page leaves out. This is minor and does not make the page wrong.",
+    "The fix and regression tests are supported by the changed files (W1 and RU tests)."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025152,
+    "changes_in_call": 2
+  }
+}

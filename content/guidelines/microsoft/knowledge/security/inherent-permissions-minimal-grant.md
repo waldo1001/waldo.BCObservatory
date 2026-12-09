@@ -18,7 +18,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:19.273Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 243a526585dacdd85ae396e95d7ed0144588d834
@@ -40,6 +40,8 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/311
+    - change/bcquality/310
     - change/bcquality/174
 repo_path: microsoft/knowledge/security/inherent-permissions-minimal-grant.md
 layer: microsoft
@@ -93,6 +95,8 @@ The [`inherent-permissions-minimal-grant.bad.al`](https://github.com/microsoft/B
 
 ## Changed by
 
+- [#311 Restore filename labels for inherent-permissions samples](../../../../changes/bcquality/311.md), 2026-12-08
+- [#310 Correct inherent permissions least-privilege guidance](../../../../changes/bcquality/310.md), 2026-12-08
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md), 2026-09-09
 
 ---

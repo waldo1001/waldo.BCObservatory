@@ -2,7 +2,7 @@
 id: app/expenseagent
 type: app
 title: ExpenseAgent
-summary: "ExpenseAgent (Microsoft.ExpenseAgent): 500 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
+summary: "ExpenseAgent (Microsoft.ExpenseAgent): 503 objects in BC29-30 (184 pages, 102 codeunits, 73 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:58:46.667Z"
+  at: "2026-12-09T00:59:24.198Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 34f2dc333308e2c21dde08db01f1ad1615394c906ac4db13eade60d816d930cb
+  input_hash: 47e0db502dcecea1f022773921ebb0ba3ba705c6cc8891d012d419e3313ec839
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app
@@ -254,17 +254,17 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 500
+  objects: 503
   by_type:
-    page: 183
+    page: 184
     codeunit: 102
     table: 73
-    enum: 47
+    enum: 48
     entitlement: 25
     tableextension: 17
     pageextension: 13
     permissionset: 11
-    query: 9
+    query: 10
     report: 6
     enumextension: 5
     interface: 4
@@ -277,7 +277,7 @@ counts:
 
 # ExpenseAgent
 
-> ExpenseAgent (Microsoft.ExpenseAgent): 500 objects in BC29-30 (183 pages, 102 codeunits, 73 tables, 47 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
+> ExpenseAgent (Microsoft.ExpenseAgent): 503 objects in BC29-30 (184 pages, 102 codeunits, 73 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
 
 First-party app · folder `src/Apps/W1/ExpenseAgent/app` · namespace `Microsoft.ExpenseAgent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -294,7 +294,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-500 objects, by type.
+503 objects, by type.
 
 ### Tables (73)
 
@@ -396,7 +396,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7442 | [EA Bank Acc. Ledger Entry](../objects/tableextension/7442.md) |  |
 | 7443 | [EA Gen. Journal Line](../objects/tableextension/7443.md) |  |
 
-### Pages (183)
+### Pages (184)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -583,6 +583,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7450 | [EA Corp Card Lookup](../objects/page/7450.md) | Select Corporate Card |
 | 7451 | [Expense Corporate Cards API](../objects/page/7451.md) |  |
 | 7452 | [EA Card Liability Transfer](../objects/page/7452.md) | Transfer Card Liability |
+| 7453 | [EA Corp Card Card](../objects/page/7453.md) | Corporate Card |
 
 ### Page extensions (13)
 
@@ -720,7 +721,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7449 | [EA Corp Card Liability Mgt](../objects/codeunit/7449.md) |  |
 | 7450 | [EA Card Receipt Data Apply](../objects/codeunit/7450.md) |  |
 
-### Queries (9)
+### Queries (10)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -733,8 +734,9 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7440 | [EA Posted Report Card Trans](../objects/query/7440.md) |  |
 | 7441 | [EA Report Card Displays](../objects/query/7441.md) |  |
 | 7442 | [EA Posted Report Card Displays](../objects/query/7442.md) |  |
+| 7443 | [EA Receipt Expense Cards](../objects/query/7443.md) |  |
 
-### Enums (47)
+### Enums (48)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -785,6 +787,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7435 | [EA Corp Card Create Mode](../objects/enum/7435.md) | Corp Card Create Mode |
 | 7436 | [EA Corp Card Stmt Status](../objects/enum/7436.md) | Corp Card Statement Status |
 | 7437 | [EA Corp Card Settle Status](../objects/enum/7437.md) | Corp Card Settlement Status |
+| 7438 | [EA Corp Card ID Length](../objects/enum/7438.md) | No. of Identification Digits |
 
 ### Enum extensions (5)
 

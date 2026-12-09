@@ -5901,228 +5901,149 @@
         "v": 2
       }
     },
-    "topic/dev-itpro/administration/migrate-to-business-central-online": {
-      "post/demiliani-com/13676@cafd1cbcb1de1587": {
-        "verdict": "keep",
-        "reason": "Explains a pitfall with the self-hosted integration runtime used when migrating from on-premises to Business Central online.",
-        "at": "2026-11-30T11:12:43.037Z",
-        "v": 2
-      },
-      "video/6bX7Ab4KYMA@238998b390e103aa": {
-        "verdict": "keep",
-        "reason": "Covers new cloud migration tooling, including SQL-source migration and the BC14 re-implementation tool, for moving to Business Central online.",
-        "at": "2026-11-30T11:12:43.037Z",
-        "v": 2
-      },
-      "video/f_i4_BRz-oA@fc6ab92738e52c36": {
-        "verdict": "keep",
-        "reason": "Walks through cloud migration from SQL and BC14 to SaaS, including the Cloud Migration Management page and how to extend the migration.",
-        "at": "2026-11-30T11:12:43.037Z",
-        "v": 2
-      },
-      "video/Gwgpj1U1wxI@be75444b8a23744d": {
-        "verdict": "keep",
-        "reason": "Gives a full introduction to cloud migration from on-premises to Business Central online: setup, replication, upgrade and troubleshooting.",
-        "at": "2026-11-30T11:12:43.037Z",
-        "v": 2
-      },
-      "video/lCXrKdxneKo@2b9858217d8e2b18": {
-        "verdict": "keep",
-        "reason": "Introduces the cloud migration tooling: the setup wizard, replication, table mapping and upgrade from on-premises to the cloud.",
-        "at": "2026-11-30T11:12:43.037Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise": {
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7706250162700204847@813ebb1b786a32bb": {
-        "verdict": "drop",
-        "reason": "Covers the NAV upgrade path and C/AL conversion, which the sibling 'Migrate from Dynamics NAV' section documents more exactly.",
-        "at": "2026-11-30T15:04:31.644Z",
-        "v": 2
-      },
-      "video/01GoAUnpBnw@1287c4bb18302663": {
-        "verdict": "keep",
-        "reason": "Shows migrating record links and notes via the Cloud migration management page, part of the on-premises-to-online data replication this section documents.",
-        "at": "2026-11-30T15:04:31.644Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/prepare": {
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-73-show-all-configuration-package-errors/@1c8ae9b66109e9a3": {
-        "verdict": "drop",
-        "reason": "Covers configuration package error review, not preparing an on-premises to online cloud migration.",
-        "at": "2026-10-08T06:30:34.777Z"
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data": {
-      "post/demiliani-com/13676@411c549461ae75c6": {
-        "verdict": "drop",
-        "reason": "About setting up and reusing the integration runtime, which the sibling 'Set up cloud migration' section documents more exactly.",
-        "at": "2026-10-25T17:53:30.253Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7706250162700204847@ce234c0d38625350": {
-        "verdict": "drop",
-        "reason": "Broad NAV-to-BC project planning (upgrade waypoints, code conversion), better suited to Overview/Prepare than to running data replication.",
-        "at": "2026-10-25T17:53:30.253Z",
-        "v": 2
-      },
-      "video/01GoAUnpBnw@e5197f43771980cb": {
-        "verdict": "keep",
-        "reason": "Demonstrates migrating record links and notes as part of data replication through the Cloud migration management page.",
-        "at": "2026-10-25T17:53:30.253Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/set-up-cloud-migration": {
-      "post/demiliani-com/13676@411c549461ae75c6": {
-        "verdict": "keep",
-        "reason": "The post covers how to configure the self-hosted integration runtime during cloud migration setup, and the error caused by reusing one.",
-        "at": "2026-10-21T09:36:02.938Z"
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/upgrade-data": {
-      "video/_6bYqpKzL8s@7d72c7e1baa7d677": {
-        "verdict": "drop",
-        "reason": "Upgrading a sandbox to a preview version is environment management, not upgrading migrated data after cloud migration.",
-        "at": "2026-10-07T01:16:56.160Z"
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp": {
-      "video/2430rfEywuI@f67c52fe9522dcfb": {
-        "verdict": "keep",
-        "reason": "The GP Assessment Tool helps you plan and prepare a GP migration to Business Central, which fits the section's Prepare subtopic.",
-        "at": "2026-11-30T15:04:31.153Z",
-        "v": 2
-      },
-      "video/Ry9QvV6D7lg@f531633cbf0cdccd": {
-        "verdict": "keep",
-        "reason": "It demonstrates setting up the GP cloud migration, including the GP configuration page and module-level migration options.",
-        "at": "2026-11-30T15:04:31.153Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-nav": {
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7706250162700204847@813ebb1b786a32bb": {
-        "verdict": "keep",
-        "reason": "Explains the NAV upgrade path and data replication to Business Central online.",
-        "at": "2026-11-30T15:07:13.651Z",
-        "v": 2
-      }
-    },
     "topic/dev-itpro/administration/monitor-and-analyze-telemetry": {
+      "post/waldo-be/318423@8115c5a0b7062319": {
+        "verdict": "keep",
+        "reason": "It describes a tool for analyzing Business Central telemetry with KQL, which works with what this section documents.",
+        "at": "2026-12-09T01:02:49.061Z",
+        "v": 2
+      },
+      "post/waldo-be/318571@112fb57861415620": {
+        "verdict": "keep",
+        "reason": "It discusses how to analyze telemetry effectively with AI and KQL, which is a practice for monitoring and analyzing telemetry.",
+        "at": "2026-12-09T01:02:49.061Z",
+        "v": 2
+      },
       "post/yzhums-com/63913@edf0712566cee338": {
         "verdict": "keep",
-        "reason": "Part of the post covers field monitoring telemetry sent to Application Insights for reports and alerts, which this section documents.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It covers sending field monitoring telemetry to Application Insights for reports and alerts, which is part of this section's telemetry by area.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
       "video/BOY2442wHSc@8508cbb93942b3b1": {
         "verdict": "keep",
-        "reason": "Shows how to connect the Power BI telemetry apps to Business Central telemetry in Application Insights.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It shows how to connect the Power BI telemetry apps to Application Insights to analyze Business Central telemetry.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
-      "video/F_pssS0FtUc@48c190036c64d434": {
+      "video/F_pssS0FtUc@84ca3bd20d9a156f": {
         "verdict": "keep",
-        "reason": "Covers analyzing Business Central telemetry with the Power BI usage app, feature telemetry and error reports.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It demonstrates the telemetry setup, the usage and error reports, and the Power BI telemetry apps.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
-      "video/hS8yWS3bxWE@96a69aeab068b7e0": {
+      "video/hS8yWS3bxWE@e74c801186863ae3": {
         "verdict": "keep",
-        "reason": "Covers new telemetry signals in 2025 release wave 1, which is part of telemetry by area.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It covers new telemetry signals that belong to telemetry by area.",
+        "at": "2026-12-09T01:02:49.061Z",
+        "v": 2
+      },
+      "video/j5XkX9mv6H8@0cd8a7a4dd38716f": {
+        "verdict": "keep",
+        "reason": "It shows how to turn on Application Insights telemetry for online environments, which is core to this section.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
       "video/MYZOkoSmtZ0@c7672740d4fcd159": {
         "verdict": "keep",
-        "reason": "Shows how to set up Application Insights to store Business Central telemetry.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It covers setting up Application Insights to store Business Central telemetry.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
-      "video/oF_wSP0xrSQ@c9587b15c0a8eba7": {
+      "video/oF_wSP0xrSQ@93a34cd6438269bf": {
         "verdict": "keep",
-        "reason": "A tool that automates analysis of Business Central telemetry with KQL queries on Application Insights.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It automates analysis of Business Central telemetry with KQL queries on lock timeout events.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
       "video/sZ7wMU1Uxio@6149b0c7f60346f6": {
         "verdict": "keep",
-        "reason": "Shows how to configure the Power BI telemetry app used to analyze Business Central telemetry.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It covers configuring the Power BI telemetry app used to analyze telemetry.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
       "video/uv2NsSD5P7U@47ecd25d9553e2be": {
         "verdict": "drop",
-        "reason": "The video is about update management, which the Admin center section documents; telemetry is only a minor mention.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "Its subject is update management, which the admin center section documents; telemetry changes are only a minor part.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
       "video/VX_aPhcsIOc@2053b8d2a073f926": {
         "verdict": "keep",
-        "reason": "Covers controlling the cost of Business Central telemetry ingestion in Application Insights.",
-        "at": "2026-12-07T00:53:22.741Z",
+        "reason": "It covers controlling telemetry ingestion costs with daily caps and usage views.",
+        "at": "2026-12-09T01:02:49.061Z",
         "v": 2
       },
-      "post/demiliani-com/13096@d983992cb248690a": {
+      "post/demiliani-com/13096@c2f9319b6b9140a9": {
         "verdict": "keep",
-        "reason": "Uses Page View telemetry as one of the ways to measure client-side performance, which ties it to telemetry analysis.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "reason": "Uses Page View telemetry as one of the ways to measure client-side performance.",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       },
-      "post/demiliani-com/13254@1e5abc180a70baaf": {
+      "post/demiliani-com/13254@8a585f9f86b28ffc": {
         "verdict": "drop",
-        "reason": "It's about the in-product Database Wait Statistics page, not telemetry, so it fits a performance troubleshooting topic better.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "reason": "Explains how to read the Database Wait Statistics page in the client, not how to monitor or analyze telemetry.",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       },
-      "post/demiliani-com/13369@6629bda418af7616": {
+      "post/demiliani-com/13369@93fc38ce7f153a18": {
         "verdict": "keep",
-        "reason": "Covers the new hardware and network fields in page view telemetry and how to analyze them with KQL.",
-        "at": "2026-12-07T00:53:23.620Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1501@f61c9a1e01e3bd21": {
-        "verdict": "keep",
-        "reason": "Investigates client crashes with the Error Dialog telemetry signal (RT0030) in Azure Data Explorer dashboards.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "reason": "Covers the new deviceHardware data in page view telemetry and KQL queries that analyze it.",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       },
       "post/duiliotacconi-com/1537@6c9973173596aa6c": {
         "verdict": "keep",
-        "reason": "Uses the LC0159 telemetry signal and KQL queries to analyze when hotfixes are deployed.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "reason": "Uses KQL queries on telemetry, including signal LC0159, to analyze when hotfixes are deployed.",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       },
-      "post/duiliotacconi-com/2238@e952acfe9a1f7853": {
+      "post/duiliotacconi-com/1925@50f9f535e2f559c9": {
         "verdict": "keep",
-        "reason": "Analyzes upgrade behavior with telemetry queries and the new LC0065 telemetry event.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "reason": "Explains how to interpret wait statistics telemetry and analyze exported telemetry data.",
+        "at": "2026-12-09T01:02:51.832Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1983@2d6547854af9e065": {
+        "verdict": "drop",
+        "reason": "Mainly about enabling and disabling indexes in the UI; telemetry is only mentioned in passing.",
+        "at": "2026-12-09T01:02:51.832Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2001@5529d302a898d9f4": {
+        "verdict": "drop",
+        "reason": "About index management statistics, not telemetry.",
+        "at": "2026-12-09T01:02:51.832Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2074@6fa17ac89cad59bd": {
+        "verdict": "keep",
+        "reason": "Covers the new sqlServerSessionId in RT0005 and RT0013 telemetry and how to use it to investigate blocking sessions.",
+        "at": "2026-12-09T01:02:51.832Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2238@6636f0b014aceae0": {
+        "verdict": "keep",
+        "reason": "Uses telemetry queries to analyze upgrades and introduces the new LC0065 telemetry event.",
+        "at": "2026-12-09T01:02:51.832Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/august-2025-auckland-d365-bc-user-group-event/@c183443f062059d7": {
+        "verdict": "drop",
+        "reason": "A user group event recap with no telemetry content.",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       },
       "post/thinkaboutit-be/8428@f1304f86e761f24d": {
         "verdict": "drop",
-        "reason": "Troubleshoots an update failure from the admin center Operations log; telemetry isn't involved.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "reason": "About update failures and the admin center Operations log, not telemetry.",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       },
       "post/waldo-be/317845@491d234240c181f4": {
         "verdict": "keep",
         "reason": "A third-party app that extends Business Central telemetry with custom events and dashboards.",
-        "at": "2026-12-07T00:53:23.620Z",
-        "v": 2
-      },
-      "post/waldo-be/318423@8115c5a0b7062319": {
-        "verdict": "keep",
-        "reason": "A tool for analyzing Business Central telemetry with KQL patterns and AI chat.",
-        "at": "2026-12-07T00:53:23.620Z",
-        "v": 2
-      },
-      "post/waldo-be/318571@112fb57861415620": {
-        "verdict": "keep",
-        "reason": "Discusses how to analyze telemetry well with AI tools and how to question the answers they give.",
-        "at": "2026-12-07T00:53:23.620Z",
+        "at": "2026-12-09T01:02:51.832Z",
         "v": 2
       }
     },
@@ -9899,94 +9820,88 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance": {
-      "post/aardvarklabs-blog/3761@9d3e4639dd2a8b8d": {
-        "verdict": "keep",
-        "reason": "Uses missing-index data to generate AL table extension keys and weighs read versus write costs, which is core indexing practice.",
-        "at": "2026-10-26T08:19:08.569Z",
+      "post/aardvarklabs-blog/3983@585d5428f4b157ad": {
+        "verdict": "drop",
+        "reason": "Mainly about how table extension fields are stored and the column limit, so it fits Defining table structures better; indexing is only mentioned in passing.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4056@52cd953b44bb556a": {
         "verdict": "keep",
-        "reason": "Covers managing indexes and SIFT keys, including keys that span base and extension fields, which ties directly to indexing.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Covers managing indexes and SIFT keys, and keys that mix base and extension fields.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
-      "post/demiliani-com/12836@59ea68b671fbe173": {
+      "post/demiliani-com/12836@2bd891adb769240b": {
         "verdict": "keep",
-        "reason": "Explains how the choice of primary key affects index fragmentation and performance.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Explains how choosing a sequential GUID primary key cuts index fragmentation and page splits.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "post/demiliani-com/14031@a830c37bb0a2c55c": {
         "verdict": "drop",
-        "reason": "About read isolation and record caching, which the Reading data section documents more exactly; it is not about indexing.",
-        "at": "2026-10-26T08:19:08.569Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1983@e3b59fe44d493c1c": {
-        "verdict": "keep",
-        "reason": "Covers enabling and disabling indexes and the trade-off between faster reads and slower writes.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "About read isolation levels and record caching, which belongs to Reading data, not indexing.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "post/duiliotacconi-com/2201@779c4364fca4003f": {
         "verdict": "keep",
-        "reason": "Clarifies limits on the number of keys and indexes and the mixing of base and extension fields in indexes.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Explains key and index limits and mixing base and extension fields in an index.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-483274250682537951@a737a5c6bfd2e804": {
         "verdict": "keep",
-        "reason": "Directly about defining keys that span base table and extension fields for performance.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "About defining keys that span base table and table extension fields, including the write cost of extra indexes.",
+        "at": "2026-12-09T01:02:51.482Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@0691b2fdbf9bff6e": {
+        "verdict": "keep",
+        "reason": "Explains SIFT indexes, their read and write trade-offs, and turning them on or off.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5876765753602227342@31834bf4e465fd2d": {
         "verdict": "keep",
-        "reason": "Discusses the new ability to define indexes across base and extension fields.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Discusses cross-table indexes that the new extension storage model makes possible.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@aea1381f91018eec": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@490d610814c5fb61": {
         "verdict": "keep",
-        "reason": "Covers index planning in depth: clustered and covering indexes, SIFT and columnstore.",
-        "at": "2026-10-26T08:19:08.569Z",
-        "v": 2
-      },
-      "post/waldo-be/318212@8029f096336be096": {
-        "verdict": "keep",
-        "reason": "Covers analyzing missing indexes and adding indexes through AL apps.",
-        "at": "2026-10-26T08:19:08.569Z",
-        "v": 2
-      },
-      "post/yzhums-com/76505@94b2ecad662785d1": {
-        "verdict": "drop",
-        "reason": "About the storage model change for table extensions with no indexing content.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Plans table indexes in detail: clustered indexes, covering indexes, SIFT views, columnstore indexes and write costs.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "post/yzhums-com/76518@207d95e85ddbb59a": {
         "verdict": "keep",
-        "reason": "Shows turning indexes on and off from AL code.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Shows turning indexes on or off from AL code with the Index Management codeunit.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
-      "video/1x3QyBX3swg@ee99459e60400345": {
+      "video/1x3QyBX3swg@ad0e298cc1c721ab": {
         "verdict": "keep",
-        "reason": "Detailed session on index management, usage statistics and missing indexes.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Covers index management, index usage statistics, missing indexes and maintenance.",
+        "at": "2026-12-09T01:02:51.482Z",
+        "v": 2
+      },
+      "video/bVPFIhkvZEA@99a23d18bc3efa9f": {
+        "verdict": "keep",
+        "reason": "Demonstrates turning SIFT indexes on or off at the company level.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "video/qABlX4AL3GM@01f215acc09ce160": {
         "verdict": "keep",
-        "reason": "Shows indexes that span base and extension fields, enabled by the new storage model.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Shows indexes that span base table and extension fields under the new storage model.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       },
       "video/Sh3ySQSTw-o@7e91f23c0d0b729a": {
         "verdict": "keep",
-        "reason": "Includes index management improvements, runtime-controlled index enablement and cross-table indexes.",
-        "at": "2026-10-26T08:19:08.569Z",
+        "reason": "Covers improvements to index management, controlling at runtime which indexes are on, and cross-table indexes.",
+        "at": "2026-12-09T01:02:51.482Z",
         "v": 2
       }
     },
@@ -10301,172 +10216,232 @@
       }
     },
     "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance": {
-      "post/aardvarklabs-blog/3761@7733486ca7304468": {
-        "verdict": "keep",
-        "reason": "It covers tuning table indexes with the missing-index data and benchmarking, which is a database performance practice.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/demiliani-com/12267@642524c944ede625": {
-        "verdict": "keep",
-        "reason": "Rec.Truncate is a performance-oriented bulk deletion method in AL.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/demiliani-com/12836@59ea68b671fbe173": {
-        "verdict": "keep",
-        "reason": "Using sequential GUIDs as keys is a performance practice for database writes.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/demiliani-com/14031@a830c37bb0a2c55c": {
-        "verdict": "keep",
-        "reason": "It discusses how read isolation levels affect caching and read performance in AL.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/demiliani-com/15968@e13c63565651d8a5": {
-        "verdict": "keep",
-        "reason": "The Query ReadState property controls locking against speed for data access, which is a performance concern.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1786@e25ea505a847995c": {
-        "verdict": "keep",
-        "reason": "CreateSequentialGuid reduces index fragmentation, which is an AL performance practice.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1850@5319a3fbdedfa6f6": {
-        "verdict": "keep",
-        "reason": "It compares Truncate with DeleteAll for performance and lists the limits on when Truncate applies.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2149@0b54d734b3647ccb": {
-        "verdict": "keep",
-        "reason": "It shows how partial records (SetLoadFields) interact with server caching, which is a core AL performance guideline.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-483274250682537951@a737a5c6bfd2e804": {
-        "verdict": "keep",
-        "reason": "It covers designing indexes across table extensions to fix performance problems.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
-        "verdict": "drop",
-        "reason": "It is a unit-testing tool, so the Testing section fits better than this one.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-background-processing-make-it-feel-fast/@d73e37763c386afc": {
-        "verdict": "keep",
-        "reason": "Page background tasks and other background processing are standard AL performance practices.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/@73e98ae4e0ccea95": {
-        "verdict": "keep",
-        "reason": "It discusses how the RunTrigger setting and bulk Modify/DeleteAll calls affect performance.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/optimizing-bc-code-history-range-requests/@753e3ff0abee5cb3": {
-        "verdict": "drop",
-        "reason": "It optimizes an external GitHub download pipeline, not the performance of Business Central code.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@aea1381f91018eec": {
-        "verdict": "keep",
-        "reason": "Planning table indexes, SIFT views and covering indexes is central to performance best practices.",
-        "at": "2026-11-30T15:03:50.721Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/unittestswithoutbaseapp/@e9c7bf37964f4cb3": {
-        "verdict": "drop",
-        "reason": "About structuring unit tests to speed up CI pipelines, which belongs to the Testing sibling rather than runtime performance best practices.",
-        "at": "2026-11-30T15:03:59.299Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@8a1ff565ddaaf4f2": {
-        "verdict": "keep",
-        "reason": "DataAccessIntent ReadOnly for read scale-out is a documented performance practice.",
-        "at": "2026-11-30T15:03:59.299Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
-        "verdict": "drop",
-        "reason": "Admin Center sandbox configuration feature, not a developer performance practice documented here.",
-        "at": "2026-11-30T15:03:59.299Z",
-        "v": 2
-      },
-      "post/waldo-be/317845@491d234240c181f4": {
-        "verdict": "drop",
-        "reason": "Third-party telemetry monitoring app; telemetry/admin monitoring sections cover this more exactly.",
-        "at": "2026-11-30T15:03:59.299Z",
-        "v": 2
-      },
-      "post/yzhums-com/61561@533910f872bc5d81": {
-        "verdict": "keep",
-        "reason": "Compares CalcSums, queries and FlowFields for efficient totals, which the performance guidance covers.",
-        "at": "2026-11-30T15:03:59.299Z",
-        "v": 2
-      },
       "post/yzhums-com/67343@7027216cf77fe532": {
         "verdict": "keep",
-        "reason": "Truncate for fast bulk deletion is an AL performance technique.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "Truncate is a bulk-deletion AL method chosen for performance, which fits efficient data operations in AL.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "post/yzhums-com/67858@ed0f1e719cd33311": {
         "verdict": "keep",
-        "reason": "Lock timeout control relates to locking guidance in performance best practices.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "Lock timeout control relates to the locking and concurrency guidance in performance best practices.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "post/yzhums-com/68433@6e68daa71d4442ce": {
         "verdict": "keep",
-        "reason": "Sequential GUIDs for better key/index performance is a performance practice.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "Sequential GUIDs as table keys are an indexing and key performance practice.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "post/yzhums-com/75894@c50d0013e86efb5d": {
         "verdict": "keep",
-        "reason": "Covers SIFT indexes and their performance impact on FlowFields, documented in performance guidance.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "It covers SIFT indexes and their effect on FlowField performance, which the performance guidance discusses.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
-      "video/-_TaZY2Clh0@be5f6f9a14f026ee": {
+      "post/yzhums-com/76505@6e1c6c974afc8aa6": {
         "verdict": "keep",
-        "reason": "In-depth coverage of locking, concurrency and deadlock avoidance, core performance topics.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "Table extension storage and SQL join costs are a performance consideration for AL developers.",
+        "at": "2026-12-09T01:02:54.342Z",
+        "v": 2
+      },
+      "video/-_TaZY2Clh0@6b525aa32a908ea5": {
+        "verdict": "keep",
+        "reason": "It covers locking, deadlocks and concurrency patterns, which are central to AL performance best practices.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "video/1xdpUmeun-s@c66bef90fa3dbacc": {
         "verdict": "keep",
-        "reason": "Covers SetLoadFields, read isolation, bulk operations and other AL performance features.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "It covers AL performance features such as SetLoadFields, read isolation and set-based operations.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "video/JI5KlMxrtoA@725f5f44ac0d5e00": {
-        "verdict": "keep",
-        "reason": "Code review includes read isolation, locking and data-access performance rules.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "verdict": "drop",
+        "reason": "It is mainly a general code-quality and security review; performance is only a minor part, and the sibling AL code section fits better.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "video/lpwDSdEJrIQ@f360533255881e9e": {
         "verdict": "keep",
-        "reason": "Directly about making AL code fast: SetLoadFields, indexing, caching, FlowFields.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "It directly covers how to write fast AL code: indexing, SetLoadFields, FlowFields and caching.",
+        "at": "2026-12-09T01:02:54.342Z",
+        "v": 2
+      },
+      "video/M1S2_bgLd3Q@f03840388c935358": {
+        "verdict": "keep",
+        "reason": "It demonstrates performance-related AL methods: sequential GUIDs, lock timeout duration, Truncate and FlowField optimization.",
+        "at": "2026-12-09T01:02:54.342Z",
         "v": 2
       },
       "video/qABlX4AL3GM@01f215acc09ce160": {
         "verdict": "keep",
-        "reason": "Table extension storage and partial loading affect performance, which the guidance documents.",
-        "at": "2026-11-30T15:03:59.299Z",
+        "reason": "It discusses the performance of table extension storage and partial loading with SetLoadFields.",
+        "at": "2026-12-09T01:02:54.342Z",
+        "v": 2
+      },
+      "video/tDcT_51ktqo@5ecc09f858ecc505": {
+        "verdict": "drop",
+        "reason": "It covers platform release changes such as error info, secret text, permissions and startup speed, which are not AL performance best practices.",
+        "at": "2026-12-09T01:02:54.342Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3761@7733486ca7304468": {
+        "verdict": "keep",
+        "reason": "Index tuning with missing-index data and Performance Profiler benchmarking is core AL performance practice.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3983@585d5428f4b157ad": {
+        "verdict": "keep",
+        "reason": "Explains how table extension storage affects joins and indexing performance, a developer performance concern.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/demiliani-com/12267@642524c944ede625": {
+        "verdict": "keep",
+        "reason": "Rec.Truncate is an efficient bulk-deletion AL method relevant to performance best practices.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/demiliani-com/12820@972b623726b3a6d7": {
+        "verdict": "drop",
+        "reason": "About SQL Server 2025 infrastructure features for on-premises, not AL development performance practices.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/demiliani-com/12836@2bd891adb769240b": {
+        "verdict": "keep",
+        "reason": "Sequential GUIDs as keys to reduce index fragmentation is an AL performance practice.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/demiliani-com/13961@b9d9efbda9c0db38": {
+        "verdict": "keep",
+        "reason": "Discusses background session patterns and async alternatives, which relate to performance guidance on running work in parallel.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/demiliani-com/14031@a830c37bb0a2c55c": {
+        "verdict": "keep",
+        "reason": "ReadIsolation and NST caching effects on read performance are covered by developer performance guidance.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/demiliani-com/15968@e13c63565651d8a5": {
+        "verdict": "keep",
+        "reason": "Query isolation levels and locking trade-offs relate to performance and locking guidance.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1786@e25ea505a847995c": {
+        "verdict": "keep",
+        "reason": "CreateSequentialGuid reduces index fragmentation, an AL performance technique.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1850@5319a3fbdedfa6f6": {
+        "verdict": "keep",
+        "reason": "Benchmarks Truncate vs DeleteAll for efficient data deletion in AL.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1894@7020a12de27e2234": {
+        "verdict": "keep",
+        "reason": "FlowField SQL generation optimization relates to FlowField/SIFT performance guidance.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2149@e92cc2ef5d873b2b": {
+        "verdict": "keep",
+        "reason": "Partial records (SetLoadFields) and caching interplay is directly part of AL performance best practices.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-483274250682537951@a737a5c6bfd2e804": {
+        "verdict": "keep",
+        "reason": "Index design across base and extension fields with write cost trade-offs is a performance practice.",
+        "at": "2026-12-09T01:02:54.787Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@0691b2fdbf9bff6e": {
+        "verdict": "keep",
+        "reason": "Discusses the read-versus-write performance trade-off of SIFT indexes, which ties to the guidance on designing performant tables.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
+        "verdict": "drop",
+        "reason": "About a unit test runner tool, which belongs to the Testing sibling, not runtime performance practices.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-background-processing-make-it-feel-fast/@b89e069c8563df52": {
+        "verdict": "keep",
+        "reason": "Covers page background tasks, StartSession, TaskScheduler and job queue as performance practices for keeping the UI responsive.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/@73e98ae4e0ccea95": {
+        "verdict": "keep",
+        "reason": "Discusses how RunTrigger and set-based operations like ModifyAll affect performance in AL code.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/optimizing-bc-code-history-range-requests/@753e3ff0abee5cb3": {
+        "verdict": "drop",
+        "reason": "About optimizing a GitHub download pipeline, not Business Central application performance.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@490d610814c5fb61": {
+        "verdict": "keep",
+        "reason": "Explains index, SIFT and covering-index design for table performance, a core developer performance practice.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/unittestswithoutbaseapp/@e9c7bf37964f4cb3": {
+        "verdict": "drop",
+        "reason": "About test pipeline structure and container startup time, not application performance practices.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@8a1ff565ddaaf4f2": {
+        "verdict": "keep",
+        "reason": "DataAccessIntent ReadOnly to use the replica database is a documented developer performance practice.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/progress-dialog-making-business-central-responsive/@9cac88350174e835": {
+        "verdict": "drop",
+        "reason": "About writing user feedback messages in Progress Dialogs, not about making code faster.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
+        "verdict": "drop",
+        "reason": "About an Admin Center feature for configuring sandboxes, not developer performance practices.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/waldo-be/317845@491d234240c181f4": {
+        "verdict": "drop",
+        "reason": "About a custom telemetry monitoring app; its subject is telemetry tooling rather than performance coding practices.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/waldo-be/318212@942a3bf0912b7120": {
+        "verdict": "keep",
+        "reason": "Covers analyzing missing indexes so developers can add the right keys, a performance practice for table design.",
+        "at": "2026-12-09T01:02:56.347Z",
+        "v": 2
+      },
+      "post/yzhums-com/61561@533910f872bc5d81": {
+        "verdict": "keep",
+        "reason": "Compares loops, CalcSums, queries and FlowFields for totals, with their performance characteristics, which relates to efficient data access.",
+        "at": "2026-12-09T01:02:56.347Z",
         "v": 2
       }
     },
@@ -12699,112 +12674,94 @@
       }
     },
     "topic/dev-itpro/performance": {
-      "post/demiliani-com/13096@d983992cb248690a": {
+      "post/demiliani-com/13096@c2f9319b6b9140a9": {
         "verdict": "keep",
-        "reason": "Covers client-side factors in Business Central UI performance and how to measure them.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Covers client-side UI performance factors and how to measure them, which is part of Business Central performance.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
-      "post/demiliani-com/13254@1e5abc180a70baaf": {
+      "post/demiliani-com/13254@8a585f9f86b28ffc": {
         "verdict": "keep",
-        "reason": "Explains the Database Wait Statistics page, which is used to diagnose performance bottlenecks.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Explains the Database Wait Statistics page, a tool for diagnosing performance.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
-      "post/demiliani-com/13369@6629bda418af7616": {
+      "post/demiliani-com/13369@93fc38ce7f153a18": {
         "verdict": "keep",
-        "reason": "Uses page view telemetry to diagnose slow pages caused by network and hardware conditions.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Uses page view telemetry on network and hardware to diagnose slow pages.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "post/demiliani-com/17552@b36e7d019e4ec65d": {
         "verdict": "keep",
-        "reason": "A sandbox gets production-level database configuration for realistic performance testing and the Performance Toolkit.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Matching a sandbox's database to production allows realistic performance testing with the Performance Toolkit.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "post/duiliotacconi-com/1457@4876ff8966589696": {
         "verdict": "keep",
-        "reason": "Real-world results of version 26 performance features: less-locking inventory posting and FlowField optimizations.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Discusses performance features, including less-locking posting and FlowField optimization, and how to resolve deadlocks.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "post/duiliotacconi-com/1624@a371d282bf3e4643": {
         "verdict": "keep",
-        "reason": "Reviews the performance enhancements in version 27, including SQL and AL improvements.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Reviews the performance enhancements in version 27, such as FlowField SQL optimization and lock timeout functions.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
-      "post/duiliotacconi-com/2001@bbcde3b30b8db4a5": {
+      "post/duiliotacconi-com/1983@2d6547854af9e065": {
         "verdict": "keep",
-        "reason": "Index management feature for tuning database write performance.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Covers enabling and disabling indexes in the client to tune database performance.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
-      "post/duiliotacconi-com/2238@e952acfe9a1f7853": {
+      "post/duiliotacconi-com/2001@5529d302a898d9f4": {
         "verdict": "keep",
-        "reason": "Analyzes upgrade performance with telemetry and shows how storing BLOBs in the database slows upgrades.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Explains index management and its statistics for performance tuning.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@aea1381f91018eec": {
+      "post/duiliotacconi-com/2074@6fa17ac89cad59bd": {
         "verdict": "keep",
-        "reason": "Explains how to plan table indexes for performance and check whether they are used.",
-        "at": "2026-11-30T15:06:59.518Z",
+        "reason": "Uses telemetry to trace the sessions behind blocking and lock timeouts, which is performance troubleshooting.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-53-areopa-webinars/@e53839ec71b426d1": {
         "verdict": "drop",
-        "reason": "Promotes a general webinar series on many topics; performance is only one item on its list.",
-        "at": "2026-11-30T15:07:09.279Z",
+        "reason": "A general advert for a webinar series; it teaches no specific performance content.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "post/waldo-be/317739@5b3804a03ad435cc": {
-        "verdict": "drop",
-        "reason": "Its subject is the Sessions window in the Admin Center, which the Administration section documents more exactly.",
-        "at": "2026-11-30T15:07:09.279Z",
-        "v": 2
-      },
-      "post/waldo-be/318212@8029f096336be096": {
         "verdict": "keep",
-        "reason": "Covers troubleshooting missing indexes, which is database performance tuning.",
-        "at": "2026-11-30T15:07:09.279Z",
+        "reason": "Shows managing sessions and matching them to database locks to resolve performance issues.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "post/yzhums-com/77070@e05570bb46fed031": {
         "verdict": "keep",
-        "reason": "The feature exists so you can run accurate performance tests with the Performance Toolkit.",
-        "at": "2026-11-30T15:07:09.279Z",
-        "v": 2
-      },
-      "video/1x3QyBX3swg@78699e7bd67c4706": {
-        "verdict": "keep",
-        "reason": "Covers index management, usage statistics and tuning for database performance.",
-        "at": "2026-11-30T15:07:09.279Z",
-        "v": 2
-      },
-      "video/D7GxnNiGQ14@2446d7df83cf29ee": {
-        "verdict": "keep",
-        "reason": "Covers using background tasks, the job queue and the task scheduler to improve performance.",
-        "at": "2026-11-30T15:07:09.279Z",
+        "reason": "Matching a sandbox's database to production allows accurate performance testing.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "video/LW2JNV01sJo@f498c3ed6e27ea82": {
         "verdict": "keep",
-        "reason": "Presents Microsoft's performance optimization initiative for Business Central.",
-        "at": "2026-11-30T15:07:09.279Z",
+        "reason": "Microsoft's initiative on optimizing Business Central performance.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "video/snVsG69X-kw@96bf3633cbaa6ef7": {
         "verdict": "keep",
-        "reason": "Covers cloud scalability, the in-client performance profiler, database locks and the missing indexes page.",
-        "at": "2026-11-30T15:07:09.279Z",
+        "reason": "Covers cloud scalability, the performance profiler, the database locks and missing-indexes pages, and performance telemetry.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       },
       "video/XcQFvNnKpxk@41bd29e0fe59a068": {
         "verdict": "keep",
-        "reason": "Covers performance testing with the Performance Toolkit before go-live.",
-        "at": "2026-11-30T15:07:09.279Z",
+        "reason": "Shows performance testing with the Performance Toolkit (BCPT) before go-live.",
+        "at": "2026-12-09T01:03:01.658Z",
         "v": 2
       }
     },

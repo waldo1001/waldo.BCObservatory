@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:15.542Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: cb19b70db93b616e755e9deaa583bb84aee465f0
@@ -91,7 +91,7 @@ Just before inserting each row, the codeunit raises `OnBeforeInsertPaymentExoprt
 
 ## Best Practice
 
-Add the custom field to `Payment Export Data`, set it from the journal line in a subscriber to `OnBeforeInsertPaymentExoprtData`, and map it in the data exchange definition's field mapping like any standard column. Subscribe to `OnBeforeInsertPmtExportDataJnlFromGenJnlLine` only in an on-premises app that must also support the older path. The value usually starts on the payment journal line; see [carry vendor ledger fields to suggested payment lines](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-vendor-ledger-fields-to-suggested-payment-lines.md).
+Add the custom field to `Payment Export Data`, set it from the journal line in a subscriber to `OnBeforeInsertPaymentExoprtData`, and map it in the data exchange definition's field mapping like any standard column. Subscribe to `OnBeforeInsertPmtExportDataJnlFromGenJnlLine` only in an on-premises app that must also support the older path. The value usually starts on the payment journal line; see [carry vendor ledger fields to suggested payment lines](carry-vendor-ledger-fields-to-suggested-payment-lines.md).
 
 Copy the publisher's event name exactly. A subscriber that "corrects" the spelling names an event that does not exist, and the app does not compile. Fixed formats with their own XMLport, such as SEPA credit transfer, do not use this mapping; check which export the bank account's setup uses before relying on it.
 

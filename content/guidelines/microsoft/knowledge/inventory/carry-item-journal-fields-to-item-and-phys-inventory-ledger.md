@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:14:48.491Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 773d10124fbbd3b96889f5435284f6c7c1090fd9
@@ -103,7 +103,7 @@ A physical inventory line also produces one `Phys. Inventory Ledger Entry`. `Ins
 
 Add the field to `Item Journal Line` and to each ledger table the plan needs. Copy it to the item ledger entry in `OnAfterInitItemLedgEntry` on `Item Jnl.-Post Line`, the same subscriber that document posting uses; see carry sales line fields to the item ledger. Copy it to the physical inventory ledger entry in `OnBeforeInsertPhysInvtLedgEntry`, reading from the `ItemJournalLine` parameter.
 
-Values entered for each counted lot belong to the item tracking lines, not to the journal line; see [carry item tracking line fields to item ledger entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/carry-item-tracking-line-fields-to-item-ledger-entries.md). Post inventory changes only through item journals; see [post item ledger changes through item journals](../scm/post-item-ledger-changes-through-item-journals.md).
+Values entered for each counted lot belong to the item tracking lines, not to the journal line; see [carry item tracking line fields to item ledger entries](carry-item-tracking-line-fields-to-item-ledger-entries.md). Post inventory changes only through item journals; see [post item ledger changes through item journals](../scm/post-item-ledger-changes-through-item-journals.md).
 
 See sample: [`carry-item-journal-fields-to-item-and-phys-inventory-ledger.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/carry-item-journal-fields-to-item-and-phys-inventory-ledger.good.al).
 

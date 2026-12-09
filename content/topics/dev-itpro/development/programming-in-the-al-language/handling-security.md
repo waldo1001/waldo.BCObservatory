@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -186,6 +186,7 @@ links:
   localizations: []
   videos:
     - video/tDcT_51ktqo
+    - video/W_gve2ty7VM
   posts:
     - post/aardvarklabs-blog/2640
     - post/aardvarklabs-blog/3348
@@ -218,7 +219,7 @@ children:
 coverage:
   learn: 22
   code: 0
-  video: 1
+  video: 2
   blog: 7
   guideline: 0
 bc_forms: []
@@ -284,5 +285,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../posts/yzhums-com/64057.md) (community post): "WriteWithSecretsTo is a new method on the JsonObject type that adds SecretText values"
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../../../../posts/yzhums-com/65762.md) (community post): "use the Record.WritePermission() method in AL to check whether a user has write permissions"
 - [What's New: Server and Database - A Faster Runtime (2023 release wave 2)](../../../../videos/tDcT_51ktqo.md) (video): "Error Info Permission Checking; Permissions Work with Security Groups"
+- [What's New: AL-Go for GitHub on Security (2025 release wave 1)](../../../../videos/W_gve2ty7VM.md) (video): "azure trusted signing; github app authentication; secrets management"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

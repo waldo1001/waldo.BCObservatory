@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:21.698Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6577ead979f2cd561d81d0947499a6e7a456a16c
@@ -104,7 +104,7 @@ Lines copied from posted documents or archives are first built with `TransferFie
 
 Decide per field whether it must survive a copy. If it must, subscribe to `OnAfterRecalculateSalesLine` on `Copy Document Mgt.` and copy the value from `FromSalesLine` to `ToSalesLine`. For purchases, use `OnAfterRecalculatePurchLine`. The event runs only on the recalculation path, and the target line is not inserted yet, so assign the value without `Modify`.
 
-Mirror the line field on the posted and archive line tables with the same number; see [mirror sales fields on every TransferFields target](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-sales-fields-on-every-transferfields-target.md). Header fields that must not be copied are cleared in `OnAfterCopySalesHeaderDone`, as [plan the full path of a custom sales field](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/plan-the-full-path-of-a-custom-sales-field.md) explains.
+Mirror the line field on the posted and archive line tables with the same number; see [mirror sales fields on every TransferFields target](mirror-sales-fields-on-every-transferfields-target.md). Header fields that must not be copied are cleared in `OnAfterCopySalesHeaderDone`, as [plan the full path of a custom sales field](plan-the-full-path-of-a-custom-sales-field.md) explains.
 
 Test both copy modes: copy an open order with `Include Header` on and off, and copy a posted shipment.
 

@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: fa8397987ab7ddf5e416d515ccc938265f1e85c9
@@ -29,7 +29,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/style/renaming-objects-or-members-changes-translation-ids.md
     title: "microsoft/BCQuality: Renaming an object or member changes its translation IDs"
     date: "2026-11-19"
-    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -96,4 +96,4 @@ Do not report enabling `TranslationsWithNamespaces`, or adding a first namespace
 
 ---
 
-From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

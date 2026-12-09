@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:22.410Z"
   flags: []
 generated:
-  at: "2026-10-26T08:22:02.554Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,7 +55,6 @@ links:
     - post/thinkaboutit-be/7846
     - post/yzhums-com/61561
     - post/yzhums-com/63736
-    - post/yzhums-com/75896
   guidelines: []
 learn_toc_path:
   - Development
@@ -69,7 +68,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 5
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: fe61db885bb95f25bb8854d322aa17292fec5a821b950638783a42e1191c684c
@@ -113,6 +112,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "FlowFields in Business Central are not stored in the database and must be calculated explicitly"
 - [Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)](../../../../../posts/yzhums-com/61561.md) (community post): "FlowFields defined with CalcFormula show totals"
 - [Dynamics 365 Business Central Blog Series: FlowFields](../../../../../posts/yzhums-com/63736.md) (community post): "FlowFields support sum, average, exist, count, min, max and lookup calculations"
-- [Business Central 2026 release wave 2 (BC29): New system flow fields (SystemCreatedByUserName, SystemCreatedByFullName, SystemModifiedByUserName, and SystemModifiedByFullName)](../../../../../posts/yzhums-com/75896.md) (community post): "introduces four new system FlowFields (SystemCreatedByUserName, SystemCreatedByFullName"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

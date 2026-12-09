@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online",
+  "input_hash": "217065dca4f86c8ebd68928d915cff6fdbd72c0a7bb73a898841989ee891416b",
+  "summary": "Implementing Business Central online: planning guides for business processes, the implementation lifecycle, and migration from other systems. It answers questions on scoping an implementation, the Success by Design stages, and moving on-premises data to the cloud.",
+  "overview": "This section helps teams plan and run a Business Central online implementation, whether it is a new rollout or a move from another system. Three guides sit at the top level: a business process planning guide, an implementation and migration guide, and an implementation lifecycle guide.\n\nThe lifecycle guide uses the Success by Design framework from Dynamics 365 and takes a project from discovery through operation. The business process planning guide maps Dynamics 365 catalog processes to Business Central areas such as finance, purchasing, sales, inventory, manufacturing, projects, and service management. It helps you set scope and acceptance criteria. The implementation and migration guide covers planning, data migration, testing, go-live preparation, and post-implementation administration.\n\nStart with the lifecycle guide for the overall approach, then use the process planning guide to define scope. For moving data, go to the subtopic \"Migrate to Business Central online\". It has 47 pages on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs, and troubleshooting.",
+  "key_points": [
+    "The lifecycle guide follows Success by Design from discovery through operation and fits projects of any scope.",
+    "The business process planning guide maps catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management.",
+    "The process planning guide supports scope and acceptance criteria definition, gap analysis, and end-to-end scenarios.",
+    "The implementation and migration guide covers planning, data migration, testing, go-live preparation, and post-implementation administration.",
+    "It also touches environment configuration, user and permission management, and security and compliance.",
+    "Migration sources include Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, and custom SQL.",
+    "The migration subtopic covers choosing a path, the cloud migration tool, custom SQL migrations, FAQs, and troubleshooting."
+  ],
+  "members_used": 3,
+  "subtopics_used": 1,
+  "prompt_version": 1,
+  "at": "2026-12-09T01:04:40.556Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012201
+  }
+}

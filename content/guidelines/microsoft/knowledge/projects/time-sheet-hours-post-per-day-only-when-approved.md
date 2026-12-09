@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:35.317Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 606dc4fd83b07b81e32a711e25d71458834fd430
@@ -112,7 +112,7 @@ When a resource has `Use Time Sheet`, validating it on a `Job Journal Line` or a
 
 Design the feature per day, not per time sheet line. Create journal lines from `Time Sheet Detail`, set `Time Sheet No.`, `Time Sheet Line No.` and `Time Sheet Date` before validating the resource, and take the quantity from `GetMaxQtyToPost`. The simplest way is to run the suggest report for the journal batch. Filter on status Approved and on unposted details. Expect several journal lines, and several ledger entries, for one time sheet line. Tests should cover a partly posted day and a rejected line.
 
-For the copy events on the suggested lines, see [carry time sheet fields to the project journal](carry-time-sheet-fields-to-job-journal-through-suggest-lines.md). For where the posted flags are set, see [time sheet posting runs in Res. Jnl.-Post Line](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-posting-runs-in-res-jnl-post-line.md).
+For the copy events on the suggested lines, see [carry time sheet fields to the project journal](carry-time-sheet-fields-to-job-journal-through-suggest-lines.md). For where the posted flags are set, see [time sheet posting runs in Res. Jnl.-Post Line](time-sheet-posting-runs-in-res-jnl-post-line.md).
 
 See sample: [`time-sheet-hours-post-per-day-only-when-approved.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-hours-post-per-day-only-when-approved.good.al).
 

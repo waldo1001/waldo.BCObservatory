@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:14:01.565Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 140e4099ca8578373a7882c4170e8c3b74c78d8b
@@ -88,7 +88,7 @@ Unlike the sales event, `OnAfterPostPurchaseDoc` does not pass a `PreviewMode` p
 
 ## Best Practice
 
-Detect preview with `"Gen. Jnl.-Post Preview".IsActive()`, which reports whether a posting preview is running for any document type. Exit before any external side effect when it returns true. The other rules for after-posting subscribers apply unchanged; see [OnAfterPostSalesDoc runs after the posting commit](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/onafterpostsalesdoc-runs-after-the-posting-commit.md). In short: do not call `Commit()`, do not rely on rollback, and hand external calls to an outbox processed by a recurring job queue entry.
+Detect preview with `"Gen. Jnl.-Post Preview".IsActive()`, which reports whether a posting preview is running for any document type. Exit before any external side effect when it returns true. The other rules for after-posting subscribers apply unchanged; see [OnAfterPostSalesDoc runs after the posting commit](onafterpostsalesdoc-runs-after-the-posting-commit.md). In short: do not call `Commit()`, do not rely on rollback, and hand external calls to an outbox processed by a recurring job queue entry.
 
 When a design subscribes to after-posting events for both sales and purchases, plan the preview guard separately for each. Confirm each event's parameters in the target version's symbols instead of copying one subscriber's signature to the other.
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-05T01:04:18.789Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -439,6 +439,7 @@ links:
     - video/vnaySMIKnp8
     - video/xqFpiqmXjk0
   posts:
+    - post/duiliotacconi-com/2149
     - post/olofsimren-com/3545
     - post/olofsimren-com/3981
     - post/yzhums-com/63708
@@ -488,7 +489,7 @@ coverage:
   learn: 63
   code: 109
   video: 11
-  blog: 8
+  blog: 9
   guideline: 0
 bc_forms:
   - 50
@@ -686,6 +687,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9670 [Main] - Posting from Released production order affects Firm planned production order with same ID.](../../../changes/bcapps/9670.md) (code change): "Posting from Released production order affects Firm planned production order"
 - [#9803 [master] Variant Code mandatory should not allow to refresh the production order with no variant code](../../../changes/bcapps/9803.md) (code change): "Variant Code mandatory should not allow to refresh the production order"
 - [#9967 [Main]-Production BOM Version certification does not check Variant Mandatory on lines](../../../changes/bcapps/9967.md) (code change): "Production BOM Version certification now validates that variant codes are populated"
+- [Partial Record vs NST Caching : the strange case of Calculate Low Level Code](../../../posts/duiliotacconi-com/2149.md) (community post): "demonstrates how adding SetLoadFields to the Production BOM Version record"
 - [Reopen Finished Production Orders](../../../posts/olofsimren-com/3545.md) (community post): "Reopen Finished Production Orders. Business Central now allows users to reopen finished production orders"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "enables real-time data capture directly on shop floors and in warehouses"
 - [Business Central 2025 wave 1 (BC26): Experience improved usability in manufacturing](../../../posts/yzhums-com/63708.md) (community post): "improved usability in manufacturing with bulk status changes for production orders"

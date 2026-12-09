@@ -6,16 +6,16 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Refactored the Czech advance payment posting preview event binding to properly manage the event handler lifetime, move the SingleInstance marker to the event handler codeunit, and reuse the standard document entry insertion logic.",
+  "summary": "Fixed the Czech advance payment posting preview event binding. SingleInstance moved to the Post.Preview Event Handler CZZ codeunit so the preview buffers live as long as the manually bound handler, and document entries are now inserted through the standard Posting Preview Event Handler.InsertDocumentEntry.",
   "key_points": [
-    "Moved SingleInstance marker from Post Preview Handler to Post.Preview Event Handler to align preview buffer lifetime with the manually bound event handler instance",
-    "Replaced duplicated document entry insertion logic with calls to the standard Posting Preview Event Handler.InsertDocumentEntry method",
-    "Introduced Boolean helper procedures to return results of BindSubscription and UnbindSubscription operations",
-    "Used local codeunit variables for binding, unbinding, and accessing preview entries instead of module-level declarations",
-    "Maintains same public behavior while improving internal event subscription handling"
+    "SingleInstance moved from Post Preview Handler CZZ to Post.Preview Event Handler CZZ, keeping temporary preview entries in the shared handler instance",
+    "Local codeunit variables used for binding, unbinding and accessing preview entries",
+    "Boolean helper procedures return the results of BindSubscription and UnbindSubscription",
+    "Duplicated document entry insertion replaced by the standard InsertDocumentEntry method",
+    "No schema, data, permission or upgrade changes; no tests added"
   ],
-  "change_kind": "refactor",
-  "behavior_change": false,
+  "change_kind": "fix",
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

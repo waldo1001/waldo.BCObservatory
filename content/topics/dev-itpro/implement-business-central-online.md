@@ -2,19 +2,20 @@
 id: topic/dev-itpro/implement-business-central-online
 type: topic
 title: Implement Business Central online
-summary: "Learn section Implement Business Central online: 50 Microsoft Learn pages in 1 subtopics. Index of what Learn documents here, linked to Learn."
+summary: "Implementing Business Central online: planning guides for business processes, the implementation lifecycle, and migration from other systems. It answers questions on scoping an implementation, the Success by Design stages, and moving on-premises data to the cloud."
 tier: official
 language: en
 review:
-  state: derived
+  state: unreviewed
   by: null
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
-  prompts: {}
-  input_hash: 59ca37223b907a596eb7c0bcc062efc59edc460232cfe61a2cf9c96311a76715
+  prompts:
+    hub-topic: 1
+  input_hash: 217065dca4f86c8ebd68928d915cff6fdbd72c0a7bb73a898841989ee891416b
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -326,14 +327,32 @@ bc_forms:
   - 2502
   - 4003
 member_hash: 59ca37223b907a596eb7c0bcc062efc59edc460232cfe61a2cf9c96311a76715
-narrative: none
+narrative: generated
 ---
 
 # Implement Business Central online
 
-> Learn section Implement Business Central online: 50 Microsoft Learn pages in 1 subtopics. Index of what Learn documents here, linked to Learn.
+> Implementing Business Central online: planning guides for business processes, the implementation lifecycle, and migration from other systems. It answers questions on scoping an implementation, the Success by Design stages, and moving on-premises data to the cloud.
 
-Path: Implement Business Central online · tier official · system none · no narrative yet
+Path: Implement Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
+
+## Overview
+
+This section helps teams plan and run a Business Central online implementation, whether it is a new rollout or a move from another system. Three guides sit at the top level: a business process planning guide, an implementation and migration guide, and an implementation lifecycle guide.
+
+The lifecycle guide uses the Success by Design framework from Dynamics 365 and takes a project from discovery through operation. The business process planning guide maps Dynamics 365 catalog processes to Business Central areas such as finance, purchasing, sales, inventory, manufacturing, projects, and service management. It helps you set scope and acceptance criteria. The implementation and migration guide covers planning, data migration, testing, go-live preparation, and post-implementation administration.
+
+Start with the lifecycle guide for the overall approach, then use the process planning guide to define scope. For moving data, go to the subtopic "Migrate to Business Central online". It has 47 pages on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs, and troubleshooting.
+
+## Key points
+
+- The lifecycle guide follows Success by Design from discovery through operation and fits projects of any scope.
+- The business process planning guide maps catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management.
+- The process planning guide supports scope and acceptance criteria definition, gap analysis, and end-to-end scenarios.
+- The implementation and migration guide covers planning, data migration, testing, go-live preparation, and post-implementation administration.
+- It also touches environment configuration, user and permission management, and security and compliance.
+- Migration sources include Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, and custom SQL.
+- The migration subtopic covers choosing a path, the cloud migration tool, custom SQL migrations, FAQs, and troubleshooting.
 
 ## Subtopics
 

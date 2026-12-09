@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:06:00.791Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -327,14 +327,12 @@ links:
     - post/nataliekarolak-com/3494
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-9167085598395012736--e9edbb4eee
     - post/yzhums-com/61902
-    - post/yzhums-com/63730
     - post/yzhums-com/63942
     - post/yzhums-com/67310
     - post/yzhums-com/68077
     - post/yzhums-com/74975
   guidelines: []
   changes:
-    - change/bcapps/10134
     - change/bcapps/10247
     - change/bcapps/12339
     - change/bcapps/9038
@@ -359,7 +357,7 @@ coverage:
   learn: 69
   code: 0
   video: 2
-  blog: 12
+  blog: 11
   guideline: 0
 bc_forms: []
 member_hash: 4b85c5a961bfa013683b351bf15cdd48537c4ed457c3eb55957b8da3fe6729b7
@@ -410,7 +408,6 @@ Three standalone pages add supporting guidance. "Role-Based Customization" expla
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10134 [Bug 646487] Composite layout: focus fix, body-layout gating, and setup UI](../../../../changes/bcapps/10134.md) (code change): "Focus now moves to the newly created theme or header/footer part"
 - [#10247 [SOA] Show Cc recipients on email messages](../../../../changes/bcapps/10247.md) (code change): "Sales Order Agent email cards now display Cc recipients in a read-only field"
 - [#12339 [Fabric] adding reset button for a table](../../../../changes/bcapps/12339.md) (code change): "Adds a reset action for an individual table on the Fabric Platform Tables page"
 - [#9038 [master][Bug]: Page 615 "IC Inbox Transactions".RunInboxTransactions](../../../../changes/bcapps/9038.md) (code change): "IsFoundationEnabled check replaced by IsBasicOnlyEnabled in RunInboxTransactions"
@@ -424,8 +421,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How to write good tooltips as a BC developer](../../../../posts/nataliekarolak-com/3494.md) (community post): "write good tooltips as a BC developer"
 - [Business Central ToolTip and ToolTipML Properties Are Now Available on Pages](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-9167085598395012736--e9edbb4eee.md) (community post): "ToolTip and ToolTipML properties directly on page objects"
 - [Dynamics 365 Business Central: Why are customer pictures round and item pictures square?](../../../../posts/yzhums-com/61902.md) (community post): "ExtendedDatatype property set to Person for customer images, which the client renders"
-- [Dynamics 365 Business Central Blog Series: Preview files directly in the web client](../../../../posts/yzhums-com/63730.md) (community post): "preview various file types; pdf viewer; image viewer; web client"
-- [Dynamics 365 Business Central: How to preview Word (.docx) in web client without downloading (No control add-in and APIs)](../../../../posts/yzhums-com/63942.md) (community post): "preview Word (.docx) files in Business Central 2025 wave 1 without downloading"
+- [Dynamics 365 Business Central: How to preview Word (.docx) in web client without downloading (No control add-in and APIs)](../../../../posts/yzhums-com/63942.md) (community post): "preview Word (.docx) files in Business Central 2025 without downloading custom preview page"
 - [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../../posts/yzhums-com/67310.md) (community post): "modify(DefaultSummaryPart) in a page extension or declare it explicitly as a systempart"
 - [Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)](../../../../posts/yzhums-com/68077.md) (community post): "Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "Control add-ins are inserted into pages using the usercontrol keyword"

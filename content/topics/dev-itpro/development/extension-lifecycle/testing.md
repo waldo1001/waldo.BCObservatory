@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -90,12 +90,14 @@ links:
     - topic/dev-itpro/development/extension-lifecycle
   localizations: []
   videos:
+    - video/6B6F38AswE8
     - video/9CW5mydS9Vs
     - video/aNRzlbxVPWE
     - video/eUkx_VCcyoU
     - video/EurgqGU1jG0
     - video/hNom9ZZuca0
     - video/JI9OpaBx0nk
+    - video/kCTYPb5t5XQ
     - video/qlFEdXPjX6A
     - video/xB9kszf93hE
     - video/xr8C3c6WhOI
@@ -110,7 +112,6 @@ links:
     - post/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0
   guidelines: []
   changes:
-    - change/al-go/2342
     - change/al-go/2343
     - change/al-go/2457
     - change/al-go/2479
@@ -141,7 +142,7 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 9
+  video: 11
   blog: 8
   guideline: 0
 bc_forms:
@@ -198,7 +199,6 @@ Two pages cover wider concerns. The App Testing FAQ describes what to test befor
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2342 Fix incremental builds poisoning buildMode-specific artifacts (#2337)](../../../../changes/al-go/2342.md) (code change): "Fixed incremental builds in AL-Go that were corrupting buildMode-specific artifacts"
 - [#2343 RunTests action](../../../../changes/al-go/2343.md) (code change): "new RunTests action that runs tests with AlTool"
 - [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../../../../changes/al-go/2457.md) (code change): "Fixed codeunit discovery in the RunTests action"
 - [#2479 Harden PR file validation and refresh E2E coverage](../../../../changes/al-go/2479.md) (code change): "PR file validation in VerifyPRChanges.ps1 is tightened"
@@ -227,12 +227,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 29: What’s New in Page Scripting?](../../../../posts/thinkaboutit-be/8418.md) (community post): "Page Scripting integrates with CI/CD pipelines and complements AL automated tests"
 - [Agent Maron & waldo: Mission AL Runner](../../../../posts/waldo-be/318755.md) (community post): "AL code tests outside Business Central using Rust and an in-memory database"
 - [South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0.md) (community post): "structured approach to using AI for creating and scaling page scripting test automation"
+- [What's Next: AL-Go for GitHub (2025 release wave 1)](../../../../videos/6B6F38AswE8.md) (video): "AL-Go for GitHub security indirect templates nuget testing devops"
 - [Microsoft presents: Tests, dependencies, runners and evals for BC applications](../../../../videos/9CW5mydS9Vs.md) (video): "deterministic testing; propagated dependencies; application test library"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent task flow mapping; multi-turn conversation testing; Test library data creation"
 - [What's New: AL Language (2025 release wave 1)](../../../../videos/eUkx_VCcyoU.md) (video): "testing; http client; call stack; HTTP Client Handler for Testing"
 - [20260504 - Super fast tests covering 100% of your code](../../../../videos/EurgqGU1jG0.md) (video): "automated testing; code coverage; test patterns; environment configuration"
 - [What's new: Testability Enhancements (2026 release wave 2)](../../../../videos/hNom9ZZuca0.md) (video): "Data-driven Testing in AL"
 - [Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)](../../../../videos/JI9OpaBx0nk.md) (video): "outbound http testing; mocking; HTTP client handler; test isolation; request interception"
+- [What's New in AL-Go for GitHub: Productivity Enhancements (2025 release wave 2)](../../../../videos/kCTYPb5t5XQ.md) (video): "Page scripting test visualizer; Workflow input validation"
 - [What's New: AL Language (2025 release wave 2)](../../../../videos/qlFEdXPjX6A.md) (video): "AI Test Type; Required Test Isolation Property; Cancellation Token Propagation in VS Code"
 - [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../../../videos/xB9kszf93hE.md) (video): "Getting Started With Agent Testing: Why Are Evaluations Important"
 - [What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)](../../../../videos/xr8C3c6WhOI.md) (video): "Page Scripting Tests in AL-Go Workflow"

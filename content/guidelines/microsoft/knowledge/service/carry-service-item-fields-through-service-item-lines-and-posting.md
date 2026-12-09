@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:17:06.712Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 5574f6f167ef2c5da6373344fdc47495548bfa29
@@ -169,7 +169,7 @@ None of these copies sets the service item number. Only `Service Ledger Entry` r
 
 Decide which records must show the service item value, then extend each hop on that path. Add the field to `Service Item Line` and copy it in `OnAfterSetServItemInfo`. Add it to `Service Line` and copy it in `OnValidateServiceItemLineNoOnBeforeValidateContractNo`. For invoices and credit memos without item lines, copy from `Service Item` when `Service Line`.`Service Item No.` is validated.
 
-From the service line, follow the ledger the plan names. For item ledger entries, copy to `Item Journal Line` in `OnAfterCopyToItemJnlLine` on `Service Line`, then to the entry in `OnAfterInitItemLedgEntry`; see carry sales line fields to the item ledger. For resource ledger entries, copy in `OnAfterCopyToResJournalLine` on `Service Line`, then in `OnAfterCopyFromResJnlLine` on `Res. Ledger Entry`. Posted service documents take the value by `TransferFields`; see [mirror service fields on posted service documents](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.md).
+From the service line, follow the ledger the plan names. For item ledger entries, copy to `Item Journal Line` in `OnAfterCopyToItemJnlLine` on `Service Line`, then to the entry in `OnAfterInitItemLedgEntry`; see carry sales line fields to the item ledger. For resource ledger entries, copy in `OnAfterCopyToResJournalLine` on `Service Line`, then in `OnAfterCopyFromResJnlLine` on `Res. Ledger Entry`. Posted service documents take the value by `TransferFields`; see [mirror service fields on posted service documents](mirror-service-fields-and-follow-up-after-service-posting.md).
 
 See sample: [`carry-service-item-fields-through-service-item-lines-and-posting.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.good.al).
 

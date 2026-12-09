@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14716",
+  "input_hash": "76beafe7191f97506f731c0d3ecf9f290fb15bacc4f04c4c46ac87a0a95d1b39",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-09T01:03:31.251Z",
+  "issues": [
+    "Key point 3 misstates the logic. The change exempts the shipment step when New Location Code is a Use As In-Transit location; it does not newly restrict rejections to blank transit locations.",
+    "Key point 4 says 'all localization layers', but only the W1, ES and RU layers change."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024351,
+    "changes_in_call": 6
+  }
+}

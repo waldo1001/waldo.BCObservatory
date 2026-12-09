@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-09T00:59:24.198Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e39ece6ee145ede5a1bfa09fa2dedc2a36854e6d18e43bcb048f0ad31785b2e7
+  input_hash: d7d566b1c7be80df10ae507e0d421f916b9f7c123cd8e8a941112dcb7e8007a6
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBaseDeployment/app
@@ -141,9 +141,9 @@ links:
   topics:
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
     - topic/business-central/development-and-administration/migrate-to-business-central-online
-    - topic/dev-itpro/administration/migrate-to-business-central-online
-    - topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/overview
-    - topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/overview
+    - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
+    - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview
+    - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/overview
   localizations: []
   videos:
     - video/f_i4_BRz-oA
@@ -185,9 +185,9 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 - [Customize with extensions](../topics/business-central/development-and-administration/customize-business-central/customize-with-extensions.md) (Development and administration > Customize Business Central): 2 objects
 - [Migrate to Business Central online](../topics/business-central/development-and-administration/migrate-to-business-central-online.md) (Development and administration): 2 objects
-- [Migrate to Business Central online](../topics/dev-itpro/administration/migrate-to-business-central-online.md) (Administration): 2 objects
-- [Overview](../topics/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp/overview.md) (Administration > Migrate to Business Central online > Migrate from Dynamics GP): 2 objects
-- [Overview](../topics/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-sl/overview.md) (Administration > Migrate to Business Central online > Migrate from Dynamics SL): 2 objects
+- [Migrate to Business Central online](../topics/dev-itpro/implement-business-central-online/migrate-to-business-central-online.md) (Implement Business Central online): 2 objects
+- [Overview](../topics/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview.md) (Implement Business Central online > Migrate to Business Central online > Migrate from Dynamics GP): 2 objects
+- [Overview](../topics/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/overview.md) (Implement Business Central online > Migrate to Business Central online > Migrate from Dynamics SL): 2 objects
 
 ## Objects
 

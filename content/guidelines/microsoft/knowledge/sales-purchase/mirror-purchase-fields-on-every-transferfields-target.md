@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:53.780Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 48aefcfefba6a30a3eb1f79a8f772e46090cd086
@@ -115,7 +115,7 @@ Purchase posting creates posted headers with `TransferFields(PurchHeader, true, 
 
 Give the custom field the same field number, name, type and length on `Purchase Header` or `Purchase Line` and on every target table the plan needs. Unless the plan states that a document type never needs the field, that means all four posted tables and the archive. Type and length must match, as [TransferFields mirrored fields must match type and length](../data-modeling/transferfields-mirrored-fields-must-match-type-and-length.md) explains.
 
-No subscriber is needed for these stages; the standard `TransferFields` call does the copy. Keep the mirrored fields non-editable on the posted tables. Sales documents follow the same rule; see [mirror sales fields on every TransferFields target](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-sales-fields-on-every-transferfields-target.md).
+No subscriber is needed for these stages; the standard `TransferFields` call does the copy. Keep the mirrored fields non-editable on the posted tables. Sales documents follow the same rule; see [mirror sales fields on every TransferFields target](mirror-sales-fields-on-every-transferfields-target.md).
 
 See sample: [`mirror-purchase-fields-on-every-transferfields-target.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-purchase-fields-on-every-transferfields-target.good.al).
 

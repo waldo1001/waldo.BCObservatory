@@ -2,21 +2,21 @@
 id: topic/dev-itpro/integration
 type: topic
 title: Integration
-summary: "Integration in Business Central covers how to connect it to other systems: web services and REST APIs, events and webhooks, Microsoft 365, Dataverse, Power Platform, Fabric, Azure, infrastructure services, Shopify, Dynamics 365 Sales and Field Service. It helps choose an integration approach and find setup or troubleshooting guidance."
+summary: "Integration in Business Central: how to connect it to other systems through web services, REST APIs, events, Microsoft 365, Dataverse, Power Platform, Fabric, Azure, infrastructure services and Shopify. It helps an agent choose an integration approach and find setup, security and troubleshooting guidance."
 tier: official
 language: en
 system: integration
 review:
   state: reviewed
   by: opus
-  at: "2026-11-22T01:00:28.230Z"
+  at: "2026-12-09T01:04:54.887Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 75b00f56908af8517a77f6e2d5081e96b7c95f768eb31a0906c8c9f01614241c
+  input_hash: a2f4d0891674c23258c5488ac9b0c66dffb8a496eb878bf26d69a89c163f1092
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v1.0/
@@ -506,28 +506,28 @@ narrative: generated
 
 # Integration
 
-> Integration in Business Central covers how to connect it to other systems: web services and REST APIs, events and webhooks, Microsoft 365, Dataverse, Power Platform, Fabric, Azure, infrastructure services, Shopify, Dynamics 365 Sales and Field Service. It helps choose an integration approach and find setup or troubleshooting guidance.
+> Integration in Business Central: how to connect it to other systems through web services, REST APIs, events, Microsoft 365, Dataverse, Power Platform, Fabric, Azure, infrastructure services and Shopify. It helps an agent choose an integration approach and find setup, security and troubleshooting guidance.
 
 Path: Integration · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Integration is the entry point for designing integrations to and from Business Central. The Integration Overview page is written for architects and developers. It compares the options: web services, the REST API stack, built-in integrations, and connections to Microsoft 365, Power Platform, Dynamics 365, Dataverse, Fabric, Shopify and Azure services. Start there to pick an approach.
+This section covers every way Business Central exchanges data with other systems. The Integration Overview page is written for architects and developers. It lays out the options: web services and the REST API stack, built-in integrations, and connections to Microsoft 365, Power Platform, Dynamics 365, Dataverse, Fabric, Shopify and Azure services. Start there to pick an approach.
 
-The subtopics split by technique and target. Web services is the largest (294 pages) and covers OData, SOAP and API endpoints, publishing, security, telemetry and performance. Connect apps, events and webhooks cover custom point-to-point and event-driven integrations. Other subtopics cover Microsoft 365 (Excel, OneDrive, Outlook, Teams, Word), Dataverse (synchronization and virtualization), Power Platform, Fabric, Azure, infrastructure services and the Shopify connector.
+Subtopics then go into each option. Web services is the largest (294 pages) and covers OData, SOAP and API endpoints, publishing, authentication, telemetry and performance. Connect apps and the events topic cover point-to-point API development, business events (preview) and webhooks. Dataverse, Power Platform, Fabric, Office and Microsoft 365, Azure and infrastructure services, and Shopify each have their own topic.
 
-Two pages in this section cover Dynamics 365 products directly. Integrating with Dynamics 365 Sales works through Dataverse, so the Dataverse subtopic is relevant for its synchronization setup. Integrating with Dynamics 365 Field Service syncs work orders with project journals and supports resource scheduling and service order status management.
+Two pages in this hub cover Dynamics 365 products directly. The Dynamics 365 Sales page describes integration through Dataverse, including connection settings, security roles, unit group mapping, table synchronization and record coupling. The Field Service page describes syncing work orders with project journals (2021 release wave 2).
 
 ## Key points
 
-- The overview page compares integration options: web services, REST APIs, built-in integrations, and links to Microsoft 365, Power Platform, Dynamics 365, Dataverse, Fabric, Shopify and Azure.
-- Web services (294 pages) cover OData, SOAP and API endpoints, how to publish, consume and secure them, telemetry monitoring, and performance tuning.
-- Connect apps covers REST API integrations: API pages and queries, OAuth 2.0 and service-to-service authentication, OData filters, batch requests and headers.
-- Event-based integration uses business events (preview) via Dataverse and Power Automate, and webhooks that push notifications when entities change.
+- The Integration Overview page compares the options: web services, REST APIs, built-in integrations, and links to Microsoft 365, Power Platform, Dynamics 365, Dataverse, Fabric, Shopify and Azure.
+- Web services (OData, SOAP, API endpoints) is the largest topic. It covers publishing, consuming, securing, monitoring with telemetry, tuning and troubleshooting.
+- Connect apps covers building API pages and queries, OAuth 2.0 and service-to-service authentication, OData filters, batch requests and request headers.
+- Events-based integration uses business events (preview) through Dataverse and Power Automate, and webhooks that push notifications when entities change.
 - Dataverse integration offers two approaches: data synchronization (Base Integration Solution, mappings, coupling, AL proxy tables) and data virtualization (virtual tables).
-- Dynamics 365 Sales integration runs through Dataverse. It covers bidirectional synchronization, sales order integration, item availability, unit group mapping and record coupling.
-- Dynamics 365 Field Service integration (2021 release wave 2) syncs work orders with project journals, with resource scheduling and service order status management.
-- Fabric integration mirrors Business Central online data into OneLake. The Shopify connector syncs items, prices, inventory, customers and orders.
+- Dynamics 365 Sales integration goes through Dataverse and supports bidirectional sync, sales order processing, item availability, unit group mapping and record coupling.
+- Dynamics 365 Field Service integration syncs work orders with project journals and supports resource scheduling and service order status (2021 release wave 2).
+- Fabric integration mirrors Business Central online data into OneLake. It also covers other extraction methods and Copilot Studio through the MCP server.
 
 ## Subtopics
 

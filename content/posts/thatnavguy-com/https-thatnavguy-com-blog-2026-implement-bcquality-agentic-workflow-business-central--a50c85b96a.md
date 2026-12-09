@@ -20,7 +20,7 @@ review:
   at: "2026-10-07T23:47:35.750Z"
   flags: []
 generated:
-  at: "2026-11-08T00:19:04.246Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -92,7 +92,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-08T00:52:49.906Z"
+  probed_at: "2026-12-09T01:00:31.726Z"
 ---
 
 # How to implement Microsoft BCQuality in your GitHub Pull Request

@@ -7,16 +7,16 @@
     "platform",
     "finance"
   ],
-  "summary": "Intercompany feature-specific indexes on G/L Entry, Customer, and Vendor are now disabled at runtime for companies that don't use intercompany functionality, and re-enabled when the first intercompany partner is created.",
+  "summary": "The IC Partner Code indexes on G/L Entry, Customer and Vendor are now turned off by an upgrade step in companies with no IC partners. Inserting the first IC partner queues them to be rebuilt in the next maintenance window.",
   "key_points": [
-    "Indexes on IC Partner Code fields are disabled during upgrade for companies without IC partners, reducing database overhead",
-    "Indexes are automatically re-enabled when the first IC partner is created via a new event subscriber",
-    "New companies retain indexes initially and have them disabled at the next upgrade cycle",
-    "Disabling indexes avoids full table scans by only checking if IC Partner table is empty rather than scanning G/L Entry, Customer, or Vendor",
-    "Copy Company operations inherit the index state from the source company"
+    "Per-company upgrade step disables the IC Partner Code indexes when the IC Partner table is empty",
+    "Only IC Partner is checked, avoiding costly scans of G/L Entry, Customer and Vendor",
+    "New OnAfterInsertEvent subscriber on IC Partner queues missing indexes via Index Management when the first partner is created",
+    "New companies keep the indexes until the next upgrade; Copy Company inherits the source index state",
+    "Upgrade tag added in Upgrade Tag Definitions for W1 and several country layers"
   ],
   "change_kind": "performance",
-  "behavior_change": false,
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

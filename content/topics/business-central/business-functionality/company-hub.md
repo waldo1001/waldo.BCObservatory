@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.204Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,8 +58,6 @@ links:
   posts:
     - post/yzhums-com/72442
   guidelines: []
-  changes:
-    - change/bcapps/11741
 learn_toc_path:
   - Business functionality
   - Company hub
@@ -112,11 +110,10 @@ Start with the page on adding companies if the hub is empty. Go to the managemen
 - [Manage Work Across Multiple Companies in the Company Hub](https://learn.microsoft.com/dynamics365/business-central/company-hub): Use the Business Central company hub to view company summaries, open connected companies, and prioritize assigned tasks across online environments.
 - [Troubleshooting your company hub](https://learn.microsoft.com/dynamics365/business-central/company-hub-troubleshooting): Troubleshoot common connectivity and data-refresh issues when using the company hub in Dynamics 365 Business Central to manage multiple companies.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11741 [MCP] Add company and environment descriptions](../../../changes/bcapps/11741.md) (code change): "Company and environment descriptions are now stored and exposed via APIs"
 - [Dynamics 365 Business Central: Open the same list in a new tab when switching companies](../../../posts/yzhums-com/72442.md) (community post): "open the same list page in a new tab while keeping the original company context"
 
 ## Business Central pages and reports

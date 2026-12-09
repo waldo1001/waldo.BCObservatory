@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -95,7 +95,6 @@ links:
     - change/al-go/2323
     - change/al-go/2330
     - change/al-go/2331
-    - change/al-go/2342
     - change/bcapps/10086
     - change/bcapps/10251
     - change/bcapps/11682
@@ -159,7 +158,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2323 Fix enableCodeAnalyzersOnTestApps not disabling customCodeCops in workspace compilation](../../../../changes/al-go/2323.md) (code change): "Fix enableCodeAnalyzersOnTestApps not disabling customCodeCops in workspace compilation"
 - [#2330 Emit valid SARIF URIs for AL code analysis paths containing spaces](../../../../changes/al-go/2330.md) (code change): "Emit valid SARIF URIs for AL code analysis paths containing spaces"
 - [#2331 Support trackALAlertsInGitHub for workspace compilation build path](../../../../changes/al-go/2331.md) (code change): "Support trackALAlertsInGitHub for workspace compilation build path"
-- [#2342 Fix incremental builds poisoning buildMode-specific artifacts (#2337)](../../../../changes/al-go/2342.md) (code change): "Prevents AL1153 compiler errors from runtime version mismatches"
 - [#10086 Make AA0194 an error in the base ruleset](../../../../changes/bcapps/10086.md) (code change): "Make AA0194 an error in the base ruleset"
 - [#10251 Ruleset hardening: promote 5 rules from Warning to Error](../../../../changes/bcapps/10251.md) (code change): "Five analyzer rules were promoted back to Error by removing their overrides"
 - [#11682 [Expense Agent] Remove migration TODO and analyzer suppressions](../../../../changes/bcapps/11682.md) (code change): "Code validated with BCApps ruleset and analyzers"

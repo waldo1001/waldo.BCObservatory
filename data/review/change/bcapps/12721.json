@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/12721",
+  "input_hash": "ea8c25d8f238909167275df5d05490748727435fcb3ac8bcadf9afcf80ed9dc4",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:27.617Z",
+  "issues": [
+    "Page matches the description: 4 redundant SE files removed, SE inherits W1 sources."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025481,
+    "changes_in_call": 6
+  }
+}

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:17:40.523Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2c4e63be89732baa4e628e7c4f4eb597b9cc010f
@@ -154,10 +154,10 @@ The integration events on `Shpfy Customer Events` (codeunit 30115) and `Shpfy Pr
 Write the master side into the design for customers and for items, and name the shop settings it requires. Then hook only the events of that direction.
 
 - Shopify is the master: set your fields in `OnAfterCreateCustomer` and `OnAfterUpdateCustomer`, and call `Customer.Modify`, because the record is already saved. For items, set fields in `OnDoUpdateItemBeforeModify` and set `IsModifiedByEvent` to true. The connector then modifies the item even when no standard field changed. In `OnAfterCreateItem`, assign and call `Item.Modify`.
-- BC is the master: adjust the standard `Shpfy Customer` and `Shpfy Customer Address` values in `OnBeforeSendCreateShopifyCustomer` and `OnBeforeSendUpdateShopifyCustomer`, just before the connector sends them. For products, see [send custom item data as metafields](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.md).
+- BC is the master: adjust the standard `Shpfy Customer` and `Shpfy Customer Address` values in `OnBeforeSendCreateShopifyCustomer` and `OnBeforeSendUpdateShopifyCustomer`, just before the connector sends them. For products, see [send custom item data as metafields](send-custom-item-data-to-shopify-as-metafields.md).
 - Custom matching of Shopify customers: use `OnBeforeFindMapping`, set `"Customer SystemId"` and save the Shopify customer yourself.
 
-Both directions can run in a job queue session, so subscribers must not need UI; see [Shopify connector extension points](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.md).
+Both directions can run in a job queue session, so subscribers must not need UI; see [Shopify connector extension points](extend-the-shopify-connector-through-integration-events-and-public-objects.md).
 
 See sample: [`decide-the-master-side-before-extending-shopify-customer-and-item-sync.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.good.al).
 

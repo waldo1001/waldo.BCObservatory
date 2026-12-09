@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/13733",
+  "input_hash": "9beb95c0a3165b3f6832afa8b207d3accb743a320c7fef6c6d31bbe8cd8168da",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-09T01:03:31.251Z",
+  "issues": [
+    "Summary says PEPPOL credit memo exports now include the reference. The description only claims this for XRechnung and ZUGFeRD; PEPPOL files change, but the description frames them as preserving document-provider behavior.",
+    "The key point saying the PEPPOL provider interface was 'extended to support the new reference' is an inference. The description only says signatures are retained and legacy providers keep working.",
+    "The bounded XRechnung import attachment extension length is not mentioned on the page."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024351,
+    "changes_in_call": 6
+  }
+}

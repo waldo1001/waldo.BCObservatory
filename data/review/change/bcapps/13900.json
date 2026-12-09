@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/13900",
+  "input_hash": "801c97d6b609050927ac0aea9585e20491cdaf74ff8917a496bbec865acf69aa",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:26.272Z",
+  "issues": [
+    "Summary and points are consistent with a one-line change to the demo data employee number series; the specifics of the change are not visible but the page does not overclaim.",
+    "Line-count key point is low value but harmless."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019335,
+    "changes_in_call": 6
+  }
+}

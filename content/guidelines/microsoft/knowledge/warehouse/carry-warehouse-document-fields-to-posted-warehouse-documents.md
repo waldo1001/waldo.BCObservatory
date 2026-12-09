@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:55.909Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 71fc3c69d970be81512690e7b2d8e51ef4f3fc8f
@@ -140,7 +140,7 @@ The warehouse lines get the value from the source document line; see [carry sour
 
 See sample: [`carry-warehouse-document-fields-to-posted-warehouse-documents.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-warehouse-document-fields-to-posted-warehouse-documents.good.al).
 
-For values that must reach the posted sales shipment, purchase receipt or item ledger entries, see [carry warehouse shipment and receipt values to the source document before posting](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-warehouse-shipment-and-receipt-values-to-the-source-document-before-posting.md) and [warehouse shipment and receipt posting commits per source document](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/warehouse-shipment-and-receipt-posting-commits-per-source-document.md).
+For values that must reach the posted sales shipment, purchase receipt or item ledger entries, see [carry warehouse shipment and receipt values to the source document before posting](carry-warehouse-shipment-and-receipt-values-to-the-source-document-before-posting.md) and [warehouse shipment and receipt posting commits per source document](warehouse-shipment-and-receipt-posting-commits-per-source-document.md).
 
 ## Anti Pattern
 

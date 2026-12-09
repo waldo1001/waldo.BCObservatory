@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:22.232Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0d23dcb8c9428d739b8fc9fa6ea799dc965f65f9
@@ -106,7 +106,7 @@ Cancel also posts the credit memo in the same run, normally after a `Commit`. If
 
 ## Best Practice
 
-Classify every custom field that is mirrored on the posted invoice. Business data stays mirrored and needs no code; see [mirror sales fields on every TransferFields target](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-sales-fields-on-every-transferfields-target.md). Per-document state is cleared in a subscriber to `OnAfterCopySalesHeaderDone` on `Copy Document Mgt.`, which runs after the header copy and before the header is modified. Use `OnAfterCopyPurchHeaderDone` for purchases. Clearing it there covers Cancel, Correct, creating a corrective credit memo without posting, and a manual Copy Document from a posted invoice.
+Classify every custom field that is mirrored on the posted invoice. Business data stays mirrored and needs no code; see [mirror sales fields on every TransferFields target](mirror-sales-fields-on-every-transferfields-target.md). Per-document state is cleared in a subscriber to `OnAfterCopySalesHeaderDone` on `Copy Document Mgt.`, which runs after the header copy and before the header is modified. Use `OnAfterCopyPurchHeaderDone` for purchases. Clearing it there covers Cancel, Correct, creating a corrective credit memo without posting, and a manual Copy Document from a posted invoice.
 
 Make custom posting checks valid for a credit memo created this way. Test Cancel on an invoice that has the custom fields filled, and read the posted credit memo back.
 

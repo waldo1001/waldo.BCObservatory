@@ -2,19 +2,20 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
 type: topic
 title: Migrate to Business Central online
-summary: "Learn section Implement Business Central online > Migrate to Business Central online: 47 Microsoft Learn pages in 4 subtopics. Index of what Learn documents here, linked to Learn."
+summary: Migration of on-premises data to Business Central online from Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, or custom SQL sources. It answers questions on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs and troubleshooting.
 tier: official
 language: en
 review:
-  state: derived
+  state: unreviewed
   by: null
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
-  prompts: {}
-  input_hash: 3e681f12053ed41871ae21d7270263821d2e64f833d78433d94d1612da09caf7
+  prompts:
+    hub-topic: 1
+  input_hash: 6177cb2a88da1b487590e1480edb894bdde4bb5fe016c41756514916e667d04e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -335,14 +336,33 @@ bc_forms:
   - 2502
   - 4003
 member_hash: 3e681f12053ed41871ae21d7270263821d2e64f833d78433d94d1612da09caf7
-narrative: none
+narrative: generated
 ---
 
 # Migrate to Business Central online
 
-> Learn section Implement Business Central online > Migrate to Business Central online: 47 Microsoft Learn pages in 4 subtopics. Index of what Learn documents here, linked to Learn.
+> Migration of on-premises data to Business Central online from Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, or custom SQL sources. It answers questions on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs and troubleshooting.
 
-Path: [Implement Business Central online](../implement-business-central-online.md) > Migrate to Business Central online · tier official · system none · no narrative yet
+Path: [Implement Business Central online](../implement-business-central-online.md) > Migrate to Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
+
+## Overview
+
+This section explains how to move on-premises data and workloads into Business Central online. The overview page lists the supported paths and the approaches behind them: the cloud migration tool, configuration packages, company configuration templates, master data migration, and reimplementation from Business Central 14.
+
+Source-specific subtopics cover Business Central on-premises, Dynamics NAV, Dynamics GP and Dynamics SL. The Business Central, GP and SL subtopics follow similar stages: preparation, cloud migration setup, data replication, data upgrade and completion. The NAV subtopic covers the path through BC14 and the conversion of C/AL customizations to AL extensions.
+
+Start with the overview to pick a path, then open the subtopic for your source. For other SQL-based sources, use the custom migration page. Use the FAQ and the troubleshooting page when replication or setup fails.
+
+## Key points
+
+- The overview covers supported sources: Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and custom SQL sources.
+- Business Central on-premises, GP and SL migrations follow stages of setup, replication, data upgrade and completion.
+- Dynamics NAV migration goes through BC14 and requires converting C/AL customizations to AL extensions.
+- Custom SQL migrations can use no-code table, replication and setup mappings, custom migration apps, or an extended BC14 reimplementation tool.
+- Custom migration apps use a custom migration provider interface and a table mapping interface.
+- The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, permissions and data compression.
+- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company names and Tenant Media table monitoring.
+- The SL subtopic also covers error handling and post-migration users and permissions.
 
 ## Subtopics
 

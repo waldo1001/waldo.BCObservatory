@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.171Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,6 +61,7 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/expense-agent-preview
   localizations: []
   videos:
+    - video/_Bv3VX-kkpo
     - video/4TE8uwIi91k
     - video/ARKckFygbWQ
     - video/cVfZoDwKYpI
@@ -105,7 +106,7 @@ children: []
 coverage:
   learn: 4
   code: 3
-  video: 8
+  video: 9
   blog: 2
   guideline: 0
 bc_forms:
@@ -175,6 +176,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14884 [Expense Agent] Replace the receipt of a corporate card expense](../../../../changes/bcapps/14884.md) (code change): "Expense Agent now supports replacing receipts on corporate card expenses"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
+- [What's New: User Experience Enhancements (2025 release wave 2)](../../../../videos/_Bv3VX-kkpo.md) (video): "sales order agent; agent instructions; agent assistant instructions"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../../videos/4TE8uwIi91k.md) (video): "Receipt scanning with auto capture; Bulk receipt upload; Mileage expense creation"
 - [Expense Agent: Web App Experience (2026 release wave 1)](../../../../videos/ARKckFygbWQ.md) (video): "receipt capture; receipt extraction; automatic categorization; itemization; compliance rules"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../../../videos/cVfZoDwKYpI.md) (video): "Expense Agent; Receipt Extraction via AI; Mobile Expense Submission"

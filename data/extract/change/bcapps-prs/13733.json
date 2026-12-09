@@ -6,13 +6,13 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "Credit memo exports for XRechnung, ZUGFeRD, and PEPPOL now include original invoice references in the correct UBL/CII locations, resolved from invoice history when available.",
+  "summary": "XRechnung and ZUGFeRD exports of posted sales and service credit memos now include the original invoice reference (BT-25), resolved from invoice history. The related PEPPOL code was adjusted so selected and legacy document providers keep working, and imported XRechnung attachment extensions are bounded to the field length.",
   "key_points": [
-    "Original invoice reference (BT-25) added to XRechnung and ZUGFeRD exports for posted sales and service credit memos",
-    "Reference resolved from corresponding sales/service invoice history; blank, non-invoice, and unresolved links are omitted",
-    "PEPPOL document provider interface extended to support the new reference information",
-    "Comprehensive test coverage includes Germany format tests and PEPPOL tests for valid/missing references, sales/service scenarios, and custom providers",
-    "No breaking changes to public signatures or production table schemas"
+    "Original invoice reference (BT-25) written to XRechnung (UBL) and ZUGFeRD (CII) credit memo exports for posted sales and service credit memos",
+    "Reference resolved from the matching sales or service invoice history; blank, non-invoice and unresolved links are omitted",
+    "Stale references between repeated exports are prevented",
+    "PEPPOL codeunits, provider interface and credit memo xmlport updated while keeping selected and legacy provider behavior",
+    "XRechnung import bounds attachment file extensions to the field length; public signatures and table schemas unchanged"
   ],
   "change_kind": "feature",
   "behavior_change": true,

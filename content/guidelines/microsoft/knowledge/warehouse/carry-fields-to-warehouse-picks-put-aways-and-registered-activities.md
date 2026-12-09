@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:33.331Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d83cc1b179cd92b61dbe7d2edb90836e0fcf4fe4
@@ -151,7 +151,7 @@ Give the field the same number and type on `Warehouse Activity Line` and `Regist
 - Picks from shipments: `OnAfterTransferFromShptLine` on table `Warehouse Activity Line`. It runs for every temporary take, place and breakbulk line, so all of them get the value.
 - Put-aways from receipts: `OnBeforeWhseActivLineInsert` on `"Create Put-away"`, reading the posted receipt line.
 
-When the value must reach warehouse entries, add it to `Warehouse Journal Line` and `Warehouse Entry`. Copy it in `OnBeforeWhseJnlRegisterLine` on `"Whse.-Activity-Register"`, then to the entry in `OnBeforeInsertWhseEntry`, as described in [carry fields to warehouse entries through the warehouse journal line](carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md). The earlier hops are in [carry source line fields to warehouse receipt and shipment lines](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md) and [carry warehouse document fields to posted warehouse documents](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-warehouse-document-fields-to-posted-warehouse-documents.md).
+When the value must reach warehouse entries, add it to `Warehouse Journal Line` and `Warehouse Entry`. Copy it in `OnBeforeWhseJnlRegisterLine` on `"Whse.-Activity-Register"`, then to the entry in `OnBeforeInsertWhseEntry`, as described in [carry fields to warehouse entries through the warehouse journal line](carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md). The earlier hops are in [carry source line fields to warehouse receipt and shipment lines](carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md) and [carry warehouse document fields to posted warehouse documents](carry-warehouse-document-fields-to-posted-warehouse-documents.md).
 
 See sample: [`carry-fields-to-warehouse-picks-put-aways-and-registered-activities.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-to-warehouse-picks-put-aways-and-registered-activities.good.al).
 

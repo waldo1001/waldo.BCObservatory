@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:21.770Z"
   flags: []
 generated:
-  at: "2026-10-26T08:22:02.554Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,6 +82,7 @@ links:
   localizations: []
   videos:
     - video/_6bYqpKzL8s
+    - video/42adOzECiA0
   posts:
     - post/yzhums-com/74594
   guidelines: []
@@ -96,7 +97,7 @@ children:
 coverage:
   learn: 7
   code: 2
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -172,6 +173,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central Cloud: Production vs. Sandbox Environments – Key Differences](../../../../posts/yzhums-com/74594.md) (community post): "Production environments are deployed on dedicated Azure performance tiers"
 - [Upgrade Business Central Sandbox to Preview Version](../../../../videos/_6bYqpKzL8s.md) (video): "Update existing sandbox to preview version"
+- [What's New: Upgrade to Preview (2025 release wave 2)](../../../../videos/42adOzECiA0.md) (video): "Upgrade to Preview sandbox environment admin center version management"
 
 ## Business Central pages and reports
 

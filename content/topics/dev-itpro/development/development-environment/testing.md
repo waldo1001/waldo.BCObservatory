@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -116,6 +116,7 @@ links:
   videos:
     - video/B8cWQGwajwQ
   posts:
+    - post/demiliani-com/12482
     - post/yzhums-com/67705
   guidelines: []
   changes:
@@ -131,7 +132,7 @@ coverage:
   learn: 11
   code: 0
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 149000
@@ -192,6 +193,7 @@ Other pages cover running and extending tests. These include running AL tests in
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13598 Fix concurrent initialization of My Notifications](../../../../changes/bcapps/13598.md) (code change): "Added five deterministic regression tests covering all three table helpers"
+- [Dynamics 365 Business Central: update sandbox environments to preview versions.](../../../../posts/demiliani-com/12482.md) (community post): "to test new features with their own data and installed extensions"
 - [Business Central 2025 wave 2 (BC27): Record and edit easier with enhanced page scripting tool](../../../../posts/yzhums-com/67705.md) (community post): "page scripting tool, including improved script recording and editing"
 - [In Preview: User Acceptance Testing with the Page Scripting Tool (2024 release wave 1)](../../../../videos/B8cWQGwajwQ.md) (video): "user acceptance testing; page scripting tool; script recording and playback"
 

@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:39.129Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a99965d84725c86d1de9b4c44ec500ff4daef153
@@ -105,7 +105,7 @@ Add the field to the warehouse line with the same number and type as on the sour
 - Sales line to shipment line: `OnBeforeCreateShptLineFromSalesLine` on `"Sales Warehouse Mgt."`, which passes the shipment line by `var` and the sales line.
 - Purchase line to receipt line: `OnPurchLine2ReceiptLineOnAfterUpdateReceiptLine` on `"Purchases Warehouse Mgt."`, which passes the receipt line by `var` and the purchase line.
 
-Other sources, such as sales return orders, purchase return orders and transfers, build their warehouse lines in their own codeunits and raise their own events. Plan one subscriber per source type the feature needs, and confirm each event in the target version's symbols. Keeping the same field number lets the next hop, from warehouse line to posted warehouse line, copy the value by `TransferFields`; see [carry warehouse document fields to posted warehouse documents](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-warehouse-document-fields-to-posted-warehouse-documents.md).
+Other sources, such as sales return orders, purchase return orders and transfers, build their warehouse lines in their own codeunits and raise their own events. Plan one subscriber per source type the feature needs, and confirm each event in the target version's symbols. Keeping the same field number lets the next hop, from warehouse line to posted warehouse line, copy the value by `TransferFields`; see [carry warehouse document fields to posted warehouse documents](carry-warehouse-document-fields-to-posted-warehouse-documents.md).
 
 See sample: [`carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.good.al).
 

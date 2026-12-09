@@ -19,7 +19,7 @@ review:
   at: "2026-10-08T01:54:08.766Z"
   flags: []
 generated:
-  at: "2026-11-08T00:19:04.246Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -74,13 +74,13 @@ versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: https://www.dvlprlife.com/wp-content/uploads/2026/08/obsidian.png
+  image: https://www.dvlprlife.com/wp-content/uploads/2026/08/i-finally-fixed-my-note-taking-social.jpg
   image_alt: I Finally Fixed My Note-Taking (It Wasn't a Note-Taking Problem) – DvlprLife.com
-  image_w: 1024
-  image_h: 1024
+  image_w: 1200
+  image_h: 630
   site_name: DvlprLife.com
   favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  probed_at: "2026-11-08T00:52:53.417Z"
+  probed_at: "2026-12-09T01:00:35.561Z"
 ---
 
 # I Finally Fixed My Note-Taking (It Wasn't a Note-Taking Problem)

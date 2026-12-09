@@ -6,13 +6,12 @@
   "systems_joined": [
     "manufacturing"
   ],
-  "summary": "Fixed an issue in the Subcontracting Create Return report where extended text attachments to item lines were lost when posting serial-tracked invoices to corrective credit memos or when invoice lines were split across multiple destination lines.",
+  "summary": "Fixed the Subcontracting Create Return report (Subc. Create SubCReturnOrder) so it no longer reports that there is nothing to return when an open subcontracting return order already exists.",
   "key_points": [
-    "Extended text mappings now use correct buffered source document and line references",
-    "Prevents subsequent mappings from overwriting the first destination-line mapping",
-    "Fixes behavior when invoice lines produce multiple credit memo lines",
-    "Added test coverage for the corrective scenario",
-    "Addresses issue with exact cost reversing in serial-tracked posted sales invoices"
+    "Create Return previously reported nothing to return if an open return order already existed",
+    "The fix is in report 20502 Subc. Create SubCReturnOrder in the Subcontracting app",
+    "Tests were added in SubcPurchSubcontTest and existing tests were adjusted in SubcSubcontractingTest",
+    "Backport to the 29.x release branch"
   ],
   "change_kind": "fix",
   "behavior_change": true,

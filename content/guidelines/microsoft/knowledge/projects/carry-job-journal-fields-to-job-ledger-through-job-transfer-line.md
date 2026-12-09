@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:34.414Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 128e71c4c782311cb992d13b5efa29ae47175392
@@ -98,7 +98,7 @@ Because the copy is field by field, giving the `Job Journal Line` field and the 
 
 ## Best Practice
 
-Add the field to `Job Journal Line` and `Job Ledger Entry`, and subscribe to `OnAfterFromJnlLineToLedgEntry` on codeunit `Job Transfer Line` to copy it while the entry is being built. One subscriber then covers every source, because all of them post through `CreateJobLedgEntry`. Make sure the value is on the project journal line first; for lines that `Job Transfer Line` builds from purchase lines, planning lines or general journal lines, see [carry document fields to the project journal line](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/carry-document-fields-to-job-journal-line-on-every-source-path.md).
+Add the field to `Job Journal Line` and `Job Ledger Entry`, and subscribe to `OnAfterFromJnlLineToLedgEntry` on codeunit `Job Transfer Line` to copy it while the entry is being built. One subscriber then covers every source, because all of them post through `CreateJobLedgEntry`. Make sure the value is on the project journal line first; for lines that `Job Transfer Line` builds from purchase lines, planning lines or general journal lines, see [carry document fields to the project journal line](carry-document-fields-to-job-journal-line-on-every-source-path.md).
 
 `Job Jnl.-Post Line` also raises `OnBeforeJobLedgEntryInsert` just before the insert, which is an acceptable alternative when the value is computed rather than copied.
 

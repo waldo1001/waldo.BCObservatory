@@ -2,21 +2,21 @@
 id: topic/dev-itpro/administration
 type: topic
 title: Administration
-summary: "Administration of Business Central online: tenants and environments, admin center tasks, entitlements and permissions, environment preparation, customer onboarding, telemetry, technical support, automation and cloud migration APIs, and migration to online. It answers how-to, limit and access questions for admins and partners."
+summary: Administration of Business Central online covers how tenants and environments are run, secured, licensed, monitored, supported and prepared for customers. It answers questions on the admin center, entitlements and permissions, onboarding, telemetry, technical support, and the Automation and Cloud Migration APIs.
 tier: official
 language: en
 system: administration
 review:
   state: reviewed
   by: opus
-  at: "2026-12-03T01:09:27.544Z"
+  at: "2026-12-09T01:05:00.589Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 9dc871e32ecf321ef46171cdfeebf358b0fc54573b5ecbdc5b43c2d4c8aad407
+  input_hash: 86bc0a8c5279d8398cd6c690391259fdaddce320169bb55089e6dd9851d2ae3f
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/api/dynamics_activate_create
@@ -389,28 +389,28 @@ narrative: generated
 
 # Administration
 
-> Administration of Business Central online: tenants and environments, admin center tasks, entitlements and permissions, environment preparation, customer onboarding, telemetry, technical support, automation and cloud migration APIs, and migration to online. It answers how-to, limit and access questions for admins and partners.
+> Administration of Business Central online covers how tenants and environments are run, secured, licensed, monitored, supported and prepared for customers. It answers questions on the admin center, entitlements and permissions, onboarding, telemetry, technical support, and the Automation and Cloud Migration APIs.
 
 Path: Administration · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Administration covers running Business Central online tenants, whether you are an internal administrator or a delegated partner. The entry page outlines the main duties: user management, permissions assignment, licensing, environment updates, telemetry and partner relationships.
+Administration is the entry point for people who run Business Central online, either as internal administrators or as delegated partners. The landing page describes the main duties: user management, permission assignment, licensing, environment updates, telemetry and partner relationships.
 
-The subtopics split the work by task. Start with "Understand Business Central online" for how the service is structured, updated, supported and licensed. Then use "Admin center" for day-to-day environment management (create, copy, rename, delete, restore, export, transfer, apps, updates, capacity, sessions, notifications and billing). "Entitlements and permissions" explains license plans and special permission sets.
+The subtopics split the work by task. "Understand Business Central online" explains the service itself: tenants, environment types, update cycles, limits, availability and support. "Admin center" is the tool for creating, copying, restoring and updating environments, managing apps, capacity and billing. "Entitlements and permissions" explains how licenses and permission sets control access.
 
-Partner and setup work is in "Prepare Business Central" (configuration packages, add-ins, extensions, Marketplace apps, feature management) and "Onboard your customers" (trials, sign-up context, checklists, tours). Operations and diagnostics are in "Monitor and analyze telemetry" and "Manage technical support". Automation API and Cloud Migration API cover programmatic access, and "Migrate to Business Central online" covers moving on-premises data to the cloud.
+Partners preparing a new customer can use "Prepare Business Central" (configuration packages, add-ins, extensions, feature management) and "Onboard your customers" (trials, sign-up context, checklists, tours). "Monitor and analyze telemetry" is the largest section and covers Application Insights. "Manage technical support" covers diagnostics and support requests. The hub also includes the Automation API (55 pages) and Cloud Migration API (26 pages) sections. Start with "Understand Business Central online", then go to the admin center.
 
 ## Key points
 
-- Admin center handles environment lifecycle: create, copy, rename, delete, restore, export and transfer, plus apps, updates, access, capacity, telemetry, sessions and notifications. It also covers consumption-based billing and has an Admin Center API subtopic.
-- Understand Business Central online covers tenants, environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, and reseller and delegated admin access.
-- Entitlements and permissions explains how entitlements, permissions and permission sets differ, how license plans are structured, and what SUPER, D365 BASIC and SYSTEM APP provide.
+- The landing page covers user management, permissions assignment, licensing, environment updates, telemetry, delegated administration and partner relationships.
+- Understand Business Central online covers tenants, environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions.
+- The admin center section (31 pages) covers creating, copying, renaming, deleting, restoring, exporting and transferring environments, plus apps, updates, capacity, sessions, notifications and consumption-based billing.
+- Entitlements and permissions explains the difference between entitlements, permissions and permission sets, the license plan structure, and the SUPER, D365 BASIC and SYSTEM APP permission sets.
 - Prepare Business Central covers configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults and feature management.
-- Onboarding pages cover trials and sign-ups, the SignupContext parameter, welcome banner, checklist, teaching tips and tours, recommended apps and onboarding telemetry.
-- Telemetry goes to Azure Application Insights. Pages cover enabling it, event IDs, KQL and Power BI analysis, alerts, cost control and FAQs, with per-area event reference.
-- Technical support pages cover troubleshooting tools, escalating to Microsoft, reporting performance problems and reporting production outages.
-- Migration supports paths from Business Central, Dynamics NAV, GP, SL and custom SQL sources, with FAQ and troubleshooting for common errors.
+- Onboard your customers covers the SignupContext parameter, welcome banner, checklist, teaching tips, tours, recommended apps and onboarding telemetry.
+- Monitor and analyze telemetry (70 pages) covers sending telemetry to Azure Application Insights, event IDs, KQL and Power BI analysis, alerts and cost control.
+- Manage technical support covers troubleshooting tools, escalating to Microsoft, and reporting performance problems and production outages.
 
 ## Subtopics
 

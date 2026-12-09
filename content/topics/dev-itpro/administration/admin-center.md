@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -265,7 +265,6 @@ links:
     - video/-uAvdZAWWwI
     - video/22duXC6j_No
     - video/3Xus5tm2xKI
-    - video/42adOzECiA0
     - video/HixajKEd-A4
     - video/KNy2KujjheU
     - video/qYW5wo0fKgA
@@ -311,7 +310,7 @@ children:
 coverage:
   learn: 31
   code: 0
-  video: 13
+  video: 12
   blog: 26
   guideline: 0
 bc_forms: []
@@ -512,7 +511,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "Environment transfers between Entra tenants; Transfer scheduling; Pending transfer cancellation"
 - [Manage all your Apps And Updates in Admin Center for Business Central](../../../videos/22duXC6j_No.md) (video): "Manage all your Apps And Updates in Admin Center for Business Central"
 - [What's new: Manage PTEs in the Admin Center (2026 release wave 2)](../../../videos/3Xus5tm2xKI.md) (video): "PTE upload, install, and update in admin center; Flexible deployment schedule for PTE"
-- [What's New: Upgrade to Preview (2025 release wave 2)](../../../videos/42adOzECiA0.md) (video): "Copy Production Data to Sandbox and Upgrade to Preview"
 - [What's new: Match Production Database Configuration (2026 release wave 2)](../../../videos/HixajKEd-A4.md) (video): "sandbox configuration; production database matching; admin center"
 - [What's new: Database Export Enhancements (2026 release wave 2)](../../../videos/KNy2KujjheU.md) (video): "database export; admin center; operations page; reliability; visibility"
 - [What's Cooking in Business Central: Early Access Preview](../../../videos/qYW5wo0fKgA.md) (video): "sandbox environments; admin center; version 28.0"

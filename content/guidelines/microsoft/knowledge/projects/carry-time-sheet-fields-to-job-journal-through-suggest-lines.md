@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:34.813Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a07d9df78d47e6fe13e7da17f31f8551a03edc1a
@@ -115,7 +115,7 @@ Just before `Insert`, the report raises `OnAfterTransferTimeSheetDetailToJobJnlL
 
 Add the field to `Job Journal Line` and `Job Ledger Entry`. Subscribe to `OnAfterTransferTimeSheetDetailToJobJnlLine` on report `Suggest Job Jnl. Lines`. Copy a line-level value from the temporary time sheet line, which holds every field of the real line. Copy a per-day value from `Time Sheet Detail`. Assign the field without `Modify`, because the line is not inserted yet.
 
-From the journal line, one subscriber to `OnAfterFromJnlLineToLedgEntry` carries the value to the ledger; see [carry project journal fields to the project ledger](carry-job-journal-fields-to-job-ledger-through-job-transfer-line.md). For other sources of project journal lines, see [carry document fields to the project journal line](carry-document-fields-to-job-journal-line-on-every-source-path.md). How posting then updates the time sheet is described in [time sheet posting runs in Res. Jnl.-Post Line](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-posting-runs-in-res-jnl-post-line.md).
+From the journal line, one subscriber to `OnAfterFromJnlLineToLedgEntry` carries the value to the ledger; see [carry project journal fields to the project ledger](carry-job-journal-fields-to-job-ledger-through-job-transfer-line.md). For other sources of project journal lines, see [carry document fields to the project journal line](carry-document-fields-to-job-journal-line-on-every-source-path.md). How posting then updates the time sheet is described in [time sheet posting runs in Res. Jnl.-Post Line](time-sheet-posting-runs-in-res-jnl-post-line.md).
 
 See sample: [`carry-time-sheet-fields-to-job-journal-through-suggest-lines.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/carry-time-sheet-fields-to-job-journal-through-suggest-lines.good.al).
 

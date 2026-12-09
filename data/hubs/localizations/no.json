@@ -1,117 +1,118 @@
 {
   "country": "NO",
   "version": "29",
-  "input_hash": "7015a207a72ea0d0d3d7cfa6bac2e65122bf49423c10dad6a50c4008109e6209",
-  "summary": "Norway (NO) localization of Business Central 29. It covers Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID banking, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on Norway-specific setup, fields and objects.",
-  "overview": "The Norwegian layer adds a one-field VAT code model (VAT Code and VAT Number fields on journals, ledger entries, document lines and VAT Posting Setup, driven by VAT Reporting Codes), proportional VAT deduction posted through extra procedures in Gen. Jnl.-Post Line, and reporting objects: SAF-T export (versions 1.20 and 1.30, with G/L and VAT mapping) and electronic VAT return submission with ID-Porten OAuth 2.0.\n\nPayments are the largest local block. The remittance module (object range 15000000) covers remittance accounts and agreements, payment suggestions, export to bank in SEPA, Telepay or BBS formats, return file import, error tracking and the waiting journal. Vendor, Vendor Ledger Entry, Gen. Journal Line and Purchase Header gain remittance, KID and Norges Bank fields. OCR import, KID numbers on sales documents and giro printing support customer payments.\n\nOn the sales side, EHF e-invoicing codeunits and reports, PEPPOL 3.0 Norway objects, GLN and Account Code fields, and recurring orders from blanket orders are added. Service documents get matching extensions. Learn documents the local features on pages such as \"Norway Local Functionality [NO]\", \"Set Up and Export Norwegian SAF-T Files\" and \"Norwegian VAT Reporting in Business Central\". The EHF pages say the legacy EHF workflow is being superseded by the E-Documents framework.",
+  "input_hash": "2a8ecc467f1d6b4890a321f33dc4acde3d235a137c04477441b9fb2bda65c451",
+  "summary": "Norway (NO) localization of Business Central covering Norwegian VAT codes and proportional VAT, SAF-T export, electronic VAT returns, remittance and OCR/KID bank payments, EHF and PEPPOL e-invoicing, recurring sales orders and payroll import. Use it for questions on local setup, fields and reports.",
+  "overview": "The Norwegian layer is built around VAT and payments. VAT Reporting Codes and a single VAT Number/VAT Code field on journals and documents let users fill in the VAT posting group information from one field instead of entering the VAT business and product posting groups separately. Proportional deduction is set on VAT Posting Setup and handled in Gen. Jnl.-Post Line. SAF-T export (Learn documents versions 1.20 and 1.30; the code has file generators for 1.3 and 1.4) uses G/L and VAT mapping, data checks and background jobs. Electronic VAT returns use ID-Porten authentication with OAuth 2.0.\n\nPayments rest on a large remittance module (object range 15000000), with agreements, remittance accounts, a waiting journal, return files and error handling. KID and OCR giro handling, SEPA import (Pain002, CAMT054) and regulatory reporting codes add to it. Vendor, vendor ledger entry, journal line and Sales & Receivables Setup tables get added fields.\n\nSales gets EHF e-invoicing for invoices, credit memos, reminders and finance charge memos. Learn describes this as a legacy workflow being superseded by the E-Documents framework. The code also adds PEPPOL 3.0 NO export objects. Recurring sales orders run through recurring groups, and service documents get Norwegian extensions. Learn documents each feature under \"Norway Local Functionality\".",
   "key_points": [
-    "VAT codes: VAT Reporting Code, VAT Code and VAT Number fields let users fill VAT posting groups with one code in journals and documents.",
-    "Proportional VAT: Calc. Prop. Deduction VAT and Proportional Deduction VAT % on VAT Posting Setup, with posting logic added to Gen. Jnl.-Post Line.",
-    "SAF-T: export codeunits, mapping setup pages, data check and versions 1.20 and 1.30, with background job processing.",
-    "Electronic VAT return: submit and validate codeunits using ID-Porten and OAuth 2.0.",
-    "Remittance payments: accounts, agreements, suggestions, export (SEPA, Telepay, BBS), return files, waiting journal and error pages.",
-    "OCR and KID: OCR import into the cash receipt journal, OCR Journal - Test report, KID setup on Sales & Receivables Setup.",
-    "E-invoicing: EHF export and check codeunits, reminders and finance charge memos, and PEPPOL 3.0 NO objects, with GLN and Account Code on customers.",
-    "Recurring sales orders from blanket orders using recurring groups, and payroll import for Huldt & Lillevik Lønn - Visma."
+    "VAT: VAT Reporting Codes with VAT Number/VAT Code fields on journals, documents and VAT entries; Gen. Posting Type restrictions; the VAT Statement handles non-deductible VAT. Application always Allowed on General Ledger Setup and User Setup lets users apply entries in closed VAT periods.",
+    "Proportional VAT: Calc. Prop. Deduction VAT and Proportional Deduction VAT % on VAT Posting Setup, processed by new procedures in Gen. Jnl.-Post Line and used in Calc. and Post VAT Settlement.",
+    "SAF-T: mapping of G/L accounts and VAT setup, setup wizard, data check, export pages and background job generation, with 1.3 and 1.4 file generators.",
+    "Electronic VAT return: setup card, OAuth 2.0, validate, submit and get-response codeunits, with ID-Porten authentication.",
+    "Remittance: vendor and journal fields, remittance agreements and accounts, suggest, export (Bank, BBS), import of return files, waiting journal, error handling, cancel and delete payment orders.",
+    "KID and OCR: KID setup on Sales & Receivables Setup, OCR Setup, OCR payment import (BBS, Data Dialog) into cash receipt journals, OCR Journal - Test report.",
+    "E-invoicing: legacy EHF export for invoices, credit memos, reminders, finance charges and service documents (Learn points new setups to E-Documents); PEPPOL30 NO codeunits and xmlports; GLN, Account Code and E-Invoice fields.",
+    "Recurring sales orders (Recurring Group, Create Recurring Orders) and payroll import from Huldt & Lillevik Lønn - Visma via the Payroll Data Import Definition (NO) extension."
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Adds the Norwegian VAT code model and fields on journal lines, VAT entries, VAT Posting Setup and VAT Reporting Code. It adds proportional VAT deduction procedures in Gen. Jnl.-Post Line, VAT Statement changes, and a full SAF-T export and electronic VAT return stack of codeunits, enums and pages.",
-      "why": "Learn describes Norwegian VAT codes, proportional VAT, SAF-T files with version 1.20 and 1.30, and electronic VAT submission through ID-Porten.",
+      "what": "Adds Norwegian VAT codes and numbers on journal lines, VAT entries, VAT posting setup and VAT reporting codes. Adds proportional deduction posting, SAF-T export with mapping and checks, and electronic VAT return submission. VAT Statement and VAT settlement handle non-deductible VAT.",
+      "why": "Learn explains that VAT codes let users pick posting group information with one field, and that proportional VAT limits deduction to a percentage agreed with the tax authority.",
       "objects": [
+        "table/81",
         "table/325",
         "table/344",
         "codeunit/12",
-        "table/81",
+        "codeunit/10600",
         "codeunit/10673",
-        "codeunit/10675",
         "codeunit/10685",
         "report/12"
       ]
     },
     {
       "area": "Purchases",
-      "what": "Adds the remittance module for vendor payments: remittance accounts and agreements, payment orders, waiting journal, return files, suggestion and export reports. Vendor, Vendor Ledger Entry and Purchase Header get remittance, KID and payment type fields. Also adds local vendor reports.",
-      "why": "Learn covers remittance setup, suggestions, export, return files, error codes and recipient reference codes.",
+      "what": "Adds the remittance module for electronic vendor payments: agreements, accounts, waiting journal, payment orders, export and return file import, with remittance, KID and recipient reference fields on vendor, ledger entry and purchase header. Includes local vendor reports.",
+      "why": "Learn describes remittance and TelePay payments with return receipts and settlement returns.",
       "objects": [
         "table/23",
         "table/25",
-        "table/38",
         "codeunit/15000002",
         "codeunit/15000031",
-        "report/15000001",
+        "page/15000002",
         "page/15000005",
-        "page/15000007"
+        "report/15000001",
+        "report/15000061"
       ]
     },
     {
       "area": "Sales",
-      "what": "Adds GLN, Account Code and E-Invoice fields to sales, reminder and finance charge documents, KID and EHF path settings on Sales & Receivables Setup, and PEPPOL changes for reminders. Adds recurring orders (recurring groups, repeating order to order) and local customer reports.",
-      "why": "Learn covers KID setup, EHF customer setup and recurring sales orders.",
+      "what": "Adds GLN, Account Code and E-Invoice fields to sales, reminder and finance charge documents, KID and giro settings on Sales & Receivables Setup, and PEPPOL extensions for reminders. Adds recurring sales orders with recurring groups and local customer reports.",
+      "why": "Learn covers KID numbers on sales documents, EHF customer setup and recurring orders from blanket orders.",
       "objects": [
         "table/311",
         "table/36",
         "codeunit/1605",
         "codeunit/1620",
-        "codeunit/15000300",
         "table/15000300",
+        "codeunit/15000300",
         "report/15000300",
         "table/18"
       ]
     },
     {
       "area": "Service",
-      "what": "Adds Norwegian extensions to service headers, lines, archives and posted documents, plus service shipment, invoice and credit memo reports and event subscribers for e-invoice and print handling.",
+      "what": "Adds Norwegian extensions to service documents, archives and setup, with NO service invoice, credit memo and shipment reports and posting codeunits.",
       "why": null,
       "objects": [
-        "codeunit/10650",
-        "codeunit/10640",
         "codeunit/10602",
-        "tableextension/10602",
-        "tableextension/10611",
+        "codeunit/10650",
         "report/10631",
         "report/10632",
-        "report/10613"
+        "report/10613",
+        "tableextension/10602",
+        "tableextension/10611",
+        "pageextension/10621"
       ]
     },
     {
       "area": "EServices",
-      "what": "Adds EHF e-invoice check and export codeunits for sales and service invoices, credit memos, reminders and finance charge memos, with batch creation reports and export tables. Also holds OCR payment setup, import reports and the OCR test report.",
-      "why": "Learn describes EHF document creation and OCR payment import and setup. It notes that the EHF workflow is being superseded by the E-Documents framework.",
+      "what": "Adds EHF e-invoice checks and exports for sales and service invoices, credit memos, reminders and finance charge memos, with create-electronic-document reports. Also holds OCR setup and OCR payment import reports.",
+      "why": "Learn states that Norwegian companies send invoices and credit memos to the public sector in EHF/UBL format, and notes the legacy workflow is being superseded by E-Documents.",
       "objects": [
+        "codeunit/10610",
         "codeunit/10628",
         "codeunit/10629",
-        "codeunit/10619",
         "report/10640",
         "report/10642",
         "table/10604",
         "table/15000100",
-        "report/15000100"
+        "report/15000064"
       ]
     },
     {
       "area": "Bank",
-      "what": "Extends SEPA credit transfer export with waiting journal handling and two new events. Adds regulatory reporting codes, threshold fields on bank export setup, and import of Pain002 and CAMT054 files.",
-      "why": "Learn covers remittance export through SEPA, Telepay and BBS.",
+      "what": "Changes SEPA credit transfer export to feed the remittance waiting journal, with events around journal field updates. Adds import of Pain002 and CAMT054 files and regulatory reporting codes with a threshold on bank export setup.",
+      "why": null,
       "objects": [
         "codeunit/1221",
         "table/1226",
         "table/1200",
         "codeunit/10636",
         "codeunit/10637",
-        "codeunit/10638",
         "table/10607",
-        "xmlport/1000"
+        "xmlport/1000",
+        "xmlport/1001"
       ]
     },
     {
       "area": "Peppol",
-      "what": "Adds PEPPOL BIS 3.0 support for Norway: management, subscribers, install and upgrade codeunits, export codeunits for sales and service documents, XML ports and a format enum extension.",
-      "why": "Learn describes PEPPOL BIS Billing 3.0 requirements for Norwegian electronic invoicing.",
+      "what": "Adds PEPPOL 3.0 Norwegian format with management, subscribers, payment and export codeunits for sales and service invoices and credit memos, plus xmlports and a format enum extension.",
+      "why": "Learn mentions PEPPOL BIS Billing 3.0 requirements for Norwegian electronic invoicing.",
       "objects": [
         "codeunit/37350",
         "codeunit/37351",
+        "codeunit/37354",
         "codeunit/37357",
         "codeunit/37358",
         "xmlport/37355",
@@ -121,7 +122,7 @@
     },
     {
       "area": "Foundation",
-      "what": "Adds Enterpriseregister on Company Information, sales order print procedures in Document-Print, a Norwegian SEPA CT code in Company-Initialize, and SAF-T extensions on source codes and company contact.",
+      "what": "Adds enterprise register and related fields on Company Information, local sales order print procedures and report selection usage, Norwegian SEPA code initialization, and SAF-T fields on source codes and company contact.",
       "why": null,
       "objects": [
         "table/79",
@@ -129,25 +130,26 @@
         "codeunit/2",
         "enum/77",
         "tableextension/10680",
-        "tableextension/10684"
+        "tableextension/10684",
+        "codeunit/10603"
       ]
     },
     {
       "area": "Security",
-      "what": "Adds the Application always Allowed field on User Setup (and General Ledger Setup), electronic VAT OAuth 2.0 setup extensions, and changes to the LOCAL permission sets.",
-      "why": "Learn explains that these settings let users apply entries in closed VAT periods.",
+      "what": "Adds Application always Allowed on User Setup, extends LOCAL permission sets, and adds OAuth 2.0 setup extensions for electronic VAT.",
+      "why": "Learn explains this setting allows users to apply entries in closed VAT periods.",
       "objects": [
         "table/91",
-        "tableextension/10688",
-        "pageextension/10698",
         "permissionset/1001",
-        "permissionset/1002"
+        "permissionset/1002",
+        "tableextension/10688",
+        "pageextension/10698"
       ]
     },
     {
       "area": "Payroll",
-      "what": "Adds payroll integration for importing payroll transactions into general journals, with journal page extensions and an import dimension codes setting.",
-      "why": "Learn describes import from Huldt & Lillevik Lønn - Visma through the Payroll Data Import Definition (NO) extension.",
+      "what": "Adds payroll integration for importing payroll transactions into general journals, with an import dimension codes option and journal setup extensions.",
+      "why": "Learn describes import from Huldt & Lillevik Lønn - Visma via the Payroll Data Import Definition (NO) extension.",
       "objects": [
         "codeunit/10609",
         "pageextension/10609",
@@ -157,34 +159,48 @@
     },
     {
       "area": "Utilities",
-      "what": "Adds the DocumentTools codeunit and a SAF-T data classification procedure in Data Class. Eval. Data Country.",
+      "what": "Adds a document tools codeunit and SAF-T data classification in the country data classification codeunit.",
       "why": null,
       "objects": [
         "codeunit/10601",
         "codeunit/1752"
       ]
+    },
+    {
+      "area": "(no namespace)",
+      "what": "Holds the country upgrade tag definitions and a query for SAF-T G/L entries by transaction.",
+      "why": null,
+      "objects": [
+        "query/10670"
+      ]
     }
   ],
   "learn_pages_used": 42,
   "prompt_version": 2,
-  "at": "2026-11-30T11:04:17.397Z",
+  "at": "2026-12-09T00:54:52.679Z",
   "llm": {
     "model": "claude-sonnet-5-5",
-    "cached": true,
-    "cost_usd": null
+    "cached": false,
+    "cost_usd": 0.175116
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-11-30T14:48:44.505Z",
-    "verdict": "approve",
+    "at": "2026-12-09T00:55:17.352Z",
+    "verdict": "fix",
     "issues": [
-      "Key point 1 calls 'VAT Reporting Code' a field. In the code it is a W1 table that Norway extends; the matching fields are 'Sales VAT Reporting Code' and 'Purchase VAT Reporting Code' on VAT Posting Setup. Small wording issue.",
-      "Key point 7 says customers get GLN and Account Code. In the code, the Customer table adds only Account Code and E-Invoice, and GLN is on the sales, reminder and finance charge memo headers. The Learn page 'Set Up Norwegian Customers for EHF' does describe GLN in customer setup, so the claim is acceptable."
+      "Overview says VAT Reporting Codes and a single VAT Number/VAT Code 'replace separate posting groups'. Learn only says one field lets users pick the posting group information instead of entering the VAT business and product posting groups separately. The posting groups are still used, so 'replace' overstates it.",
+      "Overview calls the PEPPOL 3.0 NO objects 'the newer path'. Learn names only the E-Documents framework as the replacement for the legacy EHF workflow, and it describes the PEPPOL BIS Billing 3.0 requirements as legacy. The input does not say how the PEPPOL30 NO objects relate to E-Documents.",
+      "Key point 1 says VAT settlement handles non-deductible VAT. In the code, Calc. and Post VAT Settlement only adds GetVATAmountOfPropDeduct, which is about proportional deduction. Reworded.",
+      "Small omission: the text leaves out the documented feature for applying entries in closed VAT periods (the Application always Allowed field on General Ledger Setup and User Setup). Added to key point 1."
     ],
-    "input_hash": "7015a207a72ea0d0d3d7cfa6bac2e65122bf49423c10dad6a50c4008109e6209",
-    "cost_usd": null,
-    "applied": [],
+    "input_hash": "2a8ecc467f1d6b4890a321f33dc4acde3d235a137c04477441b9fb2bda65c451",
+    "cost_usd": 0.335436,
+    "applied": [
+      "summary",
+      "overview",
+      "key_points"
+    ],
     "rejected_edits": []
   }
 }

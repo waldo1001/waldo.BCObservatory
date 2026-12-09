@@ -17,7 +17,7 @@ review:
   at: "2026-10-08T01:54:12.946Z"
   flags: []
 generated:
-  at: "2026-11-08T00:19:04.246Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -87,7 +87,7 @@ preview:
   image_h: 654
   site_name: DvlprLife.com
   favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  probed_at: "2026-11-08T00:52:55.820Z"
+  probed_at: "2026-12-09T01:00:37.860Z"
 ---
 
 # Introducing BusinessCentralTrivia.com

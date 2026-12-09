@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:21.350Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bf1bf3905a8f2cb84016e3182e9c81e42ced38b3
@@ -95,7 +95,7 @@ Add the field to `Gen. Journal Line` and `Cust. Ledger Entry`, then subscribe to
 
 The journal-line field also lets the value reach other entries built from the same line. For example, `OnAfterCopyGLEntryFromGenJnlLine` on `G/L Entry` can copy it to the G/L entries, if the plan needs it there. Purchase posting follows the same shape with `CopyFromPurchHeader` and `Vendor Ledger Entry`.
 
-The sample covers ordinary invoices only. If the requirement includes prepayment invoices, [use the prepayment copy events as well](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/prepayment-posting-uses-its-own-copy-events.md).
+The sample covers ordinary invoices only. If the requirement includes prepayment invoices, [use the prepayment copy events as well](prepayment-posting-uses-its-own-copy-events.md).
 
 See sample: [`carry-sales-fields-to-customer-ledger-through-the-journal-line.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-sales-fields-to-customer-ledger-through-the-journal-line.good.al).
 

@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:54:18.053Z"
   flags: []
 generated:
-  at: "2026-11-08T00:19:04.246Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -80,7 +80,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-08T00:52:51.931Z"
+  probed_at: "2026-12-09T01:00:32.903Z"
 ---
 
 # BC Friday Tips #79 Change Log Deletion on One Field

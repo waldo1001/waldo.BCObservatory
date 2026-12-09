@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14897",
+  "input_hash": "d508fdea2e2379d0516181968a5c2b89139799f0c1d726dc48cee1e014e52220",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:27.617Z",
+  "issues": [
+    "Page matches the description: each notification gets its own ID, a regression test was added and existing tests were updated."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025481,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -163,8 +163,8 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central on-premises and SQL Server 2025.](../../../../posts/demiliani-com/12820.md) (community post): "SQL Server 2025 introduces significant improvements for Dynamics 365 Business Central on-premises"
-- [Information sharing: SQL Server 2025 is now GA – Business Central to Support it in 2026 Release Wave 1 (BC28)](../../../../posts/yzhums-com/69079.md) (community post): "Business Central 2026 release wave 1 (BC28) will support it"
+- [Dynamics 365 Business Central on-premises and SQL Server 2025.](../../../../posts/demiliani-com/12820.md) (community post): "SQL Server 2025 Standard Edition raises limits to 32 CPU cores and 256 GB RAM"
+- [Information sharing: SQL Server 2025 is now GA – Business Central to Support it in 2026 Release Wave 1 (BC28)](../../../../posts/yzhums-com/69079.md) (community post): "Business Central 2026 release wave 1 (BC28) will support SQL Server 2025"
 
 ## Business Central pages and reports
 

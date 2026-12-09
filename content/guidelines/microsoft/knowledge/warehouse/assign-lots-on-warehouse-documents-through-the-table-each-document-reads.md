@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:05.212Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 61a7a371851e53a4f814763dcc40d0dfd40fd893
@@ -135,9 +135,9 @@ Write tracking into the table the target document reads:
 
 1. For a receipt or shipment, assign tracking on the source line with `Create Reserv. Entry`; see [assign lot and serial tracking from code](../inventory/assign-lot-and-serial-tracking-from-code-through-create-reserv-entry.md). Do this before the warehouse shipment is created, so `CreateWhseItemTrackingLines` copies it. If the shipment exists and no pick has been created, rebuild its rows with `DeleteWhseItemTrackingLines` and `CreateWhseItemTrackingLines` on the shipment line. The Item Tracking Lines page does the same on close.
 2. For a warehouse journal line, insert `Whse. Item Tracking Line` rows the way the page does. Use `GetNextEntryNo`, then `SetSource` with the journal key above. Fill item, variant, location and `Qty. per Unit of Measure` from the line. Then validate `Lot No.` or `Serial No.` and `Quantity (Base)`. Validating the quantity also fills `Qty. to Handle (Base)`.
-3. For a pick line, validate `Lot No.` or `Serial No.` on the activity line itself; see [lot and serial on picks and registration](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
+3. For a pick line, validate `Lot No.` or `Serial No.` on the activity line itself; see [lot and serial on picks and registration](lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
 
-All of this requires warehouse tracking on the item tracking code; see [warehouse tracking settings](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/enable-lot-warehouse-tracking-before-relying-on-lots-in-wms-locations.md).
+All of this requires warehouse tracking on the item tracking code; see [warehouse tracking settings](enable-lot-warehouse-tracking-before-relying-on-lots-in-wms-locations.md).
 
 See sample: [`assign-lots-on-warehouse-documents-through-the-table-each-document-reads.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/assign-lots-on-warehouse-documents-through-the-table-each-document-reads.good.al).
 

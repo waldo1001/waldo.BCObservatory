@@ -1,23 +1,24 @@
 {
   "week": "2026-W50",
-  "input_hash": "50be7fb49281d6a8cc6f07a8de7eadd83e2b161feffd0c9173e024572cd3ae9b",
-  "text": "The Expense Agent saw the most movement in BCApps this week. #14915 hides unused prepayment, cash advance and transaction grouping settings in Expense Agent Setup and marks them pending obsolete, so extensions that use them should plan for removal. #14804 removes the Preview badge from the setup wizard now that the agent is generally available, and #14802 reduces deadlocks from concurrent expense API calls by using read isolation for an IsEmpty check on Expense Rule Violation. #14784 extends the Payables Agent V2 preview to another shared production tenant through an explicit allowlist. Several fixes change posting and document behaviour. #14803 stops Adjust Cost - Item Entries failing with a \"Production Blocked is Output\" error on rounding adjustments, and #12494 corrects the deferral amount sign for negative lines in Subscription Billing contract invoices and credit memos. #14639 makes Item Journal approval links open correctly after an approver switches batches. #13678 sets the shop before the payment terms lookup when Shopify creates a customer from a company. #14684 shows the EET acknowledgement code (POK) on the Posted Wdrl. Cash Document CZP report, and #14882 improves filtering in Create Expense GL Account. In AL-Go, #2485 recognizes Application Test Library dependencies as test dependencies, and #2460 keeps non-ASCII characters in generated release notes.",
-  "changes": 12,
+  "input_hash": "fa6426a314e2ccca920870065cf3d7c4d0f52fed1be35cfb348c9ad8852c6433",
+  "text": "Most of the week's 32 merged pull requests changed behaviour, and none were marked breaking. In German e-documents, #15041 stops XRechnung export from cutting item names at 40 characters, and #13733 adds the original invoice reference (BT-25) to XRechnung and ZUGFeRD credit memos. #14872 lets partner extensions override customer identifier validation in both formats. #14860 adds Danish SAF-T Financial 2.1 alongside 1.0, selected through the SAF-T Version field. Several fixes touch inventory and warehouse: #14994 corrects reservation entry numbering for consumption journal tracking, #14716 allows direct transfers with an In-Transit Code, #14701 fixes warehouse picks that fail with non-default shipment bins, #14803 fixes Adjust Cost rounding on output entries and #14639 fixes Item Journal approval links. Subcontracting gets #14991, #14897 and #14890. Reporting changes include #14996 for Trial Balance by Period dimension filters, #14684 for the Czech cash document report and #14660 for Czech posting preview binding. Other fixes cover Job bill-to blocked checks (#12296), Shopify payment terms (#13678) and subscription billing deferral signs (#12494). #14818 turns off IC Partner Code indexes for tenants without IC partners. #14915 marks unused Expense Agent settings pending obsolete. AL-Go #2485 and #2460 improve test dependency detection and release note encoding.",
+  "changes": 32,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.019858,
-  "at": "2026-12-08T00:12:59.335Z",
+  "cost_usd": 0.038416,
+  "at": "2026-12-09T00:12:45.088Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-08T01:04:34.485Z",
+    "at": "2026-12-09T01:03:50.795Z",
     "verdict": "approve",
     "issues": [
-      "#14684 also replaces BKP with POK and removes the FIK/PKP and sales regime rows from the EET section; the paragraph mentions only the added POK display, which is an acceptable simplification.",
-      "#14802 is not flagged as a behaviour change; the paragraph correctly describes it as reducing deadlocks rather than as a functional change, so this is fine.",
-      "The sentence 'Several fixes change posting and document behaviour' loosely groups the Item Journal approval link and Shopify customer fixes, which are not strictly posting or document changes; minor wording only."
+      "#14872 is not flagged as a behaviour change. The paragraph doesn't say it is, but it sits among the behaviour fixes, which could mislead a reader.",
+      "#14660 fixes event binding in the Czech advance payment posting preview, so it is not really a reporting change.",
+      "#14818 says the IC Partner Code indexes are turned off in companies with no IC partners, not tenants. It also says adding the first IC partner queues the indexes to be rebuilt, which the paragraph leaves out.",
+      "Minor: the paragraph leaves out several behaviour changes, including #13900, #14882, #14804 and #14784. That is acceptable in a summary."
     ],
-    "input_hash": "50be7fb49281d6a8cc6f07a8de7eadd83e2b161feffd0c9173e024572cd3ae9b",
-    "cost_usd": 0.063696,
+    "input_hash": "fa6426a314e2ccca920870065cf3d7c4d0f52fed1be35cfb348c9ad8852c6433",
+    "cost_usd": 0.091976,
     "applied": [],
     "rejected_edits": []
   }

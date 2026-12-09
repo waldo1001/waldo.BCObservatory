@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.070Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-09T01:05:00.590Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -81,6 +81,7 @@ links:
   localizations: []
   videos:
     - video/D7GxnNiGQ14
+    - video/fHi8ohBlZro
   posts:
     - post/aardvarklabs-blog/3837
     - post/demiliani-com/13961
@@ -109,7 +110,7 @@ children:
 coverage:
   learn: 7
   code: 0
-  video: 1
+  video: 2
   blog: 3
   guideline: 0
 bc_forms: []
@@ -165,9 +166,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9820 Use ReadCommitted isolation for CalcFields in Job Queue Entry GetXmlContent](../../../../changes/bcapps/9820.md) (code change): "Job Queue Entry GetXmlContent method now uses ReadCommitted isolation when reading"
 - [#148 Add Job Queue reliability and scheduling guidance](../../../../changes/bcquality/148.md) (code change): "Require external side effects in Job Queue handlers to be idempotent"
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../changes/bcquality/237.md) (code change): "Deleting a Job Queue Entry can lose business state"
-- [Background Page Tasks in Business Central Explained](../../../../posts/aardvarklabs-blog/3837.md) (community post): "Background page tasks enable pages to automatically refresh themselves"
-- [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../posts/demiliani-com/13961.md) (community post): "Codeunit 490 is a manual, in-memory orchestrator using scope OnPrem procedures without async/await or platform-managed queues"
-- [If You Can't Make It Fast, Make It Feel Fast](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a.md) (community post): "moving blocking work to the background instead of waiting for user input"
-- [20260223 - If You Can’t Make It Fast, Make It Feel Fast](../../../../videos/D7GxnNiGQ14.md) (video): "background processing; job queue; page background task; task scheduler"
+- [Background Page Tasks in Business Central Explained](../../../../posts/aardvarklabs-blog/3837.md) (community post): "Background page tasks enable pages to automatically refresh themselves or trigger actions"
+- [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../posts/demiliani-com/13961.md) (community post): "Codeunit 490 (Parallel Session Management) is an on-premises job scheduler that fans work across multiple sessions"
+- [If You Can't Make It Fast, Make It Feel Fast](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a.md) (community post): "four background processing tools (Page Background Tasks, StartSession, TaskScheduler, and Job Queue)"
+- [20260223 - If You Can’t Make It Fast, Make It Feel Fast](../../../../videos/D7GxnNiGQ14.md) (video): "If You Can't Make It Fast, Make It Feel Fast background processing"
+- [What's New: Enhancements to Job Queue (2024 release wave 2)](../../../../videos/fHi8ohBlZro.md) (video): "Job Queue Category Code Queueing; Waiting Status for Queued Jobs"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

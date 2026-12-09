@@ -2,7 +2,7 @@
 id: object/interface/peppol-document-info-provider
 type: object
 title: Interface "PEPPOL Document Info Provider"
-summary: Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 8 public procedures. Introduced in BC29, still in BC30.
+summary: Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - peppol
 versions:
   introduced: "29"
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:56:18.565Z"
+  at: "2026-12-09T00:56:55.093Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d26994f3bd93c1577bf5d739d3e22aa81a900ab0f214976bb2faf256b2fa36f6
+  input_hash: e817e97abb66b2ec1419005b6cae1567c86e76df7ad39c0204f79311f02f331a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al
     title: src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al (releases/29.x)
     date: null
-    commit: ee4078bb1161a7390af4829a515897c475d21d69
+    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/13733
 object_type: interface
 object_id: null
 name: PEPPOL Document Info Provider
@@ -50,14 +52,15 @@ last_version: "30"
 present_in:
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
 ms_search_form_ids: []
 counts:
   fields: 0
-  procedures: 8
+  procedures: 9
   events: 0
   subscribers: 0
 relations:
@@ -74,9 +77,9 @@ relations:
 
 # Interface "PEPPOL Document Info Provider"
 
-> Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 8 public procedures. Introduced in BC29, still in BC30.
+> Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30, changed in BC30.
 
-PEPPOL · Microsoft.Peppol · BC29-30 · [source at ee4078bb](https://github.com/microsoft/BCApps/blob/ee4078bb1161a7390af4829a515897c475d21d69/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al) · facts from BC29
+PEPPOL · Microsoft.Peppol · BC29-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -88,11 +91,16 @@ PEPPOL · Microsoft.Peppol · BC29-30 · [source at ee4078bb](https://github.com
 - `GetContractDocRefInfo(SalesHeader: Record "Sales Header"; var ContractDocumentReferenceID: Text; var DocumentTypeCode: Text; var ContractRefDocTypeCodeListID: Text; var DocumentType: Text)`: Gets contract document reference information from the sales header.
 - `GetBuyerReference(SalesHeader: Record "Sales Header"): Text`: Gets the buyer reference from the sales header.
 - `GetCrMemoBillingReferenceInfo(SalesCrMemoHeader: Record "Sales Cr.Memo Header"; var InvoiceDocRefID: Text; var InvoiceDocRefIssueDate: Text)`: Gets credit memo billing reference information for referencing the original invoice.
+- `GetCrMemoBillingReferenceInfo(SalesCrMemoHeader: Record "Sales Cr.Memo Header"; var InvoiceDocRefID: Text; var InvoiceDocRefIssueDate: Text; ProcessedDocType: Option Sale,Service)`: Gets billing reference information using the original credit memo document type.
+
+## Recent changes
+
+- 2026-12-08 [#13733 Add original invoice references to XRechnung and ZUGFeRD credit memos](../../changes/bcapps/13733.md) (main, BC30, feature)
 
 ## Across versions
 
 - Present in: BC29-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

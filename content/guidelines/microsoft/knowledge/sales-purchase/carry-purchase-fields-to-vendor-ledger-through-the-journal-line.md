@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:13:21.052Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 814abf2feb8202ef5bc41f03ad188c5fde831ada
@@ -112,11 +112,11 @@ Item lines follow the same shape. `Purch.-Post` builds an `Item Journal Line` wi
 
 ## Best Practice
 
-Add the field to `Gen. Journal Line` and `Vendor Ledger Entry`, then subscribe to both events: copy from the purchase header to the journal line, then from the journal line to the vendor entry while it is initialized. For a purchase line field that must reach the item ledger, add it to `Item Journal Line` and `Item Ledger Entry` and use `OnAfterCopyItemJnlLineFromPurchLine` and `OnAfterInitItemLedgEntry`. That second subscriber is shared with sales; see [carry sales line fields to the item ledger](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-sales-line-fields-to-item-ledger-through-the-item-journal-line.md).
+Add the field to `Gen. Journal Line` and `Vendor Ledger Entry`, then subscribe to both events: copy from the purchase header to the journal line, then from the journal line to the vendor entry while it is initialized. For a purchase line field that must reach the item ledger, add it to `Item Journal Line` and `Item Ledger Entry` and use `OnAfterCopyItemJnlLineFromPurchLine` and `OnAfterInitItemLedgEntry`. That second subscriber is shared with sales; see [carry sales line fields to the item ledger](carry-sales-line-fields-to-item-ledger-through-the-item-journal-line.md).
 
-The value is then part of the posting itself, with no extra write. Store the field on the ledger entry only when users must see or filter it as a native list column, or it is read on almost every access. For optional or integration-only attributes, prefer a related table keyed by the entry number; see [prefer a related table over stored fields on hot ledgers](../performance/prefer-related-table-over-extension-on-hot-ledgers.md). Sales documents follow the same shape; see [carry sales fields to the customer ledger](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-sales-fields-to-customer-ledger-through-the-journal-line.md).
+The value is then part of the posting itself, with no extra write. Store the field on the ledger entry only when users must see or filter it as a native list column, or it is read on almost every access. For optional or integration-only attributes, prefer a related table keyed by the entry number; see [prefer a related table over stored fields on hot ledgers](../performance/prefer-related-table-over-extension-on-hot-ledgers.md). Sales documents follow the same shape; see [carry sales fields to the customer ledger](carry-sales-fields-to-customer-ledger-through-the-journal-line.md).
 
-The sample covers ordinary invoices only. If the requirement includes prepayment invoices, [use the prepayment copy events as well](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/prepayment-posting-uses-its-own-copy-events.md).
+The sample covers ordinary invoices only. If the requirement includes prepayment invoices, [use the prepayment copy events as well](prepayment-posting-uses-its-own-copy-events.md).
 
 See sample: [`carry-purchase-fields-to-vendor-ledger-through-the-journal-line.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-purchase-fields-to-vendor-ledger-through-the-journal-line.good.al).
 

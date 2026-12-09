@@ -9,10 +9,10 @@
   ],
   "summary": "A database key present in the W1 localization for Analysis View Budget Entry is added to the ES (Spain) localization to improve query performance for financial reports.",
   "key_points": [
-    "Missing key in ES localization of Analysis View Budget Entry aligned with W1 version",
-    "Key added to three related tables across W1 and ES layers",
-    "Improves query performance for financial reports using analysis view budget entries",
-    "Addresses customer case with performance issue"
+    "Adds to the ES Analysis View Budget Entry table a key that already exists in W1",
+    "Also modifies ES Hist. G/L Account (An. View) and W1 G/L Account (Analysis View)",
+    "Meant to speed up financial reports that read analysis view budget entries",
+    "Came from a customer case about slow financial reports"
   ],
   "change_kind": "performance",
   "behavior_change": false,

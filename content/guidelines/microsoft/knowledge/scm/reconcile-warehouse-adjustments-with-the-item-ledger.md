@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:15:01.701Z"
+  at: "2026-12-09T00:12:45.088Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 39e109f8d3e0c9f802e2a658eef925b95cb18d37
@@ -92,7 +92,7 @@ The samples start after warehouse quantity registration and report whether inven
 
 See sample: [`reconcile-warehouse-adjustments-with-the-item-ledger.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/reconcile-warehouse-adjustments-with-the-item-ledger.good.al).
 
-To design a feature that carries its own data through this process, see [carry fields to warehouse entries through the warehouse journal line](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md).
+To design a feature that carries its own data through this process, see [carry fields to warehouse entries through the warehouse journal line](../warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md).
 
 ## Anti Pattern
 

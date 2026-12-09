@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcquality-prs/311",
+  "input_hash": "0e13172a7b7cb3417dd38bb54d5533ea3fe88b9bfba837dc00eb71697f6afaea",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-09T01:03:26.272Z",
+  "issues": [
+    "Documentation-only fix restoring two link labels; page matches description."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019335,
+    "changes_in_call": 6
+  }
+}
