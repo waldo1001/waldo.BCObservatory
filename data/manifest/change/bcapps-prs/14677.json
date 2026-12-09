@@ -6,14 +6,22 @@
   "title": "[Main]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
   "url": "https://github.com/microsoft/BCApps/pull/14677",
   "published_at": "2026-12-07T07:48:32Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:43.625Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "b8c245e6a46fd90898b2148f5788d072c2409066:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14677,
@@ -31,6 +39,7 @@
     "community_contribution": true,
     "title_key": "unexpected behavior when backdating standard cost revaluation after production and transfers"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-08T02:16:49.629Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "95a26a911ecf487a49bbfcf790bacb9e689de575ba5fc36ba99ff4837d0b561e"
 }

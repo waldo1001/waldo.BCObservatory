@@ -6,14 +6,22 @@
   "title": "[MAIN]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists",
   "url": "https://github.com/microsoft/BCApps/pull/14918",
   "published_at": "2026-12-07T10:47:12Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:43.380Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "1ad2473f3e5fba4322c3c027638639ee394d18f9:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14918,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "bug 660833 subcontracting create return reports nothing to return when an open return order exists"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-08T02:15:51.815Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "249e900b9a9a8fe9ab7464ac5ec15450a33153d1ea2ef399fb079c0998f23c88"
 }

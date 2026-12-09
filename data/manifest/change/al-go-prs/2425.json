@@ -6,14 +6,22 @@
   "title": "Admin API for PTE publishing/installing for BC29 and later",
   "url": "https://github.com/microsoft/AL-Go/pull/2425",
   "published_at": "2026-12-04T08:56:36Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:44.328Z",
+      "change_class": "code",
+      "files": 18,
+      "al": 6,
+      "objects": 0,
+      "unjoined": 6
     }
   },
   "input_hash": "b09b6fbdb47bbdebc60943a47441455bf02a2269:c1",
-  "attempts": 4,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 2425,
@@ -27,6 +35,7 @@
     "community_contribution": false,
     "title_key": "admin api for pte publishing installing for bc29 and later"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-08T16:17:26.309Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d1673e8168723c5142faa218991985663fe6ec4fd45578afb7576239c889a1c5"
 }
