@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/13551",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.X]-Reserved quantities do not match the expected quantities after planning ",
+  "url": "https://github.com/microsoft/BCApps/pull/13551",
+  "published_at": "2026-12-08T10:27:10Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "0f5ea33d8f9d56950deaa9d18fd5ba02e0d2fab6:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13551,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "0f5ea33d8f9d56950deaa9d18fd5ba02e0d2fab6",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "reserved quantities do not match the expected quantities after planning"
+  }
+}

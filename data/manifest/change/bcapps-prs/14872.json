@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14872",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Allow customer identifier validation overrides in DE e-documents",
+  "url": "https://github.com/microsoft/BCApps/pull/14872",
+  "published_at": "2026-12-08T15:47:15Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "1f8261eab8f1631b186c9e4dec6505db59c3810f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14872,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1f8261eab8f1631b186c9e4dec6505db59c3810f",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "allow customer identifier validation overrides in de e documents"
+  }
+}

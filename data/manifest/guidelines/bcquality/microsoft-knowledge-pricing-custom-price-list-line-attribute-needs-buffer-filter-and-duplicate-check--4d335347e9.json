@@ -1,0 +1,97 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/pricing/custom-price-list-line-attribute-needs-buffer-filter-and-duplicate-check.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "A custom price list line attribute needs a buffer field, a filter and a duplicate check",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/custom-price-list-line-attribute-needs-buffer-filter-and-duplicate-check.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:19.686Z",
+      "blob": "2f11144c4ca02291198bf9b236eab366298ca594",
+      "words": 504,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:19.896Z",
+      "path": "content/guidelines/microsoft/knowledge/pricing/custom-price-list-line-attribute-needs-buffer-filter-and-duplicate-check.md"
+    }
+  },
+  "input_hash": "2f11144c4ca02291198bf9b236eab366298ca594",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/pricing/custom-price-list-line-attribute-needs-buffer-filter-and-duplicate-check.md",
+    "description": "Price list lines can be made to depend on an extra attribute of the document line, such as a sales channel. The standard line already depends on currency, unit of measure, variant and dates. The calculation never reads the document line directly.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "price-list-line",
+      "price-calculation-buffer",
+      "onafterfillbuffer",
+      "onaftersetfilters",
+      "onaftersetassetfilters",
+      "duplicate-price-lines",
+      "onafterisimprovedline",
+      "tableextension",
+      "pricing"
+    ],
+    "ai_usage": null,
+    "words": 504,
+    "identifiers": [
+      "CopyToBuffer",
+      "SetFiltersOnPriceListLine",
+      "RestoreFilters",
+      "OnAfterFillBuffer",
+      "IsImprovedLine",
+      "IsDegradedLine",
+      "SetHeadersFilters",
+      "SetAssetFilters",
+      "OnAfterSetFilters",
+      "OnAfterIsImprovedLine",
+      "OnAfterIsDegradedLine",
+      "OnAfterSetAssetFilters"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "pricing",
+      "keywords": [
+        "price-list-line",
+        "price-calculation-buffer",
+        "onafterfillbuffer",
+        "onaftersetfilters",
+        "onaftersetassetfilters",
+        "duplicate-price-lines",
+        "onafterisimprovedline",
+        "tableextension",
+        "pricing"
+      ],
+      "bc_version": [
+        "24.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Price list lines can be made to depend on an extra attribute of the document line, such as a sales channel. The standard line already depends on currency, unit of measure, variant and dates. The calculation never reads the document line directly."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2f11144c4ca02291198bf9b236eab366298ca594"
+}

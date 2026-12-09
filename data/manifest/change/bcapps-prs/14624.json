@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/14624",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "missing W1 key in ES in AnalysisViewBudgetEntry",
+  "url": "https://github.com/microsoft/BCApps/pull/14624",
+  "published_at": "2026-12-08T21:41:21Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:20.594Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:13:29.867Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.003433
+    },
+    "linked": {
+      "at": "2026-12-09T00:13:30.053Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:13:30.060Z",
+      "path": "content/changes/bcapps/14624.md"
+    }
+  },
+  "input_hash": "67a51aa537b3ca005e91002ecf11d7db11b7a01f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14624,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "67a51aa537b3ca005e91002ecf11d7db11b7a01f",
+    "author": "mynjj",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "missing w1 key in es in analysisviewbudgetentry"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "846280b2a7d63ee7bc4630e7a2b034a43e2eaddeb8fd9850d5c772fc4d2ac731"
+}

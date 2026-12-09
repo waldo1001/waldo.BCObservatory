@@ -1,0 +1,29 @@
+{
+  "item_id": "change/bcapps-prs/12721",
+  "number": 12721,
+  "title": "Remove duplicate SE layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Redundant SE layer source files that duplicated W1 counterparts were removed to reduce maintenance overhead and prevent drift.",
+  "key_points": [
+    "Deleted 4 SE layer files that were compiler-token equivalent to W1 sources",
+    "SE materialized view inherits W1 sources after removal",
+    "Reduces maintenance burden and synchronization risk",
+    "SE layer remains functionally equivalent to W1"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "The SE layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003139,
+    "changes_in_call": 1
+  }
+}

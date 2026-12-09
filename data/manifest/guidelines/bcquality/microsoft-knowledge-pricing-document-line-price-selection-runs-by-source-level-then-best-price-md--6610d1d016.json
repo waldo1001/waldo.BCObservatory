@@ -1,0 +1,111 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/pricing/document-line-price-selection-runs-by-source-level-then-best-price.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "A document line price is selected by source level first, then by best price",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/document-line-price-selection-runs-by-source-level-then-best-price.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:19.733Z",
+      "blob": "3f5b731f3d0c140c8c0915639a378151c2b657cf",
+      "words": 632,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:20.331Z",
+      "path": "content/guidelines/microsoft/knowledge/pricing/document-line-price-selection-runs-by-source-level-then-best-price.md"
+    }
+  },
+  "input_hash": "3f5b731f3d0c140c8c0915639a378151c2b657cf",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/pricing/document-line-price-selection-runs-by-source-level-then-best-price.md",
+    "description": "Sales Line.UpdateUnitPriceByField gets a Line With Price implementation (Sales Line - Price by default) and asks Price Calculation Mgt..GetHandler for the Price Calculation implementation named in Price Calculation Setup. With the standard setup this is Price Calculation - V16.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "price-list-line",
+      "price-calculation-v16",
+      "line-with-price",
+      "price-source-list",
+      "onafteraddsources",
+      "setlevel",
+      "price-calculation-buffer",
+      "sales-line-price",
+      "lowest-price",
+      "pricing"
+    ],
+    "ai_usage": null,
+    "words": 632,
+    "identifiers": [
+      "UpdateUnitPriceByField",
+      "GetHandler",
+      "ApplyDiscount",
+      "ApplyPrice",
+      "CopyToBuffer",
+      "SetFiltersOnPriceListLine",
+      "FindLines",
+      "CalcBestAmount",
+      "SetPrice",
+      "AddJobAsSources",
+      "OnAfterAddSources",
+      "IsExtendedPriceCalculationEnabled",
+      "SalesPrices",
+      "FindSetup",
+      "PriceType",
+      "OnAfterSetFilters",
+      "OnAfterIsBetterLine",
+      "OnAfterIsImprovedLine",
+      "OnAfterCalcBestAmount",
+      "OnAfterSetPrice",
+      "EnableExtendedPriceCalculation",
+      "IsHandled",
+      "OnUpdateUnitPriceOnBeforeFindPrice",
+      "SetLevel"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "pricing",
+      "keywords": [
+        "price-list-line",
+        "price-calculation-v16",
+        "line-with-price",
+        "price-source-list",
+        "onafteraddsources",
+        "setlevel",
+        "price-calculation-buffer",
+        "sales-line-price",
+        "lowest-price",
+        "pricing"
+      ],
+      "bc_version": [
+        "20.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Sales Line.UpdateUnitPriceByField gets a Line With Price implementation (Sales Line - Price by default) and asks Price Calculation Mgt..GetHandler for the Price Calculation implementation named in Price Calculation Setup. With the standard setup this is Price Calculation - V16."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3f5b731f3d0c140c8c0915639a378151c2b657cf"
+}

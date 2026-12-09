@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14890",
+  "number": 14890,
+  "title": "Manufacturing: Open Subcontracting Worksheet without extension permissions",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration"
+  ],
+  "summary": "Manufacturing Setup Notification now uses a platform call without extension permissions, allowing users to open the Subcontracting Worksheet without install-management access.",
+  "key_points": [
+    "Replaced Extension Management.IsInstalledByAppId with NavApp.GetModuleInfo to check app installation status",
+    "No table permissions required for the notification check, only for the Install action",
+    "Users without extension management permissions can now open the worksheet instead of seeing an error",
+    "Added test coverage verifying the check works with limited permissions",
+    "Behavior unchanged for users who already have extension management permissions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "Opening the obsolete Subcontracting Worksheet in SaaS fails for users who can't manage extensions.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004377,
+    "changes_in_call": 1
+  }
+}

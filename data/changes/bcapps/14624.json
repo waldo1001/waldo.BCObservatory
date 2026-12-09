@@ -1,0 +1,100 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14624,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14624",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T21:41:21Z",
+  "merge_commit_sha": "67a51aa537b3ca005e91002ecf11d7db11b7a01f",
+  "author": "mynjj",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "missing W1 key in ES in AnalysisViewBudgetEntry",
+  "body_hash": "eb3de5b1616a1b8bff6b96be33367239ff6cdd815da81ba26c08f41b5c6830d4",
+  "fixes_issues": [],
+  "work_items": [
+    660692
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/Analysis/AnalysisViewBudgetEntry.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Local/HistGLAccountAnView.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Finance/Analysis/GLAccountAnalysisView.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 10,
+    "deletions": 0,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/Analysis/AnalysisViewBudgetEntry.Table.al",
+        "status": "modified",
+        "key": "table/366",
+        "type": "table",
+        "id": 366,
+        "name": "Analysis View Budget Entry",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "table/366"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Local/HistGLAccountAnView.Table.al",
+        "status": "modified",
+        "key": "table/10725",
+        "type": "table",
+        "id": 10725,
+        "name": "Hist. G/L Account (An. View)",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "table/10725-es"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Finance/Analysis/GLAccountAnalysisView.Table.al",
+        "status": "modified",
+        "key": "table/376",
+        "type": "table",
+        "id": 376,
+        "name": "G/L Account (Analysis View)",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/376"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance",
+    "development"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15041",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 662981: [29.x] [BCApps #13822]Fix XRechnung export truncating item name to 40 characters",
+  "url": "https://github.com/microsoft/BCApps/pull/15041",
+  "published_at": "2026-12-08T13:43:32Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "92af16236f1cf567e61641505b6b4023cbf672d8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15041,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "92af16236f1cf567e61641505b6b4023cbf672d8",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 662981 29 x bcapps 13822 fix xrechnung export truncating item name to 40 characters"
+  }
+}

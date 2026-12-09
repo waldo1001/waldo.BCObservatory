@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/298",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Add AL guidance for data imports and document integrations",
+  "url": "https://github.com/microsoft/BCQuality/pull/298",
+  "published_at": "2026-12-08T14:04:17Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "cbf371a42b77885dc7d5faa64a4d7af61fffb465:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 298,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "cbf371a42b77885dc7d5faa64a4d7af61fffb465",
+    "author": "demiliani",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "add al guidance for data imports and document integrations"
+  }
+}

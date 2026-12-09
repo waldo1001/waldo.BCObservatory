@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/12721",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Remove duplicate SE layer files",
+  "url": "https://github.com/microsoft/BCApps/pull/12721",
+  "published_at": "2026-12-08T19:54:16Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:22.614Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
+    },
+    "extracted": {
+      "at": "2026-12-09T00:13:29.632Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003139
+    },
+    "linked": {
+      "at": "2026-12-09T00:13:29.850Z",
+      "objects": 0,
+      "unjoined": 3,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:13:29.861Z",
+      "path": "content/changes/bcapps/12721.md"
+    }
+  },
+  "input_hash": "fdf638cce57f91338b70181b500e7f379f7aedb0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12721,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fdf638cce57f91338b70181b500e7f379f7aedb0",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "remove duplicate se layer files"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "cf3de943f962bb41d88377fa7e3d838a78788de6637fd96e2b9dc2170e1b768e"
+}

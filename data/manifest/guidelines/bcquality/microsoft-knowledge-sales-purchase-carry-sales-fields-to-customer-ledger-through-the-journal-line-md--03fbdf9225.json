@@ -1,0 +1,90 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/sales-purchase/carry-sales-fields-to-customer-ledger-through-the-journal-line.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Carry sales fields to the customer ledger through the journal line",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-sales-fields-to-customer-ledger-through-the-journal-line.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:21.289Z",
+      "blob": "bf1bf3905a8f2cb84016e3182e9c81e42ced38b3",
+      "words": 356,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:21.429Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/carry-sales-fields-to-customer-ledger-through-the-journal-line.md"
+    }
+  },
+  "input_hash": "bf1bf3905a8f2cb84016e3182e9c81e42ced38b3",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/sales-purchase/carry-sales-fields-to-customer-ledger-through-the-journal-line.md",
+    "description": "Sales posting does not create Cust. Ledger Entry from Sales Header directly. Sales Post Invoice builds a Gen. Journal Line with CopyFromSalesHeader, and Gen. Jnl.-Post Line creates the customer entry from that journal line with CopyFromGenJnlLine.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "cust-ledger-entry",
+      "gen-journal-line",
+      "copyfromsalesheader",
+      "onaftercopygenjnllinefromsalesheader",
+      "onaftercopycustledgerentryfromgenjnlline",
+      "onaftercopyglentryfromgenjnlline",
+      "sales-post-invoice",
+      "g-l-entry"
+    ],
+    "ai_usage": null,
+    "words": 356,
+    "identifiers": [
+      "CopyFromSalesHeader",
+      "CopyFromGenJnlLine",
+      "OnAfterCopyGenJnlLineFromSalesHeader",
+      "OnAfterCopyCustLedgerEntryFromGenJnlLine",
+      "OnAfterCopyGLEntryFromGenJnlLine",
+      "CopyFromPurchHeader",
+      "OnAfterPostSalesDoc"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "cust-ledger-entry",
+        "gen-journal-line",
+        "copyfromsalesheader",
+        "onaftercopygenjnllinefromsalesheader",
+        "onaftercopycustledgerentryfromgenjnlline",
+        "onaftercopyglentryfromgenjnlline",
+        "sales-post-invoice",
+        "g-l-entry"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Sales posting does not create Cust. Ledger Entry from Sales Header directly. Sales Post Invoice builds a Gen. Journal Line with CopyFromSalesHeader, and Gen. Jnl.-Post Line creates the customer entry from that journal line with CopyFromGenJnlLine."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bf1bf3905a8f2cb84016e3182e9c81e42ced38b3"
+}

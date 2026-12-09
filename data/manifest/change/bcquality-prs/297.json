@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/297",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Add AL review guidance for manufacturing and projects",
+  "url": "https://github.com/microsoft/BCQuality/pull/297",
+  "published_at": "2026-12-08T13:44:16Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "0c98d247b39735596765940587375bc89b2850b5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 297,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "0c98d247b39735596765940587375bc89b2850b5",
+    "author": "demiliani",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "add al review guidance for manufacturing and projects"
+  }
+}

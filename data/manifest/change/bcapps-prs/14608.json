@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14608",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Purchase Line allows reservation of a Non-Inventory item (Reserve = Never) against a Prod. Order Component, leaving an orphan reservation entry that blocks Purchase Order posting",
+  "url": "https://github.com/microsoft/BCApps/pull/14608",
+  "published_at": "2026-12-08T06:34:45Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "6448a5d2cfe605104746534a275ce15a87d4378b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14608,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6448a5d2cfe605104746534a275ce15a87d4378b",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "purchase line allows reservation of a non inventory item reserve never against a prod order component leaving an orphan reservation entry that blocks purchase order posting"
+  }
+}

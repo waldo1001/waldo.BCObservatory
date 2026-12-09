@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14860",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[DK] Support SAF-T Financial format version 2.1",
+  "url": "https://github.com/microsoft/BCApps/pull/14860",
+  "published_at": "2026-12-08T17:26:10Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:23.609Z",
+      "change_class": "code",
+      "files": 26,
+      "al": 18,
+      "objects": 14,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-09T00:13:32.413Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.010002
+    },
+    "linked": {
+      "at": "2026-12-09T00:13:32.661Z",
+      "objects": 14,
+      "unjoined": 4,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:13:32.672Z",
+      "path": "content/changes/bcapps/14860.md"
+    }
+  },
+  "input_hash": "5fa6d5f714a2327336ba44494c6663bdd074d68f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14860,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "5fa6d5f714a2327336ba44494c6663bdd074d68f",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "dk support saf t financial format version 2 1"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e7cfb96537a842f30028ad97c341f796e7a914adcc0369c7a10a0cb5ce42c057"
+}

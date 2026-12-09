@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/15000",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Update test runner pool assignments",
+  "url": "https://github.com/microsoft/BCApps/pull/15000",
+  "published_at": "2026-12-08T01:21:03Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "e1349b52e60cd40f8cc01838caf4e44fbf4dbf5e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15000,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "e1349b52e60cd40f8cc01838caf4e44fbf4dbf5e",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [
+      "Build: scripts & configs",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "update test runner pool assignments"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14897",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Subcontracting: Report component synchronization problems for every purchase order",
+  "url": "https://github.com/microsoft/BCApps/pull/14897",
+  "published_at": "2026-12-08T17:26:10Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "506636c00f85be3e238d2c805f219160fd2b0702:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14897,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "506636c00f85be3e238d2c805f219160fd2b0702",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "subcontracting report component synchronization problems for every purchase order"
+  }
+}

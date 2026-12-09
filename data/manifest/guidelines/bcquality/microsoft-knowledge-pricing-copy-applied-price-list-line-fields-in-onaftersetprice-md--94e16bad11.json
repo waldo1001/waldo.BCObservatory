@@ -1,0 +1,95 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/pricing/copy-applied-price-list-line-fields-in-onaftersetprice.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Copy fields of the applied price list line in OnAfterSetPrice",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/copy-applied-price-list-line-fields-in-onaftersetprice.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:11.615Z",
+      "blob": "6df71f3d8cf220d6ee68b69b4dcd6faaa1f738e7",
+      "words": 482,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:19.668Z",
+      "path": "content/guidelines/microsoft/knowledge/pricing/copy-applied-price-list-line-fields-in-onaftersetprice.md"
+    }
+  },
+  "input_hash": "6df71f3d8cf220d6ee68b69b4dcd6faaa1f738e7",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/pricing/copy-applied-price-list-line-fields-in-onaftersetprice.md",
+    "description": "The price calculation selects a Price List Line and hands it to SetPrice of the Line With Price codeunit. SetPrice assigns only named fields, such as Unit Price, Allow Line Disc. and Allow Invoice Disc. on a sales line, Direct Unit Cost on a purchase line, or Line Discount % for a discount.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "price-list-line",
+      "onaftersetprice",
+      "sales-line-price",
+      "purchase-line-price",
+      "job-planning-line-price",
+      "isrealline",
+      "amount-type",
+      "tableextension",
+      "pricing"
+    ],
+    "ai_usage": null,
+    "words": 482,
+    "identifiers": [
+      "SetPrice",
+      "OnAfterSetPrice",
+      "CurrPriceType",
+      "GetLineWithCalculatedPrice",
+      "AmountType",
+      "FillBestLine",
+      "IsRealLine",
+      "IsPriceUpdateNeeded",
+      "OnAfterApplyPrice",
+      "OnAfterUpdateUnitPrice"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "pricing",
+      "keywords": [
+        "price-list-line",
+        "onaftersetprice",
+        "sales-line-price",
+        "purchase-line-price",
+        "job-planning-line-price",
+        "isrealline",
+        "amount-type",
+        "tableextension",
+        "pricing"
+      ],
+      "bc_version": [
+        "25.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "The price calculation selects a Price List Line and hands it to SetPrice of the Line With Price codeunit. SetPrice assigns only named fields, such as Unit Price, Allow Line Disc. and Allow Invoice Disc. on a sales line, Direct Unit Cost on a purchase line, or Line Discount % for a discount."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6df71f3d8cf220d6ee68b69b4dcd6faaa1f738e7"
+}

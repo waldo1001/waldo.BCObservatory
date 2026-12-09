@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14624",
+  "number": 14624,
+  "title": "missing W1 key in ES in AnalysisViewBudgetEntry",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "development"
+  ],
+  "summary": "A database key present in the W1 localization for Analysis View Budget Entry is added to the ES (Spain) localization to improve query performance for financial reports.",
+  "key_points": [
+    "Missing key in ES localization of Analysis View Budget Entry aligned with W1 version",
+    "Key added to three related tables across W1 and ES layers",
+    "Improves query performance for financial reports using analysis view budget entries",
+    "Addresses customer case with performance issue"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "We have a key in W1 that wasn't there for ES and that would help those queries.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003433,
+    "changes_in_call": 1
+  }
+}

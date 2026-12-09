@@ -1277,6 +1277,15 @@
       "title_key": "expense agent initialize missing vendor numbering after upgrade"
     }
   ],
+  "13794": [
+    {
+      "number": 14887,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T13:45:54Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14887",
+      "title_key": "bug 662171 29 x fix buyer vat country handling in electronic document exports"
+    }
+  ],
   "13800": [
     {
       "number": 13990,
@@ -1365,6 +1374,15 @@
       "merged_at": "2026-12-02T14:04:11Z",
       "url": "https://github.com/microsoft/BCApps/pull/14393",
       "title_key": "fix undo of final subcontracting operation after earlier operation undo bug 653934"
+    }
+  ],
+  "14147": [
+    {
+      "number": 14381,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T10:00:45Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14381",
+      "title_key": "fix reactivated direct transfer and beans issues"
     }
   ],
   "14148": [
@@ -1574,6 +1592,15 @@
       "title_key": "use weu runners for country test apps"
     }
   ],
+  "14872": [
+    {
+      "number": 15007,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T14:17:11Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15007",
+      "title_key": "allow customer identifier validation overrides in de e documents"
+    }
+  ],
   "14884": [
     {
       "number": 14992,
@@ -1581,6 +1608,24 @@
       "merged_at": "2026-12-07T15:15:49Z",
       "url": "https://github.com/microsoft/BCApps/pull/14992",
       "title_key": "expense agent replace the receipt of a corporate card expense 14884"
+    }
+  ],
+  "14996": [
+    {
+      "number": 15001,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T13:43:13Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15001",
+      "title_key": "financial reports trial balance by period excel should respect global dimension filters and hide lines with zero values"
+    }
+  ],
+  "15000": [
+    {
+      "number": 15009,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T02:34:33Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15009",
+      "title_key": "update test runner pool assignments"
     }
   ],
   "unmatched": [
@@ -3333,6 +3378,27 @@
       "merged_at": "2026-12-07T14:47:11Z",
       "url": "https://github.com/microsoft/BCApps/pull/14908",
       "title_key": "all e vendor bank account approval workflow approve reject delegate events cannot be re added after deletion"
+    },
+    {
+      "number": 14978,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T10:14:47Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14978",
+      "title_key": "expense agent provider specific corporate card identification numbering and samples"
+    },
+    {
+      "number": 14980,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T10:15:36Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14980",
+      "title_key": "bug 661897 refactor post preview event handler to improve event binding and unbiding"
+    },
+    {
+      "number": 14683,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-08T13:04:44Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14683",
+      "title_key": "retention policy fails bin mandatory must be equal to no in location current value is yes"
     }
   ]
 }

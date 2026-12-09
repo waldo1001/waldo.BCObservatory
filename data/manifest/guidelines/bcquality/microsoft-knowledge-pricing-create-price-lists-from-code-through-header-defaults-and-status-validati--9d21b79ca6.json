@@ -1,0 +1,99 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/pricing/create-price-lists-from-code-through-header-defaults-and-status-validation.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Create price lists from code through header defaults and the Status validation",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/create-price-lists-from-code-through-header-defaults-and-status-validation.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:19.694Z",
+      "blob": "c3b7fdfbf3a13bda1648f9ec05aa96b816cd3e19",
+      "words": 535,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:20.054Z",
+      "path": "content/guidelines/microsoft/knowledge/pricing/create-price-lists-from-code-through-header-defaults-and-status-validation.md"
+    }
+  },
+  "input_hash": "c3b7fdfbf3a13bda1648f9ec05aa96b816cd3e19",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/pricing/create-price-lists-from-code-through-header-defaults-and-status-validation.md",
+    "description": "A price list is a Price List Header with Price List Line records, and each line has its own Status and Price Type. The calculation filters on the line fields, not the header: SetFiltersOnPriceListLine and CalcBestAmount both keep only lines with Status Active and with the Price Type of the document.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "price-list-header",
+      "price-list-line",
+      "price-status",
+      "allow-updating-defaults",
+      "activatedraftlines",
+      "allow-editing-active-price",
+      "copyfrom",
+      "price-list-management",
+      "pricing"
+    ],
+    "ai_usage": null,
+    "words": 535,
+    "identifiers": [
+      "SetFiltersOnPriceListLine",
+      "CalcBestAmount",
+      "InitHeaderDefaults",
+      "CopyFrom",
+      "UpdateStatus",
+      "ModifyAll",
+      "ResolveDuplicatePrices",
+      "GetResponseOrDefault",
+      "OnBeforeModifyEvent",
+      "TestStatusDraft",
+      "SetNextLineNo",
+      "SkipMessage",
+      "CreatePriceHeader",
+      "CreatePriceListLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "pricing",
+      "keywords": [
+        "price-list-header",
+        "price-list-line",
+        "price-status",
+        "allow-updating-defaults",
+        "activatedraftlines",
+        "allow-editing-active-price",
+        "copyfrom",
+        "price-list-management",
+        "pricing"
+      ],
+      "bc_version": [
+        "23.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A price list is a Price List Header with Price List Line records, and each line has its own Status and Price Type. The calculation filters on the line fields, not the header: SetFiltersOnPriceListLine and CalcBestAmount both keep only lines with Status Active and with the Price Type of the document."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c3b7fdfbf3a13bda1648f9ec05aa96b816cd3e19"
+}

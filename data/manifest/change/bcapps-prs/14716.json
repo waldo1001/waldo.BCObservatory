@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14716",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29x] Bug 660065 Direct transfer with \"Shipment and Receipt\" posting can't be posted when an In-Transit Code is specified",
+  "url": "https://github.com/microsoft/BCApps/pull/14716",
+  "published_at": "2026-12-08T11:53:27Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "23941d77eb2d237982a2e4ff876a874b529fa88f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14716,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "23941d77eb2d237982a2e4ff876a874b529fa88f",
+    "author": "MSNehaNawal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "29x bug 660065 direct transfer with shipment and receipt posting can t be posted when an in transit code is specified"
+  }
+}

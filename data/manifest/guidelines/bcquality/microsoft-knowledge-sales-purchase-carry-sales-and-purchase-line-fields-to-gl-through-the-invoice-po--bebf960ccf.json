@@ -1,0 +1,94 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/sales-purchase/carry-sales-and-purchase-line-fields-to-gl-through-the-invoice-posting-buffer.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Carry sales and purchase line fields to G/L entries through the Invoice Posting Buffer",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-sales-and-purchase-line-fields-to-gl-through-the-invoice-posting-buffer.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:21.042Z",
+      "blob": "c62e182b03042dd7d757bdd66b72d7ade0fab0a4",
+      "words": 402,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:21.280Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/carry-sales-and-purchase-line-fields-to-gl-through-the-invoice-posting-buffer.md"
+    }
+  },
+  "input_hash": "c62e182b03042dd7d757bdd66b72d7ade0fab0a4",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/sales-purchase/carry-sales-and-purchase-line-fields-to-gl-through-the-invoice-posting-buffer.md",
+    "description": "Sales and purchase lines do not become G/L entries one by one. Sales Post Invoice and Purch. Post Invoice fill a temporary Invoice Posting Buffer per line and merge lines that share the same Group ID, built by BuildPrimaryKey from accounts, posting groups, dimensions and similar fields.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "invoice-posting-buffer",
+      "g-l-entry",
+      "buildprimarykey",
+      "onafterbuildprimarykey",
+      "onpreparelineonafterfillinvoicepostingbuffer",
+      "onaftercopytogenjnlline",
+      "sales-post-invoice-events",
+      "purch-post-invoice-events",
+      "group-id"
+    ],
+    "ai_usage": null,
+    "words": 402,
+    "identifiers": [
+      "BuildPrimaryKey",
+      "CopyToGenJnlLine",
+      "OnAfterCopyToGenJnlLine",
+      "OnPrepareLineOnAfterFillInvoicePostingBuffer",
+      "TempInvoicePostingBuffer",
+      "IsHandled",
+      "OnAfterBuildPrimaryKey",
+      "PadField",
+      "OnAfterCopyGLEntryFromGenJnlLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "invoice-posting-buffer",
+        "g-l-entry",
+        "buildprimarykey",
+        "onafterbuildprimarykey",
+        "onpreparelineonafterfillinvoicepostingbuffer",
+        "onaftercopytogenjnlline",
+        "sales-post-invoice-events",
+        "purch-post-invoice-events",
+        "group-id"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Sales and purchase lines do not become G/L entries one by one. Sales Post Invoice and Purch. Post Invoice fill a temporary Invoice Posting Buffer per line and merge lines that share the same Group ID, built by BuildPrimaryKey from accounts, posting groups, dimensions and similar fields."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c62e182b03042dd7d757bdd66b72d7ade0fab0a4"
+}

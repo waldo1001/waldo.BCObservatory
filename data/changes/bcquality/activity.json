@@ -1,29 +1,29 @@
 {
   "open": [
     {
-      "number": 286,
-      "title": "docs: link community Azure DevOps runners from the integration reference",
-      "url": "https://github.com/microsoft/BCQuality/pull/286",
+      "number": 312,
+      "title": "knowledge(sales-purchase): posting checks must accept credit documents the system creates",
+      "url": "https://github.com/microsoft/BCQuality/pull/312",
       "base": "main",
       "major": null,
-      "author": "MattTraxinger",
+      "author": "pri-kise",
       "labels": [],
-      "draft": false,
-      "created_at": "2026-11-25T14:21:42Z",
-      "updated_at": "2026-12-07T20:11:50Z",
+      "draft": true,
+      "created_at": "2026-12-08T16:46:18Z",
+      "updated_at": "2026-12-08T16:46:18Z",
       "community_contribution": false
     },
     {
-      "number": 296,
-      "title": "Add AL review guidance for sales, purchasing, and pricing",
-      "url": "https://github.com/microsoft/BCQuality/pull/296",
+      "number": 301,
+      "title": "Add feature design evaluations for operational AL flows",
+      "url": "https://github.com/microsoft/BCQuality/pull/301",
       "base": "main",
       "major": null,
       "author": "demiliani",
       "labels": [],
-      "draft": false,
-      "created_at": "2026-11-30T19:51:03Z",
-      "updated_at": "2026-12-04T09:12:51Z",
+      "draft": true,
+      "created_at": "2026-11-30T19:54:42Z",
+      "updated_at": "2026-12-08T14:13:25Z",
       "community_contribution": false
     },
     {
@@ -36,7 +36,33 @@
       "labels": [],
       "draft": true,
       "created_at": "2026-11-30T19:54:51Z",
-      "updated_at": "2026-12-03T13:26:08Z",
+      "updated_at": "2026-12-08T13:33:53Z",
+      "community_contribution": false
+    },
+    {
+      "number": 300,
+      "title": "Complete the AL feature design maps and cross-domain links",
+      "url": "https://github.com/microsoft/BCQuality/pull/300",
+      "base": "main",
+      "major": null,
+      "author": "demiliani",
+      "labels": [],
+      "draft": true,
+      "created_at": "2026-11-30T19:54:34Z",
+      "updated_at": "2026-12-08T13:33:48Z",
+      "community_contribution": false
+    },
+    {
+      "number": 293,
+      "title": "Add an experimental AL feature design skill",
+      "url": "https://github.com/microsoft/BCQuality/pull/293",
+      "base": "main",
+      "major": null,
+      "author": "demiliani",
+      "labels": [],
+      "draft": true,
+      "created_at": "2026-11-30T19:47:55Z",
+      "updated_at": "2026-12-08T13:33:29Z",
       "community_contribution": false
     },
     {
@@ -50,110 +76,6 @@
       "draft": false,
       "created_at": "2026-11-25T10:03:48Z",
       "updated_at": "2026-12-03T09:05:05Z",
-      "community_contribution": false
-    },
-    {
-      "number": 298,
-      "title": "Add AL guidance for data imports and document integrations",
-      "url": "https://github.com/microsoft/BCQuality/pull/298",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-30T19:51:04Z",
-      "updated_at": "2026-12-03T09:04:52Z",
-      "community_contribution": false
-    },
-    {
-      "number": 297,
-      "title": "Add AL review guidance for manufacturing and projects",
-      "url": "https://github.com/microsoft/BCQuality/pull/297",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-30T19:51:03Z",
-      "updated_at": "2026-12-03T09:04:38Z",
-      "community_contribution": false
-    },
-    {
-      "number": 294,
-      "title": "Add AL guidance for Service, Subscription Billing and Shopify",
-      "url": "https://github.com/microsoft/BCQuality/pull/294",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-30T19:51:03Z",
-      "updated_at": "2026-12-03T09:04:37Z",
-      "community_contribution": false
-    },
-    {
-      "number": 293,
-      "title": "Add an experimental AL feature design skill",
-      "url": "https://github.com/microsoft/BCQuality/pull/293",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": true,
-      "created_at": "2026-11-30T19:47:55Z",
-      "updated_at": "2026-12-02T16:20:38Z",
-      "community_contribution": false
-    },
-    {
-      "number": 299,
-      "title": "Add AL review guidance for Finance extensions",
-      "url": "https://github.com/microsoft/BCQuality/pull/299",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-30T19:51:10Z",
-      "updated_at": "2026-12-02T09:01:29Z",
-      "community_contribution": false
-    },
-    {
-      "number": 295,
-      "title": "Add AL review guidance for inventory and warehouse flows",
-      "url": "https://github.com/microsoft/BCQuality/pull/295",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-30T19:51:03Z",
-      "updated_at": "2026-12-02T08:58:19Z",
-      "community_contribution": false
-    },
-    {
-      "number": 301,
-      "title": "Add feature design evaluations for operational AL flows",
-      "url": "https://github.com/microsoft/BCQuality/pull/301",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": true,
-      "created_at": "2026-11-30T19:54:42Z",
-      "updated_at": "2026-11-30T19:54:57Z",
-      "community_contribution": false
-    },
-    {
-      "number": 300,
-      "title": "Complete the AL feature design maps and cross-domain links",
-      "url": "https://github.com/microsoft/BCQuality/pull/300",
-      "base": "main",
-      "major": null,
-      "author": "demiliani",
-      "labels": [],
-      "draft": true,
-      "created_at": "2026-11-30T19:54:34Z",
-      "updated_at": "2026-11-30T19:54:48Z",
       "community_contribution": false
     },
     {
@@ -211,15 +133,6 @@
   ],
   "issues": [
     {
-      "number": 283,
-      "title": "Azure DevOps PR review with BCQuality: companion runner, docs proposal",
-      "url": "https://github.com/microsoft/BCQuality/issues/283",
-      "labels": [],
-      "author": "MattTraxinger",
-      "created_at": "2026-11-24T13:20:40Z",
-      "comments": 1
-    },
-    {
       "number": 271,
       "title": "Review fixtures: give the least-privilege API samples a stable SystemId key",
       "url": "https://github.com/microsoft/BCQuality/issues/271",
@@ -254,15 +167,6 @@
       "author": "JesperSchulz",
       "created_at": "2026-11-12T10:02:08Z",
       "comments": 0
-    },
-    {
-      "number": 212,
-      "title": "security/inherent-permissions-minimal-grant: a lower-case grant with no Permissions property granted nothing",
-      "url": "https://github.com/microsoft/BCQuality/issues/212",
-      "labels": [],
-      "author": "fmoric",
-      "created_at": "2026-10-02T19:48:56Z",
-      "comments": 1
     },
     {
       "number": 165,

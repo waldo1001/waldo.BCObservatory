@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14701",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29x] Warehouse pick fails with \"Nothing to handle\" when an earlier unshipped pick uses a non-default shipment bin-",
+  "url": "https://github.com/microsoft/BCApps/pull/14701",
+  "published_at": "2026-12-08T11:55:50Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "99c0f5c234eabc093a75ac370f352246dc91625a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14701,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "99c0f5c234eabc093a75ac370f352246dc91625a",
+    "author": "MSNehaNawal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "29x warehouse pick fails with nothing to handle when an earlier unshipped pick uses a non default shipment bin"
+  }
+}

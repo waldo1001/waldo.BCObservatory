@@ -1,0 +1,91 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/sales-purchase/carry-purchase-fields-to-vendor-ledger-through-the-journal-line.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Carry purchase fields to the vendor ledger through the journal line",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-purchase-fields-to-vendor-ledger-through-the-journal-line.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:20.988Z",
+      "blob": "814abf2feb8202ef5bc41f03ad188c5fde831ada",
+      "words": 366,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:21.150Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/carry-purchase-fields-to-vendor-ledger-through-the-journal-line.md"
+    }
+  },
+  "input_hash": "814abf2feb8202ef5bc41f03ad188c5fde831ada",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/sales-purchase/carry-purchase-fields-to-vendor-ledger-through-the-journal-line.md",
+    "description": "Purchase posting does not create Vendor Ledger Entry from Purchase Header directly. Purch. Post Invoice builds a Gen. Journal Line with CopyFromPurchHeader, and Gen. Jnl.-Post Line initializes the vendor entry from that journal line with CopyFromGenJnlLine.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "vendor-ledger-entry",
+      "gen-journal-line",
+      "copyfrompurchheader",
+      "onaftercopygenjnllinefrompurchheader",
+      "onaftercopyvendledgerentryfromgenjnlline",
+      "onaftercopyitemjnllinefrompurchline",
+      "purch-post-invoice",
+      "item-journal-line"
+    ],
+    "ai_usage": null,
+    "words": 366,
+    "identifiers": [
+      "CopyFromPurchHeader",
+      "CopyFromGenJnlLine",
+      "OnAfterCopyGenJnlLineFromPurchHeader",
+      "OnAfterCopyVendLedgerEntryFromGenJnlLine",
+      "CopyFromPurchLine",
+      "OnAfterCopyItemJnlLineFromPurchLine",
+      "OnAfterInitItemLedgEntry",
+      "OnAfterPostPurchaseDoc"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "vendor-ledger-entry",
+        "gen-journal-line",
+        "copyfrompurchheader",
+        "onaftercopygenjnllinefrompurchheader",
+        "onaftercopyvendledgerentryfromgenjnlline",
+        "onaftercopyitemjnllinefrompurchline",
+        "purch-post-invoice",
+        "item-journal-line"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Purchase posting does not create Vendor Ledger Entry from Purchase Header directly. Purch. Post Invoice builds a Gen. Journal Line with CopyFromPurchHeader, and Gen. Jnl.-Post Line initializes the vendor entry from that journal line with CopyFromGenJnlLine."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "814abf2feb8202ef5bc41f03ad188c5fde831ada"
+}

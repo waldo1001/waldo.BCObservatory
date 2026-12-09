@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14860",
+  "number": 14860,
+  "title": "[DK] Support SAF-T Financial format version 2.1",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "development"
+  ],
+  "summary": "The SAF-T export engine now supports Danish SAF-T Financial format version 2.1 alongside version 1.0, with a new interface for export options allowing users to choose the version and configure various schema compliance and data export settings.",
+  "key_points": [
+    "New ExportOptionsSAFT interface provides configurable options for audit file version, section selection, and schema compliance validation",
+    "SAF-T 2.1 format support for Denmark with user-selectable version on Audit File Export Setup page",
+    "W1 engine enhancements include new query for G/L entry account mapping, schema compliance validation, and improved product export logic",
+    "Every new feature is behind an option with W1 defaults unchanged to avoid breaking non-DK SAF-T users",
+    "New integration event OnBeforeRestartTaskOnExportLine in Audit File Export Mgt for export line restart customization"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "registered bookkeeping systems must support SAF-T Financial format 2.1 from 1 January 2027",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.010002,
+    "changes_in_call": 1
+  }
+}

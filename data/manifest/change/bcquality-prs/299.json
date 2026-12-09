@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/299",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Add AL review guidance for Finance extensions",
+  "url": "https://github.com/microsoft/BCQuality/pull/299",
+  "published_at": "2026-12-08T14:16:39Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "4602762aa0af56b6495576741b6a20b6b3c5db25:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 299,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "4602762aa0af56b6495576741b6a20b6b3c5db25",
+    "author": "demiliani",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "add al review guidance for finance extensions"
+  }
+}

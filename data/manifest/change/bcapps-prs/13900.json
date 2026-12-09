@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/13900",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.X]-W2 2026 - Bug Bash I: Employee No. get exhausted very quickly for our bug bash tenant.",
+  "url": "https://github.com/microsoft/BCApps/pull/13900",
+  "published_at": "2026-12-08T17:23:16Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13900,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "w2 2026 bug bash i employee no get exhausted very quickly for our bug bash tenant"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/12296",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Add Missing Blocked Check for the Bill-to Customer in Job and Job Task",
+  "url": "https://github.com/microsoft/BCApps/pull/12296",
+  "published_at": "2026-12-08T15:31:03Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "dee797cd9ee563be86d392ac0c629d43775c4c31:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12296,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "dee797cd9ee563be86d392ac0c629d43775c4c31",
+    "author": "pri-kise",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "add missing blocked check for the bill to customer in job and job task"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14996",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Financial Reports] Trial Balance by Period (Excel) should respect Global Dimension filters and Hide Lines with Zero Values",
+  "url": "https://github.com/microsoft/BCApps/pull/14996",
+  "published_at": "2026-12-08T18:47:34Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:22.184Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:13:29.218Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004513
+    },
+    "linked": {
+      "at": "2026-12-09T00:13:29.497Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:13:29.626Z",
+      "path": "content/changes/bcapps/14996.md"
+    }
+  },
+  "input_hash": "126f19819544bef785c17467d41d74c4231739c5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14996,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "126f19819544bef785c17467d41d74c4231739c5",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "financial reports trial balance by period excel should respect global dimension filters and hide lines with zero values"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "72c8cf2a1994a5d71657823f7b31599f020944f169d7e2f91bf608b432ecaa55"
+}

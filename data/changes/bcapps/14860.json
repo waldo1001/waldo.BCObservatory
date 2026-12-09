@@ -1,0 +1,406 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14860,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14860",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T17:26:10Z",
+  "merge_commit_sha": "5fa6d5f714a2327336ba44494c6663bdd074d68f",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[DK] Support SAF-T Financial format version 2.1",
+  "body_hash": "3e3691d0662413071bbd123b9c5c05b0aa2bfad17b6dbc9fa2598e86ec4f8391",
+  "fixes_issues": [],
+  "work_items": [
+    650146
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/AuditFileExport/app/src/ExportEngine/AuditFileExportMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/CheckAuditDataSAFT/AuditDataCheckSAFT.Codeunit.al",
+      "status": "modified",
+      "additions": 135,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GLEntryAccountSAFT.Query.al",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GenerateFileSAFT.Codeunit.al",
+      "status": "modified",
+      "additions": 719,
+      "deletions": 180,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlHelperSAFT.Codeunit.al",
+      "status": "modified",
+      "additions": 24,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlHelperSAFTPublic.Codeunit.al",
+      "status": "modified",
+      "additions": 240,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/Permissions/SAFTObjects.PermissionSet.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/SAFTDataMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 176,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/SAFTModification.Enum.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/test/src/SAFTModificationTest.EnumExt.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/test/src/SAFTTests.Codeunit.al",
+      "status": "modified",
+      "additions": 297,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/test/src/SAFTTestsHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 33,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/test/src/XmlDataHandlingSAFTTest.Codeunit.al",
+      "status": "modified",
+      "additions": 44,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.PageExt.al",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.TableExt.al",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/DataCheckSAFTDK.Codeunit.al",
+      "status": "modified",
+      "additions": 577,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/InstallSAFTDK.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/SAFTModificationDK.EnumExt.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/XmlDataHandlingSAFTDK.Codeunit.al",
+      "status": "modified",
+      "additions": 353,
+      "deletions": 12,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/test/.resources/SAFT/Danish_SAF-T_Financial_Schema_v_1_0.xsd",
+      "status": "added",
+      "additions": 3278,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/test/.resources/SAFT/Danish_SAF-T_Financial_Schema_v_2_1.xsd",
+      "status": "added",
+      "additions": 3437,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/test/app.json",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/test/src/SAFTModificationDKTests.Codeunit.al",
+      "status": "modified",
+      "additions": 2478,
+      "deletions": 2,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 26,
+    "additions": 11991,
+    "deletions": 211,
+    "al": 18
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/AuditFileExport/app/src/ExportEngine/AuditFileExportMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5261",
+        "type": "codeunit",
+        "id": 5261,
+        "name": "Audit File Export Mgt.",
+        "app": "AuditFileExport",
+        "cc": "w1",
+        "page": "codeunit/5261"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/CheckAuditDataSAFT/AuditDataCheckSAFT.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5285",
+        "type": "codeunit",
+        "id": 5285,
+        "name": "Audit Data Check SAF-T",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5285"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GenerateFileSAFT.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5289",
+        "type": "codeunit",
+        "id": 5289,
+        "name": "Generate File SAF-T",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5289"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5282",
+        "type": "codeunit",
+        "id": 5282,
+        "name": "Xml Data Handling SAF-T",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5282"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlDataHandlingSAFT.Interface.al",
+        "status": "modified",
+        "key": "interface/xmldatahandlingsaft",
+        "type": "interface",
+        "id": null,
+        "name": "XmlDataHandlingSAFT",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "interface/xmldatahandlingsaft"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlHelperSAFT.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5290",
+        "type": "codeunit",
+        "id": 5290,
+        "name": "Xml Helper SAF-T",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5290"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/XmlHelperSAFTPublic.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5292",
+        "type": "codeunit",
+        "id": 5292,
+        "name": "Xml Helper SAF-T Public",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5292"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/Permissions/SAFTObjects.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/5282",
+        "type": "permissionset",
+        "id": 5282,
+        "name": "SAF-T Objects",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "permissionset/5282"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/SAFTDataMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5280",
+        "type": "codeunit",
+        "id": 5280,
+        "name": "SAF-T Data Mgt.",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5280"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/SAFTModification.Enum.al",
+        "status": "modified",
+        "key": "enum/5280",
+        "type": "enum",
+        "id": 5280,
+        "name": "SAF-T Modification",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "enum/5280"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/DataCheckSAFTDK.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13697",
+        "type": "codeunit",
+        "id": 13697,
+        "name": "Data Check SAF-T DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "codeunit/13697"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/InstallSAFTDK.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13688",
+        "type": "codeunit",
+        "id": 13688,
+        "name": "Install SAF-T DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "codeunit/13688"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/SAFTModificationDK.EnumExt.al",
+        "status": "modified",
+        "key": "enumextension/13687",
+        "type": "enumextension",
+        "id": 13687,
+        "name": "SAF-T Modification DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "enumextension/13687"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/XmlDataHandlingSAFTDK.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13689",
+        "type": "codeunit",
+        "id": 13689,
+        "name": "Xml Data Handling SAF-T DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "codeunit/13689"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GLEntryAccountSAFT.Query.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "finance",
+    "development"
+  ],
+  "apps": [
+    "AuditFileExport",
+    "SAF-T",
+    "SAFTModificationDK"
+  ]
+}

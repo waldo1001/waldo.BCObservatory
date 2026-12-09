@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Grant the minimum InherentPermissions a procedure needs",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
-  "published_at": "2026-09-09T15:31:03.000Z",
+  "published_at": "2026-12-08T15:52:50.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,50 +13,50 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:28:51.089Z",
-      "blob": "1a091940bfc4ac6db5c73c4947919956dd875133",
-      "words": 190,
+      "at": "2026-12-09T00:13:11.561Z",
+      "blob": "243a526585dacdd85ae396e95d7ed0144588d834",
+      "words": 299,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:28:51.175Z",
+      "at": "2026-12-09T00:13:19.531Z",
       "path": "content/guidelines/microsoft/knowledge/security/inherent-permissions-minimal-grant.md"
     }
   },
-  "input_hash": "1a091940bfc4ac6db5c73c4947919956dd875133",
+  "input_hash": "243a526585dacdd85ae396e95d7ed0144588d834",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
     "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
-    "description": "[InherentPermissions(PermissionObjectType::..., ...)] and [InherentEntitlements(Entitlement::...)] are method-level attributes that let a procedure perform an operation on the listed object even when the caller's permission set does not allow it.",
+    "description": "[InherentPermissions(...)] grants access for the scope of a method or event. It can only target objects in the same extension: it cannot grant access to a Base Application table from a separate extension.",
     "ms_date": null,
     "ms_topic": null,
     "search_form": [],
     "keywords": [
       "inherentpermissions",
-      "inherententitlements",
+      "indirect-permissions",
       "attribute",
       "least-privilege",
       "procedure"
     ],
     "ai_usage": null,
-    "words": 190,
+    "words": 299,
     "identifiers": [
-      "GetCustomerName"
+      "InherentPermissionsScope"
     ],
     "identifiers_rule": 2,
     "bcq": {
       "domain": "security",
       "keywords": [
         "inherentpermissions",
-        "inherententitlements",
+        "indirect-permissions",
         "attribute",
         "least-privilege",
         "procedure"
       ],
       "bc_version": [
-        "all"
+        "21.."
       ],
       "technologies": [
         "al"
@@ -68,11 +68,11 @@
         "all"
       ],
       "kind": "rule",
-      "summary": "[InherentPermissions(PermissionObjectType::..., ...)] and [InherentEntitlements(Entitlement::...)] are method-level attributes that let a procedure perform an operation on the listed object even when the caller's permission set does not allow it."
+      "summary": "[InherentPermissions(...)] grants access for the scope of a method or event. It can only target objects in the same extension: it cannot grant access to a Base Application table from a separate extension."
     },
     "bcq_rule": 1
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1a091940bfc4ac6db5c73c4947919956dd875133"
+  "output_hash": "243a526585dacdd85ae396e95d7ed0144588d834"
 }

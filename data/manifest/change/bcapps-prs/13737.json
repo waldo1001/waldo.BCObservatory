@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/13737",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 658069: [29.x] ICM 21000000019532: Original invoice reference (BT-25) missing from XRechnung and ZUGFeRD credit memo exports",
+  "url": "https://github.com/microsoft/BCApps/pull/13737",
+  "published_at": "2026-12-08T13:44:37Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "29ad5d586f593871b3a61f56d086baea559fb23f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13737,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "29ad5d586f593871b3a61f56d086baea559fb23f",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 658069 29 x icm 21000000019532 original invoice reference bt 25 missing from xrechnung and zugferd credit memo exports"
+  }
+}

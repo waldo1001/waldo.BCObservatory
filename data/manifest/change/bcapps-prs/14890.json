@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14890",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Manufacturing: Open Subcontracting Worksheet without extension permissions",
+  "url": "https://github.com/microsoft/BCApps/pull/14890",
+  "published_at": "2026-12-08T17:26:10Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:23.994Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:13:32.683Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004377
+    },
+    "linked": {
+      "at": "2026-12-09T00:13:32.909Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:13:38.958Z",
+      "path": "content/changes/bcapps/14890.md"
+    }
+  },
+  "input_hash": "53a12e303ae1ecadc2a0b3d981098bdc1c1ea45d:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14890,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "53a12e303ae1ecadc2a0b3d981098bdc1c1ea45d",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "manufacturing open subcontracting worksheet without extension permissions"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5b0d1cd4dd1c9150bd107c6dede55a76b1273ea00fa6253058fc9819d5b97209"
+}

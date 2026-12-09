@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/296",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Add AL review guidance for sales, purchasing, and pricing",
+  "url": "https://github.com/microsoft/BCQuality/pull/296",
+  "published_at": "2026-12-08T14:50:44Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "ceaf9ff627da9c5a97b28947983df9c5033ecf1a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 296,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "ceaf9ff627da9c5a97b28947983df9c5033ecf1a",
+    "author": "demiliani",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "add al review guidance for sales purchasing and pricing"
+  }
+}

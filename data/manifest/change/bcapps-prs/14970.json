@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14970",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Align NL G/L Account omit-description field ID with W1",
+  "url": "https://github.com/microsoft/BCApps/pull/14970",
+  "published_at": "2026-12-08T13:33:28Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "32acee9271878a886ac90fb2863ce7fa0b43f7d8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14970,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "32acee9271878a886ac90fb2863ce7fa0b43f7d8",
+    "author": "Alexander-Ya",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "align nl g l account omit description field id with w1"
+  }
+}

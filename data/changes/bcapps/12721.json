@@ -1,0 +1,86 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12721,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12721",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T19:54:16Z",
+  "merge_commit_sha": "fdf638cce57f91338b70181b500e7f379f7aedb0",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate SE layer files",
+  "body_hash": "99e905b6a1a96e5e882700b56027f91f202030396482cf0caadffe7c5ab0a887",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/SE/BaseApp/CRM/Reports/ContactCoverSheet.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 504,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/SE/BaseApp/Finance/GeneralLedger/Setup/GeneralLedgerSetup.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1886,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/SE/BaseApp/Sales/Document/SalesInvoiceSubform.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1758,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/SE/DemoTool/CreateLocalRapidStartPack.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 33,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 0,
+    "deletions": 4181,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/SE/BaseApp/CRM/Reports/ContactCoverSheet.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/SE/BaseApp/Finance/GeneralLedger/Setup/GeneralLedgerSetup.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/SE/BaseApp/Sales/Document/SalesInvoiceSubform.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

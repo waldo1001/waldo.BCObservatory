@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14826",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Downport Saf-T for No to 29.x",
+  "url": "https://github.com/microsoft/BCApps/pull/14826",
+  "published_at": "2026-12-08T10:38:53Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "75edc13e4d406f771a9f341af306c98d4a96c275:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14826,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "75edc13e4d406f771a9f341af306c98d4a96c275",
+    "author": "AndersLarsenMicrosoft",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "downport saf t for no to 29 x"
+  }
+}

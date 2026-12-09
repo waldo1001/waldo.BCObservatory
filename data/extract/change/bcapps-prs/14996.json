@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14996",
+  "number": 14996,
+  "title": "[Financial Reports] Trial Balance by Period (Excel) should respect Global Dimension filters and Hide Lines with Zero Values",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Trial Balance by Period (Excel) now respects Global Dimension filters and correctly hides lines with zero net change, fixing issues where dimension filters were overwritten and unwanted zero-value lines appeared in reports.",
+  "key_points": [
+    "Global Dimension filters are now applied to queries instead of being overwritten by per-line filters",
+    "Hide Lines with Zero Values option now hides lines based on net change only, matching the report layout",
+    "Begin-Total and End-Total pairs are shown or hidden together as a block",
+    "Report performance improved by using one grouped query per account and period instead of two",
+    "Accounts with no activity and their Begin-Totals are properly skipped when hiding zero values"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "reporting"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004513,
+    "changes_in_call": 1
+  }
+}

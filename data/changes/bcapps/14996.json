@@ -1,0 +1,107 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14996,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14996",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T18:47:34Z",
+  "merge_commit_sha": "126f19819544bef785c17467d41d74c4231739c5",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Financial Reports] Trial Balance by Period (Excel) should respect Global Dimension filters and Hide Lines with Zero Values",
+  "body_hash": "2ef51810f786ad5895be0049641337dcd5a4d4d842481eebacf7d8e2f4b51623",
+  "fixes_issues": [],
+  "work_items": [
+    662893
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExcelReports/App/src/Financials/EXRTrialBalanceExcel.Report.al",
+      "status": "modified",
+      "additions": 26,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExcelReports/App/src/Financials/EXRTrialBalbyPeriodExcel.Report.al",
+      "status": "modified",
+      "additions": 122,
+      "deletions": 89,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExcelReports/App/src/Financials/TrialBalance.Codeunit.al",
+      "status": "modified",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExcelReports/Test/src/TrialBalanceExcelReports.Codeunit.al",
+      "status": "modified",
+      "additions": 283,
+      "deletions": 21,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 459,
+    "deletions": 116,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExcelReports/App/src/Financials/EXRTrialBalanceExcel.Report.al",
+        "status": "modified",
+        "key": "report/4405",
+        "type": "report",
+        "id": 4405,
+        "name": "EXR Trial Balance Excel",
+        "app": "ExcelReports",
+        "cc": "w1",
+        "page": "report/4405"
+      },
+      {
+        "path": "src/Apps/W1/ExcelReports/App/src/Financials/EXRTrialBalbyPeriodExcel.Report.al",
+        "status": "modified",
+        "key": "report/4408",
+        "type": "report",
+        "id": 4408,
+        "name": "EXR Trial Bal by Period Excel",
+        "app": "ExcelReports",
+        "cc": "w1",
+        "page": "report/4408"
+      },
+      {
+        "path": "src/Apps/W1/ExcelReports/App/src/Financials/TrialBalance.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4410",
+        "type": "codeunit",
+        "id": 4410,
+        "name": "Trial Balance",
+        "app": "ExcelReports",
+        "cc": "w1",
+        "page": "codeunit/4410"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "ExcelReports"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/sales-purchase/carry-sales-line-fields-to-drop-shipment-and-special-order-purchase-lines.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Carry sales line fields to drop shipment and special order purchase lines",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/carry-sales-line-fields-to-drop-shipment-and-special-order-purchase-lines.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:21.346Z",
+      "blob": "5ea2f0a3d5dd89a1e2fa060fde602c7edc48a8bb",
+      "words": 361,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:21.547Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/carry-sales-line-fields-to-drop-shipment-and-special-order-purchase-lines.md"
+    }
+  },
+  "input_hash": "5ea2f0a3d5dd89a1e2fa060fde602c7edc48a8bb",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/sales-purchase/carry-sales-line-fields-to-drop-shipment-and-special-order-purchase-lines.md",
+    "description": "A purchase line linked to a sales line for a drop shipment or a special order is never created with TransferFields. There are two routes, and they copy different things.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "drop-shipment",
+      "special-order",
+      "purch-get-drop-shpt",
+      "dist-integration",
+      "transfldsfromsalestopurchline",
+      "onaftertransfldsfromsalestopurchline",
+      "requisition-line",
+      "req-wksh-make-order",
+      "onafterinsertreqwkshline",
+      "onafterinitpurchorderline"
+    ],
+    "ai_usage": null,
+    "words": 361,
+    "identifiers": [
+      "TransferFields",
+      "GetSpecialOrders",
+      "TransfldsFromSalesToPurchLine",
+      "OnAfterTransfldsFromSalesToPurchLine",
+      "FromSalesLine",
+      "ToPurchaseLine",
+      "OnBeforeInsertReqWkshLine",
+      "OnAfterInitPurchOrderLine",
+      "OnAfterPurchaseLineInsert"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "drop-shipment",
+        "special-order",
+        "purch-get-drop-shpt",
+        "dist-integration",
+        "transfldsfromsalestopurchline",
+        "onaftertransfldsfromsalestopurchline",
+        "requisition-line",
+        "req-wksh-make-order",
+        "onafterinsertreqwkshline",
+        "onafterinitpurchorderline"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A purchase line linked to a sales line for a drop shipment or a special order is never created with TransferFields. There are two routes, and they copy different things."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5ea2f0a3d5dd89a1e2fa060fde602c7edc48a8bb"
+}

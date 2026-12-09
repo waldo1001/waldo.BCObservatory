@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14981",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists (Entry No. 2147483646, Positive = No)\" when an unregistered pick exists for the same item, variant, and location",
+  "url": "https://github.com/microsoft/BCApps/pull/14981",
+  "published_at": "2026-12-08T09:54:38Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "d2f3cb1f65e2053442f0b60f1de71bf072032137:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14981,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "d2f3cb1f65e2053442f0b60f1de71bf072032137",
+    "author": "sanjmaurya",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "all e bc 29 1 regression item tracking lines on consumption journal fails with reservation entry already exists entry no 2147483646 positive no when an unregistered pick exists for the same item variant and location"
+  }
+}

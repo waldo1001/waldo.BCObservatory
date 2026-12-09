@@ -1,0 +1,93 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "A corrective credit memo copies custom fields from the posted invoice",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:21.847Z",
+      "blob": "0d23dcb8c9428d739b8fc9fa6ea799dc965f65f9",
+      "words": 402,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:22.322Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.md"
+    }
+  },
+  "input_hash": "0d23dcb8c9428d739b8fc9fa6ea799dc965f65f9",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.md",
+    "description": "Correct Posted Sales Invoice builds the credit memo for the Cancel and Correct actions with Copy Document Mgt.. It inserts an empty credit memo, sets SetPropertiesForCorrectiveCreditMemo, and calls CopySalesDocForInvoiceCancelling, which copies from the posted invoice.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "correct-posted-sales-invoice",
+      "cancel-posted-invoice",
+      "corrective-credit-memo",
+      "copy-document-mgt",
+      "onaftercopysalesheaderdone",
+      "onaftercopypurchheaderdone",
+      "sales-cr-memo-header",
+      "sales-invoice-header",
+      "transferfields",
+      "tableextension"
+    ],
+    "ai_usage": null,
+    "words": 402,
+    "identifiers": [
+      "SetPropertiesForCorrectiveCreditMemo",
+      "CopySalesDocForInvoiceCancelling",
+      "TransferFields",
+      "OnAfterCopySalesHeaderDone",
+      "OnAfterCopyPurchHeaderDone",
+      "OnAfterCreateCopyDocument"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "correct-posted-sales-invoice",
+        "cancel-posted-invoice",
+        "corrective-credit-memo",
+        "copy-document-mgt",
+        "onaftercopysalesheaderdone",
+        "onaftercopypurchheaderdone",
+        "sales-cr-memo-header",
+        "sales-invoice-header",
+        "transferfields",
+        "tableextension"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Correct Posted Sales Invoice builds the credit memo for the Cancel and Correct actions with Copy Document Mgt.. It inserts an empty credit memo, sets SetPropertiesForCorrectiveCreditMemo, and calls CopySalesDocForInvoiceCancelling, which copies from the posted invoice."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0d23dcb8c9428d739b8fc9fa6ea799dc965f65f9"
+}

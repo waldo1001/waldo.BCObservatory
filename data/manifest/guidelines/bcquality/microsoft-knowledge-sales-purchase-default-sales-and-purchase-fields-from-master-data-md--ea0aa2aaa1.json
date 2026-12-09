@@ -1,0 +1,101 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/sales-purchase/default-sales-and-purchase-fields-from-master-data.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Default sales and purchase fields from customer, vendor and item",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/default-sales-and-purchase-fields-from-master-data.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:22.329Z",
+      "blob": "79ee1183fba07891e25eac636fe4a4660d33151d",
+      "words": 339,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:22.793Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/default-sales-and-purchase-fields-from-master-data.md"
+    }
+  },
+  "input_hash": "79ee1183fba07891e25eac636fe4a4660d33151d",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/sales-purchase/default-sales-and-purchase-fields-from-master-data.md",
+    "description": "When a user validates the customer or vendor on a document header, the header copies its defaults from the master record field by field, then raises an event. The events differ by party and by side:",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "sales-header",
+      "purchase-header",
+      "sales-line",
+      "purchase-line",
+      "onaftercopyselltocustomeraddressfieldsfromcustomer",
+      "onaftersetfieldsbilltocustomer",
+      "onaftercopybuyfromvendorfieldsfromvendor",
+      "onaftercopypaytovendorfieldsfromvendor",
+      "onafterassignitemvalues",
+      "default-values"
+    ],
+    "ai_usage": null,
+    "words": 339,
+    "identifiers": [
+      "CopySellToCustomerAddressFieldsFromCustomer",
+      "OnAfterCopySellToCustomerAddressFieldsFromCustomer",
+      "SetBillToCustomerAddressFieldsFromCustomer",
+      "OnAfterSetFieldsBilltoCustomer",
+      "OnValidate",
+      "OnAfterCopyBuyFromVendorFieldsFromVendor",
+      "OnAfterCopyPayToVendorFieldsFromVendor",
+      "CopyFromItem",
+      "OnAfterAssignItemValues",
+      "SalesHeader",
+      "xSalesLine",
+      "CurrentFieldNo",
+      "PurchHeader",
+      "OnAfterValidate"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "sales-header",
+        "purchase-header",
+        "sales-line",
+        "purchase-line",
+        "onaftercopyselltocustomeraddressfieldsfromcustomer",
+        "onaftersetfieldsbilltocustomer",
+        "onaftercopybuyfromvendorfieldsfromvendor",
+        "onaftercopypaytovendorfieldsfromvendor",
+        "onafterassignitemvalues",
+        "default-values"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "When a user validates the customer or vendor on a document header, the header copies its defaults from the master record field by field, then raises an event. The events differ by party and by side:"
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "79ee1183fba07891e25eac636fe4a4660d33151d"
+}

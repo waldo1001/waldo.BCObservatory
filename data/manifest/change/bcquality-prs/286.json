@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/286",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "docs: link community Azure DevOps runners from the integration reference",
+  "url": "https://github.com/microsoft/BCQuality/pull/286",
+  "published_at": "2026-12-08T09:19:46Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "69ca25f5fde70cb5aa0998fb784eeec6d1b63216:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 286,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "69ca25f5fde70cb5aa0998fb784eeec6d1b63216",
+    "author": "MattTraxinger",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "docs link community azure devops runners from the integration reference"
+  }
+}

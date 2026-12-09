@@ -1,0 +1,100 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Price worksheet and copy lines carry custom fields by field number",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:20.341Z",
+      "blob": "7fd9b3714c594edd84bf2763151426f3b1804f38",
+      "words": 388,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:20.981Z",
+      "path": "content/guidelines/microsoft/knowledge/pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md"
+    }
+  },
+  "input_hash": "7fd9b3714c594edd84bf2763151426f3b1804f38",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md",
+    "description": "Users maintain prices in bulk with the Price Worksheet page and the Suggest Lines and Copy Lines actions on price lists.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "price-worksheet-line",
+      "price-list-line",
+      "transferfields",
+      "implementnewprices",
+      "copylines",
+      "addlines",
+      "suggest-price-lines",
+      "tableextension",
+      "field-number",
+      "pricing"
+    ],
+    "ai_usage": null,
+    "words": 388,
+    "identifiers": [
+      "CopyToWorksheetLine",
+      "InsertWorksheetLine",
+      "TransferFields",
+      "ImplementNewPrices",
+      "ActivateDraftLines",
+      "CopyLines",
+      "CopyLine",
+      "AddLines",
+      "AddLine",
+      "OnAddLineOnAfterPopulatePriceListLineFields",
+      "OnCopyLineOnAfterAdjustAmounts",
+      "OnCopyToWorksheetLineOnBeforeInsert",
+      "ImplementNewPrice"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "pricing",
+      "keywords": [
+        "price-worksheet-line",
+        "price-list-line",
+        "transferfields",
+        "implementnewprices",
+        "copylines",
+        "addlines",
+        "suggest-price-lines",
+        "tableextension",
+        "field-number",
+        "pricing"
+      ],
+      "bc_version": [
+        "19.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Users maintain prices in bulk with the Price Worksheet page and the Suggest Lines and Copy Lines actions on price lists."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7fd9b3714c594edd84bf2763151426f3b1804f38"
+}

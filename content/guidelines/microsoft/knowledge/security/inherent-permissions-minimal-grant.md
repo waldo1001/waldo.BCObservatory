@@ -2,12 +2,12 @@
 id: guideline/microsoft/knowledge/security/inherent-permissions-minimal-grant
 type: guideline
 title: Grant the minimum InherentPermissions a procedure needs
-summary: "[InherentPermissions(PermissionObjectType::..., ...)] and [InherentEntitlements(Entitlement::...)] are method-level attributes that let a procedure perform an operation on the listed object even when the caller's permission set does not allow it."
+summary: "[InherentPermissions(...)] grants access for the scope of a method or event. It can only target objects in the same extension: it cannot grant access to a Base Application table from a separate extension."
 tier: official
 language: en
 tags:
   - inherentpermissions
-  - inherententitlements
+  - indirect-permissions
   - attribute
   - least-privilege
   - procedure
@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:51.159Z"
+  at: "2026-12-09T00:13:19.273Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1a091940bfc4ac6db5c73c4947919956dd875133
+  input_hash: 243a526585dacdd85ae396e95d7ed0144588d834
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.md
     title: "microsoft/BCQuality: Grant the minimum InherentPermissions a procedure needs"
-    date: "2026-09-09"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -46,7 +46,7 @@ layer: microsoft
 kind: rule
 domain: security
 bc_version:
-  - all
+  - 21..
 technologies:
   - al
 countries:
@@ -55,26 +55,36 @@ application_area:
   - all
 examples: 2
 identifiers:
-  - GetCustomerName
+  - InherentPermissionsScope
 ---
 
 # Grant the minimum InherentPermissions a procedure needs
 
-> [InherentPermissions(PermissionObjectType::..., ...)] and [InherentEntitlements(Entitlement::...)] are method-level attributes that let a procedure perform an operation on the listed object even when the caller's permission set does not allow it.
+> [InherentPermissions(...)] grants access for the scope of a method or event. It can only target objects in the same extension: it cannot grant access to a Base Application table from a separate extension.
 
-[Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.md) · microsoft layer · security · BC all · tier official · derived
+[Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.md) · microsoft layer · security · BC 21.. · tier official · derived
 
 ## Description
 
-`[InherentPermissions(PermissionObjectType::..., ...)]` and `[InherentEntitlements(Entitlement::...)]` are method-level attributes that let a procedure perform an operation on the listed object even when the caller's permission set does not allow it. They effectively elevate the caller for the duration of the procedure. The grant therefore needs to be as narrow as the procedure's actual work — both in object scope (the specific table) and in operation (`'r'` versus `'RIMD'`). Overly broad inherent permissions silently expand the attack surface of every codeunit that calls the procedure.
+`[InherentPermissions(...)]` grants access for the scope of a method or event. It can only target objects in the same extension: it cannot grant access to a Base Application table from a separate extension. The attribute is available from AL runtime 9.0 (Business Central 20.0); the explicit `InherentPermissionsScope` argument used in these samples requires runtime 10.0 (Business Central 21.0).
+
+The letters specify both the operations and the kind of access. `R` and `r` are both read-only, but `R` is direct and `r` is indirect. An indirect grant requires the object executing the operation to mediate it with a matching `Permissions` property. That property alone does not grant access to a caller who has neither a direct nor an indirect grant.
 
 ## Best Practice
 
-Match the inherent permission to the procedure's body: a procedure that only reads `Customer.Name` declares `[InherentPermissions(PermissionObjectType::TableData, Database::Customer, 'r')]`, not `'RIMD'`. Pick the inherent entitlement that matches the lowest tier the procedure should run under — do not require Premium for a procedure that performs an Essential-tier check. See sample: [`inherent-permissions-minimal-grant.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.good.al).
+Grant only the operation the procedure performs on the specific object it needs. The read-only lookup in the [`inherent-permissions-minimal-grant.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.good.al) grants indirect read (`'r'`) on an extension-owned setup table and pairs it with `Permissions = tabledata "Sec Sample Lookup Setup" = r` on the codeunit that reads the table. `InherentPermissionsScope::Permissions` limits the attribute to permissions rather than also granting inherent entitlements.
+
+In the [reported Business Central 28.4 on-premises test](https://github.com/microsoft/BCQuality/issues/212), a normal session with permissions lowered through Permissions Mock could read an extension-owned table with the indirect grant and the matching property, but not with the indirect grant alone. That test did not establish behavior in real low-privileged user sessions or in Business Central online.
 
 ## Anti Pattern
 
-Declaring `[InherentPermissions(..., 'RIMD')]` on a read-only procedure (`GetCustomerName`), or `[InherentEntitlements(Entitlement::"Dynamics 365 Business Central Premium")]` on a procedure that performs a simple existence check. Reviewers should compare the attribute's permission letters against what the procedure body actually does and flag any grant broader than the operations performed. See sample: [`inherent-permissions-minimal-grant.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.bad.al).
+The [`inherent-permissions-minimal-grant.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/inherent-permissions-minimal-grant.bad.al) grants direct read, insert, modify, and delete (`'RIMD'`) even though the lookup only reads. Reviewers should flag the extra operations and check separately whether the grant should be direct or indirect. Do not switch an indirect grant to direct just to compensate for a missing `Permissions` property.
+
+## References
+
+- [InherentPermissions attribute](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/attributes/devenv-inherentpermissions-attribute)
+- [Permissions property](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-permissions-property)
+- [AL runtime versions](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-choosing-runtime)
 
 ## Examples
 
@@ -87,4 +97,4 @@ Declaring `[InherentPermissions(..., 'RIMD')]` on a read-only procedure (`GetCus
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

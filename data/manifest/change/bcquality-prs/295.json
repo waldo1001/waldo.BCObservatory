@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/295",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Add AL review guidance for inventory and warehouse flows",
+  "url": "https://github.com/microsoft/BCQuality/pull/295",
+  "published_at": "2026-12-08T14:37:19Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "b83b09ddaa2abcc28538b0946585d840f9e07e3d:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 295,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "b83b09ddaa2abcc28538b0946585d840f9e07e3d",
+    "author": "demiliani",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "add al review guidance for inventory and warehouse flows"
+  }
+}

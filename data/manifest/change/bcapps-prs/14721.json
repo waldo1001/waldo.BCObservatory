@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14721",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29x][Repair item] Standard Sales Quote Word layouts rejected when reimporting an unchanged export",
+  "url": "https://github.com/microsoft/BCApps/pull/14721",
+  "published_at": "2026-12-08T13:03:35Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "96caa81505627476b265f46adfcc27419fb365cd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14721,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "96caa81505627476b265f46adfcc27419fb365cd",
+    "author": "MSNehaNawal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "29x repair item standard sales quote word layouts rejected when reimporting an unchanged export"
+  }
+}

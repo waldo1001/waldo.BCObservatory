@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15039",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix service consumption undo and tracking validation test setup",
+  "url": "https://github.com/microsoft/BCApps/pull/15039",
+  "published_at": "2026-12-08T04:01:39Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "f39fdc84f6e5fe92a5917093057777e3ed8609d2:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15039,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f39fdc84f6e5fe92a5917093057777e3ed8609d2",
+    "author": "qasimikram",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "fix service consumption undo and tracking validation test setup"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/305",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "docs: add community integrations listing policy",
+  "url": "https://github.com/microsoft/BCQuality/pull/305",
+  "published_at": "2026-12-08T10:04:31Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "0202fb122344e45b54742eb845bbb8503758e490:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 305,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "0202fb122344e45b54742eb845bbb8503758e490",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "docs add community integrations listing policy"
+  }
+}

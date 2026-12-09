@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/14483",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Update Edit with Copilot preview metadata",
+  "url": "https://github.com/microsoft/BCApps/pull/14483",
+  "published_at": "2026-12-08T21:53:00Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    }
+  },
+  "input_hash": "87115769d4e33cc41ad9ff6c26abdd1331c65672:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14483,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "87115769d4e33cc41ad9ff6c26abdd1331c65672",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "update edit with copilot preview metadata"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:13:20.711Z",
+  "retry_after": null
+}

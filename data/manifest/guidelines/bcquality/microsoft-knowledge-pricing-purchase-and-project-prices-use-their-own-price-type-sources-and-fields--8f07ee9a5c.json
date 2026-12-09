@@ -1,0 +1,97 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/pricing/purchase-and-project-prices-use-their-own-price-type-sources-and-fields.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Purchase and project prices use their own price type, sources and amount fields",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/purchase-and-project-prices-use-their-own-price-type-sources-and-fields.md",
+  "published_at": "2026-12-08T14:50:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:20.349Z",
+      "blob": "6f2a79036b681e28af26358213263f4d6b032e72",
+      "words": 616,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:20.853Z",
+      "path": "content/guidelines/microsoft/knowledge/pricing/purchase-and-project-prices-use-their-own-price-type-sources-and-fields.md"
+    }
+  },
+  "input_hash": "6f2a79036b681e28af26358213263f4d6b032e72",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/pricing/purchase-and-project-prices-use-their-own-price-type-sources-and-fields.md",
+    "description": "The price list model is shared, but each document reads a different slice of it. A design that only covers sales misses these differences: - Price type. Purchase Line asks for Price Type Purchase, and Sales Line - Price adds the sources for Sale.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "purchase-line-price",
+      "job-planning-line-price",
+      "price-type",
+      "direct-unit-cost",
+      "unit-cost",
+      "purchase-price-source-type",
+      "job-price-source-type",
+      "project-prices",
+      "price-list-header",
+      "pricing"
+    ],
+    "ai_usage": null,
+    "words": 616,
+    "identifiers": [
+      "FindPriceAndDiscount",
+      "ApplyPrice",
+      "ApplyDiscount",
+      "AddJobAsSources",
+      "SetPrice",
+      "IsPriceUpdateNeeded",
+      "OnAfterAddSources",
+      "OnAfterFillBuffer",
+      "OnAfterSetPrice",
+      "CurrPriceType"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "pricing",
+      "keywords": [
+        "purchase-line-price",
+        "job-planning-line-price",
+        "price-type",
+        "direct-unit-cost",
+        "unit-cost",
+        "purchase-price-source-type",
+        "job-price-source-type",
+        "project-prices",
+        "price-list-header",
+        "pricing"
+      ],
+      "bc_version": [
+        "25.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "The price list model is shared, but each document reads a different slice of it. A design that only covers sales misses these differences: - Price type. Purchase Line asks for Price Type Purchase, and Sales Line - Price adds the sources for Sale."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6f2a79036b681e28af26358213263f4d6b032e72"
+}
