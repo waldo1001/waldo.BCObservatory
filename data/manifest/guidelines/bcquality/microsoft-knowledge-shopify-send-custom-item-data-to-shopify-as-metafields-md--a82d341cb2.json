@@ -3,14 +3,20 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "send custom item data to shopify as metafields",
+  "title": "Send custom item data to Shopify as metafields, not as product fields",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.md",
   "published_at": "2026-12-08T14:28:04.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:17:42.719Z",
+      "blob": "bf75b33fd5f70c8b9fe8dd2eab904514f5e954fe",
+      "words": 459,
+      "forms": 0
     }
   },
   "input_hash": "bf75b33fd5f70c8b9fe8dd2eab904514f5e954fe",
@@ -18,6 +24,66 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.md"
-  }
+    "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.md",
+    "description": "This example targets BC28 and later. Verify that the target Shopify Connector symbols expose OnBeforeUpdateProductMetafields before using the subscriber; it is absent in BC27.0.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "shopify-connector",
+      "shpfy-product",
+      "shpfy-metafield",
+      "onafterfillinshopifyproductfields",
+      "onbeforeupdateproductmetafields",
+      "product-export",
+      "metafields",
+      "shpfy-product-events",
+      "graphql"
+    ],
+    "ai_usage": null,
+    "words": 459,
+    "identifiers": [
+      "OnBeforeUpdateProductMetafields",
+      "FillInProductFields",
+      "productUpdate",
+      "OnAfterFillInShopifyProductFields",
+      "OnBeforeCreateProductBodyHtml",
+      "OnAfterCreateProductBodyHtml",
+      "OnAfterCreateItem",
+      "OnAfterUpdateItem"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "shopify",
+      "keywords": [
+        "shopify-connector",
+        "shpfy-product",
+        "shpfy-metafield",
+        "onafterfillinshopifyproductfields",
+        "onbeforeupdateproductmetafields",
+        "product-export",
+        "metafields",
+        "shpfy-product-events",
+        "graphql"
+      ],
+      "bc_version": [
+        "28.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "This example targets BC28 and later. Verify that the target Shopify Connector symbols expose OnBeforeUpdateProductMetafields before using the subscriber; it is absent in BC27.0."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bf75b33fd5f70c8b9fe8dd2eab904514f5e954fe"
 }

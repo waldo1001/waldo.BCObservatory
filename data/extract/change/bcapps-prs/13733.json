@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/13733",
+  "number": 13733,
+  "title": "Add original invoice references to XRechnung and ZUGFeRD credit memos",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Credit memo exports for XRechnung, ZUGFeRD, and PEPPOL now include original invoice references in the correct UBL/CII locations, resolved from invoice history when available.",
+  "key_points": [
+    "Original invoice reference (BT-25) added to XRechnung and ZUGFeRD exports for posted sales and service credit memos",
+    "Reference resolved from corresponding sales/service invoice history; blank, non-invoice, and unresolved links are omitted",
+    "PEPPOL document provider interface extended to support the new reference information",
+    "Comprehensive test coverage includes Germany format tests and PEPPOL tests for valid/missing references, sales/service scenarios, and custom providers",
+    "No breaking changes to public signatures or production table schemas"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "integration",
+    "localization"
+  ],
+  "quote": "Include the original invoice reference (BT-25) in XRechnung and ZUGFeRD exports of posted sales and service credit memos.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004619,
+    "changes_in_call": 1
+  }
+}

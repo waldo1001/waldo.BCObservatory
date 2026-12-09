@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "b83b09ddaa2abcc28538b0946585d840f9e07e3d:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 295,
@@ -26,5 +26,7 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "add al review guidance for inventory and warehouse flows"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-09T02:16:17.798Z"
 }

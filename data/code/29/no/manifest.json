@@ -6,7 +6,7 @@
   "country": "no",
   "layer": "overlay",
   "branch": "releases/29.x",
-  "commit": "ee4078bb1161a7390af4829a515897c475d21d69",
+  "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
   "build": "29.3.0.0",
   "apps": [
     "Base Application",
@@ -15,9 +15,9 @@
     "NorwegianSAFT",
     "PEPPOLNO"
   ],
-  "files": 448,
+  "files": 449,
   "parse_errors": 4,
-  "added": 280,
+  "added": 281,
   "replaced": 77,
   "absent": [],
   "chain": [
@@ -26,9 +26,9 @@
   ],
   "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 357,
+  "objects": 358,
   "by_type": {
-    "codeunit": 82,
+    "codeunit": 83,
     "enum": 7,
     "enumextension": 1,
     "page": 57,

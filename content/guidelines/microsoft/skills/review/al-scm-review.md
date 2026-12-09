@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:52.871Z"
+  at: "2026-12-09T00:16:38.281Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8e22e2c5bf6d2a252f2c36a13471d0be3e049420
+  input_hash: 0eb9d974a840d583765761aa01a57dff2d607421
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-scm-review.md
     title: "microsoft/BCQuality: AL Supply Chain Management review"
-    date: "2026-09-29"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -179,8 +179,11 @@ fallback, never a success-shaped empty result.
 Resolve changed record/codeunit types, source tables, publishers and calls.
 Gate on code that mutates or posts inventory, application, reservation,
 tracking, warehouse, transfer or planning state, or makes a supply/demand
-availability decision. Stock displays and other read-only queries without
-that decision do not pass the gate. Names, comments, captions, an `Item`
+availability decision. Also admit read-only calculations of adjusted actual
+sales cost for an outbound `Item Ledger Entry`, including sums over related
+`Value Entry` records and calculation of the corresponding cost FlowField.
+Unrelated stock displays and other read-only queries do not pass the gate.
+Names, comments, captions, an `Item`
 reference or a broad `ApplicationArea` alone are not signals.
 If no SCM surface remains, return `not-applicable` with zero coverage
 and no article-body retrieval; in mixed diffs, retain only relevant procedures
@@ -216,6 +219,7 @@ paths; they select articles, not findings. Facts and exceptions stay in articles
 | Changed source surface and operation | Article slug |
 | --- | --- |
 | `"Item Ledger Entry"`/`"Value Entry"` transaction writes, or a standalone item-journal quantity/value posting entry point | `post-item-ledger-changes-through-item-journals` |
+| Current actual inventory cost for an outbound `"Item Ledger Entry"`: `"Cost Amount (Actual)"` FlowField or sum over related `"Value Entry"` rows, including filters that exclude adjustments | `read-adjusted-sales-cost-from-value-entries` |
 | Revaluation `"Item Journal Line"` with `"Inventory Value Per"` or `"Partial Revaluation"`, and its line/batch posting calls | `post-revaluation-through-the-item-journal-batch` |
 | `"Item Application Entry"` relationship/quantity mutation, or `UnApply`, `ReApply`, `RedoApplications`, `CostAdjust` in an application-correction flow | `change-item-applications-through-posting-routines` |
 | Binding-reservation cancellation: `"Reservation Entry"` status, delete/quantity/source edits, `CancelReservation`, or source reservation-lifecycle calls | `cancel-reservations-through-reservation-management` |
@@ -296,4 +300,4 @@ this leaf, sets `from-sub-skill`.
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

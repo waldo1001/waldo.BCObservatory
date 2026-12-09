@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "al warehouse review",
+  "title": "AL warehouse review",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-warehouse-review.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:16:38.979Z",
+      "blob": "bfd00924072ecee327f05d250a4ea8ce94a739d5",
+      "words": 1135,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:16:46.360Z",
+      "path": "content/guidelines/microsoft/skills/review/al-warehouse-review.md"
     }
   },
   "input_hash": "bfd00924072ecee327f05d250a4ea8ce94a739d5",
@@ -18,6 +28,55 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/skills/review/al-warehouse-review.md"
-  }
+    "path": "microsoft/skills/review/al-warehouse-review.md",
+    "description": "Reviews AL extensions of warehouse and transfer processes against BCQuality guidance.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": null,
+    "words": 1135,
+    "identifiers": [
+      "OnBeforePostedWhseShptHeaderInsert",
+      "OnAfterCopyFromTransferHeader",
+      "OnAfterCopyFromTransferLine",
+      "OnBeforeWhseActivLineInsert",
+      "OnAfterRegisterWhseActivity",
+      "OnBeforeNewWhseActivLineInsertFromPurchase",
+      "GetWhseItemTrkgSetup",
+      "OnAfterIsItemTrackingBlocked",
+      "OnBeforeValidateLotNo",
+      "OnCheckWhseItemTrkgLineOnBeforeTestTracking",
+      "SkipRecord",
+      "OnBeforeCreateWhseRequest",
+      "ModifyLine",
+      "ModifyHeader",
+      "OnBeforeSalesLineModify",
+      "OnAfterPostWhseShipment",
+      "OnAfterCode"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": null,
+      "keywords": [],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "skill",
+      "summary": "Reviews AL extensions of warehouse and transfer processes against BCQuality guidance."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bfd00924072ecee327f05d250a4ea8ce94a739d5"
 }

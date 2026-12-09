@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "al inventory review",
+  "title": "AL inventory review",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-inventory-review.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:16:29.254Z",
+      "blob": "e447486e2239d0e2cf2fe62d0d51631bb4f81026",
+      "words": 814,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:16:37.389Z",
+      "path": "content/guidelines/microsoft/skills/review/al-inventory-review.md"
     }
   },
   "input_hash": "e447486e2239d0e2cf2fe62d0d51631bb4f81026",
@@ -18,6 +28,55 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/skills/review/al-inventory-review.md"
-  }
+    "path": "microsoft/skills/review/al-inventory-review.md",
+    "description": "Reviews AL extensions of item tracking, item charge and inventory journal processes against BCQuality guidance.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": null,
+    "words": 814,
+    "identifiers": [
+      "CreateEntry",
+      "OnAfterCopyTrackingFromSpec",
+      "OnAfterCopyTrackingFromItemJnlLine",
+      "OnBeforeSuggestAssgnt",
+      "IsHandled",
+      "OnAssignItemCharges",
+      "ItemChargesAssigned",
+      "OnBeforeInsertPhysInvtLedgEntry",
+      "LastSplitItemJournalLine",
+      "OnAfterInitItemLedgEntry",
+      "OnAfterPurchOrderLineInsert",
+      "OnInsertProdOrderLineOnAfterProdOrderLineInsert",
+      "OnMaintainPlanningLineOnBeforeReqLineInsert",
+      "DemandInvtProfile",
+      "OnInsert",
+      "OnAfterAssignItemValues",
+      "OnAfterValidate"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": null,
+      "keywords": [],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "skill",
+      "summary": "Reviews AL extensions of item tracking, item charge and inventory journal processes against BCQuality guidance."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e447486e2239d0e2cf2fe62d0d51631bb4f81026"
 }

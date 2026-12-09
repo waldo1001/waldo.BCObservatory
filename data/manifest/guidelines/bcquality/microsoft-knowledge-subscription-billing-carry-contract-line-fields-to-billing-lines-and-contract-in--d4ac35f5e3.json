@@ -3,14 +3,20 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry contract line fields to billing lines and contract invoices",
+  "title": "Carry contract line fields to billing lines and contract invoices",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.md",
   "published_at": "2026-12-08T14:28:04.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:17:50.517Z",
+      "blob": "3c26181c0d0f5111d008dddd20b171e326cef3a9",
+      "words": 522,
+      "forms": 0
     }
   },
   "input_hash": "3c26181c0d0f5111d008dddd20b171e326cef3a9",
@@ -18,6 +24,66 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.md"
-  }
+    "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.md",
+    "description": "Subscription Billing is the Subscription Billing app, publisher Microsoft, id 3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c. A design that extends it needs that dependency. The app bills Subscription Line records. Each one is linked to a Cust. Sub. Contract Line through Subscription Contract No.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "subscription-billing",
+      "billing-line",
+      "cust-sub-contract-line",
+      "subscription-line",
+      "onafterupdatebillinglinefromsubscriptionline",
+      "onbeforeinserttempbillingline",
+      "onbeforeinsertsaleslinefromcontractline",
+      "create-billing-documents",
+      "billing-line-archive",
+      "recurring-billing"
+    ],
+    "ai_usage": null,
+    "words": 522,
+    "identifiers": [
+      "UpdateBillingLineFromServiceCommitment",
+      "TransferFields",
+      "OnAfterUpdateBillingLineFromSubscriptionLine",
+      "OnBeforeInsertTempBillingLine",
+      "OnBeforeInsertSalesLineFromContractLine",
+      "OnBeforeInsertPurchaseLineFromContractLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "subscription-billing",
+      "keywords": [
+        "subscription-billing",
+        "billing-line",
+        "cust-sub-contract-line",
+        "subscription-line",
+        "onafterupdatebillinglinefromsubscriptionline",
+        "onbeforeinserttempbillingline",
+        "onbeforeinsertsaleslinefromcontractline",
+        "create-billing-documents",
+        "billing-line-archive",
+        "recurring-billing"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Subscription Billing is the Subscription Billing app, publisher Microsoft, id 3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c. A design that extends it needs that dependency. The app bills Subscription Line records. Each one is linked to a Cust. Sub. Contract Line through Subscription Contract No."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3c26181c0d0f5111d008dddd20b171e326cef3a9"
 }

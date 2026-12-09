@@ -3,14 +3,20 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry customer contract header fields to contract invoices",
+  "title": "Carry customer contract header fields to contract invoices",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.md",
   "published_at": "2026-12-08T14:28:04.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:17:55.765Z",
+      "blob": "ef357dc494a39dc5883737d4ddc8ff328ce23a4f",
+      "words": 382,
+      "forms": 0
     }
   },
   "input_hash": "ef357dc494a39dc5883737d4ddc8ff328ce23a4f",
@@ -18,6 +24,65 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.md"
-  }
+    "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.md",
+    "description": "Create Billing Documents (codeunit 8060) in the Subscription Billing app creates the sales header in one of two ways. The way depends on the Documents per grouping chosen when documents are created.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "subscription-billing",
+      "customer-subscription-contract",
+      "sales-header",
+      "transferfields",
+      "onaftercreatesalesheaderfromcontract",
+      "onaftercreatesalesheaderforcustomerno",
+      "collective-invoice",
+      "create-billing-documents",
+      "field-number"
+    ],
+    "ai_usage": null,
+    "words": 382,
+    "identifiers": [
+      "CreateSalesHeaderFromContract",
+      "CreateSalesHeaderForCustomerNo",
+      "ContractNo",
+      "OnAfterCreateSalesHeaderForCustomerNo",
+      "OnAfterIsNewSalesHeaderNeeded",
+      "OnAfterCreateSalesHeaderFromContract",
+      "TransferFields"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "subscription-billing",
+      "keywords": [
+        "subscription-billing",
+        "customer-subscription-contract",
+        "sales-header",
+        "transferfields",
+        "onaftercreatesalesheaderfromcontract",
+        "onaftercreatesalesheaderforcustomerno",
+        "collective-invoice",
+        "create-billing-documents",
+        "field-number"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Create Billing Documents (codeunit 8060) in the Subscription Billing app creates the sales header in one of two ways. The way depends on the Documents per grouping chosen when documents are created."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ef357dc494a39dc5883737d4ddc8ff328ce23a4f"
 }

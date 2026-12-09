@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "4ba7b9ae46c91c32c2db5b42cac534bef9c66f4e:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 294,
@@ -26,5 +26,7 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "add al guidance for service subscription billing and shopify"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-09T02:16:29.261Z"
 }
