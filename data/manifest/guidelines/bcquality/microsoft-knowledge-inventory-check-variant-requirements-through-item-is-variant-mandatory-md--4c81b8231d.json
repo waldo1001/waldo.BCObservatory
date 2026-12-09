@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "check variant requirements through item is variant mandatory",
+  "title": "Check variant requirements through Item.IsVariantMandatory",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/check-variant-requirements-through-item-is-variant-mandatory.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:50.156Z",
+      "blob": "12a40b73baf458e2ea23ef368552956eb02b6687",
+      "words": 416,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:14:52.867Z",
+      "path": "content/guidelines/microsoft/knowledge/inventory/check-variant-requirements-through-item-is-variant-mandatory.md"
     }
   },
   "input_hash": "12a40b73baf458e2ea23ef368552956eb02b6687",
@@ -18,6 +28,59 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/inventory/check-variant-requirements-through-item-is-variant-mandatory.md"
-  }
+    "path": "microsoft/knowledge/inventory/check-variant-requirements-through-item-is-variant-mandatory.md",
+    "description": "Whether a line needs a Variant Code is decided at two levels. Inventory Setup has the Boolean Variant Mandatory if Exists. Each Item has its own Variant Mandatory if Exists option with the values Default, No and Yes, and only Default falls back to the setup.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "item-variant",
+      "variant-code",
+      "variant-mandatory-if-exists",
+      "isvariantmandatory",
+      "inventory-setup",
+      "item-jnl-check-line",
+      "release-sales-document",
+      "item-variant-blocked",
+      "validate"
+    ],
+    "ai_usage": null,
+    "words": 416,
+    "identifiers": [
+      "OnBeforeIsVariantMandatory"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "inventory",
+      "keywords": [
+        "item-variant",
+        "variant-code",
+        "variant-mandatory-if-exists",
+        "isvariantmandatory",
+        "inventory-setup",
+        "item-jnl-check-line",
+        "release-sales-document",
+        "item-variant-blocked",
+        "validate"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Whether a line needs a Variant Code is decided at two levels. Inventory Setup has the Boolean Variant Mandatory if Exists. Each Item has its own Variant Mandatory if Exists option with the values Default, No and Yes, and only Default falls back to the setup."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "12a40b73baf458e2ea23ef368552956eb02b6687"
 }

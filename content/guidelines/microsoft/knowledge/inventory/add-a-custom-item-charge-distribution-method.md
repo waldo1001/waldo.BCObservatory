@@ -1,0 +1,142 @@
+---
+id: guideline/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method
+type: guideline
+title: Add a custom item charge distribution method
+summary: The Suggest Item Charge Assignment action calls SuggestAssgnt in "Item Charge Assgnt. (Purch.)" or "Item Charge Assgnt. (Sales)". The distribution methods are not an enum. They are captions in a comma-separated menu string, such as Equally, By Amount, By Weight and By Volume, shown with StrMenu.
+tier: official
+language: en
+tags:
+  - item-charge
+  - item-charge-assignment
+  - suggestassgnt
+  - onbeforeshowsuggestitemchargeassignstrmenu
+  - onassignitemcharges
+  - itemchargesassigned
+  - item-charge-assgnt-purch
+  - item-charge-assgnt-sales
+  - distribution-method
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:14:40.213Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: e2a7555cb3bb708ef4a7dd2d5978fb5ae31eb863
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.md
+    title: "microsoft/BCQuality: Add a custom item charge distribution method"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn:
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-strmenu-method
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/codeunit/5805
+      title: codeunit 5805 "Item Charge Assgnt. (Purch.)"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/5807
+      title: codeunit 5807 "Item Charge Assgnt. (Sales)"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/5805
+      title: table 5805 "Item Charge Assignment (Purch)"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.md
+layer: microsoft
+kind: rule
+domain: inventory
+bc_version:
+  - all
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 2
+identifiers:
+  - SuggestAssgnt
+  - StrMenu
+  - AssignItemCharges
+  - ItemChargesAssigned
+  - SuggestItemChargeMenuTxt
+  - OnAssignItemCharges
+  - SelectionTxt
+  - OnBeforeSuggestAssgnt
+  - IsHandled
+---
+
+# Add a custom item charge distribution method
+
+> The Suggest Item Charge Assignment action calls SuggestAssgnt in "Item Charge Assgnt. (Purch.)" or "Item Charge Assgnt. (Sales)". The distribution methods are not an enum. They are captions in a comma-separated menu string, such as Equally, By Amount, By Weight and By Volume, shown with StrMenu.
+
+[Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.md) · microsoft layer · inventory · BC all · tier official · derived
+
+## Description
+
+The Suggest Item Charge Assignment action calls `SuggestAssgnt` in `"Item Charge Assgnt. (Purch.)"` or `"Item Charge Assgnt. (Sales)"`. The distribution methods are not an enum. They are captions in a comma-separated menu string, such as Equally, By Amount, By Weight and By Volume, shown with `StrMenu`. `AssignItemCharges` then compares the chosen caption with the standard ones in a `case` statement and raises an event for any other caption.
+
+Two events make a method extensible, on both codeunits:
+
+- `OnBeforeShowSuggestItemChargeAssignStrMenu(PurchLine or SalesLine, var SuggestItemChargeMenuTxt, var SuggestItemChargeMessageTxt, var Selection)` lets a subscriber append its caption to the menu.
+- `OnAssignItemCharges(SelectionTxt, var ItemChargeAssignment..., Currency, PurchaseHeader or SalesHeader, TotalQtyToAssign, TotalAmtToAssign, var ItemChargesAssigned)` runs for a caption the standard `case` does not know. If no subscriber sets `ItemChargesAssigned` to true, the codeunit raises "No item charges were assigned."
+
+The menu event runs only when the charge has more than one assignment line. With a single line, the standard code selects the first menu option without asking.
+
+## Best Practice
+
+Append one caption, from your own label, to `SuggestItemChargeMenuTxt` with a leading comma. In `OnAssignItemCharges`, act only when `SelectionTxt` equals that caption. On purchase assignments, exclude lines that `PurchLineInvoiced()` marks ineligible. Allocate the requested quantity and amount over eligible lines, subtract each rounded share from the remaining totals, and assign the final remainder to the last eligible line. Restore `"Qty. to Handle"` and `"Amount to Handle"` alongside the assignment fields; the caller clears all four before suggesting. Set `ItemChargesAssigned` only after distributing both totals. Implement both codeunits when the method applies to both sales and purchases.
+
+Verify that three equal eligible factors distribute an amount of 10.00 in a currency with 0.01 precision, with the assigned and handled amounts both totaling 10.00. An already-invoiced line must not get a share.
+
+The caption must not contain a comma, because the menu is split on commas. Compare against the same label value in both events; the standard captions are translated, so never match on a literal English word.
+
+See sample: [`add-a-custom-item-charge-distribution-method.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.good.al).
+
+## Anti Pattern
+
+Replace the whole suggestion with `OnBeforeSuggestAssgnt` and `IsHandled`, or rewrite `Item Charge Assignment (Purch)` rows after the user has run the standard suggestion. Both remove the standard methods or override the user's choice. Handling every `SelectionTxt` in `OnAssignItemCharges` without checking the caption takes over methods that belong to other extensions.
+
+See sample: [`add-a-custom-item-charge-distribution-method.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.bad.al).
+
+## References
+
+- [Item Charge Assgnt. (Purch.), SuggestAssgnt and AssignItemCharges](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Purchases/Document/ItemChargeAssgntPurch.Codeunit.al).
+- [Item Charge Assgnt. (Sales)](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Sales/Document/ItemChargeAssgntSales.Codeunit.al).
+- [Extending item charges](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges).
+
+## Examples
+
+- [Good: add-a-custom-item-charge-distribution-method.good.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.good.al)
+- [Bad: add-a-custom-item-charge-distribution-method.bad.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/add-a-custom-item-charge-distribution-method.bad.al)
+
+## Names
+
+- [Dialog.StrMenu(Text \[, Integer\] \[, Text\]) Method](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-strmenu-method) (names StrMenu)
+- [codeunit 5805 "Item Charge Assgnt. (Purch.)"](../../../../objects/codeunit/5805.md) (possibly related: a code span names it)
+- [codeunit 5807 "Item Charge Assgnt. (Sales)"](../../../../objects/codeunit/5807.md) (possibly related: a code span names it)
+- [table 5805 "Item Charge Assignment (Purch)"](../../../../objects/table/5805.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

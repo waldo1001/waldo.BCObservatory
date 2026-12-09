@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "catalog items substitutions and item references set sales lines differently",
+  "title": "Catalog items, substitutions and item references set sales lines differently",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/catalog-items-substitutions-and-item-references-set-sales-lines-differently.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:49.623Z",
+      "blob": "27b626f6c85d2382309c8c8784ad9e89b70e3c5f",
+      "words": 500,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:14:52.230Z",
+      "path": "content/guidelines/microsoft/knowledge/inventory/catalog-items-substitutions-and-item-references-set-sales-lines-differently.md"
     }
   },
   "input_hash": "27b626f6c85d2382309c8c8784ad9e89b70e3c5f",
@@ -18,6 +28,75 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/inventory/catalog-items-substitutions-and-item-references-set-sales-lines-differently.md"
-  }
+    "path": "microsoft/knowledge/inventory/catalog-items-substitutions-and-item-references-set-sales-lines-differently.md",
+    "description": "A sales line can get its item in three ways besides typing No.. Each one still validates No., so OnAfterAssignItemValues on Sales Line runs. Each one also does something around that validation that a custom default can miss.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "nonstock-item",
+      "catalog-item-management",
+      "item-subst",
+      "item-reference-management",
+      "createnewitem",
+      "oncreatenewitemonbeforeitemmodify",
+      "onitemsubstgetonaftersubstsaleslineitem",
+      "onaftervalidatesalesreferenceno",
+      "onafterassignitemvalues",
+      "item-templ"
+    ],
+    "ai_usage": null,
+    "words": 500,
+    "identifiers": [
+      "OnAfterAssignItemValues",
+      "ShowNonstock",
+      "CreateNewItem",
+      "OnInsert",
+      "NonstockAutoItem",
+      "ShowItemSub",
+      "IsTemporary",
+      "OnAfterValidateSalesReferenceNo",
+      "OnCreateNewItemOnBeforeItemModify",
+      "OnAfterShowNonStock",
+      "OnItemSubstGetOnAfterSubstSalesLineItem",
+      "ReturnedItemReference",
+      "OnAfterInsertEvent",
+      "RunTrigger",
+      "OnAfterValidateEvent"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "inventory",
+      "keywords": [
+        "nonstock-item",
+        "catalog-item-management",
+        "item-subst",
+        "item-reference-management",
+        "createnewitem",
+        "oncreatenewitemonbeforeitemmodify",
+        "onitemsubstgetonaftersubstsaleslineitem",
+        "onaftervalidatesalesreferenceno",
+        "onafterassignitemvalues",
+        "item-templ"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A sales line can get its item in three ways besides typing No.. Each one still validates No., so OnAfterAssignItemValues on Sales Line runs. Each one also does something around that validation that a custom default can miss."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "27b626f6c85d2382309c8c8784ad9e89b70e3c5f"
 }

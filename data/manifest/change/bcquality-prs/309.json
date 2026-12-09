@@ -6,7 +6,7 @@
   "title": "Recognize schemas/ in the new-top-level flag",
   "url": "https://github.com/microsoft/BCQuality/pull/309",
   "published_at": "2026-12-08T15:29:18Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -26,5 +26,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "recognize schemas in the new top level flag"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:14:47.702Z",
+  "retry_after": null
 }

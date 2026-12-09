@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:02.370Z"
+  at: "2026-12-09T00:15:02.228Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8bc42ccdcc5af437f8aed143d422b0669bde867c
+  input_hash: 719a9d776bf3db31ae2a1d55e8420468639672b6
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.md
     title: "microsoft/BCQuality: Transfer item tracking through source reservation codeunits"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -91,6 +91,8 @@ The caller still owns document conversion and destination-line preparation; this
 
 See sample: [`transfer-item-tracking-through-source-reservation-codeunits.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.good.al).
 
+To design a feature that carries its own data through this process, see [assign lot and serial tracking from code through Create Reserv. Entry](../inventory/assign-lot-and-serial-tracking-from-code-through-create-reserv-entry.md) and [lot and serial on warehouse picks come from warehouse tracking and reach warehouse entries](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md).
+
 ## Anti Pattern
 
 Direct rewrites of persistent `"Reservation Entry"` source type/subtype, ID, reference number, or quantities do not perform the source-line conversion or partial tracking-transfer workflow. Changing only `"Quantity (Base)"` and source keys can drop the remainder or leave the other tracking/reservation quantities attached to the wrong source.
@@ -125,4 +127,4 @@ See sample: [`transfer-item-tracking-through-source-reservation-codeunits.bad.al
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

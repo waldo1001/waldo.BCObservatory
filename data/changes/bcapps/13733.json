@@ -1,0 +1,215 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 13733,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/13733",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T15:12:03Z",
+  "merge_commit_sha": "8b282a6f63b9712eb9312a69d569a15d7161774b",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Add original invoice references to XRechnung and ZUGFeRD credit memos",
+  "body_hash": "455aa4e47e64c77a421699c1c744ee06af957b4fcd51429c41d5f114aa0f0508",
+  "fixes_issues": [],
+  "work_items": [
+    658066
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ImportXRechnungDocument.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/XRechnungXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 388,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/ZUGFeRDXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 393,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/App/src/Common/PEPPOL30.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/App/src/Common/PEPPOL30Impl.Codeunit.al",
+      "status": "modified",
+      "additions": 37,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/App/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/App/src/Sales/XmlPorts/SalesCrMemoPEPPOL30.XmlPort.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/Test/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/Test/src/PEPPOLBISBillingTests.Codeunit.al",
+      "status": "modified",
+      "additions": 212,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/Test/src/PEPPOLTestDocumentProvider.Codeunit.al",
+      "status": "added",
+      "additions": 66,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/PEPPOL/Test/src/PEPPOLTestFormat.EnumExt.al",
+      "status": "added",
+      "additions": 18,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 13,
+    "additions": 1200,
+    "deletions": 24,
+    "al": 7
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13916",
+        "type": "codeunit",
+        "id": 13916,
+        "name": "Export XRechnung Document",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13916-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ImportXRechnungDocument.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13915",
+        "type": "codeunit",
+        "id": 13915,
+        "name": "Import XRechnung Document",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13915-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13917",
+        "type": "codeunit",
+        "id": 13917,
+        "name": "Export ZUGFeRD Document",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13917-de"
+      },
+      {
+        "path": "src/Apps/W1/PEPPOL/App/src/Common/PEPPOL30.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/37200",
+        "type": "codeunit",
+        "id": 37200,
+        "name": "PEPPOL30",
+        "app": "PEPPOL",
+        "cc": "w1",
+        "page": "codeunit/37200"
+      },
+      {
+        "path": "src/Apps/W1/PEPPOL/App/src/Common/PEPPOL30Impl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/37201",
+        "type": "codeunit",
+        "id": 37201,
+        "name": "PEPPOL30 Impl.",
+        "app": "PEPPOL",
+        "cc": "w1",
+        "page": "codeunit/37201"
+      },
+      {
+        "path": "src/Apps/W1/PEPPOL/App/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al",
+        "status": "modified",
+        "key": "interface/peppol document info provider",
+        "type": "interface",
+        "id": null,
+        "name": "PEPPOL Document Info Provider",
+        "app": "PEPPOL",
+        "cc": "w1",
+        "page": "interface/peppol-document-info-provider"
+      },
+      {
+        "path": "src/Apps/W1/PEPPOL/App/src/Sales/XmlPorts/SalesCrMemoPEPPOL30.XmlPort.al",
+        "status": "modified",
+        "key": "xmlport/37200",
+        "type": "xmlport",
+        "id": 37200,
+        "name": "Sales Cr.Memo - PEPPOL30",
+        "app": "PEPPOL",
+        "cc": "w1",
+        "page": "xmlport/37200"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "EDocumentDE",
+    "PEPPOL"
+  ]
+}

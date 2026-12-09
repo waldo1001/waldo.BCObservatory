@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:02.244Z"
+  at: "2026-12-09T00:14:57.298Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b541dbab91352ab4fae86af0e2539608ce38dfb1
+  input_hash: f74f46f77dd1d1704a4cb2a6c80675fc40a5c3ce
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/post-transfers-through-shipment-and-receipt-codeunits.md
     title: "microsoft/BCQuality: Post transfers through shipment and receipt codeunits"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -86,6 +86,8 @@ Standalone item reclassification journals and bin movements are legitimate separ
 
 See sample: [`post-transfers-through-shipment-and-receipt-codeunits.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/post-transfers-through-shipment-and-receipt-codeunits.good.al).
 
+To design a feature that carries its own data through this process, see [carry transfer line fields to the item ledger through the posting codeunits](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-transfer-line-fields-to-item-ledger.md) and [posted transfer documents copy fields one by one, not by field number](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/posted-transfer-documents-copy-fields-one-by-one.md).
+
 ## Anti Pattern
 
 Ad-hoc item postings, independent positive/negative adjustments, manually created posted-transfer rows, and direct shipment/receipt-counter changes cannot substitute for transfer-order posting. Updating `"Last Shipment No."` after a bare item-journal call does not create the posted shipment, source-line progress, or transfer application lineage.
@@ -119,4 +121,4 @@ See sample: [`post-transfers-through-shipment-and-receipt-codeunits.bad.al`](htt
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

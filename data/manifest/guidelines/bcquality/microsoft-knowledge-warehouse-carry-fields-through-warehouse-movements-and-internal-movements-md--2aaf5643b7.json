@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry fields through warehouse movements and internal movements",
+  "title": "Carry fields through warehouse movements and internal movements",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-through-warehouse-movements-and-internal-movements.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:15:03.347Z",
+      "blob": "4c31e063f228f63aa37dbe9a1be68eaf0ba1f989",
+      "words": 395,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:15:06.126Z",
+      "path": "content/guidelines/microsoft/knowledge/warehouse/carry-fields-through-warehouse-movements-and-internal-movements.md"
     }
   },
   "input_hash": "4c31e063f228f63aa37dbe9a1be68eaf0ba1f989",
@@ -18,6 +28,68 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/warehouse/carry-fields-through-warehouse-movements-and-internal-movements.md"
-  }
+    "path": "microsoft/knowledge/warehouse/carry-fields-through-warehouse-movements-and-internal-movements.md",
+    "description": "Business Central has two kinds of bin-to-bin movement documents, and they are created and registered by different code:",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "internal-movement-line",
+      "invt-movement",
+      "registered-invt-movement-line",
+      "movement-worksheet",
+      "createinvtmvntwithoutsource",
+      "oncreateinvtmvntwithoutsourceonaftertransferfields",
+      "onaftertransferfrommovwkshline",
+      "whse-activity-register",
+      "warehouse-activity-line"
+    ],
+    "ai_usage": null,
+    "words": 395,
+    "identifiers": [
+      "TransferFromMovWkshLine",
+      "CreateInvtMvntWithoutSource",
+      "CreatePickOrMoveLine",
+      "CreateRegActivLine",
+      "TransferFields",
+      "OnBeforeRegisteredInvtMovementLineInsert",
+      "RegisterWhseJnlLine",
+      "OnBeforeWhseJnlRegisterLine",
+      "OnCreateInvtMvntWithoutSourceOnAfterTransferFields",
+      "OnAfterTransferFromMovWkshLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "warehouse",
+      "keywords": [
+        "internal-movement-line",
+        "invt-movement",
+        "registered-invt-movement-line",
+        "movement-worksheet",
+        "createinvtmvntwithoutsource",
+        "oncreateinvtmvntwithoutsourceonaftertransferfields",
+        "onaftertransferfrommovwkshline",
+        "whse-activity-register",
+        "warehouse-activity-line"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Business Central has two kinds of bin-to-bin movement documents, and they are created and registered by different code:"
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4c31e063f228f63aa37dbe9a1be68eaf0ba1f989"
 }

@@ -3,14 +3,20 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry fields to warehouse picks put aways and registered activities",
+  "title": "Carry fields to warehouse picks, put-aways and registered activities",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-to-warehouse-picks-put-aways-and-registered-activities.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:15:11.218Z",
+      "blob": "d83cc1b179cd92b61dbe7d2edb90836e0fcf4fe4",
+      "words": 442,
+      "forms": 0
     }
   },
   "input_hash": "d83cc1b179cd92b61dbe7d2edb90836e0fcf4fe4",
@@ -18,6 +24,71 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/warehouse/carry-fields-to-warehouse-picks-put-aways-and-registered-activities.md"
-  }
+    "path": "microsoft/knowledge/warehouse/carry-fields-to-warehouse-picks-put-aways-and-registered-activities.md",
+    "description": "A custom field on a warehouse shipment or receipt line does not reach a pick or put-away by itself. Each hop uses its own mechanism:",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "warehouse-activity-line",
+      "registered-whse-activity-line",
+      "create-pick",
+      "create-put-away",
+      "onaftertransferfromshptline",
+      "onbeforewhseactivlineinsert",
+      "whse-activity-register",
+      "onbeforewhsejnlregisterline",
+      "posted-whse-receipt-line",
+      "warehouse-entry"
+    ],
+    "ai_usage": null,
+    "words": 442,
+    "identifiers": [
+      "TransferFromShptLine",
+      "CreateNewWhseActivity",
+      "TransferFields",
+      "CreateRegActivLine",
+      "RegisterWhseJnlLine",
+      "TransferFromPickWkshLine",
+      "TransferFromIntPickLine",
+      "OnAfterTransferFromShptLine",
+      "OnBeforeWhseActivLineInsert",
+      "OnBeforeWhseJnlRegisterLine",
+      "OnBeforeInsertWhseEntry"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "warehouse",
+      "keywords": [
+        "warehouse-activity-line",
+        "registered-whse-activity-line",
+        "create-pick",
+        "create-put-away",
+        "onaftertransferfromshptline",
+        "onbeforewhseactivlineinsert",
+        "whse-activity-register",
+        "onbeforewhsejnlregisterline",
+        "posted-whse-receipt-line",
+        "warehouse-entry"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A custom field on a warehouse shipment or receipt line does not reach a pick or put-away by itself. Each hop uses its own mechanism:"
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d83cc1b179cd92b61dbe7d2edb90836e0fcf4fe4"
 }

@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:02.522Z"
+  at: "2026-12-09T00:15:01.701Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 06230e7559baf7853e34fa10f90c4401ca4ce06d
+  input_hash: 39e109f8d3e0c9f802e2a658eef925b95cb18d37
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/reconcile-warehouse-adjustments-with-the-item-ledger.md
     title: "microsoft/BCQuality: Reconcile warehouse adjustments with the item ledger"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -92,6 +92,8 @@ The samples start after warehouse quantity registration and report whether inven
 
 See sample: [`reconcile-warehouse-adjustments-with-the-item-ledger.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/reconcile-warehouse-adjustments-with-the-item-ledger.good.al).
 
+To design a feature that carries its own data through this process, see [carry fields to warehouse entries through the warehouse journal line](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md).
+
 ## Anti Pattern
 
 A manually mirrored ordinary item-journal line does not reconcile a registered advanced-warehouse quantity adjustment. Likewise, a reconciliation function that returns completion after only registration or adjustment calculation leaves any generated adjustment lines unposted. Calculation prepares journal lines; it does not post them.
@@ -123,4 +125,4 @@ See sample: [`reconcile-warehouse-adjustments-with-the-item-ledger.bad.al`](http
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

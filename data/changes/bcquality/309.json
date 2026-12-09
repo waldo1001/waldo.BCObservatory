@@ -1,0 +1,35 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 309,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/309",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-08T15:29:18Z",
+  "merge_commit_sha": "8c11ee0a052921e8bb62e5a35680a45f88b24d32",
+  "author": "JeremyVyska",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Recognize schemas/ in the new-top-level flag",
+  "body_hash": "31b5102f8a9f0fe16eda19c5a870233147e41e6a2339c6abc50952b995f8f2cb",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 2,
+    "additions": 2,
+    "deletions": 2,
+    "al": 0
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

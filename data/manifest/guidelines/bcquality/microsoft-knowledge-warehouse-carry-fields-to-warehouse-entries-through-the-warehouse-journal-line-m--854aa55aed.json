@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry fields to warehouse entries through the warehouse journal line",
+  "title": "Carry fields to warehouse entries through the warehouse journal line",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:15:04.370Z",
+      "blob": "94470b1d08e42b5c79973f6623b6de5fcf60d635",
+      "words": 353,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:15:06.706Z",
+      "path": "content/guidelines/microsoft/knowledge/warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md"
     }
   },
   "input_hash": "94470b1d08e42b5c79973f6623b6de5fcf60d635",
@@ -18,6 +28,62 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md"
-  }
+    "path": "microsoft/knowledge/warehouse/carry-fields-to-warehouse-entries-through-the-warehouse-journal-line.md",
+    "description": "Every Warehouse Entry is created by \"Whse. Jnl.-Register Line\" from a Warehouse Journal Line. The entry is initialized field by field, not with TransferFields, and OnBeforeInsertWhseEntry runs just before the insert with the entry by var and the journal line.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "warehouse-entry",
+      "warehouse-journal-line",
+      "whse-jnl-register-line",
+      "onbeforeinsertwhseentry",
+      "wms-management",
+      "oncreatewhsejnlline",
+      "onaftercreatewhsejnlline",
+      "item-journal-line",
+      "bin"
+    ],
+    "ai_usage": null,
+    "words": 353,
+    "identifiers": [
+      "TransferFields",
+      "OnBeforeInsertWhseEntry",
+      "OnAfterCreateWhseJnlLine",
+      "CreateWhseJnlLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "warehouse",
+      "keywords": [
+        "warehouse-entry",
+        "warehouse-journal-line",
+        "whse-jnl-register-line",
+        "onbeforeinsertwhseentry",
+        "wms-management",
+        "oncreatewhsejnlline",
+        "onaftercreatewhsejnlline",
+        "item-journal-line",
+        "bin"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Every Warehouse Entry is created by \"Whse. Jnl.-Register Line\" from a Warehouse Journal Line. The entry is initialized field by field, not with TransferFields, and OnBeforeInsertWhseEntry runs just before the insert with the entry by var and the journal line."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "94470b1d08e42b5c79973f6623b6de5fcf60d635"
 }

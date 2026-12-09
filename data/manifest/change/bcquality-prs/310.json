@@ -6,10 +6,35 @@
   "title": "Correct inherent permissions least-privilege guidance",
   "url": "https://github.com/microsoft/BCQuality/pull/310",
   "published_at": "2026-12-08T15:30:00Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:52.875Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
+    },
+    "extracted": {
+      "at": "2026-12-09T00:14:57.717Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003552
+    },
+    "linked": {
+      "at": "2026-12-09T00:14:57.719Z",
+      "objects": 0,
+      "unjoined": 3,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-09T00:14:58.686Z",
+      "path": "content/changes/bcquality/310.md"
     }
   },
   "input_hash": "4a4d43f4f230617182de30977cbbbaa28a806049:c1",
@@ -26,5 +51,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "correct inherent permissions least privilege guidance"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8ca5d9019e4868aadce97f0e947e2592ed2894c58024903107e50aa22f41633e"
 }

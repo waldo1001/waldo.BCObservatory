@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14872",
+  "number": 14872,
+  "title": "Allow customer identifier validation overrides in DE e-documents",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "German e-document formats XRechnung and ZUGFeRD now support selective customer identifier validation overrides through partner extensions.",
+  "key_points": [
+    "Added OnBeforeSetSkipCustomerVATRegNoCheck event to allow extensions to skip customer GLN/VAT validation",
+    "Validation event includes source document, service, processing phase and a mutable skip flag",
+    "Standard validation behavior and routing-number default are preserved",
+    "Six new tests cover enabling/disabling validation skips and ensuring default behavior is restored",
+    "PEPPOL BIS/DE entry points and other validations remain unchanged"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Allow partner extensions to selectively skip customer GLN/VAT validation for XRechnung and ZUGFeRD",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003786,
+    "changes_in_call": 1
+  }
+}

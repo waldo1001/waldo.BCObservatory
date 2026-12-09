@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:02.207Z"
+  at: "2026-12-09T00:14:56.752Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0df6dac25adcb22d2fd40468a8d0f6ec1624aac8
+  input_hash: 949b751bd79f4e971630ffca4ea5f80cd4c26988
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/post-item-ledger-changes-through-item-journals.md
     title: "microsoft/BCQuality: Post item ledger changes through item journals"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -98,6 +98,8 @@ The clean sample takes an already prepared positive-adjustment journal line. It 
 
 See sample: [`post-item-ledger-changes-through-item-journals.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/post-item-ledger-changes-through-item-journals.good.al).
 
+To design a feature that carries its own data through this process, see [carry item journal fields to item and physical inventory ledger entries](../inventory/carry-item-journal-fields-to-item-and-phys-inventory-ledger.md) and [item reclassification posts two entries from one journal line](../inventory/item-reclassification-posts-two-entries-from-one-journal-line.md).
+
 ## Anti Pattern
 
 Independent inserts/deletes of persistent `"Item Ledger Entry"` or `"Value Entry"` transaction rows, or overwrites of posted quantity, remaining quantity, application identity, or cost amounts, bypass the coordinated receipt, shipment, adjustment, or cost-correction workflow. `Insert(true)`, `Modify(true)`, and balanced-looking quantities do not supply that orchestration: stock can change without the corresponding application/value graph, or downstream cost flow can remain stale.
@@ -132,4 +134,4 @@ See sample: [`post-item-ledger-changes-through-item-journals.bad.al`](https://gi
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

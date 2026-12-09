@@ -1,0 +1,89 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 310,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/310",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-08T15:30:00Z",
+  "merge_commit_sha": "4a4d43f4f230617182de30977cbbbaa28a806049",
+  "author": "demiliani",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Correct inherent permissions least-privilege guidance",
+  "body_hash": "d04ef458b1a18bbe3f44616b8ddae60557019280ca0097763a43a7c26fa257ba",
+  "fixes_issues": [
+    212
+  ],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "evaluation/articles/security/inherent-permissions-minimal-grant.json",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.bad.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 13,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.good.al",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 12,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 5,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 60,
+    "deletions": 30,
+    "al": 3
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.bad.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.good.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": [],
+  "issues": [
+    {
+      "number": 212,
+      "title": "security/inherent-permissions-minimal-grant: a lower-case grant with no Permissions property granted nothing",
+      "state": "closed"
+    }
+  ]
+}

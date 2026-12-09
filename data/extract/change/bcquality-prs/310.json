@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcquality-prs/310",
+  "number": 310,
+  "title": "Correct inherent permissions least-privilege guidance",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Corrected guidance for inherent permissions least-privilege by using extension-owned setup tables and clarifying the relationship between read-only indirect inherent grants and executing codeunit permissions.",
+  "key_points": [
+    "Updated examples to use extension-owned setup tables instead of system tables",
+    "Paired read-only indirect inherent grants with matching Permissions properties on codeunits",
+    "Contrasted mediated read access with unnecessarily broad direct grants",
+    "Clarified version boundary requirements for explicit scope usage",
+    "Registered example pair for review evaluation across different BC versions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "administration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003552,
+    "changes_in_call": 1
+  }
+}

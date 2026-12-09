@@ -6,10 +6,35 @@
   "title": "Allow customer identifier validation overrides in DE e-documents",
   "url": "https://github.com/microsoft/BCApps/pull/14872",
   "published_at": "2026-12-08T15:47:15Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:38.294Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:14:43.751Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003786
+    },
+    "linked": {
+      "at": "2026-12-09T00:14:43.998Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:14:44.004Z",
+      "path": "content/changes/bcapps/14872.md"
     }
   },
   "input_hash": "1f8261eab8f1631b186c9e4dec6505db59c3810f:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "allow customer identifier validation overrides in de e documents"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4c5e7df4d4a60b3687ee36c3f46aa97e54bee404ce2f6fd0258a61f253bb08e6"
 }

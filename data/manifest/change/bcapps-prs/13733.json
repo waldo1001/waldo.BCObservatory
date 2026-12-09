@@ -6,10 +6,18 @@
   "title": "Add original invoice references to XRechnung and ZUGFeRD credit memos",
   "url": "https://github.com/microsoft/BCApps/pull/13733",
   "published_at": "2026-12-08T15:12:03Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:15:03.625Z",
+      "change_class": "code",
+      "files": 13,
+      "al": 7,
+      "objects": 7,
+      "unjoined": 0
     }
   },
   "input_hash": "8b282a6f63b9712eb9312a69d569a15d7161774b:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "add original invoice references to xrechnung and zugferd credit memos"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "76d6367d4448a156f04180fe846a21941f95ddba68b045d2220e611444fbf148"
 }

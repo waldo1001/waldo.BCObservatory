@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/12296",
+  "number": 12296,
+  "title": "Add Missing Blocked Check for the Bill-to Customer in Job and Job Task",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "projects"
+  ],
+  "summary": "Bill-to customer blocked validation is now checked when validating the customer on jobs and job tasks, restoring functionality lost when the sell-to customer field was introduced.",
+  "key_points": [
+    "Adds validation check for blocked status of bill-to customer on job table",
+    "Adds corresponding validation on job task table",
+    "Restores previously lost functionality after sell-to customer field introduction",
+    "Tests added to verify blocked customer validation behavior",
+    "Affects only new projects during customer number validation"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "projects"
+  ],
+  "quote": "Add missing check for the customer blocked that was lost with the introduction of the sell-to customer field on the job",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00357,
+    "changes_in_call": 1
+  }
+}

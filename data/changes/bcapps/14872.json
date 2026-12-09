@@ -1,0 +1,111 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14872,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14872",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T15:47:15Z",
+  "merge_commit_sha": "1f8261eab8f1631b186c9e4dec6505db59c3810f",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Allow customer identifier validation overrides in DE e-documents",
+  "body_hash": "8526e313473830992c12aed83317b6533c1a76fd9b2ae6fe04f2a65484779ae2",
+  "fixes_issues": [
+    13922
+  ],
+  "work_items": [
+    659780
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/XRechnungFormat.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ZUGFeRDFormat.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/LibraryEDocDE.Codeunit.al",
+      "status": "modified",
+      "additions": 54,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/XRechnungXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 92,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/ZUGFeRDXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 92,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 256,
+    "deletions": 4,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/XRechnungFormat.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13914",
+        "type": "codeunit",
+        "id": 13914,
+        "name": "XRechnung Format",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13914-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ZUGFeRDFormat.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13920",
+        "type": "codeunit",
+        "id": 13920,
+        "name": "ZUGFeRD Format",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13920-de"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "EDocumentDE"
+  ],
+  "issues": [
+    {
+      "number": 13922,
+      "title": "[Bug][DE] XRechnung and ZUGFeRD require a GLN or VAT registration number for the customer, although these formats do not need it",
+      "state": "closed"
+    }
+  ]
+}

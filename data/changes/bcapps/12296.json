@@ -1,0 +1,106 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12296,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12296",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T15:31:03Z",
+  "merge_commit_sha": "dee797cd9ee563be86d392ac0c629d43775c4c31",
+  "author": "pri-kise",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: SCM"
+  ],
+  "community_contribution": true,
+  "title": "Add Missing Blocked Check for the Bill-to Customer in Job and Job Task",
+  "body_hash": "886627fd3062070cad51bc84823c5f378818374a6303e136a9e6b529746afbb9",
+  "fixes_issues": [
+    9559
+  ],
+  "work_items": [
+    659670
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Projects/Project/Job/Job.Table.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Projects/Project/Job/JobTask.Table.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Job/JobsMultipleCustomers.Codeunit.al",
+      "status": "modified",
+      "additions": 35,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Job/UTTJob.Codeunit.al",
+      "status": "modified",
+      "additions": 104,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 166,
+    "deletions": 0,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Projects/Project/Job/Job.Table.al",
+        "status": "modified",
+        "key": "table/167",
+        "type": "table",
+        "id": 167,
+        "name": "Job",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/167"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Projects/Project/Job/JobTask.Table.al",
+        "status": "modified",
+        "key": "table/1001",
+        "type": "table",
+        "id": 1001,
+        "name": "Job Task",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/1001"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "projects"
+  ],
+  "apps": [
+    "Base Application"
+  ],
+  "issues": [
+    {
+      "number": 9559,
+      "title": "[Bug]: Missing Blocked Check for the Bill-to Customer in Job",
+      "state": "closed"
+    }
+  ]
+}

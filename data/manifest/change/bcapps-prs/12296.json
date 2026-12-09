@@ -6,10 +6,35 @@
   "title": "Add Missing Blocked Check for the Bill-to Customer in Job and Job Task",
   "url": "https://github.com/microsoft/BCApps/pull/12296",
   "published_at": "2026-12-08T15:31:03Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:38.323Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:14:44.538Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00357
+    },
+    "linked": {
+      "at": "2026-12-09T00:14:44.735Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:14:44.742Z",
+      "path": "content/changes/bcapps/12296.md"
     }
   },
   "input_hash": "dee797cd9ee563be86d392ac0c629d43775c4c31:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": true,
     "title_key": "add missing blocked check for the bill to customer in job and job task"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "51b0d507fbbb410f0139956cf36d08a930d0dd3f4c4a3890d52a29a6d27ddf91"
 }

@@ -3,14 +3,20 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry source line fields to warehouse receipt and shipment lines",
+  "title": "Carry source line fields to warehouse receipt and shipment lines",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md",
   "published_at": "2026-12-08T14:37:18.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:15:17.136Z",
+      "blob": "a99965d84725c86d1de9b4c44ec500ff4daef153",
+      "words": 348,
+      "forms": 0
     }
   },
   "input_hash": "a99965d84725c86d1de9b4c44ec500ff4daef153",
@@ -18,6 +24,62 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/warehouse/carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md"
-  }
+    "path": "microsoft/knowledge/warehouse/carry-source-line-fields-to-warehouse-receipt-and-shipment-lines.md",
+    "description": "When a user creates a warehouse shipment or receipt from a source document, the warehouse line is built field by field, not with TransferFields. \"Sales Warehouse Mgt.\" builds a Warehouse Shipment Line from a Sales Line, and \"Purchases Warehouse Mgt.\"",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "warehouse-receipt-line",
+      "warehouse-shipment-line",
+      "sales-warehouse-mgt",
+      "purchases-warehouse-mgt",
+      "onbeforecreateshptlinefromsalesline",
+      "onpurchline2receiptlineonafterupdatereceiptline",
+      "whse-create-source-document",
+      "warehouse"
+    ],
+    "ai_usage": null,
+    "words": 348,
+    "identifiers": [
+      "TransferFields",
+      "OnBeforeWhseShptLineInsert",
+      "OnBeforeCreateShptLineFromSalesLine",
+      "OnPurchLine2ReceiptLineOnAfterUpdateReceiptLine",
+      "OnAfterCreateShptLineFromSalesLine",
+      "OnAfterCreateRcptLineFromPurchLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "warehouse",
+      "keywords": [
+        "warehouse-receipt-line",
+        "warehouse-shipment-line",
+        "sales-warehouse-mgt",
+        "purchases-warehouse-mgt",
+        "onbeforecreateshptlinefromsalesline",
+        "onpurchline2receiptlineonafterupdatereceiptline",
+        "whse-create-source-document",
+        "warehouse"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "When a user creates a warehouse shipment or receipt from a source document, the warehouse line is built field by field, not with TransferFields. \"Sales Warehouse Mgt.\" builds a Warehouse Shipment Line from a Sales Line, and \"Purchases Warehouse Mgt.\""
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a99965d84725c86d1de9b4c44ec500ff4daef153"
 }
