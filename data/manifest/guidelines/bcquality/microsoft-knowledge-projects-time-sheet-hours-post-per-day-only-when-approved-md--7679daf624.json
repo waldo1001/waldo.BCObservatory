@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "time sheet hours post per day only when approved",
+  "title": "Time sheet hours post per day, and only when approved",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-hours-post-per-day-only-when-approved.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:35.005Z",
+      "blob": "606dc4fd83b07b81e32a711e25d71458834fd430",
+      "words": 421,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:35.358Z",
+      "path": "content/guidelines/microsoft/knowledge/projects/time-sheet-hours-post-per-day-only-when-approved.md"
     }
   },
   "input_hash": "606dc4fd83b07b81e32a711e25d71458834fd430",
@@ -18,6 +28,61 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/projects/time-sheet-hours-post-per-day-only-when-approved.md"
-  }
+    "path": "microsoft/knowledge/projects/time-sheet-hours-post-per-day-only-when-approved.md",
+    "description": "A time sheet line is not one posting unit. Each day is a Time Sheet Detail keyed by time sheet, line and date. Suggest Job Jnl. Lines and Suggest Res. Jnl. Lines create one journal line per detail, with quantity GetMaxQtyToPost (quantity minus posted quantity).",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "time-sheet-detail",
+      "time-sheet-line",
+      "approved",
+      "posted-quantity",
+      "getmaxqtytopost",
+      "checktslinedetailposting",
+      "use-time-sheet",
+      "job-journal-line",
+      "res-journal-line"
+    ],
+    "ai_usage": null,
+    "words": 421,
+    "identifiers": [
+      "GetMaxQtyToPost",
+      "CheckTSLineDetailPosting",
+      "ReopenApproved"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "projects",
+      "keywords": [
+        "time-sheet-detail",
+        "time-sheet-line",
+        "approved",
+        "posted-quantity",
+        "getmaxqtytopost",
+        "checktslinedetailposting",
+        "use-time-sheet",
+        "job-journal-line",
+        "res-journal-line"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A time sheet line is not one posting unit. Each day is a Time Sheet Detail keyed by time sheet, line and date. Suggest Job Jnl. Lines and Suggest Res. Jnl. Lines create one journal line per detail, with quantity GetMaxQtyToPost (quantity minus posted quantity)."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "606dc4fd83b07b81e32a711e25d71458834fd430"
 }

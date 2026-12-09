@@ -6,14 +6,22 @@
   "title": "[Expense Agent] Provider-specific corporate card identification, numbering, and samples",
   "url": "https://github.com/microsoft/BCApps/pull/14817",
   "published_at": "2026-12-07T10:58:14Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:37.393Z",
+      "change_class": "code",
+      "files": 46,
+      "al": 33,
+      "objects": 30,
+      "unjoined": 3
     }
   },
   "input_hash": "ec9dd972d47bfd8d30c89a3b191e47774bead236:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14817,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "expense agent provider specific corporate card identification numbering and samples"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-08T02:15:50.687Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1d639f5cdb52c4de239941084ab7e0a5aa14e126aca329a39fa1f56677c70c64"
 }

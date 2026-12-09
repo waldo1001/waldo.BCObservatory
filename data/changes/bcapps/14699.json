@@ -1,0 +1,77 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14699,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14699",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T09:26:10Z",
+  "merge_commit_sha": "60f01b83a684734b3f941aed5c878afcad0269d4",
+  "author": "MSNehaNawal",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.",
+  "body_hash": "105771a93cfadb535e5ed0d8bea8214b69230326aea4b21fc844bfe37378aed4",
+  "fixes_issues": [],
+  "work_items": [
+    661288
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/IT/BaseApp/Local/EServices/EDocument/FatturaDocHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/Tests/Local/FatturaPAUnitTests.Codeunit.al",
+      "status": "modified",
+      "additions": 30,
+      "deletions": 12,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/IT/Tests/Local/fatturapaapplications.codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 40,
+    "deletions": 22,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/IT/BaseApp/Local/EServices/EDocument/FatturaDocHelper.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/12184",
+        "type": "codeunit",
+        "id": 12184,
+        "name": "Fattura Doc. Helper",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "codeunit/12184-it"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

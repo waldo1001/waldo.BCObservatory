@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "al e documents review",
+  "title": "AL e-documents review",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-e-documents-review.md",
   "published_at": "2026-12-08T14:04:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:31.659Z",
+      "blob": "01e0ccb4e6b018cffd61b528be07d9474d72f0d5",
+      "words": 649,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:32.020Z",
+      "path": "content/guidelines/microsoft/skills/review/al-e-documents-review.md"
     }
   },
   "input_hash": "01e0ccb4e6b018cffd61b528be07d9474d72f0d5",
@@ -18,6 +28,49 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/skills/review/al-e-documents-review.md"
-  }
+    "path": "microsoft/skills/review/al-e-documents-review.md",
+    "description": "Reviews AL extensions of the E-Document Core app (formats, services and import) against BCQuality guidance.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": null,
+    "words": 649,
+    "identifiers": [
+      "IDocumentSender",
+      "IDocumentReceiver",
+      "IDocumentResponseHandler",
+      "IStructuredFormatReader",
+      "OnAfterPostSalesDoc",
+      "OnAfterPostPurchaseDoc",
+      "OnCreateNewPurchHdrOnBeforeRecRefInsert",
+      "OnAfterCreatePEPPOLXMLDocument",
+      "OnAfterProcessIncomingEDocument",
+      "DesiredEndState",
+      "TestField"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": null,
+      "keywords": [],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "skill",
+      "summary": "Reviews AL extensions of the E-Document Core app (formats, services and import) against BCQuality guidance."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "01e0ccb4e6b018cffd61b528be07d9474d72f0d5"
 }

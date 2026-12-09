@@ -6,7 +6,7 @@
   "title": "Run disabled-isolation tests in a second app-level phase",
   "url": "https://github.com/microsoft/BCApps/pull/13738",
   "published_at": "2026-12-08T08:13:48Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -31,5 +31,8 @@
     ],
     "community_contribution": false,
     "title_key": "run disabled isolation tests in a second app level phase"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:18:33.786Z",
+  "retry_after": null
 }

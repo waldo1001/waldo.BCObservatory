@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "enable document attachments on custom tables",
+  "title": "Enable document attachments on a custom table through Document Attachment Mgmt",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/enable-document-attachments-on-custom-tables.md",
   "published_at": "2026-12-08T14:04:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:29.614Z",
+      "blob": "9de1b51116354f02b941b5ebef138028df8ef53b",
+      "words": 533,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:30.058Z",
+      "path": "content/guidelines/microsoft/knowledge/data-modeling/enable-document-attachments-on-custom-tables.md"
     }
   },
   "input_hash": "9de1b51116354f02b941b5ebef138028df8ef53b",
@@ -18,6 +28,79 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/data-modeling/enable-document-attachments-on-custom-tables.md"
-  }
+    "path": "microsoft/knowledge/data-modeling/enable-document-attachments-on-custom-tables.md",
+    "description": "Table 1173 Document Attachment stores files for any record by Table ID, No., Document Type and Line No.. It does not know the key of a custom table.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "document-attachment",
+      "document-attachment-mgmt",
+      "doc-attachment-list-factbox",
+      "onaftertablehasnumberfieldprimarykey",
+      "onaftergetreftable",
+      "oncopyattachmentsonaftersetfromparameters",
+      "copyattachments",
+      "deleteattacheddocuments",
+      "moveattachmentswithinsamerecordtype",
+      "posted-document"
+    ],
+    "ai_usage": null,
+    "words": 533,
+    "identifiers": [
+      "SetDocumentAttachmentFiltersForRecRef",
+      "AttachedDocumentsExist",
+      "DeleteAttachedDocuments",
+      "InitFieldsFromRecRef",
+      "GetRefTable",
+      "MoveAttachmentsWithinSameRecordType",
+      "TableIsEntity",
+      "CopyAttachments",
+      "CopyAttachmentsForPostedDocs",
+      "OnAfterTableHasNumberFieldPrimaryKey",
+      "OnAfterGetRefTable",
+      "OnAfterTableIsEntity",
+      "OpenForRecRef",
+      "OnDelete",
+      "OnRename",
+      "OnCopyAttachmentsOnAfterSetFromParameters",
+      "OnCopyAttachmentsOnAfterSetToParameters",
+      "ToNo",
+      "SubPageLink"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "data-modeling",
+      "keywords": [
+        "document-attachment",
+        "document-attachment-mgmt",
+        "doc-attachment-list-factbox",
+        "onaftertablehasnumberfieldprimarykey",
+        "onaftergetreftable",
+        "oncopyattachmentsonaftersetfromparameters",
+        "copyattachments",
+        "deleteattacheddocuments",
+        "moveattachmentswithinsamerecordtype",
+        "posted-document"
+      ],
+      "bc_version": [
+        "25.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Table 1173 Document Attachment stores files for any record by Table ID, No., Document Type and Line No.. It does not know the key of a custom table."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9de1b51116354f02b941b5ebef138028df8ef53b"
 }

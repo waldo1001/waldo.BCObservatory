@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "give a new master table default dimensions",
+  "title": "Give a new master table default dimensions, and a custom document a Dimension Set ID",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md",
   "published_at": "2026-12-08T14:16:39.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:28.600Z",
+      "blob": "a3f43d147777a3ccf96ab775a22a2fa48f2e55f2",
+      "words": 362,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:28.815Z",
+      "path": "content/guidelines/microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md"
     }
   },
   "input_hash": "a3f43d147777a3ccf96ab775a22a2fa48f2e55f2",
@@ -18,6 +28,73 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md"
-  }
+    "path": "microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md",
+    "description": "DimensionManagement.DefaultDimObjectNoList decides which tables appear in the Default Dimensions lookup. It includes a table automatically when the table has Code[20] fields named like Global Dimension 1 Code, has no field related to Dimension Set Entry, and has a primary key made of one Code field.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "default-dimension",
+      "dimension-management",
+      "global-dimension",
+      "defaultdimobjectnolist",
+      "savedefaultdim",
+      "deletedefaultdim",
+      "renamedefaultdim",
+      "getdefaultdimid",
+      "adddimsource",
+      "dimension-set-id"
+    ],
+    "ai_usage": null,
+    "words": 362,
+    "identifiers": [
+      "OnAfterUpdateGlobalDimCode",
+      "UpdateDefaultDim",
+      "RenameDefaultDim",
+      "DeleteDefaultDim",
+      "AddDimSource",
+      "CaptionClass",
+      "ValidateShortcutDimCode",
+      "ValidateDimValueCode",
+      "SaveDefaultDim",
+      "OnInsert",
+      "OnRename",
+      "OnDelete",
+      "GetDefaultDimID"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "finance-extensions",
+      "keywords": [
+        "default-dimension",
+        "dimension-management",
+        "global-dimension",
+        "defaultdimobjectnolist",
+        "savedefaultdim",
+        "deletedefaultdim",
+        "renamedefaultdim",
+        "getdefaultdimid",
+        "adddimsource",
+        "dimension-set-id"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "DimensionManagement.DefaultDimObjectNoList decides which tables appear in the Default Dimensions lookup. It includes a table automatically when the table has Code[20] fields named like Global Dimension 1 Code, has no field related to Dimension Set Entry, and has a primary key made of one Code field."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a3f43d147777a3ccf96ab775a22a2fa48f2e55f2"
 }

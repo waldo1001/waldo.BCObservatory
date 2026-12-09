@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15000,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15000",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T01:21:03Z",
+  "merge_commit_sha": "e1349b52e60cd40f8cc01838caf4e44fbf4dbf5e",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Update test runner pool assignments",
+  "body_hash": "04c659164107bcc98a8790db84cc0eb4ef930ac58072e1c49b1e938be6d49721",
+  "fixes_issues": [],
+  "work_items": [
+    657522
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 23,
+    "additions": 23,
+    "deletions": 23,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

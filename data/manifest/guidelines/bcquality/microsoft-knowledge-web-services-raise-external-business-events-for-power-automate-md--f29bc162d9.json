@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "raise external business events for power automate",
+  "title": "Raise external business events for Power Automate, and version them by adding new ones",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/web-services/raise-external-business-events-for-power-automate.md",
   "published_at": "2026-12-08T14:04:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:30.977Z",
+      "blob": "b20eee8207259108367154cca2ba5633255c3562",
+      "words": 487,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:31.123Z",
+      "path": "content/guidelines/microsoft/knowledge/web-services/raise-external-business-events-for-power-automate.md"
     }
   },
   "input_hash": "b20eee8207259108367154cca2ba5633255c3562",
@@ -18,6 +28,65 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/web-services/raise-external-business-events-for-power-automate.md"
-  }
+    "path": "microsoft/knowledge/web-services/raise-external-business-events-for-power-automate.md",
+    "description": "An external business event is how a Business Central action triggers Power Automate or another external subscriber. It is a procedure with an empty body and the ExternalBusinessEvent(Name, DisplayName, Description, Category [, Version]) attribute.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "external-business-event",
+      "externalbusinessevent",
+      "eventcategory",
+      "power-automate",
+      "requiredpermissions",
+      "business-event-versioning",
+      "obsolete",
+      "dataverse",
+      "notification-after-commit"
+    ],
+    "ai_usage": null,
+    "words": 487,
+    "identifiers": [
+      "EventCategory",
+      "RecordId",
+      "SystemId",
+      "RequiredPermissions",
+      "EDocumentStatusChanged",
+      "OnAfterModifyEDocumentStatus",
+      "HttpClient"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "web-services",
+      "keywords": [
+        "external-business-event",
+        "externalbusinessevent",
+        "eventcategory",
+        "power-automate",
+        "requiredpermissions",
+        "business-event-versioning",
+        "obsolete",
+        "dataverse",
+        "notification-after-commit"
+      ],
+      "bc_version": [
+        "22.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "An external business event is how a Business Central action triggers Power Automate or another external subscriber. It is a procedure with an empty body and the ExternalBusinessEvent(Name, DisplayName, Description, Category [, Version]) attribute."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b20eee8207259108367154cca2ba5633255c3562"
 }

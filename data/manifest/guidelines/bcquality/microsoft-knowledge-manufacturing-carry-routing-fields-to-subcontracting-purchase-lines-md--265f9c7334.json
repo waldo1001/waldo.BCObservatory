@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry routing fields to subcontracting purchase lines",
+  "title": "Carry routing fields to subcontracting purchase lines at the make-order step",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-routing-fields-to-subcontracting-purchase-lines.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:33.227Z",
+      "blob": "08ea1de9253a4e544b0c36f17f3b88ed57879d80",
+      "words": 461,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:33.438Z",
+      "path": "content/guidelines/microsoft/knowledge/manufacturing/carry-routing-fields-to-subcontracting-purchase-lines.md"
     }
   },
   "input_hash": "08ea1de9253a4e544b0c36f17f3b88ed57879d80",
@@ -18,6 +28,67 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/manufacturing/carry-routing-fields-to-subcontracting-purchase-lines.md"
-  }
+    "path": "microsoft/knowledge/manufacturing/carry-routing-fields-to-subcontracting-purchase-lines.md",
+    "description": "A subcontracting purchase line is made in two steps. First a Requisition Line is built from a released Prod. Order Routing Line whose work center has a subcontractor. Then codeunit Req. Wksh.-Make Order turns the requisition line into a Purchase Line.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "subcontracting",
+      "prod-order-routing-line",
+      "requisition-line",
+      "req-wksh-make-order",
+      "oninsertpurchorderlineonaftertransferfromreqlinetopurchline",
+      "subc-calculate-subcontracts",
+      "calculate-subcontracts",
+      "carry-out-action",
+      "purchase-line"
+    ],
+    "ai_usage": null,
+    "words": 461,
+    "identifiers": [
+      "OnAfterTransferProdOrderRoutingLine",
+      "OnBeforeReqWkshLineInsert",
+      "CreateSubcontractingPurchaseOrderFromRoutingLine",
+      "InsertPurchOrderLine",
+      "InitPurchOrderLine",
+      "OnTransferFromReqLineToPurchLine",
+      "OnBeforePurchOrderLineInsert",
+      "OnInsertPurchOrderLineOnAfterTransferFromReqLineToPurchLine",
+      "TransferFromReqLineToPurchLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "manufacturing",
+      "keywords": [
+        "subcontracting",
+        "prod-order-routing-line",
+        "requisition-line",
+        "req-wksh-make-order",
+        "oninsertpurchorderlineonaftertransferfromreqlinetopurchline",
+        "subc-calculate-subcontracts",
+        "calculate-subcontracts",
+        "carry-out-action",
+        "purchase-line"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A subcontracting purchase line is made in two steps. First a Requisition Line is built from a released Prod. Order Routing Line whose work center has a subcontractor. Then codeunit Req. Wksh.-Make Order turns the requisition line into a Purchase Line."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "08ea1de9253a4e544b0c36f17f3b88ed57879d80"
 }

@@ -1,0 +1,161 @@
+---
+id: guideline/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces
+type: guideline
+title: Connect an e-document service through the V2 integration interfaces
+summary: A connector that sends and receives e-documents extends enum 6151 "Service Integration". The "Service Integration V2" field on "E-Document Service" selects the value. The enum has no default implementation for IDocumentSender and IDocumentReceiver, so each new value must bind both.
+tier: official
+language: en
+tags:
+  - service-integration
+  - idocumentsender
+  - idocumentreceiver
+  - idocumentresponsehandler
+  - sendcontext
+  - receivecontext
+  - e-document-integration-log
+  - sending-error
+  - e-document-connector
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:18:30.681Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: 9ccdfc1048c060d0ae3f4338ae23f84543272f8d
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.md
+    title: "microsoft/BCQuality: Connect an e-document service through the V2 integration interfaces"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn: []
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/enum/6151
+      title: enum 6151 "Service Integration"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/6103
+      title: table 6103 "E-Document Service"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/interface/e-document-integration
+      title: interface "E-Document Integration"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6134
+      title: codeunit 6134 "E-Doc. Integration Management"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6115
+      title: codeunit 6115 "E-Document Error Helper"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.md
+layer: microsoft
+kind: rule
+domain: e-documents
+bc_version:
+  - 26..
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 2
+identifiers:
+  - IDocumentSender
+  - IDocumentReceiver
+  - SendContext
+  - IDocumentResponseHandler
+  - GetResponse
+  - ReceiveDocuments
+  - DownloadDocument
+  - MarkFetched
+  - IReceivedDocumentMarker
+  - InStream
+  - SetHttpResponseMessage
+---
+
+# Connect an e-document service through the V2 integration interfaces
+
+> A connector that sends and receives e-documents extends enum 6151 "Service Integration". The "Service Integration V2" field on "E-Document Service" selects the value. The enum has no default implementation for IDocumentSender and IDocumentReceiver, so each new value must bind both.
+
+[Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.md) · microsoft layer · e-documents · BC 26.. · tier official · derived
+
+## Description
+
+A connector that sends and receives e-documents extends enum 6151 `"Service Integration"`. The `"Service Integration V2"` field on `"E-Document Service"` selects the value. The enum has no default implementation for `IDocumentSender` and `IDocumentReceiver`, so each new value must bind both. The Microsoft connectors, such as B2Brouter, bind one codeunit to both.
+
+The older `"E-Document Integration"` interface and enum 6143 are obsolete since version 26.0. They exist only behind `#if not CLEAN26`, and the old `"Service Integration"` field is removed under that symbol. New code must not use them.
+
+`"E-Doc. Integration Management"` does the framework work around each call:
+
+- Before `Send`, it checks the service status, loads the exported blob from the log into `SendContext` and sets the default status to `Sent`.
+- It commits and runs the sender inside `Codeunit.Run`. A runtime error, or an error logged with `"E-Document Error Helper"`, sets `Sending Error`. A document in `Sending Error` can be sent again.
+- It writes the E-Document log, the service status and the integration log. The log takes the HTTP request and response that the connector stored in `SendContext.Http()`.
+- If the sender codeunit also implements `IDocumentResponseHandler`, the status becomes `Pending Response` and a job queue entry polls `GetResponse` until it returns `true`.
+- On receive, `ReceiveDocuments` returns one metadata blob per document. The framework creates each E-Document, calls `DownloadDocument`, and calls `MarkFetched` only when the receiver implements `IReceivedDocumentMarker`.
+
+The status only depends on errors. A connector that gets a failed HTTP response and simply returns leaves the document as `Sent`.
+
+## Best Practice
+
+Bind `IDocumentSender` and `IDocumentReceiver` in the enum extension. Implement `IDocumentResponseHandler` on the sender codeunit only when the service confirms asynchronously.
+
+In `Send`, get the file with `SendContext.GetTempBlob()`, open an `InStream` with `Temp Blob.CreateInStream`, and pass it to `HttpContent.WriteFrom`. Set the content type on the content headers before assigning the content to the request. Store the request and response with `SendContext.Http().SetHttpRequestMessage` and `SetHttpResponseMessage`. If `HttpClient.Send` returns false or the status code is not a success, raise an error or log one with `"E-Document Error Helper"`. Use `SendContext.Status().SetStatus` only to choose a different success status. See [check HTTP status before consuming the response body](../web-services/check-http-status-before-consuming-response-body.md).
+
+In `DownloadDocument`, fill `ReceiveContext.GetTempBlob()` and set the name and file format.
+
+See sample: [`connect-an-e-document-service-through-the-v2-integration-interfaces.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.good.al).
+
+## Anti Pattern
+
+Extend the obsolete `"E-Document Integration"` enum. Or write a `Send` that catches the failure, inserts its own log row, updates `"E-Document Service Status"` by hand, calls `Commit()`, and schedules its own retry job. That duplicates the framework's log, status, error scope and polling. It also hides the failure, because no error is raised and the framework reports `Sent`.
+
+See sample: [`connect-an-e-document-service-through-the-v2-integration-interfaces.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.bad.al).
+
+## References
+
+- [Service Integration enum](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Apps/W1/EDocument/App/src/Integration/ServiceIntegration.Enum.al).
+- [IDocumentSender](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Apps/W1/EDocument/App/src/Integration/Interfaces/IDocumentSender.Interface.al) and [IDocumentResponseHandler](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Apps/W1/EDocument/App/src/Integration/Interfaces/IDocumentResponseHandler.Interface.al).
+- [E-Doc. Integration Management, Send, RunSend and DetermineServiceStatus](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Apps/W1/EDocument/App/src/Integration/EDocIntegrationManagement.Codeunit.al).
+- [Obsolete E-Document Integration interface](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Apps/W1/EDocument/App/src/Integration/EDocumentIntegration.Interface.al).
+- [B2Brouter connector, Send](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Apps/W1/EDocumentConnectors/B2Brouter/app/src/B2BrouterApiManagement.Codeunit.al).
+
+## Examples
+
+- [Good: connect-an-e-document-service-through-the-v2-integration-interfaces.good.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.good.al)
+- [Bad: connect-an-e-document-service-through-the-v2-integration-interfaces.bad.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/connect-an-e-document-service-through-the-v2-integration-interfaces.bad.al)
+
+## Names
+
+- [enum 6151 "Service Integration"](../../../../objects/enum/6151.md) (possibly related: a code span names it)
+- [table 6103 "E-Document Service"](../../../../objects/table/6103.md) (possibly related: a code span names it)
+- [interface "E-Document Integration"](../../../../objects/interface/e-document-integration.md) (possibly related: a code span names it)
+- [codeunit 6134 "E-Doc. Integration Management"](../../../../objects/codeunit/6134.md) (possibly related: a code span names it)
+- [codeunit 6115 "E-Document Error Helper"](../../../../objects/codeunit/6115.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

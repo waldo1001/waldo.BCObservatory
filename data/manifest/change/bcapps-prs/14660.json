@@ -6,7 +6,7 @@
   "title": "[main] bug 661341 - Refactor Post Preview Event Handler to improve event binding and unbiding",
   "url": "https://github.com/microsoft/BCApps/pull/14660",
   "published_at": "2026-12-08T11:41:17Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 2,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:18:28.348Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.004172
+    },
+    "linked": {
+      "at": "2026-12-09T00:18:28.572Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:18:28.579Z",
+      "path": "content/changes/bcapps/14660.md"
     }
   },
   "input_hash": "5948ff7fee103af592c4fea79814505c0ad3b391:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "16fa3faa240b61c057eee3c2e1be51ed332edf2d4cd4984268f8ccbd3a648c17"
+  "output_hash": "cc49d19c5a8d110daf7ce4aefb9f48c458c31b59a53bcce0751a2e110e2f4522"
 }

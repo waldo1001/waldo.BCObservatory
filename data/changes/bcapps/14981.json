@@ -1,0 +1,77 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14981,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14981",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-08T09:54:38Z",
+  "merge_commit_sha": "d2f3cb1f65e2053442f0b60f1de71bf072032137",
+  "author": "sanjmaurya",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists (Entry No. 2147483646, Positive = No)\" when an unregistered pick exists for the same item, variant, and location",
+  "body_hash": "a0009de51df0b2b8f21fc501bd241507d94836b45645af871f03d79f899640aa",
+  "fixes_issues": [],
+  "work_items": [
+    660445
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/RU/Tests/SCM-Reservation/SCMItemTracking.Codeunit.al",
+      "status": "modified",
+      "additions": 120,
+      "deletions": 7,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingDataCollection.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Reservation/SCMItemTracking.Codeunit.al",
+      "status": "modified",
+      "additions": 120,
+      "deletions": 7,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 241,
+    "deletions": 15,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingDataCollection.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6501",
+        "type": "codeunit",
+        "id": 6501,
+        "name": "Item Tracking Data Collection",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/6501"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

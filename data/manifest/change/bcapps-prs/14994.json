@@ -6,7 +6,7 @@
   "title": "[Main]-Bug 662045-Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists ",
   "url": "https://github.com/microsoft/BCApps/pull/14994",
   "published_at": "2026-12-08T11:11:13Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:18:28.099Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003596
+    },
+    "linked": {
+      "at": "2026-12-09T00:18:28.334Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:18:28.340Z",
+      "path": "content/changes/bcapps/14994.md"
     }
   },
   "input_hash": "b422353135c223e420098e616bf5a81609c3f984:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4d3bdfe2165342ff78430b815ee10b56b2da15db3eb7d56861d65bf97e668211"
+  "output_hash": "dd4d110807f93df7b510de8dc2a8fe634a83df8b403a7c80b0c30f64597ebe33"
 }

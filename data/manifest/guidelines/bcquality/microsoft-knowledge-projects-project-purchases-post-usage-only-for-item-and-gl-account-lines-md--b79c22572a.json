@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "project purchases post usage only for item and gl account lines",
+  "title": "Project purchases post usage only for item and G/L account lines",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/project-purchases-post-usage-only-for-item-and-gl-account-lines.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:34.756Z",
+      "blob": "f65a89f5946e0cc00bf7652019f5cf791712fb8a",
+      "words": 564,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:34.995Z",
+      "path": "content/guidelines/microsoft/knowledge/projects/project-purchases-post-usage-only-for-item-and-gl-account-lines.md"
     }
   },
   "input_hash": "f65a89f5946e0cc00bf7652019f5cf791712fb8a",
@@ -18,6 +28,72 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/projects/project-purchases-post-usage-only-for-item-and-gl-account-lines.md"
-  }
+    "path": "microsoft/knowledge/projects/project-purchases-post-usage-only-for-item-and-gl-account-lines.md",
+    "description": "A purchase line with a project number posts two things: the purchase itself, and project usage through a separate Job Journal Line. Codeunit Job Post-Line.PostJobOnPurchaseLine builds that line with Job Transfer Line.FromPurchaseLineToJnlLine, which ends with OnAfterFromPurchaseLineToJnlLine.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "purchase-line",
+      "job-post-line",
+      "postjobonpurchaseline",
+      "frompurchaselinetojnlline",
+      "postjobpurchaselines",
+      "res-jnl-post-line",
+      "res-ledger-entry",
+      "onaftercopyresjnllinefrompurchaseline",
+      "onbeforeresledgentryinsert",
+      "project-usage"
+    ],
+    "ai_usage": null,
+    "words": 564,
+    "identifiers": [
+      "PostJobOnPurchaseLine",
+      "FromPurchaseLineToJnlLine",
+      "OnAfterFromPurchaseLineToJnlLine",
+      "PostJobPurchaseLines",
+      "OnPostJobPurchaseLinesOnBeforeJobJnlPostLine",
+      "CreateJobLedgEntry",
+      "OnAfterFromJnlLineToLedgEntry",
+      "OnAfterCopyResJnlLineFromPurchaseHeader",
+      "OnAfterCopyResJnlLineFromPurchaseLine",
+      "CopyFromResJnlLine",
+      "OnAfterCopyFromResJnlLine",
+      "OnBeforeResLedgEntryInsert"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "projects",
+      "keywords": [
+        "purchase-line",
+        "job-post-line",
+        "postjobonpurchaseline",
+        "frompurchaselinetojnlline",
+        "postjobpurchaselines",
+        "res-jnl-post-line",
+        "res-ledger-entry",
+        "onaftercopyresjnllinefrompurchaseline",
+        "onbeforeresledgentryinsert",
+        "project-usage"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A purchase line with a project number posts two things: the purchase itself, and project usage through a separate Job Journal Line. Codeunit Job Post-Line.PostJobOnPurchaseLine builds that line with Job Transfer Line.FromPurchaseLineToJnlLine, which ends with OnAfterFromPurchaseLineToJnlLine."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f65a89f5946e0cc00bf7652019f5cf791712fb8a"
 }

@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-09T00:18:31.131Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 980900759d4483c690f5c0fb6de7a3cd39f9f2e9
+  input_hash: ef92dcfb0338f3d00a3f269cb37bbf9c5d4b37f9
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-data-modeling-review.md
     title: "microsoft/BCQuality: AL data-modeling review"
-    date: "2026-12-01"
-    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -146,6 +146,16 @@ links:
       by: code
     - to: object/table/5902
       title: table 5902 "Service Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/page/1178
+      title: page 1178 "Doc. Attachment List Factbox"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/page/1173
+      title: page 1173 "Document Attachment Details"
       label: possibly related
       why: a code span in the rule names it
       by: code
@@ -302,6 +312,8 @@ The following targeted checks cover every current `data-modeling` article. Treat
 - An existing, already-published table's `keys` block adds, removes, or reorders a field in its primary key or any `Clustered = true` key — `do-not-change-primary-key`. A new table defining its own key for the first time is not this anti-pattern; requires repository/publication context to know the table has already shipped.
 - Code reads a setup/configuration-table field inside a branch that has already decided the value is required, and blank/zero is handled with a fallback to a default rather than `TestField`/an equivalent guard — `testfield-required-setup-field`. A read that is genuinely optional in that branch, or one already guarded by `TestField`, is not this anti-pattern.
 - A record is read from the database (`Get`, `Find*`, `Next`) and `CreateInStream` is then called on one of its `Blob` fields with no `CalcFields` or prior `SetAutoCalcFields` on that field — `calcfields-blob-before-reading-its-stream`. Do not match a BLOB just written through `CreateOutStream` on the same variable, a temporary record filled in the same session, or `Media`/`MediaSet` fields.
+- `Doc. Attachment List Factbox` or `Document Attachment Details` is used for a custom table with no `OnAfterTableHasNumberFieldPrimaryKey` / `OnAfterGetRefTable` subscriber, `DeleteAttachedDocuments`, `MoveAttachmentsWithinSameRecordType`, `CopyAttachments` or `CopyAttachmentsForPostedDocs` is called for a table those events do not map, or a custom BLOB or Media attachment table is added — `enable-document-attachments-on-custom-tables`.
+- A setup or master table meant for configuration-package loading derives a value from a non-key field in an otherwise successful key-only `OnInsert`, or a field `OnValidate` overwrites a lower-numbered field or calls `Confirm` / `RunModal` — `config-packages-insert-key-fields-first-then-validate-by-field-order`. A non-key `TestField` alone is not evidence that import fails when delayed retry can supply the value.
 
 Once the candidate worklist is known, resolve layer-precedence conflicts per READ. Drop lower-precedence files whose normative guidance (`## Best Practice` or `## Anti Pattern`) directly contradicts a higher-precedence candidate, and record each dropped file in `suppressed` with `reason: "layer-precedence"`. Files that would have been candidates but are hidden because their layer is disabled in consumer configuration are recorded with `reason: "configuration"`. Files that never became candidates are NOT recorded in `suppressed`.
 
@@ -421,6 +433,8 @@ The empty-corpus case produces:
 - [enum 7008 "Job Price Source Type"](../../../../objects/enum/7008.md) (possibly related: a code span names it)
 - [codeunit 7020 "Sales Line - Price"](../../../../objects/codeunit/7020.md) (possibly related: a code span names it)
 - [table 5902 "Service Line"](../../../../objects/table/5902.md) (possibly related: a code span names it)
+- [page 1178 "Doc. Attachment List Factbox"](../../../../objects/page/1178.md) (possibly related: a code span names it)
+- [page 1173 "Document Attachment Details"](../../../../objects/page/1173.md) (possibly related: a code span names it)
 
 ## Changed by
 
@@ -446,4 +460,4 @@ The empty-corpus case produces:
 
 ---
 
-From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

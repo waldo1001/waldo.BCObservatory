@@ -1,0 +1,299 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14826,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14826",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-08T10:38:53Z",
+  "merge_commit_sha": "75edc13e4d406f771a9f341af306c98d4a96c275",
+  "author": "AndersLarsenMicrosoft",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Downport Saf-T for No to 29.x",
+  "body_hash": "5bbcb4a495c3d7d1b5ded5e941e59203f9b89151180b891abcced05ccf8ba978",
+  "fixes_issues": [],
+  "work_items": [
+    661863
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Data Check/SAFTDataCheck.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT13File.Codeunit.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 37,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT14File.Codeunit.al",
+      "status": "added",
+      "additions": 1301,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFTFile.Codeunit.al",
+      "status": "modified",
+      "additions": 38,
+      "deletions": 36,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/SAFTExportCheck.Codeunit.al",
+      "status": "modified",
+      "additions": 31,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/SAFTExportMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 34,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/SAFTXmlHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTMappingHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 19,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTMappingRange.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTVersion.Enum.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/app/src/Install and Setup/SAFTXMLImport.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTCheckTests.Codeunit.al",
+      "status": "modified",
+      "additions": 40,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTDimensionTests.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTJobQueueTests.Codeunit.al",
+      "status": "modified",
+      "additions": 70,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTTestHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 137,
+      "deletions": 8,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTUnitTests.Codeunit.al",
+      "status": "modified",
+      "additions": 58,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTXMLTests.Codeunit.al",
+      "status": "modified",
+      "additions": 128,
+      "deletions": 54,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTXMLTests13.Codeunit.al",
+      "status": "modified",
+      "additions": 181,
+      "deletions": 70,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/NO/NorwegianSAFT/test/src/SAFTXMLTests14.Codeunit.al",
+      "status": "added",
+      "additions": 747,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 19,
+    "additions": 2847,
+    "deletions": 269,
+    "al": 11
+  },
+  "join": {
+    "major": "29",
+    "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+    "objects": [
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Data Check/SAFTDataCheck.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10679",
+        "type": "codeunit",
+        "id": 10679,
+        "name": "SAF-T Data Check",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10679-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT13File.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10692",
+        "type": "codeunit",
+        "id": 10692,
+        "name": "Generate SAF-T 1.3 File",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10692-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFT14File.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/10695",
+        "type": "codeunit",
+        "id": 10695,
+        "name": "Generate SAF-T 1.4 File",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10695-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/GenerateSAFTFile.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10673",
+        "type": "codeunit",
+        "id": 10673,
+        "name": "Generate SAF-T File",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10673-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/SAFTExportCheck.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10677",
+        "type": "codeunit",
+        "id": 10677,
+        "name": "SAF-T Export Check",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10677-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/SAFTExportMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10675",
+        "type": "codeunit",
+        "id": 10675,
+        "name": "SAF-T Export Mgt.",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10675-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Export Engine/SAFTXmlHelper.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10674",
+        "type": "codeunit",
+        "id": 10674,
+        "name": "SAF-T XML Helper",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10674-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTMappingHelper.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10672",
+        "type": "codeunit",
+        "id": 10672,
+        "name": "SAF-T Mapping Helper",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10672-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTMappingRange.Table.al",
+        "status": "modified",
+        "key": "table/10676",
+        "type": "table",
+        "id": 10676,
+        "name": "SAF-T Mapping Range",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "table/10676-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/GLAccount Mapping/SAFTVersion.Enum.al",
+        "status": "modified",
+        "key": "enum/10674",
+        "type": "enum",
+        "id": 10674,
+        "name": "SAF-T Version",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "enum/10674-no"
+      },
+      {
+        "path": "src/Apps/NO/NorwegianSAFT/app/src/Install and Setup/SAFTXMLImport.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10671",
+        "type": "codeunit",
+        "id": 10671,
+        "name": "SAF-T XML Import",
+        "app": "NorwegianSAFT",
+        "cc": "no",
+        "page": "codeunit/10671-no"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "NorwegianSAFT"
+  ]
+}

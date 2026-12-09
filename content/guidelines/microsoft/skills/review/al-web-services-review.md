@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-09T00:18:32.733Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 152954686079231353dac65ece3bbd3ed578e2ed
+  input_hash: 84a7a3d7219c5ae897641157a3a4c0cd0d8e7132
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-web-services-review.md
     title: "microsoft/BCQuality: AL web services review"
-    date: "2026-11-04"
-    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -52,8 +52,18 @@ links:
     - change/bcquality/100
     - change/bcquality/93
   related:
+    - to: object/codeunit/1201
+      title: codeunit 1201 "Process Data Exch."
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
     - to: object/table/472
       title: table 472 "Job Queue Entry"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/1220
+      title: table 1220 "Data Exch."
       label: possibly related
       why: a code span in the rule names it
       by: code
@@ -106,6 +116,8 @@ identifiers:
   - expirationDateTime
   - SystemId
   - OnAfterGetRecord
+  - HttpClient
+  - OnInsert
   - PageType
   - QueryType
   - ZeroOrOne
@@ -115,8 +127,6 @@ identifiers:
   - WebServiceActionContext
   - SetActionResponse
   - ReadIsolation
-  - IsolationLevel
-  - ReadCommitted
 ---
 
 # AL web services review
@@ -158,7 +168,9 @@ Narrow the relevant files to the subset that applies to the changes under review
 - An API page (`PageType = API`) is added or changed and its `InsertAllowed`/`ModifyAllowed`/`DeleteAllowed` properties are left at their default `true` (or explicitly set `true`) for an operation the endpoint's stated purpose does not need — `api-page-least-privilege-write-access.md`. The signal is an operation left enabled beyond what the endpoint's own described purpose requires, not the mere presence of these properties; a page that genuinely needs full CRUD and grants it deliberately is not a violation.
 - An API page (`PageType = API`) with `InsertAllowed = true` lists a field in `ODataKeyFields` and that same field control sets `Editable = false` — `api-page-key-fields-must-be-editable-on-insert.md`. A system-generated key such as `SystemId` marked read-only is not this anti-pattern.
 - An API page exposes a field via `Rec` directly, and that field is a stored value computed from other fields inside an `OnValidate` trigger rather than a FlowField recalculated in `OnAfterGetRecord` — `stored-derived-fields-must-not-be-exposed-directly.md`. Exposing a genuine FlowField, or a value already recalculated in `OnAfterGetRecord`, is not this anti-pattern.
-- Tokens extracted from the diff that relate to API surface and behaviour (`PageType`, `QueryType`, `API`, `api-page`, `page-part`, `APIPublisher`, `APIGroup`, `APIVersion`, `EntityName`, `EntitySetName`, `AboutText`, `EntitySetCaption`, `ODataKeyFields`, `SystemId`, `SubPageLink`, `subpagelink`, `Multiplicity`, `multiplicity`, `Many`, `ZeroOrOne`, `SourceTableTemporary`, `Job Queue Entry`, `webhook`, `webhookSupportedResources`, `webhook-supported-resources`, `subscriptions`, `notificationUrl`, `validationToken`, `validationtoken`, `expirationDateTime`, `expirationdatetime`, `ServiceEnabled`, `WebServiceActionContext`, `SetActionResponse`, `ReadIsolation`, `IsolationLevel`, `ReadCommitted`, `InsertAllowed`, `ModifyAllowed`, `DeleteAllowed`, `Editable`, `SourceTable`, `HttpClient`, `HttpRequestMessage`, `HttpResponseMessage`, `Get`, `Post`, `Put`, `Delete`, `Send`, `IsSuccessStatusCode`, `HttpStatusCode`, `Content`, `ReadAs`, `JsonObject`, `JsonToken`, `JsonValue`, `AsValue`, `IsNull`, `SelectToken`, `Format`, `Evaluate`, `XmlDocument`, `TextEncoding`, `CreateOutStream`, `CreateInStream`, `DownloadFromStream`, `UploadIntoStream`).
+- `HttpClient` calls a Power Automate or Logic Apps trigger URL from a posting, release or status-change subscriber, a shipped `[ExternalBusinessEvent]` changes name, version or parameters or is removed without a prior obsolete stage, or an external business event takes a Record parameter or a large Text payload — `raise-external-business-events-for-power-automate.md`.
+- An import splits lines on a hard-coded separator and `Evaluate`s columns by position instead of using a data exchange definition, or `Process Data Exch.` column mapping targets a non-temporary table whose `OnInsert` holds required logic or whose last key field is not Integer or BigInteger — `import-files-through-data-exchange-definitions.md`.
+- Tokens extracted from the diff that relate to API surface and behaviour (`PageType`, `QueryType`, `API`, `api-page`, `page-part`, `APIPublisher`, `APIGroup`, `APIVersion`, `EntityName`, `EntitySetName`, `AboutText`, `EntitySetCaption`, `ODataKeyFields`, `SystemId`, `SubPageLink`, `subpagelink`, `Multiplicity`, `multiplicity`, `Many`, `ZeroOrOne`, `SourceTableTemporary`, `Job Queue Entry`, `webhook`, `webhookSupportedResources`, `webhook-supported-resources`, `subscriptions`, `notificationUrl`, `validationToken`, `validationtoken`, `expirationDateTime`, `expirationdatetime`, `ServiceEnabled`, `WebServiceActionContext`, `SetActionResponse`, `ReadIsolation`, `IsolationLevel`, `ReadCommitted`, `InsertAllowed`, `ModifyAllowed`, `DeleteAllowed`, `Editable`, `SourceTable`, `HttpClient`, `HttpRequestMessage`, `HttpResponseMessage`, `Get`, `Post`, `Put`, `Delete`, `Send`, `IsSuccessStatusCode`, `HttpStatusCode`, `Content`, `ReadAs`, `JsonObject`, `JsonToken`, `JsonValue`, `AsValue`, `IsNull`, `SelectToken`, `Format`, `Evaluate`, `XmlDocument`, `TextEncoding`, `CreateOutStream`, `CreateInStream`, `DownloadFromStream`, `UploadIntoStream`, `ExternalBusinessEvent`, `EventCategory`, `Data Exch.`, `Process Data Exch.`, `ReadText`, `Split`).
 
 A file enters the candidate worklist when its `keywords` intersect the extracted tokens or its topic (derived from the index entry's `path`, `title`, and `description`) matches a changed object type. Read an article's full file — its `## Best Practice` / `## Anti Pattern` bodies — only after it makes the worklist; candidate selection uses the index alone.
 
@@ -271,7 +283,9 @@ The empty-corpus case — when no web-services knowledge survives filtering — 
 - [InStream.ReadText(var Text \[, Integer\]) Method](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/instream/instream-readtext-method) (names ReadText)
 - [System.CopyStream(OutStream, InStream \[, Integer\]) Method](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-copystream-method) (names CopyStream)
 - [ErrorInfo.SystemId(\[Guid\]) Method](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/errorinfo/errorinfo-systemid-method) (names SystemId)
+- [codeunit 1201 "Process Data Exch."](../../../../objects/codeunit/1201.md) (possibly related: a code span names it)
 - [table 472 "Job Queue Entry"](../../../../objects/table/472.md) (possibly related: a code span names it)
+- [table 1220 "Data Exch."](../../../../objects/table/1220.md) (possibly related: a code span names it)
 - [page 810 "Web Services"](../../../../objects/page/810.md) (possibly related: a code span names it)
 
 ## Changed by
@@ -290,4 +304,4 @@ The empty-corpus case — when no web-services knowledge survives filtering — 
 
 ---
 
-From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

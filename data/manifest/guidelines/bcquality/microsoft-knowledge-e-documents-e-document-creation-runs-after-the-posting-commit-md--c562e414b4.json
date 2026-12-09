@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "e document creation runs after the posting commit",
+  "title": "E-document creation runs after the posting commit",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md",
   "published_at": "2026-12-08T14:04:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:30.626Z",
+      "blob": "b117d5be95613f7de8341e92bd2f23880aa92ae6",
+      "words": 452,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:30.963Z",
+      "path": "content/guidelines/microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md"
     }
   },
   "input_hash": "b117d5be95613f7de8341e92bd2f23880aa92ae6",
@@ -18,6 +28,61 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md"
-  }
+    "path": "microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md",
+    "description": "E-Document Core hooks into sales posting in two places, through its internal codeunit \"E-Document Subscribers\".",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "e-document-subscribers",
+      "onafterpostsalesdoc",
+      "onaftercheckandupdate",
+      "document-sending-profile",
+      "extended-e-document-service-flow",
+      "commitissuppressed",
+      "export-error",
+      "e-document-processing-phase"
+    ],
+    "ai_usage": null,
+    "words": 452,
+    "identifiers": [
+      "OnAfterCheckAndUpdate",
+      "OnBeforeReleaseSalesDoc",
+      "OnAfterPostSalesDoc",
+      "CommitIsSuppressed",
+      "PreviewMode"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "e-documents",
+      "keywords": [
+        "e-document-subscribers",
+        "onafterpostsalesdoc",
+        "onaftercheckandupdate",
+        "document-sending-profile",
+        "extended-e-document-service-flow",
+        "commitissuppressed",
+        "export-error",
+        "e-document-processing-phase"
+      ],
+      "bc_version": [
+        "28.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "E-Document Core hooks into sales posting in two places, through its internal codeunit \"E-Document Subscribers\"."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b117d5be95613f7de8341e92bd2f23880aa92ae6"
 }

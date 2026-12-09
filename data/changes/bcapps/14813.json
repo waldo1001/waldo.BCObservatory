@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14813,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14813",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-07T11:46:58Z",
+  "merge_commit_sha": "37f782a619f66059b9165f2065d1d5d8dadc13a0",
+  "author": "jonasblunck",
+  "author_type": "User",
+  "labels": [
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Add repository scope to disabled tests",
+  "body_hash": "edab6f815e15c2caa2149fb47495de56aa2b7be70db0bfbba04c04206b821f21",
+  "fixes_issues": [],
+  "work_items": [
+    653155
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 136,
+    "additions": 19454,
+    "deletions": 9674,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

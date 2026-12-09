@@ -6,10 +6,18 @@
   "title": "Downport Saf-T for No to 29.x",
   "url": "https://github.com/microsoft/BCApps/pull/14826",
   "published_at": "2026-12-08T10:38:53Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:30.400Z",
+      "change_class": "code",
+      "files": 19,
+      "al": 11,
+      "objects": 11,
+      "unjoined": 0
     }
   },
   "input_hash": "75edc13e4d406f771a9f341af306c98d4a96c275:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "downport saf t for no to 29 x"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e673460368a14bf7d61e005d30d80b326bb7b203a7c7e83912856f077bd72e52"
 }

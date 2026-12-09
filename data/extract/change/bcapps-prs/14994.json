@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14994",
+  "number": 14994,
+  "title": "[Main]-Bug 662045-Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists ",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Fixed item tracking availability calculation on consumption journals when warehouse picks exist by correcting the order of reservation entry number assignment in the data collection logic.",
+  "key_points": [
+    "Item tracking lines now show correct availability on consumption journals with pending warehouse picks",
+    "Root cause was reservation number decremented before assignment, causing misaligned allocation tracking",
+    "Fix ensures reservation entry number is assigned before decrement operation",
+    "Regression tests added for same-lot and different-lot item tracking scenarios",
+    "Change affects the Item Tracking Data Collection codeunit"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "warehouse"
+  ],
+  "quote": "The temporary pick reservation number was decremented before assignment, causing incorrect allocation tracking.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003596,
+    "changes_in_call": 1
+  }
+}

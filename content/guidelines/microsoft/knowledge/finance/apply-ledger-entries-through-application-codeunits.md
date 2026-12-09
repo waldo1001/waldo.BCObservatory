@@ -21,16 +21,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:00.510Z"
+  at: "2026-12-09T00:18:29.231Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 11f78cd72ff1319f5c34420488fd597dbb13e0c2
+  input_hash: 615156106c4ec8afff530a5125d11abf55cb00f2
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/apply-ledger-entries-through-application-codeunits.md
     title: "microsoft/BCQuality: Apply and unapply entries through the application workflow, not status flags"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -96,6 +96,8 @@ For programmatic posting, use the target version's public `Apply` / `PostUnApply
 
 See sample: [`apply-ledger-entries-through-application-codeunits.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/apply-ledger-entries-through-application-codeunits.good.al).
 
+To design a feature that carries its own data through this process, see [carry cash receipt fields to customer and detailed ledger entries](../finance-extensions/carry-cash-receipt-fields-to-customer-and-detailed-ledger-entries.md).
+
 ## Anti Pattern
 
 Implement customer/vendor payment matching, settlement, or reopening by directly persisting `Open`, `"Closed by Entry No."`, closure amounts/dates, or detailed-entry unapplication flags, or by deleting/rewriting detailed application amounts. Require confirmed writes to existing non-temporary customer/vendor or detailed customer/vendor entries and settlement intent. Item/inventory application records belong to SCM, not this rule. Do not suggest assigning a `Remaining Amount` FlowField as a fix.
@@ -128,4 +130,4 @@ See sample: [`apply-ledger-entries-through-application-codeunits.bad.al`](https:
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -1,0 +1,222 @@
+---
+id: guideline/microsoft/skills/review/al-e-documents-review
+type: guideline
+title: AL e-documents review
+summary: Reviews AL extensions of the E-Document Core app (formats, services and import) against BCQuality guidance.
+tier: official
+language: en
+tags:
+  - review-skill
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:18:31.895Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: 01e0ccb4e6b018cffd61b528be07d9474d72f0d5
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-e-documents-review.md
+    title: "microsoft/BCQuality: AL e-documents review"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn: []
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/page/6122
+      title: page 6122 "E-Documents"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/enum/6101
+      title: enum 6101 "E-Document Format"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/enum/6151
+      title: enum 6151 "Service Integration"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/enum/6109
+      title: enum 6109 "E-Doc. Read into Draft"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/enum/6110
+      title: enum 6110 "E-Doc. Proc. Customizations"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/enum/6170
+      title: enum 6170 "Integration Action Type"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6165
+      title: codeunit 6165 "EDoc PEPPOL BIS 3.0"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6140
+      title: codeunit 6140 "E-Doc. Import"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6102
+      title: codeunit 6102 "E-Doc. Export"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6134
+      title: codeunit 6134 "E-Doc. Integration Management"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/6136
+      title: codeunit 6136 "E-Document Create Purch. Doc."
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/6103
+      title: table 6103 "E-Document Service"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/6122
+      title: table 6122 "E-Doc. Service Supported Type"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/6100
+      title: table 6100 "E-Document Purchase Header"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/6101
+      title: table 6101 "E-Document Purchase Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/interface/e-document-integration
+      title: interface "E-Document Integration"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/skills/review/al-e-documents-review.md
+layer: microsoft
+kind: skill
+domain: null
+bc_version:
+  - all
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 0
+identifiers:
+  - IDocumentSender
+  - IDocumentReceiver
+  - IDocumentResponseHandler
+  - IStructuredFormatReader
+  - OnAfterPostSalesDoc
+  - OnAfterPostPurchaseDoc
+  - OnCreateNewPurchHdrOnBeforeRecRefInsert
+  - OnAfterCreatePEPPOLXMLDocument
+  - OnAfterProcessIncomingEDocument
+  - DesiredEndState
+  - TestField
+---
+
+# AL e-documents review
+
+> Reviews AL extensions of the E-Document Core app (formats, services and import) against BCQuality guidance.
+
+[Skill on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-e-documents-review.md) · microsoft layer · review skill · BC all · tier official · derived
+
+Reviews AL source changes against the `e-documents` knowledge domain in BCQuality. This is a leaf action skill composed by `al-code-review`.
+
+## Source
+
+Use READ's **Bounded retrieval for review skills** workflow with `-Domain e-documents`. Consume every catalog page across enabled layers before applying this leaf's Relevance and Worklist; preserve each exact catalog path and open complete bodies only for exact paths selected by the Worklist. If the helper or prepared index is unavailable or invalid, use READ's explicit path-discovery and bounded native-read fallback.
+
+## Relevance
+
+Apply READ's frontmatter matching rules against the task context. Use the target version from `app.json` when available and `[al]` for technologies. Retain conditionally applicable files only when configured; cap resulting confidence at `medium` and name every unknown dimension in the finding message.
+
+Return `not-applicable` only when the input contains none of the following:
+
+- Enum extensions of `E-Document Format`, `Service Integration`, `E-Doc. Read into Draft`, `E-Doc. Proc. Customizations` or `Integration Action Type`.
+- Codeunits implementing `E-Document`, `IDocumentSender`, `IDocumentReceiver`, `IDocumentResponseHandler` or `IStructuredFormatReader`.
+- Subscribers to `EDoc PEPPOL BIS 3.0`, `E-Doc. Import`, `E-Doc. Export`, `E-Doc. Integration Management` or `E-Document Create Purch. Doc.`.
+- Standalone `OnAfterPostSalesDoc` or `OnAfterPostPurchaseDoc` subscribers that build an electronic invoice or export its XML, even without an E-Document Core dependency or interface implementation. Unrelated posting subscribers do not qualify.
+- Table extensions of `E-Document`, `E-Document Service`, `E-Document Service Status`, `E-Doc. Service Supported Type`, `E-Document Purchase Header` or `E-Document Purchase Line`.
+- An app.json dependency on E-Document Core (e1d97edc-c239-46b4-8d84-6368bdf67c8b).
+
+## Worklist
+
+Match relevant entries against the changed objects and subscribers named in Relevance. The following targeted checks cover the reviewable `e-documents` articles:
+
+- A subscriber to `OnAfterPostSalesDoc` or `OnAfterPostPurchaseDoc` builds an e-invoice file or writes it to a custom table instead of extending `E-Document Format`, an `E-Document` `Create` re-reads the posted record with `Get` instead of using the source record references or calls `Commit()`, or a new format value has no step that adds `E-Doc. Service Supported Type` rows — `add-an-e-document-format-through-the-format-enum`.
+- An enum extension of the obsolete `E-Document Integration` enum or an implementation of its interface, an `IDocumentSender` that ignores a failed HTTP call without raising or logging an error, or connector code that writes its own send log, modifies `E-Document Service Status`, calls `Commit()` or schedules its own retry job — `connect-an-e-document-service-through-the-v2-integration-interfaces`.
+- V1 import events such as `OnCreateNewPurchHdrOnBeforeRecRefInsert` used on a Version 2.0 import service, or an `OnAfterCreatePEPPOLXMLDocument` subscriber that re-reads the posted document by number. For BC29+ V2 staging extensions, also check fields on `E-Document Purchase Header` or `E-Document Purchase Line` that are never copied to the purchase document and staging-copy subscribers to `OnAfterProcessIncomingEDocument` without a `DesiredEndState` guard and `E-Document Link` lookup — `carry-custom-fields-through-e-document-export-and-import`.
+- A blocking `Error` or `TestField` in `E-Document` `Create` meant to stop posting instead of in `Check`, or code that expects an `E-Document` record right after posting — `e-document-creation-runs-after-the-posting-commit`.
+
+Resolve layer conflicts per READ. When no e-documents knowledge exists, emit `no-knowledge`; when knowledge exists but no article matches the changed code, emit `completed` with no findings.
+
+## Action
+
+Evaluate every worklist article against the changed objects and the subscribers that touch the process.
+
+- Emit `major` for a subscriber that modifies posted ledger entries, that performs external side effects during posting preview, that declares a parameter the publisher does not have, or that subscribes to an event that does not exist or is not available to the app's target.
+- Emit `minor` for a missing copy path, a mismatched field number or a copy-and-modify subscriber on posted document tables.
+- Do not emit applicability-only information.
+
+Set confidence to `high` when the table extensions and subscribers involved are all visible, and `medium` when the source table extension or the target table is outside the input. Domain-scoped agent findings follow DO's precision bar and remain capped at `minor`/`medium`.
+
+Provide `suggested-code` only for a complete, local replacement. Otherwise set `suggested-code-omission-reason`.
+
+Outcome selection follows DO: `completed`, `no-knowledge`, `not-applicable`, `partial`, or `failed`.
+
+## Output
+
+Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"E-documents"`.
+
+## Names
+
+- [page 6122 "E-Documents"](../../../../objects/page/6122.md) (possibly related: a code span names it)
+- [enum 6101 "E-Document Format"](../../../../objects/enum/6101.md) (possibly related: a code span names it)
+- [enum 6151 "Service Integration"](../../../../objects/enum/6151.md) (possibly related: a code span names it)
+- [enum 6109 "E-Doc. Read into Draft"](../../../../objects/enum/6109.md) (possibly related: a code span names it)
+- [enum 6110 "E-Doc. Proc. Customizations"](../../../../objects/enum/6110.md) (possibly related: a code span names it)
+- [enum 6170 "Integration Action Type"](../../../../objects/enum/6170.md) (possibly related: a code span names it)
+- [codeunit 6165 "EDoc PEPPOL BIS 3.0"](../../../../objects/codeunit/6165.md) (possibly related: a code span names it)
+- [codeunit 6140 "E-Doc. Import"](../../../../objects/codeunit/6140.md) (possibly related: a code span names it)
+- [codeunit 6102 "E-Doc. Export"](../../../../objects/codeunit/6102.md) (possibly related: a code span names it)
+- [codeunit 6134 "E-Doc. Integration Management"](../../../../objects/codeunit/6134.md) (possibly related: a code span names it)
+- [codeunit 6136 "E-Document Create Purch. Doc."](../../../../objects/codeunit/6136.md) (possibly related: a code span names it)
+- [table 6103 "E-Document Service"](../../../../objects/table/6103.md) (possibly related: a code span names it)
+- [table 6122 "E-Doc. Service Supported Type"](../../../../objects/table/6122.md) (possibly related: a code span names it)
+- [table 6100 "E-Document Purchase Header"](../../../../objects/table/6100.md) (possibly related: a code span names it)
+- [table 6101 "E-Document Purchase Line"](../../../../objects/table/6101.md) (possibly related: a code span names it)
+- [interface "E-Document Integration"](../../../../objects/interface/e-document-integration.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

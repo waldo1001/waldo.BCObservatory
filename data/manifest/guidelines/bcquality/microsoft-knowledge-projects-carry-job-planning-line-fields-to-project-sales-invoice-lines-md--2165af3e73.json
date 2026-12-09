@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry job planning line fields to project sales invoice lines",
+  "title": "Carry project planning line fields to the sales invoice lines it creates",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/carry-job-planning-line-fields-to-project-sales-invoice-lines.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:34.477Z",
+      "blob": "53c6a04095b5c5a6947aa20d9c56fc8c2bca6013",
+      "words": 425,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:34.743Z",
+      "path": "content/guidelines/microsoft/knowledge/projects/carry-job-planning-line-fields-to-project-sales-invoice-lines.md"
     }
   },
   "input_hash": "53c6a04095b5c5a6947aa20d9c56fc8c2bca6013",
@@ -18,6 +28,71 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/projects/carry-job-planning-line-fields-to-project-sales-invoice-lines.md"
-  }
+    "path": "microsoft/knowledge/projects/carry-job-planning-line-fields-to-project-sales-invoice-lines.md",
+    "description": "Codeunit Job Create-Invoice turns billable Job Planning Line records into sales invoice or credit memo lines. Both entry points, CreateSalesInvoiceLines (from planning lines) and CreateSalesInvoiceJobTask (from report Job Create Sales Invoice), call the same CreateSalesLine procedure.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "job-create-invoice",
+      "job-planning-line",
+      "job-planning-line-invoice",
+      "onbeforeinsertsalesline",
+      "createsalesline",
+      "job-contract-entry-no",
+      "postinvoicecontractline",
+      "project-invoicing",
+      "sales-line"
+    ],
+    "ai_usage": null,
+    "words": 425,
+    "identifiers": [
+      "CreateSalesInvoiceLines",
+      "CreateSalesInvoiceJobTask",
+      "CreateSalesLine",
+      "OnAfterCreateSalesLine",
+      "PostJobContractLine",
+      "OnBeforeInsertSalesLine",
+      "JobPlanningLine",
+      "SalesLine",
+      "TransferFields",
+      "OnCreateSalesInvoiceLinesOnBeforeJobPlanningLineInvoiceInsert",
+      "OnCreateSalesInvoiceJobTaskOnBeforeJobPlanningLineInvoiceInsert",
+      "OnAfterCreateSalesInvoiceLines",
+      "PostInvoiceContractLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "projects",
+      "keywords": [
+        "job-create-invoice",
+        "job-planning-line",
+        "job-planning-line-invoice",
+        "onbeforeinsertsalesline",
+        "createsalesline",
+        "job-contract-entry-no",
+        "postinvoicecontractline",
+        "project-invoicing",
+        "sales-line"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Codeunit Job Create-Invoice turns billable Job Planning Line records into sales invoice or credit memo lines. Both entry points, CreateSalesInvoiceLines (from planning lines) and CreateSalesInvoiceJobTask (from report Job Create Sales Invoice), call the same CreateSalesLine procedure."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "53c6a04095b5c5a6947aa20d9c56fc8c2bca6013"
 }

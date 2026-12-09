@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14660",
+  "number": 14660,
+  "title": "[main] bug 661341 - Refactor Post Preview Event Handler to improve event binding and unbiding",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Refactored the Czech advance payment posting preview event binding to properly manage the event handler lifetime, move the SingleInstance marker to the event handler codeunit, and reuse the standard document entry insertion logic.",
+  "key_points": [
+    "Moved SingleInstance marker from Post Preview Handler to Post.Preview Event Handler to align preview buffer lifetime with the manually bound event handler instance",
+    "Replaced duplicated document entry insertion logic with calls to the standard Posting Preview Event Handler.InsertDocumentEntry method",
+    "Introduced Boolean helper procedures to return results of BindSubscription and UnbindSubscription operations",
+    "Used local codeunit variables for binding, unbinding, and accessing preview entries instead of module-level declarations",
+    "Maintains same public behavior while improving internal event subscription handling"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004172,
+    "changes_in_call": 1
+  }
+}

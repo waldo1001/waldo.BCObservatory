@@ -6,7 +6,7 @@
   "title": "docs: link community Azure DevOps runners from the integration reference",
   "url": "https://github.com/microsoft/BCQuality/pull/286",
   "published_at": "2026-12-08T09:19:46Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -26,5 +26,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "docs link community azure devops runners from the integration reference"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:18:33.193Z",
+  "retry_after": null
 }

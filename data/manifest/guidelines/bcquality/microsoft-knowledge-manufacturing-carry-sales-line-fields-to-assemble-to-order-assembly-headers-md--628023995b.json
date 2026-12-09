@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry sales line fields to assemble to order assembly headers",
+  "title": "Carry sales line fields to assemble-to-order assembly headers",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-sales-line-fields-to-assemble-to-order-assembly-headers.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:33.336Z",
+      "blob": "96158a26a46a695a27ae57ad64bf10d621cc70ec",
+      "words": 284,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:33.535Z",
+      "path": "content/guidelines/microsoft/knowledge/manufacturing/carry-sales-line-fields-to-assemble-to-order-assembly-headers.md"
     }
   },
   "input_hash": "96158a26a46a695a27ae57ad64bf10d621cc70ec",
@@ -18,6 +28,63 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/manufacturing/carry-sales-line-fields-to-assemble-to-order-assembly-headers.md"
-  }
+    "path": "microsoft/knowledge/manufacturing/carry-sales-line-fields-to-assemble-to-order-assembly-headers.md",
+    "description": "An assemble-to-order sales line owns an Assembly Header through table \"Assemble-to-Order Link\". When standard sales line fields change, Sales Line calls its public AutoAsmToOrder, which calls UpdateAsmFromSalesLine on the link.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "assemble-to-order",
+      "assemble-to-order-link",
+      "assembly-header",
+      "sales-line",
+      "autoasmtoorder",
+      "onbeforeasmheadermodify",
+      "onbeforeneedssynchronization",
+      "synchronizeasmfromsalesline"
+    ],
+    "ai_usage": null,
+    "words": 284,
+    "identifiers": [
+      "AutoAsmToOrder",
+      "UpdateAsmFromSalesLine",
+      "NeedsSynchronization",
+      "SynchronizeAsmFromSalesLine",
+      "OnBeforeAsmHeaderModify",
+      "OnValidate",
+      "OnBeforeNeedsSynchronization"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "manufacturing",
+      "keywords": [
+        "assemble-to-order",
+        "assemble-to-order-link",
+        "assembly-header",
+        "sales-line",
+        "autoasmtoorder",
+        "onbeforeasmheadermodify",
+        "onbeforeneedssynchronization",
+        "synchronizeasmfromsalesline"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "An assemble-to-order sales line owns an Assembly Header through table \"Assemble-to-Order Link\". When standard sales line fields change, Sales Line calls its public AutoAsmToOrder, which calls UpdateAsmFromSalesLine on the link."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "96158a26a46a695a27ae57ad64bf10d621cc70ec"
 }

@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-web-services-review.md",
   "published_at": "2026-12-08T14:04:16.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-05T00:16:30.457Z",
-      "blob": "152954686079231353dac65ece3bbd3ed578e2ed",
-      "words": 1887,
+      "at": "2026-12-09T00:18:32.443Z",
+      "blob": "84a7a3d7219c5ae897641157a3a4c0cd0d8e7132",
+      "words": 1990,
       "forms": 0
     },
     "published": {
-      "at": "2026-11-05T00:16:35.974Z",
+      "at": "2026-12-09T00:18:33.164Z",
       "path": "content/guidelines/microsoft/skills/review/al-web-services-review.md"
     }
   },
@@ -35,7 +35,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1887,
+    "words": 1990,
     "identifiers": [
       "APIPublisher",
       "APIGroup",
@@ -66,6 +66,8 @@
       "expirationDateTime",
       "SystemId",
       "OnAfterGetRecord",
+      "HttpClient",
+      "OnInsert",
       "PageType",
       "QueryType",
       "ZeroOrOne",
@@ -74,9 +76,7 @@
       "ServiceEnabled",
       "WebServiceActionContext",
       "SetActionResponse",
-      "ReadIsolation",
-      "IsolationLevel",
-      "ReadCommitted"
+      "ReadIsolation"
     ],
     "identifiers_rule": 2,
     "bcq": {
@@ -102,5 +102,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "152954686079231353dac65ece3bbd3ed578e2ed"
+  "output_hash": "84a7a3d7219c5ae897641157a3a4c0cd0d8e7132"
 }

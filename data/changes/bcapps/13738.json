@@ -1,0 +1,42 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 13738,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/13738",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T08:13:48Z",
+  "merge_commit_sha": "83b312df93c875d69df585fe20c81e62aeee5edc",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [
+    "Build: Automation",
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Run disabled-isolation tests in a second app-level phase",
+  "body_hash": "3778d799ee4fad59234d7c7c2a96853be170f1cf913da4d1c6b964ec7baa41ee",
+  "fixes_issues": [],
+  "work_items": [
+    658158
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 6,
+    "additions": 489,
+    "deletions": 1442,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

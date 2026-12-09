@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "time sheet archive copies fields by field number",
+  "title": "Time sheet archive copies fields by field number",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-archive-copies-fields-by-field-number.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:34.807Z",
+      "blob": "3ca47453968e899139796d8a799fb3864ad29749",
+      "words": 347,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:35.088Z",
+      "path": "content/guidelines/microsoft/knowledge/projects/time-sheet-archive-copies-fields-by-field-number.md"
     }
   },
   "input_hash": "3ca47453968e899139796d8a799fb3864ad29749",
@@ -18,6 +28,64 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/projects/time-sheet-archive-copies-fields-by-field-number.md"
-  }
+    "path": "microsoft/knowledge/projects/time-sheet-archive-copies-fields-by-field-number.md",
+    "description": "Report 953 Move Time Sheets to Archive calls MoveTimeSheetToArchive in Time Sheet Management for each time sheet. That procedure first calls Check on Time Sheet Header. Every line must be Approved and Posted, and a time sheet without lines raises an error.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "time-sheet-header-archive",
+      "time-sheet-line-archive",
+      "time-sheet-detail-archive",
+      "movetimesheettoarchive",
+      "move-time-sheets-to-archive",
+      "transferfields",
+      "onbeforetimesheetlinearchiveinsert",
+      "time-sheet-posting-entry",
+      "field-number"
+    ],
+    "ai_usage": null,
+    "words": 347,
+    "identifiers": [
+      "MoveTimeSheetToArchive",
+      "TransferFields",
+      "OnBeforeTimeSheetHeaderArchiveInsert",
+      "OnBeforeTimeSheetLineArchiveInsert",
+      "OnBeforeTimeSheetDetailArchiveInsert",
+      "OnBeforeTimeSheetCmtLineArchiveInsert"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "projects",
+      "keywords": [
+        "time-sheet-header-archive",
+        "time-sheet-line-archive",
+        "time-sheet-detail-archive",
+        "movetimesheettoarchive",
+        "move-time-sheets-to-archive",
+        "transferfields",
+        "onbeforetimesheetlinearchiveinsert",
+        "time-sheet-posting-entry",
+        "field-number"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Report 953 Move Time Sheets to Archive calls MoveTimeSheetToArchive in Time Sheet Management for each time sheet. That procedure first calls Check on Time Sheet Header. Every line must be Approved and Posted, and a time sheet without lines raises an error."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3ca47453968e899139796d8a799fb3864ad29749"
 }

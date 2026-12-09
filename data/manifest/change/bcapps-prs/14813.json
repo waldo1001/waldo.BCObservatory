@@ -6,7 +6,7 @@
   "title": "Add repository scope to disabled tests",
   "url": "https://github.com/microsoft/BCApps/pull/14813",
   "published_at": "2026-12-07T11:46:58Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
@@ -32,5 +32,7 @@
     "title_key": "add repository scope to disabled tests"
   },
   "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-08T02:15:19.270Z"
+  "retry_after": null,
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:18:37.103Z"
 }

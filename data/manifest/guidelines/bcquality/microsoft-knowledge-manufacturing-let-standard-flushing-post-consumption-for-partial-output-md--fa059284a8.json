@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "let standard flushing post consumption for partial output",
+  "title": "Let standard flushing post consumption for partial production output",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/let-standard-flushing-post-consumption-for-partial-output.md",
   "published_at": "2026-12-08T13:44:16.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:33.554Z",
+      "blob": "f56042bb5c2287a3ae1300e1d4b492869e891532",
+      "words": 436,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:33.762Z",
+      "path": "content/guidelines/microsoft/knowledge/manufacturing/let-standard-flushing-post-consumption-for-partial-output.md"
     }
   },
   "input_hash": "f56042bb5c2287a3ae1300e1d4b492869e891532",
@@ -18,6 +28,55 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/manufacturing/let-standard-flushing-post-consumption-for-partial-output.md"
-  }
+    "path": "microsoft/knowledge/manufacturing/let-standard-flushing-post-consumption-for-partial-output.md",
+    "description": "An output posting and a component consumption posting are distinct. For a released production order, a component with Backward flushing and a routing link code is flushed when output for the linked operation is posted; successive partial outputs can each post a share of the consumption.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "partial-output",
+      "backward-flushing",
+      "routing-link-code",
+      "production-order-component",
+      "consumption-journal",
+      "operation-output",
+      "onpostflushedconsumponaftercopyprodorderfieldstoitemjnlline"
+    ],
+    "ai_usage": null,
+    "words": 436,
+    "identifiers": [
+      "OnPostFlushedConsumpOnAfterCopyProdOrderFieldsToItemJnlLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "manufacturing",
+      "keywords": [
+        "partial-output",
+        "backward-flushing",
+        "routing-link-code",
+        "production-order-component",
+        "consumption-journal",
+        "operation-output",
+        "onpostflushedconsumponaftercopyprodorderfieldstoitemjnlline"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "An output posting and a component consumption posting are distinct. For a released production order, a component with Backward flushing and a routing link code is flushed when output for the linked operation is posted; successive partial outputs can each post a share of the consumption."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f56042bb5c2287a3ae1300e1d4b492869e891532"
 }

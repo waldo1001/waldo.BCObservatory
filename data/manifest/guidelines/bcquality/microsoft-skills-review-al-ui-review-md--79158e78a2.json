@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-ui-review.md",
   "published_at": "2026-12-08T14:04:16.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-20T00:18:36.712Z",
-      "blob": "a346bd0dfe7d152f40ef19b1d901316066018b3b",
-      "words": 2005,
+      "at": "2026-12-09T00:18:31.652Z",
+      "blob": "cff8e5e838295c757777f30de2c9293a818bcb8a",
+      "words": 2048,
       "forms": 0
     },
     "published": {
-      "at": "2026-11-20T00:18:41.834Z",
+      "at": "2026-12-09T00:18:32.437Z",
       "path": "content/guidelines/microsoft/skills/review/al-ui-review.md"
     }
   },
@@ -35,8 +35,9 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 2005,
+    "words": 2048,
     "identifiers": [
+      "OnInitializingNotificationWithDefaultState",
       "OnRegisterAssistedSetup",
       "OnRegisterManualSetup",
       "InsertAssistedSetup",
@@ -75,8 +76,7 @@
       "InvokeExtensibilityMethod",
       "skipIfBusy",
       "successCallback",
-      "errorCallback",
-      "setInterval"
+      "errorCallback"
     ],
     "identifiers_rule": 2,
     "bcq": {
@@ -102,5 +102,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "a346bd0dfe7d152f40ef19b1d901316066018b3b"
+  "output_hash": "cff8e5e838295c757777f30de2c9293a818bcb8a"
 }

@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:01.341Z"
+  at: "2026-12-09T00:18:29.138Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b3079ac22c7bc149de84c61005d417b0734e4cdf
+  input_hash: b3a301c455a6a837bd72378a13fccf281e29aa08
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/preserve-journal-batch-document-balance.md
     title: "microsoft/BCQuality: Preserve the journal batch's document-balancing policy"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -84,6 +84,8 @@ Do not claim every document must always balance: when that template option is fa
 
 See sample: [`preserve-journal-batch-document-balance.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/preserve-journal-batch-document-balance.good.al).
 
+To design a feature that carries its own data through this process, see [post finance journal lines from feature code in a dedicated batch](../finance-extensions/post-finance-journal-lines-from-code-in-a-dedicated-batch.md).
+
 ## Anti Pattern
 
 Replace a normal persisted journal batch's posting path with per-line posting or only an aggregate-total check, bypassing a demonstrated template/document/date policy. For the document-imbalance finding, require evidence that `Force Doc. Balance` applies and that separate document groups can be unbalanced; do not infer the setting from its name or a comment alone.
@@ -112,4 +114,4 @@ See sample: [`preserve-journal-batch-document-balance.bad.al`](https://github.co
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
