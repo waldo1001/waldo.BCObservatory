@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "restore archived sales document revalidates custom fields",
+  "title": "Restoring an archived sales document revalidates custom fields",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/restore-archived-sales-document-revalidates-custom-fields.md",
   "published_at": "2026-12-08T14:50:44.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:19.044Z",
+      "blob": "174331de7414afb1ac7c9435dfb78c35b6cb69ab",
+      "words": 298,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:14:21.777Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/restore-archived-sales-document-revalidates-custom-fields.md"
     }
   },
   "input_hash": "174331de7414afb1ac7c9435dfb78c35b6cb69ab",
@@ -18,6 +28,64 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/sales-purchase/restore-archived-sales-document-revalidates-custom-fields.md"
-  }
+    "path": "microsoft/knowledge/sales-purchase/restore-archived-sales-document-revalidates-custom-fields.md",
+    "description": "ArchiveManagement stores a sales document with TransferFields into Sales Header Archive and Sales Line Archive. A custom field with the same number on the archive tables is archived without any subscriber.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "archivemanagement",
+      "restoresalesdocument",
+      "sales-header-archive",
+      "sales-line-archive",
+      "onaftertransferfromarchtosalesheader",
+      "onaftertransferfromarchtosalesline",
+      "transferfields",
+      "default-values",
+      "tableextension"
+    ],
+    "ai_usage": null,
+    "words": 298,
+    "identifiers": [
+      "ArchiveManagement",
+      "TransferFields",
+      "RestoreSalesDocument",
+      "OnAfterTransferFromArchToSalesHeader",
+      "OnAfterTransferFromArchToSalesLine",
+      "OnAfterRestoreSalesDocument"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "archivemanagement",
+        "restoresalesdocument",
+        "sales-header-archive",
+        "sales-line-archive",
+        "onaftertransferfromarchtosalesheader",
+        "onaftertransferfromarchtosalesline",
+        "transferfields",
+        "default-values",
+        "tableextension"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "ArchiveManagement stores a sales document with TransferFields into Sales Header Archive and Sales Line Archive. A custom field with the same number on the archive tables is archived without any subscriber."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "174331de7414afb1ac7c9435dfb78c35b6cb69ab"
 }

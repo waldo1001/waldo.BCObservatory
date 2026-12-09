@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14897",
+  "number": 14897,
+  "title": "Subcontracting: Report component synchronization problems for every purchase order",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Subcontracting component synchronization notifications now receive unique IDs per notification instead of sharing one fixed ID, ensuring all affected purchase orders are reported when multiple orders are carried out together.",
+  "key_points": [
+    "Each component synchronization notification gets its own ID to prevent later notifications from replacing earlier ones",
+    "Fixes issue where only the last purchase order's warning appeared when carrying out multiple orders",
+    "Notifications with different IDs show separately for each affected order and routing operation",
+    "Regression test verifies two notifications with different IDs are sent for multiple orders",
+    "Existing tests updated to check for notification existence rather than a fixed ID"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00446,
+    "changes_in_call": 1
+  }
+}

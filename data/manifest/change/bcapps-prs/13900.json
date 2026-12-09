@@ -6,10 +6,35 @@
   "title": "[29.X]-W2 2026 - Bug Bash I: Employee No. get exhausted very quickly for our bug bash tenant.",
   "url": "https://github.com/microsoft/BCApps/pull/13900",
   "published_at": "2026-12-08T17:23:16Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:48.355Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:13:55.732Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003165
+    },
+    "linked": {
+      "at": "2026-12-09T00:13:55.950Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "ee4078bb1161a7390af4829a515897c475d21d69"
+    },
+    "published": {
+      "at": "2026-12-09T00:13:55.958Z",
+      "path": "content/changes/bcapps/13900.md"
     }
   },
   "input_hash": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "w2 2026 bug bash i employee no get exhausted very quickly for our bug bash tenant"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0633db1a1aa5c83e4d4480c6513304b2245da171c56bc8dd67a016cbfbae7a43"
 }

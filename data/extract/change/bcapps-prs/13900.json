@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/13900",
+  "number": 13900,
+  "title": "[29.X]-W2 2026 - Bug Bash I: Employee No. get exhausted very quickly for our bug bash tenant.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "The employee number series initialization in the demo dataset was adjusted to prevent employee numbers from being exhausted too quickly during testing scenarios.",
+  "key_points": [
+    "Modified employee number series setup in Contoso Coffee demo data",
+    "Addresses issue where employee numbers were depleted rapidly",
+    "Change in codeunit 5177 Create Employee No Series",
+    "Affects demo dataset initialization only",
+    "Minimal change (1 line addition, 1 line removal)"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "hr"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003165,
+    "changes_in_call": 1
+  }
+}

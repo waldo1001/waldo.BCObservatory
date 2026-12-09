@@ -1,0 +1,49 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 311,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/311",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-08T15:52:51Z",
+  "merge_commit_sha": "42c14dbbc3d09fed5bd174e79d92660ba738cb97",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Restore filename labels for inherent-permissions samples",
+  "body_hash": "a53118abeb9c2301cf28d4fcea2bc8bf4c2094a8ad1aa5a1f02feb1fbd21ebd9",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 2,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

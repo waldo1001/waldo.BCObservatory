@@ -1,0 +1,150 @@
+---
+id: guideline/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release
+type: guideline
+title: Validate sales and purchase documents before posting or release
+summary: 'Sales and purchase posting offer three standard places for a custom "cannot post or release unless" rule. They differ in when they run:'
+tier: official
+language: en
+tags:
+  - onafterchecksalesdoc
+  - onaftercheckpurchdoc
+  - onchecksalespostrestrictions
+  - oncheckpurchasepostrestrictions
+  - onchecksalesreleaserestrictions
+  - oncheckpurchasereleaserestrictions
+  - errormessagemgt
+  - onbeforeaction
+  - modify-post
+  - onafterpostsalesdoc
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:14:27.884Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: ed70fc9d7ac46bf4a12a98619a0bb2e50363c318
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.md
+    title: "microsoft/BCQuality: Validate sales and purchase documents before posting or release"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn: []
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/codeunit/80
+      title: codeunit 80 "Sales-Post"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/90
+      title: codeunit 90 "Purch.-Post"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/414
+      title: codeunit 414 "Release Sales Document"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/415
+      title: codeunit 415 "Release Purchase Document"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.md
+layer: microsoft
+kind: rule
+domain: sales-purchase
+bc_version:
+  - all
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 2
+identifiers:
+  - OnAfterCheckSalesDoc
+  - OnAfterCheckPurchDoc
+  - PreviewMode
+  - ErrorMessageMgt
+  - OnCheckSalesPostRestrictions
+  - OnCheckPurchasePostRestrictions
+  - OnCheckSalesReleaseRestrictions
+  - OnCheckPurchaseReleaseRestrictions
+  - IncludeSender
+  - LogContextFieldError
+  - OnAfterPostSalesDoc
+  - IsHandled
+---
+
+# Validate sales and purchase documents before posting or release
+
+> Sales and purchase posting offer three standard places for a custom "cannot post or release unless" rule. They differ in when they run:
+
+[Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.md) · microsoft layer · sales-purchase · BC all · tier official · derived
+
+## Description
+
+Sales and purchase posting offer three standard places for a custom "cannot post or release unless" rule. They differ in when they run:
+
+| Hook | Raised by | Runs in posting preview |
+| --- | --- | --- |
+| `OnAfterCheckSalesDoc` / `OnAfterCheckPurchDoc` | `Sales-Post` / `Purch.-Post`, at the end of the document check | Yes; it receives `PreviewMode` and `ErrorMessageMgt` |
+| `OnCheckSalesPostRestrictions` / `OnCheckPurchasePostRestrictions` | The header's `Check...PostRestrictions`, from the posting codeunit's post-restriction check | No: called only when not in preview |
+| `OnCheckSalesReleaseRestrictions` / `OnCheckPurchaseReleaseRestrictions` | The header's `Check...ReleaseRestrictions`, from `Release Sales Document` / `Release Purchase Document` | No: skipped in preview and when release restrictions are skipped |
+
+The restriction events are declared with `IncludeSender`, so the subscriber receives the header as `Sender`. The release restriction check also runs before the approval check, and posting releases an open document, so a release rule also stops posting an open document outside preview.
+
+## Best Practice
+
+Put a rule that must stop every posting, including its preview, in `OnAfterCheckSalesDoc` or `OnAfterCheckPurchDoc`. The check phase runs before any entry is written, and the event passes `ErrorMessageMgt`, which the standard checks use to collect errors such as `LogContextFieldError`. Put a rule about releasing the document, such as a required field before the order goes to the warehouse, in the release restriction event of that side. Use the post restriction events only for rules that must not block preview.
+
+Raise errors that tell the user what to fix; see [prefer ErrorInfo for actionable errors](../error-handling/prefer-errorinfo-for-actionable-errors.md).
+
+See sample: [`validate-sales-and-purchase-documents-before-posting-or-release.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.good.al).
+
+## Anti Pattern
+
+Check the rule in the page action that starts posting, or after posting in `OnAfterPostSalesDoc`. A page check is skipped by batch posting, job queue posting, APIs and any code that posts. A check after posting runs after the commit, so the document is already posted when it fails; see [OnAfterPostSalesDoc runs after the posting commit](onafterpostsalesdoc-runs-after-the-posting-commit.md). Taking over a standard check with `IsHandled` instead of adding to it is covered by [do not bypass critical operations with IsHandled](../events/do-not-bypass-critical-operations-with-ishandled.md).
+
+See sample: [`validate-sales-and-purchase-documents-before-posting-or-release.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.bad.al).
+
+## References
+
+- [Sales-Post, CheckSalesDocument and post restrictions](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Sales/Posting/SalesPost.Codeunit.al).
+- [Purch.-Post, OnAfterCheckPurchDoc and post restrictions](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Purchases/Posting/PurchPost.Codeunit.al).
+- [Release Sales Document, release restrictions](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Sales/Document/ReleaseSalesDocument.Codeunit.al).
+- [Release Purchase Document, release restrictions](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Purchases/Document/ReleasePurchaseDocument.Codeunit.al).
+
+## Examples
+
+- [Good: validate-sales-and-purchase-documents-before-posting-or-release.good.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.good.al)
+- [Bad: validate-sales-and-purchase-documents-before-posting-or-release.bad.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.bad.al)
+
+## Names
+
+- [codeunit 80 "Sales-Post"](../../../../objects/codeunit/80.md) (possibly related: a code span names it)
+- [codeunit 90 "Purch.-Post"](../../../../objects/codeunit/90.md) (possibly related: a code span names it)
+- [codeunit 414 "Release Sales Document"](../../../../objects/codeunit/414.md) (possibly related: a code span names it)
+- [codeunit 415 "Release Purchase Document"](../../../../objects/codeunit/415.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-09T00:14:29.073Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b5947ce4b827f8d60cd3755ef54148e0ef332b2f
+  input_hash: 985843bd3d23fc1cf98dab8ec2a8358c0252aa10
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-code-review.md
     title: "microsoft/BCQuality: AL code review"
-    date: "2026-11-19"
-    commit: 863acaa2bcbd27d73e72d02527c65c8dc5af5d01
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
     t: null
     quote: null
 links:
@@ -436,4 +436,4 @@ invoked leaf:
 
 ---
 
-From microsoft/BCQuality at 863acaa, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

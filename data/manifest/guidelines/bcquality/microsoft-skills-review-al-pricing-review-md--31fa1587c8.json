@@ -3,14 +3,20 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "al pricing review",
+  "title": "AL pricing review",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-pricing-review.md",
   "published_at": "2026-12-08T14:50:44.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:29.839Z",
+      "blob": "e2b8ad4ec49c2fc6c2fb05fe83ac5644644f0b3f",
+      "words": 663,
+      "forms": 0
     }
   },
   "input_hash": "e2b8ad4ec49c2fc6c2fb05fe83ac5644644f0b3f",
@@ -18,6 +24,53 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/skills/review/al-pricing-review.md"
-  }
+    "path": "microsoft/skills/review/al-pricing-review.md",
+    "description": "Reviews AL extensions of the price list model and price calculation against BCQuality guidance.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": null,
+    "words": 663,
+    "identifiers": [
+      "OnUpdateUnitPriceOnBeforeFindPrice",
+      "OnUpdateDirectUnitCostOnBeforeFindPrice",
+      "OnAfterApplyPrice",
+      "IsHandled",
+      "OnAfterAddSources",
+      "SetLevel",
+      "OnAfterUpdateUnitPrice",
+      "OnAfterSetPrice",
+      "AmountType",
+      "OnAfterSetFilters",
+      "SetRange",
+      "OnAfterSetAssetFilters",
+      "OnAfterFillBuffer",
+      "CopyFrom",
+      "ActivateDraftLines"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": null,
+      "keywords": [],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "skill",
+      "summary": "Reviews AL extensions of the price list model and price calculation against BCQuality guidance."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e2b8ad4ec49c2fc6c2fb05fe83ac5644644f0b3f"
 }

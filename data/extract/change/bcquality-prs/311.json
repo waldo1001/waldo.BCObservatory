@@ -1,0 +1,29 @@
+{
+  "item_id": "change/bcquality-prs/311",
+  "number": 311,
+  "title": "Restore filename labels for inherent-permissions samples",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Filename labels for inherent-permissions sample links in documentation are restored to fix a failing knowledge-retrieval check.",
+  "key_points": [
+    "Restored two filename labels on sample links in the inherent-permissions article",
+    "Knowledge-retrieval check that started failing after a previous change is now fixed",
+    "Relative destinations and AL samples remain unchanged",
+    "Full knowledge-index check passes with the labels restored"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "Restore the filename labels on both sample links in the inherent-permissions article.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003088,
+    "changes_in_call": 1
+  }
+}

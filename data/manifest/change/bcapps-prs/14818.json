@@ -6,10 +6,35 @@
   "title": "[InterCompany] Disable feature-specific indexes for tenants who don't use it",
   "url": "https://github.com/microsoft/BCApps/pull/14818",
   "published_at": "2026-12-08T16:46:26Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:14:10.721Z",
+      "change_class": "code",
+      "files": 14,
+      "al": 14,
+      "objects": 14,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:14:19.053Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.005189
+    },
+    "linked": {
+      "at": "2026-12-09T00:14:19.281Z",
+      "objects": 14,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:14:19.288Z",
+      "path": "content/changes/bcapps/14818.md"
     }
   },
   "input_hash": "839387be3d839f055785bcd53b865e9aa8067f21:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "intercompany disable feature specific indexes for tenants who don t use it"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "40c92ed913f3e5d8d817978ec636dc0aa3ef7a3a77fdf6628340cb4863caef6c"
 }

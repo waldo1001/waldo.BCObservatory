@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14818",
+  "number": 14818,
+  "title": "[InterCompany] Disable feature-specific indexes for tenants who don't use it",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform",
+    "finance"
+  ],
+  "summary": "Intercompany feature-specific indexes on G/L Entry, Customer, and Vendor are now disabled at runtime for companies that don't use intercompany functionality, and re-enabled when the first intercompany partner is created.",
+  "key_points": [
+    "Indexes on IC Partner Code fields are disabled during upgrade for companies without IC partners, reducing database overhead",
+    "Indexes are automatically re-enabled when the first IC partner is created via a new event subscriber",
+    "New companies retain indexes initially and have them disabled at the next upgrade cycle",
+    "Disabling indexes avoids full table scans by only checking if IC Partner table is empty rather than scanning G/L Entry, Customer, or Vendor",
+    "Copy Company operations inherit the index state from the source company"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005189,
+    "changes_in_call": 1
+  }
+}

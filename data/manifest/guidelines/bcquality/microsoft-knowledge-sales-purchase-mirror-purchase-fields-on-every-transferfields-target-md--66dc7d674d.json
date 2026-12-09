@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "mirror purchase fields on every transferfields target",
+  "title": "Mirror custom purchase fields on every TransferFields target",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-purchase-fields-on-every-transferfields-target.md",
   "published_at": "2026-12-08T14:50:44.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:13:50.057Z",
+      "blob": "48aefcfefba6a30a3eb1f79a8f772e46090cd086",
+      "words": 283,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:13:53.811Z",
+      "path": "content/guidelines/microsoft/knowledge/sales-purchase/mirror-purchase-fields-on-every-transferfields-target.md"
     }
   },
   "input_hash": "48aefcfefba6a30a3eb1f79a8f772e46090cd086",
@@ -18,6 +28,62 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/sales-purchase/mirror-purchase-fields-on-every-transferfields-target.md"
-  }
+    "path": "microsoft/knowledge/sales-purchase/mirror-purchase-fields-on-every-transferfields-target.md",
+    "description": "Purchase posting creates posted headers with TransferFields(PurchHeader, true, true) into Purch. Rcpt. Header, Purch. Inv. Header, Purch. Cr. Memo Hdr. and Return Shipment Header. Archiving copies the header into Purchase Header Archive the same way.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "transferfields",
+      "tableextension",
+      "purchase-header",
+      "purch-inv-header",
+      "purch-rcpt-header",
+      "purch-cr-memo-hdr",
+      "return-shipment-header",
+      "purchase-header-archive",
+      "initfrompurchline",
+      "field-number"
+    ],
+    "ai_usage": null,
+    "words": 283,
+    "identifiers": [
+      "InitFromPurchLine",
+      "TransferFields"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "sales-purchase",
+      "keywords": [
+        "transferfields",
+        "tableextension",
+        "purchase-header",
+        "purch-inv-header",
+        "purch-rcpt-header",
+        "purch-cr-memo-hdr",
+        "return-shipment-header",
+        "purchase-header-archive",
+        "initfrompurchline",
+        "field-number"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Purchase posting creates posted headers with TransferFields(PurchHeader, true, true) into Purch. Rcpt. Header, Purch. Inv. Header, Purch. Cr. Memo Hdr. and Return Shipment Header. Archiving copies the header into Purchase Header Archive the same way."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "48aefcfefba6a30a3eb1f79a8f772e46090cd086"
 }
