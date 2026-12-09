@@ -6,10 +6,35 @@
   "title": "[29x] Warehouse pick fails with \"Nothing to handle\" when an earlier unshipped pick uses a non-default shipment bin-",
   "url": "https://github.com/microsoft/BCApps/pull/14701",
   "published_at": "2026-12-08T11:55:50Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:16.786Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:18:21.934Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004009
+    },
+    "linked": {
+      "at": "2026-12-09T00:18:27.498Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4"
+    },
+    "published": {
+      "at": "2026-12-09T00:18:27.505Z",
+      "path": "content/changes/bcapps/14701.md"
     }
   },
   "input_hash": "99c0f5c234eabc093a75ac370f352246dc91625a:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "29x warehouse pick fails with nothing to handle when an earlier unshipped pick uses a non default shipment bin"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ebeac2ad91b2541c147949c60de688f34ca1cf46b764025f6a638e5a83224e3d"
 }

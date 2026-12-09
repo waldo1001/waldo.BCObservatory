@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14701",
+  "number": 14701,
+  "title": "[29x] Warehouse pick fails with \"Nothing to handle\" when an earlier unshipped pick uses a non-default shipment bin-",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "warehouse"
+  ],
+  "summary": "Fixed warehouse pick failures when an earlier unshipped pick uses a non-default shipment bin at a basic warehouse location by extending the quantity calculation to recognize stock in non-default shipment bins.",
+  "key_points": [
+    "At basic warehouse locations, shipment bins lack Ship bin type and were not recognized by existing quantity calculations",
+    "When earlier picks remained unshipped in non-default bins, picked quantities were incorrectly reset to zero",
+    "Extended CalcQtyOnShipmentBins with fallback logic to find warehouse shipment lines with positive picked quantities in non-default bins",
+    "Subsequent picks no longer fail with 'Nothing to handle' when sufficient free stock is available",
+    "Uses existing CalcQtyOnBin helper and preserves item-tracking filters"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "warehouse",
+    "inventory"
+  ],
+  "quote": "Warehouse pick fails with \"Nothing to handle\" when an earlier unshipped pick uses a non-default shipment bin at a basic warehouse location",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004009,
+    "changes_in_call": 1
+  }
+}

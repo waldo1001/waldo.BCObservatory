@@ -6,10 +6,35 @@
   "title": "Align NL G/L Account omit-description field ID with W1",
   "url": "https://github.com/microsoft/BCApps/pull/14970",
   "published_at": "2026-12-08T13:33:28Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:07.433Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-09T00:18:15.061Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.00438
+    },
+    "linked": {
+      "at": "2026-12-09T00:18:15.290Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-09T00:18:15.297Z",
+      "path": "content/changes/bcapps/14970.md"
     }
   },
   "input_hash": "32acee9271878a886ac90fb2863ce7fa0b43f7d8:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "align nl g l account omit description field id with w1"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "dc96deb78a7df0e242ebed2e85d3d1009f4cb79f63d03b75260b4d1bdd6d5112"
 }

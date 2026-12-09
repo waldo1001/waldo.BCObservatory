@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry intercompany document fields to the partner document",
+  "title": "Carry intercompany document fields to the partner document",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-intercompany-document-fields-to-the-partner-document.md",
   "published_at": "2026-12-08T14:16:39.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:16.542Z",
+      "blob": "06133429118422ba7b374cd8b42da90df3c4bd5e",
+      "words": 418,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:17.552Z",
+      "path": "content/guidelines/microsoft/knowledge/finance-extensions/carry-intercompany-document-fields-to-the-partner-document.md"
     }
   },
   "input_hash": "06133429118422ba7b374cd8b42da90df3c4bd5e",
@@ -18,6 +28,73 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/finance-extensions/carry-intercompany-document-fields-to-the-partner-document.md"
-  }
+    "path": "microsoft/knowledge/finance-extensions/carry-intercompany-document-fields-to-the-partner-document.md",
+    "description": "An intercompany sales document reaches the partner's purchase document in three hops, each with its own copy mechanism. All hops are in ICInboxOutboxMgt (427).",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "intercompany",
+      "icinboxoutboxmgt",
+      "ic-outbox-sales-header",
+      "ic-inbox-purchase-header",
+      "onbeforeicinboxpurchheaderinsert",
+      "oncreatepurchdocumentonbeforepurchheadermodify",
+      "oncreatepurchlinesonbeforemodify",
+      "ic-outbox-imp-exp",
+      "transferfields"
+    ],
+    "ai_usage": null,
+    "words": 418,
+    "identifiers": [
+      "ICInboxOutboxMgt",
+      "TransferFields",
+      "OnAfterICOutBoxSalesHeaderTransferFields",
+      "OnAfterICOutBoxSalesLineInsert",
+      "OnBeforeICInboxPurchHeaderInsert",
+      "OnBeforeICInboxPurchLineInsert",
+      "OnCreatePurchDocumentOnBeforePurchHeaderModify",
+      "OnCreatePurchLinesOnBeforeModify",
+      "OnBeforeICInboxSalesHeaderInsert",
+      "OnCreateSalesDocumentOnBeforeSalesHeaderModify",
+      "OnAfterCreateSalesLines",
+      "OnInsertOutboxJnlLineOnBeforeICOutboxJnlLineInsert",
+      "OnOutboxJnlLineToInboxOnBeforeICInboxJnlLineInsert",
+      "OnCreateJournalLinesOnBeforeModify",
+      "OnCreatePurchLinesOnAfterTransferFields"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "finance-extensions",
+      "keywords": [
+        "intercompany",
+        "icinboxoutboxmgt",
+        "ic-outbox-sales-header",
+        "ic-inbox-purchase-header",
+        "onbeforeicinboxpurchheaderinsert",
+        "oncreatepurchdocumentonbeforepurchheadermodify",
+        "oncreatepurchlinesonbeforemodify",
+        "ic-outbox-imp-exp",
+        "transferfields"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "An intercompany sales document reaches the partner's purchase document in three hops, each with its own copy mechanism. All hops are in ICInboxOutboxMgt (427)."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "06133429118422ba7b374cd8b42da90df3c4bd5e"
 }

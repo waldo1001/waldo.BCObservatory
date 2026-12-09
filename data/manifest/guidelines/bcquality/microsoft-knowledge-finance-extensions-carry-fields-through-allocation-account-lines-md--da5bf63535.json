@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry fields through allocation account lines",
+  "title": "Carry fields through allocation account lines",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-fields-through-allocation-account-lines.md",
   "published_at": "2026-12-08T14:16:39.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:15.743Z",
+      "blob": "69aa1d2a2aaf88e16b101b503c6aa031622216f7",
+      "words": 357,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:16.095Z",
+      "path": "content/guidelines/microsoft/knowledge/finance-extensions/carry-fields-through-allocation-account-lines.md"
     }
   },
   "input_hash": "69aa1d2a2aaf88e16b101b503c6aa031622216f7",
@@ -18,6 +28,71 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/finance-extensions/carry-fields-through-allocation-account-lines.md"
-  }
+    "path": "microsoft/knowledge/finance-extensions/carry-fields-through-allocation-account-lines.md",
+    "description": "An allocation account line is replaced by generated lines when it is posted. \"Gen. Journal Alloc. Acc. Mgt.\" (2677) does this for journals from OnBeforeCode of Gen. Jnl.-Post Batch. \"Sales Alloc. Acc. Mgt.\" (2678) and \"Purchase Alloc. Acc. Mgt.\"",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "allocation-account",
+      "allocation-line",
+      "gen-journal-alloc-acc-mgt",
+      "sales-alloc-acc-mgt",
+      "purchase-alloc-acc-mgt",
+      "onbeforecreategeneraljournalline",
+      "onbeforecreatesalesline",
+      "onbeforecreatepurchaseline",
+      "transferfields"
+    ],
+    "ai_usage": null,
+    "words": 357,
+    "identifiers": [
+      "OnBeforeCode",
+      "OnBeforePostSalesDoc",
+      "OnBeforePostPurchaseDoc",
+      "TransferFields",
+      "CreateGLLine",
+      "CreateSalesLine",
+      "CreatePurchaseLine",
+      "OnBeforeCreateGeneralJournalLine",
+      "OnBeforeCreateSalesLine",
+      "OnBeforeCreatePurchaseLine",
+      "SystemId",
+      "AllocationLine",
+      "OnAfterPostSalesDoc"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "finance-extensions",
+      "keywords": [
+        "allocation-account",
+        "allocation-line",
+        "gen-journal-alloc-acc-mgt",
+        "sales-alloc-acc-mgt",
+        "purchase-alloc-acc-mgt",
+        "onbeforecreategeneraljournalline",
+        "onbeforecreatesalesline",
+        "onbeforecreatepurchaseline",
+        "transferfields"
+      ],
+      "bc_version": [
+        "23.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "An allocation account line is replaced by generated lines when it is posted. \"Gen. Journal Alloc. Acc. Mgt.\" (2677) does this for journals from OnBeforeCode of Gen. Jnl.-Post Batch. \"Sales Alloc. Acc. Mgt.\" (2678) and \"Purchase Alloc. Acc. Mgt.\""
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "69aa1d2a2aaf88e16b101b503c6aa031622216f7"
 }

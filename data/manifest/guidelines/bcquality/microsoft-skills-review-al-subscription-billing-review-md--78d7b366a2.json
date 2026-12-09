@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "al subscription billing review",
+  "title": "AL subscription billing review",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-subscription-billing-review.md",
   "published_at": "2026-12-08T14:28:04.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:15.318Z",
+      "blob": "7b2125aa1a0b4b0604c8d5c0124428ab5b68f721",
+      "words": 604,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:15.690Z",
+      "path": "content/guidelines/microsoft/skills/review/al-subscription-billing-review.md"
     }
   },
   "input_hash": "7b2125aa1a0b4b0604c8d5c0124428ab5b68f721",
@@ -18,6 +28,50 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/skills/review/al-subscription-billing-review.md"
-  }
+    "path": "microsoft/skills/review/al-subscription-billing-review.md",
+    "description": "Reviews AL extensions of the Subscription Billing app against BCQuality guidance.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": null,
+    "words": 604,
+    "identifiers": [
+      "OnBeforeInsertSalesLineFromContractLine",
+      "OnBeforeInsertTempBillingLine",
+      "OnAfterCreateSalesHeaderFromContract",
+      "OnAfterCreateSalesHeaderForCustomerNo",
+      "OnAfterInsertSalesLineFromBillingLine",
+      "OnBeforInsertUsageDataBilling",
+      "OnAfterCreateUsageDataBillingFromTempSubscriptionLine",
+      "OnBeforeInsertPurchaseLineFromContractLine",
+      "OnAfterCopyFromSalesSubscriptionLine",
+      "OnBeforeUpdateSubscriptionLineFromPlannedSubscriptionLine",
+      "OnAfterInsertPlannedSubscriptionLineFromSalesSubscriptionLine",
+      "OnAfterInsertSubscriptionLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": null,
+      "keywords": [],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "skill",
+      "summary": "Reviews AL extensions of the Subscription Billing app against BCQuality guidance."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7b2125aa1a0b4b0604c8d5c0124428ab5b68f721"
 }

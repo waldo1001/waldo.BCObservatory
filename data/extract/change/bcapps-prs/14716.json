@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14716",
+  "number": 14716,
+  "title": "[29x] Bug 660065 Direct transfer with \"Shipment and Receipt\" posting can't be posted when an In-Transit Code is specified",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Direct transfers with \"Shipment and Receipt\" posting now work correctly when an In-Transit Code is specified. The validation check that rejected such transfers under Location Mandatory rules has been refined to allow this scenario.",
+  "key_points": [
+    "Fixed item journal validation that blocked direct transfers when posting to an in-transit location",
+    "Added IsDirectTransferShipmentViaInTransit helper method to identify direct transfer shipments destined for in-transit locations",
+    "Validation now only rejects direct transfers when Location Mandatory is enabled and they would post to a blank transit location",
+    "Change applied across all localization layers (W1, ES, RU)"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "warehouse"
+  ],
+  "quote": "Direct transfer with Shipment and Receipt posting can't be posted when an In-Transit Code is specified",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003713,
+    "changes_in_call": 1
+  }
+}

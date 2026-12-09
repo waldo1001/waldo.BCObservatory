@@ -1,0 +1,125 @@
+---
+id: guideline/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files
+type: guideline
+title: Add custom data to payment export files through Payment Export Data
+summary: Payment export through the data exchange framework does not read Gen. Journal Line while it writes the file. The pre-mapping codeunit "Exp. Pre-Mapping Gen. Jnl."
+tier: official
+language: en
+tags:
+  - payment-export
+  - payment-export-data
+  - data-exchange
+  - exp-pre-mapping-gen-jnl
+  - onbeforeinsertpaymentexoprtdata
+  - pmt-export-mgt-gen-jnl-line
+  - payment-journal
+  - bank-file
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:18:15.542Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: cb19b70db93b616e755e9deaa583bb84aee465f0
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md
+    title: "microsoft/BCQuality: Add custom data to payment export files through Payment Export Data"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn: []
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/codeunit/1273
+      title: codeunit 1273 "Exp. Pre-Mapping Gen. Jnl."
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/1226
+      title: table 1226 "Payment Export Data"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/1206
+      title: codeunit 1206 "Pmt Export Mgt Gen. Jnl Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md
+layer: microsoft
+kind: rule
+domain: finance-extensions
+bc_version:
+  - all
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 2
+identifiers:
+  - OnBeforeInsertPmtExportDataJnlFromGenJnlLine
+  - OnBeforeInsertPaymentExoprtData
+---
+
+# Add custom data to payment export files through Payment Export Data
+
+> Payment export through the data exchange framework does not read Gen. Journal Line while it writes the file. The pre-mapping codeunit "Exp. Pre-Mapping Gen. Jnl."
+
+[Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md) · microsoft layer · finance-extensions · BC all · tier official · derived
+
+## Description
+
+Payment export through the data exchange framework does not read `Gen. Journal Line` while it writes the file. The pre-mapping codeunit `"Exp. Pre-Mapping Gen. Jnl."` (1273) first fills one `Payment Export Data` row per journal line, field by field, from the journal line, the vendor or employee, and the bank accounts. The data exchange definition's field mapping then maps columns to fields of `Payment Export Data`.
+
+Just before inserting each row, the codeunit raises `OnBeforeInsertPaymentExoprtData(var PaymentExportData; GenJournalLine; GeneralLedgerSetup)`. The event name really is misspelled ("Exoprt"). The older path in `"Pmt Export Mgt Gen. Jnl Line"` (1206) fills the same table and raises `OnBeforeInsertPmtExportDataJnlFromGenJnlLine` with the same parameters, but that event is declared `[Scope('OnPrem')]`: an extension for Business Central online cannot subscribe to it.
+
+## Best Practice
+
+Add the custom field to `Payment Export Data`, set it from the journal line in a subscriber to `OnBeforeInsertPaymentExoprtData`, and map it in the data exchange definition's field mapping like any standard column. Subscribe to `OnBeforeInsertPmtExportDataJnlFromGenJnlLine` only in an on-premises app that must also support the older path. The value usually starts on the payment journal line; see [carry vendor ledger fields to suggested payment lines](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-vendor-ledger-fields-to-suggested-payment-lines.md).
+
+Copy the publisher's event name exactly. A subscriber that "corrects" the spelling names an event that does not exist, and the app does not compile. Fixed formats with their own XMLport, such as SEPA credit transfer, do not use this mapping; check which export the bank account's setup uses before relying on it.
+
+See sample: [`add-custom-data-to-payment-export-files.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.good.al).
+
+## Anti Pattern
+
+Rewrite the exported file afterwards, or replace the whole pre-mapping codeunit with a copy to add one value. A copy stops receiving the standard fixes and bypasses the extension point that exists for exactly this.
+
+See sample: [`add-custom-data-to-payment-export-files.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.bad.al).
+
+## References
+
+- [Exp. Pre-Mapping Gen. Jnl., Payment Export Data rows and their event](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/System/DataExchange/ExpPreMappingGenJnl.Codeunit.al).
+- [Pmt Export Mgt Gen. Jnl Line, older export path](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Bank/Payment/PmtExportMgtGenJnlLine.Codeunit.al).
+- [Set up data exchange definitions](https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-data-exchange-definitions).
+
+## Examples
+
+- [Good: add-custom-data-to-payment-export-files.good.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.good.al)
+- [Bad: add-custom-data-to-payment-export-files.bad.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.bad.al)
+
+## Names
+
+- [codeunit 1273 "Exp. Pre-Mapping Gen. Jnl."](../../../../objects/codeunit/1273.md) (possibly related: a code span names it)
+- [table 1226 "Payment Export Data"](../../../../objects/table/1226.md) (possibly related: a code span names it)
+- [codeunit 1206 "Pmt Export Mgt Gen. Jnl Line"](../../../../objects/codeunit/1206.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

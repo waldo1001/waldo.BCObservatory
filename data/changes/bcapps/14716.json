@@ -1,0 +1,101 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14716,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14716",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-08T11:53:27Z",
+  "merge_commit_sha": "23941d77eb2d237982a2e4ff876a874b529fa88f",
+  "author": "MSNehaNawal",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[29x] Bug 660065 Direct transfer with \"Shipment and Receipt\" posting can't be posted when an In-Transit Code is specified",
+  "body_hash": "e967ff838fbc9f74dae6950ab0cbbef760548508d834fa56a3ee5fc14beebd55",
+  "fixes_issues": [],
+  "work_items": [
+    660065
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Inventory/Journal/ItemJnlCheckLine.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Journal/ItemJnlCheckLine.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Journal/ItemJnlCheckLine.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM/SCMDirectTransferWarehouse.Codeunit.al",
+      "status": "modified",
+      "additions": 147,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 189,
+    "deletions": 3,
+    "al": 3
+  },
+  "join": {
+    "major": "29",
+    "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+    "objects": [
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Journal/ItemJnlCheckLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/21",
+        "type": "codeunit",
+        "id": 21,
+        "name": "Item Jnl.-Check Line",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "codeunit/21"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Journal/ItemJnlCheckLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/21",
+        "type": "codeunit",
+        "id": 21,
+        "name": "Item Jnl.-Check Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/21"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/ES/BaseApp/Inventory/Journal/ItemJnlCheckLine.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

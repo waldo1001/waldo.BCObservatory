@@ -1,0 +1,81 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14660,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14660",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T11:41:17Z",
+  "merge_commit_sha": "5948ff7fee103af592c4fea79814505c0ad3b391",
+  "author": "DavidHolusa",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug 661341 - Refactor Post Preview Event Handler to improve event binding and unbiding",
+  "body_hash": "5deecf8fb1a64cad329b55e24e405e8384a11cd0ab329db4d57760651a7ee9bf",
+  "fixes_issues": [],
+  "work_items": [
+    661341
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/PostPreviewEventHandlerCZZ.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 18,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/PostPreviewHandlerCZZ.Codeunit.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 5,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 23,
+    "deletions": 23,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/PostPreviewEventHandlerCZZ.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/31069",
+        "type": "codeunit",
+        "id": 31069,
+        "name": "Post.Preview Event Handler CZZ",
+        "app": "AdvancePaymentsLocalization",
+        "cc": "cz",
+        "page": "codeunit/31069-cz"
+      },
+      {
+        "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/PostPreviewHandlerCZZ.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/31068",
+        "type": "codeunit",
+        "id": 31068,
+        "name": "Post Preview Handler CZZ",
+        "app": "AdvancePaymentsLocalization",
+        "cc": "cz",
+        "page": "codeunit/31068-cz"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "AdvancePaymentsLocalization"
+  ]
+}

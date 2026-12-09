@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry usage data values to contract invoices through usage data billing",
+  "title": "Carry usage data values to contract invoices through Usage Data Billing",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md",
   "published_at": "2026-12-08T14:28:04.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:10.329Z",
+      "blob": "5888b8c5cfaff65209a1cd1b665cd76e856b2e83",
+      "words": 616,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:10.637Z",
+      "path": "content/guidelines/microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md"
     }
   },
   "input_hash": "5888b8c5cfaff65209a1cd1b665cd76e856b2e83",
@@ -18,6 +28,70 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md"
-  }
+    "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md",
+    "description": "This example targets BC29 and later. Verify that the target Subscription Billing symbols expose OnBeforInsertUsageDataBilling before using the subscriber; it is absent in BC27.0 and BC28.0.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "subscription-billing",
+      "usage-based-billing",
+      "usage-data-import",
+      "usage-data-generic-import",
+      "usage-data-billing",
+      "onbeforinsertusagedatabilling",
+      "data-exchange-definition",
+      "onbeforeinsertsaleslinefromcontractline",
+      "usage-data-processing"
+    ],
+    "ai_usage": null,
+    "words": 616,
+    "identifiers": [
+      "OnBeforInsertUsageDataBilling",
+      "OnBeforeProcessUsageDataImport",
+      "OnAfterProcessUsageDataImport",
+      "InitFrom",
+      "TransferFields",
+      "OnBefor",
+      "OnBeforeInsertSalesLineFromContractLine",
+      "SaveDocumentValues",
+      "UsageDataGenericImportGlobal",
+      "TempBillingLine",
+      "OnBeforeInsertPurchaseLineFromContractLine",
+      "OnAfterCreateUsageDataBillingFromTempSubscriptionLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "subscription-billing",
+      "keywords": [
+        "subscription-billing",
+        "usage-based-billing",
+        "usage-data-import",
+        "usage-data-generic-import",
+        "usage-data-billing",
+        "onbeforinsertusagedatabilling",
+        "data-exchange-definition",
+        "onbeforeinsertsaleslinefromcontractline",
+        "usage-data-processing"
+      ],
+      "bc_version": [
+        "29.."
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "This example targets BC29 and later. Verify that the target Subscription Billing symbols expose OnBeforInsertUsageDataBilling before using the subscriber; it is absent in BC27.0 and BC28.0."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5888b8c5cfaff65209a1cd1b665cd76e856b2e83"
 }

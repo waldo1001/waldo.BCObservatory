@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14970",
+  "number": 14970,
+  "title": "Align NL G/L Account omit-description field ID with W1",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "The NL localization of table 15 'G/L Account' now uses field ID 70 for 'Omit Default Descr. in Jnl.' instead of the local ID 11400, aligning with the W1 definition and enabling table schema sharing during delocalization.",
+  "key_points": [
+    "Field ID changed from 11400 to 70 in NL G/L Account table",
+    "Aligns NL table with W1 definition to enable schema sharing during delocalization",
+    "Field name, type (Boolean), caption, and application behavior remain unchanged",
+    "Uses platform same-name field-ID alignment mechanism with AppSourceCop pragma",
+    "No upgrade code or ForceSync needed; existing callers use field name or FieldNo()"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00438,
+    "changes_in_call": 1
+  }
+}

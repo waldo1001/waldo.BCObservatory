@@ -6,7 +6,7 @@
   "title": "Bug 662724: Read OData test responses as UTF-8",
   "url": "https://github.com/microsoft/BCApps/pull/14983",
   "published_at": "2026-12-08T12:21:43Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -28,5 +28,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 662724 read odata test responses as utf 8"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:18:15.310Z",
+  "retry_after": null
 }

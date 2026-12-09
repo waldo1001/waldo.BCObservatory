@@ -1,0 +1,211 @@
+---
+id: guideline/microsoft/skills/review/al-subscription-billing-review
+type: guideline
+title: AL subscription billing review
+summary: Reviews AL extensions of the Subscription Billing app against BCQuality guidance.
+tier: official
+language: en
+tags:
+  - review-skill
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:18:15.580Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: 7b2125aa1a0b4b0604c8d5c0124428ab5b68f721
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-subscription-billing-review.md
+    title: "microsoft/BCQuality: AL subscription billing review"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn: []
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/table/8052
+      title: table 8052 "Customer Subscription Contract"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8062
+      title: table 8062 "Cust. Sub. Contract Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8059
+      title: table 8059 "Subscription Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8057
+      title: table 8057 "Subscription Header"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8061
+      title: table 8061 "Billing Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8064
+      title: table 8064 "Billing Line Archive"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8063
+      title: table 8063 "Vendor Subscription Contract"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/8062
+      title: codeunit 8062 "Billing Proposal"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/8060
+      title: codeunit 8060 "Create Billing Documents"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/page/8067
+      title: page 8067 "Recurring Billing"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8018
+      title: table 8018 "Usage Data Generic Import"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8006
+      title: table 8006 "Usage Data Billing"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8002
+      title: table 8002 "Planned Subscription Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/8068
+      title: table 8068 "Sales Subscription Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/profile/subscription-billing
+      title: profile "Subscription Billing"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/skills/review/al-subscription-billing-review.md
+layer: microsoft
+kind: skill
+domain: null
+bc_version:
+  - all
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 0
+identifiers:
+  - OnBeforeInsertSalesLineFromContractLine
+  - OnBeforeInsertTempBillingLine
+  - OnAfterCreateSalesHeaderFromContract
+  - OnAfterCreateSalesHeaderForCustomerNo
+  - OnAfterInsertSalesLineFromBillingLine
+  - OnBeforInsertUsageDataBilling
+  - OnAfterCreateUsageDataBillingFromTempSubscriptionLine
+  - OnBeforeInsertPurchaseLineFromContractLine
+  - OnAfterCopyFromSalesSubscriptionLine
+  - OnBeforeUpdateSubscriptionLineFromPlannedSubscriptionLine
+  - OnAfterInsertPlannedSubscriptionLineFromSalesSubscriptionLine
+  - OnAfterInsertSubscriptionLine
+---
+
+# AL subscription billing review
+
+> Reviews AL extensions of the Subscription Billing app against BCQuality guidance.
+
+[Skill on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-subscription-billing-review.md) · microsoft layer · review skill · BC all · tier official · derived
+
+Reviews AL source changes against the `subscription-billing` knowledge domain in BCQuality. This is a leaf action skill composed by `al-code-review`.
+
+## Source
+
+Use READ's **Bounded retrieval for review skills** workflow with `-Domain subscription-billing`. Consume every catalog page across enabled layers before applying this leaf's Relevance and Worklist; preserve each exact catalog path and open complete bodies only for exact paths selected by the Worklist. If the helper or prepared index is unavailable or invalid, use READ's explicit path-discovery and bounded native-read fallback.
+
+## Relevance
+
+Apply READ's frontmatter matching rules against the task context. Use the target version from `app.json` when available and `[al]` for technologies. Retain conditionally applicable files only when configured; cap resulting confidence at `medium` and name every unknown dimension in the finding message.
+
+Return `not-applicable` when the input contains none of the following: an app.json dependency on Subscription Billing (3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c), table extensions of or code using `Customer Subscription Contract`, `Cust. Sub. Contract Line`, `Subscription Line`, `Subscription Header`, `Billing Line`, `Billing Line Archive` or `Vendor Subscription Contract`, subscribers to `Billing Proposal`, `Create Billing Documents` or `Sales Documents`, or code that reads `Recurring Billing` on sales documents.
+
+## Worklist
+
+Match relevant entries against the changed objects and subscribers named in Relevance. The following targeted checks cover the reviewable `subscription-billing` articles:
+
+- A custom `Billing Line` field is copied to `Sales Line` in `OnBeforeInsertSalesLineFromContractLine` without a matching `OnBeforeInsertTempBillingLine` copy, `Billing Line` is filtered by document number inside `OnBeforeInsertSalesLineFromContractLine`, or a `Billing Line` field that the archive must show has no same-numbered field on `Billing Line Archive` — `carry-contract-line-fields-to-billing-lines-and-contract-invoices`.
+- A contract header field is carried only through `OnAfterCreateSalesHeaderFromContract` or matching field numbers with no handling of `OnAfterCreateSalesHeaderForCustomerNo`, or those subscribers call `SalesHeader.Modify` — `carry-customer-contract-header-fields-to-contract-invoices`.
+- `Modify(true)` changes dimensions, price, quantity, discount, customer or address on a recurring billing document or billing-linked line, for example in `OnAfterInsertSalesLineFromBillingLine`, or a subscriber to billing events uses `Confirm`, `Message` or pages — `contract-invoice-documents-are-locked-set-values-before-insert`.
+- For BC29+ targets with `OnBeforInsertUsageDataBilling` in the Subscription Billing symbols: a field on `Usage Data Generic Import` and `Usage Data Billing` has no copy through that event, `OnAfterCreateUsageDataBillingFromTempSubscriptionLine` assigns `Usage Data Billing` fields without `Modify`, or `OnBeforeInsertSalesLineFromContractLine` / `OnBeforeInsertPurchaseLineFromContractLine` filters `Usage Data Billing` on the new line's document number — `carry-usage-data-values-to-contract-invoices-through-usage-data-billing`. Do not recommend the unavailable publisher on older targets.
+- A renewable field on `Subscription Line` has no same-number field on `Planned Subscription Line` or no copy in `OnAfterCopyFromSalesSubscriptionLine` and `OnBeforeUpdateSubscriptionLineFromPlannedSubscriptionLine`, `Subscription Line.Modify` is called from `OnAfterInsertPlannedSubscriptionLineFromSalesSubscriptionLine`, or an `OnAfterInsertSubscriptionLine` subscriber assigns `Sales Subscription Line` fields without `Modify` — `contract-renewal-updates-subscription-lines-through-planned-lines`.
+
+Resolve layer conflicts per READ. When no subscription-billing knowledge exists, emit `no-knowledge`; when knowledge exists but no article matches the changed code, emit `completed` with no findings.
+
+## Action
+
+Evaluate every worklist article against the changed objects and the subscribers that touch the process.
+
+- Emit `major` for a subscriber that modifies posted ledger entries, that performs external side effects during posting preview, that declares a parameter the publisher does not have, or that subscribes to an event that does not exist or is not available to the app's target.
+- Emit `minor` for a missing copy path, a mismatched field number or a copy-and-modify subscriber on posted document tables.
+- Do not emit applicability-only information.
+
+Set confidence to `high` when the table extensions and subscribers involved are all visible, and `medium` when the source table extension or the target table is outside the input. Domain-scoped agent findings follow DO's precision bar and remain capped at `minor`/`medium`.
+
+Provide `suggested-code` only for a complete, local replacement. Otherwise set `suggested-code-omission-reason`.
+
+Outcome selection follows DO: `completed`, `no-knowledge`, `not-applicable`, `partial`, or `failed`.
+
+## Output
+
+Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"Subscription billing"`.
+
+## Names
+
+- [table 8052 "Customer Subscription Contract"](../../../../objects/table/8052.md) (possibly related: a code span names it)
+- [table 8062 "Cust. Sub. Contract Line"](../../../../objects/table/8062.md) (possibly related: a code span names it)
+- [table 8059 "Subscription Line"](../../../../objects/table/8059.md) (possibly related: a code span names it)
+- [table 8057 "Subscription Header"](../../../../objects/table/8057.md) (possibly related: a code span names it)
+- [table 8061 "Billing Line"](../../../../objects/table/8061.md) (possibly related: a code span names it)
+- [table 8064 "Billing Line Archive"](../../../../objects/table/8064.md) (possibly related: a code span names it)
+- [table 8063 "Vendor Subscription Contract"](../../../../objects/table/8063.md) (possibly related: a code span names it)
+- [codeunit 8062 "Billing Proposal"](../../../../objects/codeunit/8062.md) (possibly related: a code span names it)
+- [codeunit 8060 "Create Billing Documents"](../../../../objects/codeunit/8060.md) (possibly related: a code span names it)
+- [page 8067 "Recurring Billing"](../../../../objects/page/8067.md) (possibly related: a code span names it)
+- [table 8018 "Usage Data Generic Import"](../../../../objects/table/8018.md) (possibly related: a code span names it)
+- [table 8006 "Usage Data Billing"](../../../../objects/table/8006.md) (possibly related: a code span names it)
+- [table 8002 "Planned Subscription Line"](../../../../objects/table/8002.md) (possibly related: a code span names it)
+- [table 8068 "Sales Subscription Line"](../../../../objects/table/8068.md) (possibly related: a code span names it)
+- [profile "Subscription Billing"](../../../../objects/profile/subscription-billing.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

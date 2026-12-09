@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry vendor ledger fields to suggested payment lines",
+  "title": "Carry vendor ledger fields to suggested payment lines through the payment buffer",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-vendor-ledger-fields-to-suggested-payment-lines.md",
   "published_at": "2026-12-08T14:16:39.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:18.316Z",
+      "blob": "a55823c768fae61f5e54324e970c21698f94b794",
+      "words": 308,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:18.448Z",
+      "path": "content/guidelines/microsoft/knowledge/finance-extensions/carry-vendor-ledger-fields-to-suggested-payment-lines.md"
     }
   },
   "input_hash": "a55823c768fae61f5e54324e970c21698f94b794",
@@ -18,6 +28,58 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/finance-extensions/carry-vendor-ledger-fields-to-suggested-payment-lines.md"
-  }
+    "path": "microsoft/knowledge/finance-extensions/carry-vendor-ledger-fields-to-suggested-payment-lines.md",
+    "description": "Suggest Vendor Payments does not copy vendor ledger entries straight into the payment journal. For each entry it fills a temporary Vendor Payment Buffer with CopyFieldsFromVendorLedgerEntry, then creates one Gen.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "suggest-vendor-payments",
+      "payment-journal",
+      "vendor-payment-buffer",
+      "vendor-ledger-entry",
+      "copyfieldsfromvendorledgerentry",
+      "copyfieldstogenjournalline",
+      "summarize-per-vendor",
+      "payment"
+    ],
+    "ai_usage": null,
+    "words": 308,
+    "identifiers": [
+      "CopyFieldsFromVendorLedgerEntry",
+      "CopyFieldsToGenJournalLine"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "finance-extensions",
+      "keywords": [
+        "suggest-vendor-payments",
+        "payment-journal",
+        "vendor-payment-buffer",
+        "vendor-ledger-entry",
+        "copyfieldsfromvendorledgerentry",
+        "copyfieldstogenjournalline",
+        "summarize-per-vendor",
+        "payment"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Suggest Vendor Payments does not copy vendor ledger entries straight into the payment journal. For each entry it fills a temporary Vendor Payment Buffer with CopyFieldsFromVendorLedgerEntry, then creates one Gen."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a55823c768fae61f5e54324e970c21698f94b794"
 }

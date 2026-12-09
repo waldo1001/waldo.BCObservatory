@@ -6,7 +6,7 @@
   "title": "[29x][Repair item] Standard Sales Quote Word layouts rejected when reimporting an unchanged export",
   "url": "https://github.com/microsoft/BCApps/pull/14721",
   "published_at": "2026-12-08T13:03:35Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -28,5 +28,8 @@
     ],
     "community_contribution": false,
     "title_key": "29x repair item standard sales quote word layouts rejected when reimporting an unchanged export"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-09T00:18:15.327Z",
+  "retry_after": null
 }

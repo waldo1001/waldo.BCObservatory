@@ -1,0 +1,78 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14991,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14991",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-08T10:28:09Z",
+  "merge_commit_sha": "4ff7155d6a37d3ab5742395e6c12526da1449932",
+  "author": "v-praghav",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[29.x]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists",
+  "body_hash": "abba0919359a98711538a44ed13cff5087baeea0b3e124116bbe06cfa10d1e0f",
+  "fixes_issues": [],
+  "work_items": [
+    652327
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCreateSubCReturnOrder.Report.al",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcPurchSubcontTest.Codeunit.al",
+      "status": "modified",
+      "additions": 192,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcSubcontractingTest.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 215,
+    "deletions": 7,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCreateSubCReturnOrder.Report.al",
+        "status": "modified",
+        "key": "report/20502",
+        "type": "report",
+        "id": 20502,
+        "name": "Subc. Create SubCReturnOrder",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "report/20502"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

@@ -1,0 +1,193 @@
+---
+id: guideline/microsoft/skills/review/al-shopify-review
+type: guideline
+title: AL shopify review
+summary: Reviews AL extensions of the Shopify Connector app against BCQuality guidance.
+tier: official
+language: en
+tags:
+  - review-skill
+system: development
+review:
+  state: derived
+  by: null
+  at: null
+  flags: []
+generated:
+  at: "2026-12-09T00:18:15.366Z"
+  pipeline: 0.2.0
+  prompts: {}
+  input_hash: 5339ee7e975543e40a7ab7936dba966b638ee240
+evidence:
+  - kind: guideline
+    url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-shopify-review.md
+    title: "microsoft/BCQuality: AL shopify review"
+    date: "2026-12-08"
+    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    t: null
+    quote: null
+links:
+  learn: []
+  objects: []
+  features: []
+  topics: []
+  localizations: []
+  videos: []
+  posts: []
+  guidelines: []
+  changes: []
+  related:
+    - to: object/table/30118
+      title: table 30118 "Shpfy Order Header"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30119
+      title: table 30119 "Shpfy Order Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30116
+      title: table 30116 "Shpfy Order Attribute"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30149
+      title: table 30149 "Shpfy Order Line Attribute"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30129
+      title: table 30129 "Shpfy Variant"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30101
+      title: table 30101 "Shpfy Metafield"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30102
+      title: table 30102 "Shpfy Shop"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/30162
+      title: codeunit 30162 "Shpfy Order Events"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/30177
+      title: codeunit 30177 "Shpfy Product Events"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/codeunit/30115
+      title: codeunit 30115 "Shpfy Customer Events"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/30105
+      title: table 30105 "Shpfy Customer"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+repo_path: microsoft/skills/review/al-shopify-review.md
+layer: microsoft
+kind: skill
+domain: null
+bc_version:
+  - all
+technologies:
+  - al
+countries:
+  - w1
+application_area:
+  - all
+examples: 0
+identifiers:
+  - OnAfterCreateSalesHeader
+  - OnAfterCreateItemSalesLine
+  - OnAfterImportShopifyOrderHeader
+  - OnBeforeMapCustomer
+  - OnBeforeMapCompany
+  - OnAfterSetProductTitle
+  - OnBeforeFindCustomerTemplate
+  - OnAfterFindCustomerTemplate
+  - OnAfterFindMapping
+  - OnBeforeUpdateProductMetafields
+  - OnAfterFillInShopifyProductFields
+  - OnAfterFillInProductVariantData
+  - OnAfterCreateCustomer
+  - OnAfterUpdateCustomer
+  - OnAfterCreateItem
+  - OnAfterUpdateItem
+  - OnDoUpdateItemBeforeModify
+  - OnAfterInsertEvent
+  - OnBeforeFindMapping
+---
+
+# AL shopify review
+
+> Reviews AL extensions of the Shopify Connector app against BCQuality guidance.
+
+[Skill on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-shopify-review.md) · microsoft layer · review skill · BC all · tier official · derived
+
+Reviews AL source changes against the `shopify` knowledge domain in BCQuality. This is a leaf action skill composed by `al-code-review`.
+
+## Source
+
+Use READ's **Bounded retrieval for review skills** workflow with `-Domain shopify`. Consume every catalog page across enabled layers before applying this leaf's Relevance and Worklist; preserve each exact catalog path and open complete bodies only for exact paths selected by the Worklist. If the helper or prepared index is unavailable or invalid, use READ's explicit path-discovery and bounded native-read fallback.
+
+## Relevance
+
+Apply READ's frontmatter matching rules against the task context. Use the target version from `app.json` when available and `[al]` for technologies. Retain conditionally applicable files only when configured; cap resulting confidence at `medium` and name every unknown dimension in the finding message.
+
+Return `not-applicable` when the input contains none of the following: an app.json dependency on Shopify Connector (ec255f57-31d0-4ca2-b751-f2fa7c745abb), table extensions of or code using `Shpfy Order Header`, `Shpfy Order Line`, `Shpfy Order Attribute`, `Shpfy Order Line Attribute`, `Shpfy Product`, `Shpfy Variant`, `Shpfy Metafield` or `Shpfy Shop`, subscribers to `Shpfy Order Events`, `Shpfy Product Events` or `Shpfy Customer Events`, or code that reads the `Shpfy Order Id` or `Shpfy Order Line Id` fields of sales documents.
+
+## Worklist
+
+Match relevant entries against the changed objects and subscribers named in Relevance. The following targeted checks cover the reviewable `shopify` articles:
+
+- A `Sales Header` or `Sales Line` insert-event subscriber reads `Shpfy Order Id` or Shopify order data to fill a field, an `OnAfterCreateSalesHeader` or `OnAfterCreateItemSalesLine` subscriber assigns a field without calling `Modify`, or sales-document values are written from `OnAfterImportShopifyOrderHeader` — `carry-shopify-order-values-to-the-created-sales-document`.
+- A subscriber to an internal Shopify event (`OnBeforeMapCustomer`, `OnBeforeMapCompany`, `OnBeforeConvertTo...`, `OnAfterSetProductTitle`, `OnBeforeFindCustomerTemplate`, `OnAfterFindCustomerTemplate`, `OnAfterFindMapping`), a call to an internal connector codeunit from another app, or `Confirm`, `Message` or a modal page inside a Shopify event subscriber — `extend-the-shopify-connector-through-integration-events-and-public-objects`.
+- For BC28+ targets with `OnBeforeUpdateProductMetafields` in the Shopify Connector symbols: a field on `Shpfy Product` or `Shpfy Variant` filled in `OnAfterFillInShopifyProductFields` or `OnAfterFillInProductVariantData` and expected to reach Shopify, or a `Shpfy Metafield` row modified on every sync or inserted without validating its type and value — `send-custom-item-data-to-shopify-as-metafields`. Do not recommend the unavailable publisher on older targets.
+- A subscriber to `OnAfterCreateCustomer`, `OnAfterUpdateCustomer` or `OnAfterCreateItem` assigns a field on the var record but never calls `Modify`, `OnAfterUpdateItem` is the only place that sets an item field from Shopify instead of `OnDoUpdateItemBeforeModify` with `IsModifiedByEvent := true`, a `Customer` `OnAfterInsertEvent` subscriber looks up `Shpfy Customer` by `"Customer SystemId"`, or a handled `OnBeforeFindMapping` sets `"Customer SystemId"` without modifying the Shopify customer — `decide-the-master-side-before-extending-shopify-customer-and-item-sync`.
+
+Resolve layer conflicts per READ. When no shopify knowledge exists, emit `no-knowledge`; when knowledge exists but no article matches the changed code, emit `completed` with no findings.
+
+## Action
+
+Evaluate every worklist article against the changed objects and the subscribers that touch the process.
+
+- Emit `major` for a subscriber that modifies posted ledger entries, that performs external side effects during posting preview, that declares a parameter the publisher does not have, or that subscribes to an event that does not exist or is not available to the app's target.
+- Emit `minor` for a missing copy path, a mismatched field number or a copy-and-modify subscriber on posted document tables.
+- Do not emit applicability-only information.
+
+Set confidence to `high` when the table extensions and subscribers involved are all visible, and `medium` when the source table extension or the target table is outside the input. Domain-scoped agent findings follow DO's precision bar and remain capped at `minor`/`medium`.
+
+Provide `suggested-code` only for a complete, local replacement. Otherwise set `suggested-code-omission-reason`.
+
+Outcome selection follows DO: `completed`, `no-knowledge`, `not-applicable`, `partial`, or `failed`.
+
+## Output
+
+Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"Shopify"`.
+
+## Names
+
+- [table 30118 "Shpfy Order Header"](../../../../objects/table/30118.md) (possibly related: a code span names it)
+- [table 30119 "Shpfy Order Line"](../../../../objects/table/30119.md) (possibly related: a code span names it)
+- [table 30116 "Shpfy Order Attribute"](../../../../objects/table/30116.md) (possibly related: a code span names it)
+- [table 30149 "Shpfy Order Line Attribute"](../../../../objects/table/30149.md) (possibly related: a code span names it)
+- [table 30129 "Shpfy Variant"](../../../../objects/table/30129.md) (possibly related: a code span names it)
+- [table 30101 "Shpfy Metafield"](../../../../objects/table/30101.md) (possibly related: a code span names it)
+- [table 30102 "Shpfy Shop"](../../../../objects/table/30102.md) (possibly related: a code span names it)
+- [codeunit 30162 "Shpfy Order Events"](../../../../objects/codeunit/30162.md) (possibly related: a code span names it)
+- [codeunit 30177 "Shpfy Product Events"](../../../../objects/codeunit/30177.md) (possibly related: a code span names it)
+- [codeunit 30115 "Shpfy Customer Events"](../../../../objects/codeunit/30115.md) (possibly related: a code span names it)
+- [table 30105 "Shpfy Customer"](../../../../objects/table/30105.md) (possibly related: a code span names it)
+
+---
+
+From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

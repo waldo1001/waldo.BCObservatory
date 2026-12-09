@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "add custom data to payment export files",
+  "title": "Add custom data to payment export files through Payment Export Data",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md",
   "published_at": "2026-12-08T14:16:39.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:15.359Z",
+      "blob": "cb19b70db93b616e755e9deaa583bb84aee465f0",
+      "words": 325,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:15.575Z",
+      "path": "content/guidelines/microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md"
     }
   },
   "input_hash": "cb19b70db93b616e755e9deaa583bb84aee465f0",
@@ -18,6 +28,58 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md"
-  }
+    "path": "microsoft/knowledge/finance-extensions/add-custom-data-to-payment-export-files.md",
+    "description": "Payment export through the data exchange framework does not read Gen. Journal Line while it writes the file. The pre-mapping codeunit \"Exp. Pre-Mapping Gen. Jnl.\"",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "payment-export",
+      "payment-export-data",
+      "data-exchange",
+      "exp-pre-mapping-gen-jnl",
+      "onbeforeinsertpaymentexoprtdata",
+      "pmt-export-mgt-gen-jnl-line",
+      "payment-journal",
+      "bank-file"
+    ],
+    "ai_usage": null,
+    "words": 325,
+    "identifiers": [
+      "OnBeforeInsertPmtExportDataJnlFromGenJnlLine",
+      "OnBeforeInsertPaymentExoprtData"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "finance-extensions",
+      "keywords": [
+        "payment-export",
+        "payment-export-data",
+        "data-exchange",
+        "exp-pre-mapping-gen-jnl",
+        "onbeforeinsertpaymentexoprtdata",
+        "pmt-export-mgt-gen-jnl-line",
+        "payment-journal",
+        "bank-file"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Payment export through the data exchange framework does not read Gen. Journal Line while it writes the file. The pre-mapping codeunit \"Exp. Pre-Mapping Gen. Jnl.\""
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "cb19b70db93b616e755e9deaa583bb84aee465f0"
 }

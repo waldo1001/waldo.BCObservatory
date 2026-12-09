@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "carry purchase and depreciation fields to fixed asset entries",
+  "title": "Carry purchase and depreciation fields to fixed asset entries",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-purchase-and-depreciation-fields-to-fixed-asset-entries.md",
   "published_at": "2026-12-08T14:16:39.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-09T00:18:17.557Z",
+      "blob": "4809961df39ab742173a0eca3ab7ec9d1b95600f",
+      "words": 328,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-09T00:18:17.857Z",
+      "path": "content/guidelines/microsoft/knowledge/finance-extensions/carry-purchase-and-depreciation-fields-to-fixed-asset-entries.md"
     }
   },
   "input_hash": "4809961df39ab742173a0eca3ab7ec9d1b95600f",
@@ -18,6 +28,69 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/finance-extensions/carry-purchase-and-depreciation-fields-to-fixed-asset-entries.md"
-  }
+    "path": "microsoft/knowledge/finance-extensions/carry-purchase-and-depreciation-fields-to-fixed-asset-entries.md",
+    "description": "A purchase line of type Fixed Asset never posts through an FA journal. Purch. Post Invoice collects it in Invoice Posting Buffer with buffer type Fixed Asset, builds a Gen. Journal Line with CopyFromPurchHeader, CopyToGenJnlLine and then CopyToGenJnlLineFA, and posts it. Gen.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "fixed-asset",
+      "acquisition-cost",
+      "purchase-line",
+      "invoice-posting-buffer",
+      "copytogenjnllinefa",
+      "calculate-depreciation",
+      "onbeforefajnllineinsert",
+      "onbeforegenjnllineinsert",
+      "fa-ledger-entry"
+    ],
+    "ai_usage": null,
+    "words": 328,
+    "identifiers": [
+      "CopyFromPurchHeader",
+      "CopyToGenJnlLine",
+      "CopyToGenJnlLineFA",
+      "CopyFromGenJnlLine",
+      "OnAfterCopyToGenJnlLine",
+      "OnAfterCopyToGenJnlLineFA",
+      "OnAfterCopyGenJnlLineFromPurchHeader",
+      "OnAfterCopyFromGenJnlLine",
+      "OnBeforeFAJnlLineInsert",
+      "OnBeforeGenJnlLineInsert",
+      "TransferFields"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "finance-extensions",
+      "keywords": [
+        "fixed-asset",
+        "acquisition-cost",
+        "purchase-line",
+        "invoice-posting-buffer",
+        "copytogenjnllinefa",
+        "calculate-depreciation",
+        "onbeforefajnllineinsert",
+        "onbeforegenjnllineinsert",
+        "fa-ledger-entry"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A purchase line of type Fixed Asset never posts through an FA journal. Purch. Post Invoice collects it in Invoice Posting Buffer with buffer type Fixed Asset, builds a Gen. Journal Line with CopyFromPurchHeader, CopyToGenJnlLine and then CopyToGenJnlLineFA, and posts it. Gen."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4809961df39ab742173a0eca3ab7ec9d1b95600f"
 }

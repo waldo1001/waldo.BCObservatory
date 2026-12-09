@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14983,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14983",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T12:21:43Z",
+  "merge_commit_sha": "99efea042e235cca9b6de3c54dfb5d00d4462d42",
+  "author": "divyanshukapoor",
+  "author_type": "User",
+  "labels": [
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Bug 662724: Read OData test responses as UTF-8",
+  "body_hash": "e820f4d5a4d729a56187f07ca2b88c25201fa93ff845faefcc4c54c67d0c2041",
+  "fixes_issues": [],
+  "work_items": [
+    662724
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

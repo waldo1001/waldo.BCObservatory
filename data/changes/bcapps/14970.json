@@ -1,0 +1,63 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14970,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14970",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-08T13:33:28Z",
+  "merge_commit_sha": "32acee9271878a886ac90fb2863ce7fa0b43f7d8",
+  "author": "Alexander-Ya",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Align NL G/L Account omit-description field ID with W1",
+  "body_hash": "7a5f9e34f1d86aa61002c83615d00a53ae5e2d4a4c0c848217443c4264254901",
+  "fixes_issues": [],
+  "work_items": [
+    634629
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/NL/BaseApp/Finance/GeneralLedger/Account/GLAccount.Table.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 4,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 14,
+    "deletions": 4,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/NL/BaseApp/Finance/GeneralLedger/Account/GLAccount.Table.al",
+        "status": "modified",
+        "key": "table/15",
+        "type": "table",
+        "id": 15,
+        "name": "G/L Account",
+        "app": "Base Application",
+        "cc": "nl",
+        "page": "table/15"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15041",
+  "number": 15041,
+  "title": "Bug 662981: [29.x] [BCApps #13822]Fix XRechnung export truncating item name to 40 characters",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "The XRechnung export no longer truncates item names to 40 characters, allowing the full description field (up to 100 characters) to be exported for sales invoices and credit memos.",
+  "key_points": [
+    "Removed 40-character truncation from XRechnung item name export",
+    "Full description field now exported, compliant with XRechnung 3.0.2 and UBL 2.1 specifications",
+    "Added tests verifying maximum-length item names are preserved in exported documents",
+    "Applies to sales invoices, credit memos, and service documents"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004249,
+    "changes_in_call": 1
+  }
+}
