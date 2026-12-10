@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15140",
+  "number": 15140,
+  "title": "[SOA] Add Business Skills customization guide",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "A customization guide resource was added to the Sales Order Agent app to help administrators translate customization requests into Business Skills instructions with guidance on profiles, permissions, and master-data setup.",
+  "key_points": [
+    "New markdown guide explains how to customize the Sales Order Agent using Business Skills",
+    "Provides guidance on distinguishing new skills from customized copies",
+    "Includes insertion-point examples and configuration recommendations",
+    "Preserves existing review, approval, and customer-acceptance boundaries",
+    "No AL code or schema changes; guide resource only"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "sales"
+  ],
+  "quote": "Add a Guide Sales Order Agent Customization resource that explains how to translate customization requests into Business Skills instructions",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003719,
+    "changes_in_call": 1
+  }
+}

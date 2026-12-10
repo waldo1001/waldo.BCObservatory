@@ -1,28 +1,32 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-introducing-business-central-mobile-app.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app",
-  "title": "Introducing the Dynamics 365 Business Central Mobile App",
-  "blob": "0913b3e99e3049abee6ec1a70136143e9023dd61",
-  "summary": "The Business Central Mobile App provides tablet and phone interfaces for small and medium-sized business users to access data with touch-optimized design, offering portability and flexibility without replacing the web client.",
+  "title": "Business Central Mobile App Development Overview",
+  "blob": "8352b55db997ee35a4b6024022410514b7b4a93d",
+  "summary": "Overview of developing for the Business Central mobile app, covering design considerations for tablet and phone interfaces, authentication planning, and guidance on adapting pages for small screens and focused mobile tasks.",
   "systems": [
-    "development"
+    "development",
+    "platform"
   ],
   "topics": [
-    "mobile app",
-    "tablet",
-    "phone",
-    "user scenarios",
+    "mobile app development",
+    "tablet interface",
+    "phone interface",
+    "page design",
     "touch interface",
-    "role center"
+    "authentication",
+    "role centers"
   ],
   "objects": [],
   "features": [
+    "mobile app installation from App Store and Google Play",
     "tablet interface",
     "phone interface",
-    "touch design",
-    "role center",
-    "portable access",
-    "light data entry"
+    "Role Center customization for mobile",
+    "page customization for mobile scenarios",
+    "mobile authentication via Microsoft Entra",
+    "one-handed and two-handed use support",
+    "network connectivity requirement"
   ],
   "versions": [],
   "parts": 1,
@@ -31,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003194,
-      "pages_in_call": 8
+      "cost_usd": 0.003716,
+      "pages_in_call": 1
     }
   ]
 }

@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Query Overview",
+  "title": "Query Objects in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:42.597Z",
-      "blob": "78777382fb13194a8c827c43217ed3569b8be9b9",
-      "words": 566,
+      "at": "2026-12-10T00:17:14.618Z",
+      "blob": "592bec263d8b7361295de47e53b9e92c194160cb",
+      "words": 569,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:44:25.673Z",
+      "at": "2026-12-10T00:17:22.011Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.003414
+      "cost_usd": 0.004304
     },
     "summarized": {
-      "at": "2026-10-06T19:44:27.488Z",
+      "at": "2026-12-10T00:17:28.363Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:44:27.488Z",
+      "at": "2026-12-10T00:17:28.364Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:44:27.489Z",
+      "at": "2026-12-10T00:17:28.365Z",
       "page": false
     }
   },
@@ -44,17 +44,22 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-query-overview.md",
-    "description": "Description of the query object.",
-    "ms_date": "2021-04-01",
+    "description": "Choose normal or API query objects in Business Central. Learn how to filter results, read rows in AL, publish endpoints, and export data.",
+    "ms_date": "2026-12-07",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 566,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 569,
+    "identifiers": [
+      "OutStream",
+      "SourceTable",
+      "SetFilter",
+      "SetRange"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7f23d5b51791a027c5859f8e764e2f57b262ee18d29d64d6c4663032e8bb2972"
+  "output_hash": "4bfefe3eccca73b012b6174a2a58c433de057107ae992cb6eb0f48f0b3c2f119"
 }

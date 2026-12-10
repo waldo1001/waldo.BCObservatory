@@ -6,10 +6,18 @@
   "title": "Update declared permissions on Review G/L Entries pages",
   "url": "https://github.com/microsoft/BCApps/pull/15098",
   "published_at": "2026-12-09T16:33:24Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:17:17.655Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
     }
   },
   "input_hash": "a22fa837feb174e8826fbfaa1a851d5c2646f431:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "update declared permissions on review g l entries pages"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a6a1376dba0ce15bc9eed283b08600638bec90d3d116827a7932bd15bd261316"
 }

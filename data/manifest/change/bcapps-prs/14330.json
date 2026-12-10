@@ -6,10 +6,35 @@
   "title": "Bulk accept, clear and reset action messages in planning, requisition and subcontracting worksheets",
   "url": "https://github.com/microsoft/BCApps/pull/14330",
   "published_at": "2026-12-09T17:11:47Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:17:09.040Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 8,
+      "objects": 6,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-10T00:17:15.164Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004764
+    },
+    "linked": {
+      "at": "2026-12-10T00:17:15.431Z",
+      "objects": 6,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-10T00:17:15.438Z",
+      "path": "content/changes/bcapps/14330.md"
     }
   },
   "input_hash": "4812f3d8a68807d7cf01a96b07c8f20d6caf83e2:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "bulk accept clear and reset action messages in planning requisition and subcontracting worksheets"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "49e2a19d40bf08f70c50b3601e762e328654c50af92a1ff81196e691dff8b301"
 }

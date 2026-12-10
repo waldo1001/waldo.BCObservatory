@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Raising Events",
+  "title": "Raising Events in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-08T00:17:19.770Z",
-      "blob": "446f3eef6a923a1d0b98ad9ede10d3612a68c435",
-      "words": 412,
+      "at": "2026-12-10T00:17:17.395Z",
+      "blob": "5e3cddfb1bb83a8102396fbde73f5a114a145c1c",
+      "words": 405,
       "forms": 0
     },
     "extracted": {
@@ -44,20 +44,24 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-raising-events.md",
-    "description": "This article describes how to modify the application to raise an event in Dynamics 365 Business Central.",
-    "ms_date": "2021-04-01",
+    "description": "Learn how to raise events in Business Central, understand subscriber execution, and call an event publisher when a customer address is validated.",
+    "ms_date": "2026-12-07",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 412,
+    "ai_usage": "ai-assisted",
+    "words": 405,
     "identifiers": [
+      "SkipOnMissingLicense",
+      "SkipOnMissingPermission",
+      "EventSubscriber",
       "OnAddressLineChanged",
-      "OnBeforeValidate"
+      "OnBeforeValidate",
+      "OnValidate"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6b62d4f8ef98a73ccb7085c1a6b29f6da738f82b7e3303143e676c34a10dd2dc"
+  "output_hash": "5e3cddfb1bb83a8102396fbde73f5a114a145c1c"
 }

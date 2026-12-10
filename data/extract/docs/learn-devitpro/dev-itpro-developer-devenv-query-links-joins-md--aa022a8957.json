@@ -1,17 +1,19 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-query-links-joins.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins",
-  "title": "Data Item Links",
-  "blob": "a39b0adc39cb3f6dc42e10dac753f21a256b54af",
-  "summary": "Data item links and SQL join types in AL queries define how to combine records from multiple tables using DataItemLink and SqlJoinType properties, supporting inner, outer, cross, and full joins.",
+  "title": "Query Data Item Links and Joins in Business Central",
+  "blob": "725367d6fc63373603a26a6a7742324d3ec90eee",
+  "summary": "Query data item links and joins define how to combine records from multiple tables using DataItemLink and SqlJoinType properties, supporting inner joins, left/right/full outer joins, and cross joins.",
   "systems": [
-    "development"
+    "development",
+    "reporting"
   ],
   "topics": [
     "queries",
-    "data linking",
-    "sql joins",
-    "al language"
+    "joins",
+    "data items",
+    "sql",
+    "al development"
   ],
   "objects": [
     {
@@ -20,13 +22,14 @@
     }
   ],
   "features": [
-    "DataItemLink Property",
-    "SqlJoinType Property",
+    "DataItemLink property",
+    "SqlJoinType property",
     "InnerJoin",
     "LeftOuterJoin",
     "RightOuterJoin",
     "FullOuterJoin",
-    "CrossJoin"
+    "CrossJoin",
+    "nested data items"
   ],
   "versions": [],
   "parts": 1,
@@ -35,8 +38,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.006831,
-      "pages_in_call": 7
+      "cost_usd": 0.013842,
+      "pages_in_call": 1
     }
   ]
 }

@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-link-to-mobile-app",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:03:26.175Z",
+      "at": "2026-12-10T00:16:56.581Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004778
+      "cost_usd": 0.009586
     },
     "summarized": {
-      "at": "2026-10-06T19:03:26.196Z",
+      "at": "2026-12-10T00:16:56.583Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:03:26.197Z",
+      "at": "2026-12-10T00:16:56.584Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:03:26.198Z",
+      "at": "2026-12-10T00:16:56.585Z",
       "page": false
     }
   },
@@ -59,5 +59,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "29a446fc6b2b0f6b7c314db3d21aa9b27023fee7"
+  "output_hash": "bfa202b4cfbc0b462731f5b0a1a54d6199a8f9c7074c8d08d7ac522dd51f187e"
 }

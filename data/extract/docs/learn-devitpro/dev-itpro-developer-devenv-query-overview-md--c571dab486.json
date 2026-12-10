@@ -1,22 +1,22 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-query-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview",
-  "title": "Query Overview",
-  "blob": "78777382fb13194a8c827c43217ed3569b8be9b9",
-  "summary": "Queries enable retrieving and combining records from one or more tables into a single dataset and can perform calculations, aggregate data, and be exposed as OData web services.",
+  "title": "Query Objects in Business Central",
+  "blob": "592bec263d8b7361295de47e53b9e92c194160cb",
+  "summary": "Query objects retrieve and combine data from one or more tables into rows and columns, supporting normal queries for client display and analysis, and API queries for read-only web service endpoints.",
   "systems": [
     "development",
-    "platform",
-    "reporting"
+    "reporting",
+    "integration"
   ],
   "topics": [
-    "queries",
-    "query object",
-    "api query",
-    "data aggregation",
-    "odata",
+    "query objects",
+    "data retrieval",
+    "odata web services",
+    "api queries",
+    "normal queries",
     "data analysis",
-    "web services"
+    "al development"
   ],
   "objects": [
     {
@@ -25,13 +25,14 @@
     }
   ],
   "features": [
-    "normal query",
-    "API query",
-    "data analysis mode",
-    "web service",
-    "query totals",
-    "query grouping",
-    "query filtering"
+    "query types (normal and API)",
+    "data filtering with SetFilter and SetRange",
+    "aggregation (sums and averages)",
+    "grouping",
+    "analysis mode",
+    "web service exposure",
+    "xml and csv export",
+    "joining tables"
   ],
   "versions": [],
   "parts": 1,
@@ -40,8 +41,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003414,
-      "pages_in_call": 8
+      "cost_usd": 0.004304,
+      "pages_in_call": 1
     }
   ]
 }

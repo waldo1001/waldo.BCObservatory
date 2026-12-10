@@ -1,29 +1,32 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-link-to-mobile-app.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-link-to-mobile-app",
-  "title": "Linking to the Dynamics 365 Business Central App",
-  "blob": "150d29a85f830ba19aab2eb354021ec111cd8434",
-  "summary": "Creating URLs to launch the Business Central mobile app using the ms-businesscentral URI scheme with parameters for page, bookmark, filter, and profile navigation.",
+  "title": "Link to the Business Central Mobile App",
+  "blob": "29a446fc6b2b0f6b7c314db3d21aa9b27023fee7",
+  "summary": "The page documents how to construct URI links using the ms-businesscentral scheme to open the Dynamics 365 Business Central mobile app on phones or tablets, with support for specifying connections, pages, records, filters, profiles, and companies through query parameters.",
   "systems": [
-    "development",
-    "platform"
+    "platform",
+    "development"
   ],
   "topics": [
     "mobile app",
-    "uri scheme",
-    "url construction",
-    "deep linking",
-    "app navigation"
+    "uri linking",
+    "app integration",
+    "url parameters",
+    "connection paths",
+    "page context",
+    "developer documentation"
   ],
   "objects": [],
   "features": [
     "ms-businesscentral URI scheme",
-    "page parameter",
-    "bookmark parameter",
-    "filter parameter",
-    "profile parameter",
-    "company parameter",
-    "mode parameter"
+    "hostname specification",
+    "page context parameters",
+    "bookmark record identification",
+    "field filtering",
+    "profile selection",
+    "company targeting",
+    "edit/view/create modes"
   ],
   "versions": [],
   "parts": 1,
@@ -32,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004778,
-      "pages_in_call": 8
+      "cost_usd": 0.009586,
+      "pages_in_call": 1
     }
   ]
 }

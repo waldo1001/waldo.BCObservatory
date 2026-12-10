@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-using-instead-record-variables",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.476Z",
-      "blob": "2b19a2c9c8cadf60dee05de4ade628b4178c7e23",
-      "words": 246,
+      "at": "2026-12-10T00:17:14.609Z",
+      "blob": "7961e3acbcfbdd14533744f980a2c6673af1defa",
+      "words": 378,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:35.700Z",
+      "at": "2026-12-10T00:17:22.000Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 1,
-      "cost_usd": 0.006831
+      "objects": 3,
+      "cost_usd": 0.004848
     },
     "summarized": {
-      "at": "2026-10-06T19:38:43.828Z",
+      "at": "2026-12-10T00:17:22.002Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:43.829Z",
+      "at": "2026-12-10T00:17:22.004Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:43.830Z",
+      "at": "2026-12-10T00:17:22.005Z",
       "page": false
     }
   },
@@ -44,20 +44,24 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-query-using-instead-record-variables.md",
-    "description": null,
-    "ms_date": "2021-04-01",
+    "description": "Learn how to replace nested record reads with a query in Business Central while preserving filters, grouped quantities, sort order, and row limits.",
+    "ms_date": "2026-12-07",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 246,
+    "ai_usage": "ai-assisted",
+    "words": 378,
     "identifiers": [
-      "ItemLedgerEntry",
-      "OutputData"
+      "OutputData",
+      "HasGroup",
+      "DataItemLink",
+      "InnerJoin",
+      "TotalQty",
+      "OrderBy"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "9ca826835f505360d33655636a98e5f44926b26ab89bd662548e106a2dcad6cd"
+  "output_hash": "fcfe37a7c02d180fcc69ad3139babaf916398ff31887ba14701903a77436fe99"
 }

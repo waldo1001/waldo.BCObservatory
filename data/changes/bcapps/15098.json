@@ -1,0 +1,103 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15098,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15098",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T16:33:24Z",
+  "merge_commit_sha": "a22fa837feb174e8826fbfaa1a851d5c2646f431",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Update declared permissions on Review G/L Entries pages",
+  "body_hash": "e629df4aadb87dd83c10ac87cb60a97ce1f4dcc16d5eb68de20bea6ad1c24616",
+  "fixes_issues": [],
+  "work_items": [
+    663161
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ReviewGLEntries/app/src/pages/ReviewGLEntries.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ReviewGLEntries/app/src/pages/ReviewedGLEntries.Page.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ReviewGLEntries/test/app.json",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/ReviewGLEntries/test/src/ReviewGLEntriesPermTests.Codeunit.al",
+      "status": "added",
+      "additions": 98,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ReviewGLEntries/test/src/ReviewGLTestAcc.PermissionSet.al",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 116,
+    "deletions": 2,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ReviewGLEntries/app/src/pages/ReviewGLEntries.Page.al",
+        "status": "modified",
+        "key": "page/22207",
+        "type": "page",
+        "id": 22207,
+        "name": "Review G/L Entries",
+        "app": "ReviewGLEntries",
+        "cc": "w1",
+        "page": "page/22207"
+      },
+      {
+        "path": "src/Apps/W1/ReviewGLEntries/app/src/pages/ReviewedGLEntries.Page.al",
+        "status": "modified",
+        "key": "page/22208",
+        "type": "page",
+        "id": 22208,
+        "name": "Reviewed G/L Entries",
+        "app": "ReviewGLEntries",
+        "cc": "w1",
+        "page": "page/22208"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "ReviewGLEntries"
+  ]
+}

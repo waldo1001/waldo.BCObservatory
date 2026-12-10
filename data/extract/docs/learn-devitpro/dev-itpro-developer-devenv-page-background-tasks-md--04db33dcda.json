@@ -1,71 +1,49 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-page-background-tasks.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks",
-  "title": "Page Background Tasks",
-  "blob": "8db775b315e8a5e7d482d2ab3cf1cb593f5a72d1",
-  "summary": "Page Background Tasks explains how to run read-only computations and long processes asynchronously in background tasks to improve page performance and responsiveness without blocking users.",
+  "title": "Page Background Tasks in Business Central",
+  "blob": "63556375b7648f104e6f7cb04416643ae9377634",
+  "summary": "Page background tasks run read-only computations asynchronously in child sessions to improve page performance and responsiveness. This page documents how to create background task codeunits, enqueue them, handle results with completion triggers, and manage errors.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
-    "background tasks",
-    "async processing",
+    "asynchronous processing",
     "page design",
+    "background tasks",
+    "codeunits",
     "performance",
-    "child sessions",
-    "codeunits"
+    "read-only operations",
+    "error handling"
   ],
   "objects": [
     {
-      "type": "other",
-      "name": "EnqueueBackgroundTask method"
-    },
-    {
-      "type": "other",
-      "name": "GetBackgroundParameters method"
-    },
-    {
-      "type": "other",
-      "name": "SetBackgroundTaskResult method"
-    },
-    {
-      "type": "other",
-      "name": "RunPageBackgroundTask method"
-    },
-    {
-      "type": "other",
-      "name": "CancelBackgroundTask method"
-    },
-    {
-      "type": "other",
-      "name": "OnPageBackgroundTaskCompleted trigger"
-    },
-    {
-      "type": "other",
-      "name": "OnPageBackgroundTaskError trigger"
+      "type": "codeunit",
+      "name": "PBTWaitCodeunit"
     }
   ],
   "features": [
-    "Parent and child session management",
-    "Dictionary parameters for task input",
-    "Background task timeout configuration",
-    "Error level handling (Ignore, Warning, Error)",
-    "Task re-enqueuing",
-    "Conditional task cancellation",
-    "Task result handling",
-    "Performance monitoring with counters",
-    "Unit testing with TestPage.RunPageBackgroundTask"
+    "EnqueueBackgroundTask method",
+    "OnPageBackgroundTaskCompleted trigger",
+    "OnPageBackgroundTaskError trigger",
+    "GetBackgroundParameters method",
+    "SetBackgroundTaskResult method",
+    "RunPageBackgroundTask method",
+    "CancelBackgroundTask method",
+    "task timeout configuration"
   ],
-  "versions": [],
+  "versions": [
+    "version 15.2 and later"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
-      "cached": true,
-      "cost_usd": null,
-      "pages_in_call": 5
+      "cached": false,
+      "cost_usd": 0.017919,
+      "pages_in_call": 1
     }
   ]
 }

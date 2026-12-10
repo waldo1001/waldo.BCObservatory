@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Page Background Tasks",
+  "title": "Page Background Tasks in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:22.488Z",
-      "blob": "8db775b315e8a5e7d482d2ab3cf1cb593f5a72d1",
-      "words": 3297,
+      "at": "2026-12-10T00:17:01.829Z",
+      "blob": "63556375b7648f104e6f7cb04416643ae9377634",
+      "words": 3137,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T16:14:48.948Z",
+      "at": "2026-12-10T00:17:10.486Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 7,
-      "cost_usd": 0
+      "objects": 1,
+      "cost_usd": 0.017919
     },
     "summarized": {
-      "at": "2026-10-06T16:14:48.966Z",
+      "at": "2026-12-10T00:17:10.487Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T16:14:48.967Z",
+      "at": "2026-12-10T00:17:10.488Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T16:14:48.968Z",
+      "at": "2026-12-10T00:17:10.489Z",
       "page": false
     }
   },
@@ -44,34 +44,45 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-page-background-tasks.md",
-    "description": "Explains how to create page background tasks in Business Central.",
-    "ms_date": "2021-04-01",
+    "description": "Create page background tasks in Business Central to run read-only calculations, handle results and errors, and keep pages responsive.",
+    "ms_date": "2026-12-07",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 3297,
+    "ai_usage": "ai-assisted",
+    "words": 3137,
     "identifiers": [
       "OpenCompany",
-      "OnPageBackgroundCompleted",
+      "OnPageBackgroundTaskCompleted",
+      "OnPageBackgroundTaskError",
+      "RunCompletionTriggers",
+      "OnRun",
+      "OnAfterGetCurrRecord",
       "OnOpenPage",
       "OnValidate",
-      "OnAfterGetCurrRecord",
       "TaskId",
       "CodeunitId",
-      "OnPageBackgroundTaskError",
       "ErrorLevel",
-      "OnPageBackgroundTaskCompleted",
+      "ChildSessionTaskTimeout",
       "OnAfterGetRecord",
-      "OnPageBackgroundTaskComplete",
+      "TaskSchedulerMaximumConcurrentRunningTasks",
+      "EnqueueBackgroundTask",
       "ErrorCode",
       "ErrorText",
       "ErrorCallStack",
-      "IsHandled"
+      "IsHandled",
+      "TestPage",
+      "RunPageBackgroundTask",
+      "ChildSession",
+      "WebClient",
+      "ListPart",
+      "CardPart",
+      "HeadlinePart",
+      "RoleCenter"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "991977ce882cc4557eed28be13caccf358454767bde982a038762c476f2edfc4"
+  "output_hash": "708415eca6ed1687eee9f8d4069be3086bf0dc0aee805b8c5ae031770c9e8847"
 }

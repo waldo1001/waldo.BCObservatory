@@ -1,21 +1,21 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-publishing-events.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-  "title": "Publishing Events",
-  "blob": "2b7786e3c33c95d1fc0699979fcbd7c4fb2aedf6",
-  "summary": "Publishing events exposes them in the application by creating event publisher methods that declare events and make them available for subscription. Event publishers must follow specific AL requirements and can be declared in any object type.",
+  "title": "Publishing Events in AL for Business Central",
+  "blob": "e5c1e59034a492db8165a63c084cbd5e8b4e2f76",
+  "summary": "Publishing events in AL involves creating event publisher methods in codeunits, pages, or tables with IntegrationEvent or BusinessEvent attributes to make events available for subscribers. Use this to understand how to declare events, choose attribute parameters like IncludeSender and GlobalVarAccess, and implement the naming convention OnEventName for custom business or integration events.",
   "systems": [
-    "development",
-    "platform"
+    "development"
   ],
   "topics": [
     "events",
-    "event publisher",
+    "publisher",
     "integration events",
     "business events",
-    "trigger events",
     "al development",
-    "event subscription"
+    "event handling",
+    "attributes",
+    "subscribers"
   ],
   "objects": [
     {
@@ -24,21 +24,25 @@
     }
   ],
   "features": [
-    "event publisher method",
-    "integration event attribute",
-    "business event attribute",
-    "event parameters",
-    "trigger events",
-    "local event publishers"
+    "Event publisher methods",
+    "IntegrationEvent attribute",
+    "BusinessEvent attribute",
+    "IncludeSender parameter",
+    "GlobalVarAccess parameter",
+    "Isolated parameter",
+    "Trigger events",
+    "Event subscription"
   ],
-  "versions": [],
+  "versions": [
+    "runtime 9.0"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004078,
+      "cost_usd": 0.004363,
       "pages_in_call": 1
     }
   ]

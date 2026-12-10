@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Data Item Links",
+  "title": "Query Data Item Links and Joins in Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.462Z",
-      "blob": "a39b0adc39cb3f6dc42e10dac753f21a256b54af",
-      "words": 3269,
+      "at": "2026-12-10T00:17:03.436Z",
+      "blob": "725367d6fc63373603a26a6a7742324d3ec90eee",
+      "words": 3219,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:38:35.698Z",
+      "at": "2026-12-10T00:17:11.488Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.006831
+      "cost_usd": 0.013842
     },
     "summarized": {
-      "at": "2026-10-06T19:38:35.707Z",
+      "at": "2026-12-10T00:17:11.489Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:38:35.708Z",
+      "at": "2026-12-10T00:17:11.489Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:38:35.709Z",
+      "at": "2026-12-10T00:17:11.489Z",
       "page": false
     }
   },
@@ -44,23 +44,25 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-query-links-joins.md",
-    "description": "Using queries, retrieve records from one or more tables and combine the records into rows in a single dataset.",
-    "ms_date": "2021-04-01",
+    "description": "Link and join data items in Business Central AL queries, compare five join types, and understand their datasets with SQL examples.",
+    "ms_date": "2026-12-07",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 3269,
+    "ai_usage": "ai-assisted",
+    "words": 3219,
     "identifiers": [
-      "LeftOuterJoin",
       "InnerJoin",
+      "SqlJoinType",
+      "LeftOuterJoin",
+      "CrossJoin",
+      "DataItemLink",
       "RightOuterJoin",
-      "FullOuterJoin",
-      "CrossJoin"
+      "FullOuterJoin"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c8186af2397d432a8a79f3690b5d9d0dd62d0f157aaddef4679fd4f45d560856"
+  "output_hash": "bcb5fc2145b6f6ca25e7f531156a848e2a519efa3fe41ce59d0b3c671aa8b29c"
 }

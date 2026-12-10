@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "OnAfterSetupPrinters Event",
+  "title": "OnAfterSetupPrinters Event Reference",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onaftersetupprinters-event",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.430Z",
-      "blob": "b10a50f653bc2f4464980cd03f1dac10dbd76a72",
-      "words": 1230,
+      "at": "2026-12-10T00:16:59.880Z",
+      "blob": "d388156161bfd66f9d8b402b45f3d6677bbb25e7",
+      "words": 1435,
       "forms": 0
     },
     "extracted": {
@@ -44,19 +44,22 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-onaftersetupprinters-event.md",
-    "description": "Describe the OnAfterSetupPrinters Event in Business Central.",
-    "ms_date": "2021-04-01",
-    "ms_topic": "article",
+    "description": "Register printers with the OnAfterSetupPrinters event in Business Central and define valid payloads for paper trays, sizes, copies, and orientation.",
+    "ms_date": "2026-12-07",
+    "ms_topic": "reference",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1230,
+    "ai_usage": "ai-assisted",
+    "words": 1435,
     "identifiers": [
+      "OnAfterSetupPrinters",
+      "SetupPrinters",
+      "ReportManagement",
       "AutomaticFeed"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c65374d8f3e75dd1dc43e6c6185e62ddf40c6632cec23a1ae88ea4248db0e242"
+  "output_hash": "d388156161bfd66f9d8b402b45f3d6677bbb25e7"
 }

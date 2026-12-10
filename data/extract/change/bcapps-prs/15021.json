@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15021",
+  "number": 15021,
+  "title": "[Expense Agent] Do not reuse an agent without access to the current company",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent setup now validates company access when reusing an existing agent to prevent activating agents without permissions in the current company. This prevents agents from deleted or unrelated companies from being incorrectly reused.",
+  "key_points": [
+    "Stored agent references are verified to have access control for the current company before reuse",
+    "Agents without company access are not adopted, ensuring a new agent is created with proper permissions",
+    "Copy Company cleanup removes copied agent access control rows to prevent stale references",
+    "Setup wizard and agent creation logic use the same lookup for consistency",
+    "Direct access control read ensures the check reflects current company permissions within the transaction"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "finance"
+  ],
+  "quote": "Activating the Expense Agent in a company could reuse an existing Expense Agent that has no access to that company",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004352,
+    "changes_in_call": 1
+  }
+}

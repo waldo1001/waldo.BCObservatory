@@ -6,10 +6,35 @@
   "title": "[Expense Agent] Do not reuse an agent without access to the current company",
   "url": "https://github.com/microsoft/BCApps/pull/15021",
   "published_at": "2026-12-09T17:40:12Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:16:54.635Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 4,
+      "objects": 4,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:17:01.146Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004352
+    },
+    "linked": {
+      "at": "2026-12-10T00:17:01.335Z",
+      "objects": 4,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-10T00:17:01.343Z",
+      "path": "content/changes/bcapps/15021.md"
     }
   },
   "input_hash": "7e5cf90960df6f21f6c7d71964fe4d6cd340e475:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "expense agent do not reuse an agent without access to the current company"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6d7af90985e54864c0c6d0641aa553ab1cef1c694ce01673e9a5f9ed2a8121ff"
 }

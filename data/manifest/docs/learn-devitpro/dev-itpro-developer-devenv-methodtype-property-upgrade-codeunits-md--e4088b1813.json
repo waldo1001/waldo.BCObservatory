@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-methodtype-property-upgrade-codeunits",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:35:49.556Z",
+      "at": "2026-12-10T00:17:01.352Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.004543
+      "cost_usd": 0.003377
     },
     "summarized": {
-      "at": "2026-10-06T19:35:49.570Z",
+      "at": "2026-12-10T00:17:01.354Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:35:49.572Z",
+      "at": "2026-12-10T00:17:01.356Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:35:49.572Z",
+      "at": "2026-12-10T00:17:01.357Z",
       "page": false
     }
   },
@@ -63,5 +63,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "9bc583437f2498f7a51136b4b787f727da490702"
+  "output_hash": "fa03fce4066698219d350e4a5bfff808375b611efa0b38188219af2e991b83c5"
 }

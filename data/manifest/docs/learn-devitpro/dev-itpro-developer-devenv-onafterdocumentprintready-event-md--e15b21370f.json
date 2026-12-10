@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "OnAfterDocumentPrintReady Event",
+  "title": "OnAfterDocumentPrintReady Event Reference",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentprintready-event",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.425Z",
-      "blob": "eabea9189fe03fdbf440913f49e47ef6680651f2",
-      "words": 179,
+      "at": "2026-12-10T00:16:55.866Z",
+      "blob": "2e63310bceba2d54986527c9dd014fcb6dabf9d7",
+      "words": 277,
       "forms": 0
     },
     "extracted": {
@@ -44,19 +44,23 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-onafterdocumentprintready-event.md",
-    "description": "Describe the OnAfterDocumentPrintReady Event in Business Central.",
-    "ms_date": "2021-04-01",
-    "ms_topic": "article",
+    "description": "Handle the OnAfterDocumentPrintReady event in Business Central to send a PDF report to a printer and work with the report payload.",
+    "ms_date": "2026-12-07",
+    "ms_topic": "reference",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 179,
+    "ai_usage": "ai-assisted",
+    "words": 277,
     "identifiers": [
-      "OnAfterDocumentPrintReady"
+      "OnAfterDocumentPrintReady",
+      "ObjectType",
+      "ObjectId",
+      "ObjectPayload",
+      "DocumentStream"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "9e2ad73e9d872d3480e7c89f8d4ac8b00de31bf1c468626a0743e348c124834b"
+  "output_hash": "2e63310bceba2d54986527c9dd014fcb6dabf9d7"
 }

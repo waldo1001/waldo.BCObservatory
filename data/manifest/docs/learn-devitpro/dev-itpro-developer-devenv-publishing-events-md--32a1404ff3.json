@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Publishing Events",
+  "title": "Publishing Events in AL for Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-08T00:17:12.866Z",
-      "blob": "2b7786e3c33c95d1fc0699979fcbd7c4fb2aedf6",
-      "words": 746,
+      "at": "2026-12-10T00:17:03.445Z",
+      "blob": "e5c1e59034a492db8165a63c084cbd5e8b4e2f76",
+      "words": 828,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-08T00:17:39.499Z",
+      "at": "2026-12-10T00:17:12.732Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.004078
+      "cost_usd": 0.004363
     },
     "summarized": {
-      "at": "2026-12-08T00:17:39.501Z",
+      "at": "2026-12-10T00:17:12.733Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-08T00:17:39.502Z",
+      "at": "2026-12-10T00:17:12.734Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-08T00:17:39.503Z",
+      "at": "2026-12-10T00:17:12.735Z",
       "page": false
     }
   },
@@ -44,19 +44,24 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-publishing-events.md",
-    "description": "This article describes how to create an event publisher method to publish business and integration events.",
-    "ms_date": "2021-04-01",
+    "description": "Create business and integration event publishers in AL for Business Central, choose attribute values, and make events available to subscribers.",
+    "ms_date": "2026-12-07",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 746,
+    "ai_usage": "ai-assisted",
+    "words": 828,
     "identifiers": [
-      "OnAddressLineChanged"
+      "OnAddressLineChanged",
+      "SecretText",
+      "SourceTable",
+      "internalsVisibleTo",
+      "IncludeSender",
+      "GlobalVarAccess"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "79f85e2559b30e3a72768489e6d93739ca3599f27fa5db31880f48cc41fcd9ab"
+  "output_hash": "6ccac4e7ee377abb09f0b5e93b925766b329522065715aceba45e0111be4f6f7"
 }

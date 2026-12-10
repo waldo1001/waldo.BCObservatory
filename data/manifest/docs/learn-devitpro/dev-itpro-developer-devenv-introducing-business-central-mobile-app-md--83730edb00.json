@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:35:36.450Z",
+      "at": "2026-12-10T00:16:53.728Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003194
+      "cost_usd": 0.003716
     },
     "summarized": {
-      "at": "2026-10-06T19:35:36.471Z",
+      "at": "2026-12-10T00:16:53.729Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:35:36.472Z",
+      "at": "2026-12-10T00:16:53.730Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:35:36.473Z",
+      "at": "2026-12-10T00:16:53.731Z",
       "page": false
     }
   },
@@ -56,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8352b55db997ee35a4b6024022410514b7b4a93d"
+  "output_hash": "55ce8ddb3adf8db6ee490d3ae2438820211ddb61d1ae61448bfe91cc71e3320e"
 }

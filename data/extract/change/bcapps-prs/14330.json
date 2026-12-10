@@ -1,0 +1,35 @@
+{
+  "item_id": "change/bcapps-prs/14330",
+  "number": 14330,
+  "title": "Bulk accept, clear and reset action messages in planning, requisition and subcontracting worksheets",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory",
+    "assembly",
+    "manufacturing"
+  ],
+  "summary": "Planners can now bulk accept, clear, or reset action message acceptances on planning, requisition, and subcontracting worksheets instead of updating lines individually.",
+  "key_points": [
+    "New actions added: Accept All Action Messages, Clear All Acceptances, and Reset Acceptances on worksheet pages",
+    "Operations target selected lines if multiple are chosen, otherwise all lines in current view filtered by batch and user filters",
+    "Reset Acceptances restores acceptance state based on planning warnings for Planning Worksheet only",
+    "Line changes go through validation and modify logic like manual checkbox changes",
+    "Batch approval requests block changes if present, and no orders are created by these actions"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": "New actions in the Process group, next to Carry Out Action Message",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004764,
+    "changes_in_call": 1
+  }
+}
