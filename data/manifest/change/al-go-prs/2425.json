@@ -6,7 +6,7 @@
   "title": "Admin API for PTE publishing/installing for BC29 and later",
   "url": "https://github.com/microsoft/AL-Go/pull/2425",
   "published_at": "2026-12-04T08:56:36Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-05T00:13:03.967Z"
@@ -18,6 +18,23 @@
       "al": 6,
       "objects": 0,
       "unjoined": 6
+    },
+    "extracted": {
+      "at": "2026-12-10T00:16:10.316Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.0043
+    },
+    "linked": {
+      "at": "2026-12-10T00:16:11.535Z",
+      "objects": 0,
+      "unjoined": 6,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-10T00:16:11.541Z",
+      "path": "content/changes/al-go/2425.md"
     }
   },
   "input_hash": "b09b6fbdb47bbdebc60943a47441455bf02a2269:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d1673e8168723c5142faa218991985663fe6ec4fd45578afb7576239c889a1c5"
+  "output_hash": "58e5c23e891660a6859a5fd02d7ea717ceb9e1f2bc65b30e1ea3e77ca1a63c7d"
 }

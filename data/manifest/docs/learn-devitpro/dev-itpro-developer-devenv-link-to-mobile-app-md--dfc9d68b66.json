@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Linking to the Dynamics 365 Business Central App",
+  "title": "Link to the Business Central Mobile App",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-link-to-mobile-app",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:31.049Z",
-      "blob": "150d29a85f830ba19aab2eb354021ec111cd8434",
-      "words": 1140,
+      "at": "2026-12-10T00:16:41.394Z",
+      "blob": "29a446fc6b2b0f6b7c314db3d21aa9b27023fee7",
+      "words": 1507,
       "forms": 0
     },
     "extracted": {
@@ -44,17 +44,20 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-link-to-mobile-app.md",
-    "description": "Learn how you can construct a URL for starting the Dynamics 365 Business Central app on a device, such as a phone or tablet. You can then distribute this URL by e-mail or from a Web page to the users.",
-    "ms_date": "2021-04-01",
-    "ms_topic": "concept-article",
+    "description": "Learn how to construct a URL that opens the Business Central mobile app on a phone or tablet, and distribute the link to your users.",
+    "ms_date": "2026-12-07",
+    "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1140,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 1507,
+    "identifiers": [
+      "CardPart",
+      "ListPart"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "31b1e28414bb73038aa6d2ed3cd66ba0af2d5010a9872c93b2693e54f5587027"
+  "output_hash": "29a446fc6b2b0f6b7c314db3d21aa9b27023fee7"
 }

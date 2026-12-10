@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14817",
+  "number": 14817,
+  "title": "[Expense Agent] Provider-specific corporate card identification, numbering, and samples",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent corporate cards now support provider-specific identification digit lengths and internal numbering, with enhanced setup flows, sample scenarios, and navigation between providers and cards.",
+  "key_points": [
+    "Identification digits configurable per provider (4, 5, or 6 digits) with automatic ID generation when blank",
+    "Corporate card IDs generated through provider-specific number series and validated for mandatory fields",
+    "Provider-to-card navigation added with card lists opening in View mode and expense-user full names displayed",
+    "New sample scenarios in CSV and XML formats reuse existing cards and generate new IDs through provider series",
+    "Expanded table, UI, API, matching and regression test coverage"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Make Expense Agent corporate-card identification and internal numbering provider-specific, and complete the related setup, navigation, and sample flows.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.0043,
+    "changes_in_call": 6
+  }
+}

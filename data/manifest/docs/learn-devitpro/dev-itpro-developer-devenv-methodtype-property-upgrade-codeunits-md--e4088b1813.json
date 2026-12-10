@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "MethodType Property (Upgrade Codeunits)",
+  "title": "MethodType Property for Legacy Upgrade Codeunits",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-methodtype-property-upgrade-codeunits",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.781Z",
-      "blob": "01375dcc56d9afb6c7825cc7e273803c4e66d102",
-      "words": 222,
+      "at": "2026-12-10T00:16:45.316Z",
+      "blob": "9bc583437f2498f7a51136b4b787f727da490702",
+      "words": 256,
       "forms": 0
     },
     "extracted": {
@@ -44,17 +44,24 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-methodtype-property-upgrade-codeunits.md",
-    "description": "Sets the type of method in an upgrade codeunit.",
-    "ms_date": "2021-04-01",
+    "description": "Understand the five legacy upgrade function types, their historical C/AL scope, and which guidance to use for upgrading AL extensions.",
+    "ms_date": "2026-12-07",
     "ms_topic": "upgrade-and-migration-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 222,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 256,
+    "identifiers": [
+      "FunctionType",
+      "MethodType",
+      "UpgradePerCompany",
+      "UpgradePerDatabase",
+      "TableSyncSetup",
+      "CheckPrecondition"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1de0eb2a117fb7ca4a2dbf695591017733ac9790eec8e8b1ec3d3300eeff4af2"
+  "output_hash": "9bc583437f2498f7a51136b4b787f727da490702"
 }

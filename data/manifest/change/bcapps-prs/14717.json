@@ -6,7 +6,7 @@
   "title": "[29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.",
   "url": "https://github.com/microsoft/BCApps/pull/14717",
   "published_at": "2026-12-09T21:24:38Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -18,6 +18,23 @@
       "al": 13,
       "objects": 12,
       "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-10T00:16:10.310Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.0043
+    },
+    "linked": {
+      "at": "2026-12-10T00:16:10.567Z",
+      "objects": 12,
+      "unjoined": 1,
+      "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4"
+    },
+    "published": {
+      "at": "2026-12-10T00:16:10.577Z",
+      "path": "content/changes/bcapps/14717.md"
     }
   },
   "input_hash": "df528c7edb1f959e90e2135bf918a8c1a580e609:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "de9e1a55be8e2eeb922361709e948b48e4d76f66583d9da1bb88eaec73baee28"
+  "output_hash": "088a6f4cbb8b6d3d2b202fea54b90ed19a6c542326938099f70c598eb18d9e3b"
 }

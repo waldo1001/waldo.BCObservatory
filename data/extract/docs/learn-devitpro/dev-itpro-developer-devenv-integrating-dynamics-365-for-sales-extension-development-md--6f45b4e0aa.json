@@ -2,24 +2,25 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development",
   "title": "Enabling Microsoft Dataverse Tables for Extension Development",
-  "blob": "d8a90154206a8a80e54d48dc672dc74115058901",
-  "summary": "Extension development for Microsoft Dataverse integration uses TableType, ExternalName, ExternalAccess, and ExternalType properties to enable field mapping and synchronize CDS data with Business Central.",
+  "blob": "6178f6db1e45ba810ab292fcb9c19a951f96f4da",
+  "summary": "AL proxy tables enable Business Central extensions to access Microsoft Dataverse data for integration scenarios like sales data synchronization. This page documents the properties and mappings needed to create proxy tables that link AL objects to Dataverse tables and columns.",
   "systems": [
+    "integration",
     "development",
-    "integration"
+    "copilot"
   ],
   "topics": [
-    "dataverse",
-    "cds",
-    "table integration",
-    "field mapping",
-    "extensions",
-    "external tables"
+    "dataverse integration",
+    "proxy tables",
+    "al development",
+    "extension development",
+    "external data access",
+    "field mappings"
   ],
   "objects": [
     {
       "type": "table",
-      "name": "SalesIntegration"
+      "name": "Dataverse Account Example"
     }
   ],
   "features": [
@@ -27,6 +28,8 @@
     "ExternalName property",
     "ExternalAccess property",
     "ExternalType property",
+    "OptionMembers property",
+    "OptionOrdinalValues property",
     "AL Table Proxy Generator"
   ],
   "versions": [],
@@ -36,8 +39,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003194,
-      "pages_in_call": 8
+      "cost_usd": 0.004549,
+      "pages_in_call": 1
     }
   ]
 }

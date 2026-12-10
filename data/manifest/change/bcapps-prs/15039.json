@@ -6,7 +6,7 @@
   "title": "Fix service consumption undo and tracking validation test setup",
   "url": "https://github.com/microsoft/BCApps/pull/15039",
   "published_at": "2026-12-08T04:01:39Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:16:10.311Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.0043
+    },
+    "linked": {
+      "at": "2026-12-10T00:16:10.793Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-10T00:16:10.800Z",
+      "path": "content/changes/bcapps/15039.md"
     }
   },
   "input_hash": "f39fdc84f6e5fe92a5917093057777e3ed8609d2:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "196e9cc2c9655787fe84e025e6dfcb7b56a5fc6a37b46ab30b57ff6fb32a2962"
+  "output_hash": "0330612483806a67065fdd6075929114cd14513e7611abaa5af8493eeed85336"
 }

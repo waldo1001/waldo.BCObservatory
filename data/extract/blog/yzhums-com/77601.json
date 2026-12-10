@@ -1,0 +1,68 @@
+{
+  "item_id": "blog/yzhums-com/77601",
+  "url": "https://yzhums.com/77601/",
+  "title": "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?",
+  "source": "yzhums-com",
+  "published_at": "2026-12-09T00:03:14.000Z",
+  "words": 590,
+  "summary": "The 'Mark Cr. Memos as Corrections' setting in General Ledger Setup controls how credit memos are recorded in the general ledger. When enabled, credit memos are posted as negative amounts on the same side as the original transaction rather than on the opposite side, though the final account balance remains unchanged.",
+  "key_points": [
+    "When disabled, credit memos post opposite debit/credit amounts like normal corrections",
+    "When enabled, credit memos post negative amounts on the same side as original transactions",
+    "The final account balance is identical regardless of the setting; only the debit/credit representation changes",
+    "The setting affects sales and customer-related entries but not all G/L entries like direct cost entries",
+    "This is a company-level setting configured on the General Ledger Setup page"
+  ],
+  "systems": [
+    "finance",
+    "sales"
+  ],
+  "topics": [
+    "general ledger",
+    "credit memos",
+    "posting",
+    "corrections",
+    "accounting entries"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "General Ledger Setup"
+    },
+    {
+      "type": "page",
+      "name": "Sales Credit Memo"
+    }
+  ],
+  "features": [
+    "Mark Cr. Memos as Corrections",
+    "Correction field",
+    "Posting preview",
+    "Credit memo posting",
+    "Debit/Credit accounting"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "When this setting is enabled, Business Central marks credit memos as corrections when posting to the general ledger.",
+      "why_it_matters": "Explains the core function of the setting and its immediate effect on credit memo handling"
+    },
+    {
+      "text": "Instead of posting the credit memo to the opposite side, Business Central posts a negative amount on the same side as the original transaction.",
+      "why_it_matters": "Describes the key difference in how amounts are recorded when the setting is enabled versus disabled"
+    },
+    {
+      "text": "The final account balance remains the same. What changes is how the amounts are recorded in the Debit Amount and Credit Amount fields.",
+      "why_it_matters": "Clarifies that the setting only changes representation, not the actual financial outcome"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005959,
+    "posts_in_call": 1
+  }
+}

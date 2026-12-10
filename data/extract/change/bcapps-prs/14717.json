@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14717",
+  "number": 14717,
+  "title": "[29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Quote variant lines are now excluded from subscription billing totals in the Switzerland sales quote layout to fix incorrect aggregation of subscription line data.",
+  "key_points": [
+    "Added a new field to track subscription status and prevent variant lines from being included in totals",
+    "Updated sales line table across all localized versions to include the subscription line type check",
+    "Added test coverage for subscription line handling with variants in the Swiss implementation",
+    "Affects multiple regional implementations (CH, BE, ES, FI, GB, IT, NA, NO, RU, SE, APAC, W1)"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales"
+  ],
+  "quote": "Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.0043,
+    "changes_in_call": 6
+  }
+}

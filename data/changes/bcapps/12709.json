@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12709,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12709",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T21:00:41Z",
+  "merge_commit_sha": "b49d4902c69a38e2ff45842dfa050aa4f137eed1",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate DK layer file",
+  "body_hash": "73a0015dd60f2320b8ad2d92f0db38835d46cef3a5165ff5dacad83677843857",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 0,
+    "deletions": 24,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

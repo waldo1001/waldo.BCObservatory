@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12718,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12718",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T21:00:41Z",
+  "merge_commit_sha": "19b1cb6e5bafd2185aff8d91eb98e13bbcd3e2bb",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Integrations"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate NO layer file",
+  "body_hash": "05bf0351cb156347d06938e2a63fa643398974b5bd3c89fc25d8e22e7931592b",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 0,
+    "deletions": 5660,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

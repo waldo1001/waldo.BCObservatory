@@ -7,13 +7,39 @@
   "url": "https://freddysblog.com/2026/12/09/the-future-of-the-web-client/",
   "published_at": "2026-12-09T05:00:00.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:16:15.360Z",
+      "path": "vault:posts/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af.md",
+      "words": 1201
+    },
+    "extracted": {
+      "at": "2026-12-10T00:16:24.089Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.006544
+    },
+    "summarized": {
+      "at": "2026-12-10T00:16:24.091Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-10T00:16:24.092Z"
+    },
+    "published": {
+      "at": "2026-12-10T00:16:24.103Z",
+      "path": "content/posts/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af.md"
     }
   },
   "input_hash": "2026-12-09T05:00:00.000Z",
   "attempts": 0,
-  "flags": []
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "fe7aae23adda3ffecdf9522260a28d7389f69050288d8b9fd8dbd0e9348680fd"
 }

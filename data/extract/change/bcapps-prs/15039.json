@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15039",
+  "number": 15039,
+  "title": "Fix service consumption undo and tracking validation test setup",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "service"
+  ],
+  "summary": "Service consumption undo logic now properly checks line type before accessing items, and test fixtures are updated to validate item tracking correctly without expiration-date restrictions blocking validation.",
+  "key_points": [
+    "Guard item-tracking undo helper with separate line-type check since AL does not short-circuit and operations",
+    "Prevents calling Item.Get with resources, GL accounts or cost numbers during service consumption undo",
+    "Updated ItemTrackingCodeValidationErrorWhenOpenDocExists test fixtures to clear item expiration calculation first",
+    "Allows tests to reach intended validation instead of failing on expiration restrictions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "service"
+  ],
+  "quote": "Guard the item-tracking undo helper with a separate Item line-type check.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.0043,
+    "changes_in_call": 6
+  }
+}

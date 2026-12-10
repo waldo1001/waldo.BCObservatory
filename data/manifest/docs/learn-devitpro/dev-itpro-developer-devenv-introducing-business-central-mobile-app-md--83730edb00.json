@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Introducing the Dynamics 365 Business Central Mobile App",
+  "title": "Business Central Mobile App Development Overview",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.772Z",
-      "blob": "0913b3e99e3049abee6ec1a70136143e9023dd61",
-      "words": 822,
+      "at": "2026-12-10T00:16:39.846Z",
+      "blob": "8352b55db997ee35a4b6024022410514b7b4a93d",
+      "words": 786,
       "forms": 0
     },
     "extracted": {
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-introducing-business-central-mobile-app.md",
-    "description": "Learn about the Dynamics 365 Business Central Mobile App and how it can help you access data from a tablet or a phone.",
-    "ms_date": "2021-04-01",
+    "description": "Learn how to design Business Central mobile experiences for phones and tablets, choose suitable tasks, and plan page layouts and authentication.",
+    "ms_date": "2026-12-07",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 822,
+    "ai_usage": "ai-assisted",
+    "words": 786,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1d84b86fff01e5319ce4a535522775bcf6d0b23348c1e90b2267cf1c935e01ec"
+  "output_hash": "8352b55db997ee35a4b6024022410514b7b4a93d"
 }

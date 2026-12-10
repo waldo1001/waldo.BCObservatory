@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview",
   "published_at": "2026-12-09T13:42:16.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-08T00:13:45.172Z",
+      "at": "2026-12-10T00:16:20.670Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004261
+      "cost_usd": 0.004673
     },
     "summarized": {
-      "at": "2026-12-08T00:13:45.173Z",
+      "at": "2026-12-10T00:16:20.672Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-08T00:13:45.174Z",
+      "at": "2026-12-10T00:16:20.673Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-08T00:13:45.175Z",
+      "at": "2026-12-10T00:16:20.674Z",
       "page": false
     }
   },
@@ -56,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1ab9b8b79d873a20abd8f4adbdb1313dd6071f6b"
+  "output_hash": "e05b5eef3b8972cd0b15f182a1978a4b3e955a8a3bc9ea5b8efb6301dac084a9"
 }

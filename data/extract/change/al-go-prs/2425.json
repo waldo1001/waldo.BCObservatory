@@ -1,0 +1,30 @@
+{
+  "item_id": "change/al-go-prs/2425",
+  "number": 2425,
+  "title": "Admin API for PTE publishing/installing for BC29 and later",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "AL-Go now deploys per-tenant extensions using the Admin Center API for BC29 and later while maintaining backward compatibility with Automation API for older environments.",
+  "key_points": [
+    "New AdminCenterApi.psm1 module handles Admin Center API contract and authentication independently of Automation API",
+    "Deployment path auto-selects Admin API for BC29+ with successful authorization, falls back to Automation for older versions",
+    "Admin deployments use service-managed cleanup; Automation deployments retain existing unpublishOldVersions behavior",
+    "Dedicated Admin authentication context reuses existing helpers and renews tokens throughout the run",
+    "Configuration supports deploymentBaseUrl and deploymentApplicationFamily independent of BCH settings"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "platform"
+  ],
+  "quote": "Moves PTE deployment to the Admin Center API while retaining Automation API compatibility for older environments.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.0043,
+    "changes_in_call": 6
+  }
+}

@@ -7,11 +7,11 @@
   "words": 1081,
   "summary": "This post introduces a nine-part series on building AI agents for Business Central through the fictional CronusConf conference project. It explains how language models work with tools, why agents need boundaries and testing before deployment, and when to use custom agents versus built-in capabilities for specific business processes.",
   "key_points": [
-    "Models only understand language. To read live BC data or create records they need tools that the application defines, limits and validates.",
-    "Set the boundaries before adding autonomy: what the agent may read, what it may do, and what a person must approve.",
-    "Some problems need a fixed workflow with one AI step and others need an agent that picks its own tools. Knowing which one you have matters most.",
-    "Test the business outcome in BC rather than how fluent the reply sounds, keep actions traceable, and watch the cost.",
-    "Finance can start with the built-in Payables Agent and Sales Agent. A custom agent fits a different problem such as room assignment, with the organizer still in control."
+    "AI agents in BC need tools to access data and take actions; without tools, models can only understand language but cannot interact with the system",
+    "Defining boundaries first - what data agents can read, what actions they can take, what requires approval - is more important than making agents fully autonomous",
+    "Different business problems need different solutions: some need fixed workflows with one AI step, others need agents that choose tools; knowing which is valuable",
+    "Real-world testing must verify business outcomes in BC, not just whether the model sounds fluent; traceability and cost visibility matter",
+    "Built-in agents like Payables and Sales agents offer a starting point; custom agents work best for specialized problems with clear ownership"
   ],
   "systems": [
     "copilot",
@@ -62,8 +62,8 @@
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
-    "cached": false,
-    "cost_usd": 0.007695,
+    "cached": true,
+    "cost_usd": null,
     "posts_in_call": 1
   }
 }

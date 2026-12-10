@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.763Z",
-      "blob": "d8a90154206a8a80e54d48dc672dc74115058901",
-      "words": 344,
+      "at": "2026-12-10T00:16:29.051Z",
+      "blob": "6178f6db1e45ba810ab292fcb9c19a951f96f4da",
+      "words": 562,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:35:36.449Z",
+      "at": "2026-12-10T00:16:41.407Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.003194
+      "cost_usd": 0.004549
     },
     "summarized": {
-      "at": "2026-10-06T19:35:36.466Z",
+      "at": "2026-12-10T00:16:41.409Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:35:36.467Z",
+      "at": "2026-12-10T00:16:41.410Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:35:36.468Z",
+      "at": "2026-12-10T00:16:41.411Z",
       "page": false
     }
   },
@@ -44,21 +44,26 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development.md",
-    "description": "This topic explains how to enable Microsoft Dataverse tables for the extension development process.",
-    "ms_date": "2021-04-01",
+    "description": "Learn how to map Microsoft Dataverse tables and columns to AL proxy tables, set external field properties, and distinguish access from synchronization.",
+    "ms_date": "2026-12-07",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 344,
+    "ai_usage": "ai-assisted",
+    "words": 562,
     "identifiers": [
+      "OptionMembers",
+      "ExternalType",
       "TableType",
-      "SalesIntegration",
-      "ExternalName"
+      "ExternalName",
+      "ExternalAccess",
+      "AccountId",
+      "ModifiedOn",
+      "AccountCategoryCode"
     ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "9dd23fdfab973ebbece58eaa6f37406a8d81ac5caa2e1482769e00c7b043a9c1"
+  "output_hash": "ddbf7dc3418f5bfd7dfdfc0b9b939bfe51fe9ec51582c853514ca85f583a25ce"
 }

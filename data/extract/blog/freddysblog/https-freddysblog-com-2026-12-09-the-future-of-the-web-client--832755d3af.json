@@ -1,0 +1,64 @@
+{
+  "item_id": "blog/freddysblog/https://freddysblog.com/2026/12/09/the-future-of-the-web-client",
+  "url": "https://freddysblog.com/2026/12/09/the-future-of-the-web-client/",
+  "title": "The future of the Web Client",
+  "source": "freddysblog",
+  "published_at": "2026-12-09T05:00:00.000Z",
+  "words": 1201,
+  "summary": "The Web Client will remain the specialist's tool for rare and complex tasks while automation, agents, and small apps take over repetitive and focused work. Rather than a UI refresh, the platform should evolve to support tasks moving out of the Web Client toward agentic ERP and specialized solutions.",
+  "key_points": [
+    "Web Client architecture has remained unchanged for 20+ years, with pages described by developers and shown across multiple frontends",
+    "Tasks are shifting from Web Client to automation (repetitive, structured), agents (repetitive but variable), and small apps (frequent, focused work)",
+    "Future Web Client becomes a specialist tool for rare, complex work like posting group setup and troubleshooting",
+    "Apps and agents can serve different scopes: butler (one person), steward (colleagues), or gardener (public users)",
+    "Partners should guide customers on which tasks to automate, delegate to agents, or build specialized apps for"
+  ],
+  "systems": [
+    "copilot",
+    "platform",
+    "development"
+  ],
+  "topics": [
+    "web client",
+    "automation",
+    "agents",
+    "agentic erp",
+    "ui design",
+    "specialized apps",
+    "task distribution"
+  ],
+  "objects": [],
+  "features": [
+    "Role Centers",
+    "Page personalization",
+    "Role-tailored experience",
+    "Mobile clients",
+    "Agents",
+    "Automation workflows",
+    "Specialized apps"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Pages are described, not drawn. The developer declares the fields, groups, parts and actions, and the client decides how to show them.",
+      "why_it_matters": "Explains the foundational Web Client architecture that enables single-page definitions across multiple frontends"
+    },
+    {
+      "text": "With the price of developing apps coming down, this will change as well. People would rather have something specialized than something generalized.",
+      "why_it_matters": "Signals a shift away from generalized solutions toward specialized, purpose-built tools for specific use cases"
+    },
+    {
+      "text": "What is left in the Web Client is the rare and complex stuff: setting up posting groups, specialist accounting operations and complex troubleshooting.",
+      "why_it_matters": "Defines the future role of the Web Client as a specialist tool for edge cases rather than daily transactional work"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006544,
+    "posts_in_call": 1
+  }
+}
