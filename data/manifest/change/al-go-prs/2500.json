@@ -6,10 +6,18 @@
   "title": "Update default BCQuality content to v1.11",
   "url": "https://github.com/microsoft/AL-Go/pull/2500",
   "published_at": "2026-12-09T10:45:04Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:20.433Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 2,
+      "objects": 0,
+      "unjoined": 2
     }
   },
   "input_hash": "fb2ab1718b1918283f68dd551bd2087b504be27b:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "update default bcquality content to v1 11"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "db39ab366f70836109c00058f21f2af102ca819d267339e67636b01b1dd04d2a"
 }

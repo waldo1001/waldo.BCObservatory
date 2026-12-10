@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "540b9d005fc61ad35db5640110fa051dbe9d8143:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 2273,
@@ -26,5 +26,7 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "improve file handling in update al go system files"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-10T02:20:00.540Z"
 }

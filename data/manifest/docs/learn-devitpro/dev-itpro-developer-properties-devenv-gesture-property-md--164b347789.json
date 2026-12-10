@@ -3,18 +3,18 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Gesture property",
+  "title": "Gesture Property for Touch Actions in AL",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/properties/devenv-gesture-property",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-07T18:13:29.930Z",
-      "blob": "fb69e9bdc7fbb7b7450564f7c9486889a395b588",
+      "at": "2026-12-10T00:17:35.569Z",
+      "blob": "1015e5dbf59c15bfff6892f28033910e6c42e686",
       "words": 238,
       "forms": 0
     }
@@ -25,7 +25,7 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/properties/devenv-gesture-property.md",
-    "description": "Specifies a gesture that runs the action on a device with a touch interface, such as the phone client.",
+    "description": "Learn about the Gesture property in AL, which specifies a gesture that runs a page action on a device with a touch interface, such as a phone.",
     "ms_date": "2026-10-01",
     "ms_topic": "reference",
     "search_form": [],
@@ -39,5 +39,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "fb69e9bdc7fbb7b7450564f7c9486889a395b588"
+  "output_hash": "1015e5dbf59c15bfff6892f28033910e6c42e686"
 }

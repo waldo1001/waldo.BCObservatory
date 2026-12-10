@@ -6,7 +6,7 @@
   "title": "Prepare BCQuality v1.11 content release",
   "url": "https://github.com/microsoft/BCQuality/pull/313",
   "published_at": "2026-12-09T09:16:07Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -26,5 +26,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "prepare bcquality v1 11 content release"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-10T00:20:26.652Z",
+  "retry_after": null
 }

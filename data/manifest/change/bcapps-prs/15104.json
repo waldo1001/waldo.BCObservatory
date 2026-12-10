@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "db4921543eaf32f4b8f9c64a6faf186d857d9730:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15104,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "make the quality management outbound transfer test number series deterministic"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-10T02:18:55.516Z"
 }

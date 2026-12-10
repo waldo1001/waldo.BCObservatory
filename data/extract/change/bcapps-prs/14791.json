@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14791",
+  "number": 14791,
+  "title": "Fix leap-year February proration in service contract invoices",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "service"
+  ],
+  "summary": "Service contract invoices now correctly prorate February fees when periods span across leap years by calculating month lengths individually rather than using the period start date for all months.",
+  "key_points": [
+    "Fixed calculation of partial month proratio in service contracts that crossed leap-year February boundaries",
+    "Changed GetDateExpression to be called for each month in the loop instead of once at the period start",
+    "Resolves invoice line amount discrepancies (38.31 vs 39.68) for contracts running Feb 2027 to Feb 2028",
+    "Added three new tests to cover leap-year February scenarios in prepaid service contracts",
+    "One-line change to production code with verified CI test success"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "service"
+  ],
+  "quote": "Each partial month is now prorated by its own rule, regardless of where the period starts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004438,
+    "changes_in_call": 1
+  }
+}

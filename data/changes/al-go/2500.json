@@ -1,0 +1,82 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2500,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2500",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-09T10:45:04Z",
+  "merge_commit_sha": "fb2ab1718b1918283f68dd551bd2087b504be27b",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Update default BCQuality content to v1.11",
+  "body_hash": "9703bb3fdca990adca80b35f923d4a422e28701e66e107fb000744c78cf409e3",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/.Modules/ReadSettings.psm1",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/.Modules/settings.schema.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "Scenarios/settings.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "Tests/SetupBCQuality.Action.Test.ps1",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 9,
+    "deletions": 3,
+    "al": 2
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/.Modules/ReadSettings.psm1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/.Modules/settings.schema.json",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

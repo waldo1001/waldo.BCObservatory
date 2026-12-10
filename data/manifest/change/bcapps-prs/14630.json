@@ -6,7 +6,7 @@
   "title": "Run only affected test apps in pull request builds",
   "url": "https://github.com/microsoft/BCApps/pull/14630",
   "published_at": "2026-12-09T07:49:06Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -32,5 +32,8 @@
     ],
     "community_contribution": true,
     "title_key": "run only affected test apps in pull request builds"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-10T00:20:27.491Z",
+  "retry_after": null
 }

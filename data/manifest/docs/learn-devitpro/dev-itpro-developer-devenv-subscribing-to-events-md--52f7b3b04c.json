@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-subscribing-to-events",
   "published_at": "2026-12-09T09:14:18.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:39.866Z",
-      "blob": "61ec2e7497d726208daa99e73e026104f93cb740",
-      "words": 1014,
+      "at": "2026-12-10T00:17:30.833Z",
+      "blob": "98b1d23014302176804d59e15c7a272f1aa35a00",
+      "words": 1013,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T19:36:13.389Z",
+      "at": "2026-12-10T00:18:03.068Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.003685
+      "objects": 3,
+      "cost_usd": 0.00515
     },
     "summarized": {
-      "at": "2026-10-06T19:36:24.404Z",
+      "at": "2026-12-10T00:18:03.069Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:36:24.405Z",
+      "at": "2026-12-10T00:18:03.070Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:36:24.406Z",
+      "at": "2026-12-10T00:18:03.070Z",
       "page": false
     }
   },
@@ -50,7 +50,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1014,
+    "words": 1013,
     "identifiers": [
       "XMLPort",
       "OnAfterValidateEvent",
@@ -62,5 +62,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "db8f101cc049cb4334e50b4611c1bdab7506cd64b4f0ef4300de4d0192fac688"
+  "output_hash": "2c432e49d23d2e5966ae102cc05bcc8f48abedffd2706d952dc8f95135416594"
 }

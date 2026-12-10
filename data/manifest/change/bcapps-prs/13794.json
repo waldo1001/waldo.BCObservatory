@@ -6,10 +6,18 @@
   "title": "Fix buyer VAT country handling in electronic document exports",
   "url": "https://github.com/microsoft/BCApps/pull/13794",
   "published_at": "2026-12-09T10:06:40Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:25.697Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
     }
   },
   "input_hash": "6efd0efd71c77bb874a753aba1e3ad7ca814d979:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "fix buyer vat country handling in electronic document exports"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "14ed02427f97befa1218c76f265fb818b86e17884d1fab41c7b75c68cf34377e"
 }

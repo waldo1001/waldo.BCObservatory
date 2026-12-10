@@ -6,10 +6,18 @@
   "title": "[MAIN]-Bug 662978 Deleting an item with Cost is Adjusted  No fails with some information on the page is not up-to-date",
   "url": "https://github.com/microsoft/BCApps/pull/15115",
   "published_at": "2026-12-09T11:26:00Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:19.315Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 8,
+      "objects": 8,
+      "unjoined": 0
     }
   },
   "input_hash": "ecd4db5906e284d6b1e5198e2f9ea869a79c4d6b:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 662978 deleting an item with cost is adjusted no fails with some information on the page is not up to date"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6058ebfc4a09b5797b4938e313873e92b441068eb5e366ee9f401f6592ec23f0"
 }

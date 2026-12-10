@@ -1,0 +1,68 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2492,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2492",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-09T12:02:35Z",
+  "merge_commit_sha": "23ab9ca7d1a7c799e86001b084321e2c01b49d74",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Update signing tool and log its exit code",
+  "body_hash": "8a8f3b86f9d9d6868538cce775779feb9e4a321e67a31465f0d929fbff3c7728",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/Environment.Packages.proj",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/Sign/Sign.psm1",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "docs"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 10,
+    "deletions": 5,
+    "al": 2
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/Environment.Packages.proj",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/Sign/Sign.psm1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

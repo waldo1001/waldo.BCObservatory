@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14834",
+  "number": 14834,
+  "title": "Inventory: Run Checks logs every item with residual cost for zero inventory",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Cost Adjmt. Signals now correctly logs items with residual cost and zero inventory without duplicate-key errors, and includes items that have only residual expected cost.",
+  "key_points": [
+    "Fixed duplicate-key error when multiple items have zero inventory and residual cost",
+    "Second check now independently filters for items with only residual expected cost",
+    "Dictionary keys made unique per item using caption plus sequence number",
+    "Logged details properly truncated to fit in action message field as valid JSON",
+    "Added comprehensive regression tests covering multiple residual cost scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004243,
+    "changes_in_call": 1
+  }
+}

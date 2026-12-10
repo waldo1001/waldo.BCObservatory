@@ -6,14 +6,22 @@
   "title": "[master][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor",
   "url": "https://github.com/microsoft/BCApps/pull/14510",
   "published_at": "2026-12-08T14:44:39Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:29.389Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "4301ccc4c768f1432eea11fdfeb77136c8ccd2cb:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14510,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "master subcontracting cannot delete an unposted receipt invoice while wip remains at the subcontractor"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-09T02:15:44.663Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d3314baebaa7cff94da06099f9cf15a52b24dad3c149772f6e4c24b21d8fe73d"
 }

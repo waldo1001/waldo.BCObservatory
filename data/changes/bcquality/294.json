@@ -1,0 +1,670 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 294,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/294",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-08T14:28:05Z",
+  "merge_commit_sha": "4ba7b9ae46c91c32c2db5b42cac534bef9c66f4e",
+  "author": "demiliani",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Add AL guidance for Service, Subscription Billing and Shopify",
+  "body_hash": "d27f67954cb58f6e3ff82c2687014281524b9f6cff479f36ef84fdb366e9c272",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": ".github/scripts/Test-SkillIndex.ps1",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "docs/using-bcquality.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "evaluation/articles/service/carry-service-fields-to-service-and-warranty-ledger-entries.json",
+      "status": "added",
+      "additions": 6,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/service/carry-service-item-fields-through-service-item-lines-and-posting.json",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/service/mirror-service-fields-and-follow-up-after-service-posting.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/shopify/carry-shopify-order-values-to-the-created-sales-document.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/shopify/send-custom-item-data-to-shopify-as-metafields.json",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.json",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "evaluation/articles/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/sales-purchase/choose-the-after-posting-hook-per-posting-routine.md",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/carry-service-fields-to-service-and-warranty-ledger-entries.bad.al",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/carry-service-fields-to-service-and-warranty-ledger-entries.good.al",
+      "status": "added",
+      "additions": 29,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/carry-service-fields-to-service-and-warranty-ledger-entries.md",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.bad.al",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.good.al",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.md",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.bad.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.good.al",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.md",
+      "status": "added",
+      "additions": 35,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.bad.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.good.al",
+      "status": "added",
+      "additions": 59,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.md",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.bad.al",
+      "status": "added",
+      "additions": 18,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.good.al",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.md",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.bad.al",
+      "status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.good.al",
+      "status": "added",
+      "additions": 71,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.md",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.bad.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.good.al",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.md",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.bad.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.good.al",
+      "status": "added",
+      "additions": 53,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.md",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.bad.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.good.al",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.md",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.bad.al",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.good.al",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.md",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.bad.al",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.good.al",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.bad.al",
+      "status": "added",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.good.al",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.md",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.bad.al",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.good.al",
+      "status": "added",
+      "additions": 67,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.md",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-code-review.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-service-review.md",
+      "status": "added",
+      "additions": 58,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-shopify-review.md",
+      "status": "added",
+      "additions": 56,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-subscription-billing-review.md",
+      "status": "added",
+      "additions": 57,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 59,
+    "additions": 1755,
+    "deletions": 0,
+    "al": 44
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/sales-purchase/choose-the-after-posting-hook-per-posting-routine.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/carry-service-fields-to-service-and-warranty-ledger-entries.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/carry-service-fields-to-service-and-warranty-ledger-entries.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/carry-service-fields-to-service-and-warranty-ledger-entries.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/service/service-contract-invoices-are-built-from-contract-service-ledger-entries.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/carry-shopify-order-values-to-the-created-sales-document.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/extend-the-shopify-connector-through-integration-events-and-public-objects.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/shopify/send-custom-item-data-to-shopify-as-metafields.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-contract-line-fields-to-billing-lines-and-contract-invoices.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-customer-contract-header-fields-to-contract-invoices.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/contract-renewal-updates-subscription-lines-through-planned-lines.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-code-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-service-review.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-shopify-review.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-subscription-billing-review.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

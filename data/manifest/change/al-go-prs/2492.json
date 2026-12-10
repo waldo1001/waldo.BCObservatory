@@ -6,10 +6,35 @@
   "title": "Update signing tool and log its exit code",
   "url": "https://github.com/microsoft/AL-Go/pull/2492",
   "published_at": "2026-12-09T12:02:35Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:17.974Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 0,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-10T00:20:25.457Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003777
+    },
+    "linked": {
+      "at": "2026-12-10T00:20:25.459Z",
+      "objects": 0,
+      "unjoined": 2,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-10T00:20:25.464Z",
+      "path": "content/changes/al-go/2492.md"
     }
   },
   "input_hash": "23ab9ca7d1a7c799e86001b084321e2c01b49d74:c1",
@@ -26,5 +51,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "update signing tool and log its exit code"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0aeac65857fd03131f77be56eb77191a35e395ffad7e34e048466223bade63a8"
 }

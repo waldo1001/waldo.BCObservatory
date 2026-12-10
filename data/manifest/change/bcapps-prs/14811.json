@@ -6,10 +6,35 @@
   "title": "[main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with \"The sum of setup, move and wait time exceeds the available time in the period\" when Queue Time is set and Schedule Manually is enabled",
   "url": "https://github.com/microsoft/BCApps/pull/14811",
   "published_at": "2026-12-09T15:34:51Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:18:23.834Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:18:36.992Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00319
+    },
+    "linked": {
+      "at": "2026-12-10T00:18:37.213Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-10T00:18:37.220Z",
+      "path": "content/changes/bcapps/14811.md"
     }
   },
   "input_hash": "2d0b151d7b8233574574efb586fbc84889818d21:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "manufacturing changing starting date time on a prod order routing line fails with the sum of setup move and wait time exceeds the available time in the period when queue time is set and schedule manually is enabled"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9f0db5db739dd886345d5294fcd6cada10518c7d653d3f837ad5b040090b4382"
 }

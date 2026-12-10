@@ -1,25 +1,21 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-raising-events.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events",
-  "title": "Raising Events",
-  "blob": "446f3eef6a923a1d0b98ad9ede10d3612a68c435",
-  "summary": "Raising Events explains how to modify applications to raise published events by calling event publisher methods, so that event subscriber methods can react. When a publisher method is called, all subscribed event subscribers run sequentially in no particular order.",
+  "title": "Raising Events in Business Central",
+  "blob": "5e3cddfb1bb83a8102396fbde73f5a114a145c1c",
+  "summary": "Raising events in Business Central involves calling publisher procedures that declare events. Subscribers run one at a time with no guaranteed order and can be skipped based on license or permission requirements.",
   "systems": [
     "development",
     "platform"
   ],
   "topics": [
     "events",
-    "event publisher",
-    "event subscriber",
-    "al code",
-    "application customization"
+    "publishers",
+    "subscribers",
+    "al development",
+    "event handling"
   ],
   "objects": [
-    {
-      "type": "other",
-      "name": "pageextension 50100 MyCustomerExt"
-    },
     {
       "type": "codeunit",
       "name": "MyPublishers"
@@ -30,11 +26,13 @@
     }
   ],
   "features": [
-    "event publisher methods",
-    "event subscriber methods",
-    "event raising",
-    "IntelliSense support",
-    "trigger modification"
+    "publisher procedures",
+    "event subscribers",
+    "EventSubscriber attribute",
+    "SkipOnMissingLicense",
+    "SkipOnMissingPermission",
+    "isolated events",
+    "event binding"
   ],
   "versions": [],
   "parts": 1,
@@ -43,7 +41,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00801,
+      "cost_usd": 0.003806,
       "pages_in_call": 1
     }
   ]

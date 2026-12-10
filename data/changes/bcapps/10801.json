@@ -1,0 +1,75 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 10801,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/10801",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T11:03:36Z",
+  "merge_commit_sha": "cdcfb4efe7b41b50602fb9bc2fbbf4a0caf7e01b",
+  "author": "caesarsit",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "AL: Apps (W1)",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "[Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page \"Extend Contract",
+  "body_hash": "3c975388eb6ed50cbf188024b515f74a0ee96e14b3f5631b432e7ffb932cf9b2",
+  "fixes_issues": [
+    10629
+  ],
+  "work_items": [
+    656751
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subscription Billing/App/Customer Contracts/Pages/ExtendContract.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 2,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subscription Billing/App/Customer Contracts/Pages/ExtendContract.Page.al",
+        "status": "modified",
+        "key": "page/8002",
+        "type": "page",
+        "id": 8002,
+        "name": "Extend Contract",
+        "app": "Subscription Billing",
+        "cc": "w1",
+        "page": "page/8002"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Subscription Billing"
+  ],
+  "issues": [
+    {
+      "number": 10629,
+      "title": "[Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page \"Extend Contract\"",
+      "state": "closed"
+    }
+  ]
+}

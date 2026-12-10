@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2492",
+  "number": 2492,
+  "title": "Update signing tool and log its exit code",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "The signing tool used in AL-Go is updated to version 0.9.1-beta.26552.4 with new artifact-signing command options to avoid deprecation warnings, and the tool's exit code is now logged for better diagnostics.",
+  "key_points": [
+    "Signing tool upgraded from an earlier version to 0.9.1-beta.26552.4",
+    "New artifact-signing command and options replace previous signing approach",
+    "Exit code from the signing tool is now logged for troubleshooting",
+    "Addresses Trusted Signing deprecation notice in the tool",
+    "No changes to AL-Go settings or failure handling"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003777,
+    "changes_in_call": 1
+  }
+}

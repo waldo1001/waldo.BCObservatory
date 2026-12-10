@@ -1,0 +1,37 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2446,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2446",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-09T13:28:32Z",
+  "merge_commit_sha": "e424a39f3015870f95841f0ef708ece68f7a11c1",
+  "author": "mazhelez",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Add top-level token permissions to issue workflows",
+  "body_hash": "2ab239cafc70efe0c512b69a77c8623f29c250041fed882fb193d28517040922",
+  "fixes_issues": [
+    2009
+  ],
+  "work_items": [],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 3,
+    "additions": 22,
+    "deletions": 3,
+    "al": 0
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

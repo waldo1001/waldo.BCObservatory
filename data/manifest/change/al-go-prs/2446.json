@@ -6,7 +6,7 @@
   "title": "Add top-level token permissions to issue workflows",
   "url": "https://github.com/microsoft/AL-Go/pull/2446",
   "published_at": "2026-12-09T13:28:32Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -26,5 +26,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "add top level token permissions to issue workflows"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-10T00:19:22.664Z",
+  "retry_after": null
 }

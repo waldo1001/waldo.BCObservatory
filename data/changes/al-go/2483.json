@@ -1,0 +1,146 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2483,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2483",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-09T08:29:19Z",
+  "merge_commit_sha": "1d518d97b613d54359b0f78ad75e8608931d5d83",
+  "author": "spetersenms",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Isolate build resources and cleanup on shared Docker hosts",
+  "body_hash": "ac17b9c027ac270c850a2894b338958eb8eebda5ec08cb6b451c02c83a329087",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/.Modules/settings.schema.json",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/AL-Go-Helper.ps1",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/CompileApps/Compile.ps1",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/PipelineCleanup/PipelineCleanup.ps1",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/RunPipeline/RunPipeline.ps1",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "Scenarios/SelfHostedGitHubRunner.md",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "Scenarios/settings.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "Tests/BuildResourceLifecycle.Test.ps1",
+      "status": "added",
+      "additions": 245,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "Tests/BuildResources.Test.ps1",
+      "status": "added",
+      "additions": 67,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "Tests/PipelineCleanup.Action.Test.ps1",
+      "status": "modified",
+      "additions": 121,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "Tests/RunPipeline.Action.Test.ps1",
+      "status": "modified",
+      "additions": 82,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "additions": 628,
+    "deletions": 20,
+    "al": 5
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/.Modules/settings.schema.json",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/AL-Go-Helper.ps1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/CompileApps/Compile.ps1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/PipelineCleanup/PipelineCleanup.ps1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/RunPipeline/RunPipeline.ps1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

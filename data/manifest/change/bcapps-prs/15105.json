@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "8a6e6fb7c4ca21ef92741f86c31afa4ee9baf7f5:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15105,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "bug 662975 expense agent bugbash use lost receipt instead of no receipt"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-10T02:18:03.071Z"
 }

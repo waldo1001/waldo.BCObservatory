@@ -6,14 +6,22 @@
   "title": "Add AL review guidance for inventory and warehouse flows",
   "url": "https://github.com/microsoft/BCQuality/pull/295",
   "published_at": "2026-12-08T14:37:19Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:30.798Z",
+      "change_class": "code",
+      "files": 106,
+      "al": 80,
+      "objects": 0,
+      "unjoined": 80
     }
   },
   "input_hash": "b83b09ddaa2abcc28538b0946585d840f9e07e3d:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 295,
@@ -27,6 +35,7 @@
     "community_contribution": false,
     "title_key": "add al review guidance for inventory and warehouse flows"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-09T02:16:17.798Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8b84392dba11be80694a1489afbe9a6b268600c4985c080f398fc95095fe58b2"
 }

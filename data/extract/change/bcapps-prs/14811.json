@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14811",
+  "number": 14811,
+  "title": "[main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with \"The sum of setup, move and wait time exceeds the available time in the period\" when Queue Time is set and Schedule Manually is enabled",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Fixed an error that occurred when changing the starting date-time of a production order routing line if queue time was set and manual scheduling was enabled. Queue time is now properly excluded from manual scheduling calculations.",
+  "key_points": [
+    "Queue time no longer applies within manual scheduling windows that could make setup and run time exceed available time",
+    "Manually defined operation boundaries are preserved during recalculation",
+    "Regression tests added for work-center and mixed-center routing scenarios",
+    "Special test case for zero queue time included"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "Exclude queue time from manual scheduling calculations and preserve the manually defined boundaries.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00319,
+    "changes_in_call": 1
+  }
+}

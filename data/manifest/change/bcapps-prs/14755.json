@@ -6,10 +6,18 @@
   "title": "[Main] [All-e][BCApps Uptake][ES] Four allocation-account prices-including-VAT tests calculate unexpected amounts",
   "url": "https://github.com/microsoft/BCApps/pull/14755",
   "published_at": "2026-12-09T06:40:06Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:20:28.300Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 2,
+      "objects": 1,
+      "unjoined": 1
     }
   },
   "input_hash": "98da6af171030741704e7978b8ec5d63b4df0015:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "all e bcapps uptake es four allocation account prices including vat tests calculate unexpected amounts"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ecc42d17bb2f5b0f3fd9db8c7bde555fc6c58998db7637bbdea04482443b0a9f"
 }

@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14811,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14811",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T15:34:51Z",
+  "merge_commit_sha": "2d0b151d7b8233574574efb586fbc84889818d21",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with \"The sum of setup, move and wait time exceeds the available time in the period\" when Queue Time is set and Schedule Manually is enabled",
+  "body_hash": "148c8432c5ee7515f882a542c6b0267aae7a7d3577b90c6b9e750369b2b93e67",
+  "fixes_issues": [],
+  "work_items": [
+    661819
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Routing/CalculateRoutingLine.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Manufacturing/SCMManufacturingRoutings.Codeunit.al",
+      "status": "modified",
+      "additions": 322,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 332,
+    "deletions": 8,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Routing/CalculateRoutingLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/99000774",
+        "type": "codeunit",
+        "id": 99000774,
+        "name": "Calculate Routing Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/99000774"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

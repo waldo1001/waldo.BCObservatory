@@ -6,7 +6,7 @@
   "title": "microsoft/BCApps releases/29.x (BC29)",
   "url": "https://github.com/microsoft/BCApps/tree/releases/29.x",
   "published_at": null,
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -17,8 +17,8 @@
       "branch": "releases/29.x"
     },
     "extracted": {
-      "at": "2026-12-09T00:18:10.309Z",
-      "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+      "at": "2026-12-10T00:20:17.369Z",
+      "commit": "df528c7edb1f959e90e2135bf918a8c1a580e609",
       "w1_objects": 9478,
       "app_objects": 7095,
       "files": 9578,
@@ -162,5 +162,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e71f6110c73b6af831d7ac8f99fc7996bdbb56db202d47bb861c35da5a65eabf"
+  "output_hash": "df528c7edb1f959e90e2135bf918a8c1a580e609"
 }

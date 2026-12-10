@@ -2,26 +2,42 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-subscribing-to-events.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-subscribing-to-events",
   "title": "Subscribing to events",
-  "blob": "61ec2e7497d726208daa99e73e026104f93cb740",
-  "summary": "Subscribing to Events describes how to create event subscriber methods using the EventSubscriber attribute to listen for and handle events published by business, integration, and trigger event publishers.",
+  "blob": "98b1d23014302176804d59e15c7a272f1aa35a00",
+  "summary": "Subscribing to events involves creating event subscriber methods that listen for and handle events raised by event publishers. Event subscribers respond to published events (business, integration, or trigger events) by executing defined business logic.",
   "systems": [
     "development"
   ],
   "topics": [
-    "events",
     "event subscribers",
-    "eventsubscriber attribute",
-    "business events",
-    "trigger events"
+    "event handling",
+    "event publishers",
+    "al development",
+    "trigger events",
+    "business logic"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "MySubscribers"
+    },
+    {
+      "type": "codeunit",
+      "name": "MyPublishers"
+    },
+    {
+      "type": "page",
+      "name": "Customer Card"
+    }
+  ],
   "features": [
-    "event subscriber methods",
     "EventSubscriber attribute",
     "EventSubscriberInstance property",
-    "trigger events",
+    "event subscriber methods",
+    "database trigger events",
+    "page trigger events",
     "business events",
-    "event handling"
+    "integration events",
+    "event publisher parameter navigation"
   ],
   "versions": [
     "2023 release wave 1"
@@ -32,8 +48,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003685,
-      "pages_in_call": 8
+      "cost_usd": 0.00515,
+      "pages_in_call": 1
     }
   ]
 }
