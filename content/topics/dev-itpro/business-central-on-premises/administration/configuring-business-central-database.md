@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,7 +76,8 @@ links:
   topics:
     - topic/dev-itpro/business-central-on-premises/administration
   localizations: []
-  videos: []
+  videos:
+    - video/HixajKEd-A4
   posts:
     - post/demiliani-com/12820
     - post/yzhums-com/69079
@@ -91,7 +92,7 @@ children: []
 coverage:
   learn: 6
   code: 3
-  video: 0
+  video: 1
   blog: 2
   guideline: 0
 bc_forms:
@@ -165,6 +166,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central on-premises and SQL Server 2025.](../../../../posts/demiliani-com/12820.md) (community post): "SQL Server 2025 Standard Edition raises limits to 32 CPU cores and 256 GB RAM"
 - [Information sharing: SQL Server 2025 is now GA – Business Central to Support it in 2026 Release Wave 1 (BC28)](../../../../posts/yzhums-com/69079.md) (community post): "Business Central 2026 release wave 1 (BC28) will support SQL Server 2025"
+- [What's new: Match Production Database Configuration (2026 release wave 2)](../../../../videos/HixajKEd-A4.md) (video): "sandbox configuration; production database matching; admin center; environment management"
 
 ## Business Central pages and reports
 

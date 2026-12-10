@@ -1,25 +1,26 @@
 {
   "week": "2026-W50",
-  "input_hash": "fa6426a314e2ccca920870065cf3d7c4d0f52fed1be35cfb348c9ad8852c6433",
-  "text": "Most of the week's 32 merged pull requests changed behaviour, and none were marked breaking. In German e-documents, #15041 stops XRechnung export from cutting item names at 40 characters, and #13733 adds the original invoice reference (BT-25) to XRechnung and ZUGFeRD credit memos. #14872 lets partner extensions override customer identifier validation in both formats. #14860 adds Danish SAF-T Financial 2.1 alongside 1.0, selected through the SAF-T Version field. Several fixes touch inventory and warehouse: #14994 corrects reservation entry numbering for consumption journal tracking, #14716 allows direct transfers with an In-Transit Code, #14701 fixes warehouse picks that fail with non-default shipment bins, #14803 fixes Adjust Cost rounding on output entries and #14639 fixes Item Journal approval links. Subcontracting gets #14991, #14897 and #14890. Reporting changes include #14996 for Trial Balance by Period dimension filters, #14684 for the Czech cash document report and #14660 for Czech posting preview binding. Other fixes cover Job bill-to blocked checks (#12296), Shopify payment terms (#13678) and subscription billing deferral signs (#12494). #14818 turns off IC Partner Code indexes for tenants without IC partners. #14915 marks unused Expense Agent settings pending obsolete. AL-Go #2485 and #2460 improve test dependency detection and release note encoding.",
-  "changes": 32,
+  "input_hash": "f4bcf74270d002696bb36e6da475dd1a6baffeefb2678aaf74cc19b425acd7b9",
+  "text": "Of the week's 51 merged pull requests, most are behaviour-changing fixes, and none is flagged breaking. In InterCompany, #15137 limits IC Partner index changes to SaaS to avoid permission errors on-premises, and #14818 turns off IC Partner Code indexes in companies without IC partners, queuing a rebuild when the first partner is inserted. #15098 narrows the declared permissions on the Review G/L Entries pages, so users now need their own read access to G/L Entry. In manufacturing and inventory, fixes cover routing start times with queue time (#14811), consumption journal tracking (#14994, #14981), warehouse picks from non-default shipment bins (#14701), direct transfers with an In-Transit Code (#14716), residual cost logging (#14834) and backdated standard cost revaluation (#14677). Subcontracting fixes are #14991, #14918, #14897 and #14890. Bulk handling of action messages arrives in #14330. For e-documents and reporting, #14860 adds Danish SAF-T 2.1, #14826 backports Norwegian SAF-T to 29.x, and #13733 adds original invoice references to XRechnung and ZUGFeRD credit memos. #15041 stops XRechnung item name truncation. Expense Agent gets #14817, #15021 and #14915, which marks unused settings pending obsolete. AL-Go changes are #2492, #2485 and #2460. Other fixes cover leap-year service contract proration (#14791), subscription billing deferral signs (#12494) and Trial Balance by Period (Excel) filters (#14996); the rest include localization fixes, refactors and BCQuality documentation corrections.",
+  "changes": 51,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.038416,
-  "at": "2026-12-09T00:12:45.088Z",
+  "cost_usd": 0.055638,
+  "at": "2026-12-10T00:15:07.672Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-09T01:03:50.795Z",
-    "verdict": "approve",
+    "at": "2026-12-10T01:06:43.199Z",
+    "verdict": "fix",
     "issues": [
-      "#14872 is not flagged as a behaviour change. The paragraph doesn't say it is, but it sits among the behaviour fixes, which could mislead a reader.",
-      "#14660 fixes event binding in the Czech advance payment posting preview, so it is not really a reporting change.",
-      "#14818 says the IC Partner Code indexes are turned off in companies with no IC partners, not tenants. It also says adding the first IC partner queues the indexes to be rebuilt, which the paragraph leaves out.",
-      "Minor: the paragraph leaves out several behaviour changes, including #13900, #14882, #14804 and #14784. That is acceptable in a summary."
+      "The closing sentence calls the remaining pull requests smaller localization fixes, refactors and BCQuality documentation corrections. Several remaining W1 changes that alter behaviour don't fit that: #14791 (leap-year service contract proration), #12494 (subscription billing deferral signs), #14996 (Trial Balance by Period Excel filters), #13678 (Shopify payment terms), #14639, #14608, #14803 and #13551.",
+      "#14818: an upgrade step turns the indexes off, and inserting the first IC partner queues a rebuild for the next maintenance window. Saying the indexes are off 'until the first partner is inserted' is imprecise.",
+      "Minor: the paragraph doesn't say that no pull request this week is flagged breaking."
     ],
-    "input_hash": "fa6426a314e2ccca920870065cf3d7c4d0f52fed1be35cfb348c9ad8852c6433",
-    "cost_usd": 0.091976,
-    "applied": [],
+    "input_hash": "f4bcf74270d002696bb36e6da475dd1a6baffeefb2678aaf74cc19b425acd7b9",
+    "cost_usd": 0.174332,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14677",
+  "input_hash": "d8e576b0066c4c070357be080b030702476d3beda4e867b7a9238b3d2ffa3871",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:05:57.645Z",
+  "issues": [
+    "The summary gets the bug wrong. The transferred quantity was already counted; what was missing was the existing cost of the transfer entries. The fix filters Transfer entries by Posting Date so their cost is included."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028154,
+    "changes_in_call": 2
+  }
+}

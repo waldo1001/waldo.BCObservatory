@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -157,6 +157,7 @@ links:
     - video/oFG9gBkd2NU
   posts:
     - post/demiliani-com/15935
+    - post/demiliani-com/17653
   guidelines: []
   changes:
     - change/bcapps/10408
@@ -174,7 +175,7 @@ coverage:
   learn: 16
   code: 0
   video: 2
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: f2775e8972cfc70743070e264192dc1ce538505db6e68fedc8c2bce0d391ad5d
@@ -237,6 +238,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../changes/bcapps/14802.md) (code change): "Changes affect Expense Agent's validation workflow"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs from Copilot processing geography"
+- [Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.](../../posts/demiliani-com/17653.md) (community post): "large catalogs with auto-discovery fail as both security and decision-making surfaces"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"
 - [What's New: Enhancements to Chat with Copilot (2025 release wave 2)](../../videos/oFG9gBkd2NU.md) (video): "Copilot Safety and Data Handling"
 

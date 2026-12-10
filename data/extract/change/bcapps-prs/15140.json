@@ -9,10 +9,10 @@
   "summary": "A customization guide resource was added to the Sales Order Agent app to help administrators translate customization requests into Business Skills instructions with guidance on profiles, permissions, and master-data setup.",
   "key_points": [
     "New markdown guide explains how to customize the Sales Order Agent using Business Skills",
-    "Provides guidance on distinguishing new skills from customized copies",
-    "Includes insertion-point examples and configuration recommendations",
-    "Preserves existing review, approval, and customer-acceptance boundaries",
-    "No AL code or schema changes; guide resource only"
+    "Explains when to create a new skill versus a customized copy",
+    "Includes insertion-point guidance and examples plus profile, permission and master-data setup",
+    "Keeps existing review, approval and customer-acceptance boundaries; gives guidance only, no automatic configuration",
+    "Small one-line change in the SOA Setup codeunit alongside the new resource"
   ],
   "change_kind": "feature",
   "behavior_change": false,

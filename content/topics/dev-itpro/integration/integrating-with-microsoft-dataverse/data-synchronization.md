@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.909Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,10 +136,11 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-dataverse
     - topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization/dataverse-api
   localizations: []
-  videos:
-    - video/-q8Gm7u7R2A
+  videos: []
   posts:
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-missing-sales-invoices-in-the-api--9b9a0831d9
     - post/yzhums-com/63916
+    - post/yzhums-com/71914
   guidelines: []
   changes:
     - change/bcapps/14470
@@ -154,8 +155,8 @@ children:
 coverage:
   learn: 15
   code: 1
-  video: 1
-  blog: 1
+  video: 0
+  blog: 3
   guideline: 0
 bc_forms:
   - 7214
@@ -225,8 +226,9 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#14470 [Master Data Management] Bug bash fixes for cross-environment synchronization](../../../../changes/bcapps/14470.md) (code change): "Master Data Management cross-environment synchronization received security fixes"
-- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Integration table mappings can be customized and extended for both standard and custom Dataverse tables."
-- [What's New: Business Central Integration with Dataverse (2024 release wave 1)](../../../../videos/-q8Gm7u7R2A.md) (video): "Data Sync Overview; Virtual Tables; Data Change Events"
+- [D365 Business Central: How to Fix Missing Sales Invoices in the API](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-missing-sales-invoices-in-the-api--9b9a0831d9.md) (community post): "data synchronization; troubleshooting; job queue"
+- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Standard Dataverse connector uses scheduled job queue entries"
+- [Business Central 2026 release wave 1 (BC28): Map new Dataverse fields (New and custom Dataverse tables are readily available for mapping from the lookup on Integration Table column)](../../../../posts/yzhums-com/71914.md) (community post): "New fields added to Dataverse can now be mapped through the Integration Table Mappings page"
 
 ## Business Central pages and reports
 

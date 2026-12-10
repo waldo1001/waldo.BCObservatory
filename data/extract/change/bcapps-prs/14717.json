@@ -8,10 +8,10 @@
   ],
   "summary": "Quote variant lines are now excluded from subscription billing totals in the Switzerland sales quote layout to fix incorrect aggregation of subscription line data.",
   "key_points": [
-    "Added a new field to track subscription status and prevent variant lines from being included in totals",
-    "Updated sales line table across all localized versions to include the subscription line type check",
-    "Added test coverage for subscription line handling with variants in the Swiss implementation",
-    "Affects multiple regional implementations (CH, BE, ES, FI, GB, IT, NA, NO, RU, SE, APAC, W1)"
+    "Quote variant lines no longer count toward subscription totals on the Sales Quote for Subscription Billing layout",
+    "Sales Line table updated in W1 and all localized layers (APAC, BE, CH, ES, FI, GB, IT, NA, NO, RU, SE)",
+    "Sales Subscription Line table in Subscription Billing adjusted",
+    "Tests added in Subscription Billing and in the Swiss local tests"
   ],
   "change_kind": "fix",
   "behavior_change": true,

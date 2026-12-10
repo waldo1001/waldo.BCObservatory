@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/deployment/business-central-mobile-app",
-  "input_hash": "7049dfe3a764da28dbfd221ca8f1c8238b35f7260b0908aca8cdeb4ddb1e7c2c",
-  "summary": "The Business Central mobile app section for on-premises deployments covers what the app is, how to install it on iOS, Android and Windows devices, how to use HTTPS and certificates, and how to troubleshoot common problems. It answers setup, security and error-resolution questions.",
-  "overview": "The Business Central mobile app gives tablet and phone users a touch-optimized interface to their data. It suits portable access and light data entry, and it does not replace the web client. The section covers the on-premises case, where the web server must be configured for the app to connect.\n\nStart with the introduction page to see what the app offers. Then use the installation page, which covers iOS, Android and the Windows 10 app, SSL configuration and navsettings.json setup. The HTTPS and certificates page explains secure connections. The troubleshooting page covers problems found after setup.",
+  "input_hash": "66cf0040fc691abeed53a84421db09a9f0281220d642d693c9edc074de4bcd74",
+  "summary": "The Business Central mobile app section for on-premises deployments covers installing the app on iOS, Android, and Windows devices, using HTTPS and certificates, and troubleshooting. It also gives development guidance for tablet and phone interfaces. It answers setup, security, and problem-solving questions.",
+  "overview": "This section explains how to deploy and support the Business Central mobile app against an on-premises installation. It covers installing the app on iOS, Android, and Windows devices, the web server settings that are required, and secure connections with HTTPS and certificates.\n\nThe development overview describes how to design for tablet and phone interfaces, plan authentication through Microsoft Entra, and adapt pages and Role Centers for small screens and focused mobile tasks. A separate troubleshooting page covers common on-premises problems.\n\nStart with the installation page to get devices connected. Then review the HTTPS and certificates page before moving to production. Use the troubleshooting page when something fails, and the development overview when you tailor pages for mobile.",
   "key_points": [
-    "The app offers tablet and phone interfaces with touch design and a role center, aimed at portable access and light data entry.",
-    "It does not replace the web client.",
-    "Installation for on-premises deployments is described for iOS, Android and Windows 10 devices.",
-    "On-premises installation needs web server configuration, including SSL configuration and navsettings.json setup.",
-    "The installation page mentions 2021 release wave 1 and 2 (versions 18 and 19).",
-    "HTTPS and certificates secure the connection. Self-signed certificates are recommended only for testing, never for production.",
-    "Troubleshooting covers icon font loading, device date configuration issues and client type errors."
+    "The install page covers iOS, Android, and Windows 10 apps for on-premises deployments.",
+    "Web server setup needs SSL configuration and navsettings.json settings.",
+    "The install guidance mentions 2021 release wave 1 and 2, and versions 18 and 19.",
+    "The mobile app supports HTTPS and security certificates for secure connections.",
+    "Self-signed certificates are recommended only for testing, never for production.",
+    "Troubleshooting covers icon font loading, device date configuration, and client type errors.",
+    "Development guidance covers tablet and phone interfaces, and customizing pages and Role Centers for mobile.",
+    "Mobile authentication is planned through Microsoft Entra."
   ],
   "members_used": 4,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-07T02:08:34.773Z",
+  "at": "2026-12-10T01:07:48.013Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.009819
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T02:26:27.874Z",
-    "verdict": "approve",
-    "issues": [
-      "The key point matching release waves to versions 18 and 19 is correct (2021 release wave 1 is version 18, wave 2 is version 19), but the page metadata only lists the four values. It never pairs them or says what part they play on the page, and the point is of limited use to an agent.",
-      "The overview says the troubleshooting page covers 'problems found after setup'. That is a mild inference: the source only says it helps resolve issues when using the app on-premises.",
-      "The overview leaves out that the app is aimed at small and medium-sized business users. That is acceptable, just less complete."
-    ],
-    "input_hash": "7049dfe3a764da28dbfd221ca8f1c8238b35f7260b0908aca8cdeb4ddb1e7c2c",
-    "cost_usd": 0.029967200000000003
+    "cost_usd": 0.010699
   }
 }

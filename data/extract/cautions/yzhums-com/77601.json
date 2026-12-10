@@ -1,0 +1,26 @@
+{
+  "item_id": "blog/yzhums-com/77601",
+  "page_id": "post/yzhums-com/77601",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "Correction flag does not affect how inventory reconciled with general ledger.",
+      "objects": [
+        {
+          "type": "table",
+          "name": "General Ledger Setup"
+        }
+      ],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004421,
+    "posts_in_call": 4
+  }
+}

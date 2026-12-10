@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14918",
+  "input_hash": "51439d355c9ee98f0ca31fb413d43ac2f2fd96b1741b90fd35d703dc63dc9cb0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.180Z",
+  "issues": [
+    "The PR description belongs to a different change (extended text copied to corrective credit memos). Only the title and changed files support the page.",
+    "The key points about item availability assessment and visibility of returnable items are not supported by anything given."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024347,
+    "changes_in_call": 6
+  }
+}

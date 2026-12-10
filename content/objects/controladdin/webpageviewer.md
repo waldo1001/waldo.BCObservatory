@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:56:55.093Z"
+  at: "2026-12-10T00:59:00.937Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1958e3b7cd6ed5773a0bbfa143714d92b98ed996ad4ea209266d3cb91abdefaf
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/ControlAddIns/src/WebPageViewer.ControlAddin.al
+    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/System%20Application/App/ControlAddIns/src/WebPageViewer.ControlAddin.al
     title: src/System Application/App/ControlAddIns/src/WebPageViewer.ControlAddin.al (releases/29.x)
     date: null
-    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
+    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
     t: null
     quote: null
 links:
@@ -80,7 +80,7 @@ relations:
 
 > Control add-in "WebPageViewer" in System Application (System.Integration). 11 public procedures. Introduced in BC24, still in BC30.
 
-System Application · System.Integration · BC24-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/ControlAddIns/src/WebPageViewer.ControlAddin.al) · facts from BC29
+System Application · System.Integration · BC24-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/System%20Application/App/ControlAddIns/src/WebPageViewer.ControlAddin.al) · facts from BC29
 
 ## Procedures
 

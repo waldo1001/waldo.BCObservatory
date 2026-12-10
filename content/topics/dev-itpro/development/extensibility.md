@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/extensibility
 type: topic
 title: Extensibility
-summary: "Extensibility in Business Central AL development: how extensions add to or change base application behavior without modifying base code. It answers questions about extending tables, pages, reports, enums and permission sets, using events, requesting extensibility points, building client add-ins, embedding Power BI, and working with System Application modules."
+summary: "Extensibility in Business Central AL development: extending tables, pages, reports, enums, permission sets and code flows, using events, building client add-ins, embedding Power BI, working with System Application modules, and requesting missing extensibility points. It answers how to extend base behavior without changing base code."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: eb7bce2ef8eae096f3ed45e7cfb258ae70fa67b1e4d75647462e1c0a334b3812
+  input_hash: 88c86da826e60aa611dabc676e88027e04bc826e0788b53b6ee93766afce9016
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-example
@@ -251,15 +251,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events
-    title: Publishing Events
-    date: "2021-04-01"
+    title: Publishing Events in AL for Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events
-    title: Raising Events
-    date: "2021-04-01"
+    title: Raising Events in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -371,28 +371,28 @@ narrative: generated
 
 # Extensibility
 
-> Extensibility in Business Central AL development: how extensions add to or change base application behavior without modifying base code. It answers questions about extending tables, pages, reports, enums and permission sets, using events, requesting extensibility points, building client add-ins, embedding Power BI, and working with System Application modules.
+> Extensibility in Business Central AL development: extending tables, pages, reports, enums, permission sets and code flows, using events, building client add-ins, embedding Power BI, working with System Application modules, and requesting missing extensibility points. It answers how to extend base behavior without changing base code.
 
 Path: [Development](../development.md) > Extensibility · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Extensibility covers the ways AL developers add to Business Central without changing base code. The overview page introduces the main options: extending tables, pages, reports, code flows, enumerations, application areas and the security model. It gives examples such as item charges, pricing, data archiving and document sharing.
+Extensibility covers the ways an AL developer adds to Business Central without modifying base code. The overview page introduces what can be extended: tables, pages, reports, code flows, enumerations, application areas and the security model. It gives examples such as item charges, pricing, data archiving and document sharing. The extension objects page then details the object types, including table, page, report, permission set and profile extensions, and extensible enums (runtime 14.0).
 
-The Extension Objects Overview page explains the object-level approach: adding fields, actions, layouts and other properties to existing tables, pages, reports, enums, permission sets and profiles. Subtopics then go deeper. They cover extending AL objects, extending the base application, and using events (publishing, raising and subscribing). Extensibility requests explain what to do when a needed extension point is missing.
+The subtopics split the work by technique. Extending AL objects covers syntax and keywords. Using events covers publishing, raising and subscribing, isolated events, the Event Recorder, and workflow events. Extending the base application is the largest subtopic at 15 pages. Developing client add-ins covers performance and styling, and Embedding Power BI covers reports in Business Central pages and data connections.
 
-Other subtopics handle client add-ins (performance and styling) and embedding Power BI. The Get started with modules page covers the requirements for creating or changing modules in the System Application. Start with the overview, then move to extending AL objects or events, depending on whether you need to add structure or react to code flow.
+If the extension point you need is missing, the Extensibility requests subtopic explains how to request or contribute it through the BCApps repository. The Get started with modules page covers the requirements for working with System Application modules. A good starting point is the overview, then Extending AL objects and Using events.
 
 ## Key points
 
-- Extensions can extend tables, pages, reports, code flows, enumerations, application areas and the security model.
-- Extension objects add fields, actions, layouts and other properties to existing tables, pages, reports, enums, permission sets and profiles (runtime 14.0 is mentioned).
-- Events are the main route for changing behavior: the pages cover event types, publishing, raising, subscribing, isolated events and the Event Recorder for discovering events.
-- Missing extensibility points (events, public APIs, enums, IsHandled events) can be requested or contributed through the BCApps repository.
-- Client add-in guidance covers performance when calling AL triggers and handling payloads, and CSS styling (colors, fonts, text sizes) to match the Business Central look.
-- Power BI integration covers getting Business Central data into reports and embedding reports, scorecards and dashboards in pages.
-- Get started with modules lists the requirements for System Application work: AL development, Git, environment setup, and creating or modifying modules, with contribution guidelines.
-- Other topics include deprecating external business events, UI notifications and custom workflow events.
+- Extensible areas: tables, pages, reports, code flows, enumerations, application areas and the security model.
+- Extension objects add fields, actions, layouts and properties to existing tables, pages, reports, enums and permission sets; profile extensions are included, and the page cites runtime 14.0.
+- Events are the main way to change behavior: event types, publishing, raising, subscribing, isolated events, and discovery with the Event Recorder.
+- Other event topics: deprecating external business events, UI notifications, and custom workflow events and responses.
+- Extensibility requests go through the BCApps repository, for events, public APIs and enums, including IsHandled events.
+- Client add-in guidance covers performance when calling AL triggers and handling payloads, plus CSS colors, fonts and text sizes to match the Business Central look.
+- Power BI embedding covers reports, scorecards and dashboards in Business Central pages, and getting Business Central data into Power BI.
+- Get started with modules lists requirements for System Application work: AL development, Git, environment setup, and contribution guidelines for creating or modifying modules.
 
 ## Subtopics
 

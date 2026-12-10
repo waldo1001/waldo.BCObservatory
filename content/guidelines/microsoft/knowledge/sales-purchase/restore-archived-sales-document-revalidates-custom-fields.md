@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:14:21.701Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 174331de7414afb1ac7c9435dfb78c35b6cb69ab
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/restore-archived-sales-document-revalidates-custom-fields.md
     title: "microsoft/BCQuality: Restoring an archived sales document revalidates custom fields"
     date: "2026-12-08"
-    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
     t: null
     quote: null
 links:
@@ -117,4 +117,4 @@ See sample: [`restore-archived-sales-document-revalidates-custom-fields.bad.al`]
 
 ---
 
-From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

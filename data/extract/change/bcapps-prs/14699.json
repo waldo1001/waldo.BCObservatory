@@ -8,11 +8,11 @@
   ],
   "summary": "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number instead of 10-digit zero-padded format to comply with SdI transmission limits.",
   "key_points": [
-    "Progressive number field formatted to exactly 5 characters",
-    "Zero-padding adjusted to left-pad shorter values only",
-    "Removes excessive separators from filename structure",
-    "XML document content and country identifiers unchanged",
-    "Example filename changed from 10-digit to 5-digit progressive portion"
+    "Progressive part of the FatturaPA file name is now five characters instead of ten",
+    "Separators are stripped from the progressive value before formatting",
+    "Longer values keep their last five characters and shorter values are left-padded with zeros",
+    "Example: IT00902640150_0000026001.xml becomes IT00902640150_26001.xml",
+    "Country code, transmitter ID and ProgressivoInvio inside the XML are unchanged"
   ],
   "change_kind": "fix",
   "behavior_change": true,

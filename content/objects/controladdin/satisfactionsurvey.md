@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:56:55.093Z"
+  at: "2026-12-10T00:59:00.937Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2484f4e424c7554e9a54d4bc2165a54ed894f116a481df37662c96b183968851
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/ControlAddIns/src/SatisfactionSurvey.ControlAddin.al
+    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/System%20Application/App/ControlAddIns/src/SatisfactionSurvey.ControlAddin.al
     title: src/System Application/App/ControlAddIns/src/SatisfactionSurvey.ControlAddin.al (releases/29.x)
     date: null
-    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
+    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
     t: null
     quote: null
 links:
@@ -80,7 +80,7 @@ relations:
 
 > Control add-in "SatisfactionSurvey" in System Application (System.Feedback). 11 public procedures. Introduced in BC24, still in BC30.
 
-System Application · System.Feedback · BC24-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/System%20Application/App/ControlAddIns/src/SatisfactionSurvey.ControlAddin.al) · facts from BC29
+System Application · System.Feedback · BC24-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/System%20Application/App/ControlAddIns/src/SatisfactionSurvey.ControlAddin.al) · facts from BC29
 
 ## Procedures
 

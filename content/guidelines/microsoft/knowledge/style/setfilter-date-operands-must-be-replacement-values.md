@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:12:45.088Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9eb5fc6655bd128c9e03e9bff53f462ace8b8834
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/style/setfilter-date-operands-must-be-replacement-values.md
     title: "microsoft/BCQuality: Pass date operands to SetFilter as replacement values, not as text in the filter string"
     date: "2026-11-13"
-    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
     t: null
     quote: null
 links:
@@ -129,4 +129,4 @@ See sample: [`setfilter-date-operands-must-be-replacement-values.bad.al`](https:
 
 ---
 
-From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

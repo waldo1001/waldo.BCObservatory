@@ -6966,82 +6966,88 @@
       }
     },
     "topic/dev-itpro/development/development-environment/work-in-sandboxes": {
-      "post/demiliani-com/12482@b6104cb1d6840996": {
+      "post/demiliani-com/12482@aab33521aaa79b76": {
         "verdict": "keep",
-        "reason": "Explains updating sandbox environments to preview versions so you can test with your own data and extensions.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Explains how to update sandbox environments to preview versions for testing extensions.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
-      "post/demiliani-com/12613@c483b6b4c2f3c069": {
+      "post/demiliani-com/12613@ed76551f5854cf4c": {
         "verdict": "keep",
-        "reason": "Covers creating early access preview sandbox environments, which partners use for testing.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Covers early access preview sandboxes that partners use to test the next release.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
-      "post/demiliani-com/17552@b36e7d019e4ec65d": {
+      "post/demiliani-com/17552@6dc4bff2f13c4f79": {
         "verdict": "keep",
-        "reason": "Explains a sandbox capability that temporarily matches production database settings for performance testing.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Explains a sandbox feature that temporarily matches the production database setup for testing.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/gerardorenteria-blog/15213@fffc4f0168b68199": {
-        "verdict": "drop",
-        "reason": "Its subject is a data-anonymization and cleanup tool for copied environments or companies, not working in sandboxes.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "verdict": "keep",
+        "reason": "A tool that cleans up and anonymizes data in copied environments, which is how sandboxes are usually prepared from production.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/kauffmann-nl/8459@bd32ee5a9c254f22": {
         "verdict": "drop",
-        "reason": "Its subject is installing the Agent Designer app; the sandbox is only where it gets installed.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "The subject is installing the Agent Designer app, not working in sandboxes.",
+        "at": "2026-12-10T01:05:21.905Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088@4c5f590b31047caf": {
+        "verdict": "keep",
+        "reason": "Explains that dev extensions now stay installed when sandboxes are updated, which matters directly for sandbox development.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/bcdb-restore-write-a-cloud-export-into-a-container/@1cadd61fd4a256a0": {
         "verdict": "keep",
-        "reason": "A tool that restores cloud data into Docker container sandboxes, so it works with container sandbox development.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "A tool that restores cloud data into Docker container sandboxes used for development.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/thinkaboutit-be/8111@397f5eccd1f09338": {
         "verdict": "keep",
-        "reason": "Explains creating a preview sandbox for testing an upcoming release.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Covers creating version 29.0 preview sandboxes and their limits.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
         "verdict": "keep",
-        "reason": "Covers the Match Production Configuration setting for sandboxes, used for extension performance testing.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Explains matching production database settings in sandboxes for extension performance testing.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/yzhums-com/67592@bbdce4f5fcb253e9": {
         "verdict": "keep",
-        "reason": "Explains updating sandboxes to preview versions, including prerequisites and limits.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Explains updating sandboxes to preview versions and what is required first.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
-      "post/yzhums-com/68438@36e283ec6098352f": {
+      "post/yzhums-com/68438@a65235e0585ea4c3": {
         "verdict": "keep",
         "reason": "Covers Early Access Preview sandbox environments for partners.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/yzhums-com/74594@eebfb3b066881121": {
         "verdict": "keep",
-        "reason": "Explains how sandboxes differ from production, including debugging and extension deployment in sandboxes.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Explains how sandboxes differ from production, including debugging and extension deployment.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "post/yzhums-com/77070@e05570bb46fed031": {
         "verdict": "keep",
-        "reason": "Covers matching a sandbox's database configuration to production for performance testing.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Explains the sandbox feature that matches production database settings for performance testing.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       },
       "video/qYW5wo0fKgA@6f9dd36dc1dd07ca": {
         "verdict": "keep",
-        "reason": "Video showing Early Access Preview sandbox environments being created and used.",
-        "at": "2026-11-30T15:04:44.703Z",
+        "reason": "Shows how to create and use Early Access Preview sandbox environments.",
+        "at": "2026-12-10T01:05:21.905Z",
         "v": 2
       }
     },
@@ -7973,130 +7979,118 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services": {
-      "post/yzhums-com/56046@28fb1c19866ab3db": {
-        "verdict": "keep",
-        "reason": "Uses HttpClient in AL to call the external QuickChart API and import the result.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/61543@c4fdefff7bfc97e1": {
-        "verdict": "drop",
-        "reason": "Uses the built-in Image Helpers codeunit on stored images; no external service is called.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/63735@19d2e8d125383de2": {
-        "verdict": "keep",
-        "reason": "Covers calling the Graph API from AL to read and upload SharePoint files.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/64775@c3c8ad61b772e0a7": {
-        "verdict": "keep",
-        "reason": "Shows calling the Dataverse REST APIs from AL with OAuth and CRUD requests.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/64982@397a0474753af657": {
-        "verdict": "drop",
-        "reason": "About setting up Azure Custom Translator to translate solutions, not about calling services from AL code.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/65391@0296a808c7a75ce0": {
-        "verdict": "keep",
-        "reason": "Covers the Allow HttpClient Requests setting that outbound HTTP calls from extensions depend on.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/65525@f046b8afba3052fa": {
-        "verdict": "keep",
-        "reason": "Covers checking that a URL uses HTTPS before calling an external service from AL.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "post/yzhums-com/66461@eecae171e79ba74f": {
-        "verdict": "drop",
-        "reason": "About cleaning up file names on export, not about calling external services.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "video/aXM5Kuo3DHM@33b2c9d8de23c462": {
-        "verdict": "keep",
-        "reason": "Demonstrates the SFTP client codeunit in AL for connecting to external servers.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
-      "video/qNHUj3ZEang@1cbd71888d4cf219": {
-        "verdict": "keep",
-        "reason": "Covers the REST Client module's cookie support and errors for HTTP requests from AL.",
-        "at": "2026-11-30T11:12:36.875Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/2812@c39a2745266883aa": {
         "verdict": "keep",
-        "reason": "JSON Management codeunit for reading/writing JSON is used when handling external API payloads.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "JSON reading and writing in AL is central to handling responses from external API calls.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2866@2093a0f35bad05a7": {
         "verdict": "drop",
-        "reason": "Parses an imported XML file into tables; no external service call is involved.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Parses an imported XML file; it doesn't call an external service.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/2953@343afb449ebe17ac": {
+      "post/aardvarklabs-blog/2953@0b50b630cf938485": {
         "verdict": "keep",
-        "reason": "Directly shows calling external APIs with HttpClient and parsing responses.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Shows how to call external APIs with HttpClient and parse the JSON responses, which this section documents.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/3460@232e77e7a14fe830": {
+      "post/aardvarklabs-blog/3460@d9beae880d6a736c": {
         "verdict": "keep",
-        "reason": "Native SFTP Client codeunit for calling external SFTP servers from AL.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Shows a native AL codeunit for connecting to external SFTP servers.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/11/22/bc-word-layout-mcp-2-1-0/@5d01fcf680659c4c": {
         "verdict": "drop",
-        "reason": "About Word report layouts and themes, covered by Developing reports.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "About Word report layouts and themes, not calling external services.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
       "post/demiliani-com/13588@c3c2fe516326bd9c": {
         "verdict": "keep",
-        "reason": "Covers new URI validation behavior of AL HttpClient for outbound calls.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Covers HttpClient URI validation rules that affect outbound HTTP calls.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
-      "post/demiliani-com/13640@5ad89e02f4f999d1": {
+      "post/demiliani-com/13640@f125e73dc6a9994d": {
         "verdict": "keep",
-        "reason": "Explains using the native SFTP client to connect to external servers from AL.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Shows how AL code calls an external SFTP server using the native client.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
       "post/demiliani-com/14203@77e4b51413905af1": {
         "verdict": "keep",
-        "reason": "Practice for safely calling external APIs from AL, including idempotency and HttpClient.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Covers a practice for calling external APIs safely when transactions roll back and requests are retried.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14816@d18dad9b14fe94e8": {
         "verdict": "drop",
-        "reason": "A gamification sample extension; JSON import is incidental to its subject.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "A sample extension whose subject is the World Cup app, not how to call external services.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
-      "post/kauffmann-nl/8332@254148790069e38e": {
+      "post/kauffmann-nl/8332@24beb3a4e0f0051b": {
         "verdict": "keep",
-        "reason": "OAuth library extending the Rest Client module for authenticated external calls.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "An OAuth library for the Rest Client module, which is used to authenticate calls to external services.",
+        "at": "2026-12-10T01:05:18.804Z",
         "v": 2
       },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643@bcd3363825c3e8ed": {
+      "post/yzhums-com/56046@28fb1c19866ab3db": {
         "verdict": "keep",
-        "reason": "Shows calling the admin center API from AL with Azure app registration authentication.",
-        "at": "2026-11-30T11:12:41.875Z",
+        "reason": "Shows AL code that uses HttpClient to call the external QuickChart API and import the barcode image it returns.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "post/yzhums-com/61543@c4fdefff7bfc97e1": {
+        "verdict": "drop",
+        "reason": "Uses the standard Image Helpers codeunit to get an HTML image src, with no call to any external service.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "post/yzhums-com/63735@19d2e8d125383de2": {
+        "verdict": "keep",
+        "reason": "Covers uploading and reading SharePoint files from AL code through the Graph API, which is an external service call.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "post/yzhums-com/64775@c3c8ad61b772e0a7": {
+        "verdict": "keep",
+        "reason": "Shows calling the Dataverse REST APIs from AL with OAuth authentication and GET, POST, PATCH and DELETE requests.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "post/yzhums-com/65391@0296a808c7a75ce0": {
+        "verdict": "keep",
+        "reason": "Covers the Allow HttpClient Requests setting, which outbound HTTP calls from AL depend on.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "post/yzhums-com/65525@f046b8afba3052fa": {
+        "verdict": "keep",
+        "reason": "Covers checking that a URL uses HTTPS before AL code calls an external service with it.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "post/yzhums-com/66461@eecae171e79ba74f": {
+        "verdict": "drop",
+        "reason": "About cleaning up file names for export, not about calling external services.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "video/aXM5Kuo3DHM@f9f2d1c5bd84c523": {
+        "verdict": "keep",
+        "reason": "Demonstrates the SFTP client in AL for connecting to external file servers.",
+        "at": "2026-12-10T01:05:24.733Z",
+        "v": 2
+      },
+      "video/qNHUj3ZEang@1cbd71888d4cf219": {
+        "verdict": "keep",
+        "reason": "Covers cookie support and error handling in the REST Client module that AL uses for HTTP calls.",
+        "at": "2026-12-10T01:05:24.733Z",
         "v": 2
       }
     },
@@ -12003,70 +11997,58 @@
       }
     },
     "topic/dev-itpro/integration/integrating-with-microsoft-dataverse": {
-      "post/wingate365-com/https://blog.wingate365.com/2025/05/business-central-power-pages-true.html@bfda5b0423fded4e": {
+      "post/wingate365-com/https://blog.wingate365.com/2025/05/business-central-power-pages-true.html@76d80cae873711d0": {
         "verdict": "keep",
-        "reason": "Covers external access to Business Central data through Dataverse virtual tables, which is the data virtualization this section documents.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Covers external access to Business Central data via Dataverse virtual tables, i.e. data virtualization.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "post/yzhums-com/63730@c09f432060605852": {
-        "verdict": "drop",
-        "reason": "About previewing files in the web client and SharePoint, not Dataverse integration.",
-        "at": "2026-11-30T15:06:56.562Z",
-        "v": 2
-      },
-      "post/yzhums-com/63916@dc75b11851eca519": {
+      "post/yzhums-com/63916@21292d665ea88945": {
         "verdict": "keep",
-        "reason": "Overview of the ways to integrate with Dataverse, including connector sync and integration tables.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Overview of Dataverse integration methods including connector sync and table mappings.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
       "post/yzhums-com/64775@c3c8ad61b772e0a7": {
         "verdict": "keep",
-        "reason": "Shows syncing data between Business Central and Dataverse through direct APIs, an alternative way to integrate with Dataverse.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Alternative approach to synchronizing Business Central and Dataverse data via Dataverse APIs.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "post/yzhums-com/71914@36fcdd516eaa72c2": {
+      "post/yzhums-com/76918@1d21df7b3edfb3c4": {
         "verdict": "keep",
-        "reason": "Covers mapping Dataverse fields on the Integration Table Mappings page, part of data synchronization.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "AL Table Proxy Generator creates integration tables for Dataverse integration.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "post/yzhums-com/76918@e0576c5a879a8303": {
+      "post/yzhums-com/76990@18a1fee9b58d73f6": {
         "verdict": "keep",
-        "reason": "Covers the AL Table Proxy Generator tool that creates proxy tables for Dataverse integration.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Troubleshoots an error when setting up the Dataverse integration connection.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "post/yzhums-com/76990@cf0ac26e71a5be01": {
+      "video/-q8Gm7u7R2A@f4dc5d486fd4cd69": {
         "verdict": "keep",
-        "reason": "Troubleshoots a connection error when setting up Dataverse integration.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Covers Dataverse sync, table/field mappings and virtual tables.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "video/-q8Gm7u7R2A@75291e7e6cc949e1": {
+      "video/auoHUd24Gfw@ac6dfeb2d78cd4f8": {
         "verdict": "keep",
-        "reason": "Shows new features in Dataverse sync and virtual tables.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Demonstrates virtual tables with multi-company settings used via Power Pages.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "video/auoHUd24Gfw@85eff5fa22fb3053": {
+      "video/fIOnGEARkKs@9c846bc4cfdf747a": {
         "verdict": "keep",
-        "reason": "Shows Power Pages working through Dataverse virtual tables, including multi-company virtual table settings.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Covers multi-company Dataverse synchronization, field mappings and virtual tables.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       },
-      "video/fIOnGEARkKs@61581bd4eaf13c9f": {
+      "video/YTA8c2XyTX4@7aa6eb0d15d82162": {
         "verdict": "keep",
-        "reason": "Covers new Dataverse sync features such as multi-company sync, field mappings and virtual table setup.",
-        "at": "2026-11-30T15:06:56.562Z",
-        "v": 2
-      },
-      "video/YTA8c2XyTX4@bb7c8e0557080b96": {
-        "verdict": "keep",
-        "reason": "Covers virtual tables becoming generally available and Dataverse data synchronization features.",
-        "at": "2026-11-30T15:06:56.562Z",
+        "reason": "Covers virtual tables GA, data synchronization and Dataverse data events.",
+        "at": "2026-12-10T01:05:16.499Z",
         "v": 2
       }
     },
@@ -12229,74 +12211,80 @@
     "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-automat": {
       "post/aardvarklabs-blog/3579@319ee661b85a5119": {
         "verdict": "keep",
-        "reason": "Uses a Power Automate HTTP-triggered flow to send data to a Business Central API page, which is a practical Power Automate integration.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Power Automate HTTP-triggered flow posts data to Business Central API pages, a direct Power Automate integration example.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3631@5d2bbb79eee0bdf9": {
         "verdict": "keep",
-        "reason": "Shows a Power Automate flow that moves SFTP files into Business Central through an API page.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Power Automate flow moves SFTP files into Business Central through an API page.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3704@03d714dcce8ca13f": {
         "verdict": "keep",
-        "reason": "Shows Power Automate responding to Business Central business events to push documents to SFTP.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Business events consumed by a Power Automate flow, which this section documents.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
-      "post/yzhums-com/61951@82922dc143601301": {
-        "verdict": "keep",
-        "reason": "Covers how to hide or disable the Power Automate action group in Business Central, which is part of the Power Automate integration.",
-        "at": "2026-11-30T15:07:00.876Z",
-        "v": 2
-      },
-      "post/yzhums-com/63916@dc75b11851eca519": {
+      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
         "verdict": "drop",
-        "reason": "About Dataverse integration methods; Power Automate appears only as a tag, and the Dataverse section covers this subject.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Architecture uses Azure Functions, Service Bus and Logic Apps, not Power Automate integration.",
+        "at": "2026-12-10T01:05:21.005Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2025/05/business-central-power-pages-true.html@76d80cae873711d0": {
+        "verdict": "drop",
+        "reason": "Subject is Power Pages over Dataverse virtual tables; Power Automate is only mentioned in passing.",
+        "at": "2026-12-10T01:05:21.005Z",
+        "v": 2
+      },
+      "post/yzhums-com/61951@5e9181d395957719": {
+        "verdict": "keep",
+        "reason": "Covers controlling the Power Automate action group in Business Central, part of the Power Automate integration.",
+        "at": "2026-12-10T01:05:21.005Z",
+        "v": 2
+      },
+      "post/yzhums-com/63749@8ba9cf28315956d3": {
+        "verdict": "keep",
+        "reason": "Series includes Power Automate flows syncing Business Central data and files with OneDrive.",
+        "at": "2026-12-10T01:05:21.005Z",
+        "v": 2
+      },
+      "post/yzhums-com/63762@f22eefac67f564d6": {
+        "verdict": "keep",
+        "reason": "Series includes Power Automate flows for no-code data transfer with Business Central.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
       "post/yzhums-com/68672@f3939f3ddee4e920": {
         "verdict": "keep",
-        "reason": "Index post that includes using Power Automate to import and export Business Central CSV data without customization.",
-        "at": "2026-11-30T15:07:00.876Z",
-        "v": 2
-      },
-      "video/-q8Gm7u7R2A@75291e7e6cc949e1": {
-        "verdict": "drop",
-        "reason": "Covers what's new in Dataverse integration; Power Automate is only a tag, and the Dataverse section fits better.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Series covers Power Automate flows for CSV import and export with Business Central.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
       "video/6Zb7VAvLVm4@bc4464bb059e30ef": {
         "verdict": "keep",
-        "reason": "Shows Power Automate features for Business Central, including new designer support, Copilot-assisted flows and new actions.",
-        "at": "2026-11-30T15:07:00.876Z",
-        "v": 2
-      },
-      "video/auoHUd24Gfw@85eff5fa22fb3053": {
-        "verdict": "drop",
-        "reason": "About Power Pages with virtual tables, not Power Automate.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Shows Power Automate connector actions, business event templates and Copilot-built flows in Business Central.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
       "video/T63y0F_38SI@0220f004afa416c0": {
         "verdict": "keep",
-        "reason": "Shows how to create Power Automate flows for Business Central with Copilot and templates.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Demonstrates creating Power Automate flows and templates for Business Central.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
       "video/V_ZyGeF5JXE@f9d072d56af0df1b": {
         "verdict": "keep",
-        "reason": "Covers Power Automate flows, approval workflows and connector actions for Business Central.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Covers Power Automate connector actions, triggers, and approval flows for Business Central.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       },
-      "video/YTA8c2XyTX4@bb7c8e0557080b96": {
+      "video/YTA8c2XyTX4@7aa6eb0d15d82162": {
         "verdict": "keep",
-        "reason": "Mainly about Dataverse, but it demonstrates business events and data change events through Power Automate.",
-        "at": "2026-11-30T15:07:00.876Z",
+        "reason": "Includes business events and data change events consumed through Power Automate.",
+        "at": "2026-12-10T01:05:21.005Z",
         "v": 2
       }
     },
@@ -12467,142 +12455,136 @@
       }
     },
     "topic/dev-itpro/integration/web-services/apis": {
+      "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
+        "verdict": "keep",
+        "reason": "Mostly about document reporting, but one part covers 36 new Business Central document API endpoints, which this section documents.",
+        "at": "2026-12-10T01:05:17.670Z",
+        "v": 2
+      },
       "post/thinkaboutit-be/8272@dc891335971dc49b": {
         "verdict": "keep",
-        "reason": "Introduces new Report Inbox APIs for external apps and automation to use.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Introduces new Report Inbox APIs that external apps and Power Automate can call.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "post/yzhums-com/48974@79dc415135a2d01f": {
         "verdict": "drop",
-        "reason": "About OData filtering syntax in web service queries, which the OData section beside it covers more exactly.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Covers an OData V4 query filter operator, which the sibling OData section documents more exactly.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
-      "post/yzhums-com/63801@ca88bff645fa2893": {
+      "post/yzhums-com/63801@8da9c087938f523b": {
         "verdict": "keep",
-        "reason": "Blog series on Business Central's REST APIs: standard, automation and custom APIs, plus authentication.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "A blog series on Business Central REST APIs: standard and automation APIs, authentication and custom APIs.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "post/yzhums-com/64775@c3c8ad61b772e0a7": {
-        "verdict": "keep",
-        "reason": "Covers REST API work with OAuth 2.0 and create, read, update and delete operations; borderline because it calls Dataverse APIs rather than Business Central's own, but kept on doubt.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "verdict": "drop",
+        "reason": "About calling Dataverse's own REST APIs from AL code, not about Business Central's APIs.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "post/yzhums-com/70369@6fc4f4490198b62f": {
         "verdict": "keep",
-        "reason": "Shows multi-level $expand in Business Central's REST API.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Explains multi-level $expand queries against the Business Central REST API.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
-      "post/yzhums-com/74390@57f2b57808dda9cf": {
+      "post/yzhums-com/74390@b92933d24bd5fe48": {
         "verdict": "keep",
-        "reason": "Covers new API v2.0 endpoints for approval workflow data.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Introduces new read-only API v2.0 endpoints for approval workflow data.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
-      "post/yzhums-com/77505@3a630b098037e443": {
-        "verdict": "drop",
-        "reason": "About removing OData endpoints for Microsoft UI pages, which the section on publishing pages as OData endpoints covers more exactly.",
-        "at": "2026-11-30T11:12:38.112Z",
-        "v": 2
-      },
-      "post/yzhums-com/77607@a52a1b85c9542624": {
+      "post/yzhums-com/77607@3a5d1506a4ee0d86": {
         "verdict": "keep",
-        "reason": "New API Overview page for finding the available APIs.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Introduces the API Overview page for finding the APIs available in an environment.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "video/1ft4o9lQzsU@192ca45ee4d2d928": {
         "verdict": "keep",
-        "reason": "Part of the video covers Business Central API structure, authentication and custom APIs used by Excel reports.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Mostly about Excel report layouts, but part of it covers Business Central API structure, authentication and custom APIs for refreshable reports.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "video/2N2NhNH7dsk@387e3d27e9491244": {
         "verdict": "keep",
-        "reason": "Shows the Report Inbox APIs and the API Overview page.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Demonstrates the new Report Inbox APIs and the API overview page.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "video/S5Xw-b8YF-c@ef480f924e55e92b": {
         "verdict": "keep",
-        "reason": "Covers new E-Document APIs for integration.",
-        "at": "2026-11-30T11:12:38.112Z",
+        "reason": "Covers new Business Central APIs for E-Documents and how to integrate with them.",
+        "at": "2026-12-10T01:05:17.670Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1818@a1b6f60216005a1e": {
         "verdict": "drop",
-        "reason": "About building Copilot Studio agents with the Find Records tool, not about Business Central APIs.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "About building Copilot Studio agents with the Find Records tool, not about the Business Central APIs themselves.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2017@1c1895fb6ed1dd4c": {
         "verdict": "keep",
-        "reason": "Shows how to build API queries that expose data to Power BI.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "Shows how to build custom query-based APIs (APIGroup, APIPublisher, APIVersion) and use them from Power BI.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/2565@4dccee774ca73e57": {
-        "verdict": "keep",
-        "reason": "Explains moving from OData pages to API 2.0 or custom Page/Query APIs.",
-        "at": "2026-11-30T11:12:41.228Z",
+      "post/aardvarklabs-blog/2565@ff747a8fa84a9e60": {
+        "verdict": "drop",
+        "reason": "Mainly about removing OData page endpoints, which the OData and endpoint-publishing sections next to this one cover better.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3579@319ee661b85a5119": {
         "verdict": "drop",
-        "reason": "About the RFID hardware and Power Automate setup; the API page is only a small part of the build.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "About an RFID hardware project; posting to an API page is only a minor detail.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3631@5d2bbb79eee0bdf9": {
         "verdict": "keep",
-        "reason": "Shows how to build a custom API page with SystemId and ODataKeyFields for Power Automate integration.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "Shows how to build an API page with SystemId and ODataKeyFields so Power Automate can create records and upload files.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/4082@4a5294acd5978acb": {
+      "post/aardvarklabs-blog/4082@051c608e18b8025f": {
         "verdict": "keep",
-        "reason": "Covers the API Overview page for finding API pages and their versions.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "Covers the API Overview page for finding versioned API pages and their endpoints.",
+        "at": "2026-12-10T01:05:23.235Z",
+        "v": 2
+      },
+      "post/demiliani-com/11887@b03f36d918bb169e": {
+        "verdict": "keep",
+        "reason": "Shows a network setup that lets third-party systems call Business Central APIs from a static IP.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
       "post/demiliani-com/12036@ef60bd3e8479b976": {
         "verdict": "keep",
-        "reason": "Discusses Business Central API definitions, their metadata and OpenAPI support.",
-        "at": "2026-11-30T11:12:41.228Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1160169849126032090@c92da625543e1826": {
-        "verdict": "keep",
-        "reason": "Explains how API templates behave on standard and custom API pages.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "Discusses API metadata and OpenAPI specifications for Business Central APIs.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7429326284625186983@3df82f19b24cac25": {
         "verdict": "drop",
-        "reason": "About testing an MCP server with Claude; custom APIs are mentioned only briefly.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "About testing an MCP and Claude setup; custom API pages are only mentioned in passing.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/d365-business-central-how-to-fix-missing-sales-invoices-in-the-api/@f0f73a5f4b49a49c": {
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/d365-business-central-how-to-fix-missing-sales-invoices-in-the-api/@49a6c34d2ab2e511": {
         "verdict": "keep",
-        "reason": "Fixes invoices missing from the standard Sales Invoices API with the API data upgrade.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "reason": "Explains how to fix invoices missing from the standard Sales Invoices API by running the API data upgrade.",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7683@beb9c49b774d87e9": {
+      "post/thinkaboutit-be/7683@477a23750d2f1b66": {
         "verdict": "keep",
         "reason": "Compares API pages and API queries and when to use each.",
-        "at": "2026-11-30T11:12:41.228Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
-        "verdict": "keep",
-        "reason": "Covers the 36 new document APIs added in BC28 as part of the release notes.",
-        "at": "2026-11-30T11:12:41.228Z",
+        "at": "2026-12-10T01:05:23.235Z",
         "v": 2
       }
     },

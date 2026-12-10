@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -87,7 +87,6 @@ links:
     - post/demiliani-com/13096
     - post/demiliani-com/13254
     - post/demiliani-com/13369
-    - post/demiliani-com/17552
     - post/duiliotacconi-com/1457
     - post/duiliotacconi-com/1624
     - post/duiliotacconi-com/1983
@@ -109,7 +108,7 @@ coverage:
   learn: 7
   code: 0
   video: 3
-  blog: 11
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -144,7 +143,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central UI performance: what about the browser and the local machine?](../../posts/demiliani-com/13096.md) (community post): "Business Central UI performance depends on network latency, browser capabilities, and local machine hardware"
 - [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "Understanding wait categories helps identify performance bottlenecks like CPU pressure, lock contention, or I/O delays"
 - [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../posts/demiliani-com/13369.md) (community post): "These metrics help diagnose whether slow page performance is caused by client infrastructure issues"
-- [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../../posts/demiliani-com/17552.md) (community post): "It helps with performance testing, Performance Toolkit and Cloud Migration"
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Dynamics 365 Business Central 2025 Wave 2. What’s New in Performance.](../../posts/duiliotacconi-com/1624.md) (community post): "performance gains are cumulative across versions"
 - [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../posts/duiliotacconi-com/1983.md) (community post): "enable or disable database indexes directly in the UI"

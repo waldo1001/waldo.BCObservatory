@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:17:12.394Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: b7dc2d41c57e3a8b8b00664812ed66793de00145
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/service/mirror-service-fields-and-follow-up-after-service-posting.md
     title: "microsoft/BCQuality: Mirror service fields on posted service documents and follow up after service posting"
     date: "2026-12-08"
-    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
     t: null
     quote: null
 links:
@@ -167,4 +167,4 @@ See sample: [`mirror-service-fields-and-follow-up-after-service-posting.bad.al`]
 
 ---
 
-From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.257Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -41,8 +41,7 @@ links:
   topics:
     - topic/business-central/integrate-with-other-applications/microsoft-power-platform
   localizations: []
-  videos:
-    - video/auoHUd24Gfw
+  videos: []
   posts: []
   guidelines: []
 learn_toc_path:
@@ -55,7 +54,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 1
+  video: 0
   blog: 0
   guideline: 0
 bc_forms: []
@@ -90,11 +89,5 @@ Start with the overview to see which scenario fits, then follow the canvas app p
 
 - [Build a Power Apps Canvas App with Business Central Data](https://learn.microsoft.com/dynamics365/business-central/across-how-use-financials-data-source-powerapps): Connect a Power Apps canvas app to Business Central APIs to work with customers, items, and other business data in an app for your organization.
 - [Business Central and Power Apps](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/powerplatform/power-apps-overview): Get an overview Business Central and Power Apps integration
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [What's New: Using Power Pages with Business Central (2024 release wave 1)](../../../../videos/auoHUd24Gfw.md) (video): "Anonymous read-only access for external users without licensing; Authenticated access for external users"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

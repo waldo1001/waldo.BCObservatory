@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:56:55.093Z"
+  at: "2026-12-10T00:59:00.937Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: efa87d9b6c6f8f0d5dc051d8789366877dc5a0a54038f47f0b0d01a9bdb480be
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Layers/W1/BaseApp/Finance/VAT/Registration/AltCustVATRegDoc.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Layers/W1/BaseApp/Finance/VAT/Registration/AltCustVATRegDoc.Interface.al
     title: src/Layers/W1/BaseApp/Finance/VAT/Registration/AltCustVATRegDoc.Interface.al (releases/29.x)
     date: null
-    commit: fd171cd3442bc7197a22ebf1168d2efcd83f72e4
+    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
     t: null
     quote: null
 links:
@@ -80,7 +80,7 @@ relations:
 
 > Interface "Alt. Cust. VAT Reg. Doc." in Base Application (Microsoft.Finance.VAT.Registration). 5 public procedures. Introduced in BC25, still in BC30.
 
-Base Application · Microsoft.Finance.VAT.Registration · BC25-30 · [source at fd171cd3](https://github.com/microsoft/BCApps/blob/fd171cd3442bc7197a22ebf1168d2efcd83f72e4/src/Layers/W1/BaseApp/Finance/VAT/Registration/AltCustVATRegDoc.Interface.al) · facts from BC29
+Base Application · Microsoft.Finance.VAT.Registration · BC25-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Layers/W1/BaseApp/Finance/VAT/Registration/AltCustVATRegDoc.Interface.al) · facts from BC29
 
 ## Properties
 

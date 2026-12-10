@@ -2,7 +2,7 @@
 id: source/freddysblog
 type: source
 title: Freddys blog
-summary: "Freddys blog (Freddy Kristiansen): 13 posts in the knowledge base, 2026-08-04 to 2026-11-24, mostly about development, platform, administration."
+summary: "Freddys blog (Freddy Kristiansen): 14 posts in the knowledge base, 2026-08-04 to 2026-12-09, mostly about development, platform, copilot."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-25T00:13:20.045Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: afb0d5b38a8abe69914bcfabcdba8f7b79514e04d1390b7b72484bcca01799c4
+  input_hash: 3f2c1d088d61a260776b6b171b8d3393770fd9ad5198f201e1d926d3cdca5b52
 evidence:
   - kind: blog
     url: https://freddysblog.com
@@ -46,6 +46,7 @@ links:
     - post/freddysblog/https-freddysblog-com-2026-11-07-directions-emea-2026--4bd603011b
     - post/freddysblog/https-freddysblog-com-2026-11-10-human-vs-ai--4beea4bfd7
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
+    - post/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af
   guidelines: []
 source_id: freddysblog
 kind: blog
@@ -53,23 +54,25 @@ url: https://freddysblog.com
 author: Freddy Kristiansen
 mvp: false
 full_text: false
-item_count: 13
+item_count: 14
 footprint:
   systems:
     - id: development
-      weight: 16
+      weight: 17
     - id: platform
-      weight: 11
+      weight: 12
+    - id: copilot
+      weight: 8
     - id: administration
       weight: 7
-    - id: copilot
-      weight: 6
     - id: integration
       weight: 1
   topics:
+    - id: agents
+      weight: 4
     - id: kubernetes
       weight: 4
-    - id: agents
+    - id: automation
       weight: 3
     - id: azure
       weight: 3
@@ -78,8 +81,6 @@ footprint:
     - id: fkh
       weight: 3
     - id: authentication
-      weight: 2
-    - id: automation
       weight: 2
     - id: containers
       weight: 2
@@ -94,12 +95,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2026-08-04"
-last_item: "2026-11-24"
+last_item: "2026-12-09"
 ---
 
 # Freddys blog
 
-> Freddys blog (Freddy Kristiansen): 13 posts in the knowledge base, 2026-08-04 to 2026-11-24, mostly about development, platform, administration.
+> Freddys blog (Freddy Kristiansen): 14 posts in the knowledge base, 2026-08-04 to 2026-12-09, mostly about development, platform, copilot.
 
 [https://freddysblog.com](https://freddysblog.com) · blog · tier community
 
@@ -107,13 +108,13 @@ last_item: "2026-11-24"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (16) | kubernetes (4) | other BCApps repository (1) |
-| platform (11) | agents (3) | other Fkh (Freddy's Kubernetes Helper) (1) |
+| development (17) | agents (4) | other BCApps repository (1) |
+| platform (12) | kubernetes (4) | other Fkh (Freddy's Kubernetes Helper) (1) |
+| copilot (8) | automation (3) |  |
 | administration (7) | azure (3) |  |
-| copilot (6) | devops (3) |  |
-| integration (1) | fkh (3) |  |
+| integration (1) | devops (3) |  |
+|  | fkh (3) |  |
 |  | authentication (2) |  |
-|  | automation (2) |  |
 |  | containers (2) |  |
 |  | cost optimization (2) |  |
 |  | security (2) |  |
@@ -123,10 +124,11 @@ last_item: "2026-11-24"
 Items per quarter, oldest first:
 
 - 2026-Q3: ********** 10
-- 2026-Q4: *** 3
+- 2026-Q4: **** 4
 
 ## Most recent
 
+- [The future of the Web Client](../posts/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af.md) (2026-12-09)
 - [Can an AI model be brainwashed?](../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (2026-11-24)
 - [“Human” vs. AI](../posts/freddysblog/https-freddysblog-com-2026-11-10-human-vs-ai--4beea4bfd7.md) (2026-11-10)
 - [Directions EMEA 2026 Reflections](../posts/freddysblog/https-freddysblog-com-2026-11-07-directions-emea-2026--4bd603011b.md) (2026-11-07)

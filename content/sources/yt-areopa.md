@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T13:33:07.232Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 954e140f8bcc145a2055ff2684f0c13bce574ad27bc353bd3fb614938763e944
@@ -168,7 +168,7 @@ Items per quarter, oldest first:
 ## Roadmap features it demonstrates
 
 - [Data mirroring to Microsoft Fabric](../features/574126.md): in preview, GA 2027-04, 1 video
-- [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2026-10, 1 video
+- [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Unlock more Business Central data with MCP server enhancements](../features/576789.md): Copilot and agents, generally available, GA 2026-06, 1 video
 
 ## Most recent

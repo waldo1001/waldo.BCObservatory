@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/using-query-objects
 type: topic
 title: Using Query objects
-summary: "Query objects in AL: how to define dataitems and columns, link and join tables, filter, aggregate, extract date parts, read results in code, and analyze query data interactively. It answers questions about building and using queries instead of record variables."
+summary: "Query objects in AL for Business Central: defining dataitems and columns, joining tables, filtering, aggregating, extracting date parts, reading results in code, and analyzing query data in the client. It answers how-to questions on building and using queries instead of nested record loops."
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:20:53.992Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 3f9b7d05621183d50cd4f37d9524681a9dd3c9cae23dbf9a3a2230e457814b36
+  input_hash: 219d0e035886c47d3e267587ec3cdced315e3c8df60b69a7630e116a26d45100
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns
@@ -40,16 +40,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins
-    title: Data Item Links
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-filters
+    title: Filtering in Query objects
+    date: "2024-06-20"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-filters
-    title: Filtering in Query objects
-    date: "2024-06-20"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins
+    title: Query Data Item Links and Joins in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -62,8 +62,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview
-    title: Query Overview
-    date: "2021-04-01"
+    title: Query Objects in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -77,7 +77,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-using-instead-record-variables
     title: Using Queries Instead of Record Variables
-    date: "2021-04-01"
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -86,8 +86,8 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-totals-grouping
     - https://learn.microsoft.com/dynamics365/business-central/analysis-mode
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-filters
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-retrieve-date-data
@@ -173,41 +173,40 @@ narrative: generated
 
 # Using Query objects
 
-> Query objects in AL: how to define dataitems and columns, link and join tables, filter, aggregate, extract date parts, read results in code, and analyze query data interactively. It answers questions about building and using queries instead of record variables.
+> Query objects in AL for Business Central: defining dataitems and columns, joining tables, filtering, aggregating, extracting date parts, reading results in code, and analyzing query data in the client. It answers how-to questions on building and using queries instead of nested record loops.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Using Query objects · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Using Query objects · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Query objects retrieve and combine records from one or more tables into a single dataset. They can calculate totals, group rows, and be exposed as OData web services. Queries can be normal or API queries, and they can be opened in data analysis mode.
-
-The pages follow the path of building a query. The overview and Query object pages explain what a query is and its discoverability properties. Data Item Links covers joining tables with DataItemLink and SqlJoinType. Filtering, aggregation, and date methods shape the dataset. Accessing Columns and Using Queries Instead of Record Variables show how to open, read, and use the results in AL code. The data analysis page covers interactive analysis of list page and query data without running reports.
-
-Start with Query Overview, then read Data Item Links and Filtering in Query objects. Move to aggregation, date data, and code access as needed.
+Query objects retrieve and combine data from one or more tables into rows and columns. They come in two kinds: normal queries, used for client display and analysis, and API queries, which expose read-only web service endpoints. The section starts with the overview pages "Query Objects in Business Central" and "Query object", which cover the structure and discoverability properties such as UsageCategory, AboutTitle, AboutText and ContextSensitiveHelpPage.
+The other pages cover one task each. Data item links and joins combine tables with DataItemLink and SqlJoinType. Filtering restricts results. Aggregation uses the Method property for sum, average, min, max and count with grouping. A separate page covers Day, Month and Year methods for date columns. In code, you open and read a query and then take column values from the current row. A comparison page shows queries replacing nested record loops.
+For users rather than developers, the data analysis page explains how to analyze list page and query data interactively, with no report needed. A practical order is: read the overview, build joins and filters, add aggregation, then read the dataset in AL or analyze it in the client.
 
 ## Key points
 
-- Queries combine records from one or more tables into one dataset, can calculate totals and group rows, and can be exposed as OData web services.
-- Data Item Links use DataItemLink and SqlJoinType, with InnerJoin, LeftOuterJoin, RightOuterJoin and FullOuterJoin, plus cross joins.
-- Filtering options: DataItemTableFilter property, ColumnFilter property, filter rows, and SetFilter/SetRange methods.
+- Two query types: normal queries for client display and analysis, and API queries for read-only web service endpoints.
+- Joins use the DataItemLink and SqlJoinType properties, with inner, left outer, right outer, full outer and cross joins.
+- Filtering works through the DataItemTableFilter property, the ColumnFilter property, filter rows, and the SetFilter and SetRange methods.
 - Aggregation uses the column Method property (Sum, Average, Min, Max, Count) across grouped records.
-- Day, Month and Year methods in query columns extract date parts from Date and DateTime fields, with UTC conversion relevant for DateTime.
-- In code, use OPEN, Read and TopNumberOfRows to read the dataset, then get column values from the current row.
-- Queries give better performance and simpler code than record variables when joining multiple tables in codeunits.
-- Data analysis mode offers columns, filters, row groups, pivot mode, date hierarchies, fields from related tables, and bookmarks to the Role Center.
+- Day, Month and Year methods extract date parts from Date and DateTime fields. The page mentions versions 26 and 27 and UTC conversion for DateTime.
+- After opening and reading a query, column values come from the current active row.
+- Queries can replace nested record loops for reading and summarizing data from several tables. The page covers TopNumberOfRows and performance.
+- The data analysis feature offers a columns pane, filters, row groups, pivot mode, date hierarchies and bookmarks to the Role Center. It is listed under 2026 release wave 2.
 
 ## Learn pages
 
 - [Accessing Columns of a Query Dataset](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns)
 - [Aggregating data in query objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-totals-grouping): Do calculations on the fields of a column and return the calculated value in the dataset. Know the Dynamics NAV Total methods for running queries.
 - [Analyze list page and query data using data analysis](https://learn.microsoft.com/dynamics365/business-central/analysis-mode): Learn how to use the analysis mode in Business Central to analyze data.
-- [Data Item Links](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins): Using queries, retrieve records from one or more tables and combine the records into rows in a single dataset.
 - [Filtering in Query objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-filters): Specify filters in a query to restrict the data in the resulting dataset. A filter applies conditions on fields in a table associated with the query.
+- [Query Data Item Links and Joins in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins): Link and join data items in Business Central AL queries, compare five join types, and understand their datasets with SQL examples.
 - [Query object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object): Description of the AL query object.
   - In the observatory: [Query 100 "Top Customer Overview"](../../../../../objects/query/100.md)
-- [Query Overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview): Description of the query object.
+- [Query Objects in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview): Choose normal or API query objects in Business Central. Learn how to filter results, read rows in AL, publish endpoints, and export data.
 - [Retrieving Date Data in Queries](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-retrieve-date-data): Learn how to retrieve year, month, or day from date fields in query results. Discover setup steps, examples, and best practices.
-- [Using Queries Instead of Record Variables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-using-instead-record-variables)
+- [Using Queries Instead of Record Variables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-using-instead-record-variables): Learn how to replace nested record reads with a query in Business Central while preserving filters, grouped quantities, sort order, and row limits.
+  - In the observatory: [Table 27 "Item"](../../../../../objects/table/27.md), [Table 32 "Item Ledger Entry"](../../../../../objects/table/32.md)
 
 ## Videos and posts
 

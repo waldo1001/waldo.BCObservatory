@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:13.261Z"
   flags: []
 generated:
-  at: "2026-10-08T06:31:25.130Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -50,7 +50,8 @@ links:
     - topic/dev-itpro/business-central-on-premises/upgrade/business-central-2024-release-wave-2-v25
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -64,7 +65,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 31224bd4f277647068783d66c2bd00f7c5f09de1c1a47c5a0f1d8c8c428d8f7c
@@ -100,5 +101,11 @@ Start by identifying your current version and whether the base application was m
 - [Upgrading Customized C/AL Application to Microsoft Base Application for version 25](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-to-microsoft-base-app-v25): Describes how to do an upgrade from a customized Business Central 14 to Microsoft Base Application for version 25.
 - [Upgrading Microsoft System and Base Application to Version 25](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-unmodified-application-to-v25): Describes how to upgrade an unmodified Business Central version 15 through 24 to version 25
 - [Upgrading Unmodified C/AL Application to version 25](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-unmodified-application-v14-v25): Describes how to upgrade an unmodified Business Central 14 application to version 25
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d.md) (community post): "During a Business Central 25 to 28.5 on-premises upgrade, the Invoke-NAVApplicationDatabaseConversion cmdlet fails"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

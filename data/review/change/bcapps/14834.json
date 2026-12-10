@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14834",
+  "input_hash": "44244ad4011930887c8a8f41c435d036512740efaf472948bb0e14d49fce0729",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.359Z",
+  "issues": [
+    "Matches the description: unique keys per logged item, a second pass limited to items with no residual actual cost, details limited to the field length, and new regression tests."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020553,
+    "changes_in_call": 6
+  }
+}

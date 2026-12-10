@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/running-things-in-the-background
 type: topic
 title: Running things in the background
-summary: "Background processing in AL for Business Central: page background tasks, Session.StartSession, the task scheduler and the job queue. It answers questions about choosing a mechanism, scheduling codeunits and reports, handling errors and retries, and concurrency and timeout limits online and on-premises."
+summary: "Background processing in AL for Business Central: page background tasks, Session.StartSession, the task scheduler and the job queue. It answers which mechanism to choose, how to create and run each one, how to handle results and errors, and what concurrency and timeout limits apply."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.070Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 6c412eb63c873da1d06e2fa67a0efa8fe7c372e910e87114e7731602fefa0b88
+  input_hash: e552476091a3742316708438abe244d085b6031e54243d09e84c25438da897ab
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-async-overview
@@ -34,8 +34,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks
-    title: Page Background Tasks
-    date: "2021-04-01"
+    title: Page Background Tasks in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -120,24 +120,28 @@ narrative: generated
 
 # Running things in the background
 
-> Background processing in AL for Business Central: page background tasks, Session.StartSession, the task scheduler and the job queue. It answers questions about choosing a mechanism, scheduling codeunits and reports, handling errors and retries, and concurrency and timeout limits online and on-premises.
+> Background processing in AL for Business Central: page background tasks, Session.StartSession, the task scheduler and the job queue. It answers which mechanism to choose, how to create and run each one, how to handle results and errors, and what concurrency and timeout limits apply.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Running things in the background · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Running things in the background · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This area covers the ways AL code can run work outside the user's foreground session. An overview page compares the mechanisms: page background tasks, Session.StartSession, the task scheduler and the job queue. It notes that each has limits for concurrency and timeouts, and that these differ between online and on-premises environments.\n\nPage background tasks, the task scheduler and the job queue each have their own page. Page Background Tasks covers read-only computations that keep a page responsive, with parent and child sessions, dictionary parameters, timeouts and error levels. The task scheduler page covers running codeunits and reports at a set date and time, with retry for transient errors and failure codeunits. The job queue page covers end-user scheduling of recurring background jobs through a dispatcher codeunit, with error handling and permissions. A subtopic holds the AL language reference pages for background processing.\n\nStart with the asynchronous processing overview to pick a mechanism and check its limits. Then read the page for that mechanism.
+This section covers the ways AL code can run work outside the current user session. The overview page, Asynchronous Processing in AL, compares page background tasks, Session.StartSession, the task scheduler and the job queue. It notes that each has concurrency and timeout limits that differ between online and on-premises environments.
+
+The other pages go into one mechanism each. Page background tasks run read-only computations in child sessions to keep pages responsive. The task scheduler runs codeunits and reports at a set date and time, with retry for transient errors. The job queue lets end users schedule recurring background jobs through a dispatcher. A subtopic holds the AL language reference pages for background processing.
+
+Start with the asynchronous processing overview to pick a mechanism. Then read the page for that mechanism.
 
 ## Key points
 
-- The overview compares page background tasks, Session.StartSession, task scheduler and job queue.
-- Concurrency and timeout limits differ between online and on-premises; settings named include ChildSessionsMaxConcurrency and BackgroundSessionsMaxConcurrent.
-- Page background tasks run read-only computations and long processes without blocking the user.
-- Page background tasks use parent and child sessions, dictionary parameters for input, configurable timeouts, and error levels Ignore, Warning and Error.
-- Page background tasks can be re-enqueued or conditionally cancelled.
-- The task scheduler uses CreateTask, SetTaskReady, TaskExists and CancelTask to run codeunits and reports at a given date and time.
-- The task scheduler retries retriable exceptions and can run failure codeunits.
-- The job queue lets end users schedule recurring background jobs via a dispatcher and an error handler, with parameter passing and permissions.
+- Four mechanisms are compared: page background tasks, Session.StartSession, task scheduler, job queue.
+- Concurrency and timeout limits differ between online and on-premises; settings such as ChildSessionsMaxConcurrency and BackgroundSessionsMaxConcurrent are named.
+- Page background tasks (version 15.2 and later) run read-only work in child sessions to improve page performance.
+- Page background task flow: write a task codeunit, call EnqueueBackgroundTask, read input with GetBackgroundParameters, return output with SetBackgroundTaskResult.
+- Page background task results and failures are handled in the OnPageBackgroundTaskCompleted and OnPageBackgroundTaskError triggers.
+- Task scheduler uses CreateTask, SetTaskReady, TaskExists and CancelTask to run codeunits and reports at set times. It supports retriable exceptions and failure codeunits.
+- Job queue gives end users recurring background jobs through a dispatcher codeunit and an error handler. It covers parameter passing, error messages and permissions.
+- A subtopic offers AL language reference pages (3 pages) for background processing.
 
 ## Subtopics
 
@@ -148,7 +152,7 @@ This area covers the ways AL code can run work outside the user's foreground ses
 - [Asynchronous Processing in AL for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-async-overview): Compare asynchronous processing options in Business Central. Choose page background tasks, background sessions, scheduled tasks, or job queues for your AL code.
 - [Job queue](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-job-queue): Learn about how the job queue works
   - In the observatory: [Codeunit 448 "Job Queue Dispatcher"](../../../../objects/codeunit/448.md), [Codeunit 450 "Job Queue Error Handler"](../../../../objects/codeunit/450.md), [Table 472 "Job Queue Entry"](../../../../objects/table/472.md)
-- [Page Background Tasks](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks): Explains how to create page background tasks in Business Central.
+- [Page Background Tasks in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks): Create page background tasks in Business Central to run read-only calculations, handle results and errors, and keep pages responsive.
 - [Task scheduler](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler): Learn about scheduled tasks and how the task scheduler works.
 
 ## Videos, posts and code changes

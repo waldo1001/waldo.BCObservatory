@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14330",
+  "input_hash": "adc1a91d8864e011bd4507c10b6078b9b10333fd3813d097c68e2fa86322e78a",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:06:08.343Z",
+  "issues": [
+    "Page matches the description, including the Planning Worksheet-only Reset Acceptances action and the line selection rules."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024735,
+    "changes_in_call": 6
+  }
+}

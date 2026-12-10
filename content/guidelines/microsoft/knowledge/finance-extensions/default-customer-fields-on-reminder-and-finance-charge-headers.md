@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:18:19.052Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ca55c873be67ca28111af54542d6c40f1685628c
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/default-customer-fields-on-reminder-and-finance-charge-headers.md
     title: "microsoft/BCQuality: Default customer fields on reminder and finance charge memo headers"
     date: "2026-12-08"
-    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
     t: null
     quote: null
 links:
@@ -145,4 +145,4 @@ See sample: [`default-customer-fields-on-reminder-and-finance-charge-headers.bad
 
 ---
 
-From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

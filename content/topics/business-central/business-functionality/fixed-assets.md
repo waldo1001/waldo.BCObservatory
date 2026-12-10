@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -392,6 +392,7 @@ links:
     - video/CkGTSItdTbs
     - video/LKt0K-EdiX0
   posts:
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-business-central-trivia-recap-october-19-23-2026--51cacae81d
     - post/yzhums-com/68230
     - post/yzhums-com/73564
   guidelines: []
@@ -418,7 +419,7 @@ coverage:
   learn: 40
   code: 75
   video: 2
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 20
@@ -545,6 +546,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../changes/bcapps/9326.md) (code change): "New extension app DepreciationDifferencesFI provides depreciation differences functionality"
 - [#9662 [Master]-Fixed Asset: Declining-Balance method - wrong calculation when running depreciation](../../../changes/bcapps/9662.md) (code change): "Fixed incorrect depreciation calculation when using the declining-balance method"
 - [#9687 [main] bug 642230 - Enhance FA General Report logic and add tests for Tax Deprec. Group and FA Posting Group handling](../../../changes/bcapps/9687.md) (code change): "Fixed a bug where the FA General Report procedures could clear the FA Posting Group"
+- [Business Central Trivia Recap: October 19–23, 2026](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-business-central-trivia-recap-october-19-23-2026--51cacae81d.md) (community post): "Fixed Assets remained challenging for participants, appearing in bottom three"
 - [Business Central 2025 wave 2 (BC27): Automatically create multiple fixed asset cards](../../../posts/yzhums-com/68230.md) (community post): "automatic creation of multiple fixed asset cards when posting purchase invoices"
 - [Business Central 2026 release wave 1 (BC28.1): Enable Investment Boost for fixed assets (Bonus Depreciation Method)](../../../posts/yzhums-com/73564.md) (community post): "Investment Boost for fixed assets, allowing eligible assets to deduct a configured percentage"
 - [What's New: Create Multiple Fixed Assets (2025 release wave 2)](../../../videos/CkGTSItdTbs.md) (video): "Create multiple fixed assets from purchase order; Fixed asset global availability"

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:16:07.701Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 70adb3178291dcf042bccf8089e13fd3c37a7846
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reach-warehouse-entries.md
     title: "microsoft/BCQuality: Lot and serial on warehouse picks come from warehouse tracking and reach warehouse entries"
     date: "2026-12-08"
-    commit: 42c14dbbc3d09fed5bd174e79d92660ba738cb97
+    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
     t: null
     quote: null
 links:
@@ -189,4 +189,4 @@ See sample: [`lot-and-serial-on-warehouse-picks-come-from-whse-tracking-and-reac
 
 ---
 
-From microsoft/BCQuality at 42c14db, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/development-and-administration/migrate-to-business-central-online",
-  "input_hash": "3242f53f292fe5bd2097b25494328d6c2ff8f34657aacde95d1ad49d68735c47",
-  "summary": "Migration of on-premises data to Business Central online: the cloud migration process, supported source paths (Business Central, Dynamics GP, SL, NAV, custom SQL), GP data mapping, the Cloud Migration Management page, and an FAQ. It answers questions on how to plan, run, monitor and complete a migration.",
-  "overview": "This section explains how to move on-premises data to Business Central online. It starts with two overview pages. One covers the on-premises to online process: the components involved (Azure Data Factory, Integration Runtime, pipelines) and a five-phase roadmap of preparation, setup, data replication, upgrade and completion. The other compares the supported migration paths and tools, including configuration packages, the cloud migration tool, company configuration templates and custom migration from SQL.\n\nTwo pages cover specifics. The Dynamics GP page describes what is migrated and how it is configured on the GP Company Migration Configuration page. The Manage Cloud Migration page describes the Cloud Migration Management page, which is the working area for running and tracking a migration. The FAQ covers requirements, limits and common setup questions.\n\nStart with the on-premises to online overview to understand the phases. Then read the source-specific page that matches your system. Use the management page and the FAQ while you run the migration.",
+  "input_hash": "9d7e1610d19e28828df82441aebe6fdf528b934d51f48a41744b457789a6d445",
+  "summary": "Migration of on-premises data to Business Central online: the cloud migration process and its phases, supported source products (Business Central, Dynamics GP, SL, NAV, C5), GP-specific data mapping, day-to-day management of a migration, and common questions. It answers what can be migrated, how, and how to run and monitor it.",
+  "overview": "This section explains how to move data from on-premises systems to Business Central online. It starts with two overview pages. One describes the on-premises to online cloud migration: the components (Azure Data Factory, Integration Runtime, pipelines) and a five-phase roadmap of preparation, setup, data replication, upgrade and completion. The other compares the migration paths for Business Central, Dynamics GP, SL, NAV and C5, including full data migration, the cloud migration tool, configuration packages, templates and custom SQL migration.\n\nTwo pages cover the work itself. The Dynamics GP page lists what is migrated and how it is configured on the GP Company Migration Configuration page. The management page describes the Cloud Migration Management page, which is the central place to run replication and upgrades, check status, and complete, pause or abandon a migration.\n\nStart with the overview pages to choose a path and understand the phases. Then use the management page while running the migration. Use the FAQ for questions on system requirements, data limits, SQL connection strings, the self-hosted integration runtime and permissions.",
   "key_points": [
-    "The migration roadmap has five phases: preparation, setup, data replication, upgrade and completion.",
-    "The process uses Azure Data Factory, Integration Runtime and pipelines. The FAQ covers the self-hosted integration runtime and the SQL connection string.",
-    "Supported sources include Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and custom SQL sources.",
-    "Other approaches named are configuration packages, company configuration templates, master data migration and a Business Central 14 reimplementation.",
-    "The Cloud Migration Management page offers actions to run data replication, run data upgrade, refresh status, complete, pause or abandon the migration. It also covers table and user mappings.",
-    "The Intelligent Cloud permission set is relevant to migration permissions.",
-    "GP migration covers fiscal periods (converted to accounting periods), chart of accounts segment mapping, dimensions, customers and vendors with outstanding transactions, inventory items, checkbook data and historical snapshots.",
-    "The overview also covers record links and notes migration, and the FAQ covers extension data migration, data limits and data compression."
+    "The on-premises to online migration uses Azure Data Factory, an Integration Runtime and pipelines, and follows five phases: preparation, setup, data replication, upgrade and completion.",
+    "Supported source workloads are on-premises Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and Dynamics C5.",
+    "Migration options include full data migration, the cloud migration tool, configuration packages, templates, custom SQL migration, and reimplementation from Business Central 14.",
+    "The Cloud Migration Management page offers actions to run data replication, run data upgrade, refresh status, complete, pause or abandon the migration, and to handle table and user mappings.",
+    "Dynamics GP migration covers fiscal periods (converted to accounting periods), chart of accounts with segment mapping, customer and vendor master records with outstanding transactions, inventory items, checkbook data and historical snapshots.",
+    "GP dimensions, shortcut dimensions and statistical accounts are set up through the GP Company Migration Configuration page.",
+    "An Intelligent Cloud permission set and the migration of record links and notes are part of the setup and process.",
+    "The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, extension data migration and data compression."
   ],
   "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-21T01:00:06.308Z",
+  "at": "2026-12-10T01:07:58.128Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.017447999999999998
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.133Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the overview says the data migration overview page 'compares' paths and tools. The source summary only says it covers them, so 'compares' is a slightly stronger word than the summary supports.",
-      "Minor: the GP key point leaves out shortcut dimensions and statistical accounts, which the GP page lists as features. This is not an error."
-    ],
-    "input_hash": "3242f53f292fe5bd2097b25494328d6c2ff8f34657aacde95d1ad49d68735c47",
-    "cost_usd": null
+    "cost_usd": 0.015201
   }
 }

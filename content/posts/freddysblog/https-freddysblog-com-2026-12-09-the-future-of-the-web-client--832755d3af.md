@@ -15,16 +15,16 @@ tags:
   - task distribution
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-10T01:05:46.217Z"
   flags: []
 generated:
-  at: "2026-12-10T00:16:24.093Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: fb435c39affe58791baf001d75c469e2e2185b5399ddde7bae9bf86948f2735d
+  input_hash: fe7aae23adda3ffecdf9522260a28d7389f69050288d8b9fd8dbd0e9348680fd
 evidence:
   - kind: blog
     url: https://freddysblog.com/2026/12/09/the-future-of-the-web-client/
@@ -91,24 +91,24 @@ preview:
   image_alt: null
   image_w: null
   image_h: null
-  site_name: null
-  favicon: null
-  probed_at: "2026-12-09T01:00:39.128Z"
+  site_name: Freddys blog
+  favicon: https://freddysblog.com/assets/images/site/favicon.png
+  probed_at: "2026-12-10T01:02:31.016Z"
 ---
 
 # The future of the Web Client
 
-[Read the post](https://freddysblog.com/2026/12/09/the-future-of-the-web-client/) · Freddys blog (Freddy Kristiansen) · 2026-12-09 · 1201 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://freddysblog.com/2026/12/09/the-future-of-the-web-client/) · Freddys blog (Freddy Kristiansen) · 2026-12-09 · 1201 words · tier community · reviewed (checked by Opus)
 
 > The Web Client will remain the specialist's tool for rare and complex tasks while automation, agents, and small apps take over repetitive and focused work. Rather than a UI refresh, the platform should evolve to support tasks moving out of the Web Client toward agentic ERP and specialized solutions.
 
 ## Key points
 
-- Web Client architecture has remained unchanged for 20+ years, with pages described by developers and shown across multiple frontends
-- Tasks are shifting from Web Client to automation (repetitive, structured), agents (repetitive but variable), and small apps (frequent, focused work)
-- Future Web Client becomes a specialist tool for rare, complex work like posting group setup and troubleshooting
-- Apps and agents can serve different scopes: butler (one person), steward (colleagues), or gardener (public users)
-- Partners should guide customers on which tasks to automate, delegate to agents, or build specialized apps for
+- The basic principles of the Web Client (role-based experience, pages described rather than drawn, a few page types, one page definition for many frontends) are the same as 20+ years ago, even though the technology underneath has changed
+- The author predicts tasks will move out of the Web Client: structured repetitive work to automation, variable repetitive work to agents, and frequent focused work to small apps or mobile clients
+- The Web Client would become a specialist tool for rare, complex work such as posting group setup and troubleshooting, so a new UI is not worth the investment
+- Apps and agents can serve one person (butler), colleagues (steward) or anyone who signs up (gardener), and partners should help customers decide what to automate, delegate or build
+- This is the author's prediction, not a description of current product capabilities
 
 ## Quotes
 

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,7 +74,8 @@ links:
   localizations: []
   videos:
     - video/_OClSlushOU
-  posts: []
+  posts:
+    - post/yzhums-com/70836
   guidelines: []
 learn_toc_path:
   - Integration
@@ -88,7 +89,7 @@ coverage:
   learn: 6
   code: 0
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 046db4ac1675927d209c40e73faacdc542a406d6ea64db390f462ed3136a9f27
@@ -136,6 +137,7 @@ Two pages support the work. The session and environment page shows how to use AL
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Dynamics 365 Business Central: Set up access to Business Central with Microsoft 365 licenses within BC (Not in Admin Center)](../../../../posts/yzhums-com/70836.md) (community post): "Microsoft 365 licensed users can view Business Central data in Teams without a Business Central license"
 - [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../../videos/_OClSlushOU.md) (video): "Business Central records in Teams chat links; Sales order modification"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

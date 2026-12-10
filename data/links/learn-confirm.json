@@ -98,12 +98,12 @@
     },
     "change/bcapps/10022": {
       "kind": "change",
-      "hash": "a0f8b641e2403c0366b206daad7d9ee2c0e2a20aa44864b2d06b943b71187b07",
-      "at": "2026-11-17T00:57:04.919Z",
+      "hash": "a6526d060786f937850b8d0b94a4cc8a2188175d0c2e40e17579ff22b1e5aafe",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-known-senders",
-          "reason": "Documents known senders configuration for Payables Agent email-based vendor invoice processing."
+          "reason": "Documents PA Known Sender table configuration and management for Payables Agent email processing"
         }
       ]
     },
@@ -532,12 +532,12 @@
     },
     "change/bcapps/10100": {
       "kind": "change",
-      "hash": "17b7b0f52240ce5547b5a20c97ffacea33f781d0b1f0d04dce012e93fe501712",
-      "at": "2026-10-28T10:51:15.935Z",
+      "hash": "cf8cd968604a984c2c86ecdfe46574497a39f407bd199bf9bb4d68b5c873676a",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-totals-grouping",
-          "reason": "Aggregating data in query objects covers HSN summary grouping and aggregation logic."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object",
+          "reason": "Query objects retrieve and display data from tables; supports GSTR-1 HSN summaries"
         }
       ]
     },
@@ -693,16 +693,12 @@
     },
     "change/bcapps/10141": {
       "kind": "change",
-      "hash": "a03646fa2b77708a3ca82add0b7c50609020e4f2b897a84f1d899048f2b0130b",
-      "at": "2026-11-18T00:56:00.395Z",
+      "hash": "0f5f1d6b09f9cd94f154c1652567ce8e7ba16ca661b7c2957b4b008c883ee1d2",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-actionable-errors",
-          "reason": "Actionable errors make error messages more understandable with Fix-it actions"
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-error-handling-guidelines",
-          "reason": "User experience guidelines for errors cover best practices for actionable error handling"
+          "reason": "Actionable errors provide Fix-it actions to unblock users with recommended solutions"
         }
       ]
     },
@@ -782,12 +778,12 @@
     },
     "change/bcapps/10158": {
       "kind": "change",
-      "hash": "8050b5ff33c1dc19de46d45a2c56363d820b9c912f93b40df81ce856233326b9",
-      "at": "2026-12-08T01:03:10.816Z",
+      "hash": "d45c617015da846f3031b00322fa23d5cd7f02681b46540c7c1fdbc0aa7fc432",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object",
-          "reason": "Query objects retrieve data from tables; this change adds data to Jobs query for display"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-invoice-jobs",
+          "reason": "Project sales query supports project invoicing and job details display"
         }
       ]
     },
@@ -896,31 +892,23 @@
     },
     "change/bcapps/10172": {
       "kind": "change",
-      "hash": "9ca8f565b347edd73a0f12de1c09f15eda7ae25e723c8a636e773cedaea8a4eb",
-      "at": "2026-11-11T00:56:07.865Z",
+      "hash": "a0507be958342dd874b08b8750d81121103da42f4f019da9e0022b91a5edb023",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-to-create-prepayment-invoices",
-          "reason": "Creates prepayment invoices with automatic calculation and update events for purchase orders."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-          "reason": "Publishing events allows extensibility for purchase prepayment processing updates."
+          "reason": "Documents prepayment invoice creation and updates for purchase orders"
         }
       ]
     },
     "change/bcapps/10173": {
       "kind": "change",
-      "hash": "54cc39ce55c3a8d67ea0fa6e81ef44ae573cb257811c97d158ebd24f756db581",
-      "at": "2026-12-08T01:03:10.816Z",
+      "hash": "aa3f7d89bf02c6d628d6392f22ed6e5342e5706d047945ab573330ddc97848f6",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-about-calculating-standard-cost",
-          "reason": "Documents standard cost calculation for manufacturing, subject of exposed cost calculation events"
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-          "reason": "Documents publishing events to expose them for subscription in AL objects"
+          "reason": "Manufacturing cost calculation events expose standard cost setup and updates"
         }
       ]
     },
@@ -1315,12 +1303,12 @@
     },
     "change/bcapps/10256": {
       "kind": "change",
-      "hash": "9401e9bee2fcf8b7d8fe34d885fa7d7d9346fd495bb381edde22c7070359d8a5",
-      "at": "2026-11-19T00:56:03.486Z",
+      "hash": "da3336712e740cadfe3474e86f1f0e60174d9de7dc7ed1dbd94083eff9f2fb1b",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-restapi-overview",
-          "reason": "HTTP and JSON API overview covers external service integration patterns used in Shopify customer API"
+          "reason": "HTTP and JSON APIs support Shopify customer API integrations"
         }
       ]
     },
@@ -2009,12 +1997,12 @@
     },
     "change/bcapps/10422": {
       "kind": "change",
-      "hash": "0720eb3de35b692a335dbad51965c5c2a03133571ec7bf036d3604e811d4a6a5",
-      "at": "2026-12-08T01:03:11.524Z",
+      "hash": "df29994f5b8917b40fdcd9fd7af122cf687b8635378a1b75bfda3959f50246db",
+      "at": "2026-12-10T01:05:03.298Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-          "reason": "Change exposes an event for service header extensibility as requested."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-publish-web-service",
+          "reason": "Publishing Service Header objects as web services exposes functionality to external systems"
         }
       ]
     },
@@ -2420,12 +2408,12 @@
     },
     "change/bcapps/10513": {
       "kind": "change",
-      "hash": "cd5397155ed93f8992f7a6e9ae2ac9740f3b4ad8c931b3b0447f2911d72d4246",
-      "at": "2026-12-08T01:03:11.524Z",
+      "hash": "05d0e64293491c163113d032efb6ee9c25892ebc221b429ff51b494c76aaa81d",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-          "reason": "Change exposes an event before job posting line total calculations for extensibility."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-invoice-jobs",
+          "reason": "Documents project sales invoices and posting processes that this extensibility change targets"
         }
       ]
     },
@@ -2485,16 +2473,12 @@
     },
     "change/bcapps/10520": {
       "kind": "change",
-      "hash": "e262b8aa389bc6377ac6053a837df04165d229c381dc63825a429a7d1164b030",
-      "at": "2026-12-08T01:03:11.524Z",
+      "hash": "cc2101c570c43ad8ba85367e43d5eb8e8e4aaf19f44e6a534bb4a4dc77f6cf30",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extensible-enums",
-          "reason": "Change uses document type enum in blocked customer event as extensible enumeration."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-          "reason": "Change modifies the blocked customer event for extensibility purposes."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/types-of-events-for-extensibility",
+          "reason": "Documents event types and patterns for extensibility that this blocked customer event implements"
         }
       ]
     },
@@ -2894,12 +2878,12 @@
     },
     "change/bcapps/10630": {
       "kind": "change",
-      "hash": "2db08ec08323f5660004224c69e923ed505da2e831f5f240f68b0aaa57b11658",
-      "at": "2026-11-03T00:57:03.169Z",
+      "hash": "cbacd777b2a49a194ac74a807dd1a181737f2cabd0012ccb3334d0b8363ee65c",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/check-purchase-amounts",
-          "reason": "Bank account reversal checks validate amounts and posting group integrity during purchase document posting."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately",
+          "reason": "Documents bank account reconciliation and reversal checks this change extends"
         }
       ]
     },
@@ -3041,16 +3025,12 @@
     },
     "change/bcapps/10716": {
       "kind": "change",
-      "hash": "bcf96206ae5dd04b9acbc69473ef8308a7b21966782d57b5285f4a28bb5cfb82",
-      "at": "2026-11-19T00:56:03.335Z",
+      "hash": "395e99a119be77480ff273faa2ba44cf467dc14f9d47f80de284723d99545009",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-drop-shipment",
-          "reason": "Drop shipment purchase order creation from sales order; page explains drop shipment workflow and linking."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-item-tracking-and-planning",
-          "reason": "Item tracking in requisition and purchase lines; page covers item tracking coordination with planning system."
+          "reason": "Documents drop shipments and purchase order creation from sales orders this bug fix addresses"
         }
       ]
     },
@@ -3509,12 +3489,12 @@
     },
     "change/bcapps/10900": {
       "kind": "change",
-      "hash": "9a96cdcc2b4d31cb4d0a5c62878d1205fd222999d25f3b11bd06022a5959a4ad",
-      "at": "2026-11-13T00:58:27.154Z",
+      "hash": "6b3c9b20898e537ca19747b08dbdad803ce1677dc4f41e6db1718ac3f3cc706a",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-how-suggest-vendor-payments",
-          "reason": "Describes batch job for suggesting vendor payments, related to job journal line suggestion functionality"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
+          "reason": "Documents publishing events in AL for exposing report sender and globals"
         }
       ]
     },
@@ -3667,12 +3647,12 @@
     },
     "change/bcapps/10960": {
       "kind": "change",
-      "hash": "3fcf0904d0c543bd09c4a115918866fd5f25790a6fa25505c397afdd555860db",
-      "at": "2026-12-04T01:05:50.452Z",
+      "hash": "686e2e02aade0b0041c1dacdde9b02e8852397375e7062dab19581ddff3c22ab",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-in-al",
-          "reason": "Documents events in AL including integration events for application extensibility."
+          "reason": "Documents integration events in AL for VAT date updates in localization"
         }
       ]
     },
@@ -3739,12 +3719,12 @@
     },
     "change/bcapps/10988": {
       "kind": "change",
-      "hash": "5ec485c5bb802fcf7f582cf83f16c2d92df7d80f0252033836cd7b9b1b727444",
-      "at": "2026-12-08T01:03:10.198Z",
+      "hash": "755237f945ab06d4608f34de14be423d8a97d79579d65b39689e141353b1b7c2",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-copy-items",
-          "reason": "Documents the Copy Item function that uses the codeunit being enhanced with the event."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations",
+          "reason": "Documents extending price calculations in Business Central through events and interfaces"
         }
       ]
     },
@@ -3761,12 +3741,12 @@
     },
     "change/bcapps/10991": {
       "kind": "change",
-      "hash": "be0d48be30286b2b38adb4b44140878e1ef42edb7282632feac2e33f6505f453",
-      "at": "2026-12-08T01:03:10.198Z",
+      "hash": "aed3d0bf2432560a21a54c068d8d8de246ffdaf93cba7240d0b43f48045d0f27",
+      "at": "2026-12-10T01:05:02.858Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/security/security-auditing",
-          "reason": "Documents security auditing and permission changes affecting user management and audit logs."
+          "reason": "Documents security auditing and user permission changes in Business Central"
         }
       ]
     },
@@ -3915,23 +3895,31 @@
     },
     "change/bcapps/11055": {
       "kind": "change",
-      "hash": "3aab19c644e61886fc0ab86cb55a603095b399f64c0271a26c5f0a6f28bd5e62",
-      "at": "2026-11-20T00:56:07.001Z",
+      "hash": "645c36698b2f1fea5bd46872826ee52e5aba87369e3bb84592594d6c0a7f66e7",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately",
+          "reason": "Reconcile bank accounts explains bank reconciliation and duplicate transaction handling in the reconciliation process."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/receivables-apply-payments-auto-reconcile-bank-accounts",
-          "reason": "Documents payment reconciliation matching and duplicate transaction handling in bank reconciliation."
+          "reason": "Payment reconciliation journal documentation covers the payment reconciliation journal used to match and reconcile transactions."
         }
       ]
     },
     "change/bcapps/11056": {
       "kind": "change",
-      "hash": "6142ea157b7d093d2a1f6d1712d99537af1607ee959bf8a565709928e47b9ed7",
-      "at": "2026-11-20T00:56:07.001Z",
+      "hash": "12ba3f257e8eca26d9750b3bdb65430a48d9ef2d239b62056da58aaf91ff92e8",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately",
+          "reason": "Reconcile bank accounts explains bank reconciliation and duplicate transaction handling in the reconciliation process."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/receivables-apply-payments-auto-reconcile-bank-accounts",
-          "reason": "Documents payment reconciliation matching and duplicate transaction handling in bank reconciliation."
+          "reason": "Payment reconciliation journal documentation covers the payment reconciliation journal used to match and reconcile transactions."
         }
       ]
     },
@@ -4331,27 +4319,31 @@
     },
     "change/bcapps/11171": {
       "kind": "change",
-      "hash": "b5d7ca512889417885ec018620c3853670cf1d6c5726ceed130ea23e98b5aa16",
-      "at": "2026-11-21T00:55:02.310Z",
+      "hash": "285e36d733de37371eb5c6e91a0fb7953d8f98aae2412e8c6f8797b50b659337",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/admin-how-to-set-up-a-dynamics-crm-connection",
-          "reason": "Security hardening for integration URLs in Dataverse connection setup and authentication."
+          "reason": "Connect to Dataverse explains setting up connections between Business Central and Dataverse, including URL configuration."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/admin-scheduled-synchronization-using-the-synchronization-job-queue-entries",
+          "reason": "Synchronizing Business Central and Dataverse covers integration setup and configuration including endpoint validation."
         }
       ]
     },
     "change/bcapps/11184": {
       "kind": "change",
-      "hash": "7fb206a4d3c8b61af1316ee4cf196343edece3f353f19f24966adffcd9eeec2f",
-      "at": "2026-12-08T01:03:11.257Z",
+      "hash": "6bf2942d8a5278e2d77d2551a2381469463b38db20c7bdeb511a9f29198065bd",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-setup-auditing",
-          "reason": "Change Log feature captures setup changes including user permission modifications and audit tracking."
+          "reason": "Audit changes to setup documents the change log tracking and financial report audit log functionality."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/security/security-auditing",
-          "reason": "Security auditing tracks changes to Access Control and Permission table entries relevant to user renaming."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-financial-reporting-auditing",
+          "reason": "Auditing and financial reporting covers financial report changes and permission sets for audit log access."
         }
       ]
     },
@@ -4579,23 +4571,23 @@
     },
     "change/bcapps/11259": {
       "kind": "change",
-      "hash": "e952f608280ad1474cb65abd4bb9c1e6fb633f06c0e3f681c4611838e680a537",
-      "at": "2026-12-05T01:01:44.189Z",
+      "hash": "d88f851815a17eca404880529a12e15952a8f6b6c5e550cd88d4922ce188de78",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-location-options",
-          "reason": "Documents LocationOptions configuration including provider selection settings"
+          "reason": "LocationOptions overview documents the postcode configuration and location provider selection settings."
         }
       ]
     },
     "change/bcapps/11260": {
       "kind": "change",
-      "hash": "c9a4f3b584c20b31912c8ea90ee2442c98da66490f382002efdc90eb3d5f704f",
-      "at": "2026-10-28T10:51:32.403Z",
+      "hash": "dac9f9a1edd223c403c0fc04162ee7dc104b84892e9778bd84b2d3d1b5073831",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/how-to-set-up-and-export-sales-vat-advance-notifications",
-          "reason": "Ruleset hardening for Sales VAT advance notification pages and setup"
+          "reason": "Sales VAT advance notifications explains German VAT declarations with the pages and setup included in this change."
         }
       ]
     },
@@ -4905,16 +4897,16 @@
     },
     "change/bcapps/11381": {
       "kind": "change",
-      "hash": "057ff8a468f465f8a2ac38a4f0d5066fb7e6edfcf221f58d3cc124c7e3c416d2",
-      "at": "2026-11-15T00:46:28.621Z",
+      "hash": "df526216d8d3f6d960992918471dbe0fc4a4f778c64329ddb51f9889e14157bd",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
-          "reason": "Explains per diem allowance configuration, matching the per-diem rules creation codeunit changes."
+          "reason": "Per diem and mileage allowances setup explains expense locations and per diem rules configuration."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
-          "reason": "Covers expense rule and category configuration, matching the rule conditions and headers codeunit changes."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
+          "reason": "Expense management overview covers expense agent configuration and rules setup for expense processing."
         }
       ]
     },
@@ -5175,12 +5167,12 @@
     },
     "change/bcapps/11502": {
       "kind": "change",
-      "hash": "097c2f4c65128bbc1b51671852d2865bf66f15c84a38d1b7b835fe240ad8c050",
-      "at": "2026-12-08T01:03:10.416Z",
+      "hash": "ce15ea59818fa0e358b18db4b53dd7a3adcfa4d66415939f17d0fd1a7a8a1d2e",
+      "at": "2026-12-10T01:05:04.718Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/finance-vat",
-          "reason": "VAT Date Handler for Czech functionality implements VAT settlement calculations per Czech tax law."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/how-to-setup-vat-date",
+          "reason": "Czech VAT date setup explains VAT date handling and events for Czech localization VAT functionality."
         }
       ]
     },
@@ -5432,12 +5424,12 @@
     },
     "change/bcapps/11611": {
       "kind": "change",
-      "hash": "1f26d6b612c0c2d8e17dd7b0bc390f8127d63b79328b0f2573e4686e49f13f22",
-      "at": "2026-12-08T01:03:10.416Z",
+      "hash": "e9a1a0b3e1a012dd4dc530328bfdcd0988c11fcda0651f1219026f8c239c7fb2",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v2.0/api/dynamics_graph_reference",
-          "reason": "Microsoft Graph API reference for Business Central resources including GraphQL queries."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log",
+          "reason": "Addresses telemetry monitoring including GraphQL request types for performance tracking."
         }
       ]
     },
@@ -5513,12 +5505,12 @@
     },
     "change/bcapps/11637": {
       "kind": "change",
-      "hash": "87b40afe1ce5b09200e000c51c5bae3a27b92e601b7a3bd3debf235ce65241ec",
-      "at": "2026-12-05T01:01:44.189Z",
+      "hash": "8af21f031271b5ed6aab581e38a0d1a29de7427ff4a8176dbbda8dbb2a5cf03b",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/SRB/posting-documents",
-          "reason": "Documents creation of invoices and credit memos from subscription contracts"
+          "reason": "Documents creation and posting of recurring billing documents from subscription contracts."
         }
       ]
     },
@@ -6061,8 +6053,8 @@
     },
     "change/bcapps/11854": {
       "kind": "change",
-      "hash": "76be6df6f82ece9c0a0b6f8173e7bd6c6d85757613524bd6c02d18c5e7452e96",
-      "at": "2026-11-16T00:57:06.322Z",
+      "hash": "570f41e4c9d55f88b28a18f89c548f1a67db5fb1a81864bb0121ae72bde88625",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": []
     },
     "change/bcapps/11866": {
@@ -6842,12 +6834,12 @@
     },
     "change/bcapps/12147": {
       "kind": "change",
-      "hash": "fd952f23b7c163d143dfedcca0c7140cc40f80d774ca6f5a6208612e277bd0e2",
-      "at": "2026-11-30T11:12:24.110Z",
+      "hash": "be604f85d602092fce919436e1dccf5b53bde4d53c437f7053b5fd1456b1684d",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
-          "reason": "Documents Expense Agent review and editing functionality enhanced by the Corp Card Expense Writer objects."
+          "reason": "Corporate card expense management and review functionality for expense details and compliance."
         }
       ]
     },
@@ -7159,12 +7151,12 @@
     },
     "change/bcapps/12261": {
       "kind": "change",
-      "hash": "a24103a0b3be9055042452f860f47ee34698cc95aaba1462b9757114437888cd",
-      "at": "2026-10-28T10:51:43.238Z",
+      "hash": "0be166e2ce669db7874af4b2e23aafe1437de4b3bd5a89d2eabccb405567bead",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/admin-scheduled-synchronization-using-the-synchronization-job-queue-entries",
-          "reason": "Documents automatic scheduling of Dataverse synchronization jobs, which the fix optimizes."
+          "reason": "Controls automatic synchronization scheduling between Business Central and Dataverse on bulk changes."
         }
       ]
     },
@@ -7233,12 +7225,12 @@
     },
     "change/bcapps/12296": {
       "kind": "change",
-      "hash": "cdb1d39546d0a324e6d45e52e46a1909c59a7806956c3b16183d0382f316ea80",
-      "at": "2026-12-09T01:02:35.414Z",
+      "hash": "0269eddb35a14b70f03eef36d53158203b603352e1a0e29905722d1da035b5d7",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1017",
-          "reason": "Job and job task objects relate to project billing and quote generation processes."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1016",
+          "reason": "Job and Job Task blocked customer validation relates to job quote generation and billing."
         }
       ]
     },
@@ -7696,12 +7688,12 @@
     },
     "change/bcapps/12519": {
       "kind": "change",
-      "hash": "72bfbd203141172f71a145e6059ab24d84fc594ad8047a0ddf24386685d7822b",
-      "at": "2026-12-05T01:01:44.189Z",
+      "hash": "cd89ca72f4c454086ca6b57724df2343c0b38570d989eaf63582134ed6a86460",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/SRB/posting-documents",
-          "reason": "Documents creation of invoices and credit memos from subscription contracts"
+          "reason": "Documents creation and posting of recurring billing documents from subscription contracts."
         }
       ]
     },
@@ -7855,16 +7847,12 @@
     },
     "change/bcapps/12561": {
       "kind": "change",
-      "hash": "afb40c6dae64214ccba9c5b2c10f4af78b1aa9515e36c552649cc019d85a94c7",
-      "at": "2026-12-03T01:06:24.096Z",
+      "hash": "71f6d21cada2d89741d94c91b02cc290ab3ce8eacb6486367ed777425b04e5b8",
+      "at": "2026-12-10T01:05:02.783Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-tax-matching",
-          "reason": "Documents Shopify tax matching feature that preserves tax matches after conflicts"
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify-tax-matching-application-card",
-          "reason": "Documents AI-based Shopify tax matching feature handling and responsible AI considerations"
+          "reason": "Preserves Shopify tax matching after rate conflicts during order synchronization."
         }
       ]
     },
@@ -7925,12 +7913,16 @@
     },
     "change/bcapps/12599": {
       "kind": "change",
-      "hash": "7bd2c547ac70e3368dc709f240c37964afe05dc41a67317c6c9dc7bb7d4e972e",
-      "at": "2026-11-25T01:04:01.787Z",
+      "hash": "f532c37e3d035bcb541d7d3c39caf280d62e101c4b5d45c419efd4ac828f2489",
+      "at": "2026-12-10T01:05:03.671Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
-          "reason": "Expense Agent enforces itemization for approvals as part of automated expense processing workflow."
+          "reason": "Documents Expense Agent's automated expense processing, itemization, and approval workflow features."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
+          "reason": "Documents setup of Expense Agent configuration and approval workflows relevant to this change."
         }
       ]
     },
@@ -7947,12 +7939,12 @@
     },
     "change/bcapps/12607": {
       "kind": "change",
-      "hash": "3b7aa365c824299d14cd78338fbccdce3cba12625fa661404b4835d15e8b0d3a",
-      "at": "2026-10-28T10:51:49.595Z",
+      "hash": "3bda96a893792da77f9d6721feeb1def20a41703bf5391ed1860b5e59d648812",
+      "at": "2026-12-10T01:05:03.671Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object",
-          "reason": "Documents query objects that retrieve and display data, improving performance through proper design."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-query-objects-and-performance",
+          "reason": "Query objects and their performance optimization, directly relevant to the Query object change."
         }
       ]
     },
@@ -8146,12 +8138,12 @@
     },
     "change/bcapps/12696": {
       "kind": "change",
-      "hash": "d6035da9731397057e01c80af1df0e26ce92c45a911f6b79cfa186588c9040f8",
-      "at": "2026-12-09T01:02:35.884Z",
+      "hash": "1751565ad074dd8c481a4c4359e189bd477aec656d385a5cbceefeda53b61b4b",
+      "at": "2026-12-10T01:05:03.671Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Norway/ui-extensions-setup-and-generate-saf-t-files-no",
-          "reason": "Documents Norwegian SAF-T file export setup and processing, directly relevant to SAF-T debit/credit totals fix."
+          "reason": "Documents Norwegian SAF-T file export setup and processing, the core feature being fixed."
         }
       ]
     },
@@ -8811,14 +8803,9 @@
     },
     "change/bcapps/13111": {
       "kind": "change",
-      "hash": "1c92cce02a73d155941f1c3e389be81e6bcfa6769407a7a278c8eafca69ac062",
-      "at": "2026-12-09T01:02:35.884Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events",
-          "reason": "Documents publishing events in AL, relevant to exposing modal helper functionality for extensibility."
-        }
-      ]
+      "hash": "2c3a64d24c11656d642a19dc2d1bbb74e375d0a9860c85a97571f96658d15303",
+      "at": "2026-12-10T01:05:03.671Z",
+      "picks": []
     },
     "change/bcapps/13112": {
       "kind": "change",
@@ -9289,12 +9276,12 @@
     },
     "change/bcapps/13303": {
       "kind": "change",
-      "hash": "a02da5f5bc2f3ec81e9c5aa2a40ed320605773a364d5e8e2106254d4b5f87777",
-      "at": "2026-10-31T01:02:54.880Z",
+      "hash": "0ea25319cf8bec6acb11b2ec77e690ac37c5113c676ba63ed11c3cb93eb78fe6",
+      "at": "2026-12-10T01:05:03.671Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-bank-reconciliation",
-          "reason": "Documents bank reconciliation with AI/Copilot assistance, which the codeunits implement."
+          "reason": "Documents bank reconciliation assist with Copilot and AI matching implementation details."
         }
       ]
     },
@@ -9333,16 +9320,16 @@
     },
     "change/bcapps/13326": {
       "kind": "change",
-      "hash": "af1c50fe8d6ab1e1d88e1e927825ee46508077f92336cce4856444833f1e1c1c",
-      "at": "2026-12-09T01:02:36.171Z",
+      "hash": "05bbfef4aae7761632dc9c77a926619fd925b015ada1a7547f5b62689a2effb9",
+      "at": "2026-12-10T01:05:03.671Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-configuration-package-trace",
-          "reason": "Configuration package telemetry tracks export/import operations; relates to Fabric Config Package Mgt cleanup."
+          "reason": "Documents configuration package telemetry tracking relevant to the cleanup and telemetry changes."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-application-insights-for-extensions-data",
-          "reason": "Platform telemetry events for apps/extensions; relates to test events and telemetry cleanup."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication",
+          "reason": "Documents service-to-service authentication relevant to Fabric platform authentication cleanup."
         }
       ]
     },
@@ -9766,14 +9753,9 @@
     },
     "change/bcapps/13476": {
       "kind": "change",
-      "hash": "a5a8d01f9e8b9432c66816636c8600ad2f7b690557d7cace419efbddf4fdef39",
-      "at": "2026-12-09T01:02:36.171Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-compilation-scope-overview",
-          "reason": "Compilation scope controls platform APIs accessible; relates to workspace read/write scope separation."
-        }
-      ]
+      "hash": "ac8d347e5777b7ca60020c5d3e7494d89e20d9aaefa04dea7ae8fe7a080c1d53",
+      "at": "2026-12-10T01:05:03.671Z",
+      "picks": []
     },
     "change/bcapps/13479": {
       "kind": "change",
@@ -9803,12 +9785,12 @@
     },
     "change/bcapps/13482": {
       "kind": "change",
-      "hash": "68a535386268466d716965405a8889ffb10520255b190ee7fadbd793c227220d",
-      "at": "2026-11-28T01:05:57.883Z",
+      "hash": "d7b3f326e566fa7149008b1c55eb9a9558a298ee60d5c863929c67ce7f129e85",
+      "at": "2026-12-10T01:05:03.671Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-use-non-deductible-vat",
-          "reason": "Documents using nondeductible VAT on purchase invoices and adjusting VAT amounts before posting."
+          "reason": "Documents nondeductible VAT posting and amounts relevant to this purchase invoice statistics fix."
         }
       ]
     },

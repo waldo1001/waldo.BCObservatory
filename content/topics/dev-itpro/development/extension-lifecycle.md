@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -282,13 +282,11 @@ links:
   localizations: []
   videos:
     - video/dSPRY1_f1S0
-    - video/FzsedSHN6iA
     - video/Gjs00Wy0HlI
     - video/vDGrVHQHLA0
     - video/weDf53bJOL4
     - video/WU2fLjIQSuU
   posts:
-    - post/demiliani-com/12116
     - post/demiliani-com/12422
   guidelines: []
   changes:
@@ -316,8 +314,8 @@ children:
 coverage:
   learn: 35
   code: 0
-  video: 6
-  blog: 2
+  video: 5
+  blog: 1
   guideline: 0
 bc_forms:
   - 149000
@@ -386,10 +384,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9601 Reset workflow templates no longer removes steps from active workflows](../../../changes/bcapps/9601.md) (code change): "Reset workflow templates no longer removes steps from active workflows"
 - [#177 Add retention policy knowledge to the privacy domain](../../../changes/bcquality/177.md) (code change): "Added guidance to the privacy domain in BCQuality about registering extension-owned tables"
 - [#93 Fix lifecycle compatibility guidance](../../../changes/bcquality/93.md) (code change): "Knowledge articles and samples on error handling, events, interfaces, upgrade, testing, web services"
-- [Dynamics 365 Business Central: automatic PTE unpublishing after update.](../../../posts/demiliani-com/12116.md) (community post): "automatically unpublishes PTE versions that are no longer installed"
 - [Dynamics 365 Business Central on-premises: accessing embedded in-app resources from runtime packages.](../../../posts/demiliani-com/12422.md) (community post): "Extensions can declare resource folders using the resourceFolders property"
 - [AL Go for GitHub February Office Hour](../../../videos/dSPRY1_f1S0.md) (video): "Private repository support in AL-Go"
-- [What happens if you install all the apps in Business Central?](../../../videos/FzsedSHN6iA.md) (video): "extension behavior; obsolete events; license validation; global triggers"
 - [What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)](../../../videos/Gjs00Wy0HlI.md) (video): "What's New: AL-Go for GitHub on Build and Performance"
 - [AL-Go for Github May Office Hour](../../../videos/vDGrVHQHLA0.md) (video): "AL-Go for Github May Office Hour"
 - [What's New in AL: Go for GitHub (2024 release wave 2)](../../../videos/weDf53bJOL4.md) (video): "What's New in AL: Go for GitHub (2024 release wave 2)"

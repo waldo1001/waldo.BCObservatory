@@ -1,36 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/data-analytics-and-reporting",
-  "input_hash": "9c72886cdfe9dcd5a6ccd9eef9fe3b32043eefc32ba79209c872960d4c3d7e2f",
-  "summary": "Data analytics and reporting in Business Central covers how to analyze and report on data: data analysis mode on lists and queries, Excel report layouts, Power BI integration and embedding, and queries as datasets or OData web services. It answers questions about choosing an analysis approach and building Excel or Power BI reports.",
-  "overview": "This section groups the options for getting insight out of Business Central data. One page compares the choices by organizational role: Power BI, data analysis on lists and queries, Excel with APIs (Power Query, PowerPivot), and report objects with Excel layouts. It is the best place to start when you need to pick an approach.\n\nThe other pages go deeper on each option. Data analysis mode lets users explore list and query data interactively without running a report. Excel layout pages explain how to create layouts and the data contract behind them. The Power BI pages describe the integration, how data is exposed through API pages and OData, and how to embed reports in pages. The query overview explains how to combine tables into one dataset and expose it as a web service.",
+  "input_hash": "bf4717b3751e760f68295d8e3db2029b4b3cfe6ffd036b160d314790e91accb8",
+  "summary": "Data analytics and reporting in Business Central covers in-client data analysis on lists and queries, query objects, Excel report layouts, and Power BI integration and embedding. It answers questions about choosing an analysis approach, building Excel layouts, and exposing or embedding data for Power BI.",
+  "overview": "This section describes the ways to analyze and share Business Central data. Options range from interactive analysis inside the client, to Excel-based report layouts, to Power BI dashboards and reports. The pages are organized by role and tool, so you can pick the approach that fits who needs the data.\n\nStart with \"Analyzing, pivoting, and sharing data in Business Central\" for an overview of the options by organizational role. For quick, no-report analysis, use the data analysis page on list pages and queries. Query objects supply data from one or more tables, either for client display or as read-only API endpoints.\n\nFor reporting, two pages cover Excel layouts: one on creating them and adding them to reports, and one on the data contract, system worksheets, translations and other design details. For Power BI, the introduction explains how data is exposed and used, and a separate page covers embedding reports in Business Central pages with AL.",
   "key_points": [
-    "Data analysis mode on lists and queries offers columns, filters, row groups, pivot mode, date hierarchies, and multiple analysis views, and views can be bookmarked to the Role Center.",
-    "Excel report layouts support formulas, PivotTables, PivotCharts, multiple worksheets, worksheet protection, and sensitivity labels.",
-    "The Excel layout data contract covers ExcelLayoutMultipleDataSheets, system worksheets, translations, named formulas, and drillthrough.",
-    "Power BI reports, scorecards, and dashboards can be embedded in pages using the Power BI embed framework, for example Power BI Embedded Report Part and Power BI Element Addin Host.",
-    "Embedded Power BI content can be tied to page context with SetCurrentListSelection and SetPageContext.",
-    "Business Central data reaches Power BI through API pages and OData, the Power Query connector, dataflows and datamarts, and Power BI Desktop.",
-    "Queries combine records from one or more tables, support totals and grouping, and come as normal queries or API queries that can be exposed as OData web services."
+    "Data analysis mode on list pages and queries offers columns, filters, row groups, pivot mode, date hierarchies, and multiple analysis views, without running a report.",
+    "Analysis views can include fields from related tables and be bookmarked to the Role Center.",
+    "Query objects combine data from one or more tables; normal queries serve client display and analysis, and API queries give read-only web service endpoints.",
+    "Queries support filtering with SetFilter and SetRange, aggregation such as sums and averages, and grouping.",
+    "Excel report layouts use formulas, PivotTables, PivotCharts, and multiple worksheets, and can be created from scratch or from an existing layout.",
+    "Creating an Excel layout report involves the data contract, ExcelLayoutMultipleDataSheets, system worksheets, translations, named formulas, and drillthrough.",
+    "Power BI integration exposes data through API pages and OData, with the Power Query connector, Power BI apps, dataflows, and datamarts.",
+    "Power BI reports, scorecards, and dashboards can be embedded in pages using the Power BI Embedded Report Part and Power BI Element Addin Host pages, with context set by SetCurrentListSelection and SetPageContext."
   ],
   "members_used": 7,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-15T00:50:39.448Z",
+  "at": "2026-12-10T01:07:58.559Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015097
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.062Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: key point 5 says SetCurrentListSelection and SetPageContext tie embedded Power BI content to page context. The embed page lists these methods only as features next to 'context keywords', so the purpose is inferred. It is a reasonable reading and needs no change.",
-      "Minor: the query overview also lists data analysis mode as a query feature. The narrative already covers data analysis on queries elsewhere, so nothing is lost."
-    ],
-    "input_hash": "9c72886cdfe9dcd5a6ccd9eef9fe3b32043eefc32ba79209c872960d4c3d7e2f",
-    "cost_usd": null
+    "cost_usd": 0.016095
   }
 }

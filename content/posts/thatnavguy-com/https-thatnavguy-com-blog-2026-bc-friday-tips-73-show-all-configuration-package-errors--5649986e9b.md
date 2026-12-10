@@ -17,7 +17,7 @@ review:
   at: "2026-10-08T01:55:06.435Z"
   flags: []
 generated:
-  at: "2026-11-09T00:15:52.409Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -79,7 +79,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-09T00:39:04.824Z"
+  probed_at: "2026-12-10T01:02:39.300Z"
 ---
 
 # BC Friday Tips #73 Show All Configuration Package Errors

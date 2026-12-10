@@ -2,21 +2,21 @@
 id: topic/business-central/development-and-administration/migrate-to-business-central-online
 type: topic
 title: Migrate to Business Central online
-summary: "Migration of on-premises data to Business Central online: the cloud migration process, supported source paths (Business Central, Dynamics GP, SL, NAV, custom SQL), GP data mapping, the Cloud Migration Management page, and an FAQ. It answers questions on how to plan, run, monitor and complete a migration."
+summary: "Migration of on-premises data to Business Central online: the cloud migration process and its phases, supported source products (Business Central, Dynamics GP, SL, NAV, C5), GP-specific data mapping, day-to-day management of a migration, and common questions. It answers what can be migrated, how, and how to run and monitor it."
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.133Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 3242f53f292fe5bd2097b25494328d6c2ff8f34657aacde95d1ad49d68735c47
+  input_hash: 9d7e1610d19e28828df82441aebe6fdf528b934d51f48a41744b457789a6d445
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-business-central-on-premises
@@ -28,7 +28,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data
     title: Business Central Online Data Migration Overview
-    date: "2026-11-17"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -66,8 +66,10 @@ links:
   topics:
     - topic/business-central/development-and-administration
   localizations: []
-  videos: []
-  posts: []
+  videos:
+    - video/y8WfOiJYDPs
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b
   guidelines: []
 learn_toc_path:
   - Development and administration
@@ -78,8 +80,8 @@ children: []
 coverage:
   learn: 5
   code: 1
-  video: 0
-  blog: 0
+  video: 1
+  blog: 1
   guideline: 0
 bc_forms:
   - 2502
@@ -90,28 +92,28 @@ narrative: generated
 
 # Migrate to Business Central online
 
-> Migration of on-premises data to Business Central online: the cloud migration process, supported source paths (Business Central, Dynamics GP, SL, NAV, custom SQL), GP data mapping, the Cloud Migration Management page, and an FAQ. It answers questions on how to plan, run, monitor and complete a migration.
+> Migration of on-premises data to Business Central online: the cloud migration process and its phases, supported source products (Business Central, Dynamics GP, SL, NAV, C5), GP-specific data mapping, day-to-day management of a migration, and common questions. It answers what can be migrated, how, and how to run and monitor it.
 
-Path: [Development and administration](../development-and-administration.md) > Migrate to Business Central online · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Development and administration](../development-and-administration.md) > Migrate to Business Central online · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how to move on-premises data to Business Central online. It starts with two overview pages. One covers the on-premises to online process: the components involved (Azure Data Factory, Integration Runtime, pipelines) and a five-phase roadmap of preparation, setup, data replication, upgrade and completion. The other compares the supported migration paths and tools, including configuration packages, the cloud migration tool, company configuration templates and custom migration from SQL.
+This section explains how to move data from on-premises systems to Business Central online. It starts with two overview pages. One describes the on-premises to online cloud migration: the components (Azure Data Factory, Integration Runtime, pipelines) and a five-phase roadmap of preparation, setup, data replication, upgrade and completion. The other compares the migration paths for Business Central, Dynamics GP, SL, NAV and C5, including full data migration, the cloud migration tool, configuration packages, templates and custom SQL migration.
 
-Two pages cover specifics. The Dynamics GP page describes what is migrated and how it is configured on the GP Company Migration Configuration page. The Manage Cloud Migration page describes the Cloud Migration Management page, which is the working area for running and tracking a migration. The FAQ covers requirements, limits and common setup questions.
+Two pages cover the work itself. The Dynamics GP page lists what is migrated and how it is configured on the GP Company Migration Configuration page. The management page describes the Cloud Migration Management page, which is the central place to run replication and upgrades, check status, and complete, pause or abandon a migration.
 
-Start with the on-premises to online overview to understand the phases. Then read the source-specific page that matches your system. Use the management page and the FAQ while you run the migration.
+Start with the overview pages to choose a path and understand the phases. Then use the management page while running the migration. Use the FAQ for questions on system requirements, data limits, SQL connection strings, the self-hosted integration runtime and permissions.
 
 ## Key points
 
-- The migration roadmap has five phases: preparation, setup, data replication, upgrade and completion.
-- The process uses Azure Data Factory, Integration Runtime and pipelines. The FAQ covers the self-hosted integration runtime and the SQL connection string.
-- Supported sources include Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and custom SQL sources.
-- Other approaches named are configuration packages, company configuration templates, master data migration and a Business Central 14 reimplementation.
-- The Cloud Migration Management page offers actions to run data replication, run data upgrade, refresh status, complete, pause or abandon the migration. It also covers table and user mappings.
-- The Intelligent Cloud permission set is relevant to migration permissions.
-- GP migration covers fiscal periods (converted to accounting periods), chart of accounts segment mapping, dimensions, customers and vendors with outstanding transactions, inventory items, checkbook data and historical snapshots.
-- The overview also covers record links and notes migration, and the FAQ covers extension data migration, data limits and data compression.
+- The on-premises to online migration uses Azure Data Factory, an Integration Runtime and pipelines, and follows five phases: preparation, setup, data replication, upgrade and completion.
+- Supported source workloads are on-premises Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and Dynamics C5.
+- Migration options include full data migration, the cloud migration tool, configuration packages, templates, custom SQL migration, and reimplementation from Business Central 14.
+- The Cloud Migration Management page offers actions to run data replication, run data upgrade, refresh status, complete, pause or abandon the migration, and to handle table and user mappings.
+- Dynamics GP migration covers fiscal periods (converted to accounting periods), chart of accounts with segment mapping, customer and vendor master records with outstanding transactions, inventory items, checkbook data and historical snapshots.
+- GP dimensions, shortcut dimensions and statistical accounts are set up through the GP Company Migration Configuration page.
+- An Intelligent Cloud permission set and the migration of record links and notes are part of the setup and process.
+- The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, extension data migration and data compression.
 
 ## Learn pages
 
@@ -125,10 +127,14 @@ Start with the on-premises to online overview to understand the phases. Then rea
   - Step: Phase 1 involves planning, verifying prerequisites, reviewing data quality, and optimizing migration performance.
   - Step: Phase 2 establishes connection and pipeline through Cloud Migration Setup assisted guide without replicating data.
 - [Business Central Online Data Migration Overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data): Learn to set up cloud data migration to Business Central online from supported Dynamics versions and Business Central on-premises, managed by Azure Data Factory.
-  - Supported migration paths include Business Central on-premises, Dynamics GP, Dynamics SL, and Dynamics NAV to online.
-  - Non-SQL source data can be migrated using configuration packages and templates to on-premises first.
-  - QuickBooks customers can use Microsoft apps to migrate to Business Central online.
-  - Business Central 14 reimplementation tool migrates selected business data for fresh start without legacy customizations.
+  - On-premises workloads can migrate to Business Central online to access cloud scenarios like machine learning, Power BI, and Power Automate.
+  - Non-SQL source data can be migrated using configuration packages and templates to on-premises first, then switched to online via cloud migration tool.
+  - QuickBooks users can migrate to Business Central online using Microsoft apps designed for that transition.
+  - Supported full migrations include Business Central on-premises, Dynamics GP, Dynamics SL, Dynamics NAV, and Dynamics C5 to Business Central online.
+  - Status: Business Central 14 reimplementation is in preview and migrates selected business data including master data, opening balances, setup, and open transactions.
+  - Custom migration from SQL-based sources is available as an alternative path to Business Central online.
+  - Migration process, data flow, and preparation tasks are similar across Business Central, Dynamics GP, and Dynamics SL with some differences.
+  - Business Central 14 preview reimplementation can also migrate selected historical data along with current business data.
 - [Dynamics GP Data Migration to Business Central Online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp): Learn which Dynamics GP master records, outstanding transactions, and historical data you can migrate to Business Central online and how to select them.
   - Fiscal periods in Dynamics GP migrate to Business Central as accounting periods; historical years come over as open.
   - Chart of accounts main segment becomes GL account; remaining segments become dimensions or shortcut dimensions.
@@ -159,6 +165,13 @@ Start with the on-premises to online overview to understand the phases. Then rea
   - In the observatory: [Page 40063 "Cloud Migration Management"](../../../objects/page/40063.md), [Page 9807 "User Card"](../../../objects/page/9807.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "NAV to Business Central migration is two sequential projects: upgrade first through version 14 and 25"
+- [#BCTalent Stories: GraVoc](../../../videos/y8WfOiJYDPs.md) (video): "migration; gp to bc transition; cross-skill program; consultant training"
 
 ## Business Central pages and reports
 

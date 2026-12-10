@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data
 type: topic
 title: Modifying data
-summary: "Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete, temporary and virtual tables, filter pages, media on records, Dataverse table properties, and keeping test data between extension publishes. It answers how-to and syntax questions for these tasks."
+summary: "Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete, temporary tables, virtual tables (Date, Integer), filter pages, media on records, Dataverse proxy tables, and keeping test data between publishes. It answers how-to questions about writing and managing data in AL code."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: b60cffd308855752ad1927a522ffa31739aad9edbe7a07880f16d7d89b8d330a
+  input_hash: 484e5f0bac0d497bf82caa09564aaf8c4a2bbc02168950740087c518015c161e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-filter-pages-for-filtering-tables
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development
     title: Enabling Microsoft Dataverse Tables for Extension Development
-    date: "2021-04-01"
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -142,34 +142,34 @@ narrative: generated
 
 # Modifying data
 
-> Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete, temporary and virtual tables, filter pages, media on records, Dataverse table properties, and keeping test data between extension publishes. It answers how-to and syntax questions for these tasks.
+> Modifying data in AL covers the methods and table types used to change and work with records: Insert, Modify, Delete, temporary tables, virtual tables (Date, Integer), filter pages, media on records, Dataverse proxy tables, and keeping test data between publishes. It answers how-to questions about writing and managing data in AL code.
 
 Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Modifying data · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section groups AL pages about writing and shaping data in Business Central tables. The core page documents the Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate methods, including syntax, return values and when Truncate is preferable to DeleteAll for bulk deletion.
+This section groups the AL topics for changing and handling data in tables. The core page documents the Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate methods, including syntax, return values and when Truncate is a better choice for bulk deletion.
 
-Several pages describe special kinds of tables. Temporary tables are in-memory tables that reduce network and database load. Virtual tables are read-only and computed at runtime, with the Date and Integer virtual tables covered in their own pages. Other pages cover runtime filter pages built with FilterPageBuilder, media on records, enabling Dataverse tables for extension development, and retaining test data between publishes.
+Other pages cover special kinds of tables. Temporary tables are in-memory tables that reduce network and database load. Virtual tables are read-only, computed at runtime and not stored in the database. The Date and Integer virtual tables are described in detail. AL proxy tables link extensions to Dataverse tables and columns.
 
-Start with the Insert, Modify and Delete page for the basic data operations. Then pick the page that matches your scenario, such as temporary tables for in-memory processing or the Date and Integer tables for reports and loops.
+Further pages cover user and developer tasks: building runtime filter pages with FilterPageBuilder, storing images with BLOB, Media or MediaSet types, and retaining sample data between extension publishes with schemaUpdateMode. Start with the data methods page, then pick the page that fits your scenario.
 
 ## Key points
 
-- Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate are the AL methods for maintaining data. Truncate is the high-performance option for bulk deletion compared with DeleteAll.
-- Temporary tables are in-memory tables. You can create them with the TableType property, temporary record variables, or the SourceTableTemporary page property.
-- Virtual tables are read-only, computed at runtime and not stored in the database. They expose integers, dates, OS files, disk drives and database storage information.
-- The Date virtual table (ID 2000000007) has fields for period type, start, end, number and name. It is used to filter and obtain date ranges for pages and reports.
-- The Integer virtual table (ID 2000000026) holds integers from -1,000,000,000 to 1,000,000,000. It is filtered to control loops in reports.
-- FilterPageBuilder creates runtime filter pages that set filters on multiple tables in a modal dialog. You add tables with the addtable method and records with the addrecord method.
-- Media on records can be stored with the BLOB, Media or MediaSet data types. It can be shown in list pages with a tile layout, in card pages and in reports.
-- The schemaUpdateMode setting in launch.json (Synchronize, Recreate, ForceSync) controls whether sample data is kept between extension publishes.
+- Insert, Modify, ModifyAll, Delete, DeleteAll and Truncate maintain data; Truncate is for high-performance bulk deletion versus DeleteAll.
+- Temporary tables can be set up with the TableType property, temporary record variables, or the SourceTableTemporary page property.
+- Virtual tables are read-only and computed at runtime; they give access to integers, dates, OS files, disk drives and database storage information.
+- The Date virtual table (ID 2000000007) has Period Type, Period Start, Period End, Period No. and Period Name fields for getting date ranges.
+- The Integer virtual table (ID 2000000026) covers -1,000,000,000 to 1,000,000,000 and is used to control loops in reports.
+- FilterPageBuilder creates runtime filter pages in a modal dialog for multiple tables, using the addtable and addrecord methods.
+- Media on records uses BLOB, Media or MediaSet data types, with display in tile layout list pages, card pages and reports (2021 release wave 1).
+- AL proxy tables for Dataverse use properties such as TableType, ExternalName, ExternalAccess, ExternalType, OptionMembers and OptionOrdinalValues.
 
 ## Learn pages
 
 - [Creating filter pages for filtering tables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-filter-pages-for-filtering-tables): Using the FilterPageBuilder data type to create a filter page in AL for Business Central.
 - [Date virtual table](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-date-virtual-table): The date virtual table in AL for Dynamics 365 Business Central
-- [Enabling Microsoft Dataverse Tables for Extension Development](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development): This topic explains how to enable Microsoft Dataverse tables for the extension development process.
+- [Enabling Microsoft Dataverse Tables for Extension Development](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development): Learn how to map Microsoft Dataverse tables and columns to AL proxy tables, set external field properties, and distinguish access from synchronization.
 - [Insert, Modify, ModifyAll, Delete, and DeleteAll Methods](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-insert-modify-modifyall-delete-and-deleteall-methods): Describes how to use the Insert, Modify, ModifyAll, Delete, and DeleteAll methods in Business Central
 - [Integer virtual table](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integer-virtual-table): The integer virtual table in AL for Dynamics 365 Business Central
 - [Synchronizing extension test data](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-retaining-data-after-publishing): Retaining table data after publishing an extension

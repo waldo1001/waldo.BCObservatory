@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
 type: topic
 title: Migrate to Business Central online
-summary: Migration of on-premises data to Business Central online from Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, or custom SQL sources. It answers questions on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs and troubleshooting.
+summary: "Migration of on-premises data to Business Central online: supported source systems (Business Central, Dynamics NAV, GP, SL, C5), custom SQL migrations, FAQ and troubleshooting. It answers which migration path to use, how the cloud migration tool is set up and run, and how to fix common replication problems."
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 6177cb2a88da1b487590e1480edb894bdde4bb5fe016c41756514916e667d04e
+  input_hash: aa7a6514d49d8abf92e2ed853c73b9e43a9fadcb11bc012c8a7551dd384adc43
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -48,7 +48,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data
     title: Business Central Online Data Migration Overview
-    date: "2026-11-17"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -341,28 +341,27 @@ narrative: generated
 
 # Migrate to Business Central online
 
-> Migration of on-premises data to Business Central online from Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, or custom SQL sources. It answers questions on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs and troubleshooting.
+> Migration of on-premises data to Business Central online: supported source systems (Business Central, Dynamics NAV, GP, SL, C5), custom SQL migrations, FAQ and troubleshooting. It answers which migration path to use, how the cloud migration tool is set up and run, and how to fix common replication problems.
 
 Path: [Implement Business Central online](../implement-business-central-online.md) > Migrate to Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how to move on-premises data and workloads into Business Central online. The overview page lists the supported paths and the approaches behind them: the cloud migration tool, configuration packages, company configuration templates, master data migration, and reimplementation from Business Central 14.
+This section covers moving data from on-premises systems to Business Central online. It starts with an overview page that lists the supported paths (full data migration with the cloud migration tool, configuration packages, templates, custom SQL migration, and reimplementation from Business Central 14) and the benefits of the cloud.
 
-Source-specific subtopics cover Business Central on-premises, Dynamics NAV, Dynamics GP and Dynamics SL. The Business Central, GP and SL subtopics follow similar stages: preparation, cloud migration setup, data replication, data upgrade and completion. The NAV subtopic covers the path through BC14 and the conversion of C/AL customizations to AL extensions.
+Source-specific subtopics follow: Business Central on-premises, Dynamics NAV, Dynamics GP and Dynamics SL. Each describes preparation, cloud migration setup, data replication, data upgrade and completion. The NAV subtopic also covers the route through BC14 and converting C/AL customizations to AL extensions.
 
-Start with the overview to pick a path, then open the subtopic for your source. For other SQL-based sources, use the custom migration page. Use the FAQ and the troubleshooting page when replication or setup fails.
+Own pages add a custom migration page for any SQL-based source, an FAQ, and a troubleshooting guide. Start with the overview to choose a path, then follow the subtopic for your source system. Use the FAQ and troubleshooting pages when setup or replication fails.
 
 ## Key points
 
-- The overview covers supported sources: Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and custom SQL sources.
-- Business Central on-premises, GP and SL migrations follow stages of setup, replication, data upgrade and completion.
-- Dynamics NAV migration goes through BC14 and requires converting C/AL customizations to AL extensions.
-- Custom SQL migrations can use no-code table, replication and setup mappings, custom migration apps, or an extended BC14 reimplementation tool.
-- Custom migration apps use a custom migration provider interface and a table mapping interface.
-- The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, permissions and data compression.
-- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company names and Tenant Media table monitoring.
-- The SL subtopic also covers error handling and post-migration users and permissions.
+- The overview covers migration paths for Business Central on-premises, Dynamics GP, SL, NAV and C5, including the cloud migration tool, configuration packages and templates.
+- Custom migrations from any SQL source can use no-code mappings (table, replication and setup mappings), custom migration apps, or an extended BC14 reimplementation tool.
+- Custom migration apps use the custom migration provider interface and the custom migration table mapping interface.
+- Dynamics NAV migrates through BC14, and C/AL customizations must be converted to AL extensions.
+- GP and SL subtopics follow the same stages: prerequisites, cloud migration setup, replication, data upgrade, and completion. GP also covers validation.
+- The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, the intelligent cloud permission set, extension data migration and data compression.
+- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup and diagnostics, company name validation, and Tenant Media table monitoring (version 25.0).
 
 ## Subtopics
 
@@ -374,10 +373,14 @@ Start with the overview to pick a path, then open the subtopic for your source. 
 ## More Learn pages
 
 - [Business Central Online Data Migration Overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data): Learn to set up cloud data migration to Business Central online from supported Dynamics versions and Business Central on-premises, managed by Azure Data Factory.
-  - Supported migration paths include Business Central on-premises, Dynamics GP, Dynamics SL, and Dynamics NAV to online.
-  - Non-SQL source data can be migrated using configuration packages and templates to on-premises first.
-  - QuickBooks customers can use Microsoft apps to migrate to Business Central online.
-  - Business Central 14 reimplementation tool migrates selected business data for fresh start without legacy customizations.
+  - On-premises workloads can migrate to Business Central online to access cloud scenarios like machine learning, Power BI, and Power Automate.
+  - Non-SQL source data can be migrated using configuration packages and templates to on-premises first, then switched to online via cloud migration tool.
+  - QuickBooks users can migrate to Business Central online using Microsoft apps designed for that transition.
+  - Supported full migrations include Business Central on-premises, Dynamics GP, Dynamics SL, Dynamics NAV, and Dynamics C5 to Business Central online.
+  - Status: Business Central 14 reimplementation is in preview and migrates selected business data including master data, opening balances, setup, and open transactions.
+  - Custom migration from SQL-based sources is available as an alternative path to Business Central online.
+  - Migration process, data flow, and preparation tasks are similar across Business Central, Dynamics GP, and Dynamics SL with some differences.
+  - Business Central 14 preview reimplementation can also migrate selected historical data along with current business data.
 - [Custom migration from any SQL source](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration): Learn how to set up and run custom migrations from any SQL-based source to Business Central online, including no-code options and custom migration apps.
   - No-code custom migration lets you select specific tables to copy from SQL source without writing code.
   - Replication mapping type copies data during data replication runs; Setup mapping type copies data during assisted setup before companies are created.

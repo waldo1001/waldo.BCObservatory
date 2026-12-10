@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online
 type: topic
 title: Implement Business Central online
-summary: "Implementing Business Central online: planning guides for business processes, the implementation lifecycle, and migration from other systems. It answers questions on scoping an implementation, the Success by Design stages, and moving on-premises data to the cloud."
+summary: "Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration, plus a subtopic on migrating on-premises data to the cloud. It answers how to plan and run an implementation, scope processes, and choose a migration path."
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 217065dca4f86c8ebd68928d915cff6fdbd72c0a7bb73a898841989ee891416b
+  input_hash: 039b7702fc6824cea145f1c17b588a8b8f93a22742dfa8a654854de02e6fe5b1
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -69,7 +69,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data
     title: Business Central Online Data Migration Overview
-    date: "2026-11-17"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -332,27 +332,27 @@ narrative: generated
 
 # Implement Business Central online
 
-> Implementing Business Central online: planning guides for business processes, the implementation lifecycle, and migration from other systems. It answers questions on scoping an implementation, the Success by Design stages, and moving on-premises data to the cloud.
+> Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration, plus a subtopic on migrating on-premises data to the cloud. It answers how to plan and run an implementation, scope processes, and choose a migration path.
 
 Path: Implement Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section helps teams plan and run a Business Central online implementation, whether it is a new rollout or a move from another system. Three guides sit at the top level: a business process planning guide, an implementation and migration guide, and an implementation lifecycle guide.
+This section covers the work of taking a Business Central online implementation from planning to go-live. Three guide pages set the frame: the Implementation Lifecycle Guide, the Business Process Planning Guide, and the Implementation and Migration Guide.
 
-The lifecycle guide uses the Success by Design framework from Dynamics 365 and takes a project from discovery through operation. The business process planning guide maps Dynamics 365 catalog processes to Business Central areas such as finance, purchasing, sales, inventory, manufacturing, projects, and service management. It helps you set scope and acceptance criteria. The implementation and migration guide covers planning, data migration, testing, go-live preparation, and post-implementation administration.
+The Lifecycle Guide uses the Success by Design framework, with the stages Discover, Initiate, Implement, Prepare, and Operate. The Business Process Planning Guide maps Dynamics 365 catalog processes to Business Central areas such as finance, purchasing, sales, inventory, manufacturing, projects, and service. It helps you define scope, acceptance criteria, and gaps. The Implementation and Migration Guide ties planning, data migration, testing, and go-live preparation to business process setup and admin tasks.
 
-Start with the lifecycle guide for the overall approach, then use the process planning guide to define scope. For moving data, go to the subtopic "Migrate to Business Central online". It has 47 pages on choosing a migration path, running the cloud migration tool, custom SQL migrations, FAQs, and troubleshooting.
+For moving existing data, the Migrate to Business Central online subtopic (47 pages) covers the supported source systems, how the cloud migration tool is set up and run, custom SQL migrations, and troubleshooting. A sensible order is to start with the lifecycle guide, then process planning, then the migration pages once you know your source system.
 
 ## Key points
 
-- The lifecycle guide follows Success by Design from discovery through operation and fits projects of any scope.
-- The business process planning guide maps catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management.
-- The process planning guide supports scope and acceptance criteria definition, gap analysis, and end-to-end scenarios.
-- The implementation and migration guide covers planning, data migration, testing, go-live preparation, and post-implementation administration.
-- It also touches environment configuration, user and permission management, and security and compliance.
-- Migration sources include Business Central, Dynamics NAV, Dynamics GP, Dynamics SL, and custom SQL.
-- The migration subtopic covers choosing a path, the cloud migration tool, custom SQL migrations, FAQs, and troubleshooting.
+- The Implementation Lifecycle Guide follows Success by Design: Discover, Initiate, Implement, Prepare, Operate.
+- The Business Process Planning Guide maps Dynamics 365 catalog processes to Business Central functionality areas.
+- Process planning supports scope definition, acceptance criteria, gap analysis, and end-to-end scenarios.
+- The Implementation and Migration Guide covers environment planning, user permissions, testing strategy, and go-live preparation.
+- Migration subtopic supports source systems: Business Central, Dynamics NAV, GP, SL, and C5.
+- Migration pages include custom SQL migrations, an FAQ, and troubleshooting for common replication problems.
+- Use the migration pages to choose a migration path and to set up and run the cloud migration tool.
 
 ## Subtopics
 

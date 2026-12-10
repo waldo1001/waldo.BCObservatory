@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:05:57.495Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -181,8 +181,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentprintready-event
-    title: OnAfterDocumentPrintReady Event
-    date: "2021-04-01"
+    title: OnAfterDocumentPrintReady Event Reference
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -202,8 +202,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onaftersetupprinters-event
-    title: OnAfterSetupPrinters Event
-    date: "2021-04-01"
+    title: OnAfterSetupPrinters Event Reference
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null

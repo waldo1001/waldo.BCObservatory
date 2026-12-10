@@ -2,25 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data",
   "title": "Business Central Online Data Migration Overview",
-  "blob": "2c67610b44e30385e1d721f5c10297e0856fe440",
+  "blob": "36ab28fce980e336f820ff2a4185305adf76ff26",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "fact",
-      "text": "Supported migration paths include Business Central on-premises, Dynamics GP, Dynamics SL, and Dynamics NAV to online."
+      "text": "On-premises workloads can migrate to Business Central online to access cloud scenarios like machine learning, Power BI, and Power Automate."
     },
     {
       "kind": "fact",
-      "text": "Non-SQL source data can be migrated using configuration packages and templates to on-premises first."
+      "text": "Non-SQL source data can be migrated using configuration packages and templates to on-premises first, then switched to online via cloud migration tool."
     },
     {
       "kind": "fact",
-      "text": "QuickBooks customers can use Microsoft apps to migrate to Business Central online."
+      "text": "QuickBooks users can migrate to Business Central online using Microsoft apps designed for that transition."
     },
     {
       "kind": "fact",
-      "text": "Business Central 14 reimplementation tool migrates selected business data for fresh start without legacy customizations."
+      "text": "Supported full migrations include Business Central on-premises, Dynamics GP, Dynamics SL, Dynamics NAV, and Dynamics C5 to Business Central online."
+    },
+    {
+      "kind": "status",
+      "text": "Business Central 14 reimplementation is in preview and migrates selected business data including master data, opening balances, setup, and open transactions."
+    },
+    {
+      "kind": "fact",
+      "text": "Custom migration from SQL-based sources is available as an alternative path to Business Central online."
+    },
+    {
+      "kind": "fact",
+      "text": "Migration process, data flow, and preparation tasks are similar across Business Central, Dynamics GP, and Dynamics SL with some differences."
+    },
+    {
+      "kind": "fact",
+      "text": "Business Central 14 preview reimplementation can also migrate selected historical data along with current business data."
     }
   ],
   "dropped": 0,
@@ -28,8 +44,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005948,
-      "pages_in_call": 9
+      "cost_usd": 0.003931,
+      "pages_in_call": 1
     }
   ]
 }

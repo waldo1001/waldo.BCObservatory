@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.034Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,6 +92,7 @@ links:
     - video/7rIHz0zrgWU
     - video/b54ehH4AlFA
     - video/mnxOSl1Y9PI
+    - video/sk5CaXnvvng
     - video/tDcT_51ktqo
   posts:
     - post/demiliani-com/17710
@@ -113,7 +114,7 @@ children:
 coverage:
   learn: 8
   code: 0
-  video: 4
+  video: 5
   blog: 3
   guideline: 0
 bc_forms: []
@@ -180,6 +181,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Telemetry (2023 release wave 2)](../../../../videos/7rIHz0zrgWU.md) (video): "AI assisted performance analysis; Key influencers analysis; Top segments analysis"
 - [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../videos/b54ehH4AlFA.md) (video): "telemetry; financial reporting; application insights; row definitions"
 - [What's New: Key Updates in our Learning Content (documentation) For Developers (2024 release wave 1)](../../../../videos/mnxOSl1Y9PI.md) (video): "Telemetry for AL Developers; Security for Developers; Extensibility Overview"
+- [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../../videos/sk5CaXnvvng.md) (video): "telemetry; error handling; delta links; http client"
 - [What's New: Server and Database - A Faster Runtime (2023 release wave 2)](../../../../videos/tDcT_51ktqo.md) (video): "Exclusive Time Telemetry; Session Creation Performance Improvement"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

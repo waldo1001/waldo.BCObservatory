@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15021",
+  "input_hash": "05efb0e10fbc216975fc00389134a7f21155bcb16c40c12b9986041c7ee9ab6c",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:06:08.343Z",
+  "issues": [
+    "Summary and key points match the description of the company access check, shared lookup and Copy Company cleanup."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024735,
+    "changes_in_call": 6
+  }
+}

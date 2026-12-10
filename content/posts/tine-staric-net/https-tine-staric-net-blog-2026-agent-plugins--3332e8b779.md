@@ -21,7 +21,7 @@ review:
   at: "2026-10-08T01:54:45.108Z"
   flags: []
 generated:
-  at: "2026-11-09T00:15:52.409Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -75,7 +75,7 @@ preview:
   image_h: null
   site_name: Tech Adventures in Business Central | AL Development & AI Solutions
   favicon: https://tine.staric.net/favicon.ico
-  probed_at: "2026-11-09T00:38:59.075Z"
+  probed_at: "2026-12-10T01:02:32.222Z"
 ---
 
 # Distributing Agents with Plugins

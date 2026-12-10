@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/development-and-administration",
-  "input_hash": "aac969884672c863439868ae1269429808321e524cc4271f329953b45d856bf4",
-  "summary": "Development and administration for Business Central covers running and administering online tenants, customizing the user experience, developing AL extensions, configuring Copilot and agents, tracking deprecated features, performance, master data sync across companies, and migrating on-premises data to Business Central online. It answers how-to questions for administrators, developers and partners.",
-  "overview": "This area brings together the work needed to set up, run, extend and tune a Business Central environment. Administrators will find tenant-level guidance (user management, licensing, environment updates, telemetry, delegated partner administration) and a larger set of task pages on permissions, user settings, companies, job queues, web services, printers, languages and indexes.\n\nCustomization pages explain how to change what users see: profile page layouts, Premium vs Essentials experience, cue colors, personalization and extension management. Developers start with the AL extension pages, which describe building tables, pages, codeunits and reports with AL and Visual Studio Code. Performance and deprecation pages help with tuning and with planning around removed features.\n\nSmaller subtopics cover master data synchronization (setting up a subsidiary to pull customers, vendors, items and employees from a source company) and migration of on-premises data to the cloud. A good starting point is the hub landing page, then Administration of Business Central Online for tenant work or Developing extensions in AL for code.",
+  "input_hash": "c7677f318411573c2426d752de551ac1a621d410e09884339757564a463342c7",
+  "summary": "Development and administration for Business Central covers running online tenants, administering environments, customizing the user experience, developing AL extensions, tuning performance, syncing master data across companies, and migrating on-premises data to the cloud. It answers how-to, setup and deprecation questions for administrators, developers and partners.",
+  "overview": "This section serves administrators, developers, consultants and resellers. The top-level pages introduce the area and cover online tenant administration (users, licensing, environment updates, telemetry, delegated partner access), Copilot and agent configuration, AL extension development, performance, and the list of deprecated features.\n\nSubtopics go deeper. Administration tasks covers access and permissions, user settings, company creation, job queues, web services, printers and more. Customize Business Central covers profiles, personalization and extensions. Two smaller subtopics handle master data synchronization between companies and migration of on-premises data to Business Central online.\n\nStart with the \"Development and administration for Business Central\" page for orientation. Online administrators then go to \"Administration of Business Central Online\" and the administration tasks. Developers start with \"Developing extensions in AL\" and check the deprecated features page before building.",
   "key_points": [
-    "Administration tasks (34 pages) cover access and permissions, user settings and profiles, company creation, job queues, web services, printers, languages and indexes.",
-    "Customization (30 pages) covers profile layouts, Premium vs Essentials, colored cue indicators, personalization and managing extensions.",
-    "Copilot and agent capabilities are configured on the Copilot & agent capabilities page, including data movement across geographies and per-feature activation (Chat, Analysis assist, Autofill, Bank reconciliation assist, Expense Agent); the page cites version 29.",
-    "AL extension development uses Visual Studio Code with table extensions, page extensions, snippets, compiler validation and a drag-and-drop designer.",
-    "The deprecated features page lists removals and replacements by release wave (2019 through 2027), such as the AMC Fundamentals app, Peppol BIS 3.0 migration, API v1.0 to v2.0 and legacy Power BI apps.",
-    "Performance guidance covers the Performance toolkit extension, page caching and performance monitoring.",
-    "Master data sync lets a subsidiary pull customer, vendor, item and employee data from a source company, with monitoring and troubleshooting afterward.",
-    "Cloud migration supports Business Central, Dynamics GP, SL, NAV and custom SQL sources, with GP data mapping, the Cloud Migration Management page and an FAQ."
+    "Online administration covers user management, permissions, licensing, environment updates, telemetry and delegated partner administration.",
+    "The Copilot & agent capabilities page (Business Central version 29) lets admins turn individual features on or off, such as Chat, Analysis assist, Autofill, Bank reconciliation assist and Expense Agent. It also controls data movement across geographies.",
+    "AL extension development uses Visual Studio Code and covers extending tables, pages, codeunits and reports, with snippets and compiler validation.",
+    "The deprecated features page lists removals and replacements by release wave, from 2019 to 2027 wave 1. Examples are the AMC Fundamentals app, the move to Peppol BIS 3.0, the finance reports API, and the move from API v1.0 to v2.0.",
+    "Performance guidance includes the Performance toolkit extension, page caching and performance monitoring.",
+    "Master data sync lets a subsidiary pull customer, vendor, item and employee data from a source company, with monitoring and troubleshooting.",
+    "Cloud migration supports Business Central, Dynamics GP, SL, NAV and C5 as sources. It includes GP data mapping and guidance for managing a migration.",
+    "Customization topics include profile page layouts, Premium vs Essentials experience, colored cue indicators and personalization."
   ],
   "members_used": 6,
   "subtopics_used": 4,
   "prompt_version": 1,
-  "at": "2026-12-04T01:08:21.933Z",
+  "at": "2026-12-10T01:08:15.261Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.017879000000000003
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-12-04T01:08:30.481Z",
-    "verdict": "approve",
-    "issues": [
-      "The overview prose does not mention the Copilot and agent capabilities page, although a key point covers it. This is a minor gap.",
-      "The hub landing page also lists deployment options, Power Platform integration, AL-Go for GitHub and learning paths, which the narrative leaves out. This is optional."
-    ],
-    "input_hash": "aac969884672c863439868ae1269429808321e524cc4271f329953b45d856bf4",
-    "cost_usd": 0.046516
+    "cost_usd": 0.017025
   }
 }

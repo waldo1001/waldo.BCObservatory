@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15137",
+  "input_hash": "3b3681fdd60438187346d7db26399f54ec88b63accac3f08f455571498f75fdd",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:08.343Z",
+  "issues": [
+    "behavior_change should be true: outside SaaS the IC Partner Code index operations introduced by #14818 no longer run, so on-premises indexes stay as they were before.",
+    "Summary and key points are otherwise supported."
+  ],
+  "applied": [
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024735,
+    "changes_in_call": 6
+  }
+}

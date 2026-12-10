@@ -2,20 +2,20 @@
 id: topic/dev-itpro/business-central-on-premises
 type: topic
 title: Business Central on-premises
-summary: Business Central on-premises covers planning and installing deployments, administering servers and integrations, and upgrading from version 14 through version 29 (2026 release wave 2). It answers how-to questions on topology, setup, configuration, upgrade paths, and migrating legacy help content.
+summary: Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus one page on migrating legacy help content. It answers questions about component topology, installation, configuration, integrations, and upgrade paths from version 14 through version 29.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-04T01:08:31.568Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: aff71436494658f19a07ba3b01f8d2a3cb2c85dc3646292046966bd32e5ebe10
+  input_hash: 33aa1f5c4dede7c5616f739644131816bedd435689a5f7e92be96c6d3625d88f
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-overview
@@ -35,6 +35,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/administration-shell
     title: Business Central Administration Shell
     date: "2026-09-01"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
+    title: Business Central Mobile App Development Overview
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -290,13 +297,6 @@ evidence:
     commit: null
     t: null
     quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update-v26
-    title: Install a Business Central 2025 Release Wave 1 (Version 26) Update
-    date: "2025-09-02"
-    commit: null
-    t: null
-    quote: null
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/migrate-help
@@ -338,27 +338,27 @@ narrative: generated
 
 # Business Central on-premises
 
-> Business Central on-premises covers planning and installing deployments, administering servers and integrations, and upgrading from version 14 through version 29 (2026 release wave 2). It answers how-to questions on topology, setup, configuration, upgrade paths, and migrating legacy help content.
+> Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus one page on migrating legacy help content. It answers questions about component topology, installation, configuration, integrations, and upgrade paths from version 14 through version 29.
 
-Path: Business Central on-premises · tier official · system none · narrative reviewed (checked by Opus)
+Path: Business Central on-premises · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for practitioners who run Business Central on their own infrastructure. It is split into three areas: Deployment, Administration and Upgrade. One page sits directly in the hub and covers migrating legacy help content to the Business Central format.
+This section groups everything needed to run Business Central on your own infrastructure. It is split into three subtopics that follow the lifecycle of an installation: Deployment, Administration and Upgrade. A single page at the hub level explains how to migrate legacy help content into the Business Central help format.
 
-Deployment is the starting point for a new environment. It covers planning, component topology, installing with Setup, service accounts, database provisioning, certificates and lifecycle policy. Administration then covers day-to-day operation: the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.
+Start with Deployment to plan which components go where, install them with Setup, provision service accounts, set up multitenant databases and certificates, and check the lifecycle policy. Move to Administration for day-to-day work with the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.
 
-Upgrade is the largest area, with 113 pages. It lists supported upgrade paths and per-release procedures from version 14 through version 29, plus known issues and C/AL-to-AL and table migration articles. Check the source version first to find which path and steps apply. The help migration page covers reusing existing web content, converting PDFs or documents to Markdown, and deploying to websites that work with Business Central help configuration.
+Use Upgrade when moving to a newer release. It lists supported upgrade paths, per-release procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. The help migration page is separate and applies if you have existing help content to reuse.
 
 ## Key points
 
-- Deployment (63 pages): planning, component topology, installing with Setup, service account and database provisioning, certificates, lifecycle policy.
-- Administration (38 pages): Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring.
-- Integrations covered in Administration: Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.
-- Upgrade (113 pages): supported upgrade paths and per-release procedures from version 14 through version 29 (2026 release wave 2).
-- Upgrade also includes known issues and C/AL-to-AL and table migration articles.
-- Legacy help can be migrated by reusing existing web content or converting PDFs and documents to Markdown.
-- Migrated help is deployed to websites that integrate with Business Central help configuration, with tooltip support.
+- Deployment (63 pages) covers planning, component topology, Setup installation, service accounts, multitenant databases, security certificates and lifecycle policy.
+- Administration (38 pages) covers the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout and monitoring.
+- Administration also covers integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.
+- Upgrade (113 pages) documents supported upgrade paths and per-release procedures from version 14 through version 29 (2026 release wave 2).
+- Upgrade includes known issues and C/AL-to-AL and table migration articles.
+- Legacy help can be migrated by reusing existing web content or converting PDFs or documents to Markdown, then deploying to a website that works with Business Central help configuration.
+- Migrated help supports tooltips.
 
 ## Subtopics
 

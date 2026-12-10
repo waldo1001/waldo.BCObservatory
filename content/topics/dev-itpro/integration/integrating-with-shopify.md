@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:29.802Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -256,7 +256,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company](../../../changes/bcapps/13678.md) (code change): "Shopify customer creation from companies now correctly applies payment terms"
 - [#13883 [Shopify] Initialize return processing for existing shops on upgrade](../../../changes/bcapps/13883.md) (code change): "Initialize return processing for existing shops on upgrade"
 - [#13899 Bugfix/issue 13425 shopify wrong curr amount refund](../../../changes/bcapps/13899.md) (code change): "Fixed Shopify refund sales line creation to use the correct amount"
-- [#14060 [Shopify] Automatically move negative exchange lines](../../../changes/bcapps/14060.md) (code change): "Shopify shop configurations now offer an option to automatically move negative exchange lines"
+- [#14060 [Shopify] Automatically move negative exchange lines](../../../changes/bcapps/14060.md) (code change): "Automatically move negative exchange lines from return orders into separate sales"
 - [#14123 [Shopify] Keep gift cards from unverified POS returns on the sales invoice](../../../changes/bcapps/14123.md) (code change): "Shopify gift card handling on POS unverified returns so they remain on sales invoices"
 - [#14282 [Shopify] Check staff access independently of plan detection](../../../changes/bcapps/14282.md) (code change): "Shopify connector now checks staff member access independently through API queries"
 - [#14390 [main] [E-Documents][PEPPOL] V1 import fails for UBL invoices using alternate cac/cbc namespace prefixes](../../../changes/bcapps/14390.md) (code change): "PEPPOL import for UBL invoices now handles alternate"
@@ -286,7 +286,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9751 Extract invoice date into Invoice Date field and recover due date fro…](../../../changes/bcapps/9751.md) (code change): "Invoice Date on the purchase draft is now filled from the extracted invoice date"
 - [#9772 [PA][Pioneer]: Numeric line fields mis-extracted (discount, quantity, unit of measure)](../../../changes/bcapps/9772.md) (code change): "E-Document importer now preserves zero quantities instead of forcing them to 1"
 - [#9952 Show address lines 1-3 in address lookup display text](../../../changes/bcapps/9952.md) (code change): "address lookup modal for Ideal Postcodes now displays address lines"
-- [What's New: Shopify Connector B2B Functionality (2024 release wave 1)](../../../videos/3tmaVpPTQLw.md) (video): "shopify connector; b2b; order editing; company synchronization; customer synchronization"
+- [What's New: Shopify Connector B2B Functionality (2024 release wave 1)](../../../videos/3tmaVpPTQLw.md) (video): "Shopify Connector B2B Functionality order editing company synchronization inventory"
 - [What's New in Shopify Connector: Troubleshoot export issues -skipped records page (2025)](../../../videos/5Qfc7r618OM.md) (video): "Shopify skipped records page; Logging mode field for Shopify connector"
 - [What's New: Product Information Management in Shopify Connector (2026 release wave 1)](../../../videos/6vHJQggN4F4.md) (video): "Item Variant Image Export to Shopify; Item Attributes for Shopify Options"
 - [What's New: Shopify Connector (2024 release wave 2) in 2 minutes](../../../videos/AR2FiD64wbw.md) (video): "Meta Fields Import/Export; Language Translation Synchronization"

@@ -1,36 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises",
-  "input_hash": "aff71436494658f19a07ba3b01f8d2a3cb2c85dc3646292046966bd32e5ebe10",
-  "summary": "Business Central on-premises covers planning and installing deployments, administering servers and integrations, and upgrading from version 14 through version 29 (2026 release wave 2). It answers how-to questions on topology, setup, configuration, upgrade paths, and migrating legacy help content.",
-  "overview": "This section is for practitioners who run Business Central on their own infrastructure. It is split into three areas: Deployment, Administration and Upgrade. One page sits directly in the hub and covers migrating legacy help content to the Business Central format.\n\nDeployment is the starting point for a new environment. It covers planning, component topology, installing with Setup, service accounts, database provisioning, certificates and lifecycle policy. Administration then covers day-to-day operation: the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.\n\nUpgrade is the largest area, with 113 pages. It lists supported upgrade paths and per-release procedures from version 14 through version 29, plus known issues and C/AL-to-AL and table migration articles. Check the source version first to find which path and steps apply. The help migration page covers reusing existing web content, converting PDFs or documents to Markdown, and deploying to websites that work with Business Central help configuration.",
+  "input_hash": "33aa1f5c4dede7c5616f739644131816bedd435689a5f7e92be96c6d3625d88f",
+  "summary": "Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus one page on migrating legacy help content. It answers questions about component topology, installation, configuration, integrations, and upgrade paths from version 14 through version 29.",
+  "overview": "This section groups everything needed to run Business Central on your own infrastructure. It is split into three subtopics that follow the lifecycle of an installation: Deployment, Administration and Upgrade. A single page at the hub level explains how to migrate legacy help content into the Business Central help format.\n\nStart with Deployment to plan which components go where, install them with Setup, provision service accounts, set up multitenant databases and certificates, and check the lifecycle policy. Move to Administration for day-to-day work with the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.\n\nUse Upgrade when moving to a newer release. It lists supported upgrade paths, per-release procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. The help migration page is separate and applies if you have existing help content to reuse.",
   "key_points": [
-    "Deployment (63 pages): planning, component topology, installing with Setup, service account and database provisioning, certificates, lifecycle policy.",
-    "Administration (38 pages): Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring.",
-    "Integrations covered in Administration: Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.",
-    "Upgrade (113 pages): supported upgrade paths and per-release procedures from version 14 through version 29 (2026 release wave 2).",
-    "Upgrade also includes known issues and C/AL-to-AL and table migration articles.",
-    "Legacy help can be migrated by reusing existing web content or converting PDFs and documents to Markdown.",
-    "Migrated help is deployed to websites that integrate with Business Central help configuration, with tooltip support."
+    "Deployment (63 pages) covers planning, component topology, Setup installation, service accounts, multitenant databases, security certificates and lifecycle policy.",
+    "Administration (38 pages) covers the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout and monitoring.",
+    "Administration also covers integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.",
+    "Upgrade (113 pages) documents supported upgrade paths and per-release procedures from version 14 through version 29 (2026 release wave 2).",
+    "Upgrade includes known issues and C/AL-to-AL and table migration articles.",
+    "Legacy help can be migrated by reusing existing web content or converting PDFs or documents to Markdown, then deploying to a website that works with Business Central help configuration.",
+    "Migrated help supports tooltips."
   ],
   "members_used": 1,
   "subtopics_used": 3,
   "prompt_version": 1,
-  "at": "2026-12-03T01:09:12.576Z",
+  "at": "2026-12-10T01:08:13.676Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012139
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-12-04T01:08:31.568Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the last key point says migrated help is deployed 'with tooltip support'. The page lists tooltip support as a feature but does not directly say it applies to the deployed sites. Acceptable as a light inference.",
-      "Minor: the Upgrade subtopic says 'upgrade and update procedures', but the narrative only says 'per-release procedures'. Not wrong."
-    ],
-    "input_hash": "aff71436494658f19a07ba3b01f8d2a3cb2c85dc3646292046966bd32e5ebe10",
-    "cost_usd": 0.0374
+    "cost_usd": 0.011891
   }
 }

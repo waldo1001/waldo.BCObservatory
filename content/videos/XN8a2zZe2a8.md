@@ -19,7 +19,7 @@ review:
   at: "2026-10-07T23:12:12.101Z"
   flags: []
 generated:
-  at: "2026-10-26T05:40:07.940Z"
+  at: "2026-12-10T01:03:07.623Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -103,6 +103,11 @@ links:
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
+    - to: post/yzhums-com/77601
+      title: "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?"
+      label: possibly related
+      why: both name Page 118 "General Ledger Setup"
+      by: code
     - to: video/kuKwjRyNcoE
       title: Ensure Consistency in Journals With Journal Check
       label: possibly related
@@ -117,11 +122,6 @@ links:
       title: Set Up Your Local Currency (2024)
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
-      by: code
-    - to: video/NYG4pOtW-Xw
-      title: What's New in Sustainability (2024 release wave 2)
-      label: possibly related
-      why: both name Page 56 "Purchase Orders"
       by: code
 video_id: XN8a2zZe2a8
 channel: yt-microsoft
@@ -272,7 +272,7 @@ No source states these links: they share an object, a model read them, or a pers
 - [Comparing Segment and Dimension Setup between Dynamics GP and Dynamics Business Central (2024)](../videos/V2mfuDh8Kfk.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Control When People Can Post to the General Ledger](../videos/5zXQ_aIT03s.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../posts/thedynamicsexplorer-com/37202.md) — possibly related: both name Page 118 "General Ledger Setup"
+- [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../posts/yzhums-com/77601.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Ensure Consistency in Journals With Journal Check](../videos/kuKwjRyNcoE.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Safeguard G/L Accounts From Deletion](../videos/lcu53ikOk7s.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Set Up Your Local Currency (2024)](../videos/yLKISB83KW8.md) — possibly related: both name Page 118 "General Ledger Setup"
-- [What's New in Sustainability (2024 release wave 2)](../videos/NYG4pOtW-Xw.md) — possibly related: both name Page 56 "Purchase Orders"

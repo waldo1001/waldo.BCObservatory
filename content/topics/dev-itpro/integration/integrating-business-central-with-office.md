@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -150,9 +150,10 @@ links:
   localizations: []
   videos:
     - video/_OClSlushOU
+    - video/gAzmWJg9Z5g
   posts:
     - post/yzhums-com/63730
-    - post/yzhums-com/69433
+    - post/yzhums-com/63801
   guidelines: []
   changes:
     - change/bcapps/8742
@@ -170,7 +171,7 @@ children:
 coverage:
   learn: 16
   code: 5
-  video: 1
+  video: 2
   blog: 2
   guideline: 0
 bc_forms:
@@ -227,8 +228,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8742 Enhance SharePoint error handling and add tests](../../../changes/bcapps/8742.md) (code change): "SharePoint error handling and add tests"
 - [#9454 Fix site scoped contextinfo](../../../changes/bcapps/9454.md) (code change): "SharePoint request-digest calls now correctly target site-scoped URLs"
 - [Dynamics 365 Business Central Blog Series: Preview files directly in the web client](../../../posts/yzhums-com/63730.md) (community post): "preview various file types PDF, images, Word, Excel, PowerPoint, video directly in the Business Central web client"
-- [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../posts/yzhums-com/69433.md) (community post): "Open in Excel action lets users view and edit Business Central records in Excel."
+- [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../posts/yzhums-com/63801.md) (community post): "Business Central APIs integrate with Microsoft 365 services including Graph API"
 - [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../videos/_OClSlushOU.md) (video): "Work Seamlessly with Microsoft Outlook, Excel, and Teams"
+- [What's New: Key Updates in Learning Content (docs) for Systems Architects and Integration Developers](../../../videos/gAzmWJg9Z5g.md) (video): "Microsoft 365 and Office Apps Integration Documentation; Power Platform Integration Documentation"
 
 ## Business Central pages and reports
 

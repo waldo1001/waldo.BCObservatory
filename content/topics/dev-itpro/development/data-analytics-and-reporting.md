@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/data-analytics-and-reporting
 type: topic
 title: Data analytics and reporting
-summary: "Data analytics and reporting in Business Central covers how to analyze and report on data: data analysis mode on lists and queries, Excel report layouts, Power BI integration and embedding, and queries as datasets or OData web services. It answers questions about choosing an analysis approach and building Excel or Power BI reports."
+summary: Data analytics and reporting in Business Central covers in-client data analysis on lists and queries, query objects, Excel report layouts, and Power BI integration and embedding. It answers questions about choosing an analysis approach, building Excel layouts, and exposing or embedding data for Power BI.
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.062Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 9c72886cdfe9dcd5a6ccd9eef9fe3b32043eefc32ba79209c872960d4c3d7e2f
+  input_hash: bf4717b3751e760f68295d8e3db2029b4b3cfe6ffd036b160d314790e91accb8
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/analysis-mode
@@ -62,8 +62,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview
-    title: Query Overview
-    date: "2021-04-01"
+    title: Query Objects in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -161,25 +161,28 @@ narrative: generated
 
 # Data analytics and reporting
 
-> Data analytics and reporting in Business Central covers how to analyze and report on data: data analysis mode on lists and queries, Excel report layouts, Power BI integration and embedding, and queries as datasets or OData web services. It answers questions about choosing an analysis approach and building Excel or Power BI reports.
+> Data analytics and reporting in Business Central covers in-client data analysis on lists and queries, query objects, Excel report layouts, and Power BI integration and embedding. It answers questions about choosing an analysis approach, building Excel layouts, and exposing or embedding data for Power BI.
 
-Path: [Development](../development.md) > Data analytics and reporting · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: [Development](../development.md) > Data analytics and reporting · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section groups the options for getting insight out of Business Central data. One page compares the choices by organizational role: Power BI, data analysis on lists and queries, Excel with APIs (Power Query, PowerPivot), and report objects with Excel layouts. It is the best place to start when you need to pick an approach.
+This section describes the ways to analyze and share Business Central data. Options range from interactive analysis inside the client, to Excel-based report layouts, to Power BI dashboards and reports. The pages are organized by role and tool, so you can pick the approach that fits who needs the data.
 
-The other pages go deeper on each option. Data analysis mode lets users explore list and query data interactively without running a report. Excel layout pages explain how to create layouts and the data contract behind them. The Power BI pages describe the integration, how data is exposed through API pages and OData, and how to embed reports in pages. The query overview explains how to combine tables into one dataset and expose it as a web service.
+Start with "Analyzing, pivoting, and sharing data in Business Central" for an overview of the options by organizational role. For quick, no-report analysis, use the data analysis page on list pages and queries. Query objects supply data from one or more tables, either for client display or as read-only API endpoints.
+
+For reporting, two pages cover Excel layouts: one on creating them and adding them to reports, and one on the data contract, system worksheets, translations and other design details. For Power BI, the introduction explains how data is exposed and used, and a separate page covers embedding reports in Business Central pages with AL.
 
 ## Key points
 
-- Data analysis mode on lists and queries offers columns, filters, row groups, pivot mode, date hierarchies, and multiple analysis views, and views can be bookmarked to the Role Center.
-- Excel report layouts support formulas, PivotTables, PivotCharts, multiple worksheets, worksheet protection, and sensitivity labels.
-- The Excel layout data contract covers ExcelLayoutMultipleDataSheets, system worksheets, translations, named formulas, and drillthrough.
-- Power BI reports, scorecards, and dashboards can be embedded in pages using the Power BI embed framework, for example Power BI Embedded Report Part and Power BI Element Addin Host.
-- Embedded Power BI content can be tied to page context with SetCurrentListSelection and SetPageContext.
-- Business Central data reaches Power BI through API pages and OData, the Power Query connector, dataflows and datamarts, and Power BI Desktop.
-- Queries combine records from one or more tables, support totals and grouping, and come as normal queries or API queries that can be exposed as OData web services.
+- Data analysis mode on list pages and queries offers columns, filters, row groups, pivot mode, date hierarchies, and multiple analysis views, without running a report.
+- Analysis views can include fields from related tables and be bookmarked to the Role Center.
+- Query objects combine data from one or more tables; normal queries serve client display and analysis, and API queries give read-only web service endpoints.
+- Queries support filtering with SetFilter and SetRange, aggregation such as sums and averages, and grouping.
+- Excel report layouts use formulas, PivotTables, PivotCharts, and multiple worksheets, and can be created from scratch or from an existing layout.
+- Creating an Excel layout report involves the data contract, ExcelLayoutMultipleDataSheets, system worksheets, translations, named formulas, and drillthrough.
+- Power BI integration exposes data through API pages and OData, with the Power Query connector, Power BI apps, dataflows, and datamarts.
+- Power BI reports, scorecards, and dashboards can be embedded in pages using the Power BI Embedded Report Part and Power BI Element Addin Host pages, with context set by SetCurrentListSelection and SetPageContext.
 
 ## Learn pages
 
@@ -191,7 +194,7 @@ The other pages go deeper on each option. Data analysis mode lets users explore 
 - [Embed Power BI reports in pages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-power-bi-report-parts): Explains how to display Power BI reports on pages in Business Central
   - In the observatory: [Page 6323 "Power BI Element Card"](../../../objects/page/6323.md), [Page 6324 "Power BI Element Addin Host"](../../../objects/page/6324.md), [Page 6325 "Power BI Embedded Report Part"](../../../objects/page/6325.md), [Page 6327 "Power BI Embed Setup Wizard"](../../../objects/page/6327.md), [Table 6312 "Power BI Displayed Element"](../../../objects/table/6312.md), [Table 6314 "Power BI Context Settings"](../../../objects/table/6314.md)
 - [Introduction to Business Central and Power BI](https://learn.microsoft.com/dynamics365/business-central/admin-powerbi): Get an overview of using Power BI to get insights from your Business Central data.
-- [Query Overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview): Description of the query object.
+- [Query Objects in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview): Choose normal or API query objects in Business Central. Learn how to filter results, read rows in AL, publish endpoints, and export data.
 
 ## Videos and posts
 

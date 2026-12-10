@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1d6937bc7522f4fcd17782da067506160a0f9765f6b2c87c2ea479425c455483
@@ -325,6 +325,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/demiliani-com/17696
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea
   guidelines: []
 learn_toc_path:
@@ -354,7 +355,7 @@ coverage:
   learn: 55
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 1d6937bc7522f4fcd17782da067506160a0f9765f6b2c87c2ea479425c455483
@@ -406,6 +407,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.](../../../posts/demiliani-com/17696.md) (community post): "YAMPI is an open-source MCP Server that enables AI assistants like GitHub Copilot"
 - [Introducing BC Mission Control](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea.md) (community post): "Uses Business Central Admin Center and Automation APIs for cloud management"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

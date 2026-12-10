@@ -15,7 +15,7 @@
     "Addresses platform limitation with sys.dm_db_index_usage_stats access"
   ],
   "change_kind": "fix",
-  "behavior_change": false,
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

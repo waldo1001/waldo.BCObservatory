@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/business-functionality/finance/reconcile-bank-accounts",
-  "input_hash": "9f628d9ab83e60aafd976efd3d71813deaf134f987a2a66056908f6f064f24b9",
-  "summary": "Bank account reconciliation in Business Central: matching bank statement lines to ledger entries (manual, automatic, Copilot-assisted), applying payments to customer or vendor entries, creating bank deposits, transferring funds between accounts, and reviewing posted reconciliations. It answers how-to and workflow questions for these tasks.",
-  "overview": "This section covers the bank-related finance tasks in Business Central. The core is reconciliation: setting up bank accounts, importing bank statements, matching statement lines to ledger entries, and posting to update balances. Matching can be automatic or manual, which helps find missing payments and bookkeeping errors.\n\nTwo pages cover variations. One uses the Payment Reconciliation Journal to match payment text to open customer or vendor ledger entries and apply payments automatically. The other describes Copilot reconciliation assist (preview), which proposes matches and suggests G/L accounts for unmatched transactions.\n\nRelated pages cover creating bank deposits as a single document, transferring funds between bank accounts through General Journals, and reviewing posted reconciliations for period-end checks and audits. Start with \"Manage bank accounts\" and \"Reconcile bank accounts\", then go to the page that fits your scenario.",
+  "input_hash": "29628ddad712e59821355122118ed98afa881f2ab0e8b50e5a9be47791b653d0",
+  "summary": "Bank account reconciliation in Business Central: setting up bank accounts, importing statements, matching entries automatically or manually, applying payments, using Copilot, posting deposits, transferring funds, and reviewing posted reconciliations. It answers how-to questions on each of these tasks.",
+  "overview": "This section covers keeping Business Central bank accounts in line with the bank's records. It starts with managing and setting up bank accounts, then moves to the regular reconciliation work: importing a bank statement, matching lines to bank account entries, and posting the result. This helps find missing payments and bookkeeping errors.\n\nTwo reconciliation routes are described. The Bank Acc. Reconciliation page handles automatic and manual matching. The Payment Reconciliation Journal matches payment text to open customer or vendor ledger entries and applies payments, with rules you can set up. A Copilot-assisted option (preview) adds AI matching and suggested G/L accounts on top of the automatch operation.\n\nRelated pages cover creating bank deposits, transferring funds between bank accounts in the same or different currencies, and reviewing posted reconciliations for period-end checks and audits. Start with \"Manage bank accounts\" for the overall flow, then \"Reconcile bank accounts\" for the core procedure.",
   "key_points": [
-    "Reconciliation compares bank statement entries with ledger entries using manual and automatic matching, bank statement import, match details, and a test report before posting.",
-    "The Payment Reconciliation Journal matches payment text to open customer or vendor ledger entries, lets you review changes before posting, and supports setting up matching rules and bank feeds.",
-    "Copilot reconciliation assist (preview, listed under 2025 release wave 1 and wave 2) improves transaction matching with AI and suggests G/L accounts for unmatched transactions, supplementing auto-match.",
-    "Copilot options include a Post if fully applied setting and a review-and-save step for match proposals.",
-    "The Bank Deposits page registers cash deposits as one document, from sales, customer payments, or vendor refunds, posted as a lump sum or as individual lines (2022 release wave 1).",
-    "Bank deposit setup involves number series, general journal templates, and dimension handling, and it supports applying multiple checks.",
-    "Transfer bank funds uses the General Journals page and works for same-currency and multi-currency transfers with exchange rate adjustments.",
-    "Posted reconciliations are reviewed on Bank Account Statement pages and reports, with analysis mode, filtering and grouping, and options to print or save."
+    "The Bank Acc. Reconciliation page compares bank account entries with bank statements, using Import Bank Statement, Suggest Lines, Match Automatically, and manual matching, then posting.",
+    "The Payment Reconciliation Journal matches payment text to open customer or vendor ledger entries, lets you review changes before posting, and supports payment application rules and bank feed setup.",
+    "Reconcile with Copilot (preview, listed under 2025 release wave 1 and 2) proposes matches and suggests G/L accounts for unmatched transactions. It supplements auto-match and has a Post if fully applied option.",
+    "Copilot match proposals can be reviewed and saved before posting.",
+    "The Bank Deposits page registers cash deposits as one document, from sales, customer payments, or vendor refunds. It supports lump sum or individual line posting (2022 release wave 1).",
+    "Bank deposit setup involves number series, general journal templates, and dimension handling. Multiple check application is supported.",
+    "Funds transfers between bank accounts use the General Journals page and support same or different currency codes with exchange rate adjustments.",
+    "Posted reconciliations can be reviewed on Bank Account Statement pages and reports. This lets you verify balances, investigate matched transactions, use analysis mode, filter and group statements, and print or save them."
   ],
   "members_used": 7,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-17T01:00:30.989Z",
+  "at": "2026-12-10T01:07:42.580Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015705
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.049Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 1 says the test report is used 'before posting'. The source lists 'test report' only as a feature, so the timing is a small inference.",
-      "The 'Manage bank accounts' features 'statement history analysis' and 'payment processing' are not mentioned. This is a minor omission, not an error."
-    ],
-    "input_hash": "9f628d9ab83e60aafd976efd3d71813deaf134f987a2a66056908f6f064f24b9",
-    "cost_usd": null
+    "cost_usd": 0.016091
   }
 }

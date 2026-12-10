@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:28.766Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,7 +46,8 @@ links:
   localizations: []
   videos:
     - video/OszitKuf8t0
-  posts: []
+  posts:
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72
   guidelines: []
   changes:
     - change/bcapps/11184
@@ -62,7 +63,7 @@ coverage:
   learn: 2
   code: 3
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 9171
@@ -108,7 +109,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11184 [29.x][All-e][FTE][SaaS] Cannot Rename User Due to Financial Report Audit Log Permissions](../../../../changes/bcapps/11184.md) (code change): "User Management now updates Financial Report Audit Log entries when a user is renamed"
 - [#9946 Fix Retrieve Users overwriting existing users' custom Role Center (AB#641534)](../../../../changes/bcapps/9946.md) (code change): "Fixed a regression where Retrieve Users silently overwrote all existing users' custom Role Centers"
-- [What's Cooking in Business Central: Limiting the Available Product Languages](../../../../videos/OszitKuf8t0.md) (video): "Limiting the Available Product Languages; language settings; administration; user settings; product languages"
+- [Business Central v29: Use System Audit Fields in Analysis Mode and Profiles](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72.md) (community post): "administrators to use system audit fields directly in Analysis Mode and Profile customizations"
+- [What's Cooking in Business Central: Limiting the Available Product Languages](../../../../videos/OszitKuf8t0.md) (video): "Allowed languages administration"
 
 ## Business Central pages and reports
 

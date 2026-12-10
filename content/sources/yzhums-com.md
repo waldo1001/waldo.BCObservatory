@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 415 posts in the knowledge base, 2025-04-28 to 2026-12-07, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 417 posts in the knowledge base, 2025-04-28 to 2026-12-09, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:12:59.335Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 59b7d23cc4e7bc98611ff615d460f0d006e69014c0e66e6060f99a0b756b6073
+  input_hash: 13877ae3610c6d0f25bce071c5d552fc6dd34885e18ede5310c0a1d8705f434b
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -448,6 +448,8 @@ links:
     - post/yzhums-com/75704
     - post/yzhums-com/77067
     - post/yzhums-com/77813
+    - post/yzhums-com/77601
+    - post/yzhums-com/77838
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -455,7 +457,7 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 415
+item_count: 417
 footprint:
   systems:
     - id: development
@@ -465,7 +467,7 @@ footprint:
     - id: platform
       weight: 207
     - id: sales
-      weight: 91
+      weight: 92
     - id: reporting
       weight: 80
     - id: integration
@@ -480,7 +482,7 @@ footprint:
     - id: bc27
       weight: 23
     - id: bc29
-      weight: 22
+      weight: 23
     - id: release wave 2
       weight: 20
     - id: on-premises
@@ -518,12 +520,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-07"
+last_item: "2026-12-09"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 415 posts in the knowledge base, 2025-04-28 to 2026-12-07, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 417 posts in the knowledge base, 2025-04-28 to 2026-12-09, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -534,8 +536,8 @@ last_item: "2026-12-07"
 | development (296) | al development (68) | table Customer (14) |
 | administration (223) | bc28 (27) | table Sales Header (12) |
 | platform (207) | customization (24) | page Customer Card (10) |
-| sales (91) | bc27 (23) | page Item List (10) |
-| reporting (80) | bc29 (22) | page Item Card (9) |
+| sales (92) | bc27 (23) | page Item List (10) |
+| reporting (80) | bc29 (23) | page Item Card (9) |
 | integration (79) | release wave 2 (20) | page Customer List (8) |
 |  | on-premises (18) | page Sales Order (8) |
 |  | admin center (17) | table Sales Line (7) |
@@ -554,10 +556,12 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 45
+- 2026-Q4: **************************************** 47
 
 ## Most recent
 
+- [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](../posts/yzhums-com/77838.md) (2026-12-09)
+- [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../posts/yzhums-com/77601.md) (2026-12-09)
 - [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../posts/yzhums-com/77813.md) (2026-12-07)
 - [Dynamics 365 Business Central Blog Series: Word Add-in](../posts/yzhums-com/77067.md) (2026-12-07)
 - [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](../posts/yzhums-com/75704.md) (2026-12-04)
@@ -576,7 +580,5 @@ Items per quarter, oldest first:
 - [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../posts/yzhums-com/77184.md) (2026-11-12)
 - [Business Central 2026 release wave 2 (BC29.1): Cross-environment Master Data Management](../posts/yzhums-com/77263.md) (2026-11-11)
 - [Dynamics 365 Business Central: New 28+ License Key for On-Premises (license key version update)](../posts/yzhums-com/77267.md) (2026-11-10)
-- [Microsoft Announces New Business Central + Copilot Bundles Starting January 2027](../posts/yzhums-com/77170.md) (2026-11-09)
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)](../posts/yzhums-com/77153.md) (2026-11-06)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

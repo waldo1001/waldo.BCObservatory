@@ -12,7 +12,7 @@ review:
   at: "2026-12-09T01:04:54.887Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -380,7 +380,6 @@ links:
     - topic/dev-itpro/integration/integrating-with-shopify
   localizations: []
   videos:
-    - video/aXM5Kuo3DHM
     - video/oN0XfuCe6Qg
     - video/xqwJTCPD9tA
   posts:
@@ -405,10 +404,14 @@ links:
     - change/bcapps/14471
     - change/bcapps/14537
     - change/bcapps/14679
+    - change/bcapps/14699
+    - change/bcapps/14872
+    - change/bcapps/15041
     - change/bcapps/8698
     - change/bcapps/8874
     - change/bcapps/9401
     - change/bcapps/9426
+    - change/bcapps/9643
     - change/bcapps/9784
     - change/bcapps/9796
     - change/bcapps/9872
@@ -430,7 +433,7 @@ children:
 coverage:
   learn: 378
   code: 62
-  video: 3
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -571,15 +574,18 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14471 Fix incoming document attachment overview Line No. type](../../changes/bcapps/14471.md) (code change): "incoming document attachment overview table is changed"
 - [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../../changes/bcapps/14537.md) (code change): "Fixed a unit code resolution error in PEPPOL e-invoicing when posting subscription"
 - [#14679 [29.x][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - CopyInitila commit](../../changes/bcapps/14679.md) (code change): "PEPPOL unit-code resolver now handles extension-defined subscription sales line types"
+- [#14699 [main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.](../../changes/bcapps/14699.md) (code change): "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number"
+- [#14872 Allow customer identifier validation overrides in DE e-documents](../../changes/bcapps/14872.md) (code change): "German e-document formats XRechnung and ZUGFeRD now support selective customer"
+- [#15041 Bug 662981: [29.x] [BCApps #13822]Fix XRechnung export truncating item name to 40 characters](../../changes/bcapps/15041.md) (code change): "XRechnung export no longer truncates item names to 40 characters"
 - [#8698 [E-Documents Core] [Peppol] - Enabling EDI capabilities with E-Documents. PEPPOL Order Response Message Handling](../../changes/bcapps/8698.md) (code change): "Enabling EDI capabilities with E-Documents. PEPPOL Order Response"
 - [#8874 [Field Service Integration] Rounding error on Service Line quantity write-back for Item-type service lines with non-divisible durations](../../changes/bcapps/8874.md) (code change): "Field Service are now properly rounded before validation"
 - [#9401 Fix Incoming Documents default processed filter](../../changes/bcapps/9401.md) (code change): "Incoming Documents page now defaults to showing only unprocessed records"
 - [#9426 [E-Document Formats] Migrate NAV PRs 247170 and 247176 into BCApps](../../changes/bcapps/9426.md) (code change): "PINT A-NZ and Factura-E e-document formats are migrated to the structured import pipeline"
+- [#9643 Update SII subscribers SkipMissingPermissions](../../changes/bcapps/9643.md) (code change): "Updates the SkipMissingPermissions setting on event subscribers in the Spanish SII"
 - [#9784 [E-Document Formats] Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E](../../changes/bcapps/9784.md) (code change): "V2 draft import for XRechnung, PINT A-NZ and Factura-E"
 - [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
 - [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../changes/bcapps/9872.md) (code change): "telemetry event IDs to E-Document and Avalara connector apps"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../posts/demiliani-com/13215.md) (community post): "SaaS ERP deployments often fail when organizations apply on-premises thinking"
-- [FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central](../../videos/aXM5Kuo3DHM.md) (video): "file transfer; ssh; encryption; al development; business central api"
 - [What's Cooking in Business Central: External File Storage Module](../../videos/oN0XfuCe6Qg.md) (video): "external file storage; api; azure blob storage; file accounts; file scenarios"
 - [Designing Modern Integrations in Business Central](../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; bc quality; integration messages; spec-driven development"
 

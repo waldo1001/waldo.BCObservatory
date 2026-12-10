@@ -2,10 +2,10 @@
   "inputs": [
     7,
     [
-      "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+      "df528c7edb1f959e90e2135bf918a8c1a580e609",
       "5",
       9478,
-      "fd171cd3442bc7197a22ebf1168d2efcd83f72e4",
+      "df528c7edb1f959e90e2135bf918a8c1a580e609",
       "5",
       7095
     ]
@@ -191767,6 +191767,16 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterCreatePurchaseHeaderForVendorNo": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterCreatePurchaseHeaderFromContract": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterCreateSalesHeaderForCustomerNo": {
         "kind": "integration",
         "obsolete": null,
@@ -191788,6 +191798,11 @@
         "subs": []
       },
       "OnAfterInsertAddressInfoForCollectiveInvoice": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterInsertContractDescriptionPurchaseLines": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -191832,6 +191847,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeInsertContractDescriptionPurchaseLines": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeInsertContractDescriptionSalesLines": {
         "kind": "integration",
         "obsolete": null,
@@ -191842,7 +191862,17 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeInsertPurchaseLineFromTempBillingLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeInsertSalesLineFromContractLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeInsertSalesLineFromTempBillingLine": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -191921,6 +191951,11 @@
       }
     },
     "codeunit/8062": {
+      "OnAfterCalculateBillingPeriodForUsageBasedSubscriptionLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterCalculateNextBillingToDateForSubscriptionLine": {
         "kind": "integration",
         "obsolete": null,
@@ -250205,6 +250240,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterIsExcludedFromDocumentTotals": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterIsInbound": {
         "kind": "integration",
         "obsolete": null,
@@ -284853,7 +284893,7 @@
     }
   },
   "dead_events": {
-    "count": 22504
+    "count": 22512
   },
   "unresolved": [
     {
@@ -295149,7 +295189,7 @@
     "unresolved_ambiguous": 78,
     "subscribes": 5206,
     "edges": 20722,
-    "published_events": 26344,
-    "dead_events": 22504
+    "published_events": 26352,
+    "dead_events": 22512
   }
 }

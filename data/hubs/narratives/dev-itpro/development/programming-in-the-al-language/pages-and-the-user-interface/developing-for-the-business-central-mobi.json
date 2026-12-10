@@ -1,36 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/developing-for-the-business-central-mobi",
-  "input_hash": "61e0889f5c8cc367a8959144dc72ca847a6ed550dbd86ef01c164725d3feed55",
-  "summary": "Developing for the Business Central mobile app covers building AL extensions for the tablet and phone clients. It answers questions on mobile strategy, screen size design, page limitations, barcode scanning, role center creation, and browser-based testing.",
-  "overview": "The mobile app gives small and medium-sized business users touch-optimized tablet and phone interfaces for portable access and light data entry. It does not replace the web client. Extensions for it use the same AL development framework as other clients, with extra attention to smaller screens, touch input, and role centers.\n\nStart with the introduction and the \"Get started\" page to understand the app and the development model. Then read \"Deciding on Your Tablet and Phone Strategy\", which compares platform-native AL development, the Power Apps connector, custom connectors, and OData or SOAP web services.\n\nFor design work, use the guidance on screen sizes and on differences and limitations of mobile pages. To test, open the tablet or phone client directly in a browser, which is for testing only. The sales rep role center walkthrough and the barcode scanning page cover two concrete scenarios.",
+  "input_hash": "bf47bfbe6322f88ae7cd33b25d4bf6c06ff5d5b849d6bdb9e59abad946769bc2",
+  "summary": "Developing for the Business Central mobile app (tablet and phone) using AL. It answers questions about choosing a mobile strategy, designing pages for small screens, known page limitations, barcode scanning, building a tablet Role Center, and testing the clients in a browser.",
+  "overview": "Mobile development for Business Central uses the same AL framework as other extensions, with extra care for smaller screens, touch input and focused tasks. The section starts with an overview and a \"get started\" page, then covers the strategy choice: build on the native tablet and phone clients with AL, use the Power Apps connector, or build custom apps on OData or SOAP web services.\n\nDesign pages cover screen-size guidance (layout constraints, element counts per page type, activity tiles, list columns) and a list of differences and limits compared with the web client. Practical pages show how to open the tablet or phone client in a browser for testing, and how to build a sales rep Role Center for the tablet client.\n\nStart with the overview and strategy pages to decide on an approach. Then read the screen-size and limitations pages before designing pages. Use the barcode scanning page when a scenario needs camera or dedicated scanner input.",
   "key_points": [
-    "The mobile app offers tablet and phone clients built with the same AL framework, with touch-optimized design and role centers.",
-    "Strategy options compared: platform-native AL development, Power Apps connector, custom connector, OData web services, and SOAP web services.",
-    "Mobile page limits include no multiple selection, no FactBox on lists, no advanced filters, restricted action visibility, and no worksheets.",
-    "Screen size guidance covers layout constraints, element counts per page type, activity tiles, list columns, and emulation with Edge DevTools.",
-    "Barcode scanning works with the device camera or dedicated Android scanners, through UI buttons or programmatic AL code and control add-in APIs.",
-    "The tablet and phone clients can be opened in a browser by URL parameters (company, page, report, profile) for design-phase testing only, not production.",
-    "A walkthrough builds a sales rep role center for the tablet client from existing page parts and actions (Business Central 2026 release wave 2, version 29)."
+    "Three approaches: AL-based native tablet and phone clients, the Power Apps connector, or custom apps over OData/SOAP web services.",
+    "Mobile authentication is planned through Microsoft Entra; the app is installed from the App Store and Google Play.",
+    "Mobile page limits: no multiple selection, no FactBoxes on lists, no advanced filters, restricted action visibility, and no worksheets.",
+    "Screen-size guidance covers layout constraints, element counts per page type, activity tiles and list columns; test with Edge DevTools device emulation.",
+    "The tablet or phone client can be opened in a browser by URL parameters (company, page, report, profile) for design-time testing only, not as a supported production scenario.",
+    "Barcode scanning works via the device camera or dedicated Android scanners, using a UI button or programmatically through control add-in APIs (noted for 2023 release wave 2 and 2024 release wave 1, versions 23.0 and 24).",
+    "The sales rep Role Center walkthrough builds a tablet Role Center from existing page parts and actions, with activities and customer favorites (Business Central 2026 release wave 2, version 29)."
   ],
   "members_used": 8,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:31.330Z",
+  "at": "2026-12-10T01:07:32.306Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.017972
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.044Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 1 says the tablet and phone clients are 'built with the same AL framework'. The source says extensions for them use the same AL development framework. The wording is slightly loose, but it isn't misleading.",
-      "The barcode scanning page lists versions (2023 release wave 2, 2024 release wave 1, version 23.0, version 24), but the narrative leaves them out. Leaving them out is acceptable."
-    ],
-    "input_hash": "61e0889f5c8cc367a8959144dc72ca847a6ed550dbd86ef01c164725d3feed55",
-    "cost_usd": null
+    "cost_usd": 0.019066
   }
 }

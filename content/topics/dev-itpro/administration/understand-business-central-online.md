@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.878Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,8 +155,10 @@ links:
     - topic/dev-itpro/administration/understand-business-central-online/environment-types
   localizations: []
   videos:
+    - video/-uAvdZAWWwI
     - video/9PWBpwv4LhQ
     - video/n9HaH2dZUaU
+    - video/qwEnuR0vgYo
   posts:
     - post/demiliani-com/12734
     - post/demiliani-com/15895
@@ -176,7 +178,7 @@ children:
 coverage:
   learn: 16
   code: 7
-  video: 2
+  video: 4
   blog: 7
   guideline: 0
 bc_forms:
@@ -297,8 +299,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (September, 2025)](../../../posts/yzhums-com/67492.md) (community post): "BC27 (2025 release wave 2) is in public preview"
 - [Can Dynamics 365 Business Central Online (SaaS) be used in Mainland China? (Is BC accessible from Mainland China?)](../../../posts/yzhums-com/69332.md) (community post): "Business Central Online (SaaS) is not officially available for purchase in Mainland China"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (January, 2026)](../../../posts/yzhums-com/70075.md) (community post): "BC27 update 27.3 uses platform 27.0.44534.0 in the cloud"
+- [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers between Entra tenants; Transfer scheduling; Pending transfer cancellation"
 - [What's New: Resource Governance for Business Central Online (2023 release wave 2)](../../../videos/9PWBpwv4LhQ.md) (video): "What's New: Resource Governance for Business Central Online"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
+- [Business Central 29.0 Is GA: New Environment](../../../videos/qwEnuR0vgYo.md) (video): "Version 29.0 General Availability; Environment Creation Wizard; Localization Selection in Environment Setup"
 
 ## Business Central pages and reports
 

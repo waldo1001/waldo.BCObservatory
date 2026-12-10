@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.020Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -110,8 +110,6 @@ links:
   videos:
     - video/564XMP2IyLM
     - video/b-ixzwDS41c
-    - video/DnZJ2iOgIjI
-    - video/lk1YJKOmHyI
   posts:
     - post/olofsimren-com/3564
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf
@@ -134,7 +132,7 @@ children: []
 coverage:
   learn: 8
   code: 18
-  video: 4
+  video: 2
   blog: 6
   guideline: 0
 bc_forms:
@@ -215,10 +213,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments](../../../../posts/yzhums-com/69818.md) (community post): "storing attachments in SharePoint, Azure, or SFTP instead of the database"
 - [Business Central 2026 release wave 1 (BC28): Show avatars for record creators and modifiers in lists (Created / Updated by) – Display data audit fields without customization](../../../../posts/yzhums-com/71047.md) (community post): "visual avatars in list pages to display which user or agent created or modified records"
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "The change log records direct user changes to data in the tables and fields"
-- [Use Retention Policies to Avoid Unnecessary Database Growth](../../../../videos/564XMP2IyLM.md) (video): "Use Retention Policies to Avoid Unnecessary Database Growth; automated deletion; data governance"
-- [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../../videos/b-ixzwDS41c.md) (video): "Customer-Managed Encryption Key; data governance; privacy; security"
-- [What's New: Customer-Managed Encryption Key & Lockbox (2024 release wave 2)](../../../../videos/DnZJ2iOgIjI.md) (video): "customer-managed encryption key; lockbox; security; data encryption; enterprise policy"
-- [What's New: Auditing In Purview (2024 release wave 2)](../../../../videos/lk1YJKOmHyI.md) (video): "Auditing Business Central events in Purview; Environment Administration event auditing"
+- [Use Retention Policies to Avoid Unnecessary Database Growth](../../../../videos/564XMP2IyLM.md) (video): "Retention Policies; Default Retention Policies; Filtered Retention Policies"
+- [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../../videos/b-ixzwDS41c.md) (video): "Customer-Managed Encryption Key (CMK); Purge Protection on Key Vaults"
 
 ## Business Central pages and reports
 

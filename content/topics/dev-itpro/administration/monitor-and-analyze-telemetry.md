@@ -12,7 +12,7 @@ review:
   at: "2026-12-04T01:08:30.434Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -320,10 +320,13 @@ links:
     - video/F_pssS0FtUc
     - video/hS8yWS3bxWE
     - video/j5XkX9mv6H8
+    - video/kAwI0EGSyls
     - video/MYZOkoSmtZ0
     - video/oF_wSP0xrSQ
     - video/sZ7wMU1Uxio
+    - video/uv2NsSD5P7U
     - video/VX_aPhcsIOc
+    - video/wPEZ3U5j4zw
   posts:
     - post/demiliani-com/13096
     - post/demiliani-com/13369
@@ -349,7 +352,7 @@ children:
 coverage:
   learn: 70
   code: 0
-  video: 8
+  video: 11
   blog: 10
   guideline: 0
 bc_forms: []
@@ -466,7 +469,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10897 BC IQ - Update data sensitivities for policy history](../../../changes/bcapps/10897.md) (code change): "Data sensitivities are updated to reflect recent changes to Business Skill policy"
 - [Dynamics 365 Business Central UI performance: what about the browser and the local machine?](../../../posts/demiliani-com/13096.md) (community post): "Page View telemetry, the Speedometer 3.1 benchmark and a Puppeteer-based Node.js script"
 - [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../../posts/demiliani-com/13369.md) (community post): "Business Central now includes hardware and network telemetry parameters in page views"
-- [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "KQL telemetry queries that count platform hotfix deployments by local hour"
+- [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "pick a Business Central Online update window so that application hotfixes"
 - [Dynamics 365 Business Central Online Wait Statistics in Telemetry: the AI boost](../../../posts/duiliotacconi-com/1925.md) (community post): "Wait Statistics in Dynamics 365 Business Central Online provides telemetry data"
 - [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../../posts/duiliotacconi-com/2074.md) (community post): "sqlServerSessionId to Long Running Queries telemetry"
 - [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../../posts/duiliotacconi-com/2238.md) (community post): "can be traced through telemetry queries"
@@ -478,9 +481,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data](../../../videos/F_pssS0FtUc.md) (video): "telemetry data; usage analytics; power bi reporting"
 - [What's New: Telemetry (2025 release wave 1)](../../../videos/hS8yWS3bxWE.md) (video): "Financial Reporting Usage Telemetry; Financial Reporting Definition Changes Telemetry"
 - [Enable Telemetry in Online Business Central Environments](../../../videos/j5XkX9mv6H8.md) (video): "Application Insights telemetry integration; Connection string configuration"
+- [What's new: Governance & Administration (2024 release wave 1)](../../../videos/kAwI0EGSyls.md) (video): "Customer lockbox for Business Central; Customer managed encryption keys; Auditing in Microsoft Purview"
 - [Store Business Central Telemetry in Azure Application Insights](../../../videos/MYZOkoSmtZ0.md) (video): "Store Business Central Telemetry in Azure Application Insights"
 - [I Built an AI That Turns Business Central Telemetry Into GitHub Issues (Automatically)](../../../videos/oF_wSP0xrSQ.md) (video): "Automated BC telemetry triage with Azure Logic App and AI"
 - [Change Dataset Properties for a Power BI Telemetry App in Power BI](../../../videos/sZ7wMU1Uxio.md) (video): "Power BI Telemetry app dataset properties"
+- [What's New: Flexible Update Management (2024 release wave 2)](../../../videos/uv2NsSD5P7U.md) (video): "5-month update period for major releases; Shortened grace period with weekly attempts; Enforced update period"
 - [Enable Cost Control Strategies for Business Central Telemetry](../../../videos/VX_aPhcsIOc.md) (video): "Enable Cost Control Strategies for Business Central Telemetry"
+- [What's New: Flexible Update Management (2025 release wave 1)](../../../videos/wPEZ3U5j4zw.md) (video): "Flexible update management - General availability; Five-month update period with fixed end date"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

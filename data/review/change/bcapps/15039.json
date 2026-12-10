@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15039",
+  "input_hash": "8fa1cf88bfa8a910933b1de5f2606f82dfa914e43e0ffaac720886205c6b4a0a",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.180Z",
+  "issues": [
+    "The page covers both the separate line-type check in the undo helper and the test fixture update. Production expiration behavior is unchanged, which the page implies."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024347,
+    "changes_in_call": 6
+  }
+}

@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/events
 type: topic
 title: Events
-summary: "Events in the AL language for Business Central: event types, publishing, raising and subscribing, isolated events, discoverability with the Event Recorder, deprecating external business events, notifications, and custom workflow events. It answers how to extend behavior without changing base code."
+summary: "Events in AL for Business Central: event types, publishing, raising and subscribing, isolated events, discovering events with the Event Recorder, deprecating external business events, UI notifications, and custom workflow events. It answers how to extend behavior without changing base code."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: c50626887a7b2d6e6525632d4031cea043b3f5819ee479f088df75fe4f58a599
+  input_hash: e51b6b9b87022ddebda6a6aa1ca1a5db667984e354e2e85e14ba7eeb4c15d8b9
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-example
@@ -69,15 +69,15 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events
-    title: Publishing Events
-    date: "2021-04-01"
+    title: Publishing Events in AL for Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events
-    title: Raising Events
-    date: "2021-04-01"
+    title: Raising Events in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -144,28 +144,28 @@ narrative: generated
 
 # Events
 
-> Events in the AL language for Business Central: event types, publishing, raising and subscribing, isolated events, discoverability with the Event Recorder, deprecating external business events, notifications, and custom workflow events. It answers how to extend behavior without changing base code.
+> Events in AL for Business Central: event types, publishing, raising and subscribing, isolated events, discovering events with the Event Recorder, deprecating external business events, UI notifications, and custom workflow events. It answers how to extend behavior without changing base code.
 
 Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Events · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Events let AL code react to actions in the application without modifying the original code. The section starts with concept pages (Events in Business Central and Event types) that describe business, integration, internal, global and trigger events. It then walks through the lifecycle: publishing an event with a publisher method, raising it by calling that method, and subscribing with an event subscriber method.
+Events let AL code react to actions in the application without modifying the original code. The section starts with the concepts: what events are and the available types (business, integration, internal, global, and database or page trigger events). It then follows the lifecycle: publish an event with a publisher method, raise it by calling that method, and subscribe to it with an event subscriber method.
 
-Supporting pages cover practical needs. Events discoverability shows how to use the Event Recorder to capture events during a scenario and get AL snippets. Isolated events explain how to keep a publisher running when a subscriber fails. A worked example (customer address validation) and a workflow walkthrough show the pattern in real code.
+Supporting pages cover specific needs. Isolated events keep a publisher running when a subscriber fails. The Event Recorder helps you find which events to subscribe to. A worked example shows address validation on a customer, and a walkthrough shows custom workflow events and responses. A separate page covers deprecating external business events.
 
-Two pages are related but separate. Notifications describe nonintrusive UI messages with the Notification data type. Deprecate external business events describes how to retire events used by external integrations. Start with Events and Event types, then follow Publishing, Raising and Subscribing.
+The Notifications page is also here. It describes nonintrusive messages in the web client, which are a different thing from AL events. Start with "Events in Microsoft Dynamics 365 Business Central" and "Event types", then read the publishing, raising and subscribing pages, and then the example.
 
 ## Key points
 
-- Event kinds: business, integration, internal, global, and trigger events (database and page triggers), declared with the BusinessEvent, IntegrationEvent and InternalEvent attributes.
-- Publishing: an event publisher method declares the event and can be placed in any object type, following specific AL requirements.
-- Raising: calling the publisher method runs all subscribers sequentially, in no particular order.
-- Subscribing: use the EventSubscriber attribute on a subscriber method; the EventSubscriberInstance property is also covered.
-- Isolated events: errors in a subscriber are rolled back without affecting the publisher or other subscribers.
-- Discoverability: the Event Recorder captures events during a scenario and gives AL code snippets to subscribe.
-- Deprecating external business events (version 27.0): use the Obsolete attribute to mark them pending, then remove them in a later version, so integrations can move to replacement events.
-- Notifications use the Notification data type with Message, Scope, Send, AddAction, SetData and GetData methods; a workflow walkthrough shows custom workflow events and responses.
+- Event types: business events, integration events, internal events, global events, and database and page trigger events.
+- Publishing: create publisher methods in codeunits, pages or tables with the IntegrationEvent or BusinessEvent attribute. Parameters include IncludeSender, GlobalVarAccess and Isolated (runtime 9.0). Use the OnEventName naming convention.
+- Raising: call the publisher procedure. Subscribers run one at a time in no guaranteed order. They can be skipped with SkipOnMissingLicense or SkipOnMissingPermission.
+- Subscribing: use the EventSubscriber attribute on subscriber methods. The EventSubscriberInstance property controls the instance used.
+- Isolated events roll back errors in a subscriber, so the publisher and other subscribers continue.
+- The Event Recorder captures events while you run a scenario and gives AL snippets for subscribing.
+- Deprecating external business events: mark them with the Obsolete attribute as pending, then remove them in a later version (27.0). The page also covers the ExternalBusinessEvent attribute, the DisplayName prefix and event versioning.
+- Notifications use the Notification data type with Message, Scope, Send, AddAction, SetData and GetData.
 
 ## Learn pages
 
@@ -179,10 +179,11 @@ Two pages are related but separate. Notifications describe nonintrusive UI messa
 - [Events in Microsoft Dynamics 365 Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-in-al): Events are a programming concept that can ease application upgrade and limit the code modifications in customized applications during platform changes.
 - [Isolated events in AL](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-isolated): Describes how isolated events work in Business Central.
 - [Notifications](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-notifications-developing): Learn how to use notifications in the development environment to send nonintrusive information to the user interface in Business Central.
-- [Publishing Events](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events): This article describes how to create an event publisher method to publish business and integration events.
-- [Raising Events](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events): This article describes how to modify the application to raise an event in Dynamics 365 Business Central.
+- [Publishing Events in AL for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events): Create business and integration event publishers in AL for Business Central, choose attribute values, and make events available to subscribers.
+- [Raising Events in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events): Learn how to raise events in Business Central, understand subscriber execution, and call an event publisher when a customer address is validated.
   - In the observatory: [Codeunit 741 "VAT Report Release/Reopen"](../../../../objects/codeunit/741.md), [Page 21 "Customer Card"](../../../../objects/page/21.md)
 - [Subscribing to events](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-subscribing-to-events): Designing event subscribers in AL for Business Central.
+  - In the observatory: [Page 21 "Customer Card"](../../../../objects/page/21.md)
 - [Walkthrough: Implementing New Workflow Events and Responses](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses): Learn how you can extend the native workflows by adding workflow events and responses in code to support additional business scenarios.
   - In the observatory: [Codeunit 1501 "Workflow Management"](../../../../objects/codeunit/1501.md), [Codeunit 1502 "Workflow Setup"](../../../../objects/codeunit/1502.md), [Codeunit 1520 "Workflow Event Handling"](../../../../objects/codeunit/1520.md), [Codeunit 1521 "Workflow Response Handling"](../../../../objects/codeunit/1521.md), [Page 1501 "Workflow"](../../../../objects/page/1501.md), [Page 1520 "Workflow Events"](../../../../objects/page/1520.md)
 

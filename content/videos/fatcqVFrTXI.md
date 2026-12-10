@@ -19,7 +19,7 @@ review:
   at: "2026-10-07T23:07:27.213Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-10T01:03:07.623Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -74,6 +74,11 @@ links:
   posts: []
   guidelines: []
   related:
+    - to: post/yzhums-com/77601
+      title: "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?"
+      label: possibly related
+      why: both name Page 44 "Sales Credit Memo"
+      by: code
     - to: video/h6a8BVzvuZ4
       title: "What's New: E-Documents and Clearance Model (2025 release wave 2)"
       label: possibly related
@@ -211,5 +216,6 @@ Not found in BC28-30: page "sales journals".
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
+- [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../posts/yzhums-com/77601.md) — possibly related: both name Page 44 "Sales Credit Memo"
 - [What's New: E-Documents and Clearance Model (2025 release wave 2)](../videos/h6a8BVzvuZ4.md) — possibly related: both name Page 43 "Sales Invoice"
 - [What's New: Using Enforced Digital Vouchers (2023 release wave 2)](../videos/pE19K17wpgI.md) — possibly related: both name Page 253 "Sales Journal"

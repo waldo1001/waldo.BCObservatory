@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:03.345Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -101,8 +101,8 @@ The section has two pages. The first, "Business Central and OneDrive for Busines
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#14192 Changed misleading logic of onedrive file creation to not always fallback to file already exists](../../../../changes/bcapps/14192.md) (code change): "OneDrive file creation logic was corrected to avoid always falling back"
-- [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "Integrate Business Central with OneDrive, including file import and export via AL and Graph API"
+- [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "integrate Business Central with OneDrive, including file import and export"
 - [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../../posts/yzhums-com/63803.md) (community post): "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive) are available"
-- [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../../posts/yzhums-com/69433.md) (community post): "When OneDrive for system features is enabled, the Excel workbook opens directly in Excel for the web."
+- [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../../posts/yzhums-com/69433.md) (community post): "When OneDrive for system features is enabled, the Excel workbook opens directly in Excel"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

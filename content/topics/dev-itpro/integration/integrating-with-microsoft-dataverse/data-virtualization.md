@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.108Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,7 +74,8 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-dataverse
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/63916
   guidelines: []
 learn_toc_path:
   - Integration
@@ -87,7 +88,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: b5202f852d1ae800b32f335efd90bf720387a9fbc53cc45d1a2152a25a6d817e
@@ -125,5 +126,11 @@ For deployment and operations, the application lifecycle management page describ
 - [Create Synthetic Virtual Table Relationships in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/powerplatform/create-synthetic-relationships-virtual-tables): Learn to configure and validate links between Dataverse native tables and Business Central virtual tables.
 - [Microsoft Power Platform integration with Business Central via Virtual Tables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/powerplatform/powerplat-overview): Learn about integration of Power Platform with Business Central via virtual tables.
 - [Working with Virtual Tables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/powerplatform/powerplat-entity-modeling): Relational modeling between Microsoft Dataverse tables used in Business Central
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Integration table mappings can be customized and extended for virtual tables"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

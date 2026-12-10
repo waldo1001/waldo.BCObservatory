@@ -7,11 +7,11 @@
   "words": 590,
   "summary": "The 'Mark Cr. Memos as Corrections' setting in General Ledger Setup controls how credit memos are recorded in the general ledger. When enabled, credit memos are posted as negative amounts on the same side as the original transaction rather than on the opposite side, though the final account balance remains unchanged.",
   "key_points": [
-    "When disabled, credit memos post opposite debit/credit amounts like normal corrections",
-    "When enabled, credit memos post negative amounts on the same side as original transactions",
-    "The final account balance is identical regardless of the setting; only the debit/credit representation changes",
-    "The setting affects sales and customer-related entries but not all G/L entries like direct cost entries",
-    "This is a company-level setting configured on the General Ledger Setup page"
+    "With the setting off, credit memo amounts post to the opposite debit or credit side from the original transaction",
+    "With the setting on, the Correction field on the credit memo is checked automatically and amounts post as negatives on the same side as the original transaction",
+    "Account balances stay the same either way; only the debit and credit turnover representation differs",
+    "In the author's test only sales and customer-related entries changed, while direct cost entries stayed the same",
+    "The setting is company-level and lives on the General Ledger Setup page"
   ],
   "systems": [
     "finance",

@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14717",
+  "input_hash": "d9e95b7363ab70f6721b46ab048c5621549d2c82c8653242abab91330fc12528",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:08.343Z",
+  "issues": [
+    "Key points invent a new field tracking subscription status and a subscription line type check; nothing given supports them.",
+    "Tests were added in both the Subscription Billing W1 test app and the CH QuoteManagement tests, not only the Swiss implementation."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024735,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15098",
+  "input_hash": "d7f2e4de9ece3fe36398e2b18f814c838efa5bad60ce35b00a6a1d0da22b7746",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:08.343Z",
+  "issues": [
+    "change_kind refactor is wrong: the PR fixes a linked bug and changes who can open the pages; fix fits better.",
+    "Breaking left false since the impact is on user permissions, not extension compilation."
+  ],
+  "applied": [
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024735,
+    "changes_in_call": 6
+  }
+}

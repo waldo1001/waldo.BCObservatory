@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.816Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -192,7 +192,6 @@ links:
     - post/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5
     - post/yzhums-com/63916
     - post/yzhums-com/64775
-    - post/yzhums-com/71914
     - post/yzhums-com/76918
     - post/yzhums-com/76990
   guidelines: []
@@ -225,7 +224,7 @@ coverage:
   learn: 22
   code: 1
   video: 4
-  blog: 6
+  blog: 5
   guideline: 0
 bc_forms:
   - 7214
@@ -286,16 +285,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14470 [Master Data Management] Bug bash fixes for cross-environment synchronization](../../../changes/bcapps/14470.md) (code change): "cross-environment synchronization received security fixes addressing URL handling"
 - [#9127 Add Dataverse Cloud endpoints override for sovereign clouds](../../../changes/bcapps/9127.md) (code change): "enable partners to override Dataverse endpoints for sovereign cloud environments"
 - [#9322 [FS Integration] SVCITEM-CUSTASSET mapping ignores "Convert to Customer Asset" flag — every Service Item synced to FS unconditionally](../../../changes/bcapps/9322.md) (code change): "Service Item synced to FS unconditionally respects the Dataverse Product setting"
-- [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Virtual Tables in Dataverse, supported in Power Pages"
-- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../posts/yzhums-com/63916.md) (community post): "Three integration approaches exist: standard connector (scheduled sync), integration tables (CDS TableType), and direct Dataverse API calls."
+- [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Power Pages can let external users interact with Business Central through Dataverse Virtual Tables"
+- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../posts/yzhums-com/63916.md) (community post): "three methods to integrate Business Central with Microsoft Dataverse"
 - [Dynamics 365 Business Central: Integrate with Microsoft Dataverse via APIs (Not using the standard Dataverse connector)](../../../posts/yzhums-com/64775.md) (community post): "Integrate Dynamics 365 Business Central with Microsoft Dataverse using direct REST APIs instead of the standard connector."
-- [Business Central 2026 release wave 1 (BC28): Map new Dataverse fields (New and custom Dataverse tables are readily available for mapping from the lookup on Integration Table column)](../../../posts/yzhums-com/71914.md) (community post): "New fields added to Dataverse can now be mapped through the Integration Table Mappings page"
-- [Dynamics 365 Business Central: The AL Table Proxy Generator is distributed in the Microsoft.Dynamics.BusinessCentral.Development.Tools.Altpgen NuGet package (altpgen.exe missing from AL Language extension)](../../../posts/yzhums-com/76918.md) (community post): "AL Table Proxy Generator tool generates proxy tables for integrating Microsoft Dataverse tables"
-- [Dynamics 365 Business Central: An error occurred when communicating with Dataverse (User does not have required privileges to access the org when it is in Admin Only mode)](../../../posts/yzhums-com/76990.md) (community post): "An error occurred when communicating with Dataverse User does not have"
-- [What's New: Business Central Integration with Dataverse (2024 release wave 1)](../../../videos/-q8Gm7u7R2A.md) (video): "Linked Environments for Dataverse Integration; Table Mappings for Existing Integration Tables"
-- [What's New: Using Power Pages with Business Central (2024 release wave 1)](../../../videos/auoHUd24Gfw.md) (video): "Multi-company support through Dataverse shared execution variable"
-- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 1](../../../videos/fIOnGEARkKs.md) (video): "multi-company synchronization; multi-environment integration; dataverse"
-- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2](../../../videos/YTA8c2XyTX4.md) (video): "Virtual Tables General Availability; Power Pages Support via Virtual Tables"
+- [Dynamics 365 Business Central: The AL Table Proxy Generator is distributed in the Microsoft.Dynamics.BusinessCentral.Development.Tools.Altpgen NuGet package (altpgen.exe missing from AL Language extension)](../../../posts/yzhums-com/76918.md) (community post): "The AL Table Proxy Generator tool generates proxy tables for integrating Microsoft Dataverse tables"
+- [Dynamics 365 Business Central: An error occurred when communicating with Dataverse (User does not have required privileges to access the org when it is in Admin Only mode)](../../../posts/yzhums-com/76990.md) (community post): "When integrating Business Central with Dataverse, users may encounter an error stating they lack required privileges"
+- [What's New: Business Central Integration with Dataverse (2024 release wave 1)](../../../videos/-q8Gm7u7R2A.md) (video): "Business Central Integration with Dataverse data synchronization virtual tables data"
+- [What's New: Using Power Pages with Business Central (2024 release wave 1)](../../../videos/auoHUd24Gfw.md) (video): "Multi-company support through Dataverse shared execution variable; Anonymous read-only access for external users"
+- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 1](../../../videos/fIOnGEARkKs.md) (video): "Multi-company and multi-environment synchronization; Multi-currency synchronization; Virtual tables visibility"
+- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2](../../../videos/YTA8c2XyTX4.md) (video): "Virtual Tables General Availability; Power Pages Support via Virtual Tables; Data Synchronization"
 
 ## Business Central pages and reports
 

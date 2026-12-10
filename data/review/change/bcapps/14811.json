@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14811",
+  "input_hash": "88a43b237b038f76c2c10f50a593f1ecaaa210d28f80f2e34332c0ee76218fdd",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.359Z",
+  "issues": [
+    "Summary, key points and flags match the description: queue time is excluded from manual scheduling, manual boundaries are kept, and regression tests include zero-queue controls."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020553,
+    "changes_in_call": 6
+  }
+}

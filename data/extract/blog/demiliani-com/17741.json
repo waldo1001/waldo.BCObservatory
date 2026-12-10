@@ -5,13 +5,13 @@
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
   "words": 1081,
-  "summary": "This post introduces a nine-part series on building AI agents for Business Central through the fictional CronusConf conference project. It explains how language models work with tools, why agents need boundaries and testing before deployment, and when to use custom agents versus built-in capabilities for specific business processes.",
+  "summary": "Hub post for a nine-part series built on the book Copilots and Agents for Dynamics 365 Business Central, following the fictional Cronus Events as it runs CronusConf on BC. It maps each chapter to an approach: Copilot Studio, the standard BC MCP server, AL copilots with the AI Development Toolkit, built-in Payables and Sales agents, a custom agent, Logic Apps Agent Loop and Microsoft Agent Framework.",
   "key_points": [
-    "AI agents in BC need tools to access data and take actions; without tools, models can only understand language but cannot interact with the system",
-    "Defining boundaries first - what data agents can read, what actions they can take, what requires approval - is more important than making agents fully autonomous",
-    "Different business problems need different solutions: some need fixed workflows with one AI step, others need agents that choose tools; knowing which is valuable",
-    "Real-world testing must verify business outcomes in BC, not just whether the model sounds fluent; traceability and cost visibility matter",
-    "Built-in agents like Payables and Sales agents offer a starting point; custom agents work best for specialized problems with clear ownership"
+    "A model needs tools to act in BC, and the application must decide what each tool may do and validate the results.",
+    "Choose deliberately between a fixed workflow with a single AI step and an agent that picks its next tool; maximum autonomy is not the goal.",
+    "Define readable data, allowed actions and required human approvals before adding autonomy; a longer prompt cannot compensate for overly broad permissions.",
+    "Verify business outcomes in BC rather than fluent replies, keep agent actions traceable, and give the model only the context it needs to control cost.",
+    "Finance can start with the built-in Payables Agent and Sales Agent, while room assignment uses a custom agent with the organizer kept in control."
   ],
   "systems": [
     "copilot",

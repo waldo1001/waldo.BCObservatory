@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dc583f683b80cced0c41f014cc2377849c66cc61e58b88d03d8e61c32a919883
@@ -215,8 +215,11 @@ links:
     - topic/dev-itpro/administration/cloud-migration-api/subscriptions
     - topic/dev-itpro/administration/cloud-migration-api/table-mapping
   localizations: []
-  videos: []
-  posts: []
+  videos:
+    - video/01GoAUnpBnw
+    - video/2430rfEywuI
+  posts:
+    - post/demiliani-com/13676
   guidelines: []
   changes:
     - change/bcapps/12206
@@ -237,8 +240,8 @@ children:
 coverage:
   learn: 26
   code: 0
-  video: 0
-  blog: 0
+  video: 2
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: dc583f683b80cced0c41f014cc2377849c66cc61e58b88d03d8e61c32a919883
@@ -281,5 +284,8 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#12206 Track C5 migration usage consistently](../../../changes/bcapps/12206.md) (code change): "C5 migration now emits standard cloud migration telemetry events"
+- [Business Central Cloud Migration: be careful on reusing the same self-hosted runtime.](../../../posts/demiliani-com/13676.md) (community post): "Cloud migration in Dynamics 365 Business Central uses integration runtime to replicate data from on-premises"
+- [What's New: Migrate Record Links and Notes (2025 release wave 2)](../../../videos/01GoAUnpBnw.md) (video): "cloud migration record links notes migration data replication on-premises to cloud"
+- [GP Assessment Tool - Optimize Your Migration to Dynamics 365 Business Central (2024)](../../../videos/2430rfEywuI.md) (video): "GP Assessment Tool migration planning cloud migration gp to business central"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

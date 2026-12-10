@@ -19,7 +19,7 @@ review:
   at: "2026-10-08T01:54:57.218Z"
   flags: []
 generated:
-  at: "2026-11-09T00:15:52.409Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -83,13 +83,13 @@ versions_mentioned:
 preview:
   embeddable: true
   frame_url: null
-  image: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  image_alt: DvlprLife.com
-  image_w: 270
-  image_h: 270
+  image: https://www.dvlprlife.com/wp-content/uploads/2026/06/june-2026-cumulative-updates-for-dynamics-365-business-central-social.jpg
+  image_alt: June 2026 Cumulative Updates for Dynamics 365 Business Central – DvlprLife.com
+  image_w: 1200
+  image_h: 630
   site_name: DvlprLife.com
   favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  probed_at: "2026-11-09T00:39:05.228Z"
+  probed_at: "2026-12-10T01:02:39.914Z"
 ---
 
 # June 2026 Cumulative Updates for Dynamics 365 Business Central

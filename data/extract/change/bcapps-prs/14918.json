@@ -6,12 +6,11 @@
   "systems_joined": [
     "manufacturing"
   ],
-  "summary": "Subcontracting return order creation now properly returns subcontracted items when an open return order already exists instead of reporting nothing to return.",
+  "summary": "The Subcontracting Create Return report no longer reports nothing to return when an open subcontracting return order already exists. Tests covering this scenario were added.",
   "key_points": [
-    "Fixes logic preventing return order creation when prior open return orders are present",
-    "Enables correct item availability assessment for return scenarios in subcontracting workflows",
-    "Added comprehensive test coverage for return order creation with existing open returns",
-    "Improves visibility of returnable items in subcontract management"
+    "Subc. Create SubCReturnOrder report fixed for cases where an open return order already exists",
+    "Previously the report wrongly said there was nothing to return",
+    "New tests added in the subcontracting purchase test codeunit"
   ],
   "change_kind": "fix",
   "behavior_change": true,

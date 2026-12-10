@@ -14,7 +14,7 @@
     "Users without direct G/L Entry read permission can no longer open these pages",
     "Permissions are validated through new test cases covering both access denial and modification scenarios"
   ],
-  "change_kind": "refactor",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

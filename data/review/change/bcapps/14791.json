@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14791",
+  "input_hash": "7eeab981b0038cad9c4455103c48f1deeea510bc1b3001c4ae1cdf2a66ec852a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.359Z",
+  "issues": [
+    "Key point says the three new tests are all prepaid scenarios; the description does not say that.",
+    "Key point claims verified CI success, but CI on the final head is pending and the green run was on an earlier head.",
+    "Typo 'proratio'."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020553,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/13551",
+  "input_hash": "2bc2c4f338d3bb575363f2f6db4a8c5c0a7b5e8d70d49893f2683f4d7aba3e1e",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.359Z",
+  "issues": [
+    "Key point about a BC29.1 specific regression is not supported by anything given.",
+    "Tests were added to an existing test codeunit, not as a new suite."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020553,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15140",
+  "input_hash": "aba8125af573a6b048334cfc6ef2fb28afbaf9e97c03bee115c73b44b381e4f5",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:08.343Z",
+  "issues": [
+    "Key point claiming no AL code changes contradicts the changed files: SOASetup.Codeunit.al is modified (+1 -1)."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024735,
+    "changes_in_call": 6
+  }
+}

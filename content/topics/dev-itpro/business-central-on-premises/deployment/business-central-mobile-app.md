@@ -2,32 +2,32 @@
 id: topic/dev-itpro/business-central-on-premises/deployment/business-central-mobile-app
 type: topic
 title: Business Central mobile app
-summary: The Business Central mobile app section for on-premises deployments covers what the app is, how to install it on iOS, Android and Windows devices, how to use HTTPS and certificates, and how to troubleshoot common problems. It answers setup, security and error-resolution questions.
+summary: The Business Central mobile app section for on-premises deployments covers installing the app on iOS, Android, and Windows devices, using HTTPS and certificates, and troubleshooting. It also gives development guidance for tablet and phone interfaces. It answers setup, security, and problem-solving questions.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:26:27.874Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-10-08T00:04:31.553Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7049dfe3a764da28dbfd221ca8f1c8238b35f7260b0908aca8cdeb4ddb1e7c2c
+  input_hash: 66cf0040fc691abeed53a84421db09a9f0281220d642d693c9edc074de4bcd74
 evidence:
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/install-business-central-app
-    title: Install the Business Central Mobile app
-    date: "2024-01-08"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
+    title: Business Central Mobile App Development Overview
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
-    title: Introducing the Dynamics 365 Business Central Mobile App
-    date: "2021-04-01"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/install-business-central-app
+    title: Install the Business Central Mobile app
+    date: "2024-01-08"
     commit: null
     t: null
     quote: null
@@ -47,8 +47,8 @@ evidence:
     quote: null
 links:
   learn:
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/install-business-central-app
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/install-business-central-app
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-the-mobile-app
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-https-and-certificates-mobile-app
   objects: []
@@ -79,30 +79,33 @@ narrative: generated
 
 # Business Central mobile app
 
-> The Business Central mobile app section for on-premises deployments covers what the app is, how to install it on iOS, Android and Windows devices, how to use HTTPS and certificates, and how to troubleshoot common problems. It answers setup, security and error-resolution questions.
+> The Business Central mobile app section for on-premises deployments covers installing the app on iOS, Android, and Windows devices, using HTTPS and certificates, and troubleshooting. It also gives development guidance for tablet and phone interfaces. It answers setup, security, and problem-solving questions.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central mobile app · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central mobile app · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The Business Central mobile app gives tablet and phone users a touch-optimized interface to their data. It suits portable access and light data entry, and it does not replace the web client. The section covers the on-premises case, where the web server must be configured for the app to connect.
+This section explains how to deploy and support the Business Central mobile app against an on-premises installation. It covers installing the app on iOS, Android, and Windows devices, the web server settings that are required, and secure connections with HTTPS and certificates.
 
-Start with the introduction page to see what the app offers. Then use the installation page, which covers iOS, Android and the Windows 10 app, SSL configuration and navsettings.json setup. The HTTPS and certificates page explains secure connections. The troubleshooting page covers problems found after setup.
+The development overview describes how to design for tablet and phone interfaces, plan authentication through Microsoft Entra, and adapt pages and Role Centers for small screens and focused mobile tasks. A separate troubleshooting page covers common on-premises problems.
+
+Start with the installation page to get devices connected. Then review the HTTPS and certificates page before moving to production. Use the troubleshooting page when something fails, and the development overview when you tailor pages for mobile.
 
 ## Key points
 
-- The app offers tablet and phone interfaces with touch design and a role center, aimed at portable access and light data entry.
-- It does not replace the web client.
-- Installation for on-premises deployments is described for iOS, Android and Windows 10 devices.
-- On-premises installation needs web server configuration, including SSL configuration and navsettings.json setup.
-- The installation page mentions 2021 release wave 1 and 2 (versions 18 and 19).
-- HTTPS and certificates secure the connection. Self-signed certificates are recommended only for testing, never for production.
-- Troubleshooting covers icon font loading, device date configuration issues and client type errors.
+- The install page covers iOS, Android, and Windows 10 apps for on-premises deployments.
+- Web server setup needs SSL configuration and navsettings.json settings.
+- The install guidance mentions 2021 release wave 1 and 2, and versions 18 and 19.
+- The mobile app supports HTTPS and security certificates for secure connections.
+- Self-signed certificates are recommended only for testing, never for production.
+- Troubleshooting covers icon font loading, device date configuration, and client type errors.
+- Development guidance covers tablet and phone interfaces, and customizing pages and Role Centers for mobile.
+- Mobile authentication is planned through Microsoft Entra.
 
 ## Learn pages
 
+- [Business Central Mobile App Development Overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app): Learn how to design Business Central mobile experiences for phones and tablets, choose suitable tasks, and plan page layouts and authentication.
 - [Install the Business Central Mobile app](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/install-business-central-app): Learn about prerequisites for using Business Central on-premises on mobile devices.
-- [Introducing the Dynamics 365 Business Central Mobile App](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app): Learn about the Dynamics 365 Business Central Mobile App and how it can help you access data from a tablet or a phone.
 - [Troubleshooting the Business Central Mobile App On-Premises](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-the-mobile-app): Find help for resolving problems with the Business Central web, tablet, and phone clients when you run Business Central on-premises.
 - [Using HTTPS and Certificates in Business Central Mobile App](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-https-and-certificates-mobile-app)
 

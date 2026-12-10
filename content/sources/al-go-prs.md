@@ -2,7 +2,7 @@
 id: source/al-go-prs
 type: source
 title: microsoft/AL-Go pull requests
-summary: "microsoft/AL-Go pull requests: 46 code changes in the knowledge base, 2026-07-10 to 2026-12-07, mostly about platform, development, copilot."
+summary: "microsoft/AL-Go pull requests: 48 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:12:59.335Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5c64cb25fefa036ce03d679ed5289287e62fa0d3e8a8a5258ffd7ffe63d6532e
+  input_hash: fed59caf9a43ae989ffa2485bde5870a84518694401c668fa43bfcd8627848d0
 evidence:
   - kind: code
     url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
@@ -79,45 +79,47 @@ links:
     - change/al-go/2444
     - change/al-go/2479
     - change/al-go/2465
+    - change/al-go/2425
     - change/al-go/2460
     - change/al-go/2485
+    - change/al-go/2492
 source_id: al-go-prs
 kind: github-pr
 url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 46
+item_count: 48
 footprint:
   systems:
     - id: platform
-      weight: 67
+      weight: 70
     - id: development
-      weight: 45
+      weight: 47
     - id: copilot
       weight: 4
     - id: integration
       weight: 2
   topics:
     - id: main
-      weight: 46
+      weight: 48
     - id: fix
       weight: 31
     - id: feature
-      weight: 13
+      weight: 14
     - id: other
-      weight: 1
+      weight: 2
     - id: refactor
       weight: 1
   objects: []
   features: []
 first_item: "2026-07-10"
-last_item: "2026-12-07"
+last_item: "2026-12-09"
 ---
 
 # microsoft/AL-Go pull requests
 
-> microsoft/AL-Go pull requests: 46 code changes in the knowledge base, 2026-07-10 to 2026-12-07, mostly about platform, development, copilot.
+> microsoft/AL-Go pull requests: 48 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot.
 
 [https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -125,10 +127,10 @@ last_item: "2026-12-07"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| platform (67) | main (46) |  |
-| development (45) | fix (31) |  |
-| copilot (4) | feature (13) |  |
-| integration (2) | other (1) |  |
+| platform (70) | main (48) |  |
+| development (47) | fix (31) |  |
+| copilot (4) | feature (14) |  |
+| integration (2) | other (2) |  |
 |  | refactor (1) |  |
 
 ## Flight path
@@ -136,12 +138,14 @@ last_item: "2026-12-07"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************************** 26
-- 2026-Q4: ******************** 20
+- 2026-Q4: ********************** 22
 
 ## Most recent
 
+- [#2492 Update signing tool and log its exit code](../changes/al-go/2492.md) (2026-12-09)
 - [#2485 Recognize Application Test Library dependencies](../changes/al-go/2485.md) (2026-12-07)
 - [#2460 Fix non-ASCII characters in generated release notes](../changes/al-go/2460.md) (2026-12-07)
+- [#2425 Admin API for PTE publishing/installing for BC29 and later](../changes/al-go/2425.md) (2026-12-04)
 - [#2465 De-duplicate library app dependencies when delivering app source apps.](../changes/al-go/2465.md) (2026-12-01)
 - [#2479 Harden PR file validation and refresh E2E coverage](../changes/al-go/2479.md) (2026-11-30)
 - [#2444 Implement retry logic for GitHub App token requests to handle transient errors](../changes/al-go/2444.md) (2026-11-19)
@@ -158,7 +162,5 @@ Items per quarter, oldest first:
 - [#2402 Move Copilot review engine into AL-Go](../changes/al-go/2402.md) (2026-10-20)
 - [#2403 Fix dependency filenames containing commas](../changes/al-go/2403.md) (2026-10-14)
 - [#2396 Fix deployment environment discovery pagination](../changes/al-go/2396.md) (2026-10-09)
-- [#2392 AL-Go Telemetry Enhancements: repository fork and hosting information](../changes/al-go/2392.md) (2026-10-07)
-- [#2395 Prevent workflow telemetry failures from failing the workflow](../changes/al-go/2395.md) (2026-10-06)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

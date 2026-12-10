@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
 type: topic
 title: Tables and data
-summary: Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields and FlowFilters, indexing (SIFT and NCCI), streaming data, and XMLport import and export, and Excel export. It also covers number sequences and the DataTransfer type. It answers syntax, performance and how-to questions about working with Business Central data.
+summary: Tables and data in AL covers defining tables, reading and modifying records, Query objects, FlowFields, indexing (SIFT and NCCI), streaming, XMLport and Excel import/export, number sequences, and DataTransfer. It answers how-to and performance questions about storing and working with Business Central data in AL code.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-06T00:55:02.830Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: d8317f59a5813832ab771b61277c4ee830a770c848c690b32a4997e1bedd1bda
+  input_hash: 3760a965489cb0fb0a79d5bf5005b4b915508a08893f737fd74c5a006a6181d5
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns
@@ -68,13 +68,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins
-    title: Data Item Links
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-date-virtual-table
     title: Date virtual table
     date: "2025-01-08"
@@ -98,7 +91,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development
     title: Enabling Microsoft Dataverse Tables for Extension Development
-    date: "2021-04-01"
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -215,6 +208,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins
+    title: Query Data Item Links and Joins in Business Central
+    date: "2026-12-07"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object
     title: Query object
     date: "2024-11-22"
@@ -223,8 +223,8 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-overview
-    title: Query Overview
-    date: "2021-04-01"
+    title: Query Objects in Business Central
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -353,6 +353,7 @@ links:
     - post/thinkaboutit-be/7609
     - post/yzhums-com/31884
     - post/yzhums-com/63320
+    - post/yzhums-com/63762
     - post/yzhums-com/64478
     - post/yzhums-com/76509
   guidelines: []
@@ -383,7 +384,7 @@ coverage:
   learn: 56
   code: 24
   video: 1
-  blog: 13
+  blog: 14
   guideline: 0
 bc_forms:
   - 16
@@ -416,28 +417,28 @@ narrative: generated
 
 # Tables and data
 
-> Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields and FlowFilters, indexing (SIFT and NCCI), streaming data, and XMLport import and export, and Excel export. It also covers number sequences and the DataTransfer type. It answers syntax, performance and how-to questions about working with Business Central data.
+> Tables and data in AL covers defining tables, reading and modifying records, Query objects, FlowFields, indexing (SIFT and NCCI), streaming, XMLport and Excel import/export, number sequences, and DataTransfer. It answers how-to and performance questions about storing and working with Business Central data in AL code.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section groups everything an AL developer needs to define, store, retrieve and move data in Business Central. The first three subtopics are about defining, changing and reading data. Defining table structures covers objects, fields, keys, triggers and table extensions. Modifying data covers Insert, Modify, Delete, and temporary and virtual tables. Reading data covers Get, Find, FindSet, partial records, isolation levels and read scale-out.
+This section is about how data is structured, accessed and moved in AL. Subtopics cover defining table structures (objects, fields, keys, triggers, table extensions), reading data (Get, Find, FindSet, partial records, isolation levels, read scale-out), and modifying data (Insert, Modify, Delete, temporary and virtual tables). Further subtopics cover Query objects, FlowFields and FlowFilters, indexing for performance, streaming, and importing and exporting data.
 
-Further subtopics cover Query objects for joins and aggregation, FlowFields and FlowFilters for calculated values that are not stored, and indexing for performance with SIFT and Nonclustered Columnstore Indexes. There is also a Streaming data subtopic. The import and export subtopic covers XMLports and exporting to Excel with the Excel Buffer table, for moving data between Business Central and external sources.
+Two pages sit directly in the hub. The number sequences page explains the NumberSequence data type, which uses SQL Server sequences to generate numeric identifiers. It supports gaps and non-blocking operations, so it suits non-continuous numbering better than number series. The DataTransfer page describes bulk transfer between SQL-based tables during upgrade and install, which is much faster than row-by-row record operations.
 
-Two pages sit directly in this section. Number sequences use SQL Server sequences to generate numeric identifiers. They allow gaps and do not block, and the page contrasts them with number series for better performance where numbering does not need to be continuous. DataTransfer bulk-copies data between SQL-based tables during upgrade and install, and is much faster than row-by-row record operations. Start with Defining table structures, then Reading data and Modifying data. Go to the indexing pages when you tune performance.
+To get started, read Defining table structures, then Reading data and Modifying data. Move to Query objects, FlowFields and Indexing data for performance when you need aggregation or faster sums. Use DataTransfer for upgrade code that moves large volumes of data.
 
 ## Key points
 
 - Defining table structures covers table objects, fields, keys, triggers, system fields, table extensions, relationships, tooltips and optimized text search.
-- Modifying data covers Insert, Modify and Delete, temporary and virtual tables, filter pages, media on records, Dataverse table properties and keeping test data between extension publishes.
 - Reading data covers Get, Find, FindSet and Next, partial records, record isolation levels, SQL performance of database methods and read scale-out.
-- Query objects define dataitems and columns, link and join tables, filter, aggregate, extract date parts, and can be read in code or analyzed interactively.
-- FlowFields are virtual fields calculated through CalcFormula without storing data. FlowFilters limit those calculations at runtime.
-- Indexing covers SIFT for fast sums on numeric columns, SIFT maintenance costs, NCCI evaluation and tuning, tracing in SQL Server, and migrating from SIFT to NCCI.
-- Number sequences use the NumberSequence data type (Insert, Delete, Next, Current, Exists) backed by SQL Server sequences. They allow gaps and do not block, and the page contrasts them with number series for performance in non-continuous numbering.
-- DataTransfer bulk-copies data between SQL-based tables during upgrade and install, using CopyRows, CopyFields, SetTables, AddFieldValue, AddConstantValue and AddJoin. It is much faster than row-by-row record operations. The page lists 2022 release wave 2.
+- Modifying data covers Insert, Modify and Delete, temporary tables, virtual tables (Date, Integer), filter pages, media on records, Dataverse proxy tables and keeping test data between publishes.
+- Query objects define dataitems and columns, joins, filters, aggregation and date parts, and replace nested record loops.
+- FlowFields and FlowFilters calculate values at runtime without storing data. CalcFormula defines the calculation and FlowFilters limit it.
+- Indexing covers SIFT and NCCI: fast sums on numeric columns, FlowField optimization, SIFT maintenance costs, NCCI tuning and tracing, and migrating from SIFT to NCCI.
+- Number sequences use the NumberSequence type with Insert, Delete, Next, Current and Exists methods. They allow gaps and avoid blocking, unlike number series.
+- DataTransfer (2022 release wave 2) bulk copies rows or fields between tables during upgrade and install, using SetTables, AddFieldValue, AddConstantValue and AddJoin.
 
 ## Subtopics
 
@@ -477,6 +478,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Introducing AL Table Visualizer: An Interactive ER Diagram for Your Business Central Tables](../../../../posts/thinkaboutit-be/7609.md) (community post): "generates interactive ER diagrams from Business Central table definitions"
 - [Dynamics 365 Business Central: Quickly get next Sequence/Entry Number (without using FindLast -> Entry No. + 1)](../../../../posts/yzhums-com/31884.md) (community post): "retrieve the next sequence or entry number for ledger tables in Business Central"
 - [Business Central 2025 wave 1 (BC26.2): Implicit conversion between Record and RecordRef](../../../../posts/yzhums-com/63320.md) (community post): "Record variables can now be directly assigned to RecordRef with implicit conversion"
+- [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../posts/yzhums-com/63762.md) (community post): "Configuration packages and XMLports provide standard approaches for bulk data"
 - [Dynamics 365 Business Central: How to quickly check if a field is a primary key field](../../../../posts/yzhums-com/64478.md) (community post): "how to check in AL whether a field belongs to a table's primary key"
 - [Business Central 2026 release wave 2 (BC29): New “Recent Record” virtual table (2000000174)](../../../../posts/yzhums-com/76509.md) (community post): "Recent Record virtual table that tracks records most recently accessed"
 - [What's New: Server and Database - A Faster Data Stack (2023 release wave 2)](../../../../videos/a1LQ3-SCtPE.md) (video): "New companion table schema for table extensions"

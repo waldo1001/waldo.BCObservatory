@@ -20,7 +20,7 @@ review:
   at: "2026-10-08T01:54:57.106Z"
   flags: []
 generated:
-  at: "2026-11-09T00:15:52.409Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -109,7 +109,7 @@ preview:
   image_h: 270
   site_name: DvlprLife.com
   favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  probed_at: "2026-11-09T00:39:06.338Z"
+  probed_at: "2026-12-10T01:02:41.152Z"
 ---
 
 # Weekly Review: Business Central AL Development – May 24–30, 2026

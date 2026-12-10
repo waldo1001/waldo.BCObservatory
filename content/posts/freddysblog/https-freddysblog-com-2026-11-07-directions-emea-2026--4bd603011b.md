@@ -21,7 +21,7 @@ review:
   at: "2026-11-09T00:44:02.003Z"
   flags: []
 generated:
-  at: "2026-11-09T00:15:52.409Z"
+  at: "2026-12-10T00:15:07.672Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -87,7 +87,7 @@ preview:
   image_h: null
   site_name: Freddys blog
   favicon: https://freddysblog.com/assets/images/site/favicon.png
-  probed_at: "2026-11-09T00:38:58.865Z"
+  probed_at: "2026-12-10T01:02:32.490Z"
 ---
 
 # Directions EMEA 2026 Reflections

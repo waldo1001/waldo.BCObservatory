@@ -7,11 +7,11 @@
   "words": 1201,
   "summary": "The Web Client will remain the specialist's tool for rare and complex tasks while automation, agents, and small apps take over repetitive and focused work. Rather than a UI refresh, the platform should evolve to support tasks moving out of the Web Client toward agentic ERP and specialized solutions.",
   "key_points": [
-    "Web Client architecture has remained unchanged for 20+ years, with pages described by developers and shown across multiple frontends",
-    "Tasks are shifting from Web Client to automation (repetitive, structured), agents (repetitive but variable), and small apps (frequent, focused work)",
-    "Future Web Client becomes a specialist tool for rare, complex work like posting group setup and troubleshooting",
-    "Apps and agents can serve different scopes: butler (one person), steward (colleagues), or gardener (public users)",
-    "Partners should guide customers on which tasks to automate, delegate to agents, or build specialized apps for"
+    "The basic principles of the Web Client (role-based experience, pages described rather than drawn, a few page types, one page definition for many frontends) are the same as 20+ years ago, even though the technology underneath has changed",
+    "The author predicts tasks will move out of the Web Client: structured repetitive work to automation, variable repetitive work to agents, and frequent focused work to small apps or mobile clients",
+    "The Web Client would become a specialist tool for rare, complex work such as posting group setup and troubleshooting, so a new UI is not worth the investment",
+    "Apps and agents can serve one person (butler), colleagues (steward) or anyone who signs up (gardener), and partners should help customers decide what to automate, delegate or build",
+    "This is the author's prediction, not a description of current product capabilities"
   ],
   "systems": [
     "copilot",

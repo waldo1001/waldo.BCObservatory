@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:51.939Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -401,8 +401,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14500 Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14500.md) (code change): "ZUGFeRD e-document export now writes the line's Description 2"
 - [#14501 29.x: Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14501.md) (code change): "ZUGFeRD export now includes Description 2 field when available"
 - [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../../../changes/bcapps/14650.md) (code change): "E-Document Purchase Draft page is now extensible"
-- [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../videos/sk5CaXnvvng.md) (video): "web services; odata; http status codes; error handling"
-- [What's New: Web Services in Business Central (2024 release wave 1)](../../../videos/VpNQ-CYNrkM.md) (video): "cookies support; http client; odata; api performance; web service queue"
+- [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../videos/sk5CaXnvvng.md) (video): "web services; odata; edit in excel; http status codes"
+- [What's New: Web Services in Business Central (2024 release wave 1)](../../../videos/VpNQ-CYNrkM.md) (video): "web services; cookies support; http client; odata; api performance"
 
 ## Business Central pages and reports
 

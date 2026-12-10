@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c35b52418517b206e7222b77fe3ea5221ccd041467fb8a71a776097ef0e2a4e7
@@ -56,7 +56,11 @@ links:
   topics:
     - topic/dev-itpro/administration/cloud-migration-api
   localizations: []
-  videos: []
+  videos:
+    - video/6bX7Ab4KYMA
+    - video/Gwgpj1U1wxI
+    - video/lCXrKdxneKo
+    - video/O921cRqXdiw
   posts: []
   guidelines: []
   changes:
@@ -71,7 +75,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 0
+  video: 4
   blog: 0
   guideline: 0
 bc_forms: []
@@ -97,5 +101,9 @@ Path: [Administration](../../administration.md) > [Cloud Migration API](../cloud
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13438 Fix Cloud Migration recovery when Tenant Media is unavailable](../../../../changes/bcapps/13438.md) (code change): "Shared read-only try function for media counts prevents replication webhook abort"
+- [What's New: Cloud Migration Tooling (2026 release wave 1)](../../../../videos/6bX7Ab4KYMA.md) (video): "cloud migration; custom migration tool; migration platform; sql sources; table mappings"
+- [Introduction to Business Central Cloud Migration (2023)](../../../../videos/Gwgpj1U1wxI.md) (video): "cloud migration; azure data factory; sql to sql copy; integration runtime; data replication"
+- [Introduction to Business Central Cloud Migration Tooling (2022)](../../../../videos/lCXrKdxneKo.md) (video): "Azure Data Factory Integration for Migration; Cloud Migration Wizard; Preparation Pipeline"
+- [What's New: Cloud Migration and Upgrade (2023)](../../../../videos/O921cRqXdiw.md) (video): "cloud migration; data replication; performance optimization; azure data factory; bulk copy"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

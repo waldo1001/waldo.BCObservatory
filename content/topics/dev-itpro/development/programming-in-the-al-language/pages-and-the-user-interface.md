@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface
 type: topic
 title: Pages and the user interface
-summary: "Pages and the user interface in Business Central AL development: designing pages, role centers, actions, views, profiles, deep links and mobile app extensions. It also covers page inspection, control add-in styling and role-based customization layers. Use it for questions on building, laying out, extending and tailoring the client UI."
+summary: "Pages and the user interface in Business Central AL development: designing pages, actions, views, role centers, profiles, deep links and mobile app pages, plus page inspection, control add-in styling and role-based customization. It answers how-to questions on building, laying out, extending and tailoring the client UI."
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-08T01:06:00.791Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 051f2cd6dbe36893187896997d85951f535c16f7f65970a5115476eac489342e
+  input_hash: 4c486944c37f02c3aeca03146bc0d18e685d26315e216f3057a342ec4d268793
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-action-bar-improvements
@@ -92,6 +92,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-promoted-actions-behavioral-changes
     title: Behavioral Changes for Promoted Actions
     date: "2022-10-01"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
+    title: Business Central Mobile App Development Overview
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -285,16 +292,9 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
-    title: Introducing the Dynamics 365 Business Central Mobile App
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-link-to-mobile-app
-    title: Linking to the Dynamics 365 Business Central App
-    date: "2021-04-01"
+    title: Link to the Business Central Mobile App
+    date: "2026-12-07"
     commit: null
     t: null
     quote: null
@@ -320,7 +320,6 @@ links:
     - video/ugHFHtSxTlw
     - video/Z0K38pXvjWk
   posts:
-    - post/demiliani-com/12498
     - post/demiliani-com/12623
     - post/gerardorenteria-blog/12961
     - post/miljan-rs/866
@@ -357,7 +356,7 @@ coverage:
   learn: 69
   code: 0
   video: 2
-  blog: 11
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 4b85c5a961bfa013683b351bf15cdd48537c4ed457c3eb55957b8da3fe6729b7
@@ -366,26 +365,28 @@ narrative: generated
 
 # Pages and the user interface
 
-> Pages and the user interface in Business Central AL development: designing pages, role centers, actions, views, profiles, deep links and mobile app extensions. It also covers page inspection, control add-in styling and role-based customization layers. Use it for questions on building, laying out, extending and tailoring the client UI.
+> Pages and the user interface in Business Central AL development: designing pages, actions, views, role centers, profiles, deep links and mobile app pages, plus page inspection, control add-in styling and role-based customization. It answers how-to questions on building, laying out, extending and tailoring the client UI.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Pages and the user interface · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Pages and the user interface · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how to build and tailor the Business Central user interface in AL. The overview page, "Designing the User Interface in Business Central", introduces page types, components and layout options, and points to role centers, pages, actions, views, queries and profiles. It is the best place to start.
-The subtopics go into detail. Pages covers page objects, extensions, page types, layout controls, FactBoxes and user assistance. Actions covers the action bar and promotion rules. Role centers covers home pages with headlines, cues and onboarding checklists. Views covers alternative list filtering and sorting. Profiles covers per-role customization in AL or in the web client. Deep links and the mobile app subtopic cover URLs and tablet and phone development.
-Three standalone pages add supporting guidance. "Role-Based Customization" explains the layers from role centers and page extensions to profiles, page customizations and personalization. "Inspecting pages" describes the Page Inspection pane for debugging page structure. The control add-in style guide gives CSS colors, fonts and sizes for consistent add-ins.
+This section covers everything a developer needs to build the Business Central user interface in AL. The landing pages give the big picture: a guide to designing the user interface (page types, components, layout, role centers, actions, views, queries and profiles) and a description of role-based customization, which explains the layers at which the UI can be tailored: role centers, page extensions, profiles with page customizations, and personalization by the user.
+
+The subtopics go into each building block. Pages covers page objects, extensions, page types, layout controls, FactBoxes and user assistance. Actions covers the action bar and promotion rules. Views, Role centers and Profiles cover alternative list layouts, role-specific home pages and per-role tailoring. Deep links and the mobile app subtopic cover URLs that open specific objects and how to design for tablet and phone.
+
+Two own pages help with day-to-day work: Inspecting pages (Page Inspection in the web client) shows page structure, data sources, extensions and filters without reading code, and the Control Add-in Style Guide gives colors, fonts and sizes so add-ins match the client. A good start is the UI design page, then Pages and Actions.
 
 ## Key points
 
-- Page types covered include Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog and ConfigurationDialog, with layout controls, FactBoxes and tiles.
-- Actions guidance covers adding, organizing and promoting actions, split buttons, the Home tab, actionref syntax and prompt actions for Copilot.
-- Role centers: design the page, add navigation menus, headlines and cues, and onboarding checklists.
-- Views define alternative filtering, sorting and layout on list pages; legacy Role Center views can be migrated to modern list views.
-- Profiles can be defined in AL (profile, profile extension, page customization objects) or in the web client without code, and moved between environments.
-- Role-based customization works in layers: role centers, page extensions, profiles with page customizations, and personalization.
-- Page Inspection in the web client shows page structure, source table fields, extensions and filters, and is noted for 2023 release wave 2.
-- Deep links use URL parameters such as company, page, report, table, mode, profile, filter and bookmark, plus the ms-businesscentral URI scheme for the mobile app.
+- Designing the User Interface page introduces page types, layouts, role centers, actions, views, queries and profiles (marked version 23).
+- Role-based customization works in layers: role centers, page extensions, profiles with page customizations, and individual personalization.
+- Pages subtopic (33 pages) covers Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog and ConfigurationDialog page types, plus FactBoxes and tiles.
+- Actions subtopic covers the action bar, split buttons, Home tab, actionref syntax, promoted groups and prompt actions for Copilot.
+- Views define alternative filtering, sorting and layout for list pages, and legacy Role Center views can be migrated to modern list views.
+- Profiles can be defined in AL (profile, profile extension, page customization objects) or in the web client without code.
+- Page Inspection (2023 release wave 2) shows page structure, source table fields, extensions and filters for debugging.
+- Deep links use web client URLs or ms-businesscentral links with parameters such as company, profile, mode and filters; the mobile subtopic covers small-screen design, barcode scanning and tablet Role Centers.
 
 ## Subtopics
 
@@ -414,7 +415,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9181 Filter the source record before FindFirst in Prices Overview caption](../../../../changes/bcapps/9181.md) (code change): "Prices Overview page now correctly displays captions"
 - [#9896 Rename PBI embedded pages](../../../../changes/bcapps/9896.md) (code change): "Embedded Power BI report pages in the Power BI Reports"
 - [#214 UI knowledge: notification recall needs a known Id; open mixed-type documents through Page Management](../../../../changes/bcquality/214.md) (code change): "handle multi-document routing through Page Management instead of hard-coded mappings"
-- [Dynamics 365 Business Central: introducing the new MaskedType enum field-level property.](../../../../posts/demiliani-com/12498.md) (community post): "MaskType enum property for table fields supports None and Concealed"
 - [Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.](../../../../posts/demiliani-com/12623.md) (community post): "new ExtendedDataType called Document that enables PDF file previews in web client FactBoxes"
 - [🕐 Remember When Lists Could Sort By Any Key? 🔄](../../../../posts/gerardorenteria-blog/12961.md) (community post): "a solution to sort Business Central list pages by any predefined table key"
 - [Simple Text Editor for Business Central](../../../../posts/miljan-rs/866.md) (community post): "modal dialog for BLOB field text storage. Minimal design"

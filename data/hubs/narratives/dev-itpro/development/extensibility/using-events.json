@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/development/extensibility/using-events",
-  "input_hash": "d52adad7f4542c6b791f470fa2fb7381551e1633f87d4666ab8efee958e92a51",
-  "summary": "Events in Business Central AL development: event types, publishing, raising, subscribing, isolated events, discovering events with the Event Recorder, deprecating external business events, UI notifications, and custom workflow events. It answers how to extend application behavior through event-driven code.",
-  "overview": "This section explains the event model used to extend Business Central without changing base code. It starts with the event types (business, integration, global, and database and page trigger events), then covers the three core steps: publishing an event with a publisher method, raising it by calling that method, and subscribing to it with a subscriber method.\n\nSupporting pages cover related needs. Events discoverability shows how to use the Event Recorder to find events and get AL snippets. Isolated events describe how subscriber errors are rolled back without stopping the publisher. The deprecation page covers retiring external business events. Notifications describe nonintrusive UI messages, and the workflow walkthrough shows custom workflow events and responses.\n\nStart with Event types, then read Publishing, Raising and Subscribing in order. The AL event example (customer address validation) ties them together in one worked scenario.",
+  "input_hash": "9e65c52fbaf938e7a7cb684d897a477f83c69769287612c8fb8c9231edf408f7",
+  "summary": "Events in AL for Business Central: event types, publishing, raising and subscribing, isolated events, discovering events with the Event Recorder, deprecating external business events, UI notifications, and custom workflow events and responses. It answers how to extend application behavior through events.",
+  "overview": "Events let one piece of AL code notify others without a direct dependency. This section explains the event types (business, integration, global, and database and page trigger events), then walks through the lifecycle: publish an event with a publisher method, raise it by calling that method, and handle it with a subscriber method.\n\nStart with \"Event types\" for the concepts, then \"Publishing Events in AL\", \"Raising Events\" and \"Subscribing to events\" for the mechanics. \"AL Event Example\" shows the full flow with a customer address validation case. \"Events discoverability\" covers the Event Recorder, which helps you find which events to subscribe to.\n\nFurther pages cover specific needs. Isolated events keep a publisher running when a subscriber fails. Deprecating external business events covers how to retire them. Notifications describe nonintrusive UI messages. A walkthrough shows how to build custom workflow events and responses.",
   "key_points": [
     "Event types: business events, integration events, global events, and database and page trigger events.",
-    "Publishing: declare an event publisher method with an attribute such as IntegrationEvent or BusinessEvent. It can be declared in any object type.",
-    "Raising: call the publisher method. All subscribers run sequentially, in no particular order.",
-    "Subscribing: use the EventSubscriber attribute on a subscriber method. The EventSubscriberInstance property is also covered.",
-    "Isolated events: an error in a subscriber is rolled back and does not affect the publisher or other subscribers.",
-    "Event Recorder: records events during a scenario and produces AL snippets for the events to subscribe to.",
-    "Deprecating external business events: mark them obsolete pending with the Obsolete attribute, then remove them later (version 27.0). Replacement events and event versioning are covered.",
-    "Notifications use the Notification data type with Message, Scope, Send, AddAction, SetData and GetData methods. The workflow walkthrough covers custom workflow events, responses and table relations."
+    "Publishers are methods in codeunits, pages, or tables marked with IntegrationEvent or BusinessEvent. Parameters include IncludeSender, GlobalVarAccess, and Isolated. The OnEventName naming convention applies (runtime 9.0).",
+    "Raising an event means calling the publisher procedure. Subscribers run one at a time in no guaranteed order. They can be skipped with SkipOnMissingLicense or SkipOnMissingPermission.",
+    "Subscribers use the EventSubscriber attribute, and the EventSubscriberInstance property controls how they bind.",
+    "Isolated events roll back a failing subscriber's errors without affecting the publisher or other subscribers.",
+    "The Event Recorder captures events while a scenario runs and generates AL snippets for subscribing.",
+    "To deprecate external business events (27.0), mark them with the Obsolete attribute as pending, use a DisplayName prefix and event versioning, and remove them in a later version.",
+    "Notifications use the Notification data type with Message, Scope, Send, AddAction, SetData, and GetData. The workflow walkthrough covers custom workflow events, responses, and table relations."
   ],
   "members_used": 10,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-08T01:05:30.411Z",
+  "at": "2026-12-10T01:07:43.450Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015751
+    "cost_usd": 0.017199
   }
 }

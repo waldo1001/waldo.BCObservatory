@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-08T00:04:31.553Z"
+  at: "2026-12-10T01:08:29.588Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e820d2660a37c3292a441ae0f159757d1b33ddbeeeee778e956a38963a0bb267
@@ -56,8 +56,10 @@ links:
   topics:
     - topic/dev-itpro/administration/automation-api
   localizations: []
-  videos: []
-  posts: []
+  videos:
+    - video/3Xus5tm2xKI
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
   guidelines: []
 learn_toc_path:
   - Administration
@@ -69,8 +71,8 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 0
-  blog: 0
+  video: 1
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: e820d2660a37c3292a441ae0f159757d1b33ddbeeeee778e956a38963a0bb267
@@ -89,5 +91,12 @@ Path: [Administration](../../administration.md) > [Automation API](../automation
 - [(automation API) Get extensionUpload](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/api/dynamics_extensionupload_get): Gets an extension upload object in Dynamics 365 Business Central.
 - [(automation API) Update extensionUpload](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/api/dynamics_extensionupload_update): Updates an extension upload object in Dynamics 365 Business Central.
 - [extensionUpload resource type](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/resources/dynamics_extensionupload): Learn how the extensionUpload resource type works in Business Central. Review methods, the upload bound action, and properties for managing per-tenant extensions.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [How I Recreated the Extension Upload Experience in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8.md) (community post): "In-product extension upload and the extensionUpload API are deprecated and will be removed"
+- [What's new: Manage PTEs in the Admin Center (2026 release wave 2)](../../../../videos/3Xus5tm2xKI.md) (video): "PTE upload, install, and update in admin center; Flexible deployment schedule for PTE installation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

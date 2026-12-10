@@ -8,11 +8,9 @@
   ],
   "summary": "Manufacturing inventory profile offsetting logic corrected to ensure reserved quantities match expected quantities after planning in BC29.",
   "key_points": [
-    "Reserved quantity calculation fixed in offsetting logic",
-    "Regression test suite added for quantity matching scenarios",
-    "Affects manufacturing planning and inventory reservation",
-    "Addresses BC29.1 specific regression",
-    "Core offsetting codeunit and test coverage expanded"
+    "Mfg. Invt. Profile Offsetting changed so reserved quantities match the expected quantities after planning",
+    "Tests added to the existing SCM Production Orders II test codeunit",
+    "Applies to the 29.x release branch"
   ],
   "change_kind": "fix",
   "behavior_change": true,

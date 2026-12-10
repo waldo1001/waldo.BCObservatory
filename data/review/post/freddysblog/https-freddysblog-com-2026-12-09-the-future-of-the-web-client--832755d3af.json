@@ -1,0 +1,22 @@
+{
+  "item_id": "blog/freddysblog/https://freddysblog.com/2026/12/09/the-future-of-the-web-client",
+  "input_hash": "dc666c295ee64c8e383fb1118f4919aa74b523de8303c8e9dda5f8b5c42b8c3f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:05:46.217Z",
+  "issues": [
+    "The first key point said the Web Client architecture has not changed for over 20 years; the post says the technology changed a lot and only the basic principles stayed the same.",
+    "Added a key point that the post is the author's prediction, not a description of what is available today."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.032795,
+    "posts_in_call": 4
+  }
+}

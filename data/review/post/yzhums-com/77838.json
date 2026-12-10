@@ -1,0 +1,19 @@
+{
+  "item_id": "blog/yzhums-com/77838",
+  "input_hash": "1700aa98a8e8a0db4c430e6147c1b4c17ceeb67e7161c08aa643137387e1e749",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:05:46.217Z",
+  "issues": [
+    "Content matches the post. The page ties the change to version 29.2, which is how the deprecation notice lists it, while the author saw the action already missing in 29.1. Not wrong, so no edit. The BC24 and 2024 wave 1 versions come from a side reference in the post and are acceptable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.032795,
+    "posts_in_call": 4
+  }
+}

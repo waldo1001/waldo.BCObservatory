@@ -1,52 +1,52 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 31111,
+  "pages": 31135,
   "shards": [
     {
-      "file": "pages-hubs-ff3fdc58f6a8.json",
+      "file": "pages-hubs-65f79c8c719f.json",
       "count": 1592,
-      "sha256": "ff3fdc58f6a831058fefd55cb9349e4e0ab9e353e6e190793a62596bb5753bdc",
+      "sha256": "65f79c8c719f156640bb49e1d2a66e60f4dfcd1c06007ade0fde4b90c060bf40",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-15da6c24785c.json",
-      "count": 3558,
-      "sha256": "15da6c24785c0314f6053c0549cd83e352f0c0b45f27259162cd2312d96ee872",
+      "file": "pages-media-9e4b374339aa.json",
+      "count": 3582,
+      "sha256": "9e4b374339aa9deeb0db2c4b6c68eb0d616a2fff257cc0b34c8debe7ac54b48d",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-22769db0145e.json",
+      "file": "pages-objects-1-97440d628fc4.json",
       "count": 14434,
-      "sha256": "22769db0145e2097cfc40fa793361265c132930d4b527e77aad03cd5230cbce7",
+      "sha256": "97440d628fc479baa484a37a61170a989cd9aca7bce3306880dccd028f970c4c",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-a9a80d523e00.json",
+      "file": "pages-objects-2-da5c6c3e87d9.json",
       "count": 11527,
-      "sha256": "a9a80d523e00bb5c75476b271c5b2f05e9be7691907ce681b1cba7d3be57e64f",
+      "sha256": "da5c6c3e87d97937a015cbd2f27a03f35569f6f63d4f414226ac3bbb022dd4c2",
       "kind": "objects"
     }
   ],
   "learn": {
-    "file": "learn-7fd531ddcec4.json",
+    "file": "learn-5f8ba638e277.json",
     "count": 8059,
-    "sha256": "7fd531ddcec4926bd0119c115f325eb221f2e6e7a8e14b6eabe252a4f844dbd9"
+    "sha256": "5f8ba638e2779902a01810430398a973875489329c8b948df019ae03a03972c0"
   },
   "learn_facts": {
-    "file": "learn-facts-1512925da50c.json",
+    "file": "learn-facts-d3f0c58fced1.json",
     "count": 265,
-    "sha256": "1512925da50c140f6ce4f446cf40dd78ae6bd01cab106f0b44968c32d1110c3e"
+    "sha256": "d3f0c58fced1aa3310c1b8685ac0ff5fa551042fa03c4b1c31811b4287dd84aa"
   },
   "by_type": {
     "app": 98,
-    "change": 1735,
+    "change": 1755,
     "digest": 13,
     "feature": 134,
     "guideline": 608,
     "hotfix": 3,
     "localization": 22,
     "object": 25961,
-    "post": 1189,
+    "post": 1193,
     "release": 64,
     "source": 41,
     "topic": 609,

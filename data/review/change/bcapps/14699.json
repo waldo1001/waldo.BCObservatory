@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14699",
+  "input_hash": "63a1af025df7abdfad0c98266f237d2684420db02f620ec94313755ea01f76e7",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.180Z",
+  "issues": [
+    "One key point says separators are removed from the filename structure. The description says separators are stripped from the progressive number value.",
+    "Key points left out that values longer than five characters keep their last five characters."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024347,
+    "changes_in_call": 6
+  }
+}

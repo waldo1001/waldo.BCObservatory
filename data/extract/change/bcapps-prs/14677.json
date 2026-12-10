@@ -6,7 +6,7 @@
   "systems_joined": [
     "inventory"
   ],
-  "summary": "Standard cost revaluation after production and transfers now correctly includes transferred quantities in inventory value calculations when consumption is posted later than output.",
+  "summary": "Calculate Inventory Value now includes the existing cost of transfer entries when a Standard-cost item is revalued backdated, and consumption was posted after the output. Transfer entries are now filtered by Posting Date, as the revaluation posting routine does. The report shows the correct calculated value and revaluation amount.",
   "key_points": [
     "Extended posting date cutoff condition to include transfer entries in CalcRemainingCost procedure",
     "Aligns report filtering with revaluation posting routine for consistent cost calculations",

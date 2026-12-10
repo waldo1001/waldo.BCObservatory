@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/14817",
+  "input_hash": "b65381e228c6f39a677de5ab9c3a384c0314b234ce9af72832427c4b222e5eaf",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-10T01:06:07.180Z",
+  "issues": [
+    "Summary and key points cover the main description items. The page leaves out the XML sample and exporter correction and the kept four-digit API members.",
+    "Breaking false is consistent with the legacy four-digit API members being kept."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024347,
+    "changes_in_call": 6
+  }
+}
