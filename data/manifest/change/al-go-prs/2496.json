@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2496",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Fix pre-commit workflow action pinning compliance",
+  "url": "https://github.com/microsoft/AL-Go/pull/2496",
+  "published_at": "2026-12-09T06:36:30Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "bcd3f85fa09b80102380ff4fa0948cf48f38a8aa:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2496,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "bcd3f85fa09b80102380ff4fa0948cf48f38a8aa",
+    "author": "spetersenms",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "fix pre commit workflow action pinning compliance"
+  }
+}

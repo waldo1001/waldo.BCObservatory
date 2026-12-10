@@ -6,7 +6,7 @@
   "title": "[main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.",
   "url": "https://github.com/microsoft/BCApps/pull/14699",
   "published_at": "2026-12-08T09:26:10Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:15:53.338Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003047
+    },
+    "linked": {
+      "at": "2026-12-10T00:15:54.504Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-10T00:15:54.512Z",
+      "path": "content/changes/bcapps/14699.md"
     }
   },
   "input_hash": "60f01b83a684734b3f941aed5c878afcad0269d4:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5f15437fd3dfb83e8b7c5094e7d436529c2a066b732b28bead304782a744686c"
+  "output_hash": "45ca3e6bfb34e9beccc482aab3959c40c446cf428b24ce7a24f7a97dd8971ade"
 }

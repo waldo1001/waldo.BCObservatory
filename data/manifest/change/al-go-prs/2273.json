@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2273",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Improve file handling in Update AL-Go System Files",
+  "url": "https://github.com/microsoft/AL-Go/pull/2273",
+  "published_at": "2026-12-09T13:13:54Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "540b9d005fc61ad35db5640110fa051dbe9d8143:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2273,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "540b9d005fc61ad35db5640110fa051dbe9d8143",
+    "author": "OleWunschmann",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "improve file handling in update al go system files"
+  }
+}

@@ -6,7 +6,7 @@
   "title": "Downport Saf-T for No to 29.x",
   "url": "https://github.com/microsoft/BCApps/pull/14826",
   "published_at": "2026-12-08T10:38:53Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 11,
       "objects": 11,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:15:53.333Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003047
+    },
+    "linked": {
+      "at": "2026-12-10T00:15:53.848Z",
+      "objects": 11,
+      "unjoined": 0,
+      "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4"
+    },
+    "published": {
+      "at": "2026-12-10T00:15:53.859Z",
+      "path": "content/changes/bcapps/14826.md"
     }
   },
   "input_hash": "75edc13e4d406f771a9f341af306c98d4a96c275:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e673460368a14bf7d61e005d30d80b326bb7b203a7c7e83912856f077bd72e52"
+  "output_hash": "1cd6820d4049625478c2af9e1bd7b4540701d403bd3dda6529459c0fb50fa716"
 }

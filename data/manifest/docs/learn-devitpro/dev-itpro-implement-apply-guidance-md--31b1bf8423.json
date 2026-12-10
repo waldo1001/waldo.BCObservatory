@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Business Central Implementation and Migration Guide",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance",
-  "published_at": "2026-12-07T13:21:55.000Z",
+  "published_at": "2026-12-09T13:42:16.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,32 +13,32 @@
       "at": "2026-12-08T00:12:59.335Z"
     },
     "fetched": {
-      "at": "2026-12-08T00:13:25.381Z",
-      "blob": "fb14e7a3ab5c171733d103e4f27f4a8c829b86ab",
-      "words": 779,
+      "at": "2026-12-10T00:15:47.564Z",
+      "blob": "f70348b07a48efbcd4347298cc30e375341a5940",
+      "words": 793,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-08T00:13:30.913Z",
+      "at": "2026-12-10T00:15:59.080Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004905
+      "cost_usd": 0.009258
     },
     "summarized": {
-      "at": "2026-12-08T00:13:30.914Z",
+      "at": "2026-12-10T00:15:59.082Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-08T00:13:30.915Z",
+      "at": "2026-12-10T00:15:59.083Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-08T00:13:30.916Z",
+      "at": "2026-12-10T00:15:59.084Z",
       "page": false
     }
   },
-  "input_hash": "fb14e7a3ab5c171733d103e4f27f4a8c829b86ab",
+  "input_hash": "f70348b07a48efbcd4347298cc30e375341a5940",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 779,
+    "words": 793,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "cf0bcaea3a93c92b6a859dd9f0cf83101e1e0638ac8adf465666bdf69fa61e74"
+  "output_hash": "f7a263fe96de6fca2d43bf5602054490431c1fae0216758919b5ad8b8caaf43c"
 }

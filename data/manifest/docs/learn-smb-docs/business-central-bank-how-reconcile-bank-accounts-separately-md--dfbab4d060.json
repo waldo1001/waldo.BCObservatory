@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Reconcile bank accounts",
   "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately",
-  "published_at": "2026-10-28T13:48:23.000Z",
+  "published_at": "2026-12-09T13:54:43.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T00:17:06.761Z",
-      "blob": "203b9e8083a1845f256b9f03a4e1224e28baf73f",
-      "words": 4661,
+      "at": "2026-12-10T00:15:35.590Z",
+      "blob": "e2436c5981364b2c25063fb70e2021015878d12c",
+      "words": 5328,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-30T00:17:41.536Z",
+      "at": "2026-12-10T00:15:42.594Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 7,
-      "cost_usd": 0.008776
+      "objects": 9,
+      "cost_usd": 0.02164
     },
     "summarized": {
-      "at": "2026-10-30T00:17:41.542Z",
+      "at": "2026-12-10T00:15:42.595Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-30T00:17:41.543Z",
+      "at": "2026-12-10T00:15:42.597Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-30T00:17:41.544Z",
+      "at": "2026-12-10T00:15:42.598Z",
       "page": false
     }
   },
-  "input_hash": "203b9e8083a1845f256b9f03a4e1224e28baf73f",
+  "input_hash": "e2436c5981364b2c25063fb70e2021015878d12c",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/bank-how-reconcile-bank-accounts-separately.md",
     "description": "Learn how to reconcile transactions in Business Central with transactions in statements from your bank.",
-    "ms_date": "2026-10-26",
+    "ms_date": "2026-12-08",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 4661,
+    "words": 5328,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "58abbd986ff8a1610d38c5d48fc1a1b71f65e1dbb00ee7ded9976851fc772e3e"
+  "output_hash": "e579a097fe3fa0bac5b15d74a8c7ede679c75a4e6056ab26722f8dce60273e7d"
 }

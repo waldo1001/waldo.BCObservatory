@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2483",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Isolate build resources and cleanup on shared Docker hosts",
+  "url": "https://github.com/microsoft/AL-Go/pull/2483",
+  "published_at": "2026-12-09T08:29:19Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "1d518d97b613d54359b0f78ad75e8608931d5d83:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2483,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "1d518d97b613d54359b0f78ad75e8608931d5d83",
+    "author": "spetersenms",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "isolate build resources and cleanup on shared docker hosts"
+  }
+}

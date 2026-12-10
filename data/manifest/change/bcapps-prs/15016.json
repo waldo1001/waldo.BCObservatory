@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15016",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Report Filename Manager] Invite layout editors to try filename patterns",
+  "url": "https://github.com/microsoft/BCApps/pull/15016",
+  "published_at": "2026-12-09T13:13:37Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "f3259951825cb374cc08ddf83824ca80a08b73ab:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15016,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f3259951825cb374cc08ddf83824ca80a08b73ab",
+    "author": "gggdttt",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "report filename manager invite layout editors to try filename patterns"
+  }
+}

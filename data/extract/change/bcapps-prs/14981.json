@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14981",
+  "number": 14981,
+  "title": "[29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists (Entry No. 2147483646, Positive = No)\" when an unregistered pick exists for the same item, variant, and location",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Item tracking on consumption journal no longer fails with duplicate reservation entry errors when unregistered warehouse picks exist for the same item, variant, and location.",
+  "key_points": [
+    "Unregistered-pick entry counter logic corrected",
+    "Prevents reuse of temporary reservation-entry numbers",
+    "Counter assigned before decrement to match manufacturing logic",
+    "Regression tests cover same-lot and different-lot scenarios",
+    "Fixes BC29.1 regression affecting item tracking workflows"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "warehouse",
+    "inventory"
+  ],
+  "quote": "Assign the current counter value to the unregistered-pick entry first, then decrement it, matching the manufacturing adjustment logic.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003047,
+    "changes_in_call": 6
+  }
+}

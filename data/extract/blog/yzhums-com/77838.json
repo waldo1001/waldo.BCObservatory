@@ -1,0 +1,74 @@
+{
+  "item_id": "blog/yzhums-com/77838",
+  "url": "https://yzhums.com/77838/",
+  "title": "Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-09T07:17:09.000Z",
+  "words": 404,
+  "summary": "Item substitution suggestions with Copilot, introduced in Business Central 2024 wave 2, was deprecated starting December 2, 2026. Users should switch to modern search functionality on the Items page to find substitute items and manually add them on the Item Substitution Entry page.",
+  "key_points": [
+    "The Suggest with Copilot feature for item substitutions is no longer available as of BC version 29.2",
+    "Microsoft replaced Copilot-generated suggestions with modern search and manual selection workflow",
+    "Users should use modern search from the Items page search menu to find substitute items",
+    "The core item substitution functionality remains; only the Copilot-generated suggestions feature was removed",
+    "This change affects users who relied on automatic substitution suggestions introduced in BC25"
+  ],
+  "systems": [
+    "inventory",
+    "copilot"
+  ],
+  "topics": [
+    "item substitution",
+    "copilot deprecation",
+    "modern search",
+    "inventory management",
+    "bc29"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Item Substitution Entry"
+    },
+    {
+      "type": "page",
+      "name": "Items"
+    }
+  ],
+  "features": [
+    "Item substitution suggestions with Copilot",
+    "Suggest with Copilot action",
+    "Modern search",
+    "Copilot prompt actions"
+  ],
+  "versions": [
+    "BC25",
+    "BC24",
+    "BC29.1",
+    "BC29.2",
+    "2024 wave 2",
+    "2024 wave 1"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Starting December 2, 2026, Copilot item substitution suggestions won't be available.",
+      "why_it_matters": "Marks the exact date when the feature stopped working and users need to adjust their workflows"
+    },
+    {
+      "text": "The workflow that finds substitute items changes from Copilot-generated suggestions to modern search and manual selection.",
+      "why_it_matters": "Explains the core change: users must now use modern search instead of relying on Copilot to suggest items"
+    },
+    {
+      "text": "Item Substitution itself has not been removed. Only the Copilot-generated substitution suggestions are being replaced.",
+      "why_it_matters": "Clarifies that the deprecation only affects the Copilot feature, not the entire item substitution functionality"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005786,
+    "posts_in_call": 1
+  }
+}

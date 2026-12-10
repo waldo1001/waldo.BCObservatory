@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/14717",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.",
+  "url": "https://github.com/microsoft/BCApps/pull/14717",
+  "published_at": "2026-12-09T21:24:38Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:15:42.233Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 13,
+      "objects": 12,
+      "unjoined": 1
+    }
+  },
+  "input_hash": "df528c7edb1f959e90e2135bf918a8c1a580e609:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14717,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "df528c7edb1f959e90e2135bf918a8c1a580e609",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "sales quote for subscription billing report layout incorrectly includes the quote variant lines in subscription totals in the switzerland version"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "de9e1a55be8e2eeb922361709e948b48e4d76f66583d9da1bb88eaec73baee28"
+}

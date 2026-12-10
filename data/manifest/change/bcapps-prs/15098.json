@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15098",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Update declared permissions on Review G/L Entries pages",
+  "url": "https://github.com/microsoft/BCApps/pull/15098",
+  "published_at": "2026-12-09T16:33:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "a22fa837feb174e8826fbfaa1a851d5c2646f431:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15098,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a22fa837feb174e8826fbfaa1a851d5c2646f431",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "update declared permissions on review g l entries pages"
+  }
+}

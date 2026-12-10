@@ -1,0 +1,45 @@
+{
+  "id": "blog/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088",
+  "pillar": "blog",
+  "source": "mohana-blog",
+  "tier": "community",
+  "title": "Extension Management Gets Two Practical Upgrades in Business Central",
+  "url": "http://mohana-dynamicsnav.blogspot.com/2026/12/extension-management-gets-two-practical.html",
+  "published_at": "2026-12-09T10:00:18.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:15:37.376Z",
+      "path": "vault:posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1.md",
+      "words": 679
+    },
+    "extracted": {
+      "at": "2026-12-10T00:15:48.730Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.006082
+    },
+    "summarized": {
+      "at": "2026-12-10T00:15:48.731Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-10T00:15:48.732Z"
+    },
+    "published": {
+      "at": "2026-12-10T00:15:48.743Z",
+      "path": "content/posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1.md"
+    }
+  },
+  "input_hash": "2026-12-09T10:00:18.181Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d8d67556c62add54b81e9c4ddc04a8b13cb2eca6e23f2213dc5d8e8fec85de63"
+}

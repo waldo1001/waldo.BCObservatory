@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14834",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Inventory: Run Checks logs every item with residual cost for zero inventory",
+  "url": "https://github.com/microsoft/BCApps/pull/14834",
+  "published_at": "2026-12-09T12:18:08Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "46c25dd4306f84fbbb85a9bd3231f2323c62a6c0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14834,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "46c25dd4306f84fbbb85a9bd3231f2323c62a6c0",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "inventory run checks logs every item with residual cost for zero inventory"
+  }
+}

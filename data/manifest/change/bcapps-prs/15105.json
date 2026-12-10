@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15105",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'",
+  "url": "https://github.com/microsoft/BCApps/pull/15105",
+  "published_at": "2026-12-09T15:46:17Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "8a6e6fb7c4ca21ef92741f86c31afa4ee9baf7f5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15105,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "8a6e6fb7c4ca21ef92741f86c31afa4ee9baf7f5",
+    "author": "BardurKnudsen",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 662975 expense agent bugbash use lost receipt instead of no receipt"
+  }
+}

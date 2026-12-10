@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2492",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Update signing tool and log its exit code",
+  "url": "https://github.com/microsoft/AL-Go/pull/2492",
+  "published_at": "2026-12-09T12:02:35Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "23ab9ca7d1a7c799e86001b084321e2c01b49d74:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2492,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "23ab9ca7d1a7c799e86001b084321e2c01b49d74",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "update signing tool and log its exit code"
+  }
+}

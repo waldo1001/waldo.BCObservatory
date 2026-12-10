@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14608",
+  "number": 14608,
+  "title": "[main] Purchase Line allows reservation of a Non-Inventory item (Reserve = Never) against a Prod. Order Component, leaving an orphan reservation entry that blocks Purchase Order posting",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Purchase line reservation validation now prevents reservations of non-inventory items with Reserve = Never setting against production order components, eliminating orphan entries that blocked purchase order posting.",
+  "key_points": [
+    "Item Reserve field validation added to purchase-line reservation path",
+    "Prevents orphan reservation entries from blocking PO posting",
+    "Regression test added for non-inventory reservation scenarios",
+    "Aligns purchase-line behavior with item configuration",
+    "Addresses reservation integrity issue in purchasing workflow"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "inventory"
+  ],
+  "quote": "Validate the item's Reserve field before opening reservation and add a regression test covering non-inventory purchase-line reservations.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003047,
+    "changes_in_call": 6
+  }
+}

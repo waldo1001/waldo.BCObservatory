@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/14630",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Run only affected test apps in pull request builds",
+  "url": "https://github.com/microsoft/BCApps/pull/14630",
+  "published_at": "2026-12-09T07:49:06Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "1105680ebe45af5c16738f7cc3f8cbcef89062c7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14630,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1105680ebe45af5c16738f7cc3f8cbcef89062c7",
+    "author": "dsyme",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "Build: scripts & configs",
+      "From Fork",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": true,
+    "title_key": "run only affected test apps in pull request builds"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2446",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Add top-level token permissions to issue workflows",
+  "url": "https://github.com/microsoft/AL-Go/pull/2446",
+  "published_at": "2026-12-09T13:28:32Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "e424a39f3015870f95841f0ef708ece68f7a11c1:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2446,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "e424a39f3015870f95841f0ef708ece68f7a11c1",
+    "author": "mazhelez",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "add top level token permissions to issue workflows"
+  }
+}

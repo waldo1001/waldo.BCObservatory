@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14330",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bulk accept, clear and reset action messages in planning, requisition and subcontracting worksheets",
+  "url": "https://github.com/microsoft/BCApps/pull/14330",
+  "published_at": "2026-12-09T17:11:47Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "4812f3d8a68807d7cf01a96b07c8f20d6caf83e2:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14330,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "4812f3d8a68807d7cf01a96b07c8f20d6caf83e2",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bulk accept clear and reset action messages in planning requisition and subcontracting worksheets"
+  }
+}

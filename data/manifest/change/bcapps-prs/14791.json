@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14791",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix leap-year February proration in service contract invoices",
+  "url": "https://github.com/microsoft/BCApps/pull/14791",
+  "published_at": "2026-12-09T15:04:33Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "9f785c73cd3aaecce0e3ff3858e3f10849f33de3:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14791,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9f785c73cd3aaecce0e3ff3858e3f10849f33de3",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "fix leap year february proration in service contract invoices"
+  }
+}

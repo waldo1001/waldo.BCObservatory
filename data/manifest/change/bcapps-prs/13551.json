@@ -6,7 +6,7 @@
   "title": "[29.X]-Reserved quantities do not match the expected quantities after planning ",
   "url": "https://github.com/microsoft/BCApps/pull/13551",
   "published_at": "2026-12-08T10:27:10Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:15:53.335Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003047
+    },
+    "linked": {
+      "at": "2026-12-10T00:15:54.039Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4"
+    },
+    "published": {
+      "at": "2026-12-10T00:15:54.046Z",
+      "path": "content/changes/bcapps/13551.md"
     }
   },
   "input_hash": "0f5ea33d8f9d56950deaa9d18fd5ba02e0d2fab6:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6277814419c54b525f96168275b616e108f67400c683caf9d88a4276ea5d6fe0"
+  "output_hash": "287a6f162a83533bce26084fd2916391b991967d7fa2eec4e5e40f173b142290"
 }

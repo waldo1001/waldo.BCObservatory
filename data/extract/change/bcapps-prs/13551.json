@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13551",
+  "number": 13551,
+  "title": "[29.X]-Reserved quantities do not match the expected quantities after planning ",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Manufacturing inventory profile offsetting logic corrected to ensure reserved quantities match expected quantities after planning in BC29.",
+  "key_points": [
+    "Reserved quantity calculation fixed in offsetting logic",
+    "Regression test suite added for quantity matching scenarios",
+    "Affects manufacturing planning and inventory reservation",
+    "Addresses BC29.1 specific regression",
+    "Core offsetting codeunit and test coverage expanded"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003047,
+    "changes_in_call": 6
+  }
+}

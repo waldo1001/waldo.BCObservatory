@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14826",
+  "number": 14826,
+  "title": "Downport Saf-T for No to 29.x",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Norwegian SAF-T export functionality for version 1.4 is backported to BC29, adding new export engine support and comprehensive test coverage.",
+  "key_points": [
+    "New SAF-T 1.4 file generation codeunit added",
+    "SAF-T Version enum extended with 1.4 support",
+    "Export engine refactored across multiple codeunits",
+    "Test suite expanded with 1.4-specific test cases",
+    "GL Account mapping and XML handling updated"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003047,
+    "changes_in_call": 6
+  }
+}

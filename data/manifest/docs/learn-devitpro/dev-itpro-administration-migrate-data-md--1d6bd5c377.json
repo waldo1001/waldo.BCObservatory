@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Business Central Online Data Migration Overview",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data",
-  "published_at": "2026-11-18T12:18:21.000Z",
+  "published_at": "2026-12-09T13:42:16.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,39 +13,39 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:19:05.437Z",
-      "blob": "2c67610b44e30385e1d721f5c10297e0856fe440",
-      "words": 330,
+      "at": "2026-12-10T00:15:35.572Z",
+      "blob": "36ab28fce980e336f820ff2a4185305adf76ff26",
+      "words": 338,
       "forms": 2
     },
     "extracted": {
-      "at": "2026-11-19T00:19:18.556Z",
+      "at": "2026-12-10T00:15:40.830Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003483
+      "cost_usd": 0.003492
     },
     "summarized": {
-      "at": "2026-11-19T00:19:18.556Z",
+      "at": "2026-12-10T00:15:40.832Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:19:18.557Z",
+      "at": "2026-12-10T00:15:40.833Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:19:18.557Z",
+      "at": "2026-12-10T00:15:40.835Z",
       "page": false
     }
   },
-  "input_hash": "2c67610b44e30385e1d721f5c10297e0856fe440",
+  "input_hash": "36ab28fce980e336f820ff2a4185305adf76ff26",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/migrate-data.md",
     "description": "Learn to set up cloud data migration to Business Central online from supported Dynamics versions and Business Central on-premises, managed by Azure Data Factory.",
-    "ms_date": "2026-11-17",
+    "ms_date": "2026-12-09",
     "ms_topic": "overview",
     "search_form": [
       {
@@ -64,11 +64,11 @@
       "edge"
     ],
     "ai_usage": "ai-assisted",
-    "words": 330,
+    "words": 338,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6cddcc66ea20580bcb525f920e8a789dae8842f18448d1f1fe04e48aad9f070b"
+  "output_hash": "3de189d313036099a95e4c13c6e29e42c46e59e20ccd88e214255afb0a6ffede"
 }

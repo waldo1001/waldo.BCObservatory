@@ -1,0 +1,53 @@
+{
+  "item_id": "blog/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088",
+  "url": "http://mohana-dynamicsnav.blogspot.com/2026/12/extension-management-gets-two-practical.html",
+  "title": "Extension Management Gets Two Practical Upgrades in Business Central",
+  "source": "mohana-blog",
+  "published_at": "2026-12-09T10:00:18.000Z",
+  "words": 679,
+  "summary": "Microsoft shipped two extension management improvements to Business Central online: application hotfixes now appear as available updates in the Admin Center immediately when safe deployment starts rather than waiting for regional rollout, and developer extensions now persist through sandbox updates and internal moves instead of being uninstalled.",
+  "key_points": [
+    "Application hotfixes become available as app updates in Admin Center at the start of safe deployment, letting administrators pull fixes proactively instead of waiting for rollout to reach their environment",
+    "Administrators must verify which bug a hotfix version addresses by checking Power Platform Admin Center known issues, Viva Engage community discussion, or Microsoft Support before applying",
+    "Dev extensions now stay installed during sandbox updates and internal environment moves if they remain compatible, matching the behavior of per-tenant extensions",
+    "The recommended workflow includes confirming the fix version, testing in a sandbox copy, reproducing the scenario, running regression tests, and applying to production outside working hours"
+  ],
+  "systems": [
+    "administration",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "extension management",
+    "hotfixes",
+    "safe deployment",
+    "sandbox",
+    "dev extensions",
+    "admin center"
+  ],
+  "objects": [],
+  "features": [
+    "Application hotfix availability in Admin Center",
+    "Hotfix proactive installation",
+    "Dev extension persistence through updates",
+    "Dev extension persistence through environment moves",
+    "Known issues tracking",
+    "Extension scope management"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "The Admin Center shows you that an update is available. It does not tell you which bug that version fixes.",
+      "why_it_matters": "It highlights a critical limitation: administrators must verify the fix themselves using three external sources, making proper testing workflow essential to avoid introducing new problems."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006082,
+    "posts_in_call": 1
+  }
+}

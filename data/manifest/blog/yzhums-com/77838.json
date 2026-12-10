@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/77838",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)",
+  "url": "https://yzhums.com/77838/",
+  "published_at": "2026-12-09T07:17:09.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-10T00:15:37.571Z",
+      "path": "vault:posts/yzhums-com/77838.md",
+      "words": 404
+    },
+    "extracted": {
+      "at": "2026-12-10T00:15:47.306Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.005786
+    },
+    "summarized": {
+      "at": "2026-12-10T00:15:47.308Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-10T00:15:47.309Z"
+    },
+    "published": {
+      "at": "2026-12-10T00:15:47.557Z",
+      "path": "content/posts/yzhums-com/77838.md"
+    }
+  },
+  "input_hash": "2026-12-09T07:17:10.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d59ec283f92e8de86fab85712d88d01475d7823182ff11b85adb27596c95b04f"
+}

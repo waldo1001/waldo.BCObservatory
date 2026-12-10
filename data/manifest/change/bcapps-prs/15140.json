@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15140",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Add Business Skills customization guide",
+  "url": "https://github.com/microsoft/BCApps/pull/15140",
+  "published_at": "2026-12-09T17:03:28Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "80ce1f65e88a955ffd5a80f155c5142affe85e95:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15140,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "80ce1f65e88a955ffd5a80f155c5142affe85e95",
+    "author": "qasimikram",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa add business skills customization guide"
+  }
+}

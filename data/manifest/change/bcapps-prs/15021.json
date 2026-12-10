@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/15021",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Do not reuse an agent without access to the current company",
+  "url": "https://github.com/microsoft/BCApps/pull/15021",
+  "published_at": "2026-12-09T17:40:12Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "7e5cf90960df6f21f6c7d71964fe4d6cd340e475:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15021,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7e5cf90960df6f21f6c7d71964fe4d6cd340e475",
+    "author": "t-prda",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "ExpenseManagement",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent do not reuse an agent without access to the current company"
+  }
+}

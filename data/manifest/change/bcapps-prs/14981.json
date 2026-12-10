@@ -6,7 +6,7 @@
   "title": "[29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists (Entry No. 2147483646, Positive = No)\" when an unregistered pick exists for the same item, variant, and location",
   "url": "https://github.com/microsoft/BCApps/pull/14981",
   "published_at": "2026-12-08T09:54:38Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-10T00:15:53.336Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003047
+    },
+    "linked": {
+      "at": "2026-12-10T00:15:54.268Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "fd171cd3442bc7197a22ebf1168d2efcd83f72e4"
+    },
+    "published": {
+      "at": "2026-12-10T00:15:54.276Z",
+      "path": "content/changes/bcapps/14981.md"
     }
   },
   "input_hash": "d2f3cb1f65e2053442f0b60f1de71bf072032137:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1af98f5b20c119ebc00c70a19995e7faeb383c4ef26efb9650d71f8e8e681605"
+  "output_hash": "0211932351ea5cf1112f16a3cd6f1112a12d6ded9b07b3c20a546f7011486b6f"
 }

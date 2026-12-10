@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/10801",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page \"Extend Contract",
+  "url": "https://github.com/microsoft/BCApps/pull/10801",
+  "published_at": "2026-12-09T11:03:36Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "cdcfb4efe7b41b50602fb9bc2fbbf4a0caf7e01b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 10801,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "cdcfb4efe7b41b50602fb9bc2fbbf4a0caf7e01b",
+    "author": "caesarsit",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "extensibility request subscription billing remove internal access from setparameter procedures on page extend contract"
+  }
+}

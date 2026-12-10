@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14699",
+  "number": 14699,
+  "title": "[main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number instead of 10-digit zero-padded format to comply with SdI transmission limits.",
+  "key_points": [
+    "Progressive number field formatted to exactly 5 characters",
+    "Zero-padding adjusted to left-pad shorter values only",
+    "Removes excessive separators from filename structure",
+    "XML document content and country identifiers unchanged",
+    "Example filename changed from 10-digit to 5-digit progressive portion"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003047,
+    "changes_in_call": 6
+  }
+}

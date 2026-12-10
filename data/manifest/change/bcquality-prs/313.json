@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/313",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Prepare BCQuality v1.11 content release",
+  "url": "https://github.com/microsoft/BCQuality/pull/313",
+  "published_at": "2026-12-09T09:16:07Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-10T00:15:07.672Z"
+    }
+  },
+  "input_hash": "39daa488c3eb2bb5ecf90df519a3768d8abe69ec:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 313,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "39daa488c3eb2bb5ecf90df519a3768d8abe69ec",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "prepare bcquality v1 11 content release"
+  }
+}

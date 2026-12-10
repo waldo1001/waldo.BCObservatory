@@ -2,33 +2,34 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data",
   "title": "Business Central Online Data Migration Overview",
-  "blob": "2c67610b44e30385e1d721f5c10297e0856fe440",
-  "summary": "Business Central Online Data Migration Overview explains how to migrate on-premises workloads to Business Central online, covering supported migration paths from various sources including Business Central, Dynamics GP, Dynamics SL, Dynamics NAV, and custom SQL sources.",
+  "blob": "36ab28fce980e336f820ff2a4185305adf76ff26",
+  "summary": "Data migration overview for moving on-premises Business Central, Dynamics GP, Dynamics SL, Dynamics NAV, and Dynamics C5 workloads to Business Central online, covering supported migration paths and cloud benefits.",
   "systems": [
-    "administration",
-    "integration"
+    "integration",
+    "administration"
   ],
   "topics": [
-    "cloud migration",
-    "data migration",
-    "on-premises to online",
-    "quickbooks",
+    "migration",
+    "cloud",
+    "data",
+    "on-premises",
     "dynamics gp",
     "dynamics sl",
-    "dynamics nav"
+    "dynamics nav",
+    "dynamics c5"
   ],
   "objects": [],
   "features": [
-    "configuration packages",
+    "full data migration",
     "cloud migration tool",
-    "company configuration templates",
-    "custom migration from SQL",
-    "business central 14 reimplementation",
-    "master data migration",
-    "opening balances migration"
+    "configuration packages",
+    "templates",
+    "custom SQL migration",
+    "Business Central 14 reimplementation",
+    "QuickBooks migration"
   ],
   "versions": [
-    "business central 14"
+    "Business Central 14"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -36,7 +37,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003483,
+      "cost_usd": 0.003492,
       "pages_in_call": 1
     }
   ]

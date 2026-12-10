@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15137",
+  "number": 15137,
+  "title": "Bug 663627: [InterCompany] Unblock BCApps uptake - only change IC Partner Code indexes on SaaS infrastructure",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Index management operations on IC Partner are now restricted to SaaS infrastructure to avoid database permission errors on on-premises installations and build machines lacking VIEW SERVER STATE privileges.",
+  "key_points": [
+    "Skips IC Partner Code index operations outside SaaS environments",
+    "Resolves build failures and on-premises upgrade blocking issues",
+    "Database Index read now gated by SaaS infrastructure check",
+    "Behavior preserved on SaaS; on-premises indexes unchanged",
+    "Addresses platform limitation with sys.dm_db_index_usage_stats access"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003047,
+    "changes_in_call": 6
+  }
+}
