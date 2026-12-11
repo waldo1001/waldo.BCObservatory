@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15101",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "removing PA-adhoc assigning of permissionsets",
+  "url": "https://github.com/microsoft/BCApps/pull/15101",
+  "published_at": "2026-12-10T13:31:06Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "ba30c3f71f540ef9a26567b4fed05ae4e84a5aad:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15101,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ba30c3f71f540ef9a26567b4fed05ae4e84a5aad",
+    "author": "mynjj",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "removing pa adhoc assigning of permissionsets"
+  }
+}

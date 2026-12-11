@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/312",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "knowledge(sales-purchase): posting checks must accept credit documents the system creates",
+  "url": "https://github.com/microsoft/BCQuality/pull/312",
+  "published_at": "2026-12-10T10:53:02Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "04d49a5d017651a7671221f9ada2906e604bfa33:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 312,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "04d49a5d017651a7671221f9ada2906e604bfa33",
+    "author": "pri-kise",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "knowledge sales purchase posting checks must accept credit documents the system creates"
+  }
+}

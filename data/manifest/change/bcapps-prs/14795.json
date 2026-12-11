@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14795",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[AI Monetization 2.0] Migrate agent quota checks and consumption to AI consumption V2",
+  "url": "https://github.com/microsoft/BCApps/pull/14795",
+  "published_at": "2026-12-10T09:01:13Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "718939045e1b25e7d58baf240bc9eb0a940b6a72:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14795,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "718939045e1b25e7d58baf240bc9eb0a940b6a72",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "AL: System Application",
+      "AL: Tools",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "ai monetization 2 0 migrate agent quota checks and consumption to ai consumption v2"
+  }
+}

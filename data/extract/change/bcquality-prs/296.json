@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/296",
+  "number": 296,
+  "title": "Add AL review guidance for sales, purchasing, and pricing",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "New review guidance added for sales, purchasing, and pricing domains with 60+ articles covering price precedence, field propagation, document flows, and common mistakes with AL examples.",
+  "key_points": [
+    "60 new guidance articles for sales, purchase, and pricing flows",
+    "Covers price source precedence and list lifecycle management",
+    "Documents field propagation through posting and document processes",
+    "Includes bad/good AL code examples for common patterns",
+    "Registered in router and skill index for discoverability"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "Add Sales/Purchase and Pricing review domains covering price source precedence, list lifecycle, field propagation through document and posting flows, returns, and corrections.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

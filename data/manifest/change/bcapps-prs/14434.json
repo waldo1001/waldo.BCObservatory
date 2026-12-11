@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14434",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Bug][DE] ZUGFeRD export does not include document attachments (BG-24), unlike XRechnung",
+  "url": "https://github.com/microsoft/BCApps/pull/14434",
+  "published_at": "2026-12-10T10:45:11Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "629715895124da48af911cdbd1e4e453e18d19c6:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14434,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "629715895124da48af911cdbd1e4e453e18d19c6",
+    "author": "miljance",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "bug de zugferd export does not include document attachments bg 24 unlike xrechnung"
+  }
+}

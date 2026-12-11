@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15229",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Temporarily disable CardLineCannotBeDeclaredLostWhenNoReceiptIsNotAllowed to unblock main",
+  "url": "https://github.com/microsoft/BCApps/pull/15229",
+  "published_at": "2026-12-10T14:44:21Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "72d72243b28cc5f7a6bab545da4292ad779eb901:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15229,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "72d72243b28cc5f7a6bab545da4292ad779eb901",
+    "author": "t-prda",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent temporarily disable cardlinecannotbedeclaredlostwhennoreceiptisnotallowed to unblock main"
+  }
+}

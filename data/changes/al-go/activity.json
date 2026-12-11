@@ -1,6 +1,19 @@
 {
   "open": [
     {
+      "number": 2502,
+      "title": "Normalize warning paths using per-build repository roots",
+      "url": "https://github.com/microsoft/AL-Go/pull/2502",
+      "base": "main",
+      "major": null,
+      "author": "aholstrup1",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-10T12:56:22Z",
+      "updated_at": "2026-12-10T14:45:04Z",
+      "community_contribution": false
+    },
+    {
       "number": 2449,
       "title": "Optional builds for PR validation",
       "url": "https://github.com/microsoft/AL-Go/pull/2449",
@@ -295,7 +308,7 @@
       "labels": [],
       "author": "SteveKrisjanovsD365",
       "created_at": "2026-12-08T17:13:52Z",
-      "comments": 0
+      "comments": 1
     },
     {
       "number": 2491,
@@ -323,6 +336,7 @@
       "url": "https://github.com/microsoft/AL-Go/issues/2489",
       "labels": [
         "Fix Ready",
+        "In Preview",
         "bug"
       ],
       "author": "frottke",
@@ -396,11 +410,12 @@
       "title": "[Bug]: Parallel build jobs share container names and can remove each other’s containers",
       "url": "https://github.com/microsoft/AL-Go/issues/2453",
       "labels": [
+        "In Preview",
         "bug"
       ],
       "author": "frottke",
       "created_at": "2026-11-11T16:52:20Z",
-      "comments": 2
+      "comments": 3
     },
     {
       "number": 2452,
@@ -458,6 +473,7 @@
       "title": "[Bug]: PipelineCleanup of one build mode removes the container of another build mode of the same project (shared Docker host)",
       "url": "https://github.com/microsoft/AL-Go/issues/2416",
       "labels": [
+        "In Preview",
         "bug"
       ],
       "author": "thomari",

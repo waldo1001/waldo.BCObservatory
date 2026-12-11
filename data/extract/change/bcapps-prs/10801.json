@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/10801",
+  "number": 10801,
+  "title": "[Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page \"Extend Contract",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "SetParameter and SetUsageBasedParameters procedures on Extend Contract page are changed from internal to public access, allowing dependent apps to call the page.",
+  "key_points": [
+    "Two internal procedures made externally accessible",
+    "Enables custom usage data connectors to call the page",
+    "Subscription Billing functionality unchanged",
+    "No posting, amount, or billing logic modified",
+    "Enables extensibility for dependent apps"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003323,
+    "changes_in_call": 6
+  }
+}

@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:16:25.967Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e9fa11ed650c88a990ea95c558683925c6be3c92
+  input_hash: 269b5126392b813970b64a50aa7f373346bed00a
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/community/skills/review/al-agents-review.md
     title: "microsoft/BCQuality: AL agents review"
-    date: "2026-11-19"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -139,7 +139,89 @@ Use the standard DO outcomes: `completed`, `no-knowledge`, `not-applicable`, `pa
 
 ## Output
 
-Return only one JSON document conforming to the DO output contract. Every finding emitted by this skill MUST set `findings[].domain` to `"Agents"`. Knowledge-backed finding IDs and references MUST use the exact repository-relative article path from the knowledge index.
+Return only one JSON document conforming to the DO output contract. Every finding emitted by this skill MUST set `findings[].domain` to `"Agents"`. Knowledge-backed finding IDs and references MUST use the exact repository-relative article path from the knowledge index. A populated example:
+
+```json
+{
+  "skill": {
+    "id": "al-agents-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "community/knowledge/agents/agent-permissions-intersect-with-assigner.md",
+      "severity": "major",
+      "message": "The setup routine has the agent assign permission sets to other users, but an agent's effective permissions intersect with its assigner's and agents cannot configure users. Move user configuration to an interactive admin action.",
+      "location": {
+        "file": "src/Agents/SalesAgentSetup.Codeunit.al",
+        "line": 31
+      },
+      "references": [
+        {
+          "path": "community/knowledge/agents/agent-permissions-intersect-with-assigner.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Agents",
+      "suggested-code-omission-reason": "the replacement depends on which admin flow should own user configuration"
+    }
+  ],
+  "suppressed": []
+}
+```
+
+When no applicable knowledge is available, the report is:
+
+```json
+{
+  "skill": {
+    "id": "al-agents-review",
+    "version": 1
+  },
+  "outcome": "no-knowledge",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 0,
+      "items-evaluated": 0
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}
+```
+
+### Before returning
+
+Validate the draft report before returning it. Save it to a temporary file and run
+`tools/Validate-FindingsReport.ps1 -ReportPath <draft> -SourceRoot <review root> -SourcePaths <reviewed files> -RetrievedArticlePaths <every article path whose complete body Get-KnowledgeArticles returned>`
+from the BCQuality root. If it reports errors, correct the draft and validate again; never return a report that fails.
+Common corrections:
+
+- Always include `suppressed`; emit `[]` when nothing was suppressed.
+- Never emit `sub-results` or `skipped-sub-skills` from a leaf, not even as empty arrays.
+- Omit optional fields instead of emitting empty or guessed values. Omit `suggested-code` and set `suggested-code-omission-reason` when there is no safe replacement. Omit `references[].sha` unless you were given the BCQuality commit SHA; never use a helper's content `sha256`.
+- Keep `location.range.start-line` equal to `line`, and `items-evaluated` at most `worklist-size`.
+
+If the validator cannot run, check these rules and the DO contract by hand. Either way this check is self-attestation; the consumer still validates the returned report.
 
 ## Names
 
@@ -156,4 +238,4 @@ Return only one JSON document conforming to the DO output contract. Every findin
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

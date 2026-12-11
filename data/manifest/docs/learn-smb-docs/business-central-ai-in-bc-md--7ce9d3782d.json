@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Business Central AI",
   "url": "https://learn.microsoft.com/dynamics365/business-central/ai-in-bc",
-  "published_at": "2026-10-05T08:46:22.000Z",
+  "published_at": "2026-12-10T13:57:27.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:17.218Z",
-      "blob": "8786b128b5983119a0c2378c846020d991fa77b4",
-      "words": 1656,
+      "at": "2026-12-11T00:16:17.971Z",
+      "blob": "c4f888739756f483954840cd0ecd52aeb25a1b8a",
+      "words": 1615,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T12:36:58.999Z",
+      "at": "2026-12-11T00:16:25.840Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.008586
+      "cost_usd": 0.011992
     },
     "summarized": {
-      "at": "2026-10-06T12:36:59.008Z",
+      "at": "2026-12-11T00:16:25.842Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T12:36:59.008Z",
+      "at": "2026-12-11T00:16:25.844Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T12:36:59.008Z",
+      "at": "2026-12-11T00:16:25.845Z",
       "page": false
     }
   },
-  "input_hash": "8786b128b5983119a0c2378c846020d991fa77b4",
+  "input_hash": "c4f888739756f483954840cd0ecd52aeb25a1b8a",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/ai-in-bc.md",
     "description": "Get an overview of the powerful AI capabilities in Business Central.",
-    "ms_date": "2026-10-02",
+    "ms_date": "2026-12-10",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1656,
+    "words": 1615,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ef7f837e9fa8332086ee707c7587c1f108af8e53009ac72462f3d568589d6676"
+  "output_hash": "70122a4909fcfd35a3d7963a51eed97c3a3d8c9e8145cc99d8ba433a9e3c671f"
 }

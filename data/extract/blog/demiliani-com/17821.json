@@ -1,0 +1,70 @@
+{
+  "item_id": "blog/demiliani-com/17821",
+  "url": "https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/",
+  "title": "CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-10T07:01:12.000Z",
+  "words": 1624,
+  "summary": "A critical ASP.NET code injection vulnerability (CVE-2026-142748) affects Dynamics NAV and Business Central on-premises deployments running on Windows with IIS. The flaw requires a single HTTP request and no credentials, enabling remote code execution. Business Central web clients use ASP.NET Core and are unaffected, but the ASP.NET 4.x feature required for setup leaves servers exposed; NAV 2017 and earlier use classic ASP.NET directly and face higher risk, especially on unpatched Windows Server 2012.",
+  "key_points": [
+    "ASP.NET runtime compilation pipeline fails to sanitize request paths, allowing attackers to inject code via specially-crafted URLs with no authentication needed",
+    "Business Central web clients on ASP.NET Core are protected, but IIS instances require ASP.NET 4.x feature which exposes the server platform-wide",
+    "NAV 2017 and earlier run directly on vulnerable classic ASP.NET; servers on Windows Server 2012/2012 R2 have no patch available",
+    "Business Central Docker containers inherit vulnerability from Windows Server Core base images and require rebuilding with patched images, not just restarting",
+    "Immediate actions include installing December .NET Framework and Windows updates, moving web servers behind reverse proxies, and monitoring IIS logs for exploitation attempts"
+  ],
+  "systems": [
+    "administration",
+    "platform",
+    "development"
+  ],
+  "topics": [
+    "security",
+    "vulnerability",
+    "patch management",
+    "asp.net framework",
+    "on-premises deployment",
+    "iis",
+    "code injection",
+    "docker"
+  ],
+  "objects": [],
+  "features": [
+    "ASP.NET runtime compilation",
+    "code injection vulnerability",
+    "remote code execution",
+    "IIS deployment",
+    "Docker container security",
+    "web.config secrets",
+    "machine key protection"
+  ],
+  "versions": [
+    "NAV 2017 and earlier",
+    "NAV 2018",
+    "Business Central 2025 release wave 2",
+    "Windows Server 2012",
+    "Windows Server 2012 R2",
+    "Windows Server 2016",
+    "Windows Server 2019",
+    "Windows Server 2022"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "An attacker can send a request whose URL contains specially-crafted characters, such as encoded quotation marks or line separators.",
+      "why_it_matters": "Explains the injection technique that bypasses ASP.NET input validation without requiring credentials or user interaction"
+    },
+    {
+      "text": "Many of these environments still run on Windows Server 2012 or 2012 R2, where no patch is available: they are the highest-risk installations.",
+      "why_it_matters": "Identifies unsupported legacy systems as critical priority for isolation and eventual migration due to unpatched vulnerabilities"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.012938,
+    "posts_in_call": 1
+  }
+}

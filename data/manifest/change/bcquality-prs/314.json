@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/314",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Measure and improve how agents discover knowledge (ADO 663696)",
+  "url": "https://github.com/microsoft/BCQuality/pull/314",
+  "published_at": "2026-12-10T13:03:12Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "caa0c5638310709f993d1da9c107960c30e2414c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 314,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "caa0c5638310709f993d1da9c107960c30e2414c",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "measure and improve how agents discover knowledge ado 663696"
+  }
+}

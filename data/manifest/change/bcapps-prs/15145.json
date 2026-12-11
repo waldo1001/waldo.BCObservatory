@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15145",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "PA V2 fixes to some failure modes",
+  "url": "https://github.com/microsoft/BCApps/pull/15145",
+  "published_at": "2026-12-10T13:31:46Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "5b5a952cf186a4eebc27152ae9e9af741530241a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15145,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "5b5a952cf186a4eebc27152ae9e9af741530241a",
+    "author": "mynjj",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "pa v2 fixes to some failure modes"
+  }
+}

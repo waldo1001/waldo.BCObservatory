@@ -1052,6 +1052,15 @@
       "title_key": "fix vat adjustment register 13216"
     }
   ],
+  "13217": [
+    {
+      "number": 14888,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T12:11:35Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14888",
+      "title_key": "bug 662168 29 x fr redirect legacy payment management entry pages to fr app pages when feature is enabled"
+    }
+  ],
   "13220": [
     {
       "number": 13423,
@@ -1529,6 +1538,15 @@
       "title_key": "bug 661090 29 x not possible to activate feature update first party app that enables sales module for france localization because it uses datatransfer"
     }
   ],
+  "14539": [
+    {
+      "number": 14910,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T19:19:39Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14910",
+      "title_key": "onward wip shipment records the destination work center on the source operation s ledger entry"
+    }
+  ],
   "14598": [
     {
       "number": 14704,
@@ -1610,6 +1628,15 @@
       "title_key": "expense agent replace the receipt of a corporate card expense 14884"
     }
   ],
+  "14936": [
+    {
+      "number": 15006,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T10:57:10Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15006",
+      "title_key": "mcp simplify copilot credit billing messaging"
+    }
+  ],
   "14996": [
     {
       "number": 15001,
@@ -1626,6 +1653,15 @@
       "merged_at": "2026-12-08T02:34:33Z",
       "url": "https://github.com/microsoft/BCApps/pull/15009",
       "title_key": "update test runner pool assignments"
+    }
+  ],
+  "15098": [
+    {
+      "number": 15146,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T12:54:33Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15146",
+      "title_key": "bug 663202 update declared permissions on review g l entries pages"
     }
   ],
   "unmatched": [
@@ -3406,6 +3442,55 @@
       "merged_at": "2026-12-09T09:14:34Z",
       "url": "https://github.com/microsoft/BCApps/pull/14328",
       "title_key": "extensibility request subscription billing extension points for a partner billing extension billing proposal visibility purchase side event parity usage based billing period document line creation"
+    },
+    {
+      "number": 14909,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T09:12:00Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14909",
+      "title_key": "tax modifications under purchase statistics page are not kept in the canadian version 14835"
+    },
+    {
+      "number": 15170,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T09:17:05Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15170",
+      "title_key": "fix leap year february proration in service contract invoices"
+    },
+    {
+      "number": 15008,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T12:33:23Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15008",
+      "title_key": "bug 662907 refactor financechargememo report calculations to handle detailed interest rates correctly"
+    },
+    {
+      "number": 15179,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T19:59:27Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15179",
+      "title_key": "purchases restore order quantities when posting a corrective credit memo from the list"
+    },
+    {
+      "number": 15184,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T19:59:53Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15184",
+      "title_key": "subcontracting don t offer wip transfer receipt lines for item charges"
+    },
+    {
+      "number": 15185,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T20:00:08Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15185",
+      "title_key": "subcontracting skip subcontracting price calculation for routing lines without a work center"
+    },
+    {
+      "number": 15182,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-10T20:03:29Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15182",
+      "title_key": "manufacturing open subcontracting worksheet without extension permissions"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "title": "[master][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor",
   "url": "https://github.com/microsoft/BCApps/pull/14510",
   "published_at": "2026-12-08T14:44:39Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,13 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-11T00:16:45.721Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004182
     }
   },
   "input_hash": "4301ccc4c768f1432eea11fdfeb77136c8ccd2cb:c1",
@@ -40,5 +47,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d3314baebaa7cff94da06099f9cf15a52b24dad3c149772f6e4c24b21d8fe73d"
+  "output_hash": "6a1bc583f029a5b0fc78ea162139c5dfcb9f2d405c0228e43ebf992fc4cd5862"
 }

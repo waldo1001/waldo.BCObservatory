@@ -1,0 +1,85 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14723,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14723",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-10T23:17:50Z",
+  "merge_commit_sha": "194ff80ce88f0b222c5bfd58fc1f54fbffb4c85e",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views",
+  "body_hash": "20554643af121b5e6d13f03daec0ab8ff1269ec968d23fdba58ef8deda053ce7",
+  "fixes_issues": [],
+  "work_items": [
+    649855,
+    649856,
+    660001,
+    660694
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/SalesOrderAgent/app/src/Billing/SOABillingOverview.Page.al",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SalesOrderAgent/app/src/Integration/SOADispatcher.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 17,
+    "deletions": 1,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/SalesOrderAgent/app/src/Billing/SOABillingOverview.Page.al",
+        "status": "modified",
+        "key": "page/4585",
+        "type": "page",
+        "id": 4585,
+        "name": "SOA Billing Overview",
+        "app": "SalesOrderAgent",
+        "cc": "w1",
+        "page": "page/4585"
+      },
+      {
+        "path": "src/Apps/W1/SalesOrderAgent/app/src/Integration/SOADispatcher.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/4586",
+        "type": "codeunit",
+        "id": 4586,
+        "name": "SOA Dispatcher",
+        "app": "SalesOrderAgent",
+        "cc": "w1",
+        "page": "codeunit/4586"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "SalesOrderAgent"
+  ]
+}

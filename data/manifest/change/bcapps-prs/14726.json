@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14726",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] bug 661276 - EET Entry Card page editability",
+  "url": "https://github.com/microsoft/BCApps/pull/14726",
+  "published_at": "2026-12-10T16:11:18Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "4ccd88004c6b191bceac72ab5d27c12cd0e3d009:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14726,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "4ccd88004c6b191bceac72ab5d27c12cd0e3d009",
+    "author": "DavidHolusa",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 661276 eet entry card page editability"
+  }
+}

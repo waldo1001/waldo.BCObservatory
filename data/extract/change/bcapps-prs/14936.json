@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14936",
+  "number": 14936,
+  "title": "[MCP] Simplify Copilot credit billing messaging",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development"
+  ],
+  "summary": "MCP configuration now displays billing information in a simple notice instead of a dialog, removes \"Billable\" labels from tool names, and configuration imports preserve settings without requiring user confirmation.",
+  "key_points": [
+    "Billing confirmation replaced with clickable notice on configuration card",
+    "\"Billable\" removed from Data Query Tools and Agent Tools names",
+    "Configuration imports retain Data Query Tools settings automatically",
+    "Unused confirmation page marked obsolete for 30.0 release",
+    "Regression tests updated for new behavior"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Replace the Data Query Tools billing confirmation with a clickable notice on the MCP configuration card",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

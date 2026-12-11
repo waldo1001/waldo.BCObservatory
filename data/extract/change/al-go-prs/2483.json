@@ -1,0 +1,30 @@
+{
+  "item_id": "change/al-go-prs/2483",
+  "number": 2483,
+  "title": "Isolate build resources and cleanup on shared Docker hosts",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "Build jobs now use unique container and compiler folder names to prevent parallel builds from interfering with each other, and cleanup is restricted to safe operations on shared Docker hosts.",
+  "key_points": [
+    "Each build job assigned unique GUID-based container and compiler folder name",
+    "Parallel builds no longer replace or remove each other's resources",
+    "Compiler folder cleanup occurs in compile action",
+    "Maintenance limited to caches and images instead of all containers",
+    "Resources from interrupted builds require manual cleanup"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "platform"
+  ],
+  "quote": "Give each build job a unique GUID-based container/compiler-folder name, persisted across its steps",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

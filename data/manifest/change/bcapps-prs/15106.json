@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15106",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix IRS 1099 filing recovery, reporting amounts and vendor overview",
+  "url": "https://github.com/microsoft/BCApps/pull/15106",
+  "published_at": "2026-12-10T19:20:19Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "24600978a59571c514878a267f079f5b5547ac4b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15106,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "24600978a59571c514878a267f079f5b5547ac4b",
+    "author": "AleksanderGladkov",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "fix irs 1099 filing recovery reporting amounts and vendor overview"
+  }
+}

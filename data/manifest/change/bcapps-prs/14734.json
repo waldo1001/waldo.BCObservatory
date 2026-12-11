@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14734",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Expose itemization support and refine validation",
+  "url": "https://github.com/microsoft/BCApps/pull/14734",
+  "published_at": "2026-12-10T16:31:01Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "c51bd4ad91c4afbe8448a5dc528675d4943d83a4:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14734,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c51bd4ad91c4afbe8448a5dc528675d4943d83a4",
+    "author": "encimita",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent expose itemization support and refine validation"
+  }
+}

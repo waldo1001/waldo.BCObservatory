@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:16:43.205Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 37e68b43f06ed6366daa9402f28d6e195eaddb3f
+  input_hash: ed4ae89abbc42a82588213f1490849a510bb9112
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/community/skills/review/al-copilot-review.md
     title: "microsoft/BCQuality: AL Copilot review"
-    date: "2026-11-19"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -151,7 +151,93 @@ Use the standard DO outcomes: `completed`, `no-knowledge`, `not-applicable`, `pa
 
 ## Output
 
-Return only one JSON document conforming to the DO output contract. Every finding emitted by this skill MUST set `findings[].domain` to `"Copilot"`. Knowledge-backed finding IDs and references MUST use the exact repository-relative article path from the knowledge index.
+Return only one JSON document conforming to the DO output contract. Every finding emitted by this skill MUST set `findings[].domain` to `"Copilot"`. Knowledge-backed finding IDs and references MUST use the exact repository-relative article path from the knowledge index. A populated example:
+
+```json
+{
+  "skill": {
+    "id": "al-copilot-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "community/knowledge/copilot/call-azure-openai-through-the-ai-module.md",
+      "severity": "major",
+      "message": "The capability builds its own HttpClient request to the Azure OpenAI endpoint instead of using the System.AI module, bypassing capability registration, billing and the platform's safety settings.",
+      "location": {
+        "file": "src/Copilot/DraftReply.Codeunit.al",
+        "line": 48,
+        "range": {
+          "start-line": 48,
+          "end-line": 61
+        }
+      },
+      "references": [
+        {
+          "path": "community/knowledge/copilot/call-azure-openai-through-the-ai-module.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Copilot",
+      "suggested-code-omission-reason": "the call must be restructured around AOAI Chat Messages and the registered capability"
+    }
+  ],
+  "suppressed": []
+}
+```
+
+When no applicable knowledge is available, the report is:
+
+```json
+{
+  "skill": {
+    "id": "al-copilot-review",
+    "version": 1
+  },
+  "outcome": "no-knowledge",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 0,
+      "items-evaluated": 0
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}
+```
+
+### Before returning
+
+Validate the draft report before returning it. Save it to a temporary file and run
+`tools/Validate-FindingsReport.ps1 -ReportPath <draft> -SourceRoot <review root> -SourcePaths <reviewed files> -RetrievedArticlePaths <every article path whose complete body Get-KnowledgeArticles returned>`
+from the BCQuality root. If it reports errors, correct the draft and validate again; never return a report that fails.
+Common corrections:
+
+- Always include `suppressed`; emit `[]` when nothing was suppressed.
+- Never emit `sub-results` or `skipped-sub-skills` from a leaf, not even as empty arrays.
+- Omit optional fields instead of emitting empty or guessed values. Omit `suggested-code` and set `suggested-code-omission-reason` when there is no safe replacement. Omit `references[].sha` unless you were given the BCQuality commit SHA; never use a helper's content `sha256`.
+- Keep `location.range.start-line` equal to `line`, and `items-evaluated` at most `worklist-size`.
+
+If the validator cannot run, check these rules and the DO contract by hand. Either way this check is self-attestation; the consumer still validates the returned report.
 
 ## Names
 
@@ -167,4 +253,4 @@ Return only one JSON document conforming to the DO output contract. Every findin
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2500",
+  "number": 2500,
+  "title": "Update default BCQuality content to v1.11",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "AL-Go default BCQuality version updated from 1.7 to 1.11, using the fixed release with improved plugin support.",
+  "key_points": [
+    "Default BCQuality.version bumped from 1.7 to 1.11",
+    "Explicit version pins remain unchanged",
+    "Layer filtering and code review behavior unchanged",
+    "Tests validated on PowerShell 7 and Windows PowerShell 5.1",
+    "Users benefit from bug fixes in BCQuality 1.11"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003323,
+    "changes_in_call": 6
+  }
+}

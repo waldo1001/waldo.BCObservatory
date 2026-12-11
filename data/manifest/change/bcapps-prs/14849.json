@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14849",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled",
+  "url": "https://github.com/microsoft/BCApps/pull/14849",
+  "published_at": "2026-12-10T14:08:31Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "c7a8937b3ede8c3838d3244f1ae3d72d21788e17:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14849,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c7a8937b3ede8c3838d3244f1ae3d72d21788e17",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "reminders keep create reminders setup filters when one is removed or the dialog is cancelled"
+  }
+}

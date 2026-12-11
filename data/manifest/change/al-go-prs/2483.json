@@ -6,7 +6,7 @@
   "title": "Isolate build resources and cleanup on shared Docker hosts",
   "url": "https://github.com/microsoft/AL-Go/pull/2483",
   "published_at": "2026-12-09T08:29:19Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -18,6 +18,23 @@
       "al": 5,
       "objects": 0,
       "unjoined": 5
+    },
+    "extracted": {
+      "at": "2026-12-11T00:16:45.719Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004182
+    },
+    "linked": {
+      "at": "2026-12-11T00:16:52.288Z",
+      "objects": 0,
+      "unjoined": 5,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-11T00:16:52.294Z",
+      "path": "content/changes/al-go/2483.md"
     }
   },
   "input_hash": "1d518d97b613d54359b0f78ad75e8608931d5d83:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c3a03a1d41ff121e23bf7a27ddd118c09247816e6e49a3914c360cc701b1fd92"
+  "output_hash": "e0d59fdeafc4f262f91926012edee01c557a69240567eea271b60738c0f2a020"
 }

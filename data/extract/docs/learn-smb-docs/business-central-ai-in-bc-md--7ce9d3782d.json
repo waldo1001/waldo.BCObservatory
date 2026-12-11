@@ -2,49 +2,47 @@
   "item_id": "docs/learn-smb-docs/business-central/ai-in-bc.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/ai-in-bc",
   "title": "Business Central AI",
-  "blob": "8786b128b5983119a0c2378c846020d991fa77b4",
-  "summary": "Business Central AI provides an overview of Copilot and agent capabilities across finance, inventory, sales, and company setup, including chat, analysis assist, summarize, autofill, Payables Agent, Expense Agent, bank reconciliation assist, Sales Order Agent, and other AI-powered features.",
+  "blob": "c4f888739756f483954840cd0ecd52aeb25a1b8a",
+  "summary": "Overview of AI capabilities in Business Central including Copilot (AI assistant for collaborative work) and Agents (autonomous AI workers for specific processes), with features for finance, inventory, sales, and company setup.",
   "systems": [
     "copilot",
     "finance",
-    "inventory"
+    "sales"
   ],
   "topics": [
     "copilot",
     "agents",
-    "ai capabilities",
-    "marketing text",
-    "bank reconciliation",
-    "payables",
-    "sales orders",
-    "item suggestions"
+    "automation",
+    "ai-assistance",
+    "workflow",
+    "productivity",
+    "responsible-ai",
+    "data-security"
   ],
   "objects": [],
   "features": [
-    "Chat with Copilot",
-    "Analysis assist",
-    "Summarize",
-    "Autofill",
-    "Payables Agent",
-    "Expense Agent",
-    "E-document matching",
-    "Bank account reconciliation assist",
-    "Sales Order Agent",
-    "Marketing text suggestions",
-    "Item substitute suggestions",
-    "Sales line suggestions"
+    "chat with copilot",
+    "analysis assist",
+    "summarize",
+    "autofill",
+    "payables agent",
+    "expense agent",
+    "e-document matching",
+    "bank account reconciliation assist",
+    "sales order agent",
+    "shopify tax matching",
+    "sales line suggestions",
+    "marketing text suggestions"
   ],
-  "versions": [
-    "2025 release wave 2"
-  ],
+  "versions": [],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.008586,
-      "pages_in_call": 4
+      "cost_usd": 0.011992,
+      "pages_in_call": 1
     }
   ]
 }

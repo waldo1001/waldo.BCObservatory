@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13794",
+  "number": 13794,
+  "title": "Fix buyer VAT country handling in electronic document exports",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Electronic document exports now correctly handle buyer VAT country information, using VAT-derived country for identifiers when it differs from billing-address country.",
+  "key_points": [
+    "PEPPOL buyer endpoint, tax, and VAT identifiers use document VAT country",
+    "Falls back to bill-to country when VAT country is blank",
+    "XRechnung uses posted VAT data instead of customer VAT number",
+    "ZUGFeRD keeps billing postal country separate, preserving GLN priority",
+    "Regression tests added for invoices, credit memos, and alternative VAT registrations"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003323,
+    "changes_in_call": 6
+  }
+}

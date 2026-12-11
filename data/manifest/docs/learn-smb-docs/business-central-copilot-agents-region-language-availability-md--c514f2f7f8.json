@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Copilot and agents country/region availability and supported languages",
   "url": "https://learn.microsoft.com/dynamics365/business-central/copilot-agents-region-language-availability",
-  "published_at": "2026-10-01T12:49:26.000Z",
+  "published_at": "2026-12-10T13:57:27.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.936Z",
-      "blob": "0c9bbdcdf561524f3421aa5d65bea14cd614bda8",
-      "words": 1244,
+      "at": "2026-12-11T00:16:25.956Z",
+      "blob": "783c2481833a935e05ca94bd0ee19435339031f3",
+      "words": 1231,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:37:07.418Z",
+      "at": "2026-12-11T00:16:34.907Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00828
+      "cost_usd": 0.012718
     },
     "summarized": {
-      "at": "2026-10-06T13:37:07.429Z",
+      "at": "2026-12-11T00:16:34.909Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:37:07.429Z",
+      "at": "2026-12-11T00:16:34.910Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:37:07.429Z",
+      "at": "2026-12-11T00:16:34.911Z",
       "page": false
     }
   },
-  "input_hash": "0c9bbdcdf561524f3421aa5d65bea14cd614bda8",
+  "input_hash": "783c2481833a935e05ca94bd0ee19435339031f3",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/copilot-agents-region-language-availability.md",
     "description": "Learn how geographic availability, language support, and environment localization determine access to Copilot and agent features in Business Central.",
-    "ms_date": "2026-06-30",
+    "ms_date": "2026-12-10",
     "ms_topic": "concept-article",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1244,
+    "words": 1231,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4d31c2f3546df23d082e62e2e63e350def5c81cc9ebc0e7c5752d8b4141b89c8"
+  "output_hash": "a3b3005f60a33fcf05402400d175d0c4833717644e987930eaf799ac4adc6ad5"
 }

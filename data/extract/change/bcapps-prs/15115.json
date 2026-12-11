@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15115",
+  "number": 15115,
+  "title": "[MAIN]-Bug 662978 Deleting an item with Cost is Adjusted  No fails with some information on the page is not up-to-date",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Items with unadjusted costs can now be deleted reliably by running cost adjustment on a copied record instead of modifying the original record state during deletion.",
+  "key_points": [
+    "Cost adjustment runs on a copied item record, not the active Rec",
+    "Original item is reloaded before continuing deletion",
+    "Fix applied to W1 and seven country layers uniformly",
+    "Regression test added for deletion with unadjusted cost",
+    "Prevents deletion failures when item has no ledger entries"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": "Run cost adjustment on a copied item record, then reload the original item before continuing deletion.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003323,
+    "changes_in_call": 6
+  }
+}

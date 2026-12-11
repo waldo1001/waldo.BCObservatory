@@ -1,0 +1,186 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14936,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14936",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-10T21:41:34Z",
+  "merge_commit_sha": "4150258302cc12fa61c5af496680e13332b01783",
+  "author": "onbuyuka",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "[MCP] Simplify Copilot credit billing messaging",
+  "body_hash": "c8bd5fdbf7d94144e6afb1c11354c9e640888550d132eb2076c05f7701e66828",
+  "fixes_issues": [],
+  "work_items": [
+    661275
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/MCP/Permissions/MCPObjects.PermissionSet.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/MCP/src/Configuration/Codeunits/MCPConfig.Codeunit.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/MCP/src/Configuration/Codeunits/MCPConfigImplementation.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 15,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/MCP/src/Configuration/Enums/MCPServerFeature.Enum.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/MCP/src/Configuration/Pages/MCPBillingConfirmation.Page.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/MCP/src/Configuration/Pages/MCPConfigCard.Page.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/MCP/src/Configuration/Pages/MCPServerFeatureList.Page.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test Library/MCP/src/MCPConfigTestLibrary.Codeunit.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 5,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/MCP/src/MCPConfigTest.Codeunit.al",
+      "status": "modified",
+      "additions": 45,
+      "deletions": 35,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "additions": 74,
+    "deletions": 73,
+    "al": 7
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/MCP/Permissions/MCPObjects.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/8350",
+        "type": "permissionset",
+        "id": 8350,
+        "name": "MCP - Objects",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "permissionset/8350"
+      },
+      {
+        "path": "src/System Application/App/MCP/src/Configuration/Codeunits/MCPConfig.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/8350",
+        "type": "codeunit",
+        "id": 8350,
+        "name": "MCP Config",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/8350"
+      },
+      {
+        "path": "src/System Application/App/MCP/src/Configuration/Codeunits/MCPConfigImplementation.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/8351",
+        "type": "codeunit",
+        "id": 8351,
+        "name": "MCP Config Implementation",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/8351"
+      },
+      {
+        "path": "src/System Application/App/MCP/src/Configuration/Enums/MCPServerFeature.Enum.al",
+        "status": "modified",
+        "key": "enum/8351",
+        "type": "enum",
+        "id": 8351,
+        "name": "MCP Server Feature",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "enum/8351"
+      },
+      {
+        "path": "src/System Application/App/MCP/src/Configuration/Pages/MCPBillingConfirmation.Page.al",
+        "status": "modified",
+        "key": "page/8377",
+        "type": "page",
+        "id": 8377,
+        "name": "MCP Billing Confirmation",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/8377"
+      },
+      {
+        "path": "src/System Application/App/MCP/src/Configuration/Pages/MCPConfigCard.Page.al",
+        "status": "modified",
+        "key": "page/8351",
+        "type": "page",
+        "id": 8351,
+        "name": "MCP Config Card",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/8351"
+      },
+      {
+        "path": "src/System Application/App/MCP/src/Configuration/Pages/MCPServerFeatureList.Page.al",
+        "status": "modified",
+        "key": "page/8368",
+        "type": "page",
+        "id": 8368,
+        "name": "MCP Server Feature List",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/8368"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "development"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

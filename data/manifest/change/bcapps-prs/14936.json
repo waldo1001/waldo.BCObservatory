@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14936",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MCP] Simplify Copilot credit billing messaging",
+  "url": "https://github.com/microsoft/BCApps/pull/14936",
+  "published_at": "2026-12-10T21:41:34Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:16:27.597Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 7,
+      "objects": 7,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-11T00:16:45.718Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004182
+    },
+    "linked": {
+      "at": "2026-12-11T00:16:46.007Z",
+      "objects": 7,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-11T00:16:52.286Z",
+      "path": "content/changes/bcapps/14936.md"
+    }
+  },
+  "input_hash": "4150258302cc12fa61c5af496680e13332b01783:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14936,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "4150258302cc12fa61c5af496680e13332b01783",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "mcp simplify copilot credit billing messaging"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a061345a5f72ec785b2a7f80231ba3e1200fe648e662f53ee7841022f1c3e8dd"
+}

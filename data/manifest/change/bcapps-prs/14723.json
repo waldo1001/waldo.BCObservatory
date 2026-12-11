@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/14723",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views",
+  "url": "https://github.com/microsoft/BCApps/pull/14723",
+  "published_at": "2026-12-10T23:17:50Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:16:27.165Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-11T00:16:44.329Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003323
+    },
+    "linked": {
+      "at": "2026-12-11T00:16:44.551Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-11T00:16:44.607Z",
+      "path": "content/changes/bcapps/14723.md"
+    }
+  },
+  "input_hash": "194ff80ce88f0b222c5bfd58fc1f54fbffb4c85e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14723,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "194ff80ce88f0b222c5bfd58fc1f54fbffb4c85e",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "deliverable 660001 ai monetization 2 0 sales order agent check the ai quota with daybreak too and update custom billing views"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4b851a6f2e8b70261db29d6bbeff824f85d35ffc47e7f1a9a312da1d42680391"
+}

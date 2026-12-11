@@ -5,9 +5,9 @@
   "tier": "official",
   "title": "AL boolean operators do not short-circuit",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md",
-  "published_at": "2026-11-18T09:17:45.000Z",
+  "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "published",
+  "state": "stale",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -23,7 +23,7 @@
       "path": "content/guidelines/microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md"
     }
   },
-  "input_hash": "e2b494a01eef220e8b95aa8aa11f083919742b31",
+  "input_hash": "0bf66e6367513b503dc27c8d84875ac6cb244817",
   "attempts": 0,
   "flags": [],
   "meta": {

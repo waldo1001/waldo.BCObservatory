@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15116",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MAIN]-Bug 662786 Calculate and Post VAT Settlement does not update analysis views with Update on Posting",
+  "url": "https://github.com/microsoft/BCApps/pull/15116",
+  "published_at": "2026-12-10T11:15:31Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-11T00:15:48.880Z"
+    }
+  },
+  "input_hash": "8d074484cb9096f225fdc88e510fb80b66be6eef:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15116,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "8d074484cb9096f225fdc88e510fb80b66be6eef",
+    "author": "v-praghav",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 662786 calculate and post vat settlement does not update analysis views with update on posting"
+  }
+}

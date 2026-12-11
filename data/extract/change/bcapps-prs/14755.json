@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14755",
+  "number": 14755,
+  "title": "[Main] [All-e][BCApps Uptake][ES] Four allocation-account prices-including-VAT tests calculate unexpected amounts",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Purchase allocation tests for VAT-inclusive prices now calculate correctly by using VAT-exclusive amounts as allocation basis, matching global behavior and preventing double VAT charges.",
+  "key_points": [
+    "VAT-exclusive purchase amounts now used for allocation basis",
+    "Prevents VAT from being added twice during allocation",
+    "Aligns Spain behavior with global (W1) implementation",
+    "Regression test added verifying 119 including 19% VAT allocates 100 net",
+    "All four original tests now pass in Spain"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Changed ES to use VAT-exclusive PurchaseLine.Amount, matching W1, while preserving the existing Allocation Account-specific handling.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14723",
+  "number": 14723,
+  "title": "Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Sales Order Agent now checks AI quota using Daybreak and migrates billing views from SOA-specific pages to shared Agent AI Consumption page when V2 consumption is active.",
+  "key_points": [
+    "Quota check delegates to CopilotQuota.CanAgentConsume() instead of parameterless method",
+    "SOA Billing Overview redirects to shared Agent AI Consumption page under V2 consumption",
+    "Filters for app, agent, task, company, and consumption date are forwarded",
+    "Legacy billing page remains when V2 consumption is inactive",
+    "Runtime changes execute immediately, not preparation-only"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003323,
+    "changes_in_call": 6
+  }
+}
