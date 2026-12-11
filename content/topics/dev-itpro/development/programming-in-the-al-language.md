@@ -12,7 +12,7 @@ review:
   at: "2026-12-10T01:08:29.587Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -361,9 +361,9 @@ links:
   localizations: []
   videos:
     - video/a8W1x0xwkv4
-    - video/lH2Z4xfdhmY
-    - video/nMiLzdfidos
+    - video/eUkx_VCcyoU
     - video/QhHgkCe3kkk
+    - video/TVQ9ydSq6F8
   posts:
     - post/nataliekarolak-com/1855
     - post/nataliekarolak-com/3653
@@ -510,9 +510,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to split a string on a fixed character (delimiter or separator) via AL](../../../posts/yzhums-com/70325.md) (community post): "String splitting in AL using the Text.Split method to parse delimited data"
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../../../posts/yzhums-com/77663.md) (community post): "GetPaddedString pads strings by adding a character to reach a target length"
 - [... but can it play DOOM? (In Business Central)](../../../videos/a8W1x0xwkv4.md) (video): "AL development; user control host; typescript; webgl rendering; javascript interop"
-- [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"
-- [What's New: AL Language (2026 release wave 1)](../../../videos/nMiLzdfidos.md) (video): "json support; data transfer; namespaces; fully qualified names"
-- [What's New in AL: Embedding Resources in Applications (2024 release wave 2)](../../../videos/QhHgkCe3kkk.md) (video): "Embedding resources in applications; get resource function; Multiple resource folders"
+- [What's New: AL Language (2025 release wave 1)](../../../videos/eUkx_VCcyoU.md) (video): "What's New: AL Language (2025 release wave 1). Topics: al language"
+- [What's New in AL: Embedding Resources in Applications (2024 release wave 2)](../../../videos/QhHgkCe3kkk.md) (video): "Embedding resources in applications; get resource function; al development"
+- [What's Cooking in Business Central: Adding Resources to AL Applications](../../../videos/TVQ9ydSq6F8.md) (video): "al resources; resource folders; blob data; json parsing; extension packaging"
 
 ## Business Central pages and reports
 

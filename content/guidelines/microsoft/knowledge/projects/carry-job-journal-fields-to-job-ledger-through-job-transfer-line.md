@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 128e71c4c782311cb992d13b5efa29ae47175392
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/carry-job-journal-fields-to-job-ledger-through-job-transfer-line.md
     title: "microsoft/BCQuality: Carry project journal fields to the project ledger through Job Transfer Line"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -42,7 +42,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/table/169
       title: table 169 "Job Ledger Entry"
@@ -127,6 +128,10 @@ See sample: [`carry-job-journal-fields-to-job-ledger-through-job-transfer-line.b
 - [table 210 "Job Journal Line"](../../../../objects/table/210.md) (possibly related: a code span names it)
 - [codeunit 1004 "Job Transfer Line"](../../../../objects/codeunit/1004.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

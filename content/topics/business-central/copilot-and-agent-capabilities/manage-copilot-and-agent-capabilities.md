@@ -2,7 +2,7 @@
 id: topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities
 type: topic
 title: Manage Copilot and agent capabilities
-summary: "Administration of Copilot and agent capabilities in Business Central: configuring features on the Copilot & agent capabilities page, cross-geography data movement, Azure OpenAI data handling, Bing Search, and troubleshooting. It answers questions about enabling or disabling features, where data goes, and why Copilot does not appear."
+summary: "Administration of Copilot and agent capabilities in Business Central: activating and deactivating features, user access, cross-geography data movement, Azure OpenAI data handling, Bing Search settings, and troubleshooting. It answers questions about what admins can control and how data is processed."
 tier: official
 language: en
 system: copilot
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 8826171a487e271d212c0b4581fae68d5441a0358e42a093b7f38aee66f66cff
+  input_hash: 71e1c74c69dc766cb76b3e51e1c642e809a9db9e60ca3ef55865d3690c1418c1
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/azure-openai-data
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/enable-ai
     title: Configure Copilot and agent capabilities
-    date: "2026-12-01"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
@@ -116,28 +116,27 @@ narrative: generated
 
 # Manage Copilot and agent capabilities
 
-> Administration of Copilot and agent capabilities in Business Central: configuring features on the Copilot & agent capabilities page, cross-geography data movement, Azure OpenAI data handling, Bing Search, and troubleshooting. It answers questions about enabling or disabling features, where data goes, and why Copilot does not appear.
+> Administration of Copilot and agent capabilities in Business Central: activating and deactivating features, user access, cross-geography data movement, Azure OpenAI data handling, Bing Search settings, and troubleshooting. It answers questions about what admins can control and how data is processed.
 
 Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Manage Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for administrators who control how Copilot and agent capabilities run in Business Central. Most settings live on the Copilot & agent capabilities page, where features such as Chat, Analysis assist, Autofill, Bank reconciliation assist and Expense Agent can be activated or deactivated, and where user access, feedback and agent models are managed.
+This section is for administrators who manage Copilot and agent capabilities in Business Central. Most controls sit on the Copilot & agent capabilities page, where you can activate or deactivate individual capabilities, grant user access through permissions, and set data movement and web search options.
 
-Several pages explain the data side of those settings. One describes how Azure OpenAI Service processes requests and business data. Another covers data movement across geographies and the Allow data movement setting. A third covers the Enable Bing Search setting for web search in Chat with Copilot and Autofill.
+The pages split into setup and background. "Configure Copilot and agent capabilities" is the main starting point. Separate pages explain how data moves across geographies, how Azure OpenAI Service handles requests and business data, and how Bing Search works for Copilot features (preview). The troubleshooting page covers common problems such as Copilot not appearing or activation errors.
 
-Start with Configure Copilot and agent capabilities to set up features. Read the Azure OpenAI and data movement pages before changing data-related settings. Use the troubleshooting page when Copilot is missing from pages or a feature will not activate.
+Start with the configuration page, then read the data movement and Azure OpenAI pages if your organization has data residency or privacy questions.
 
 ## Key points
 
-- The Copilot & agent capabilities page is the central place to activate or deactivate individual features and manage agent models.
-- Configurable areas include feature availability, data movement across geographies, user access through permissions, and feedback settings.
-- Azure OpenAI Service processes Copilot requests with enterprise-grade security. Data is not used to train models and stays in its original geographic region.
-- The Allow data movement setting controls whether prompts and outputs can be processed by Azure OpenAI resources hosted in a different geography. The page also covers EU Data Boundary processing.
-- The Enable Bing Search setting controls web search for Chat with Copilot and Autofill. It applies starting in update 26.3 (sandbox) and 27.0 (production), and the feature is in preview.
-- Features named include Chat, Analysis assist, Autofill, Bank reconciliation assist and Expense Agent.
+- Administrators can activate or deactivate individual capabilities such as Chat, Analysis assist and Autofill, and control user access through permissions.
+- The Allow data movement setting on the Copilot & agent capabilities page controls whether prompts and outputs may be processed by Azure OpenAI resources in other geographies.
+- Azure OpenAI Service processes Copilot requests with enterprise-grade security; data is not used to train models and stays in its original geographic region, with abuse monitoring in place.
+- The Enable Bing Search setting controls web search for Chat with Copilot and Autofill, starting in update 26.3 (sandbox) and 27.0 (production). The feature is in preview.
+- The data movement and configuration pages reference Business Central version 29 and EU Data Boundary processing.
 - Troubleshooting covers Copilot not appearing on pages, activation errors, and missing Microsoft AI features when embed apps are installed.
-- Checks for activation problems involve Feature Management, personalization settings and the privacy notice agreement.
+- Checks for troubleshooting include feature activation, personalization settings, privacy notice agreement and Feature Management.
 
 ## Learn pages
 

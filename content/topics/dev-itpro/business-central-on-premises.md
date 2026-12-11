@@ -6,12 +6,12 @@ summary: Business Central on-premises covers deploying, administering and upgrad
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-11T01:08:00.847Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -340,7 +340,7 @@ narrative: generated
 
 > Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus one page on migrating legacy help content. It answers questions about component topology, installation, configuration, integrations, and upgrade paths from version 14 through version 29.
 
-Path: Business Central on-premises · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Business Central on-premises · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

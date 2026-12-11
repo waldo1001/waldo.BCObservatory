@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -305,8 +305,7 @@ links:
     - topic/business-central/development-and-administration
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
   localizations: []
-  videos:
-    - video/iHgaNJucyvI
+  videos: []
   posts:
     - post/gerardorenteria-blog/13299
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-why-is-my-job-queue-tasks-cue-in-red--5ef8045384
@@ -326,7 +325,7 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 1
+  video: 0
   blog: 7
   guideline: 0
 bc_forms:
@@ -502,7 +501,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"
 - [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../posts/yzhums-com/69067.md) (community post): "AL Role Center customization, the error caused by OnAction triggers"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "Administrators can clear all customized pages for a Business Central profile to return it to its original state"
-- [What's new: Add existing table fields to pages (2023 release wave 2)](../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; role customization; personalization; page design"
 
 ## Business Central pages and reports
 

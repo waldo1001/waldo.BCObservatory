@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ca47453968e899139796d8a799fb3864ad29749
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-archive-copies-fields-by-field-number.md
     title: "microsoft/BCQuality: Time sheet archive copies fields by field number"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/report/953
       title: report 953 "Move Time Sheets to Archive"
@@ -170,6 +171,10 @@ See sample: [`time-sheet-archive-copies-fields-by-field-number.bad.al`](https://
 - [table 957 "Time Sheet Cmt. Line Archive"](../../../../objects/table/957.md) (possibly related: a code span names it)
 - [table 958 "Time Sheet Posting Entry"](../../../../objects/table/958.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

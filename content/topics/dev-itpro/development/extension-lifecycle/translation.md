@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:14.345Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -111,6 +111,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to use Custom Translator (D365 Translation Service support ends)](../../../../posts/yzhums-com/64982.md) (community post): "Custom Translator is an Azure AI service that builds customized neural machine translation systems"
 - [Business Central 2026 release wave 2 (BC29): Translate objects with the same name in different namespaces (Translations with namespaces)](../../../../posts/yzhums-com/76334.md) (community post): "Translate objects with the same name in different namespaces"
 - [Dynamics 365 Business Central Blog Series: Working with Translations and Languages](../../../../posts/yzhums-com/76355.md) (community post): "Blog series covering translations, multilingual development, and language features"
-- [Translate your app with an LLM in Business Central](../../../../videos/fWBehdiuDpE.md) (video): "app translation; llm integration; xliff files; localization; developer comments"
+- [Translate your app with an LLM in Business Central](../../../../videos/fWBehdiuDpE.md) (video): "Translate your app with an LLM in Business Central. Topics: app translation; llm integration"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

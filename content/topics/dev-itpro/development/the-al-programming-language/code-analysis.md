@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -81,7 +81,7 @@ links:
     - topic/dev-itpro/development/the-al-programming-language
   localizations: []
   videos:
-    - video/JI5KlMxrtoA
+    - video/lH2Z4xfdhmY
   posts:
     - post/gerardorenteria-blog/11565
     - post/vondervoort-be/130
@@ -181,6 +181,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [ALCops: The Next Chapter of LinterCop](../../../../posts/vondervoort-be/130.md) (community post): "code analyzer collection for AL that succeeds LinterCop"
 - [ALCops: The Story So Far](../../../../posts/vondervoort-be/147.md) (community post): "ALCops is a community-driven collection of code analyzers for AL"
 - [Rethinking LinterCop: Preparing for the Next Chapter](../../../../posts/vondervoort-be/24.md) (community post): "code analyzer for AL, faces architectural limitations that require fundamental redesign"
-- [How Good Can AL Code Get? — A Live ISO 5055 Review](../../../../videos/JI5KlMxrtoA.md) (video): "Code quality; static analysis; al cops; Default Analyzers Configuration"
+- [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

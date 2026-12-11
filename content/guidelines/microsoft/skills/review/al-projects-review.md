@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:50.129Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8158204824fa1a8b97ab0c882feb43797ae3d6b1
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/table/210
       title: table 210 "Job Journal Line"
@@ -327,6 +328,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [table 951 "Time Sheet Line"](../../../../objects/table/951.md) (possibly related: a code span names it)
 - [table 952 "Time Sheet Detail"](../../../../objects/table/952.md) (possibly related: a code span names it)
 - [table 958 "Time Sheet Posting Entry"](../../../../objects/table/958.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
 
 ---
 

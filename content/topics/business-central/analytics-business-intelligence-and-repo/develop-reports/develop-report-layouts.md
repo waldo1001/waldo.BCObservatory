@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -108,23 +108,27 @@ links:
     - video/-vdhfNMNZQk
     - video/1ft4o9lQzsU
     - video/BofJJPqgrTI
-    - video/fy96_jdL1PQ
+    - video/c3paEbmDNmM
     - video/hn92Al_x-s8
     - video/vLcb31rfZ48
     - video/XLUAuUWtJDw
     - video/z7UTBiCNOo8
   posts:
     - post/aardvarklabs-blog/2271
+    - post/aardvarklabs-blog/3544
     - post/miljan-rs/698
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e
     - post/thinkaboutit-be/7813
     - post/thinkaboutit-be/8096
     - post/thinkaboutit-be/8250
     - post/thinkaboutit-be/8442
+    - post/yzhums-com/72933
     - post/yzhums-com/76147
     - post/yzhums-com/76205
     - post/yzhums-com/76231
-    - post/yzhums-com/77067
+    - post/yzhums-com/76655
+    - post/yzhums-com/76696
+    - post/yzhums-com/76763
   guidelines: []
 learn_toc_path:
   - Analytics, business intelligence, and reporting
@@ -137,7 +141,7 @@ coverage:
   learn: 9
   code: 7
   video: 8
-  blog: 11
+  blog: 15
   guideline: 0
 bc_forms:
   - 9650
@@ -193,23 +197,27 @@ Once a layout exists, "Set the Layout Used by a Report" covers choosing defaults
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Understanding RDLC Reports in Business Central](../../../../posts/aardvarklabs-blog/2271.md) (community post): "RDLC reports use Report Definition Language Client to create self-hosted pixel-perfect printed reports"
+- [New Features for Report Lifecycle Management in Business Central 28.1](../../../../posts/aardvarklabs-blog/3544.md) (community post): "Report layouts now have status states: Draft, Pending Approval, Approved, and Retired"
 - [Conditional Page Breaks in Word Layouts for Business Central Reports](../../../../posts/miljan-rs/698.md) (community post): "Conditional page breaks in Word layouts for Business Central Reports"
-- [Composite Layouts in Business Central 29.0: Brand One Report End to End](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5.md) (community post): "Composite layouts in Business Central 29.0: branding is split into three separate parts"
+- [BC Friday Tips #76 Barcode Fonts in RDL Reports](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e.md) (community post): "Set FontFamily directly in RDL text boxes to render barcodes"
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "table builder for layouts; lifecycle status management for user-defined layouts"
 - [Quick Tip: It’s Time to Move to the Word Add-in Data Picker](../../../../posts/thinkaboutit-be/8096.md) (community post): "New fields inserted via the XML Mapping pane stopped mapping correctly in August 2026"
-- [Business Central 29: Introducing Composite Document Layouts](../../../../posts/thinkaboutit-be/8250.md) (community post): "Composite Document Layouts, a modular approach to Word document layouts"
-- [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../../posts/thinkaboutit-be/8442.md) (community post): "Edit Layout can fail for standard Word layouts in Business Central"
-- [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../posts/yzhums-com/76147.md) (community post): "Brand document reports with composable layout themes"
+- [Business Central 29: Introducing Composite Document Layouts](../../../../posts/thinkaboutit-be/8250.md) (community post): "Composite layouts separate concerns: Body Layout, Theme, and Header/Footer Layout"
+- [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../../posts/thinkaboutit-be/8442.md) (community post): "Edit Layout on a standard Word layout can fail with an UnsupportedExternalContentFields error"
+- [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../../posts/yzhums-com/72933.md) (community post): "Layout Status control approval stages: Draft, Pending Approval, Approved"
+- [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../posts/yzhums-com/76147.md) (community post): "New composable layouts feature allows applying report themes to Word layouts"
 - [Business Central 2026 release wave 2 (BC29): Report layout subtype on Word layouts](../../../../posts/yzhums-com/76205.md) (community post): "Word layout report design introduces a new Subtype property"
-- [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../posts/yzhums-com/76231.md) (community post): "reuse and apply consistent header/footer layouts across document reports"
-- [Dynamics 365 Business Central Blog Series: Word Add-in](../../../../posts/yzhums-com/77067.md) (community post): "Word add-in features for designing and customizing report layouts"
+- [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../posts/yzhums-com/76231.md) (community post): "New Subtype field on Word layouts distinguishes between Default HeaderFooter"
+- [Business Central 2026 release wave 2 (BC29): Use conditional visibility in the updated Word add-in (Hide If Empty/False in Word Layout)](../../../../posts/yzhums-com/76655.md) (community post): "Hide If False opens a dialog whose options depend on current selection"
+- [Business Central 2026 release wave 2 (BC29): Design document reports with the updated Word add-in (New design components)](../../../../posts/yzhums-com/76696.md) (community post): "The updated Word add-in for BC29 adds design components for common document parts"
+- [Dynamics 365 Business Central: How to quickly copy a report layout (Create a copy of the selected layout)](../../../../posts/yzhums-com/76763.md) (community post): "Users can quickly copy an existing layout by selecting it toggling Save Changes"
 - [Introducing: Composite Document Layouts (2026 release wave 2)](../../../../videos/-vdhfNMNZQk.md) (video): "Composite layouts for documents; Body layout; Theme application"
 - [20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting](../../../../videos/1ft4o9lQzsU.md) (video): "Excel report layouts; Power Query integration for refreshable reports"
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../../videos/BofJJPqgrTI.md) (video): "Translatable Excel Layouts; Refreshable Excel Reports via Power Query"
-- [Episode 520: Reports, Dashboards, and Scorecards: A Complete Guide to Reporting in Business Central](../../../../videos/fy96_jdL1PQ.md) (video): "Multiple report layouts; RDLC reports and layouts; Word report layouts; Excel report layouts"
-- [What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)](../../../../videos/hn92Al_x-s8.md) (video): "report layouts; word documents; excel reports; metadata; named formulas"
-- [What's New: Document Reporting (2025 release wave 2)](../../../../videos/vLcb31rfZ48.md) (video): "word layouts; data picker; document reporting; word addin"
-- [What's new in Document Reporting: Word add-in (2026 release wave 2)](../../../../videos/XLUAuUWtJDw.md) (video): "Word add-in; document reporting; data picker; company information"
+- [What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)](../../../../videos/c3paEbmDNmM.md) (video): "Excel Layout Multiple Data Sheets; Excel Power Query and Power Pivot Support"
+- [What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)](../../../../videos/hn92Al_x-s8.md) (video): "Export Report Schema for Word; Create Blank Report Layouts; Update and Export Layout"
+- [What's New: Document Reporting (2025 release wave 2)](../../../../videos/vLcb31rfZ48.md) (video): "Word Addin with Data Picker; Add Field Functionality; Add Repeater Functionality"
+- [What's new in Document Reporting: Word add-in (2026 release wave 2)](../../../../videos/XLUAuUWtJDw.md) (video): "Table builder; design blocks; themes; header footer; layouts"
 - [What's Cooking in Business Central: Excel Reports that Become Generally Available](../../../../videos/z7UTBiCNOo8.md) (video): "Excel Layouts for Built-in Reports; Report Customization in Excel"
 
 ## Business Central pages and reports

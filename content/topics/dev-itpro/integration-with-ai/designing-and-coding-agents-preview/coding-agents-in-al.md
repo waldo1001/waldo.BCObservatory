@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -90,13 +90,16 @@ links:
     - topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview
   localizations: []
   videos:
+    - video/Aqi8Uq2bQyI
     - video/EwN3xb2q7vE
     - video/MNwTt06ZxwY
     - video/nbGw2g3KMXI
   posts:
     - post/bertverbeek-nl/1272
+    - post/demiliani-com/13512
     - post/demiliani-com/13814
     - post/demiliani-com/17529
+    - post/freddysblog/https-freddysblog-com-2026-08-15-the-engineering-stairway-to-heaven--b741591c0b
     - post/yzhums-com/71363
   guidelines: []
   changes:
@@ -192,8 +195,8 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 3
-  blog: 4
+  video: 4
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -329,9 +332,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md) (code change): "Community Agents review extended with folder-path support"
 - [#176 Complete partner contribution and knowledge consumption guides](../../../../changes/bcquality/176.md) (code change): "consuming skills in custom agents, with clarifications on metadata, integration"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../../posts/bertverbeek-nl/1272.md) (community post): "Implement IAgentFactory to control agent creation, setup experience, and access"
+- [Dynamics 365 Business Central: using the standalone MCP Server provided as part of the AL Development Tools.](../../../../posts/demiliani-com/13512.md) (community post): "AI agents can use to invoke AL development tools"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
+- [The Engineering Stairway to Heaven](../../../../posts/freddysblog/https-freddysblog-com-2026-08-15-the-engineering-stairway-to-heaven--b741591c0b.md) (community post): "orchestrating systems of AI agents. The post describes how engineers move"
 - [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "the AL Language extension adds an Agent template to the AL: New Project command"
+- [What's new in Page Scripting (2026 release wave 2)](../../../../videos/Aqi8Uq2bQyI.md) (video): "Agent-generated page scripts"
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../videos/EwN3xb2q7vE.md) (video): "Coding Business Central Agents with AI Development Toolkit"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent creation and configuration; Agent instructions configuration; Agent model selection"
 - [20260713 - From Zero to Agent Building agents in Business Central](../../../../videos/nbGw2g3KMXI.md) (video): "From Zero to Agent Building agents in Business Central; AL Agent Development"

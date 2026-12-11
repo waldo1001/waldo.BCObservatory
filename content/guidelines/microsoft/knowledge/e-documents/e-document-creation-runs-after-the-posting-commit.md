@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:23.610Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 34eff2170788926f2e64f104ee82ac15773d8443
@@ -42,7 +42,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/298
   related:
     - to: object/codeunit/6103
       title: codeunit 6103 "E-Document Subscribers"
@@ -109,7 +110,7 @@ From BC28, the sales-posting subscriber skips creation when `OnAfterPostSalesDoc
 
 ## Best Practice
 
-Put every rule that must stop posting in the format's `Check`, and use the processing phase to decide when it applies. `Check` also runs for credit memos that Cancel and Correct create and post in one step, so a rule about an inherited header value must not reject them; see [posting checks must accept credit memos the system creates](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md). Keep `Create` for building the file. Log problems there with `"E-Document Error Helper"` so that they show on the E-Document.
+Put every rule that must stop posting in the format's `Check`, and use the processing phase to decide when it applies. `Check` also runs for credit memos that Cancel and Correct create and post in one step, so a rule about an inherited header value must not reject them; see [posting checks must accept credit memos the system creates](../sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md). Keep `Create` for building the file. Log problems there with `"E-Document Error Helper"` so that they show on the E-Document.
 
 When a feature posts sales documents from code with commit suppressed, do not expect an E-Document right after posting. Plan for the user to send the posted document, or let the normal posting commit run. Tests must also enable the document sending profile, the workflow and the supported types. Without them, no E-Document is created and no error is raised.
 
@@ -140,6 +141,10 @@ See sample: [`e-document-creation-runs-after-the-posting-commit.bad.al`](https:/
 - [codeunit 414 "Release Sales Document"](../../../../objects/codeunit/414.md) (possibly related: a code span names it)
 - [codeunit 6102 "E-Doc. Export"](../../../../objects/codeunit/6102.md) (possibly related: a code span names it)
 - [codeunit 6115 "E-Document Error Helper"](../../../../objects/codeunit/6115.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
 
 ---
 

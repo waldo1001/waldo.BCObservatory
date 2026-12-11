@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15161",
+  "input_hash": "3fc7d5f6127502cf1b81bd59493e23a28e432a0851d3dd5a466e5be7230346f9",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:26.715Z",
+  "issues": [
+    "Accurately describes the new GPT-6 getters and the file-content allowance for the preview deployment"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025443,
+    "changes_in_call": 6
+  }
+}

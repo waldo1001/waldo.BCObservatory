@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 279a908d432ec860607aa7ab1b190c5762cb4de4
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/post-finance-journal-lines-from-code-in-a-dedicated-batch.md
     title: "microsoft/BCQuality: Post finance journal lines from feature code in a dedicated batch"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/299
   related:
     - to: object/codeunit/13
       title: codeunit 13 "Gen. Jnl.-Post Batch"
@@ -115,6 +116,10 @@ See sample: [`post-finance-journal-lines-from-code-in-a-dedicated-batch.bad.al`]
 
 - [codeunit 13 "Gen. Jnl.-Post Batch"](../../../../objects/codeunit/13.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

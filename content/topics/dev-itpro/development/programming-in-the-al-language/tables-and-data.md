@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -343,10 +343,11 @@ links:
     - video/a1LQ3-SCtPE
   posts:
     - post/aardvarklabs-blog/1826
+    - post/aardvarklabs-blog/2816
     - post/aardvarklabs-blog/2838
     - post/aardvarklabs-blog/2866
-    - post/demiliani-com/15968
     - post/demiliani-com/17538
+    - post/duiliotacconi-com/1786
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-3210455512131359826--dd131816e4
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7756402263170151476--0af9b880b1
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3
@@ -384,7 +385,7 @@ coverage:
   learn: 56
   code: 24
   video: 1
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms:
   - 16
@@ -468,10 +469,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#203 knowledge(data-modeling): Prices Including VAT decides the basis of sales/purchase/service line amounts](../../../../changes/bcquality/203.md) (code change): "Prices Including VAT header flag affects the basis of line amount fields in sales, purchase, and service documents"
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Call CalcFields on a BLOB before reading its stream"
 - [How to Work with JSON in Business Central’s AL Code](../../../../posts/aardvarklabs-blog/1826.md) (community post): "working with JSON in Business Central AL involves understanding JSON structures; parse incoming JSON data"
+- [Understanding AL Development: Environmental Information Code Unit](../../../../posts/aardvarklabs-blog/2816.md) (community post): "IsProduction, IsSandbox, IsSaaS, IsOnPrem, and IsFinancials to check environment"
 - [Importing Multi-Tab Excel Files into Business Central](../../../../posts/aardvarklabs-blog/2838.md) (community post): "Read each sheet independently using TempExcelBuffer OpenBookStream with the sheet name parameter"
 - [Importing XML into Business Central with AL](../../../../posts/aardvarklabs-blog/2866.md) (community post): "demonstrates how to parse cXML commerce eXtensible Markup Language files in Business Central using AL"
-- [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../../../../posts/demiliani-com/15968.md) (community post): "AL query objects now support the ReadState property in Dynamics 365 Business Central"
 - [Dynamics 365 Business Central: introducing the new “Recent Record” virtual table](../../../../posts/demiliani-com/17538.md) (community post): "new Recent Record virtual table that tracks records recently accessed"
+- [Guid.CreateSequentialGuid in AL](../../../../posts/duiliotacconi-com/1786.md) (community post): "Guid.CreateSequentialGuid, a new AL statement that generates sequential"
 - [Record.IsDirty in Business Central 29: a worked example](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-3210455512131359826--dd131816e4.md) (community post): "Record.IsDirty() returns true when in-memory values differ"
 - [How to Group and Consolidate General Journal Lines Using Query Object in Business Central.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7756402263170151476--0af9b880b1.md) (community post): "consolidate General Journal Lines in Business Central using Query Objects"
 - [BC Friday Tips #83 Check Whether a Record Has Changed](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3.md) (community post): "Record.IsDirty() method detects whether a record has been modified"

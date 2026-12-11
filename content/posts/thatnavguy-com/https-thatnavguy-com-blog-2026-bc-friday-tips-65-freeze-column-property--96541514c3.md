@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:56:29.353Z"
   flags: []
 generated:
-  at: "2026-11-10T00:14:28.203Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -80,7 +80,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-10T00:49:32.916Z"
+  probed_at: "2026-12-11T01:02:46.982Z"
 ---
 
 # BC Friday Tips #65 Freeze Column Property

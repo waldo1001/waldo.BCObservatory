@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,11 +204,13 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
+    - video/aNRzlbxVPWE
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
     - video/MNwTt06ZxwY
     - video/moPzf04Mwlc
     - video/nbGw2g3KMXI
+    - video/nMiLzdfidos
     - video/nPF84Ufkn4k
     - video/V4zCPAsYi_Y
     - video/Vq9Nk6_uxmQ
@@ -258,7 +260,7 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 10
+  video: 12
   blog: 13
   guideline: 0
 bc_forms: []
@@ -352,11 +354,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "users build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
+- [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../videos/aNRzlbxVPWE.md) (video): "Getting Started With Agent Testing: How to Write Agent Evals in AL"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "AI Development Toolkit; agent development and design"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "agents; agent configuration; permissions; profiles; instructions"
 - [What's New: How To Create Agents in Business Central](../../../videos/moPzf04Mwlc.md) (video): "How To Create Agents in Business Central; agent creation; no-code configuration"
 - [20260713 - From Zero to Agent Building agents in Business Central](../../../videos/nbGw2g3KMXI.md) (video): "agents; custom agents; agent building; sandbox environment"
+- [What's New: AL Language (2026 release wave 1)](../../../videos/nMiLzdfidos.md) (video): "AL tools for GitHub Copilot in VS Code; Automatic diagnostic fixing with Copilot"
 - [Business Central Under the Hood episode 13: Inside the Agent Runtime](../../../videos/nPF84Ufkn4k.md) (video): "agent runtime; task execution engine; agent memory; grounding; hallucination prevention"
 - [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; yaml configuration"
 - [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Custom agents; agent instructions; agent profiles; permissions; prompt engineering"

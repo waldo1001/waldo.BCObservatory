@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0740e433a0c01d0555006ac964dbb73135dcf3c9
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/carry-fields-to-fa-ledger-entries-from-fa-and-gen-journal-lines.md
     title: "microsoft/BCQuality: Carry custom fields to FA ledger entries from both FA and general journal lines"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/299
   related:
     - to: object/table/5601
       title: table 5601 "FA Ledger Entry"
@@ -160,6 +161,10 @@ See sample: [`carry-fields-to-fa-ledger-entries-from-fa-and-gen-journal-lines.ba
 - [codeunit 5600 "FA Insert Ledger Entry"](../../../../objects/codeunit/5600.md) (possibly related: a code span names it)
 - [table 5621 "FA Journal Line"](../../../../objects/table/5621.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

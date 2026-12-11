@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:20:07.388Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7cfb768a6c7732d8a459b3ba1a1bd8cabdb6d02d
@@ -36,7 +36,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/296
   related:
     - to: object/table/55
       title: table 55 "Invoice Posting Buffer"
@@ -388,6 +389,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [codeunit 87 "Blanket Sales Order to Order"](../../../../objects/codeunit/87.md) (possibly related: a code span names it)
 - [codeunit 96 "Purch.-Quote to Order"](../../../../objects/codeunit/96.md) (possibly related: a code span names it)
 - [codeunit 97 "Blanket Purch. Order to Order"](../../../../objects/codeunit/97.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
 
 ---
 

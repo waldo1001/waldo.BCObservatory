@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7fd2847f391316624258a020cf6d4a688c07e3c5
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/contract-invoice-documents-are-locked-set-values-before-insert.md
     title: "microsoft/BCQuality: Contract invoices are locked once created: set values before insert"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -45,7 +45,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/codeunit/8060
       title: codeunit 8060 "Create Billing Documents"
@@ -155,6 +156,10 @@ See sample: [`contract-invoice-documents-are-locked-set-values-before-insert.bad
 - [codeunit 8014 "Auto Contract Billing"](../../../../objects/codeunit/8014.md) (possibly related: a code span names it)
 - [table 8064 "Billing Line Archive"](../../../../objects/table/8064.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 130 code changes in the knowledge base, 2026-07-09 to 2026-12-08, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 136 code changes in the knowledge base, 2026-07-09 to 2026-12-08, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:12:45.088Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 47ee5d277e8b667fa68c6a1e6a2f6bc7f1a8014c0aadf1506db0ebed68bb6c50
+  input_hash: 5b8022fe1bd161eec34288f9807fc2209f29d241d8077e867510e6d8637c74ac
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -163,6 +163,12 @@ links:
     - change/bcquality/279
     - change/bcquality/291
     - change/bcquality/292
+    - change/bcquality/297
+    - change/bcquality/298
+    - change/bcquality/299
+    - change/bcquality/294
+    - change/bcquality/295
+    - change/bcquality/296
     - change/bcquality/310
     - change/bcquality/311
 source_id: bcquality-prs
@@ -171,26 +177,26 @@ url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 130
+item_count: 136
 footprint:
   systems:
     - id: development
-      weight: 234
+      weight: 241
     - id: platform
       weight: 30
     - id: copilot
       weight: 17
-    - id: administration
-      weight: 9
     - id: integration
+      weight: 11
+    - id: administration
       weight: 9
     - id: reporting
       weight: 7
   topics:
     - id: main
-      weight: 130
+      weight: 136
     - id: feature
-      weight: 74
+      weight: 80
     - id: fix
       weight: 32
     - id: other
@@ -205,7 +211,7 @@ last_item: "2026-12-08"
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 130 code changes in the knowledge base, 2026-07-09 to 2026-12-08, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 136 code changes in the knowledge base, 2026-07-09 to 2026-12-08, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -213,11 +219,11 @@ last_item: "2026-12-08"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (234) | main (130) |  |
-| platform (30) | feature (74) |  |
+| development (241) | main (136) |  |
+| platform (30) | feature (80) |  |
 | copilot (17) | fix (32) |  |
-| administration (9) | other (17) |  |
-| integration (9) | refactor (7) |  |
+| integration (11) | other (17) |  |
+| administration (9) | refactor (7) |  |
 | reporting (7) |  |  |
 
 ## Flight path
@@ -225,12 +231,18 @@ last_item: "2026-12-08"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 53
+- 2026-Q4: **************************************** 59
 
 ## Most recent
 
 - [#311 Restore filename labels for inherent-permissions samples](../changes/bcquality/311.md) (2026-12-08)
 - [#310 Correct inherent permissions least-privilege guidance](../changes/bcquality/310.md) (2026-12-08)
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../changes/bcquality/296.md) (2026-12-08)
+- [#295 Add AL review guidance for inventory and warehouse flows](../changes/bcquality/295.md) (2026-12-08)
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../changes/bcquality/294.md) (2026-12-08)
+- [#299 Add AL review guidance for Finance extensions](../changes/bcquality/299.md) (2026-12-08)
+- [#298 Add AL guidance for data imports and document integrations](../changes/bcquality/298.md) (2026-12-08)
+- [#297 Add AL review guidance for manufacturing and projects](../changes/bcquality/297.md) (2026-12-08)
 - [#292 Refactor review fixtures into article-local registrations](../changes/bcquality/292.md) (2026-12-01)
 - [#291 Document external business event transaction behavior](../changes/bcquality/291.md) (2026-11-30)
 - [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../changes/bcquality/279.md) (2026-11-30)
@@ -243,11 +255,5 @@ Items per quarter, oldest first:
 - [#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call](../changes/bcquality/275.md) (2026-11-18)
 - [#211 knowledge(error-handling): a bare [TryFunction] call propagates its error](../changes/bcquality/211.md) (2026-11-17)
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../changes/bcquality/273.md) (2026-11-13)
-- [#141 knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental](../changes/bcquality/141.md) (2026-11-12)
-- [#221 Clarify when HttpClient transport errors need translation](../changes/bcquality/221.md) (2026-11-06)
-- [#234 knowledge(ui): define per-record page outputs on every control-flow path](../changes/bcquality/234.md) (2026-11-06)
-- [#256 Fixtures: make two samples comply with the sibling articles they trip](../changes/bcquality/256.md) (2026-11-06)
-- [#267 Evaluation: keep standalone BDD tag lines in prepared testing samples](../changes/bcquality/267.md) (2026-11-06)
-- [#264 knowledge(upgrade): clarify DataTransfer defaults and bypass safety](../changes/bcquality/264.md) (2026-11-05)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

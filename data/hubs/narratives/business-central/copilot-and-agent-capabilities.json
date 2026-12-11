@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/copilot-and-agent-capabilities",
-  "input_hash": "405c62db993119e83920fa7276c1a61d7261cc4a7a1e313d42cdafb07ad693d5",
-  "summary": "Copilot and agent capabilities in Business Central: the AI features (chat, analysis assist, autofill, summarize, suggestions) and the agents (Payables, Sales Order, Expense). It answers what each does, how to set it up and use it, where it is available, how admins control it, and what responsible AI limits apply.",
-  "overview": "This section covers the AI features in Business Central. Some are Copilot assists inside pages, such as analysis assist, autofill, summarize, bank account reconciliation assist, marketing text suggestions, sales line suggestion, number series suggestion and Shopify tax matching. Others are agents that work on a task: Payables Agent for vendor invoices received by email, Sales Order Agent for customer emails, and Expense Agent for receipts, expense reports and travel requests. Many of these are still marked preview.\n\nStart with the Business Central AI overview page for the full list. Then check the country/region availability and supported languages page, since rollout depends on region, data location and language. The Copilot FAQ explains licensing, online-only availability, and how Copilot respects user permissions. Each feature has its own subtopic with usage pages and, in most cases, an FAQ or Application Card on capabilities, limits and responsible AI.\n\nAdministrators should go to Manage Copilot and agent capabilities. It covers the Copilot & agent capabilities page, cross-geography data movement, Azure OpenAI data handling, Bing Search and troubleshooting when Copilot does not appear. Some features are retired or deprecated: Suggest item substitutions is retired, and Map E-Documents is deprecated and replaced by the Payables Agent.",
+  "input_hash": "5c16e78bb68533ecc6afacaf1b1120181d769d4d9e576129ceca8b9fdfcb8e09",
+  "summary": "Copilot and agent capabilities in Business Central: an overview of AI features, country/region and language availability, the Copilot FAQ, and Advanced Tell Me. It also links to subtopics for each Copilot feature and agent, and for admin controls. It answers what each feature does, where it works, and how to manage it.",
+  "overview": "Business Central AI splits into Copilot, an assistant for collaborative work, and Agents, which are autonomous workers for specific processes. The hub's own pages give the overview, the availability reference by country/region and language, the Copilot FAQ (security, privacy, EU Data Boundary, data permissions, web search) and a responsible AI FAQ for Advanced Tell Me, a semantic search enhancement of Tell Me.\n\nSubtopics cover each feature in depth. Copilot features include analysis assist, autofill, summarize, bank account reconciliation assist, marketing text suggestions, sales line suggestion, suggest number series, Shopify tax matching and the read-only Copilot chat. Agents include Expense Agent, Payables Agent and Sales Order Agent. Many are marked preview. Map E-Documents is deprecated and replaced by the Payables Agent.\n\nStart with the Business Central AI overview, then check the availability page for your geography and language. Administrators should then read Manage Copilot and agent capabilities for activation, user access, data movement and Azure OpenAI data handling.",
   "key_points": [
-    "The Business Central AI overview lists the Copilot and agent features across finance, inventory, sales and company setup (2025 release wave 2).",
-    "Availability differs by country/region version, data location and language. A dedicated page lists which features work where.",
-    "Copilot is included with Business Central licenses, is online only, and respects user data permissions. It supports web search and can be extended by developers.",
-    "Admins enable or disable features on the Copilot & agent capabilities page. The admin pages also cover cross-geography data movement, Azure OpenAI data handling, Bing Search and troubleshooting.",
-    "Three agents are covered: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders) and Expense Agent (preview, receipts, reports, travel).",
-    "In-page assists include analysis assist, autofill, summarize, bank reconciliation assist, marketing text, sales line suggestion and number series suggestion. Most of them are marked preview.",
-    "Suggest item substitutions is retired, and Map E-Documents (E-documents Matching Assistance) is deprecated in favor of the Payables Agent.",
-    "Advanced Tell Me adds AI semantic search to Tell Me, with natural language and synonym matching, and has its own responsible AI FAQ."
+    "Copilot is an AI assistant for collaborative work. Agents are autonomous AI workers for specific processes.",
+    "Feature availability varies by country/region, language and environment localization. Check the availability reference before planning.",
+    "Admin pages cover activating and deactivating features, user access, cross-geography data movement, Azure OpenAI data handling, Bing Search settings and troubleshooting.",
+    "Agents: Expense Agent (preview) for receipts, expense reports and travel requests. Payables Agent for vendor invoices and credit notes received by email. Sales Order Agent for turning customer emails into quotes and orders.",
+    "Copilot features include analysis assist (preview), autofill (preview), summarize (preview), bank reconciliation assist (preview), marketing text suggestions, sales line suggestion (preview), suggest number series (preview) and Shopify tax matching (preview).",
+    "Map E-Documents (E-documents Matching Assistance) is deprecated. The Payables Agent replaces it.",
+    "Microsoft Copilot in Business Central (preview) answers natural-language questions about company data and is read-only.",
+    "Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane."
   ],
   "members_used": 4,
-  "subtopics_used": 15,
+  "subtopics_used": 14,
   "prompt_version": 1,
-  "at": "2026-12-05T01:04:07.661Z",
+  "at": "2026-12-11T01:07:53.896Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.023047
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-12-06T00:54:59.134Z",
-    "verdict": "fix",
-    "issues": [
-      "Key point on in-page assists marks only autofill and summarize as preview, which suggests the others are generally available. The subtopic summaries also describe analysis assist, bank account reconciliation assist, sales line suggestion and number series suggestion as preview. Corrected so the preview status is not misleading.",
-      "Minor: the overview does not mention Advanced Tell Me or the read-only Microsoft Copilot in Business Central (preview) chat experience by name. These are not errors, so the overview is left as is."
-    ],
-    "input_hash": "405c62db993119e83920fa7276c1a61d7261cc4a7a1e313d42cdafb07ad693d5",
-    "cost_usd": 0.0685912
+    "cost_usd": 0.021237
   }
 }

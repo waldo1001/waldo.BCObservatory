@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7fd9b3714c594edd84bf2763151426f3b1804f38
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md
     title: "microsoft/BCQuality: Price worksheet and copy lines carry custom fields by field number"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/296
   related:
     - to: object/page/7022
       title: page 7022 "Price Worksheet"
@@ -140,6 +141,10 @@ See sample: [`price-worksheet-and-copy-lines-carry-custom-fields-by-field-number
 - [table 7022 "Price Worksheet Line"](../../../../objects/table/7022.md) (possibly related: a code span names it)
 - [table 7001 "Price List Line"](../../../../objects/table/7001.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

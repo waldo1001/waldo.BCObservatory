@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011891
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-11T01:08:00.847Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 'Migrated help supports tooltips' is a loose reading of the 'tooltip support' feature tag. The page summary does not say how tooltips relate to migrated help. This is acceptable but thin.",
+      "Overview calls Administration 'day-to-day work'. The subtopic summary describes tools, setup and configuration tasks, so this is a mild stretch but not misleading."
+    ],
+    "input_hash": "33aa1f5c4dede7c5616f739644131816bedd435689a5f7e92be96c6d3625d88f",
+    "cost_usd": 0.030392000000000002
   }
 }

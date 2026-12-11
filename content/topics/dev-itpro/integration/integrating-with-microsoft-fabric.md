@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.073Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,7 +89,8 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-fabric/administrator
     - topic/dev-itpro/integration/integrating-with-microsoft-fabric/integrating-with-microsoft-copilot-studi
   localizations: []
-  videos: []
+  videos:
+    - video/kOCiyVql0go
   posts:
     - post/bertverbeek-nl/1143
     - post/bertverbeek-nl/1196
@@ -113,7 +114,7 @@ children:
 coverage:
   learn: 7
   code: 11
-  video: 0
+  video: 1
   blog: 10
   guideline: 0
 bc_forms:
@@ -187,7 +188,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central Data Mirroring to Microsoft Fabric Is Coming](../../../posts/thinkaboutit-be/8229.md) (community post): "Business Central 2026 release wave 2 introduces data mirroring to Microsoft Fabric"
 - [Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric](../../../posts/thinkaboutit-be/8359.md) (community post): "native Business Central-Fabric integration, and platform performance improvements"
 - [Business Central data in Fabric: the way it should be](../../../posts/waldo-be/318707.md) (community post): "Business Central now supports native data mirroring to Microsoft Fabric"
-- [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../../../posts/yzhums-com/77184.md) (community post): "Data mirroring replicates Business Central data to Microsoft Fabric's OneLake"
+- [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../../../posts/yzhums-com/77184.md) (community post): "data mirroring to Microsoft Fabric enabling organizations to synchronize"
+- [Introducing: Business Central Integration with Microsoft Fabric (2026 release wave 2)](../../../videos/kOCiyVql0go.md) (video): "Microsoft Fabric integration app; Synchronization overview and details logs; Fabric integration APIs"
 
 ## Business Central pages and reports
 

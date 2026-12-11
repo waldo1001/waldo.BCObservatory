@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:59:00.937Z"
+  at: "2026-12-11T00:59:09.344Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e817e97abb66b2ec1419005b6cae1567c86e76df7ad39c0204f79311f02f331a
+  input_hash: 59d0933190fa0289d47fd54b49ccc0661c87d1b7baca887d73f2ead0f841fbff
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al
     title: src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al (releases/29.x)
     date: null
-    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
+    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
     t: null
     quote: null
 links:
@@ -40,6 +40,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/13737
     - change/bcapps/13733
 object_type: interface
 object_id: null
@@ -79,7 +80,7 @@ relations:
 
 > Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30, changed in BC30.
 
-PEPPOL · Microsoft.Peppol · BC29-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al) · facts from BC29
+PEPPOL · Microsoft.Peppol · BC29-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -95,6 +96,7 @@ PEPPOL · Microsoft.Peppol · BC29-30 · [source at df528c7e](https://github.com
 
 ## Recent changes
 
+- 2026-12-08 [#13737 Bug 658069: [29.x] ICM 21000000019532: Original invoice reference (BT-25) missing from XRechnung and ZUGFeRD credit memo exports](../../changes/bcapps/13737.md) (releases/29.x, BC29, fix)
 - 2026-12-08 [#13733 Add original invoice references to XRechnung and ZUGFeRD credit memos](../../changes/bcapps/13733.md) (main, BC30, feature)
 
 ## Across versions

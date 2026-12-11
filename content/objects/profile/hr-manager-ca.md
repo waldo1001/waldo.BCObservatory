@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:59:00.937Z"
+  at: "2026-12-11T00:59:09.344Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d62b430d694459c5234cbcac7882706f5b3dd83abe9715f1ed4855e1642bb020
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al
     title: src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al (releases/29.x)
     date: null
-    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
+    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Profile "HR MANAGER" (CA) in the CA country layer. Introduced in BC29, still in BC30.
 
-CA country layer · captioned "Human Resources Manager" · BC29-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al) · facts from BC29
+CA country layer · captioned "Human Resources Manager" · BC29-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al) · facts from BC29
 
 An object of the [CA localization](../../localizations/ca.md), not part of W1.
 

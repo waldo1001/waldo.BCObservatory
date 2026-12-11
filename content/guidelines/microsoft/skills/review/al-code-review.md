@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 985843bd3d23fc1cf98dab8ec2a8358c0252aa10
@@ -23,7 +23,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-code-review.md
     title: "microsoft/BCQuality: AL code review"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -36,6 +36,12 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/299
+    - change/bcquality/298
+    - change/bcquality/297
+    - change/bcquality/296
+    - change/bcquality/295
+    - change/bcquality/294
     - change/bcquality/277
     - change/bcquality/204
     - change/bcquality/196
@@ -417,6 +423,12 @@ invoked leaf:
 
 ## Changed by
 
+- [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md), 2026-12-08
+- [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md), 2026-12-08
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
 - [#277 knowledge: translations, assisted setup, API queries, and a new xmlport domain](../../../../changes/bcquality/277.md), 2026-11-19
 - [#204 Validate composed reviews against the expected leaf worklist](../../../../changes/bcquality/204.md), 2026-10-02
 - [#196 Strengthen review contracts and add AL reliability guidance](../../../../changes/bcquality/196.md), 2026-09-29
@@ -436,4 +448,4 @@ invoked leaf:
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

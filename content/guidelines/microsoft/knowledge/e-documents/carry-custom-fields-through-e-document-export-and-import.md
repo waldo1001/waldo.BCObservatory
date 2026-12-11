@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 37bb7ba9e63e568e3935b3cdb1ffa5d84433f7c0
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/carry-custom-fields-through-e-document-export-and-import.md
     title: "microsoft/BCQuality: Carry custom fields through e-document export and import"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/298
   related:
     - to: object/codeunit/6165
       title: codeunit 6165 "EDoc PEPPOL BIS 3.0"
@@ -152,6 +153,10 @@ See sample: [`carry-custom-fields-through-e-document-export-and-import.bad.al`](
 - [codeunit 6140 "E-Doc. Import"](../../../../objects/codeunit/6140.md) (possibly related: a code span names it)
 - [codeunit 6136 "E-Document Create Purch. Doc."](../../../../objects/codeunit/6136.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

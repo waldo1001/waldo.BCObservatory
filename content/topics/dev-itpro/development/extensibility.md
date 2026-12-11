@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -325,7 +325,6 @@ links:
   localizations: []
   videos:
     - video/QGIr_XPp8lk
-    - video/uxYuoJP-uH8
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212
     - post/yzhums-com/53887
@@ -352,7 +351,7 @@ children:
 coverage:
   learn: 42
   code: 9
-  video: 2
+  video: 1
   blog: 3
   guideline: 0
 bc_forms:
@@ -422,7 +421,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to quickly check whether the table is a system table in AL](../../../posts/yzhums-com/53887.md) (community post): "how to check if a table is a system table using the IsSystemTable procedure"
 - [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../../../posts/yzhums-com/74458.md) (community post): "extend the Item Ledger Entries page to include filtering by item attributes"
 - [What's New: Extending E-Documents with New Interface (2025 release wave 1)](../../../videos/QGIr_XPp8lk.md) (video): "I document sender interface; I document response handler interface; I document receiver interface"
-- [Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas](../../../videos/uxYuoJP-uH8.md) (video): "Application Area extension; Enable custom area function; Application area validation"
 
 ## Business Central pages and reports
 

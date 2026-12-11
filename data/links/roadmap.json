@@ -13479,10 +13479,10 @@
     "docs/learn-smb-docs/business-central/ai-in-bc.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/ai-in-bc.md",
-      "hash": "0db6aa9527ef290f9ad0c30b84dde70d106c6a88c5348ed7b957101320a76eda",
+      "hash": "99d75784fdd8454106f848b7fa0bd5f65e055b95c480f7d6f002d8ab047ae205",
       "url": "https://learn.microsoft.com/dynamics365/business-central/ai-in-bc",
       "title": "Business Central AI",
-      "at": "2026-11-30T14:54:56.355Z",
+      "at": "2026-12-11T01:03:13.976Z",
       "matches": []
     },
     "docs/learn-smb-docs/business-central/ai-overview.md": {
@@ -14243,19 +14243,28 @@
     "docs/learn-smb-docs/business-central/copilot-agents-region-language-availability.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/copilot-agents-region-language-availability.md",
-      "hash": "6a698fef9e867c73636c10f2a5ed5842acaf3d10b052bbd96d8490f2180ea20f",
+      "hash": "ee7893406918b88288c67f409274941681285bfec715281d6f17925f91769beb",
       "url": "https://learn.microsoft.com/dynamics365/business-central/copilot-agents-region-language-availability",
       "title": "Copilot and agents country/region availability and supported languages",
-      "at": "2026-11-30T14:54:56.356Z",
-      "matches": []
+      "at": "2026-12-11T01:03:13.976Z",
+      "matches": [
+        {
+          "roadmap_id": "573253",
+          "quote": "Copilot and agents country region availability and supported languages"
+        },
+        {
+          "roadmap_id": "573362",
+          "quote": "Copilot and agents availability varies by country region language support"
+        }
+      ]
     },
     "docs/learn-smb-docs/business-central/copilot-overview.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/copilot-overview.md",
-      "hash": "6d453ba9b1493bb239d5e897a2808c370e3b2172316bd28c193d0eb34d594810",
+      "hash": "3072ff4f737530e16a0c3006f67e711d9534fc08ded9aff6a325011f136239c4",
       "url": "https://learn.microsoft.com/dynamics365/business-central/copilot-overview",
       "title": "Copilot FAQ",
-      "at": "2026-11-30T14:54:56.356Z",
+      "at": "2026-12-11T01:03:13.976Z",
       "matches": []
     },
     "docs/learn-smb-docs/business-central/design-details-accounts-in-the-general-ledger.md": {
@@ -14770,11 +14779,16 @@
     "docs/learn-smb-docs/business-central/enable-ai.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/enable-ai.md",
-      "hash": "d4d562aba828e743b11f76e237d4100a02529f37373d14f29b80f0559da7df41",
+      "hash": "bff918f9b1245fc3276ce27504e83c5e0b909b7a2f069cd786ced447a00e0109",
       "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
       "title": "Configure Copilot and agent capabilities",
-      "at": "2026-12-04T01:03:49.194Z",
-      "matches": []
+      "at": "2026-12-11T01:03:13.976Z",
+      "matches": [
+        {
+          "roadmap_id": "573362",
+          "quote": "Configure Copilot capabilities by controlling feature activation and user access"
+        }
+      ]
     },
     "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md": {
       "kind": "doc",
@@ -28452,10 +28466,10 @@
     "docs/learn-smb-docs/business-central/responsible-ai-overview.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/responsible-ai-overview.md",
-      "hash": "3e8343f8db3a565a235d18c93e1f3f8ad28c16ee7254c1fcda41b3b57cb7dd3a",
+      "hash": "0cafc86ecd1c5a7838bcf195851da7db497569b11dc2bb934b2663537c7c5f29",
       "url": "https://learn.microsoft.com/dynamics365/business-central/responsible-ai-overview",
       "title": "Responsible AI FAQs for Dynamics 365 Business Central",
-      "at": "2026-11-30T14:54:56.357Z",
+      "at": "2026-12-11T01:03:13.976Z",
       "matches": []
     },
     "docs/learn-smb-docs/business-central/sales-analytics-overview.md": {
@@ -32003,10 +32017,10 @@
     "docs/learn-smb-docs/business-central/welcome.md": {
       "kind": "doc",
       "key": "docs/learn-smb-docs/business-central/welcome.md",
-      "hash": "e52c9f7b5a66e6c86ee475be82ced36d6ee57ffb008654137b5b95203d17fd00",
+      "hash": "a9c7dc708be6b4be8dacff13b947255584fb2b4261cf4ab2e45ace5867d93582",
       "url": "https://learn.microsoft.com/dynamics365/business-central/welcome",
       "title": "Welcome to Microsoft Dynamics 365 Business Central",
-      "at": "2026-11-30T14:54:56.249Z",
+      "at": "2026-12-11T01:03:09.909Z",
       "matches": []
     },
     "docs/learn-smb-docs/business-central/work-outlook-addin.md": {
@@ -41936,6 +41950,15 @@
       "video_id": "QT3RKx9rGJA",
       "title": "AL Go for GitHub January Office Hour",
       "at": "2026-11-25T01:01:36.177Z",
+      "matches": []
+    },
+    "video/qTZ3g75n9lk": {
+      "kind": "video",
+      "key": "video/qTZ3g75n9lk",
+      "hash": "431dd75609576ef7b33640c529253a848533255881814df3c8499faab1f4e552",
+      "video_id": "qTZ3g75n9lk",
+      "title": "20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure",
+      "at": "2026-12-11T01:03:08.883Z",
       "matches": []
     },
     "video/qwEnuR0vgYo": {

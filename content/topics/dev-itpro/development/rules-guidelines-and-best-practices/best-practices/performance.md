@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,21 +46,17 @@ links:
     - video/1xdpUmeun-s
     - video/lpwDSdEJrIQ
     - video/M1S2_bgLd3Q
-    - video/qABlX4AL3GM
   posts:
     - post/aardvarklabs-blog/3761
     - post/aardvarklabs-blog/3983
+    - post/aardvarklabs-blog/4100
     - post/demiliani-com/11962
-    - post/demiliani-com/12267
     - post/demiliani-com/12836
     - post/demiliani-com/13961
     - post/demiliani-com/14031
-    - post/demiliani-com/15968
-    - post/duiliotacconi-com/1786
     - post/duiliotacconi-com/1850
     - post/duiliotacconi-com/1894
     - post/duiliotacconi-com/2149
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
     - post/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a
     - post/stefanmaron-com/https-stefanmaron-com-posts-modify-deserves-the-same-rule-as-validate--71cb43acff
@@ -102,8 +98,8 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 5
-  blog: 25
+  video: 4
+  blog: 22
   guideline: 0
 bc_forms: []
 member_hash: 87e0401ecfb45548d0ce9048fe69d8ae348b7da98d89e7045ac6d9370b225de2
@@ -163,17 +159,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#97 Add per-row AL performance guidance](../../../../../changes/bcquality/97.md) (code change): "New performance guidance documents how to use SetAutoCalcFields for per-row FlowFields"
 - [Optimizing Business Central Indexes for Performance with Copilot](../../../../../posts/aardvarklabs-blog/3761.md) (community post): "Balance query performance gains against write performance costs"
 - [Business Central v29: SQL Table Extensions Redesign Explained](../../../../../posts/aardvarklabs-blog/3983.md) (community post): "storing all custom fields directly in the primary SQL table instead of creating separate extension tables"
+- [Business Central 29: The New IsDirty() Flag — Finally a Smarter Way to Detect Record Changes](../../../../../posts/aardvarklabs-blog/4100.md) (community post): "Reduces unnecessary Modify() calls in high-volume or integration scenarios"
 - [Dynamics 365 Business Central: compressing API responses at max.](../../../../../posts/demiliani-com/11962.md) (community post): "Brotli significantly decreases bandwidth usage and transfer times for high-volume API calls"
-- [Dynamics 365 Business Central: finally we’ll have TRUNCATE table in SaaS.](../../../../../posts/demiliani-com/12267.md) (community post): "efficient bulk deletion of table rows in SaaS environments"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Performance benchmarks showed 42% improvement on inserts and 31% on updates"
 - [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../../posts/demiliani-com/13961.md) (community post): "blocking wait patterns occupy shared sessions against governance policies"
 - [Dynamics 365 Business Central: AL transaction isolation levels and cache usage.](../../../../../posts/demiliani-com/14031.md) (community post): "Record.ReadIsolation sets the isolation level for reads on a specific record instance"
-- [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../../../../../posts/demiliani-com/15968.md) (community post): "ReadState property lets developers specify transaction isolation levels for individual queries"
-- [Guid.CreateSequentialGuid in AL](../../../../../posts/duiliotacconi-com/1786.md) (community post): "reducing index fragmentation and improving performance for GUID-based keys"
 - [Rec.Truncate in AL](../../../../../posts/duiliotacconi-com/1850.md) (community post): "Truncating a whole table without filters is far faster than DeleteAll"
 - [FlowFields with same filters and table in a single OUTER APPLY](../../../../../posts/duiliotacconi-com/1894.md) (community post): "removes duplicate data retrieval and changes the execution plan"
 - [Partial Record vs NST Caching : the strange case of Calculate Low Level Code](../../../../../posts/duiliotacconi-com/2149.md) (community post): "Partial record optimization using SetLoadFields can unexpectedly cause performance regressions"
-- [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "Developers must still consider the 40-key-per-table limit and write performance costs when adding new indexes"
 - [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "administrators can now turn SIFT indexes on or off directly in the application"
 - [If You Can't Make It Fast, Make It Feel Fast](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a.md) (community post): "making users wait for work that needs no input from them is a design choice"
 - [I Can Turn Off My Code. I Can't Turn Off Yours.](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-modify-deserves-the-same-rule-as-validate--71cb43acff.md) (community post): "developers set RunTrigger to false on Insert, Modify, or DeleteAll, they silently disable all subscribers"
@@ -187,9 +180,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../../../../posts/yzhums-com/75894.md) (community post): "SIFT indexes optimize performance of FlowFields"
 - [Business Central 2026 release wave 2 (BC29): Faster data loading with improved data model for table extensions (all fields on an AL table are stored in the same table)](../../../../../posts/yzhums-com/76505.md) (community post): "consolidates all table extension fields into a single physical database table instead of companion tables, eliminating SQL JOINs"
 - [Concurrency in Business Central: Parallel processes without deadlocks and timeouts](../../../../../videos/-_TaZY2Clh0.md) (video): "Concurrency in Business Central: Parallel processes without deadlocks"
-- [Business Central Under the Hood episode 12: Evolving AL for Performance](../../../../../videos/1xdpUmeun-s.md) (video): "Evolving AL for Performance optimization data transfer set load fields"
-- [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../../videos/lpwDSdEJrIQ.md) (video): "al code performance; database optimization; sql queries; indexing; caching"
+- [Business Central Under the Hood episode 12: Evolving AL for Performance](../../../../../videos/1xdpUmeun-s.md) (video): "performance optimization; data transfer; set load fields"
+- [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../../videos/lpwDSdEJrIQ.md) (video): "al code performance; database optimization; sql queries; indexing"
 - [What's New: Server and Database (2025 release wave 2)](../../../../../videos/M1S2_bgLd3Q.md) (video): "sequential guids; lock timeout; flow field optimization"
-- [Business Central 29.0: Major Change to Table Extensions & SQL.](../../../../../videos/qABlX4AL3GM.md) (video): "Improved database operation performance for extensions; Partial record loading with set load field"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

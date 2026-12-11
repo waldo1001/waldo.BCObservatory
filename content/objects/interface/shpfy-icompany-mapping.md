@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:59:00.937Z"
+  at: "2026-12-11T00:59:09.344Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 64ac8e2492e113fe21f8a46573b27c7d0a1cd736bfc6c48504ec83660dd58eda
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Apps/W1/Shopify/app/src/Companies/Interfaces/ShpfyICompanyMapping.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/Shopify/app/src/Companies/Interfaces/ShpfyICompanyMapping.Interface.al
     title: src/Apps/W1/Shopify/app/src/Companies/Interfaces/ShpfyICompanyMapping.Interface.al (releases/29.x)
     date: null
-    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
+    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "Shpfy ICompany Mapping" in Shopify (Microsoft.Integration.Shopify). 1 public procedures. Introduced in BC29, still in BC30.
 
-Shopify · Microsoft.Integration.Shopify · BC29-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Apps/W1/Shopify/app/src/Companies/Interfaces/ShpfyICompanyMapping.Interface.al) · facts from BC29
+Shopify · Microsoft.Integration.Shopify · BC29-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/Shopify/app/src/Companies/Interfaces/ShpfyICompanyMapping.Interface.al) · facts from BC29
 
 ## Procedures
 

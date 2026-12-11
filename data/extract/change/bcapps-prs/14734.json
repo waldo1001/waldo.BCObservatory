@@ -8,11 +8,11 @@
   ],
   "summary": "Expenses Agent exposes itemization capability support and refines validation rules to distinguish policy-driven from explicit itemization requirements.",
   "key_points": [
-    "Adds ItemizationForPolicies capability enum value always enabled to advertise backend support",
-    "Exposes read-only supportsItemization field on expenses API reflecting policy-driven or explicit itemization needs",
-    "Modifies validation logic to skip missing-itemization checks when only policy enforcement applies",
-    "Covers mileage and per diem without itemization; explicit Itemize mode still requires it",
-    "Adds comprehensive tests for capability detection, missing itemization violations, and policy-only itemization support"
+    "Adds always-enabled ItemizationForPolicies capability (enum value 15) exposed as ITEMIZATIONFORPOLICIES on the capabilities API",
+    "Adds read-only supportsItemization on the expenses API, based on explicit Itemize or applicable category policies",
+    "supportsItemization excludes mileage and per diem expenses; report-lines API is unchanged",
+    "Rule validation no longer flags missing itemization when only policy enforcement applies; explicit Itemize still requires it",
+    "New tests cover the capability, validation and API itemization support"
   ],
   "change_kind": "feature",
   "behavior_change": true,

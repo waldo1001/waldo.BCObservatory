@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-11T01:08:02.861Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -317,10 +317,10 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/developing-for-the-business-central-mobi
   localizations: []
   videos:
+    - video/iHgaNJucyvI
     - video/ugHFHtSxTlw
     - video/Z0K38pXvjWk
   posts:
-    - post/demiliani-com/12623
     - post/gerardorenteria-blog/12961
     - post/miljan-rs/866
     - post/nataliekarolak-com/3494
@@ -355,8 +355,8 @@ children:
 coverage:
   learn: 69
   code: 0
-  video: 2
-  blog: 10
+  video: 3
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 4b85c5a961bfa013683b351bf15cdd48537c4ed457c3eb55957b8da3fe6729b7
@@ -367,7 +367,7 @@ narrative: generated
 
 > Pages and the user interface in Business Central AL development: designing pages, actions, views, role centers, profiles, deep links and mobile app pages, plus page inspection, control add-in styling and role-based customization. It answers how-to questions on building, laying out, extending and tailoring the client UI.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Pages and the user interface · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Pages and the user interface · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -415,7 +415,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9181 Filter the source record before FindFirst in Prices Overview caption](../../../../changes/bcapps/9181.md) (code change): "Prices Overview page now correctly displays captions"
 - [#9896 Rename PBI embedded pages](../../../../changes/bcapps/9896.md) (code change): "Embedded Power BI report pages in the Power BI Reports"
 - [#214 UI knowledge: notification recall needs a known Id; open mixed-type documents through Page Management](../../../../changes/bcquality/214.md) (code change): "handle multi-document routing through Page Management instead of hard-coded mappings"
-- [Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.](../../../../posts/demiliani-com/12623.md) (community post): "new ExtendedDataType called Document that enables PDF file previews in web client FactBoxes"
 - [🕐 Remember When Lists Could Sort By Any Key? 🔄](../../../../posts/gerardorenteria-blog/12961.md) (community post): "a solution to sort Business Central list pages by any predefined table key"
 - [Simple Text Editor for Business Central](../../../../posts/miljan-rs/866.md) (community post): "modal dialog for BLOB field text storage. Minimal design"
 - [How to write good tooltips as a BC developer](../../../../posts/nataliekarolak-com/3494.md) (community post): "write good tooltips as a BC developer"
@@ -425,7 +424,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../../posts/yzhums-com/67310.md) (community post): "modify(DefaultSummaryPart) in a page extension or declare it explicitly as a systempart"
 - [Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)](../../../../posts/yzhums-com/68077.md) (community post): "Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "Control add-ins are inserted into pages using the usercontrol keyword"
+- [What's new: Add existing table fields to pages (2023 release wave 2)](../../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; Enhanced field discovery with tooltips"
 - [Business Central Under the Hood episode 7: Designing Business Central's UI, From Concept To Code](../../../../videos/ugHFHtSxTlw.md) (video): "ui design; user experience; ux; design process; fluent design language; figma"
-- [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "ToolTip property on page objects; Action tooltip inheritance; Page-level tooltip consistency"
+- [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "ToolTip property on page objects; Action tooltip inheritance"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

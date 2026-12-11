@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:55.290Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: b0fa832971eb029c51c94c0f2be94c23d6d87f98
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/295
   related:
     - to: object/codeunit/5763
       title: codeunit 5763 "Whse.-Post Shipment"
@@ -166,6 +167,10 @@ See sample: [`warehouse-shipment-and-receipt-posting-commits-per-source-document
 - [codeunit 5764 "Whse.-Post Shipment (Yes/No)"](../../../../objects/codeunit/5764.md) (possibly related: a code span names it)
 - [codeunit 5761 "Whse.-Post Receipt (Yes/No)"](../../../../objects/codeunit/5761.md) (possibly related: a code span names it)
 - [table 5769 "Warehouse Setup"](../../../../objects/table/5769.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md), 2026-12-08
 
 ---
 

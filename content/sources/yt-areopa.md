@@ -2,7 +2,7 @@
 id: source/yt-areopa
 type: source
 title: Areopa webinars
-summary: "Areopa webinars (Areopa (Steven Renders)): 19 videos in the knowledge base, 2025-12-09 to 2026-11-25, mostly about development, copilot, platform."
+summary: "Areopa webinars (Areopa (Steven Renders)): 20 videos in the knowledge base, 2025-12-09 to 2026-12-10, mostly about development, copilot, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 954e140f8bcc145a2055ff2684f0c13bce574ad27bc353bd3fb614938763e944
+  input_hash: 7af3f9700836f1531dad12e2d32398bf4277df3310d179cd92ef879bff67dc20
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ
@@ -54,6 +54,7 @@ links:
     - video/a3j6JjyWDv0
     - video/7lxkboRGw28
     - video/KN-X4gBu8nE
+    - video/qTZ3g75n9lk
   posts: []
   guidelines: []
 source_id: yt-areopa
@@ -62,7 +63,7 @@ url: https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ
 author: Areopa (Steven Renders)
 mvp: false
 full_text: false
-item_count: 19
+item_count: 20
 footprint:
   systems:
     - id: development
@@ -70,7 +71,7 @@ footprint:
     - id: copilot
       weight: 4
     - id: platform
-      weight: 2
+      weight: 3
     - id: reporting
       weight: 2
     - id: sales
@@ -129,12 +130,12 @@ footprint:
     - id: feature/578068
       weight: 1
 first_item: "2025-12-09"
-last_item: "2026-11-25"
+last_item: "2026-12-10"
 ---
 
 # Areopa webinars
 
-> Areopa webinars (Areopa (Steven Renders)): 19 videos in the knowledge base, 2025-12-09 to 2026-11-25, mostly about development, copilot, platform.
+> Areopa webinars (Areopa (Steven Renders)): 20 videos in the knowledge base, 2025-12-09 to 2026-12-10, mostly about development, copilot, platform.
 
 [https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ](https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ) · channel · tier community
 
@@ -144,7 +145,7 @@ last_item: "2026-11-25"
 |---|---|---|
 | development (10) | ai adoption (2) | other Azure DevOps (2) |
 | copilot (4) | al development (2) | api Business Central admin API (1) |
-| platform (2) | automated testing (2) | api sales order item categories (1) |
+| platform (3) | automated testing (2) | api sales order item categories (1) |
 | reporting (2) | copilot (2) | api sales orders API (1) |
 | sales (1) | error handling (2) | codeunit Agent Creation Codeunit (1) |
 |  | interfaces (2) | codeunit agent task (1) |
@@ -163,7 +164,7 @@ Items per quarter, oldest first:
 - 2026-Q1: **** 4
 - 2026-Q2: ****** 6
 - 2026-Q3: **** 4
-- 2026-Q4: **** 4
+- 2026-Q4: ***** 5
 
 ## Roadmap features it demonstrates
 
@@ -173,6 +174,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../videos/qTZ3g75n9lk.md) (2026-12-10)
 - [20261123 - GitHub for Azure DevOps users](../videos/KN-X4gBu8nE.md) (2026-11-25)
 - [20261109 - Not a Developer No Problem! Deploy & Embed Power BI Apps in Business Central](../videos/7lxkboRGw28.md) (2026-11-13)
 - [20261026 - The Rollback That Wasn’t Transaction & Error Handling](../videos/a3j6JjyWDv0.md) (2026-10-27)

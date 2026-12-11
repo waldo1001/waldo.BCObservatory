@@ -8,11 +8,11 @@
   ],
   "summary": "Final sales invoices now use correct General Product Posting Group on prepayment deduction lines, fixing incorrect posting group assignment in BC29.",
   "key_points": [
-    "Prepayment deduction lines use correct Gen. Prod. Posting Group",
-    "Fix applied to W1 and all country-specific layers",
+    "Prepayment deduction lines on final sales invoices no longer take the item's Gen. Prod. Posting Group",
+    "Sales-Post codeunit changed in W1 and 11 country layers",
     "Regression tests added in W1 and RU layers",
     "Affects sales posting logic for prepayment scenarios",
-    "Resolves Bug 661005 in 29.x release"
+    "Resolves Bug 661005 in the 29.x release"
   ],
   "change_kind": "fix",
   "behavior_change": true,

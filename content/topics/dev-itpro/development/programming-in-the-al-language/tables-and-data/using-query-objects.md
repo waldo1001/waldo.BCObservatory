@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -121,7 +121,8 @@ links:
   topics:
     - topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
   localizations: []
-  videos: []
+  videos:
+    - video/c3paEbmDNmM
   posts:
     - post/aardvarklabs-blog/1822
     - post/aardvarklabs-blog/2017
@@ -139,7 +140,7 @@ children: []
 coverage:
   learn: 9
   code: 24
-  video: 0
+  video: 1
   blog: 4
   guideline: 0
 bc_forms:
@@ -216,6 +217,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Step-by-Step Guide to Business Central API Queries](../../../../../posts/aardvarklabs-blog/2017.md) (community post): "Query objects configured with API settings APIGroup, APIPublisher, APIVersion"
 - [Business Central 2025 wave 2 (BC27): Date methods behavior on blank Date and DataTime fields when retrieving date data in queries](../../../../../posts/yzhums-com/68075.md) (community post): "how date methods return values for blank Date and DateTime fields in queries"
 - [Dynamics 365 Business Central Blog Series: Query Object Examples & Use Cases](../../../../../posts/yzhums-com/75265.md) (community post): "Query objects combine data from multiple tables into unified datasets"
+- [What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)](../../../../../videos/c3paEbmDNmM.md) (video): "Data Analysis on Queries; Server-Side Analysis Views on Queries"
 
 ## Business Central pages and reports
 

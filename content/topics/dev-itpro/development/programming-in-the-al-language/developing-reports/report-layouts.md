@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -211,13 +211,11 @@ links:
     - video/2u5_F9Ztt7U
     - video/9ZmmQEpPyB4
     - video/V8CSor5qBRE
-    - video/W003w36Isto
+    - video/vLcb31rfZ48
   posts:
     - post/aardvarklabs-blog/1824
     - post/aardvarklabs-blog/2107
     - post/aardvarklabs-blog/2196
-    - post/aardvarklabs-blog/2271
-    - post/aardvarklabs-blog/3544
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-08-04-bc-word-layout-mcp-introduction--cb610a83ff
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-08-06-bc-word-layout-mcp-first-layout--f9e5ef983f
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-08-24-bc-word-layout-mcp-totals-and-page-numbers--5f64af29b4
@@ -225,10 +223,8 @@ links:
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-10-24-bc-word-layout-mcp-formatting-and-templates--6e7f748c9c
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81
     - post/miljan-rs/698
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5
     - post/nataliekarolak-com/4179
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-67-reset-page-number-in-rdlc--4fc41d0f62
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e
     - post/thedynamicsexplorer-com/9051
     - post/thinkaboutit-be/7181
     - post/thinkaboutit-be/7266
@@ -236,17 +232,16 @@ links:
     - post/thinkaboutit-be/8096
     - post/thinkaboutit-be/8272
     - post/thinkaboutit-be/8291
-    - post/thinkaboutit-be/8442
     - post/yzhums-com/67838
-    - post/yzhums-com/67892
     - post/yzhums-com/72933
     - post/yzhums-com/74638
     - post/yzhums-com/75007
+    - post/yzhums-com/76147
+    - post/yzhums-com/76231
     - post/yzhums-com/76367
     - post/yzhums-com/76655
     - post/yzhums-com/76696
     - post/yzhums-com/76756
-    - post/yzhums-com/76763
     - post/yzhums-com/77038
     - post/yzhums-com/77067
   guidelines: []
@@ -264,7 +259,7 @@ coverage:
   learn: 22
   code: 6
   video: 4
-  blog: 36
+  blog: 31
   guideline: 0
 bc_forms:
   - 21
@@ -339,8 +334,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Step-by-Step Guide to Excel Reporting in Business Central](../../../../../posts/aardvarklabs-blog/1824.md) (community post): "Excel reporting in Business Central allows developers to create data-driven reports"
 - [Step-by-Step Guide to Word Reports in Business Central](../../../../../posts/aardvarklabs-blog/2107.md) (community post): "Word reports in Business Central allow developers to create report objects"
 - [Easy Steps to Edit Word Reports in Business Central](../../../../../posts/aardvarklabs-blog/2196.md) (community post): "Edit Word report layouts in Business Central by exporting an existing report"
-- [Understanding RDLC Reports in Business Central](../../../../../posts/aardvarklabs-blog/2271.md) (community post): "new layouts are uploaded through Report Layouts with RDLC chosen as the format"
-- [New Features for Report Lifecycle Management in Business Central 28.1](../../../../../posts/aardvarklabs-blog/3544.md) (community post): "Report layouts now have status states: Draft, Pending Approval, Approved"
 - [BC Word Layout MCP (Part 1): Get started with AI-assisted Word layouts](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-08-04-bc-word-layout-mcp-introduction--cb610a83ff.md) (community post): "BC Word Layout MCP is an AI-assisted tool for developers and functional consultants to modify Word report layouts"
 - [BC Word Layout MCP (Part 2): Build your first sales quote layout](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-08-06-bc-word-layout-mcp-first-layout--f9e5ef983f.md) (community post): "guides creating a custom Word layout for a Business Central sales quote report using BC Word Layout MCP"
 - [BC Word Layout MCP (Part 3): Add totals and page numbers](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-08-24-bc-word-layout-mcp-totals-and-page-numbers--5f64af29b4.md) (community post): "Adding document totals and page numbers to Word layouts"
@@ -348,10 +341,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Word Layout MCP (Part 5): Format layouts and reuse a Word design](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-10-24-bc-word-layout-mcp-formatting-and-templates--6e7f748c9c.md) (community post): "Word layout formatting tools allow changing text and cell styles"
 - [BC Word Layout MCP 2.1.0: What changes when you print with a report theme?](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81.md) (community post): "BC Word Layout MCP 2.1.0 adds support for report themes in Word layouts"
 - [Conditional Page Breaks in Word Layouts for Business Central Reports](../../../../../posts/miljan-rs/698.md) (community post): "Word layouts for Business Central Reports conditional page breaks Word layouts don't offer"
-- [Composite Layouts in Business Central 29.0: Brand One Report End to End](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5.md) (community post): "Composite layouts split a document into a Body layout plus a reusable header/footer"
 - [Docs: What’s new in BC 29 for developers and admins](../../../../../posts/nataliekarolak-com/4179.md) (community post): "Composite Word layouts with header/footer and theme parts"
 - [BC Friday Tips #67 Reset Page Number in RDLC](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-67-reset-page-number-in-rdlc--4fc41d0f62.md) (community post): "ResetPageNumber property in RDLC reports restarts page numbering"
-- [BC Friday Tips #76 Barcode Fonts in RDL Reports](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e.md) (community post): "Creating barcodes in Business Central SaaS reports requires setting the FontFamily property"
 - [Dynamics GP to Business Central – How to easily convert your GP word templates to BC word layouts](../../../../../posts/thedynamicsexplorer-com/9051.md) (community post): "Edit in Word by replacing GP fields with BC fields from the XML data"
 - [Quick Tip: Deep Dive into Report Objects and Layouts @BC TechDays 2025](../../../../../posts/thinkaboutit-be/7181.md) (community post): "Select layout types based on purpose: Word for documents and email, RDLC"
 - [How Do I Fix: The EnableHyperlinks property has not been set for this report.](../../../../../posts/thinkaboutit-be/7266.md) (community post): "RDLC report layouts contain hyperlinks, the EnableHyperlinks property must be set"
@@ -359,23 +350,22 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: It’s Time to Move to the Word Add-in Data Picker](../../../../../posts/thinkaboutit-be/8096.md) (community post): "Word add-in data picker provides a cleaner alternative by inserting mapped fields directly"
 - [Business Central 29: More Control Over Report Layouts and New Report Inbox APIs](../../../../../posts/thinkaboutit-be/8272.md) (community post): "More Control Over Report Layouts and New Report Inbox APIs"
 - [Business Central 29: What’s New in the Word Add-in?](../../../../../posts/thinkaboutit-be/8291.md) (community post): "Word Add-in for document reporting, including a new Company Information dataset, an improved Table Builder"
-- [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../../../posts/thinkaboutit-be/8442.md) (community post): "Editing standard Word layouts for reports in Business Central 29"
 - [Business Central 2025 wave 2 (BC27): New layout information fields in the aggregated metadata sheet for the Excel layout template (Object caption, Local date, and UTC timezone offset)](../../../../../posts/yzhums-com/67838.md) (community post): "three layout information fields to the hidden Aggregated Metadata sheet of Excel layout templates"
-- [Business Central 2025 wave 2 (BC27): Add data fields to report layouts using Word add-in (new data picker)](../../../../../posts/yzhums-com/67892.md) (community post): "new data picker task pane in the Word add-in that simplifies adding data fields"
-- [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../../../posts/yzhums-com/72933.md) (community post): "control the lifecycle of report layouts by assigning statuses"
+- [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../../../posts/yzhums-com/72933.md) (community post): "Report layout administrators can now control the lifecycle of report layouts"
 - [Dynamics 365 Business Central: Don’t Forget the Layout! Essential Steps for Publishing Report Extensions](../../../../../posts/yzhums-com/74638.md) (community post): "The rendering section allows specifying multiple named layouts in the AL object"
 - [Dynamics 365 Business Central: How to check the font of a standard report](../../../../../posts/yzhums-com/75007.md) (community post): "export its layout file, either from the request page's Report Layout menu"
+- [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../../posts/yzhums-com/76147.md) (community post): "Brand document reports with report themes using Word themes saved"
+- [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../../posts/yzhums-com/76231.md) (community post): "reuse and apply consistent header/footer layouts across document reports"
 - [Business Central 2026 release wave 2 (BC29): Reduce complexity of report datasets (Company information dataitem in Word layouts)](../../../../../posts/yzhums-com/76367.md) (community post): "Word layouts in BC29 automatically get a Company Information dataitem shared by all report datasets"
-- [Business Central 2026 release wave 2 (BC29): Use conditional visibility in the updated Word add-in (Hide If Empty/False in Word Layout)](../../../../../posts/yzhums-com/76655.md) (community post): "BC29's updated Word add-in adds a HideIf logic control so Word layouts can show or hide content conditionally"
-- [Business Central 2026 release wave 2 (BC29): Design document reports with the updated Word add-in (New design components)](../../../../../posts/yzhums-com/76696.md) (community post): "introduces new design components in the Word add-in for document reporting, allowing developers to create report layouts faster"
+- [Business Central 2026 release wave 2 (BC29): Use conditional visibility in the updated Word add-in (Hide If Empty/False in Word Layout)](../../../../../posts/yzhums-com/76655.md) (community post): "conditional visibility controls in the Word add-in allowing developers to design reports"
+- [Business Central 2026 release wave 2 (BC29): Design document reports with the updated Word add-in (New design components)](../../../../../posts/yzhums-com/76696.md) (community post): "new design components in the Word add-in for document reporting allowing developers"
 - [Business Central 2026 release wave 2 (BC29): Design themes, headers, and footers for document reports with the updated Word add-in](../../../../../posts/yzhums-com/76756.md) (community post): "Five predefined header layouts and five footer layouts can be inserted with one click"
-- [Dynamics 365 Business Central: How to quickly copy a report layout (Create a copy of the selected layout)](../../../../../posts/yzhums-com/76763.md) (community post): "Report layouts determine which fields, arrangement, and styling appear in reports"
-- [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../../posts/yzhums-com/77038.md) (community post): "Custom Report Layouts have been removed in Business Central 2026 wave 2"
-- [Dynamics 365 Business Central Blog Series: Word Add-in](../../../../../posts/yzhums-com/77067.md) (community post): "New features include data field picker, conditional visibility"
+- [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../../posts/yzhums-com/77038.md) (community post): "migrate all custom layouts to the new Report Layouts feature"
+- [Dynamics 365 Business Central Blog Series: Word Add-in](../../../../../posts/yzhums-com/77067.md) (community post): "Word add-in used for Business Central report layouts"
 - [What's New: Server and Database (2026 release wave 1)](../../../../../videos/2u5_F9Ztt7U.md) (video): "Word Add-in for Document Reports Enhancement; Layout Lifecycle Control"
 - [Let It Snow: How To Use Themable Layouts in Business Central (2024)](../../../../../videos/9ZmmQEpPyB4.md) (video): "Themeable layouts; Abts font in Office; Word layout watermark support"
 - [What’s New: Enhanced Document Reporting Features (For Developers) (2024 release wave 2)](../../../../../videos/V8CSor5qBRE.md) (video): "word layout engine; document reports; word add-in; layout controls"
-- [What's New: Reporting (For Developers) (2025 release wave 1)](../../../../../videos/W003w36Isto.md) (video): "Override Excel multiple data sheets property at layout level"
+- [What's New: Document Reporting (2025 release wave 2)](../../../../../videos/vLcb31rfZ48.md) (video): "word layouts; document reporting; word addin; content controls; repeater fields"
 
 ## Business Central pages and reports
 

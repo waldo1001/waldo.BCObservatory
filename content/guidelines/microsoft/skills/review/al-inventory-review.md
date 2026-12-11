@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:03.460Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 56a0b90077a931442ae3a4ff3a7ce3be298df544
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/295
   related:
     - to: object/table/337
       title: table 337 "Reservation Entry"
@@ -349,6 +350,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [codeunit 5703 "Catalog Item Management"](../../../../objects/codeunit/5703.md) (possibly related: a code span names it)
 - [codeunit 5701 "Item Subst."](../../../../objects/codeunit/5701.md) (possibly related: a code span names it)
 - [codeunit 5720 "Item Reference Management"](../../../../objects/codeunit/5720.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md), 2026-12-08
 
 ---
 

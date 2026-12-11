@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -90,21 +90,18 @@ links:
     - topic/dev-itpro/development/extension-lifecycle
   localizations: []
   videos:
+    - video/5GoAzII20L0
     - video/6B6F38AswE8
     - video/9CW5mydS9Vs
-    - video/aNRzlbxVPWE
-    - video/eUkx_VCcyoU
+    - video/Aqi8Uq2bQyI
     - video/EurgqGU1jG0
     - video/hNom9ZZuca0
     - video/JI9OpaBx0nk
-    - video/kCTYPb5t5XQ
-    - video/qlFEdXPjX6A
-    - video/xB9kszf93hE
+    - video/KnyS6ZKI_2c
     - video/xr8C3c6WhOI
   posts:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044
     - post/gerardorenteria-blog/11565
-    - post/jpearson-blog/1590
     - post/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620
     - post/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc
     - post/thinkaboutit-be/8418
@@ -142,8 +139,8 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 11
-  blog: 8
+  video: 9
+  blog: 7
   guideline: 0
 bc_forms:
   - 149000
@@ -221,22 +218,19 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#292 Refactor review fixtures into article-local registrations](../../../../changes/bcquality/292.md) (code change): "Review fixtures can now be registered in article-local JSON files"
 - [AL EventLens 0.1.6: the handler lens, and a fix that needed fixing](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044.md) (community post): "Handler lens shows test usage counts above handler functions such as MessageHandler, ConfirmHandler and PageHandler"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Testing enhancements enable HTTP request mocking with TestHttpRequestPolicy"
-- [Why do all my tests show up twice in the test explorer?](../../../../posts/jpearson-blog/1590.md) (community post): "Tests show up twice in the VS Code test explorer when the pre-release AL Language extension"
 - [Your Tests All Pass. I Have Bad News.](../../../../posts/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620.md) (community post): "Mutation testing is a technique that validates test quality by intentionally breaking code"
 - [Weekly Recap: August 7-14](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc.md) (community post): "AL Runner shipped 85 PRs fixing emulation-to-real-BC divergences in rename propagation"
 - [Business Central 29: What’s New in Page Scripting?](../../../../posts/thinkaboutit-be/8418.md) (community post): "Page Scripting integrates with CI/CD pipelines and complements AL automated tests"
 - [Agent Maron & waldo: Mission AL Runner](../../../../posts/waldo-be/318755.md) (community post): "AL code tests outside Business Central using Rust and an in-memory database"
 - [South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0.md) (community post): "structured approach to using AI for creating and scaling page scripting test automation"
+- [What's New: Run Page Scripts in CICD Pipelines (2024 release wave 2)](../../../../videos/5GoAzII20L0.md) (video): "Page scripting; automated testing; ci/cd pipelines"
 - [What's Next: AL-Go for GitHub (2025 release wave 1)](../../../../videos/6B6F38AswE8.md) (video): "AL-Go for GitHub security indirect templates nuget testing devops"
 - [Microsoft presents: Tests, dependencies, runners and evals for BC applications](../../../../videos/9CW5mydS9Vs.md) (video): "deterministic testing; propagated dependencies; application test library"
-- [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent task flow mapping; multi-turn conversation testing; Test library data creation"
-- [What's New: AL Language (2025 release wave 1)](../../../../videos/eUkx_VCcyoU.md) (video): "testing; http client; call stack; HTTP Client Handler for Testing"
-- [20260504 - Super fast tests covering 100% of your code](../../../../videos/EurgqGU1jG0.md) (video): "automated testing; code coverage; test patterns; environment configuration"
+- [What's new in Page Scripting (2026 release wave 2)](../../../../videos/Aqi8Uq2bQyI.md) (video): "user acceptance testing; test recording; localization"
+- [20260504 - Super fast tests covering 100% of your code](../../../../videos/EurgqGU1jG0.md) (video): "automated testing; code coverage; interfaces; al development"
 - [What's new: Testability Enhancements (2026 release wave 2)](../../../../videos/hNom9ZZuca0.md) (video): "Data-driven Testing in AL"
-- [Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)](../../../../videos/JI9OpaBx0nk.md) (video): "outbound http testing; mocking; HTTP client handler; test isolation; request interception"
-- [What's New in AL-Go for GitHub: Productivity Enhancements (2025 release wave 2)](../../../../videos/kCTYPb5t5XQ.md) (video): "Page scripting test visualizer; Workflow input validation"
-- [What's New: AL Language (2025 release wave 2)](../../../../videos/qlFEdXPjX6A.md) (video): "AI Test Type; Required Test Isolation Property; Cancellation Token Propagation in VS Code"
-- [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../../../videos/xB9kszf93hE.md) (video): "Getting Started With Agent Testing: Why Are Evaluations Important"
+- [Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)](../../../../videos/JI9OpaBx0nk.md) (video): "outbound http testing; mocking; http client handler; al test"
+- [What's New: Page Scripting Enhancements (2025 release wave 2)](../../../../videos/KnyS6ZKI_2c.md) (video): "page scripting; user acceptance testing; recording enhancements"
 - [What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)](../../../../videos/xr8C3c6WhOI.md) (video): "Page Scripting Tests in AL-Go Workflow"
 
 ## Business Central pages and reports

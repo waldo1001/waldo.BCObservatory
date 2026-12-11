@@ -4,13 +4,13 @@
   "title": "Add AL review guidance for inventory and warehouse flows",
   "repo": "microsoft/BCQuality",
   "systems_joined": [],
-  "summary": "New review guidance added for inventory and warehouse domains with 50+ articles covering item tracking, reservations, movements, and field propagation through warehouse and journal flows.",
+  "summary": "Adds inventory and warehouse review guidance to BCQuality. It covers item tracking, reservations, movements, warehouse documents, transfers, planning and journals, plus SCM guidance on reading adjusted sales cost. Each rule has bad/good AL examples and fixtures.",
   "key_points": [
-    "50 new guidance articles for inventory and warehouse operations",
-    "Covers item tracking, reservations, and lot/serial assignments",
-    "Documents field propagation through warehouse documents and journals",
-    "Includes warehouse movement and transfer guidance",
-    "Contains bad/good AL code examples for common patterns"
+    "New inventory and warehouse review guidance articles",
+    "Covers item tracking, lot/serial assignment and reservations",
+    "Documents field propagation through warehouse documents, movements, transfers, planning and journals",
+    "Adds SCM guidance on adjusted sales cost from value entries and cross-links in existing SCM articles",
+    "Includes bad/good AL examples, routing and fixture coverage"
   ],
   "change_kind": "feature",
   "behavior_change": false,

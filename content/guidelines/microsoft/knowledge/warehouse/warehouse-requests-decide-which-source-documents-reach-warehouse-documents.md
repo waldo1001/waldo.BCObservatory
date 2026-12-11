@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:54.661Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9886225c78c30492d2aa46104d7c31fc8dfb88e7
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/295
   related:
     - to: object/table/5765
       title: table 5765 "Warehouse Request"
@@ -204,6 +205,10 @@ See sample: [`warehouse-requests-decide-which-source-documents-reach-warehouse-d
 - [page 5786 "Source Document Filter Card"](../../../../objects/page/5786.md) (possibly related: a code span names it)
 - [page 5793 "Source Documents"](../../../../objects/page/5793.md) (possibly related: a code span names it)
 - [enum 5770 "Warehouse Request Source Document"](../../../../objects/enum/5770.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md), 2026-12-08
 
 ---
 

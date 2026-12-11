@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:13.365Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 06c6deea6013d59e61592a939f8d1dfa2d4a3852
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/table/8052
       title: table 8052 "Customer Subscription Contract"
@@ -287,6 +288,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [table 8002 "Planned Subscription Line"](../../../../objects/table/8002.md) (possibly related: a code span names it)
 - [table 8068 "Sales Subscription Line"](../../../../objects/table/8068.md) (possibly related: a code span names it)
 - [profile "Subscription Billing"](../../../../objects/profile/subscription-billing.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
 
 ---
 

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2c4e63be89732baa4e628e7c4f4eb597b9cc010f
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/shopify/decide-the-master-side-before-extending-shopify-customer-and-item-sync.md
     title: "microsoft/BCQuality: Decide the master side before extending Shopify customer and item sync"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/table/30102
       title: table 30102 "Shpfy Shop"
@@ -193,6 +194,10 @@ See sample: [`decide-the-master-side-before-extending-shopify-customer-and-item-
 - [table 30105 "Shpfy Customer"](../../../../objects/table/30105.md) (possibly related: a code span names it)
 - [table 30106 "Shpfy Customer Address"](../../../../objects/table/30106.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

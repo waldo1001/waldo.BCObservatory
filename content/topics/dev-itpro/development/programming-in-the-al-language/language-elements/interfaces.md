@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:46.553Z"
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,7 +58,6 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/language-elements
   localizations: []
   videos:
-    - video/EurgqGU1jG0
     - video/H_PHi8pe53w
     - video/PHmFqehrPG4
   posts:
@@ -81,7 +80,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 3
+  video: 2
   blog: 5
   guideline: 0
 bc_forms: []
@@ -122,13 +121,12 @@ Interfaces in AL define syntactical contracts that codeunits implement, which su
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#98 Add P0 event and interface compatibility knowledge](../../../../../changes/bcquality/98.md) (code change): "Guidelines for extending published interfaces with versioned siblings and BC25+ extends syntax"
-- [Business Central v29: Using AL Interfaces with Default Method Support](../../../../../posts/aardvarklabs-blog/4116.md) (community post): "interfaces to provide complete procedure implementations that codeunits may override"
+- [Business Central v29: Using AL Interfaces with Default Method Support](../../../../../posts/aardvarklabs-blog/4116.md) (community post): "default interface methods in AL, allowing interfaces to provide complete procedure implementations"
 - [Another Look at App Integration in Business Central – Part 2](../../../../../posts/jpearson-blog/1419.md) (community post): "Apps can integrate without direct dependencies by implementing interfaces"
 - [Docs: What’s new in BC 29 for developers and admins](../../../../../posts/nataliekarolak-com/4179.md) (community post): "interface default implementations allow adding functionality to published interfaces"
 - [Evolve AL Interfaces with Default Implementations in Business Central 29.0](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-8721347757329141815--e497e421dc.md) (community post): "Interfaces can now provide default method bodies"
 - [Business Central 2026 release wave 2 (BC29): Evolve AL interfaces with default implementations (Default interface method implementations)](../../../../../posts/yzhums-com/76547.md) (community post): "Interfaces can now have method bodies serving as default implementations"
-- [20260504 - Super fast tests covering 100% of your code](../../../../../videos/EurgqGU1jG0.md) (video): "Interfaces; Context interfaces pattern; Environment interfaces; Interface pattern"
 - [Business Central 29 0 Default Implementations in AL Interfaces](../../../../../videos/H_PHi8pe53w.md) (video): "Default implementation for AL interfaces; Required pending attribute"
-- [What's New: AL - Interfaces (2024 release wave 2)](../../../../../videos/PHmFqehrPG4.md) (video): "Interface Extension; Type Checking with Is Operator for Interfaces; Interface Casting with As Operator"
+- [What's New: AL - Interfaces (2024 release wave 2)](../../../../../videos/PHmFqehrPG4.md) (video): "interfaces; extensibility; interface extension; type checking; casting"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

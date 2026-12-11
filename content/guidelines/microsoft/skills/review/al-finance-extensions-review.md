@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:18:32.312Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8ab97320aeb4d33e075aaa2b5905b585839beaf8
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/299
   related:
     - to: object/codeunit/13
       title: codeunit 13 "Gen. Jnl.-Post Batch"
@@ -375,6 +376,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [table 221 "Gen. Jnl. Allocation"](../../../../objects/table/221.md) (possibly related: a code span names it)
 - [table 1701 "Deferral Header"](../../../../objects/table/1701.md) (possibly related: a code span names it)
 - [table 1702 "Deferral Line"](../../../../objects/table/1702.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md), 2026-12-08
 
 ---
 

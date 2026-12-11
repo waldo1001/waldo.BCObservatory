@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:15.797Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,7 +49,8 @@ links:
   topics:
     - topic/dev-itpro/development/extension-lifecycle
   localizations: []
-  videos: []
+  videos:
+    - video/W003w36Isto
   posts:
     - post/yzhums-com/65999
   guidelines: []
@@ -70,7 +71,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 0
+  video: 1
   blog: 1
   guideline: 0
 bc_forms: []
@@ -117,5 +118,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13207 Skip missing and removed tables when loading record sets](../../../../changes/bcapps/13207.md) (code change): "Record Set Management now gracefully skips table references that have been removed"
 - [#9635 Obsolete MLLM Payables Agent rollout scaffold](../../../../changes/bcapps/9635.md) (code change): "MLLM processing is now the permanent behavior for the Payables Agent feature"
 - [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../posts/yzhums-com/65999.md) (community post): "When objects are marked as ObsoleteState = Removed during version updates, associated permissions must be cleaned up"
+- [What's New: Reporting (For Developers) (2025 release wave 1)](../../../../videos/W003w36Isto.md) (video): "Obsoleting reports developer documentation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

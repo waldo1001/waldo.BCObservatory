@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14849",
+  "input_hash": "633049377b1a236ef177cd3abcfee3e9cb9df9e5598fbf0f8152eb8e21a5a34b",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:26.715Z",
+  "issues": [
+    "Summary, key points and flags match the description of the filter BLOB fix and cancel handling"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025443,
+    "changes_in_call": 6
+  }
+}

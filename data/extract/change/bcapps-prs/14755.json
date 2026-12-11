@@ -6,13 +6,13 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Purchase allocation tests for VAT-inclusive prices now calculate correctly by using VAT-exclusive amounts as allocation basis, matching global behavior and preventing double VAT charges.",
+  "summary": "Purchase allocation-account handling in the ES layer now uses the VAT-exclusive purchase line amount as the allocation basis for G/L lines, so VAT is no longer added twice when prices include VAT. This matches W1 behavior.",
   "key_points": [
-    "VAT-exclusive purchase amounts now used for allocation basis",
-    "Prevents VAT from being added twice during allocation",
-    "Aligns Spain behavior with global (W1) implementation",
-    "Regression test added verifying 119 including 19% VAT allocates 100 net",
-    "All four original tests now pass in Spain"
+    "ES used the VAT-inclusive Line Amount as allocation basis, so VAT was added twice",
+    "Now uses VAT-exclusive PurchaseLine.Amount, matching W1",
+    "Purchase Alloc. Acc. Mgt. changed in ES and W1 layers",
+    "Regression test verifies 119 including 19% VAT allocates 100 net",
+    "The four failing ES tests now pass"
   ],
   "change_kind": "fix",
   "behavior_change": true,

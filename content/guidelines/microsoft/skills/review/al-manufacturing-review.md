@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:12.985Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: adfbb6a30d93ec256004439aa9918eccf67bfcc0
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/table/5832
       title: table 5832 "Capacity Ledger Entry"
@@ -311,6 +312,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [table 910 "Posted Assembly Header"](../../../../objects/table/910.md) (possibly related: a code span names it)
 - [table 911 "Posted Assembly Line"](../../../../objects/table/911.md) (possibly related: a code span names it)
 - [report 99001015 "Calculate Subcontracts"](../../../../objects/report/99001015.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
 
 ---
 

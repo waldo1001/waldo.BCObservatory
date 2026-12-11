@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -42,7 +42,7 @@ links:
     - topic/dev-itpro/development/get-started
   localizations: []
   videos:
-    - video/urLsKPqOSbc
+    - video/4mD9R50V134
     - video/vcKHOR4p1MQ
   posts:
     - post/demiliani-com/13882
@@ -115,7 +115,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: using AL MCP Server from GitHub Copilot CLI.](../../../../posts/demiliani-com/13882.md) (community post): "AL MCP Server exposes AL development tools through the Model Context Protocol"
 - [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "MCP tooling grows, including an Admin Center API MCP server usable from VS Code"
 - [Microsoft Ships an AL MCP Server. So Why Did I Build My Own?](../../../../posts/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee.md) (community post): "Microsoft's AL MCP Server covers the writing half build, compile, publish, symbols"
-- [Exploring Rabbit Holes with AL Tool Graphs](../../../../videos/urLsKPqOSbc.md) (video): "AL Tool Graphs; AL tools; call graphs; code analysis"
+- [What's New: Smarter Pipelines (2025 release wave 2)](../../../../videos/4mD9R50V134.md) (video): "AL command line tool via dotnet tools"
 - [Microsoft presents: Looking ahead: the future of AL-Go and BCContainerHelper](../../../../videos/vcKHOR4p1MQ.md) (video): "AL-Go for GitHub; Workspace compilation; build hooks"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

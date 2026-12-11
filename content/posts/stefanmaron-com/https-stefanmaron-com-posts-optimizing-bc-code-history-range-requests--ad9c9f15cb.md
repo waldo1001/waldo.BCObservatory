@@ -20,7 +20,7 @@ review:
   at: "2026-10-08T01:56:40.475Z"
   flags: []
 generated:
-  at: "2026-11-10T00:14:28.203Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -81,7 +81,7 @@ preview:
   image_h: null
   site_name: Stefan Maron
   favicon: https://stefanmaron.com/icons/favicon-32x32.png
-  probed_at: "2026-11-10T00:49:35.713Z"
+  probed_at: "2026-12-11T01:02:48.484Z"
 ---
 
 # Optimizing BC Code History Downloads with HTTP Range Requests

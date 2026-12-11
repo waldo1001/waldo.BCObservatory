@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:16.108Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2286b2e5b7bde1924bade94055dbfa1e555fc628
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/295
   related:
     - to: object/table/7311
       title: table 7311 "Warehouse Journal Line"
@@ -357,6 +358,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [codeunit 7326 "Whse. Item Tracking FEFO"](../../../../objects/codeunit/7326.md) (possibly related: a code span names it)
 - [table 6502 "Item Tracking Code"](../../../../objects/table/6502.md) (possibly related: a code span names it)
 - [table 6505 "Lot No. Information"](../../../../objects/table/6505.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md), 2026-12-08
 
 ---
 

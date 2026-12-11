@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:59:00.937Z"
+  at: "2026-12-11T00:59:09.344Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7c19c87ec2bd7bf7acc60f8a33aaa71aaf6ccb19f8729eb7fd899c7da1ef7883
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Apps/W1/Subscription%20Billing/app/Usage%20Based%20Billing/Interfaces/UsageDataProcessing.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/Subscription%20Billing/app/Usage%20Based%20Billing/Interfaces/UsageDataProcessing.Interface.al
     title: src/Apps/W1/Subscription Billing/app/Usage Based Billing/Interfaces/UsageDataProcessing.Interface.al (releases/29.x)
     date: null
-    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
+    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "Usage Data Processing" in Subscription Billing (Microsoft.SubscriptionBilling). 11 public procedures. Introduced in BC29, still in BC30.
 
-Subscription Billing · Microsoft.SubscriptionBilling · BC29-30 · [source at df528c7e](https://github.com/microsoft/BCApps/blob/df528c7edb1f959e90e2135bf918a8c1a580e609/src/Apps/W1/Subscription%20Billing/app/Usage%20Based%20Billing/Interfaces/UsageDataProcessing.Interface.al) · facts from BC29
+Subscription Billing · Microsoft.SubscriptionBilling · BC29-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/Subscription%20Billing/app/Usage%20Based%20Billing/Interfaces/UsageDataProcessing.Interface.al) · facts from BC29
 
 ## Procedures
 

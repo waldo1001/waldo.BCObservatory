@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:01.659Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 81935287fd4e9667d27cb4831407b580c8edfd54
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/codeunit/900
       title: codeunit 900 "Assembly-Post"
@@ -150,6 +151,10 @@ See sample: [`carry-assembly-fields-through-assembly-posting.bad.al`](https://gi
 - [table 901 "Assembly Line"](../../../../objects/table/901.md) (possibly related: a code span names it)
 - [table 83 "Item Journal Line"](../../../../objects/table/83.md) (possibly related: a code span names it)
 - [table 32 "Item Ledger Entry"](../../../../objects/table/32.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
 
 ---
 

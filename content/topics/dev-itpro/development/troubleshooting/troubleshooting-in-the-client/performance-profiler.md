@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:35.052Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,6 +43,7 @@ links:
   localizations: []
   videos:
     - video/0qt0Zy9ZsRo
+    - video/1xdpUmeun-s
     - video/B8PLDeZ73Y4
     - video/M1S2_bgLd3Q
     - video/ZKq0hc04f-s
@@ -63,7 +64,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 4
+  video: 5
   blog: 4
   guideline: 0
 bc_forms: []
@@ -124,12 +125,13 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [SQL Statement in AL Profiles](../../../../../posts/duiliotacconi-com/1694.md) (community post): "SQL Statement collection in AL performance profiles available in Business Central 2025 Wave 2"
+- [SQL Statement in AL Profiles](../../../../../posts/duiliotacconi-com/1694.md) (community post): "SQL Statement collection in AL performance profiles allows developers to see which SQL queries run"
 - [Dynamics 365 Business Central: How to check whether the current page/report is standard or customized](../../../../../posts/yzhums-com/41471.md) (community post): "The AL profiler lists active apps and the call tree"
 - [Business Central 2025 wave 2 (BC27): View SQL call information in performance profiles](../../../../../posts/yzhums-com/67392.md) (community post): "Performance profiles now show the SQL calls made during profiling"
 - [Dynamics 365 Business Central Blog Series: Performance Profiler](../../../../../posts/yzhums-com/68765.md) (community post): "performance profiling tools in Dynamics 365 Business Central across multiple releases"
 - [What's New: Analyze Performance Issues with Scheduled Profiles (2024 release wave 2)](../../../../../videos/0qt0Zy9ZsRo.md) (video): "Analyze Performance Issues with Scheduled Profiles in-client profiler"
-- [Snapshot Debugging vs AL Profiler in Business Central — When to Use Each](../../../../../videos/B8PLDeZ73Y4.md) (video): "Snapshot Debugging vs AL Profiler in Business Central"
+- [Business Central Under the Hood episode 12: Evolving AL for Performance](../../../../../videos/1xdpUmeun-s.md) (video): "Sampling profiler tool"
+- [Snapshot Debugging vs AL Profiler in Business Central — When to Use Each](../../../../../videos/B8PLDeZ73Y4.md) (video): "Performance Profiler; Scheduled Profiler"
 - [What's New: Server and Database (2025 release wave 2)](../../../../../videos/M1S2_bgLd3Q.md) (video): "sql profiling; SQL call information in performance profiles"
 - [What's New: Capturing SQL Calls in Performance Profiles (2025 release wave 2)](../../../../../videos/ZKq0hc04f-s.md) (video): "performance profiling; sql calls; SQL call tracking in performance profiles"
 

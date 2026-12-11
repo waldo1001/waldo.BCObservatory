@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:05:57.495Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -339,11 +339,11 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/developing-reports/al-language-reference-reports
   localizations: []
   videos:
-    - video/eUkx_VCcyoU
+    - video/hn92Al_x-s8
     - video/M1S2_bgLd3Q
+    - video/W003w36Isto
   posts:
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5
     - post/nataliekarolak-com/3995
     - post/thinkaboutit-be/7181
     - post/thinkaboutit-be/8291
@@ -386,8 +386,8 @@ children:
 coverage:
   learn: 54
   code: 13
-  video: 2
-  blog: 15
+  video: 3
+  blog: 14
   guideline: 0
 bc_forms:
   - 21
@@ -487,22 +487,22 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#183 Add reporting review guidance and evaluation fixtures](../../../../changes/bcquality/183.md) (code change): "Nine reporting rules and guidance articles have been added to the BCQuality"
 - [#230 Knowledge: report layouts and dataset contract, query join and grouping defaults](../../../../changes/bcquality/230.md) (code change): "report layouts and dataset contract, query join and grouping defaults"
 - [BC Word Layout MCP 2.1.0: What changes when you print with a report theme?](../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81.md) (community post): "Theme colours like accent1 are slots that follow the selected report theme"
-- [Composite Layouts in Business Central 29.0: Brand One Report End to End](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5.md) (community post): "In AL, the Subtype, HeaderFooterPart and ThemePart properties configure this"
 - [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "new tooling covers index usage management, a Word Add-in (preview) for report layouts"
 - [Quick Tip: Deep Dive into Report Objects and Layouts @BC TechDays 2025](../../../../posts/thinkaboutit-be/7181.md) (community post): "Reports combine three layers: data dataset, presentation layout, and user input"
 - [Business Central 29: What’s New in the Word Add-in?](../../../../posts/thinkaboutit-be/8291.md) (community post): "reusable design components provide predefined formatting for addresses, field groups, amounts, signatures"
 - [Business Central 2025 wave 1 (BC26): Running objects in actions defaults to UI descriptors on target object](../../../../posts/yzhums-com/62513.md) (community post): "Reports now have a ToolTip property"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "demonstrates two approaches to save Business Central documents as Word attachments instead of PDF files"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../../posts/yzhums-com/65570.md) (community post): "barcode generation in reports, barcode scanning through AL code, printing barcodes from production orders"
-- [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../posts/yzhums-com/69019.md) (community post): "OnPreRendering trigger enables developers to add PDF password protection"
+- [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../posts/yzhums-com/69019.md) (community post): "OnPreRendering report trigger enables developers to add PDF password protection"
 - [Dynamics 365 Business Central: How to add Notes (System Parts) from FactBox to a report](../../../../posts/yzhums-com/69896.md) (community post): "retrieve Notes stored in the Record Link system table and display them in Business Central reports"
 - [Dynamics 365 Business Central: Adding comments to Factbox/Report (Displaying Comments in a FactBox/Report)](../../../../posts/yzhums-com/70137.md) (community post): "display sales comment lines directly as dataitems linked to the header in printed reports"
 - [Dynamics 365 Business Central Blog Series: Report Extension Examples & Use Cases](../../../../posts/yzhums-com/70354.md) (community post): "report extensions in Business Central covering the ReportExtension object"
 - [Dynamics 365 Business Central: How to run a Report in Preview Mode without the Request Page (Hide Request Page)](../../../../posts/yzhums-com/70415.md) (community post): "preview a Business Central report without showing the request page"
 - [Dynamics 365 Business Central: Don’t Forget the Layout! Essential Steps for Publishing Report Extensions](../../../../posts/yzhums-com/74638.md) (community post): "Report extensions let you extend existing reports by adding columns, data items, triggers"
 - [Business Central 2026 release wave 2 (BC29): Use cross-platform report layout paths (forward slashes or backslashes)](../../../../posts/yzhums-com/76319.md) (community post): "Report layout and analysis view paths to use either forward or backward slashes"
-- [What's New: AL Language (2025 release wave 1)](../../../../videos/eUkx_VCcyoU.md) (video): "reports; strings; json; yaml; testing; Report Tooltips; Excel Layout"
+- [What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)](../../../../videos/hn92Al_x-s8.md) (video): "report layouts; word documents; excel reports; metadata; named formulas"
 - [What's New: Server and Database (2025 release wave 2)](../../../../videos/M1S2_bgLd3Q.md) (video): "document reporting; pdf accessibility; tooltips on report data"
+- [What's New: Reporting (For Developers) (2025 release wave 1)](../../../../videos/W003w36Isto.md) (video): "Obsolete report layouts using AL; Word layout date/time hierarchy"
 
 ## Business Central pages and reports
 

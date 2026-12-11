@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/13737",
+  "input_hash": "1fdcc2c80856efa6d3fbde0fb52e5fa921e741c12ff6973a36f755bd0683b14e",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:15.361Z",
+  "issues": [
+    "Summary and key points match the description and changed files.",
+    "The interface file gains 12 lines, which could affect implementers. But the description says public signatures are kept and legacy providers are preserved, so breaking=false stands on the given evidence."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.04007,
+    "changes_in_call": 2
+  }
+}

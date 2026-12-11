@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/demiliani-com/17821",
+  "input_hash": "0179fde0849310363a5c79974c0045d1bf5dc1dceb8144da6f9665f3a5d7cef3",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:01.912Z",
+  "issues": [
+    "The summary and key points match the post. They cover the code injection flaw, why Business Central web servers are still exposed through the required ASP.NET 4.x feature, the higher risk for NAV 2017 and earlier, the need to rebuild Docker containers, and the steps for patching and checking logs.",
+    "Quote 1 hyphenates a compound that the post leaves unhyphenated. Otherwise it is word for word, so it stays.",
+    "Quote 2 cuts off the end of the post's sentence. What remains is faithful.",
+    "Listing development as a system is only weakly supported, through the Docker dev and test containers. It is acceptable.",
+    "Every version and feature listed has support in the post."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.068272,
+    "posts_in_call": 1
+  }
+}

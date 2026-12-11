@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:20:55.626Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: b6f4db468fe28d8e83730be86bfb1b28b396d4f1
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/table/30118
       title: table 30118 "Shpfy Order Header"
@@ -269,6 +270,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [codeunit 30177 "Shpfy Product Events"](../../../../objects/codeunit/30177.md) (possibly related: a code span names it)
 - [codeunit 30115 "Shpfy Customer Events"](../../../../objects/codeunit/30115.md) (possibly related: a code span names it)
 - [table 30105 "Shpfy Customer"](../../../../objects/table/30105.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
 
 ---
 

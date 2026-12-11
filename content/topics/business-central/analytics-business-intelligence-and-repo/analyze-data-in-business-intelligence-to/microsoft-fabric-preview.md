@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.109Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,14 +74,12 @@ links:
     - topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to
   localizations: []
   videos:
-    - video/7lxkboRGw28
     - video/kOCiyVql0go
   posts:
     - post/bertverbeek-nl/1173
     - post/demiliani-com/15981
     - post/thinkaboutit-be/8229
     - post/waldo-be/318707
-    - post/yzhums-com/77184
   guidelines: []
   changes:
     - change/bcapps/10348
@@ -97,8 +95,8 @@ children: []
 coverage:
   learn: 5
   code: 8
-  video: 2
-  blog: 5
+  video: 1
+  blog: 4
   guideline: 0
 bc_forms:
   - 48508
@@ -193,12 +191,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12189 Removing the restriction of deploying Power BI reports only to evaluation companies](../../../../changes/bcapps/12189.md) (code change): "Power BI report deployment now works with regular companies, not just evaluation companies"
 - [#12242 29.x: Removing the restriction of deploying Power BI reports only to evaluation companies](../../../../changes/bcapps/12242.md) (code change): "Power BI report deployment is no longer limited to evaluation companies"
 - [Late Payment prediction in Fabric instead of BC](../../../../posts/bertverbeek-nl/1173.md) (community post): "Building a late payment prediction model in Microsoft Fabric using AutoML"
-- [Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.](../../../../posts/demiliani-com/15981.md) (community post): "data mirroring for Dynamics 365 Business Central to Microsoft Fabric"
+- [Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.](../../../../posts/demiliani-com/15981.md) (community post): "Data mirroring for Dynamics 365 Business Central to Microsoft Fabric, enabling customers to replicate"
 - [Business Central Data Mirroring to Microsoft Fabric Is Coming](../../../../posts/thinkaboutit-be/8229.md) (community post): "synchronizes selected tables and companies to Fabric's OneLake for analytics consumption"
-- [Business Central data in Fabric: the way it should be](../../../../posts/waldo-be/318707.md) (community post): "native data mirroring to Microsoft Fabric, allowing users to replicate"
-- [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../../../../posts/yzhums-com/77184.md) (community post): "data mirroring to Microsoft Fabric, enabling organizations to synchronize selected companies"
-- [20261109 - Not a Developer No Problem! Deploy & Embed Power BI Apps in Business Central](../../../../videos/7lxkboRGw28.md) (video): "Business Central mirroring to Fabric; Fabric mirrored database setup; Multi-company reporting"
-- [Introducing: Business Central Integration with Microsoft Fabric (2026 release wave 2)](../../../../videos/kOCiyVql0go.md) (video): "Microsoft Fabric integration; Mirror database in OneLake; Multi-company Power BI apps"
+- [Business Central data in Fabric: the way it should be](../../../../posts/waldo-be/318707.md) (community post): "native data mirroring to Microsoft Fabric allowing users to replicate"
+- [Introducing: Business Central Integration with Microsoft Fabric (2026 release wave 2)](../../../../videos/kOCiyVql0go.md) (video): "Business Central Fabric mirroring; Mirror database in OneLake; Multi-company Power BI apps"
 
 ## Business Central pages and reports
 

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcquality-prs/294",
+  "input_hash": "b0f6c0aefd3e454ebe62c1e40f1ba7a5cb687e7dce8b6f29e1ce9085e3ad2ea9",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:24.412Z",
+  "issues": [
+    "Matches the files: service, Shopify and subscription billing articles, three new review leaves, fixtures, and a posting-hook reference under sales-purchase."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.033688,
+    "changes_in_call": 6
+  }
+}

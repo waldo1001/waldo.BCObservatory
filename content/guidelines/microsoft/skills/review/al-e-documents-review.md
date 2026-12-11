@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:18:14.060Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 06ecb3b59e8eff54f515671794442cc09a80b239
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/298
   related:
     - to: object/page/6122
       title: page 6122 "E-Documents"
@@ -298,6 +299,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [table 6100 "E-Document Purchase Header"](../../../../objects/table/6100.md) (possibly related: a code span names it)
 - [table 6101 "E-Document Purchase Line"](../../../../objects/table/6101.md) (possibly related: a code span names it)
 - [interface "E-Document Integration"](../../../../objects/interface/e-document-integration.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
 
 ---
 

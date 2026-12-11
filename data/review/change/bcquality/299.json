@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcquality-prs/299",
+  "input_hash": "46d36e4fd52186b09518f975d276b64f1341d0952451d2fe6f73e39d9d30aed4",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:24.412Z",
+  "issues": [
+    "The count of 16 finance-extensions articles matches the listed files. The topics match the description and file names."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.033688,
+    "changes_in_call": 6
+  }
+}

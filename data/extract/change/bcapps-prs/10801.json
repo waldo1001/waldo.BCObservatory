@@ -6,13 +6,12 @@
   "systems_joined": [
     "sales"
   ],
-  "summary": "SetParameter and SetUsageBasedParameters procedures on Extend Contract page are changed from internal to public access, allowing dependent apps to call the page.",
+  "summary": "The SetParameters and SetUsageBasedParameters procedures on the Extend Contract page in Subscription Billing are no longer internal, so dependent apps such as custom usage data connectors can call the page.",
   "key_points": [
-    "Two internal procedures made externally accessible",
-    "Enables custom usage data connectors to call the page",
-    "Subscription Billing functionality unchanged",
-    "No posting, amount, or billing logic modified",
-    "Enables extensibility for dependent apps"
+    "SetParameters and SetUsageBasedParameters no longer marked internal",
+    "Enables custom usage data connectors to call the Extend Contract page",
+    "Only visibility changed; Subscription Billing logic is unchanged",
+    "No posting, amount, or billing logic modified"
   ],
   "change_kind": "feature",
   "behavior_change": false,

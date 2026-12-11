@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -112,6 +112,7 @@ links:
   videos:
     - video/6dEZQlmBlyI
     - video/jqVt0hYDfz0
+    - video/mnxOSl1Y9PI
   posts: []
   guidelines: []
 learn_toc_path:
@@ -123,7 +124,7 @@ children: []
 coverage:
   learn: 7
   code: 28
-  video: 2
+  video: 3
   blog: 0
   guideline: 0
 bc_forms:
@@ -202,6 +203,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Use Data from a Report inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../../videos/6dEZQlmBlyI.md) (video): "Report Region in Advanced Spreadsheets; Query Region; Chart Creation"
 - [What's Cooking in Business Central: Delivering Analysis Views in AL Extensions](../../../videos/jqVt0hYDfz0.md) (video): "Delivering Analysis Views in AL Extensions. Topics: analysis views; al extensions"
+- [What's New: Key Updates in our Learning Content (documentation) For Developers (2024 release wave 1)](../../../videos/mnxOSl1Y9PI.md) (video): "data analytics; reporting; error handling; troubleshooting; background processing"
 
 ## Business Central pages and reports
 

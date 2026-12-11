@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.179Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -60,8 +60,7 @@ links:
     - topic/business-central/get-started/get-productive-in-business-central/change-the-look-of-externally-facing-doc
   localizations: []
   videos: []
-  posts:
-    - post/yzhums-com/77038
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/12772
@@ -79,7 +78,7 @@ coverage:
   learn: 4
   code: 2
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 9650
@@ -124,7 +123,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12772 Bug 654042: [DocumentReporting] Exporting Word layout themes uses the wrong file extension](../../../../../changes/bcapps/12772.md) (code change): "Word theme layouts are now exported with the dotx file extension"
 - [#13959 Bug 654031: Partner feedback: Mark "Custom Report Layouts" page caption with '(Obsoleted)' and also add a notification OnOpen](../../../../../changes/bcapps/13959.md) (code change): "marking its caption with '(Obsoleted)' and displaying a notification"
 - [#13965 Bug 658846: [29.x]Partner feedback: Mark "Custom Report Layouts" page caption with '(Obsoleted)' and also add a notification OnOpen](../../../../../changes/bcapps/13965.md) (code change): "Mark "Custom Report Layouts" page caption with '(Obsoleted)'"
-- [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../../posts/yzhums-com/77038.md) (community post): "This legacy feature from Dynamics NAV was already obsolete but retained"
 
 ## Business Central pages and reports
 

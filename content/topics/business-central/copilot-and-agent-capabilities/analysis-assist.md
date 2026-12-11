@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,6 +70,8 @@ links:
     - video/GbMjcJurkFE
     - video/mHrY_OI0qNo
     - video/ofq4OBTuPvE
+    - video/Rh1AFX9A1x4
+    - video/SHOAw9GehdI
   posts:
     - post/yzhums-com/68492
   guidelines: []
@@ -82,7 +84,7 @@ children: []
 coverage:
   learn: 2
   code: 24
-  video: 4
+  video: 6
   blog: 1
   guideline: 0
 bc_forms:
@@ -152,6 +154,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Analysis Assist with Copilot (2024 release wave 2)](../../../videos/GbMjcJurkFE.md) (video): "Analysis assist; copilot; prompt guides; analysis tabs; data insights"
 - [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "AI-Powered Analysis with Copilot; analysis assist; natural language"
 - [AI-Powered Analysis with Copilot in Dynamics 365 Business Central (2024)](../../../videos/ofq4OBTuPvE.md) (video): "AI-Powered Analysis with Copilot; data exploration; insights; trends and outliers"
+- [What's New: Data Analysis (2025 release wave 1)](../../../videos/Rh1AFX9A1x4.md) (video): "Add columns from related tables in analysis mode; Open analysis mode data in Excel; Copilot analysis assist"
+- [What's New: Data Analysis (2025 release wave 2)](../../../videos/SHOAw9GehdI.md) (video): "Analysis Assist Copilot; Add Columns from Related Tables; Data Analysis Feature"
 
 ## Business Central pages and reports
 

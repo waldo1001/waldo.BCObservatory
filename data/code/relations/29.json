@@ -2,10 +2,10 @@
   "inputs": [
     7,
     [
-      "df528c7edb1f959e90e2135bf918a8c1a580e609",
+      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
       "5",
       9478,
-      "df528c7edb1f959e90e2135bf918a8c1a580e609",
+      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
       "5",
       7095
     ]
@@ -196993,7 +196993,13 @@
       "OnPostItemChargePerTransferOnAfterInitPurchLine2": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20536",
+            "proc": "BlockItemChargeOnWIPTransferRcptLine",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnPostItemChargePerTransferOnBeforePostItemJnlLine": {
         "kind": "integration",
@@ -219259,7 +219265,13 @@
       "OnGetTransferReceiptLinesOnActionOnAfterItemChargeAssgntPurchSetFilters": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20536",
+            "proc": "ExcludeWIPLinesOnGetTransferReceiptLines",
+            "app": "Subcontracting"
+          }
+        ]
       }
     },
     "page/5806": {
@@ -284893,7 +284905,7 @@
     }
   },
   "dead_events": {
-    "count": 22512
+    "count": 22510
   },
   "unresolved": [
     {
@@ -295187,9 +295199,9 @@
     "drilldown_page": 526,
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 78,
-    "subscribes": 5206,
+    "subscribes": 5208,
     "edges": 20722,
     "published_events": 26352,
-    "dead_events": 22512
+    "dead_events": 22510
   }
 }

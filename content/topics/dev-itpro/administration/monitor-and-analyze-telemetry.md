@@ -12,7 +12,7 @@ review:
   at: "2026-12-04T01:08:30.434Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -316,6 +316,7 @@ links:
     - topic/dev-itpro/administration/monitor-and-analyze-telemetry/telemetry-by-area
   localizations: []
   videos:
+    - video/7rIHz0zrgWU
     - video/BOY2442wHSc
     - video/F_pssS0FtUc
     - video/hS8yWS3bxWE
@@ -352,7 +353,7 @@ children:
 coverage:
   learn: 70
   code: 0
-  video: 11
+  video: 12
   blog: 10
   guideline: 0
 bc_forms: []
@@ -477,7 +478,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Telemetry Buddy – 84 commits later..](../../../posts/waldo-be/318423.md) (community post): "production-ready tool for analyzing Business Central telemetry"
 - [I built the tool .. but forgot the skill..](../../../posts/waldo-be/318571.md) (community post): "BC Telemetry Buddy amplifies the quality of the input, so vague questions get vague but confident answers"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../posts/yzhums-com/63913.md) (community post): "Tracking who created environments, companies, and records in Business Central can be done through telemetry"
-- [Connect Power BI Telemetry Apps to Read your Business Central Telemetry Data (2023)](../../../videos/BOY2442wHSc.md) (video): "power bi; telemetry; application insights; data connection"
+- [What's New: Telemetry (2023 release wave 2)](../../../videos/7rIHz0zrgWU.md) (video): "telemetry; performance analysis; ai insights; error troubleshooting"
+- [Connect Power BI Telemetry Apps to Read your Business Central Telemetry Data (2023)](../../../videos/BOY2442wHSc.md) (video): "Power BI Telemetry Apps for Business Central; Data Connection Configuration"
 - [Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data](../../../videos/F_pssS0FtUc.md) (video): "telemetry data; usage analytics; power bi reporting"
 - [What's New: Telemetry (2025 release wave 1)](../../../videos/hS8yWS3bxWE.md) (video): "Financial Reporting Usage Telemetry; Financial Reporting Definition Changes Telemetry"
 - [Enable Telemetry in Online Business Central Environments](../../../videos/j5XkX9mv6H8.md) (video): "Application Insights telemetry integration; Connection string configuration"

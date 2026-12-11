@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:20:52.548Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ea1b11cf24a1be436e6ead0f66ecc082e0cb52db
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/table/5907
       title: table 5907 "Service Ledger Entry"
@@ -281,6 +282,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [codeunit 22 "Item Jnl.-Post Line"](../../../../objects/codeunit/22.md) (possibly related: a code span names it)
 - [table 32 "Item Ledger Entry"](../../../../objects/table/32.md) (possibly related: a code span names it)
 - [table 5900 "Service Header"](../../../../objects/table/5900.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
 
 ---
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.202Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,6 +63,7 @@ links:
   videos:
     - video/1ft4o9lQzsU
     - video/6zj34hjbpGU
+    - video/XLUAuUWtJDw
   posts:
     - post/aardvarklabs-blog/1824
     - post/yzhums-com/69812
@@ -77,7 +78,7 @@ children: []
 coverage:
   learn: 4
   code: 3
-  video: 2
+  video: 3
   blog: 2
   guideline: 0
 bc_forms:
@@ -125,9 +126,10 @@ Start with the page on viewing and editing data in Excel for everyday use. Go to
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Step-by-Step Guide to Excel Reporting in Business Central](../../../../posts/aardvarklabs-blog/1824.md) (community post): "uploading the customized layout back to Business Central"
-- [Dynamics 365 Business Central: How to view excel reports (Excel Layout) directly from the web without downloading files (Excel Online)](../../../../posts/yzhums-com/69812.md) (community post): "Use OneDrive for system features is turned on in the OneDrive Setup"
-- [20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting](../../../../videos/1ft4o9lQzsU.md) (video): "OneDrive integration for Excel reports; Excel report layout testing"
+- [Dynamics 365 Business Central: How to view excel reports (Excel Layout) directly from the web without downloading files (Excel Online)](../../../../posts/yzhums-com/69812.md) (community post): "Excel layouts copied to OneDrive and shown in the browser"
+- [20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting](../../../../videos/1ft4o9lQzsU.md) (video): "OneDrive integration for Excel reports; Office 365 collaboration"
 - [How Business Central Integrates with Microsoft Excel (2025)](../../../../videos/6zj34hjbpGU.md) (video): "Export data to Excel; Open or Edit in Excel option; Pivot table creation"
+- [What's new in Document Reporting: Word add-in (2026 release wave 2)](../../../../videos/XLUAuUWtJDw.md) (video): "Word add-in; document reporting; table builder; design blocks"
 
 ## Business Central pages and reports
 

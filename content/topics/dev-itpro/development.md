@@ -12,7 +12,7 @@ review:
   at: "2026-12-10T01:08:24.583Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -395,11 +395,12 @@ links:
     - topic/dev-itpro/development/extension-lifecycle
     - topic/dev-itpro/development/troubleshooting
   localizations: []
-  videos:
-    - video/mnxOSl1Y9PI
+  videos: []
   posts:
     - post/aardvarklabs-blog/4177
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570
+    - post/gerardorenteria-blog/14585
+    - post/gerardorenteria-blog/1968
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d
     - post/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c
   guidelines: []
@@ -437,8 +438,8 @@ children:
 coverage:
   learn: 522
   code: 78
-  video: 1
-  blog: 4
+  video: 0
+  blog: 6
   guideline: 0
 bc_forms:
   - 16
@@ -599,9 +600,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#87 Fix knowledge corpus integrity issues](../../changes/bcquality/87.md) (code change): "Dead knowledge and sample references in skill documentation were replaced with canonical current articles"
 - [Building the AL Exploration Tool I Always Wanted](../../posts/aardvarklabs-blog/4177.md) (community post): "A developer shares how they built a VS Code extension for exploring AL codebases visually"
 - [Weekly Review: Business Central AL Development – June 28–July 4, 2026](../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570.md) (community post): "This weekly review curates Business Central AL development posts"
+- [New Application Ideas of Dynamics 365 Business Central (2026 MAR)](../../posts/gerardorenteria-blog/14585.md) (community post): "Development ideas include native AL support for SQL READPAST"
+- [Visual Studio Code – versions](../../posts/gerardorenteria-blog/1968.md) (community post): "visual studio code; agents; copilot; ai development; editor"
 - [BC Friday Tips #62 VS Code AL Themes](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d.md) (community post): "The AL Language extension in VS Code includes built-in themes called Business Central Light and Business Central Dark"
 - [AL Pocket Tools](../../posts/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c.md) (community post): "provides utilities for Dynamics 365 Business Central developers"
-- [What's New: Key Updates in our Learning Content (documentation) For Developers (2024 release wave 1)](../../videos/mnxOSl1Y9PI.md) (video): "Key Updates in our Learning Content documentation For Developers 2024 release wave 1"
 
 ## Business Central pages and reports
 

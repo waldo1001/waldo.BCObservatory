@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:38.147Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,7 +82,8 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/developing-reports
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/69019
   guidelines: []
   changes:
     - change/bcquality/183
@@ -99,7 +100,7 @@ coverage:
   learn: 7
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: d16d28c5aab1a326b93bc04eaa396b88a50db7cbbe6dc7f16de727aa757cb6ca
@@ -152,5 +153,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#183 Add reporting review guidance and evaluation fixtures](../../../../../changes/bcquality/183.md) (code change): "covering report variable clearing, CurrReport control flow, report extensions"
 - [#255 Correct CurrReport.Skip guidance and retire false fixture expectations](../../../../../changes/bcquality/255.md) (code change): "statements after CurrReport.Skip() keep running in the same OnAfterGetRecord trigger"
+- [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../../posts/yzhums-com/69019.md) (community post): "OnPreRendering trigger runs after the report dataset is finalized but before rendering"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

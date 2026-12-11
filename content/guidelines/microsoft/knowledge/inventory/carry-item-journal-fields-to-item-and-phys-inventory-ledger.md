@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 773d10124fbbd3b96889f5435284f6c7c1090fd9
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/inventory/carry-item-journal-fields-to-item-and-phys-inventory-ledger.md
     title: "microsoft/BCQuality: Carry item journal fields to item and physical inventory ledger entries"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/295
   related:
     - to: object/codeunit/22
       title: codeunit 22 "Item Jnl.-Post Line"
@@ -131,6 +132,10 @@ See sample: [`carry-item-journal-fields-to-item-and-phys-inventory-ledger.bad.al
 - [table 32 "Item Ledger Entry"](../../../../objects/table/32.md) (possibly related: a code span names it)
 - [table 281 "Phys. Inventory Ledger Entry"](../../../../objects/table/281.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

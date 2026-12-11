@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.817Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -369,7 +369,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Run multiple financial reports and get a single PDF output (Combines multiple Financial Reports into a single PDF)](../../../../../posts/yzhums-com/75984.md) (community post): "Financial Report Packages consolidate multiple financial reports into one PDF document"
 - [Business Central 2026 release wave 2 (BC29): Financial report changes are now always logged](../../../../../posts/yzhums-com/76076.md) (community post): "Financial report changes in Business Central 2026 release wave 2 are now automatically logged in the change log"
 - [What's Cooking in Business Central: Sneak Peek into New Financial Reporting Enhancements (part 1)](../../../../../videos/adsSh_dm9BY.md) (video): "financial reporting; report definitions; internal description"
-- [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../../videos/b54ehH4AlFA.md) (video): "telemetry; financial reporting; application insights; row definitions"
+- [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../../videos/b54ehH4AlFA.md) (video): "telemetry; financial reporting; application insights; row definitions; column definitions"
 - [What's New: Financial Analytics (2025 release wave 2)](../../../../../videos/Fs90uUdWi0M.md) (video): "Dynamic date headers in financial reporting; Additional reporting currency support"
 - [What’s New: Financial Reporting (for Administrators) (2025 release wave 1)](../../../../../videos/Oxfai-_UnTI.md) (video): "financial reporting; telemetry; audit; change log; permissions; financial report definitions"
 - [What's new: Enhanced Financial Reporting (2026 release wave 2)](../../../../../videos/qj0VHB2Pmvc.md) (video): "financial reporting; chart of accounts; account categories; row definitions"

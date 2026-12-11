@@ -1,0 +1,25 @@
+{
+  "item_id": "change/al-go-prs/2500",
+  "input_hash": "d8d8410bdd2f40705a0a07045a7a1b834b888a84e4a2262fd3fe67257c1556b5",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-11T01:06:23.960Z",
+  "issues": [
+    "'Improved plugin support' and 'bug fixes in BCQuality 1.11' are not stated in the description.",
+    "The default version used when none is configured changes, so behavior_change should be true."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "kind other",
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019741,
+    "changes_in_call": 6
+  }
+}

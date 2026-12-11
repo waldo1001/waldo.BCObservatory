@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:10.067Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -41,7 +41,8 @@ links:
   topics:
     - topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices
   localizations: []
-  videos: []
+  videos:
+    - video/JI5KlMxrtoA
   posts:
     - post/aardvarklabs-blog/2953
     - post/yzhums-com/64057
@@ -67,7 +68,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 0
+  video: 1
   blog: 3
   guideline: 0
 bc_forms: []
@@ -120,5 +121,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How to Use External APIs in Business Central](../../../../../posts/aardvarklabs-blog/2953.md) (community post): "Business Central shows a security prompt when extensions attempt to access external services"
 - [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../../posts/yzhums-com/64057.md) (community post): "protect sensitive values from exposure"
 - [Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)](../../../../../posts/yzhums-com/67761.md) (community post): "conceal sensitive text field values by default with a toggle"
+- [How Good Can AL Code Get? — A Live ISO 5055 Review](../../../../../videos/JI5KlMxrtoA.md) (video): "Security; CWE 732 Permission Assignment Mapping; Isolated Storage Encryption"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

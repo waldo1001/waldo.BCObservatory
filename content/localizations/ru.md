@@ -14,17 +14,17 @@ review:
   at: "2026-10-28T10:39:30.925Z"
   flags: []
 generated:
-  at: "2026-12-10T00:59:00.937Z"
+  at: "2026-12-11T00:59:09.344Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 3abc13559f026c6be6d7132abb55004888393c03c0a6054e61f370cd591f8d3b
+  input_hash: cfc8de5e326049e03dedcac2cee928a8b23b5d93737ef6915144b836ce411a2b
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-ru
     date: null
-    commit: df528c7edb1f959e90e2135bf918a8c1a580e609
+    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
     t: null
     quote: null
 links:

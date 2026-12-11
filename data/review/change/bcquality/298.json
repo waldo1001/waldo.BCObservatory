@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcquality-prs/298",
+  "input_hash": "6de786bef34b149eb42c83e88d82dfe8372fe965579d024344c6354d06cff5b2",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:24.412Z",
+  "issues": [
+    "The summary and key points match the description and files: config packages, attachments, e-documents, notifications, external business events, data exchange definitions, and a new e-documents review leaf."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.033688,
+    "changes_in_call": 6
+  }
+}

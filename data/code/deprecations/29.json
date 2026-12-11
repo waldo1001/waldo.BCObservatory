@@ -2,13 +2,13 @@
   "inputs": [
     7,
     [
-      "df528c7edb1f959e90e2135bf918a8c1a580e609",
+      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
       "5",
       9478
     ]
   ],
   "major": "29",
-  "count": 1251,
+  "count": 1252,
   "by_tag": {
     "untagged": 331,
     "23.0": 1,
@@ -21,7 +21,7 @@
     "28.0": 146,
     "29.0": 75,
     "29.1": 2,
-    "30.0": 1
+    "30.0": 2
   },
   "items": [
     {
@@ -15963,6 +15963,19 @@
         "CLEAN29"
       ],
       "clean_version": "29"
+    },
+    {
+      "key": "page/8377",
+      "object": "MCP Billing Confirmation",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by the billing notice on the MCP configuration card.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
     },
     {
       "key": "table/18",

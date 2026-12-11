@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:49.911Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8ebe4148589da42223d0470b5a4920bb1dddba5f
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/profile/subscription-billing
       title: profile "Subscription Billing"
@@ -197,6 +198,10 @@ See sample: [`carry-usage-data-values-to-contract-invoices-through-usage-data-bi
 - [table 8006 "Usage Data Billing"](../../../../objects/table/8006.md) (possibly related: a code span names it)
 - [codeunit 8060 "Create Billing Documents"](../../../../objects/codeunit/8060.md) (possibly related: a code span names it)
 - [table 1225 "Data Exch. Field Mapping"](../../../../objects/table/1225.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
 
 ---
 

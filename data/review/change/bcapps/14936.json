@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14936",
+  "input_hash": "1d344d747360c906e2477d89ff7de037894d7e561282da0a4a613040aae40d9e",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-11T01:06:26.715Z",
+  "issues": [
+    "Confirmation page is kept as pending obsolete behind CLEAN30, not removed or fully obsoleted; reworded key point",
+    "Lines removed from public MCP Config codeunit are not shown, so breaking cannot be confirmed; kept false"
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025443,
+    "changes_in_call": 6
+  }
+}

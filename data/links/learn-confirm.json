@@ -391,16 +391,12 @@
     },
     "change/bcapps/10080": {
       "kind": "change",
-      "hash": "79d010349ebda34cdedc0d5d3c4e233d5f51074d466461e9b3cae8d59f04bd59",
-      "at": "2026-10-28T10:51:15.935Z",
+      "hash": "4528b8675a9e76bf8658b3190701646a1dfb649fcd7ba58dfcceeb0570e54ee1",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000789",
-          "reason": "Subcontractor Dispatch List report is the feature directly mentioned in this bug fix."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-setup",
-          "reason": "Documents work center setup for subcontracting operations and configurations."
+          "reason": "Documents the Subcontractor Dispatch List report that this change forwards from 28.x"
         }
       ]
     },
@@ -521,12 +517,12 @@
     },
     "change/bcapps/10098": {
       "kind": "change",
-      "hash": "33c589110cc65f07f385f4055cd0b0b57ecc056ed41437b7ca1d96fc3934e1ff",
-      "at": "2026-11-10T00:53:57.682Z",
+      "hash": "124ed1ecca1ba3d3473afc6aa417a4c9737b5ffe2a1081cadcc4d8d7677de4b1",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-general-journal-post-line-overview",
-          "reason": "Documents General Journal Post Line codeunit that handles VAT posting logic."
+          "reason": "Documents Codeunit 12 Gen. Jnl.-Post Line posting architecture affected by VAT tests"
         }
       ]
     },
@@ -1462,12 +1458,16 @@
     },
     "change/bcapps/10294": {
       "kind": "change",
-      "hash": "03421397c8e86cccf288e9b759f4763cfdbc8ce10c1ee077ed5d1dcee19608cb",
-      "at": "2026-12-08T01:03:10.816Z",
+      "hash": "15c750af4a1ec92c4941d5006f68380a05c4e75642da43634ddd0cadb5a3bf1f",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissions-on-database-objects",
-          "reason": "Documents permissions on objects and read access for Agent Task Message data"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-search-contacts-teams",
+          "reason": "Documents contact search in Teams feature that SOA Contact Search implements"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-development-toolkit-permissions",
+          "reason": "Documents agent permissions that were missing in contact search implementation"
         }
       ]
     },
@@ -2462,12 +2462,12 @@
     },
     "change/bcapps/10519": {
       "kind": "change",
-      "hash": "8d6792a9d9735b47d7afe8a4aa773de0f9eafa87528fd6fc2ac3a03d203b393e",
-      "at": "2026-12-04T01:05:50.452Z",
+      "hash": "25823a453b9eff5e0124bb0632b2109a96757427636e2d4a78404547031d5dc8",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-tasks",
-          "reason": "Documents creating and managing agent tasks programmatically, covering task lifecycle."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
+          "reason": "Documents agent capability activation that the SOA Setup page controls"
         }
       ]
     },
@@ -2521,16 +2521,12 @@
     },
     "change/bcapps/10528": {
       "kind": "change",
-      "hash": "6fecf47e69e7e745e01640223ae51bef7efa49eab54bc73c93cf419ac2a9e109",
-      "at": "2026-11-18T00:56:00.947Z",
+      "hash": "5db612656e18ba54c4e060c20e55b24987042b2a85fcc58546f18235a5d1263a",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/purchasing-how-to-combine-receipts",
-          "reason": "Documents combining receipts or PO lines on invoices, tracking receipt on invoice per line."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-to-track-document-lines",
-          "reason": "Documents tracking related documents including receipts and invoices per purchase order line."
+          "reason": "Documents Receipt on Invoice feature per purchase order line that this change tracks"
         }
       ]
     },
@@ -3196,6 +3192,17 @@
         }
       ]
     },
+    "change/bcapps/10801": {
+      "kind": "change",
+      "hash": "018625c1d2669d28052302ec5245564b1adb9ca67ec6ab7b8bf3eb96610d88d8",
+      "at": "2026-12-11T01:05:28.349Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/UBB/processing-usage-data/extend-contract",
+          "reason": "Documents Extend Contract page that this change makes extensible"
+        }
+      ]
+    },
     "change/bcapps/10807": {
       "kind": "change",
       "hash": "b41cda3e7fcb07191cb076b8eb160ea98048a6a3ab181061037fd1a977033411",
@@ -3741,12 +3748,12 @@
     },
     "change/bcapps/10991": {
       "kind": "change",
-      "hash": "aed3d0bf2432560a21a54c068d8d8de246ffdaf93cba7240d0b43f48045d0f27",
-      "at": "2026-12-10T01:05:02.858Z",
+      "hash": "be0d48be30286b2b38adb4b44140878e1ef42edb7282632feac2e33f6505f453",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/security/security-auditing",
-          "reason": "Documents security auditing and user permission changes in Business Central"
+          "reason": "Documents audit changes and permission issues related to financial report setup"
         }
       ]
     },
@@ -3884,12 +3891,16 @@
     },
     "change/bcapps/11040": {
       "kind": "change",
-      "hash": "1e9f787be8a337b2c056689407f255e056e7d63c2f24dc587082f02b80ff68a0",
-      "at": "2026-12-05T01:01:44.152Z",
+      "hash": "c57df5dbc09a6330a9073673fa7e3958da6f506b7a8e8eea6ab39142ecaba757",
+      "at": "2026-12-11T01:05:28.349Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-define-register",
-          "reason": "Documents agent implementation and registration interfaces, the archiving capability this change adds."
+          "reason": "Documents agent implementation and registration that IAgentArchiving interfaces support"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
+          "reason": "Documents Expense Agent configuration relevant to agent archiving implementation"
         }
       ]
     },
@@ -4179,12 +4190,12 @@
     },
     "change/bcapps/11150": {
       "kind": "change",
-      "hash": "dfe3196b9960acf012e52fda07cf5b7b374aeef7e47e3d1e75eaea77da5062e6",
-      "at": "2026-12-08T01:03:10.198Z",
+      "hash": "544d7860f3255466f178de6ea78189d5ffddfdb9d9055f055bc0947e31171efc",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/admin-responding-to-requests-about-personal-data",
-          "reason": "Documents data classification and handling of user personal data in base app objects."
+          "reason": "Data classification on user fields relates to responding to data subject requests and personal data handling."
         }
       ]
     },
@@ -4334,16 +4345,16 @@
     },
     "change/bcapps/11184": {
       "kind": "change",
-      "hash": "6bf2942d8a5278e2d77d2551a2381469463b38db20c7bdeb511a9f29198065bd",
-      "at": "2026-12-10T01:05:04.718Z",
+      "hash": "7fb206a4d3c8b61af1316ee4cf196343edece3f353f19f24966adffcd9eeec2f",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-setup-auditing",
-          "reason": "Audit changes to setup documents the change log tracking and financial report audit log functionality."
+          "reason": "Change log captures setup changes including user management and financial report audit log entries."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-financial-reporting-auditing",
-          "reason": "Auditing and financial reporting covers financial report changes and permission sets for audit log access."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/security/security-auditing",
+          "reason": "Security auditing tracks changes to critical Access Control and User tables during user management operations."
         }
       ]
     },
@@ -4360,16 +4371,12 @@
     },
     "change/bcapps/11204": {
       "kind": "change",
-      "hash": "717bcab3599298e17b0c877a264dd6731580f0e86ff60be6d2caba7b006791d4",
-      "at": "2026-12-08T01:03:11.257Z",
+      "hash": "5f8895d7d5872ab94cb5a30db60f40df81babd44c165a96384bea32b872d823f",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-build-capability-in-al",
-          "reason": "Build Copilot capability in AL explains Copilot Settings configuration including privacy behaviors."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/chat-with-copilot-legacy",
-          "reason": "Chat with Copilot documents Copilot interaction patterns and settings for evaluation companies."
+          "reason": "Copilot capability implementation with privacy notice behavior for evaluating AI features in Business Central."
         }
       ]
     },
@@ -6342,12 +6349,16 @@
     },
     "change/bcapps/11989": {
       "kind": "change",
-      "hash": "e4e48b5f658d2db9cf0419852a7672349d5e79da2851306a1ab0b2bfae2e2dc4",
-      "at": "2026-12-09T01:02:35.414Z",
+      "hash": "fe7c45b91d78ec7ccc0e32bb55ecc47096c6bac6be7d55065de0dd897c96e165",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/delegated-admin",
-          "reason": "Explains delegated admin access and their permissions in Business Central online environments."
+          "reason": "Effective permissions for delegated admins relates to delegated admin access and permission visibility."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissions-on-database-objects",
+          "reason": "Effective permissions page shows permissions assigned to users, roles, and delegated administrators."
         }
       ]
     },
@@ -6467,12 +6478,12 @@
     },
     "change/bcapps/12051": {
       "kind": "change",
-      "hash": "68a4fc37ed19a6eb343a6ab314bbede82e27c0865071a5c463a9d7fd17438cd3",
-      "at": "2026-12-03T01:06:24.839Z",
+      "hash": "bb30059003004efded55ee6cc6c2c7d094eb1cfe8b269542c3e17bf7fbfc8ab0",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-send-remittance-advice",
-          "reason": "Send Remittance Advice extension enables emailing remittance advice to vendors with document details."
+          "reason": "Remittance advice XML export and formatting for vendor payment notifications via PEPPOL standard."
         }
       ]
     },
@@ -7225,12 +7236,12 @@
     },
     "change/bcapps/12296": {
       "kind": "change",
-      "hash": "0269eddb35a14b70f03eef36d53158203b603352e1a0e29905722d1da035b5d7",
-      "at": "2026-12-10T01:05:02.783Z",
+      "hash": "cdb1d39546d0a324e6d45e52e46a1909c59a7806956c3b16183d0382f316ea80",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1016",
-          "reason": "Job and Job Task blocked customer validation relates to job quote generation and billing."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-make-payments",
+          "reason": "Job billing to customers relates to the payment and invoicing workflow for job tasks and customers."
         }
       ]
     },
@@ -8060,12 +8071,16 @@
     },
     "change/bcapps/12670": {
       "kind": "change",
-      "hash": "8f013885d514767f55ff0241be94067ce647608e224fbfadc7178559ab08a600",
-      "at": "2026-12-05T01:01:44.301Z",
+      "hash": "b5a7ff969c5e3d717b95094400b7e16a3a6bf252b6ddcd756d7ee4c3d41499d3",
+      "at": "2026-12-11T01:05:29.025Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
-          "reason": "Expense Management role center updates and permission sets for Expense Agent activity management"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
+          "reason": "Expense management role centers, permission sets, and activities relate to setting up Expense Agent for processing."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports",
+          "reason": "Expense activities and approval workflows managed by expense management role centers for accountants."
         }
       ]
     },
@@ -9923,6 +9938,12 @@
         }
       ]
     },
+    "change/bcapps/13551": {
+      "kind": "change",
+      "hash": "4aa0475f56ba71736700895a4f5060b17f6cb93857b773b1797b83bef918a573",
+      "at": "2026-12-11T01:05:29.025Z",
+      "picks": []
+    },
     "change/bcapps/13552": {
       "kind": "change",
       "hash": "22d8127e172736c4c82b62325ab94d1e7afc123b211ebb6f39ef116f4d12382a",
@@ -10073,12 +10094,12 @@
     },
     "change/bcapps/13599": {
       "kind": "change",
-      "hash": "ac2d6426a9968d513a8797475354ab343748e7704873b94451821522f2c63b1d",
-      "at": "2026-12-09T01:02:36.171Z",
+      "hash": "d018547977b10f5ab49ddb78d7396e7184952c95d3605b862c06ce2879f859a7",
+      "at": "2026-12-11T01:05:28.417Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/copilot-and-agents-influence-without-extending",
-          "reason": "Copilot and agents work without direct extension; relates to SOA Setup and agent activation."
+          "reason": "Documents Sales Order Agent functionality and how agents work in Business Central."
         }
       ]
     },
@@ -10216,12 +10237,12 @@
     },
     "change/bcapps/13641": {
       "kind": "change",
-      "hash": "c116329438d81a9a33b3956dd790695b4ecca31f493610ab75c265e7f9d41266",
-      "at": "2026-11-29T00:45:46.627Z",
+      "hash": "e444940257a7304dada19bfd4cb47917e57d5e1db89a3acf095f649598703e22",
+      "at": "2026-12-11T01:05:28.417Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Documents subcontracting worksheet usage and legacy page migration."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Documents subcontracting order creation and worksheet management for subcontracting operations."
         }
       ]
     },
@@ -10485,6 +10506,21 @@
         }
       ]
     },
+    "change/bcapps/13737": {
+      "kind": "change",
+      "hash": "c9b696c65bbc1d6f98a29a4f63bc214cf507204095332954a08b4a5ad5b7019a",
+      "at": "2026-12-11T01:05:28.417Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
+          "reason": "Documents XRechnung and ZUGFeRD formats for electronic invoicing, including credit memo exports."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-use-edocuments",
+          "reason": "Documents using e-documents in sales process, including credit memos and electronic invoices."
+        }
+      ]
+    },
     "change/bcapps/13739": {
       "kind": "change",
       "hash": "795f15ebd596887eae78df6657c2cf4316d914bd9d6617b0fae037216cc1f4cf",
@@ -10600,9 +10636,14 @@
     },
     "change/bcapps/13787": {
       "kind": "change",
-      "hash": "cbc3f3218ced535d0e64528596329393db9311703a0c635cb1ca9b0f077d04b1",
-      "at": "2026-11-29T00:45:47.173Z",
-      "picks": []
+      "hash": "7b9ef1117728f24efa70aa44e11aa70327a0169475f8ae6d8ba657687854881d",
+      "at": "2026-12-11T01:05:28.417Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-setup-chart-accounts",
+          "reason": "Documents chart of accounts setup and management relevant to allocation account functions."
+        }
+      ]
     },
     "change/bcapps/13792": {
       "kind": "change",
@@ -10612,6 +10653,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-manage-consumption-billing",
           "reason": "Documents consumption-based billing for Expense Agent and feature trial tracking."
+        }
+      ]
+    },
+    "change/bcapps/13794": {
+      "kind": "change",
+      "hash": "4e0c7b4dc6aa855c1a683c89011830ce9a9d022a0c9c1faa53b35906d73da305",
+      "at": "2026-12-11T01:05:28.417Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
+          "reason": "Documents electronic invoicing formats (XRechnung, ZUGFeRD) and VAT handling in e-document exports."
         }
       ]
     },
@@ -10628,12 +10680,12 @@
     },
     "change/bcapps/13805": {
       "kind": "change",
-      "hash": "04f77fdd76b724c8391e4353815edd65ab48af2fe9a73ec64a71cd018b5ad34f",
-      "at": "2026-11-29T00:45:47.173Z",
+      "hash": "928bb2abb97a58eb81ffd00388c4d5d7c141a3759dddfb5c112035a90d726abb",
+      "at": "2026-12-11T01:05:28.417Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-use-non-deductible-vat",
-          "reason": "Documents nondeductible VAT on purchase invoices including VAT amount calculations and posting."
+          "reason": "Documents non-deductible VAT functionality on purchase invoices and VAT amount calculations."
         }
       ]
     },
@@ -10698,12 +10750,12 @@
     },
     "change/bcapps/13824": {
       "kind": "change",
-      "hash": "ad94423e63e39aa5a31f7587b3a6b47187bf375f56a7ef2a282ef74c13b7982a",
-      "at": "2026-12-09T01:02:36.322Z",
+      "hash": "12057f4ec58f41ea916895d6a5891590ebb7d59dad3501477a4cddef8899ab9e",
+      "at": "2026-12-11T01:05:28.417Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-namespaces-overview",
-          "reason": "Namespaces organize code and prevent naming conflicts in AL development."
+          "reason": "Documents namespaces in AL for organizing code and preventing naming conflicts in development."
         }
       ]
     },
@@ -11281,23 +11333,27 @@
     },
     "change/bcapps/14081": {
       "kind": "change",
-      "hash": "f34debdc4de2a2c225341c98e2ac14fca602a014c37e820d6f2a948bb8e5fb50",
-      "at": "2026-11-30T11:12:24.110Z",
+      "hash": "a6c3cb65c8a55b6b03efb1d464d09f9c867cd177f6a73cbec46bd53ad0d195e4",
+      "at": "2026-12-11T01:05:28.417Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
-          "reason": "Documents Expense Agent setup and mobile app access for Android/iOS and Web platforms."
+          "reason": "Documents Expense Agent functionality accessible via web and mobile app for expense processing."
         }
       ]
     },
     "change/bcapps/14082": {
       "kind": "change",
-      "hash": "8a231602dc504b7248c439293c9e40250feea71a3d25afcc7f8fc46785aac309",
-      "at": "2026-11-30T11:12:24.110Z",
+      "hash": "83ddfc2f1355d747bca36d341af17c9a88a4a87d4f6854b7e387d0ae1bd68c8b",
+      "at": "2026-12-11T01:05:27.430Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
-          "reason": "Documents Expense Agent setup and mobile app access for Android/iOS and Web platforms."
+          "reason": "Expense Agent feature overview covering setup and usage across web and mobile apps."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app",
+          "reason": "Expense Agent Mobile App documentation for iOS and Android access mentioned in setup wizard."
         }
       ]
     },
@@ -11536,14 +11592,9 @@
     },
     "change/bcapps/14192": {
       "kind": "change",
-      "hash": "5337a0138cf055f0e0cc2c7d06f487311683e1f5043802c84699da14fd218013",
-      "at": "2026-12-09T01:02:36.322Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-use-ocr-pdf-images-files",
-          "reason": "Documents OCR service for converting PDF and image files into electronic documents."
-        }
-      ]
+      "hash": "62dc3bbbd6c363d4f5be34723f81bfc0d72ba492fad377864ca79a9e7cf6a8e2",
+      "at": "2026-12-11T01:05:27.430Z",
+      "picks": []
     },
     "change/bcapps/14198": {
       "kind": "change",
@@ -11573,12 +11624,12 @@
     },
     "change/bcapps/14203": {
       "kind": "change",
-      "hash": "163c182a3a7ff79836970dd0b788c1db4b355a7c4972de01528eda801405de47",
-      "at": "2026-11-30T14:56:34.455Z",
+      "hash": "d9c0657c9626efbad66c30b9b1b96c9065a618ffa0128257775881da84182fbe",
+      "at": "2026-12-11T01:05:27.430Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v2.0/endpoints-apis-for-dynamics",
-          "reason": "Covers Business Central API endpoints for connecting to external systems like Dataverse."
+          "reason": "API endpoints documentation covering Dataverse commercial endpoint connections for Business Central online."
         }
       ]
     },
@@ -11590,14 +11641,9 @@
     },
     "change/bcapps/14212": {
       "kind": "change",
-      "hash": "86b1a4df5093af7f89a6f43154a0aa9db57c10493b1a017d4dda77b728dd559b",
-      "at": "2026-12-09T01:02:36.322Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-raising-events",
-          "reason": "Documents raising events to call event publishers so subscribers can react and handle events."
-        }
-      ]
+      "hash": "d3f718bf960d901b3cb2aaecefa88bcce075aa251cbcdfa7faae529276111142",
+      "at": "2026-12-11T01:05:27.430Z",
+      "picks": []
     },
     "change/bcapps/14218": {
       "kind": "change",
@@ -11645,14 +11691,9 @@
     },
     "change/bcapps/14229": {
       "kind": "change",
-      "hash": "59e620d0e40e1a61d5fd443953ac1e62e0ff73109b7a9a5d8191993a6a923d18",
-      "at": "2026-12-09T01:02:35.614Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-customization-object",
-          "reason": "Page customization affects UI layout and actions on the Power BI Report Deployments page."
-        }
-      ]
+      "hash": "436b7aeea5222dec8359759de139933812a947a8fd4c02cfa59aea6f85bc803d",
+      "at": "2026-12-11T01:05:27.430Z",
+      "picks": []
     },
     "change/bcapps/14240": {
       "kind": "change",
@@ -11731,12 +11772,12 @@
     },
     "change/bcapps/14288": {
       "kind": "change",
-      "hash": "f0948a1e89fe8a0e3fd0d527dda166c8ed48ad91b0dae54909c9dbd300ac6688",
-      "at": "2026-11-30T14:56:34.669Z",
+      "hash": "06868ba35d0dab3e6ad8014ced9933b6d6e4f7055c7f9b9c6a6c653cb36693e1",
+      "at": "2026-12-11T01:05:27.430Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-inherent-permissions",
-          "reason": "Inherent Permissions describes granting elevated permissions to specific AL methods."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-object",
+          "reason": "Permission set object defines report layout override permissions granted to non-SUPER users."
         }
       ]
     },
@@ -11803,6 +11844,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-query-objects-and-performance",
           "reason": "Explains query objects and performance optimization with indexes and SIFT"
+        }
+      ]
+    },
+    "change/bcapps/14330": {
+      "kind": "change",
+      "hash": "1b8eb9a0fa828aabea807f96481bcb2d24ce70083c0753eeb2915bdecfa3f52a",
+      "at": "2026-12-11T01:05:27.430Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-run-mps-and-mrp",
+          "reason": "Planning worksheet bulk action messages accept, clear, reset functionality for requisitions and planning."
         }
       ]
     },
@@ -12281,6 +12333,17 @@
         }
       ]
     },
+    "change/bcapps/14510": {
+      "kind": "change",
+      "hash": "d23ffd22974b0f1b15788fb5205ac0897b701338f29da95d8e5e6276f9fa087b",
+      "at": "2026-12-11T01:05:27.430Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
+          "reason": "WIP item transfers between subcontractors and receipts ledger entries during subcontracting operations."
+        }
+      ]
+    },
     "change/bcapps/14526": {
       "kind": "change",
       "hash": "0b98f0c5e4b9462a579582bca362b250ece697097ff7f4e120dec4308ae21be0",
@@ -12294,31 +12357,31 @@
     },
     "change/bcapps/14527": {
       "kind": "change",
-      "hash": "836a3a17eb195680e43b8738ea7f7953975b4b700c12254eee639f8cb368e1be",
-      "at": "2026-12-09T01:02:35.614Z",
+      "hash": "94b48f5455c677f2ab95994191a450641e29d11b72c26c1450fc4c37d59f7add",
+      "at": "2026-12-11T01:05:28.935Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Payables Agent user setup ensures proper permissions configuration for agent operations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-development-toolkit-permissions",
+          "reason": "Covers agent permissions and access controls for agents in different companies."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-development-toolkit-permissions-profiles",
-          "reason": "Agent permissions configuration ensures agents operate with correct permission intersection levels."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
+          "reason": "Documents Payables Agent setup, configuration, and user access permissions."
         }
       ]
     },
     "change/bcapps/14528": {
       "kind": "change",
-      "hash": "6681be4361263009776b812b4359fbe2a611e1aea829739479dd1ae6e5e4405c",
-      "at": "2026-11-30T14:56:43.088Z",
+      "hash": "3d56ce36e84514dd11579641d0d9b6722b3f94c68212e823b1aa208f397e0bad",
+      "at": "2026-12-11T01:05:28.935Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
-          "reason": "Expense Agent automatically processes expenses from receipts and creates expense reports, which the change implements."
+          "reason": "Documents Expense Agent functionality for processing receipts and creating expenses."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-1",
-          "reason": "Update 28.1 introduces Expense Agent feature; this change delivers BCApps part of No Receipt expenses functionality."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-development-toolkit-attachments",
+          "reason": "Covers attachment capabilities for agent tasks including document processing and file types."
         }
       ]
     },
@@ -12357,12 +12420,12 @@
     },
     "change/bcapps/14540": {
       "kind": "change",
-      "hash": "5e6c388ce4b1ccbfe8851896ec999c4cde0ba218835325cd71cb9d5fc696fbd7",
-      "at": "2026-12-01T01:06:30.131Z",
+      "hash": "c81998fb8fc02120aa4f30a888911d52c6778364295039b651792909d1139ff8",
+      "at": "2026-12-11T01:05:28.935Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-debug-mcp-server",
-          "reason": "Troubleshooting session pages support debugging AL runtime errors and analysis."
+          "reason": "Documents troubleshooting sessions for analyzing AL runtime errors with AI tools."
         }
       ]
     },
@@ -12431,6 +12494,21 @@
         }
       ]
     },
+    "change/bcapps/14608": {
+      "kind": "change",
+      "hash": "cc091ec9f262d692b2151ef5590e4d933e8569b5962b8e52569b43bf80f33afc",
+      "at": "2026-12-11T01:05:28.935Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/Reservation-Entry-table-features-that-update-the-table",
+          "reason": "Documents reservation entry table features and how reservations are managed for orders."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-to-reserve-items",
+          "reason": "Documents item reservation for purchase and production orders."
+        }
+      ]
+    },
     "change/bcapps/14613": {
       "kind": "change",
       "hash": "81e9702398adaa1c440d1d5e01981e1cf2b97016f20777c898f4de7f60d81e67",
@@ -12491,12 +12569,12 @@
     },
     "change/bcapps/14624": {
       "kind": "change",
-      "hash": "4ce8e9c936e150c836ae44e846bb80bac54fb18000fb1a5a1f60305efc2f0866",
-      "at": "2026-12-09T01:02:35.614Z",
+      "hash": "8e63b64f3bb52034efbe26aae625e17434e24695fdf679d87fb767f4d7923a99",
+      "at": "2026-12-11T01:05:28.935Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-analysis-view-package",
-          "reason": "Analysis View Budget Entry and related tables are packaged in AL extensions with analysis views construct."
+          "reason": "Documents analysis views including budget entry analysis view definitions."
         }
       ]
     },
@@ -12522,14 +12600,29 @@
         }
       ]
     },
-    "change/bcapps/14645": {
+    "change/bcapps/14644": {
       "kind": "change",
-      "hash": "91c64aa1bf48e930459bf82995c1723e73a87afa8627bd8d2ad476794e860554",
-      "at": "2026-11-30T14:56:47.147Z",
+      "hash": "cacc083351a5fffa839399fbb29d38d7df3010791ca60dc8c87003f27fef4f14",
+      "at": "2026-12-11T01:05:28.935Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-process-sales-returns-orders",
-          "reason": "Documents sales return orders process, relevant to subcontracting return order creation"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/walkthrough-setting-up-and-invoicing-sales-prepayments",
+          "reason": "Documents prepayment invoice setup and posting process for sales orders."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-to-create-prepayment-invoices",
+          "reason": "Documents creation of prepayment invoices with posting group application."
+        }
+      ]
+    },
+    "change/bcapps/14645": {
+      "kind": "change",
+      "hash": "ed6a217a0f682ac22fadba76dc396edd784dc0c978b9d4b3f739912f251006eb",
+      "at": "2026-12-11T01:05:28.935Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
+          "reason": "Documents subcontracting component management and return order creation."
         }
       ]
     },
@@ -12556,6 +12649,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-adding-a-factbox-to-page",
           "reason": "Business Skill Card visibility and guidance customization on pages via UI controls"
+        }
+      ]
+    },
+    "change/bcapps/14660": {
+      "kind": "change",
+      "hash": "0d379643814e1c01d7b7543b2f0c380c20e5d5a82b1b3cbd9e52bacb7795131c",
+      "at": "2026-12-11T01:05:28.935Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-post-documents-journals",
+          "reason": "Documents posting documents and journals including post preview event handling."
         }
       ]
     },

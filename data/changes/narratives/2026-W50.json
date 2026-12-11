@@ -1,26 +1,24 @@
 {
   "week": "2026-W50",
-  "input_hash": "f4bcf74270d002696bb36e6da475dd1a6baffeefb2678aaf74cc19b425acd7b9",
-  "text": "Of the week's 51 merged pull requests, most are behaviour-changing fixes, and none is flagged breaking. In InterCompany, #15137 limits IC Partner index changes to SaaS to avoid permission errors on-premises, and #14818 turns off IC Partner Code indexes in companies without IC partners, queuing a rebuild when the first partner is inserted. #15098 narrows the declared permissions on the Review G/L Entries pages, so users now need their own read access to G/L Entry. In manufacturing and inventory, fixes cover routing start times with queue time (#14811), consumption journal tracking (#14994, #14981), warehouse picks from non-default shipment bins (#14701), direct transfers with an In-Transit Code (#14716), residual cost logging (#14834) and backdated standard cost revaluation (#14677). Subcontracting fixes are #14991, #14918, #14897 and #14890. Bulk handling of action messages arrives in #14330. For e-documents and reporting, #14860 adds Danish SAF-T 2.1, #14826 backports Norwegian SAF-T to 29.x, and #13733 adds original invoice references to XRechnung and ZUGFeRD credit memos. #15041 stops XRechnung item name truncation. Expense Agent gets #14817, #15021 and #14915, which marks unused settings pending obsolete. AL-Go changes are #2492, #2485 and #2460. Other fixes cover leap-year service contract proration (#14791), subscription billing deferral signs (#12494) and Trial Balance by Period (Excel) filters (#14996); the rest include localization fixes, refactors and BCQuality documentation corrections.",
-  "changes": 51,
+  "input_hash": "cfeed96cb10e2a52c3f54d39760e1fcab7c2c0a51feb86fbe7de4b9a6036886d",
+  "text": "Most of the week's 71 pull requests changed behaviour, and none were marked breaking. The largest group was fixes in supply chain and manufacturing: #14994 and #14981 stop duplicate reservation entry errors on consumption journal item tracking, #14701 fixes warehouse picks that fail with non-default shipment bins, #14811 fixes routing line scheduling with queue time, and #14803 and #14677 correct cost adjustment and revaluation. Subcontracting got several fixes, including #14918 and #14991 for Create Return. Localization and e-document work followed. #13733 and #13737 add the original invoice reference to XRechnung and ZUGFeRD credit memos, #15041 stops item name truncation, and #14860 adds Danish SAF-T 2.1. #14826 backports Norwegian SAF-T 1.4 to 29.x. Finance fixes include #14644 for prepayment posting groups and #14791 for leap-year proration. #14818 and #15137 change when IC Partner indexes are managed. Agent work covered Expense Agent (#14734, #14817, #14915, which marks unused setup settings pending obsolete) and Sales Order Agent quota checks (#14723). #14936 simplifies MCP billing messaging and #15161 adds GPT-6 deployment getters. In AL-Go, #2500 moves the default BCQuality content to v1.11. BCQuality gained review guidance in #294 to #299. #10801 makes Extend Contract parameter procedures non-internal.",
+  "changes": 71,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.055638,
-  "at": "2026-12-10T00:15:07.672Z",
+  "cost_usd": 0.072606,
+  "at": "2026-12-11T00:15:48.880Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-10T01:06:43.199Z",
-    "verdict": "fix",
+    "at": "2026-12-11T01:06:58.417Z",
+    "verdict": "approve",
     "issues": [
-      "The closing sentence calls the remaining pull requests smaller localization fixes, refactors and BCQuality documentation corrections. Several remaining W1 changes that alter behaviour don't fit that: #14791 (leap-year service contract proration), #12494 (subscription billing deferral signs), #14996 (Trial Balance by Period Excel filters), #13678 (Shopify payment terms), #14639, #14608, #14803 and #13551.",
-      "#14818: an upgrade step turns the indexes off, and inserting the first IC partner queues a rebuild for the next maintenance window. Saying the indexes are off 'until the first partner is inserted' is imprecise.",
-      "Minor: the paragraph doesn't say that no pull request this week is flagged breaking."
+      "Minor: #15041 is specific to XRechnung export (item names were cut to 40 characters); the paragraph could say so for clarity.",
+      "Minor: #14644 is specifically about the Gen. Prod. Posting Group on the prepayment deduction line of final sales invoices; 'prepayment posting groups' is a slight simplification.",
+      "Minor: #294 and #298 are described as AL development guidance rather than strictly review guidance, but grouping #294 to #299 as review guidance is reasonable."
     ],
-    "input_hash": "f4bcf74270d002696bb36e6da475dd1a6baffeefb2678aaf74cc19b425acd7b9",
-    "cost_usd": 0.174332,
-    "applied": [
-      "text"
-    ],
+    "input_hash": "cfeed96cb10e2a52c3f54d39760e1fcab7c2c0a51feb86fbe7de4b9a6036886d",
+    "cost_usd": 0.18130400000000002,
+    "applied": [],
     "rejected_edits": []
   }
 }

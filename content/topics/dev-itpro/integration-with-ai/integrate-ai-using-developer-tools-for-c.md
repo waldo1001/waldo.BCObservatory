@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,6 +206,7 @@ links:
   videos:
     - video/jdevJbGgB-k
     - video/juUBVPfIp8A
+    - video/LDzOda1IOnE
     - video/NE7NIjpkX3c
     - video/QCo-uIfPs9g
     - video/RfHVHa_Qiqk
@@ -239,7 +240,7 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 5
+  video: 6
   blog: 9
   guideline: 0
 bc_forms: []
@@ -312,6 +313,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Content filtering policies; Prompt injection protection"
+- [What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)](../../../videos/LDzOda1IOnE.md) (video): "visual studio code; copilot integration; symbol search"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../videos/NE7NIjpkX3c.md) (video): "copilot extension; cloud deployment; large language models; prompt engineering"
 - [What's New: Extending Copilot in Business Central (2024 Release Wave 2)](../../../videos/QCo-uIfPs9g.md) (video): "Telemetry for Copilot Features; Managed AI Resources; Temperature and Max Tokens"
 - [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"

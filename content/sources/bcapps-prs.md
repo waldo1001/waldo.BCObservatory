@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1577 code changes in the knowledge base, 2026-07-07 to 2026-12-10, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1589 code changes in the knowledge base, 2026-07-07 to 2026-12-10, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0c1dcffaad4f64517f538278248db36d9931b1350f877168cc179d08b466452c
+  input_hash: 68c385758e4ea41043ea6a57711254885e75ea3e677ede3e4450e6c14d248ac7
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1592,6 +1592,8 @@ links:
     - change/bcapps/14701
     - change/bcapps/14970
     - change/bcapps/15041
+    - change/bcapps/13737
+    - change/bcapps/14510
     - change/bcapps/13733
     - change/bcapps/12296
     - change/bcapps/14872
@@ -1603,6 +1605,11 @@ links:
     - change/bcapps/14996
     - change/bcapps/12721
     - change/bcapps/14624
+    - change/bcapps/14755
+    - change/bcapps/13794
+    - change/bcapps/14644
+    - change/bcapps/10801
+    - change/bcapps/15115
     - change/bcapps/14834
     - change/bcapps/14791
     - change/bcapps/14811
@@ -1612,40 +1619,45 @@ links:
     - change/bcapps/15021
     - change/bcapps/14717
     - change/bcapps/15137
+    - change/bcapps/15161
+    - change/bcapps/14849
+    - change/bcapps/14734
+    - change/bcapps/14936
+    - change/bcapps/14723
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1577
+item_count: 1589
 footprint:
   systems:
     - id: development
-      weight: 672
+      weight: 674
     - id: finance
-      weight: 603
+      weight: 605
     - id: integration
-      weight: 473
+      weight: 477
     - id: inventory
-      weight: 312
+      weight: 314
     - id: sales
-      weight: 281
+      weight: 287
     - id: copilot
-      weight: 254
+      weight: 260
   topics:
     - id: bc30
-      weight: 1421
+      weight: 1431
     - id: main
-      weight: 1421
+      weight: 1431
     - id: fix
-      weight: 998
+      weight: 1005
     - id: feature
-      weight: 429
+      weight: 434
     - id: bc29
-      weight: 156
+      weight: 158
     - id: releases/29.x
-      weight: 156
+      weight: 158
     - id: refactor
       weight: 61
     - id: performance
@@ -1686,7 +1698,7 @@ last_item: "2026-12-10"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1577 code changes in the knowledge base, 2026-07-07 to 2026-12-10, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1589 code changes in the knowledge base, 2026-07-07 to 2026-12-10, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1694,12 +1706,12 @@ last_item: "2026-12-10"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (672) | bc30 (1421) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (603) | main (1421) | page Expense Agent Setup Wizard (31) |
-| integration (473) | fix (998) | table Expense Report Header (24) |
-| inventory (312) | feature (429) | permissionset Expense Management - Objects (22) |
-| sales (281) | bc29 (156) | table Expense Agent Setup (22) |
-| copilot (254) | releases/29.x (156) | table Expense Report Line (22) |
+| development (674) | bc30 (1431) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (605) | main (1431) | page Expense Agent Setup Wizard (31) |
+| integration (477) | fix (1005) | table Expense Report Header (24) |
+| inventory (314) | feature (434) | permissionset Expense Management - Objects (22) |
+| sales (287) | bc29 (158) | table Expense Agent Setup (22) |
+| copilot (260) | releases/29.x (158) | table Expense Report Line (22) |
 |  | refactor (61) | table Purchase Line (22) |
 |  | performance (43) | permissionset Expense Agent - Objects (21) |
 |  | codeunit gen. jnl.-post line (31) | codeunit Expense Report-Post (20) |
@@ -1712,10 +1724,15 @@ last_item: "2026-12-10"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 695
+- 2026-Q4: **************************************** 707
 
 ## Most recent
 
+- [#14723 Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views](../changes/bcapps/14723.md) (2026-12-10)
+- [#14936 [MCP] Simplify Copilot credit billing messaging](../changes/bcapps/14936.md) (2026-12-10)
+- [#14734 [Expense Agent] Expose itemization support and refine validation](../changes/bcapps/14734.md) (2026-12-10)
+- [#14849 Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled](../changes/bcapps/14849.md) (2026-12-10)
+- [#15161 Add GPT-6 chat deployment getters to System Application](../changes/bcapps/15161.md) (2026-12-10)
 - [#15137 Bug 663627: [InterCompany] Unblock BCApps uptake - only change IC Partner Code indexes on SaaS infrastructure](../changes/bcapps/15137.md) (2026-12-10)
 - [#14717 [29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.](../changes/bcapps/14717.md) (2026-12-09)
 - [#15021 [Expense Agent] Do not reuse an agent without access to the current company](../changes/bcapps/15021.md) (2026-12-09)
@@ -1725,16 +1742,11 @@ Items per quarter, oldest first:
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../changes/bcapps/14811.md) (2026-12-09)
 - [#14791 Fix leap-year February proration in service contract invoices](../changes/bcapps/14791.md) (2026-12-09)
 - [#14834 Inventory: Run Checks logs every item with residual cost for zero inventory](../changes/bcapps/14834.md) (2026-12-09)
+- [#15115 [MAIN]-Bug 662978 Deleting an item with Cost is Adjusted No fails with some information on the page is not up-to-date](../changes/bcapps/15115.md) (2026-12-09)
+- [#10801 [Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page "Extend Contract](../changes/bcapps/10801.md) (2026-12-09)
+- [#14644 [29x]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line](../changes/bcapps/14644.md) (2026-12-09)
+- [#13794 Fix buyer VAT country handling in electronic document exports](../changes/bcapps/13794.md) (2026-12-09)
+- [#14755 [Main] [All-e][BCApps Uptake][ES] Four allocation-account prices-including-VAT tests calculate unexpected amounts](../changes/bcapps/14755.md) (2026-12-09)
 - [#14624 missing W1 key in ES in AnalysisViewBudgetEntry](../changes/bcapps/14624.md) (2026-12-08)
-- [#12721 Remove duplicate SE layer files](../changes/bcapps/12721.md) (2026-12-08)
-- [#14996 [Financial Reports] Trial Balance by Period (Excel) should respect Global Dimension filters and Hide Lines with Zero Values](../changes/bcapps/14996.md) (2026-12-08)
-- [#14897 Subcontracting: Report component synchronization problems for every purchase order](../changes/bcapps/14897.md) (2026-12-08)
-- [#14890 Manufacturing: Open Subcontracting Worksheet without extension permissions](../changes/bcapps/14890.md) (2026-12-08)
-- [#14860 [DK] Support SAF-T Financial format version 2.1](../changes/bcapps/14860.md) (2026-12-08)
-- [#13900 [29.X]-W2 2026 - Bug Bash I: Employee No. get exhausted very quickly for our bug bash tenant.](../changes/bcapps/13900.md) (2026-12-08)
-- [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../changes/bcapps/14818.md) (2026-12-08)
-- [#14872 Allow customer identifier validation overrides in DE e-documents](../changes/bcapps/14872.md) (2026-12-08)
-- [#12296 Add Missing Blocked Check for the Bill-to Customer in Job and Job Task](../changes/bcapps/12296.md) (2026-12-08)
-- [#13733 Add original invoice references to XRechnung and ZUGFeRD credit memos](../changes/bcapps/13733.md) (2026-12-08)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

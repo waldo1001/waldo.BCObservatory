@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -251,6 +251,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/demiliani-com/12874
     - post/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26
   guidelines: []
 learn_toc_path:
@@ -266,7 +267,7 @@ coverage:
   learn: 29
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: f7fa283a2307b38645a0a6a5c070d9f11e217497e54ae695e9ce2e6e3db64c17
@@ -329,6 +330,7 @@ Three subtopics extend this: ALTool for compiling, packaging, and testing in CI/
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [“Hacking” Google Antigravity to develop AL extensions for Dynamics 365 Business Central.](../../../posts/demiliani-com/12874.md) (community post): "Google Antigravity is an agentic development platform that can be configured to develop AL extensions"
 - [How to Set Up a New Business Central Development Project – The 100% Correct Way](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26.md) (community post): "This guide covers the essential setup steps for creating a new Business Central AL development project"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

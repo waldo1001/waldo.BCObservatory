@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-16T01:00:02.006Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: defd0492f4609b8df28918a63713a9e6e91e5111b577b9e113e0dbc1e52441a2
@@ -312,7 +312,6 @@ links:
   localizations: []
   videos:
     - video/lofGuQRe1BM
-    - video/qlFEdXPjX6A
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-47-enum-display-order--7214ec5a2f
     - post/yzhums-com/65578
@@ -333,7 +332,7 @@ children:
 coverage:
   learn: 78
   code: 0
-  video: 2
+  video: 1
   blog: 3
   guideline: 0
 bc_forms: []
@@ -366,7 +365,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #47 Enum Display Order](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-47-enum-display-order--7214ec5a2f.md) (community post): "Enum display order is determined by code sequence, not ordinal numbers"
 - [Dynamics 365 Business Central: How to quickly remove white-space characters from the current Text/String (leading, trailing and all) in AL](../../../../posts/yzhums-com/65578.md) (community post): "TrimStart() removes only leading whitespace characters. TrimEnd() removes only trailing whitespace"
 - [Business Central 2025 wave 2 (BC27): TextConst Data Type now have manipulation methods (Contains, ToUpper, Replace, etc.)](../../../../posts/yzhums-com/68082.md) (community post): "TextConst data type now supports 20+ string manipulation methods"
-- [What's New: AL - Language (2024 release wave 2)](../../../../videos/lofGuQRe1BM.md) (video): "AL language; tables; pages; interfaces; queries; ternary operator"
-- [What's New: AL Language (2025 release wave 2)](../../../../videos/qlFEdXPjX6A.md) (video): "AL Language (2025 release wave 2). Topics: al language; allowing customizations; mask type; extended data types"
+- [What's New: AL - Language (2024 release wave 2)](../../../../videos/lofGuQRe1BM.md) (video): "al language; tables; pages; interfaces; queries; date and time"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

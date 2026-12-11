@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 48aefcfefba6a30a3eb1f79a8f772e46090cd086
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/mirror-purchase-fields-on-every-transferfields-target.md
     title: "microsoft/BCQuality: Mirror custom purchase fields on every TransferFields target"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/296
   related:
     - to: object/table/120
       title: table 120 "Purch. Rcpt. Header"
@@ -146,6 +147,10 @@ See sample: [`mirror-purchase-fields-on-every-transferfields-target.bad.al`](htt
 - [table 6651 "Return Shipment Line"](../../../../objects/table/6651.md) (possibly related: a code span names it)
 - [table 5110 "Purchase Line Archive"](../../../../objects/table/5110.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

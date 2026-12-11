@@ -2,21 +2,21 @@
 id: topic/business-central/copilot-and-agent-capabilities
 type: topic
 title: Copilot and agent capabilities
-summary: "Copilot and agent capabilities in Business Central: the AI features (chat, analysis assist, autofill, summarize, suggestions) and the agents (Payables, Sales Order, Expense). It answers what each does, how to set it up and use it, where it is available, how admins control it, and what responsible AI limits apply."
+summary: "Copilot and agent capabilities in Business Central: an overview of AI features, country/region and language availability, the Copilot FAQ, and Advanced Tell Me. It also links to subtopics for each Copilot feature and agent, and for admin controls. It answers what each feature does, where it works, and how to manage it."
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-06T00:54:59.134Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 405c62db993119e83920fa7276c1a61d7261cc4a7a1e313d42cdafb07ad693d5
+  input_hash: 5c16e78bb68533ecc6afacaf1b1120181d769d4d9e576129ceca8b9fdfcb8e09
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/item-marketing-text
@@ -77,28 +77,28 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ai-in-bc
     title: Business Central AI
-    date: "2026-10-02"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/enable-ai
     title: Configure Copilot and agent capabilities
-    date: "2026-12-01"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/copilot-agents-region-language-availability
     title: Copilot and agents country/region availability and supported languages
-    date: "2026-06-30"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/copilot-overview
     title: Copilot FAQ
-    date: "2026-10-23"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
@@ -162,13 +162,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/faqs-sales-order-taker-agent
     title: FAQ for Sales Order Agent
     date: "2026-10-23"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/faq-suggest-item-substitutions-with-copilot
-    title: FAQ for suggest item substitutions with Copilot
-    date: "2026-11-16"
     commit: null
     t: null
     quote: null
@@ -298,6 +291,13 @@ evidence:
     commit: null
     t: null
     quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-tax-matching
+    title: Set up and use Shopify Tax Matching
+    date: "2026-10-07"
+    commit: null
+    t: null
+    quote: null
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/ai-in-bc
@@ -310,7 +310,6 @@ links:
     - object/page/25
     - object/page/26
     - object/page/27
-    - object/page/30
     - object/page/31
     - object/page/143
     - object/page/144
@@ -324,7 +323,6 @@ links:
     - object/page/3313
     - object/page/4400
     - object/page/4410
-    - object/page/5716
     - object/page/5839
     - object/page/6996
     - object/page/7771
@@ -354,7 +352,6 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview
     - topic/business-central/copilot-and-agent-capabilities/sales-order-agent
     - topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview
-    - topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview
     - topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview
     - topic/business-central/copilot-and-agent-capabilities/summarize-preview
   localizations: []
@@ -390,12 +387,11 @@ children:
   - topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview
   - topic/business-central/copilot-and-agent-capabilities/sales-order-agent
   - topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview
-  - topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview
   - topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview
   - topic/business-central/copilot-and-agent-capabilities/summarize-preview
 coverage:
-  learn: 55
-  code: 35
+  learn: 53
+  code: 33
   video: 3
   blog: 3
   guideline: 0
@@ -405,7 +401,6 @@ bc_forms:
   - 25
   - 26
   - 27
-  - 30
   - 31
   - 143
   - 144
@@ -419,7 +414,6 @@ bc_forms:
   - 3313
   - 4400
   - 4410
-  - 5716
   - 5839
   - 6996
   - 7771
@@ -435,34 +429,34 @@ bc_forms:
   - 9309
   - 9310
   - 9311
-member_hash: 0a01e25dacff814bf56e43aab1b9ef5fc4ac9a13da4e2569f52b38e5b6d3ca6f
+member_hash: 3fa2694ca1aefcecd935e5a06096236e82f59d384c2f284601ada801556c2051
 narrative: generated
 ---
 
 # Copilot and agent capabilities
 
-> Copilot and agent capabilities in Business Central: the AI features (chat, analysis assist, autofill, summarize, suggestions) and the agents (Payables, Sales Order, Expense). It answers what each does, how to set it up and use it, where it is available, how admins control it, and what responsible AI limits apply.
+> Copilot and agent capabilities in Business Central: an overview of AI features, country/region and language availability, the Copilot FAQ, and Advanced Tell Me. It also links to subtopics for each Copilot feature and agent, and for admin controls. It answers what each feature does, where it works, and how to manage it.
 
-Path: Copilot and agent capabilities · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the AI features in Business Central. Some are Copilot assists inside pages, such as analysis assist, autofill, summarize, bank account reconciliation assist, marketing text suggestions, sales line suggestion, number series suggestion and Shopify tax matching. Others are agents that work on a task: Payables Agent for vendor invoices received by email, Sales Order Agent for customer emails, and Expense Agent for receipts, expense reports and travel requests. Many of these are still marked preview.
+Business Central AI splits into Copilot, an assistant for collaborative work, and Agents, which are autonomous workers for specific processes. The hub's own pages give the overview, the availability reference by country/region and language, the Copilot FAQ (security, privacy, EU Data Boundary, data permissions, web search) and a responsible AI FAQ for Advanced Tell Me, a semantic search enhancement of Tell Me.
 
-Start with the Business Central AI overview page for the full list. Then check the country/region availability and supported languages page, since rollout depends on region, data location and language. The Copilot FAQ explains licensing, online-only availability, and how Copilot respects user permissions. Each feature has its own subtopic with usage pages and, in most cases, an FAQ or Application Card on capabilities, limits and responsible AI.
+Subtopics cover each feature in depth. Copilot features include analysis assist, autofill, summarize, bank account reconciliation assist, marketing text suggestions, sales line suggestion, suggest number series, Shopify tax matching and the read-only Copilot chat. Agents include Expense Agent, Payables Agent and Sales Order Agent. Many are marked preview. Map E-Documents is deprecated and replaced by the Payables Agent.
 
-Administrators should go to Manage Copilot and agent capabilities. It covers the Copilot & agent capabilities page, cross-geography data movement, Azure OpenAI data handling, Bing Search and troubleshooting when Copilot does not appear. Some features are retired or deprecated: Suggest item substitutions is retired, and Map E-Documents is deprecated and replaced by the Payables Agent.
+Start with the Business Central AI overview, then check the availability page for your geography and language. Administrators should then read Manage Copilot and agent capabilities for activation, user access, data movement and Azure OpenAI data handling.
 
 ## Key points
 
-- The Business Central AI overview lists the Copilot and agent features across finance, inventory, sales and company setup (2025 release wave 2).
-- Availability differs by country/region version, data location and language. A dedicated page lists which features work where.
-- Copilot is included with Business Central licenses, is online only, and respects user data permissions. It supports web search and can be extended by developers.
-- Admins enable or disable features on the Copilot & agent capabilities page. The admin pages also cover cross-geography data movement, Azure OpenAI data handling, Bing Search and troubleshooting.
-- Three agents are covered: Payables Agent (vendor invoices and credit notes by email), Sales Order Agent (customer emails to quotes and orders) and Expense Agent (preview, receipts, reports, travel).
-- In-page assists include analysis assist, autofill, summarize, bank reconciliation assist, marketing text, sales line suggestion and number series suggestion. Most of them are marked preview.
-- Suggest item substitutions is retired, and Map E-Documents (E-documents Matching Assistance) is deprecated in favor of the Payables Agent.
-- Advanced Tell Me adds AI semantic search to Tell Me, with natural language and synonym matching, and has its own responsible AI FAQ.
+- Copilot is an AI assistant for collaborative work. Agents are autonomous AI workers for specific processes.
+- Feature availability varies by country/region, language and environment localization. Check the availability reference before planning.
+- Admin pages cover activating and deactivating features, user access, cross-geography data movement, Azure OpenAI data handling, Bing Search settings and troubleshooting.
+- Agents: Expense Agent (preview) for receipts, expense reports and travel requests. Payables Agent for vendor invoices and credit notes received by email. Sales Order Agent for turning customer emails into quotes and orders.
+- Copilot features include analysis assist (preview), autofill (preview), summarize (preview), bank reconciliation assist (preview), marketing text suggestions, sales line suggestion (preview), suggest number series (preview) and Shopify tax matching (preview).
+- Map E-Documents (E-documents Matching Assistance) is deprecated. The Payables Agent replaces it.
+- Microsoft Copilot in Business Central (preview) answers natural-language questions about company data and is read-only.
+- Advanced Tell Me adds semantic search with synonyms and acronyms through an Advanced tab in the Tell Me pane.
 
 ## Subtopics
 
@@ -478,7 +472,6 @@ Administrators should go to Manage Copilot and agent capabilities. It covers the
 - [Sales line suggestion (preview)](copilot-and-agent-capabilities/sales-line-suggestion-preview.md) (2 pages)
 - [Sales Order Agent](copilot-and-agent-capabilities/sales-order-agent.md) (4 pages)
 - [Shopify tax matching (preview)](copilot-and-agent-capabilities/shopify-tax-matching-preview.md) (2 pages)
-- [Suggest item substitutions (preview)](copilot-and-agent-capabilities/suggest-item-substitutions-preview.md) (2 pages)
 - [Suggest number series (preview)](copilot-and-agent-capabilities/suggest-number-series-preview.md) (2 pages)
 - [Summarize (preview)](copilot-and-agent-capabilities/summarize-preview.md) (3 pages)
 
@@ -514,7 +507,6 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 25 "Customer Ledger Entries"](../../objects/page/25.md) · on [Table 21 "Cust. Ledger Entry"](../../objects/table/21.md) · via [Analysis assist](copilot-and-agent-capabilities/analysis-assist.md)
 - [Page 26 "Vendor Card"](../../objects/page/26.md) · on [Table 23 "Vendor"](../../objects/table/23.md) · via [Analysis assist](copilot-and-agent-capabilities/analysis-assist.md)
 - [Page 27 "Vendor List"](../../objects/page/27.md) · captioned "Vendors" · on [Table 23 "Vendor"](../../objects/table/23.md) · via [Analysis assist](copilot-and-agent-capabilities/analysis-assist.md)
-- [Page 30 "Item Card"](../../objects/page/30.md) · on [Table 27 "Item"](../../objects/table/27.md) · via [Suggest item substitutions (preview)](copilot-and-agent-capabilities/suggest-item-substitutions-preview.md)
 - [Page 31 "Item List"](../../objects/page/31.md) · captioned "Items" · on [Table 27 "Item"](../../objects/table/27.md) · via [Analysis assist](copilot-and-agent-capabilities/analysis-assist.md)
 - [Page 143 "Posted Sales Invoices"](../../objects/page/143.md) · on [Table 112 "Sales Invoice Header"](../../objects/table/112.md) · via [Analysis assist](copilot-and-agent-capabilities/analysis-assist.md)
 - [Page 144 "Posted Sales Credit Memos"](../../objects/page/144.md) · on [Table 114 "Sales Cr.Memo Header"](../../objects/table/114.md) · via [Analysis assist](copilot-and-agent-capabilities/analysis-assist.md)
@@ -528,7 +520,6 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 3313 "PA Known Senders"](../../objects/page/3313.md) · captioned "Payables Agent Known Senders" · on [Table 3308 "PA Known Sender"](../../objects/table/3308.md) · via [Payables Agent](copilot-and-agent-capabilities/payables-agent.md)
 - [Page 4400 "SOA Setup"](../../objects/page/4400.md) · captioned "Configure Sales Order Agent" · on [Table 4325 "SOA Setup"](../../objects/table/4325.md) · via [Expense Agent (preview)](copilot-and-agent-capabilities/expense-agent-preview.md)
 - [Page 4410 "SOA Multi Items Availability"](../../objects/page/4410.md) · captioned "Item Availability" · on [Table 27 "Item"](../../objects/table/27.md) · via [Expense Agent (preview)](copilot-and-agent-capabilities/expense-agent-preview.md)
-- [Page 5716 "Item Substitution Entry"](../../objects/page/5716.md) · on [Table 5715 "Item Substitution"](../../objects/table/5715.md) · via [Suggest item substitutions (preview)](copilot-and-agent-capabilities/suggest-item-substitutions-preview.md)
 - [Page 5839 "Modify Marketing Text"](../../objects/page/5839.md) · captioned "Edit Marketing Text" · via [Marketing text suggestions](copilot-and-agent-capabilities/marketing-text-suggestions.md)
 - [Page 6996 "Expense Agent Setup"](../../objects/page/6996.md) · captioned "Expense Management Setup" · on [Table 6930 "Expense Agent Setup"](../../objects/table/6930.md) · via [Expense Agent (preview)](copilot-and-agent-capabilities/expense-agent-preview.md)
 - [Page 7771 "Copilot Not Available"](../../objects/page/7771.md) · via [Manage Copilot and agent capabilities](copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities.md)

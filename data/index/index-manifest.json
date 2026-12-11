@@ -1,36 +1,36 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 31135,
+  "pages": 31157,
   "shards": [
     {
-      "file": "pages-hubs-65f79c8c719f.json",
+      "file": "pages-hubs-470d6a49dab3.json",
       "count": 1592,
-      "sha256": "65f79c8c719f156640bb49e1d2a66e60f4dfcd1c06007ade0fde4b90c060bf40",
+      "sha256": "470d6a49dab33aed032353bf16a0a77330b35bdcc1cf3db6eced60a7c1ab442d",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-9e4b374339aa.json",
-      "count": 3582,
-      "sha256": "9e4b374339aa9deeb0db2c4b6c68eb0d616a2fff257cc0b34c8debe7ac54b48d",
+      "file": "pages-media-1240b6e49848.json",
+      "count": 3604,
+      "sha256": "1240b6e4984846a8a1b71aac9ca257777a4d8b7d2c78c7b038e5f53a2d71f33c",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-97440d628fc4.json",
+      "file": "pages-objects-1-30316d795ee6.json",
       "count": 14434,
-      "sha256": "97440d628fc479baa484a37a61170a989cd9aca7bce3306880dccd028f970c4c",
+      "sha256": "30316d795ee6256666de778ad614c39f8afec6b1078560a62096b06116c52a62",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-da5c6c3e87d9.json",
+      "file": "pages-objects-2-ad01358a7341.json",
       "count": 11527,
-      "sha256": "da5c6c3e87d97937a015cbd2f27a03f35569f6f63d4f414226ac3bbb022dd4c2",
+      "sha256": "ad01358a7341ab8c6336643e531fda8f92216e917c6e5245874486e07d768253",
       "kind": "objects"
     }
   ],
   "learn": {
-    "file": "learn-5f8ba638e277.json",
-    "count": 8059,
-    "sha256": "5f8ba638e2779902a01810430398a973875489329c8b948df019ae03a03972c0"
+    "file": "learn-3ce5d310ab6a.json",
+    "count": 8057,
+    "sha256": "3ce5d310ab6a6ed99090eb71074e2b4dfa75b69f757ab95d80a19c441a9994f4"
   },
   "learn_facts": {
     "file": "learn-facts-d3f0c58fced1.json",
@@ -39,17 +39,17 @@
   },
   "by_type": {
     "app": 98,
-    "change": 1755,
+    "change": 1775,
     "digest": 13,
     "feature": 134,
-    "guideline": 608,
+    "guideline": 609,
     "hotfix": 3,
     "localization": 22,
     "object": 25961,
-    "post": 1193,
+    "post": 1194,
     "release": 64,
     "source": 41,
-    "topic": 609,
-    "video": 634
+    "topic": 608,
+    "video": 635
   }
 }

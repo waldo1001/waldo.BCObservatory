@@ -24092,18 +24092,14 @@
     "post/aardvarklabs-blog/2271": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2271",
-      "hash": "de7854386541a124d011335d925bfdb8edbcbce8b913e7c1f96ce3d36f7cace4",
+      "hash": "93dfe5ea01bb8c7f58ccccb01f5c3a8ed277b968106caad6e672475976aeaa43",
       "title": "Understanding RDLC Reports in Business Central",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-08T06:24:29.449Z",
+      "at": "2026-12-11T01:04:13.112Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
           "quote": "RDLC reports use Report Definition Language Client to create self-hosted pixel-perfect printed reports"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "new layouts are uploaded through Report Layouts with RDLC chosen as the format"
         }
       ]
     },
@@ -24142,14 +24138,14 @@
     "post/aardvarklabs-blog/2523": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2523",
-      "hash": "bb8a60b7f41d9a5557d7fbf0ca1d98fcc5c858defc8d99bc00d0c9010117e066",
+      "hash": "a87b3081db70b50343e7c532e327a4ef8193ec688282e93f810e7de3cea87917",
       "title": "Step-by-Step Guide to Page Customizations for Business Central in AL",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-08T06:23:11.924Z",
+      "at": "2026-12-11T01:04:26.007Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/profiles",
-          "quote": "Page customization objects in AL change a page's layout for a specific profile"
+          "quote": "Page customizations in Business Central allow developers to tailor page layouts; profile object"
         }
       ]
     },
@@ -24256,10 +24252,10 @@
     "post/aardvarklabs-blog/2719": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2719",
-      "hash": "43bb49cf494f5734d701b2808f639e063f971cc4dc59bb5f09d25cc9da0309f3",
+      "hash": "861c28e2062247ff74efa320a2fccd2ef17a4034a567bc532b067f1c08ac1bdc",
       "title": "Top Improvements in Business Central Page Scripting in Release 2025 Wave 2",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T01:56:47.360Z",
+      "at": "2026-12-11T01:04:26.007Z",
       "matches": []
     },
     "post/aardvarklabs-blog/2722": {
@@ -24356,23 +24352,32 @@
     "post/aardvarklabs-blog/2816": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2816",
-      "hash": "651840eae5361cf30dfa2deec76e9f95fd661cfb05a59a98d9138d6f5394e7c2",
+      "hash": "b5502d8c08d87a79a58ff6740b75e2701c419c8a6bd04ee8318b6e7d3cd0cc73",
       "title": "Understanding AL Development: Environmental Information Code Unit",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T01:56:46.937Z",
-      "matches": []
+      "at": "2026-12-11T01:04:27.190Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
+          "quote": "IsProduction, IsSandbox, IsSaaS, IsOnPrem, and IsFinancials to check environment"
+        }
+      ]
     },
     "post/aardvarklabs-blog/2827": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2827",
-      "hash": "bd45d1134f50922eff9d2fc6806efb2ff86c5284ba5c9750b66be04c7e030caf",
+      "hash": "c911e28aa5feeefd5c3d5e423a76e4b1411dfdee6832d182c1f4f723a32b4db6",
       "title": "How to Use Concealed Text Fields in Business Central AL",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T01:56:46.937Z",
+      "at": "2026-12-11T01:04:27.190Z",
       "matches": [
         {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
+          "quote": "mask sensitive data during input to prevent shoulder surfing"
+        },
+        {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Developers set MaskType = Concealed on field definitions in AL code"
+          "quote": "apply the MaskType property to Code, Text, Decimal, and Integer fields"
         }
       ]
     },
@@ -24497,10 +24502,10 @@
     "post/aardvarklabs-blog/2938": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2938",
-      "hash": "b1321d526b8bda076ba46bd6a4c46f6a559a3be2374c3390695858d2ec70b900",
+      "hash": "cc00ab607a459c6fa4557a1f8f4b6d3582206ec3cf104a68f20da690abe44c53",
       "title": "Streamline Your AL Development with Global NuGet Symbols",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T01:56:46.937Z",
+      "at": "2026-12-11T01:04:27.190Z",
       "matches": []
     },
     "post/aardvarklabs-blog/2953": {
@@ -24664,18 +24669,14 @@
     "post/aardvarklabs-blog/3118": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3118",
-      "hash": "b4699111de0ead97df758b01fc47f851b1a62c48f515b7064897bfcbc82e37af",
+      "hash": "3f33b93c19cc94862af87551acca5a83925ea58418cf7f7ac6eba5a34c2d7983",
       "title": "Leveraging RecordRef and FieldRef for Dynamic Coding",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T01:11:32.985Z",
+      "at": "2026-12-11T01:04:27.190Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
-          "quote": "use weakly typed RecordRef and FieldRef objects in Business Central AL"
-        },
-        {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
-          "quote": "demonstrates practical use cases like summing amounts across different table types"
+          "quote": "RecordRef and FieldRef are reference objects that provide the minimal common properties"
         }
       ]
     },
@@ -24756,10 +24757,10 @@
     "post/aardvarklabs-blog/3267": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3267",
-      "hash": "8527b0eb9932d68f625cf428667630e0d1ef566bcccbe9ab4dad7b892c1c597c",
+      "hash": "06e45f94181da6117da2781cae89be65088f2fe66fd2fb5e550df6f503b9213c",
       "title": "Overcoming Integer Limits in Business Central with BigInteger",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T00:19:43.016Z",
+      "at": "2026-12-11T01:04:27.190Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
@@ -24875,14 +24876,14 @@
     "post/aardvarklabs-blog/3544": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3544",
-      "hash": "a54ef864e981de53fdae38a196590fc35192a9d7d45724a62b2b5f47a9ed35f4",
+      "hash": "8a002115f54d50c4106c074a53adb871be7b52804728b44174899847c644f334",
       "title": "New Features for Report Lifecycle Management in Business Central 28.1",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-07T00:20:17.076Z",
+      "at": "2026-12-11T01:04:13.112Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Report layouts now have status states: Draft, Pending Approval, Approved"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Report layouts now have status states: Draft, Pending Approval, Approved, and Retired"
         }
       ]
     },
@@ -25139,11 +25140,16 @@
     "post/aardvarklabs-blog/4023": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4023",
-      "hash": "b435fc5ec7a7290fc2d6bfc79cf78c60ef639a7c30c258d5c78f38a452844764",
+      "hash": "1b63272e3b1886dc484c1614be2612a8230a42cabe1b5d125ceed136554df78d",
       "title": "Automate Business Central Extension Deployment with PowerShell and the Admin API",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-27T01:01:36.635Z",
-      "matches": []
+      "at": "2026-12-11T01:04:27.190Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "script handles dependency resolution by extracting metadata from .app files"
+        }
+      ]
     },
     "post/aardvarklabs-blog/4056": {
       "kind": "post",
@@ -25203,40 +25209,32 @@
     "post/aardvarklabs-blog/4100": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4100",
-      "hash": "8761e77345e1d8861c45f80bbdda1d1a9a52099267ddd1f7d26a801ba128c3d1",
+      "hash": "2cce2e8d125fee5be24e6052e2ea29e5a11fccfaaae5a253320012628238b7c1",
       "title": "Business Central 29: The New IsDirty() Flag — Finally a Smarter Way to Detect Record Changes",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-07T01:00:58.975Z",
+      "at": "2026-12-11T01:04:26.626Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/methods",
-          "quote": "IsDirty() method, a built-in flag that detects whether a record has been modified"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
+          "quote": "IsDirty() returns true if a record has changed since being loaded"
         },
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
-          "quote": "Makes code cleaner and easier to maintain by eliminating boilerplate dirty-flag logic"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "Reduces unnecessary Modify() calls in high-volume or integration scenarios"
         }
       ]
     },
     "post/aardvarklabs-blog/4116": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4116",
-      "hash": "72ad7518b5cd26d8fe7fb8b9ea881de1765288a33c08f02a3e420069f60dbe32",
+      "hash": "6c747262cdf00739ca814bbbfc10e34fe6efc1add7dffa76d115555dd8e7d64f",
       "title": "Business Central v29: Using AL Interfaces with Default Method Support",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-22T00:55:08.426Z",
+      "at": "2026-12-11T01:04:26.626Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces",
-          "quote": "interfaces to provide complete procedure implementations that codeunits may override"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/methods",
-          "quote": "default interface methods let an interface carry a full procedure body"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
-          "quote": "interfaces in general help AI code generation by giving a strict contract"
+          "quote": "default interface methods in AL, allowing interfaces to provide complete procedure implementations"
         }
       ]
     },
@@ -26001,18 +25999,14 @@
     "post/demiliani-com/12267": {
       "kind": "post",
       "key": "post/demiliani-com/12267",
-      "hash": "642524c944ede625f5920c1c10b5dae2248cb9cbb716b26c6ee051bc15fed320",
+      "hash": "68cc879db0a6e40b8363b0f529f5cbae790b060587a8875376cdef1463294226",
       "title": "Dynamics 365 Business Central: finally we’ll have TRUNCATE table in SaaS.",
       "source": "demiliani-com",
-      "at": "2026-10-08T06:23:11.505Z",
+      "at": "2026-12-11T01:04:26.626Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
           "quote": "Rec.Truncate AL method to enable efficient bulk deletion of table rows"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "efficient bulk deletion of table rows in SaaS environments"
         }
       ]
     },
@@ -26096,14 +26090,14 @@
     "post/demiliani-com/12422": {
       "kind": "post",
       "key": "post/demiliani-com/12422",
-      "hash": "65050bffa558979c2bfc2ba8a49fcc7cfa77432772a6ef9dfc29a6c97c938516",
+      "hash": "34788ef3fe8f7be298b63af1870adec8d0f6d88641ca9313f8cd68ed628f2a29",
       "title": "Dynamics 365 Business Central on-premises: accessing embedded in-app resources from runtime packages.",
       "source": "demiliani-com",
-      "at": "2026-10-08T06:23:11.505Z",
+      "at": "2026-12-11T01:04:26.626Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "Extensions can declare resource folders using the resourceFolders property"
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "Extensions can declare resource folders using the resourceFolders property in app.json"
         }
       ]
     },
@@ -26219,18 +26213,14 @@
     "post/demiliani-com/12623": {
       "kind": "post",
       "key": "post/demiliani-com/12623",
-      "hash": "6773a23b91b538058672cf51cbd8fe2f4305ca13780bbc57887c20e4de733731",
+      "hash": "5facd73154d7bb535345140dbe8e983512a25c09d4def016eb581713e9c78473",
       "title": "Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.",
       "source": "demiliani-com",
-      "at": "2026-10-07T01:56:48.890Z",
+      "at": "2026-12-11T01:04:26.626Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-          "quote": "new ExtendedDataType called Document that enables PDF file previews in web client FactBoxes"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Allows rendering PDF files and images in FactBox elements"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
+          "quote": "New Document ExtendedDataType available in v27 for Media and MediaSet fields"
         }
       ]
     },
@@ -26377,11 +26367,16 @@
     "post/demiliani-com/12874": {
       "kind": "post",
       "key": "post/demiliani-com/12874",
-      "hash": "7832a383623190cc6ac6fc5eac8a48733a4d71d62974799efb0621eaf83ac280",
+      "hash": "4e2f64e28d222247b53dabfeff097091348625f4315852388645a2acda5559c8",
       "title": "“Hacking” Google Antigravity to develop AL extensions for Dynamics 365 Business Central.",
       "source": "demiliani-com",
-      "at": "2026-10-07T01:56:48.890Z",
-      "matches": []
+      "at": "2026-12-11T01:04:26.626Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/get-started",
+          "quote": "Google Antigravity is an agentic development platform that can be configured to develop AL extensions"
+        }
+      ]
     },
     "post/demiliani-com/12927": {
       "kind": "post",
@@ -26616,10 +26611,10 @@
     "post/demiliani-com/13442": {
       "kind": "post",
       "key": "post/demiliani-com/13442",
-      "hash": "a37e69ebf70e4523320143a147095e182f17b2d4dc2e03dc6b7c2d67ade9a8c7",
+      "hash": "b365b82c0c503e72f6b413f13399ff4b96bd3ea171fc4715189c71ae1c1a0053",
       "title": "Dynamics 365 Business Central: download symbols from Microsoft’s public NuGet source.",
       "source": "demiliani-com",
-      "at": "2026-10-07T01:11:32.985Z",
+      "at": "2026-12-11T01:04:26.738Z",
       "matches": []
     },
     "post/demiliani-com/13470": {
@@ -26643,11 +26638,16 @@
     "post/demiliani-com/13512": {
       "kind": "post",
       "key": "post/demiliani-com/13512",
-      "hash": "31b834dbc8359374c708d7431b8df3b6ab70b5648746d54690006184feb537b1",
+      "hash": "d4de53ff1d4f62bf33668ed3075b0ff24d891f77b6c8832346eecb7c8de3417c",
       "title": "Dynamics 365 Business Central: using the standalone MCP Server provided as part of the AL Development Tools.",
       "source": "demiliani-com",
-      "at": "2026-10-08T06:23:11.505Z",
-      "matches": []
+      "at": "2026-12-11T01:04:26.738Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "AI agents can use to invoke AL development tools"
+        }
+      ]
     },
     "post/demiliani-com/13541": {
       "kind": "post",
@@ -26947,11 +26947,16 @@
     "post/demiliani-com/13931": {
       "kind": "post",
       "key": "post/demiliani-com/13931",
-      "hash": "2b2a8e69543682289a0ec275857b560d39adec420fae204f36bac4b34ce0d1b3",
+      "hash": "ff48b5fd63a236b6fad87a0ea27567161fbd63356c18a4a95819b6690601343e",
       "title": "Dynamics 365 Business Central: Using Semantic Search from AL",
       "source": "demiliani-com",
-      "at": "2026-10-08T06:23:11.362Z",
-      "matches": []
+      "at": "2026-12-11T01:04:26.738Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
+          "quote": "semantic search converts text into numerical embeddings that capture meaning"
+        }
+      ]
     },
     "post/demiliani-com/13961": {
       "kind": "post",
@@ -27020,18 +27025,14 @@
     "post/demiliani-com/14031": {
       "kind": "post",
       "key": "post/demiliani-com/14031",
-      "hash": "a830c37bb0a2c55c112dedaf77e950b73a884458417c80385054ef8b4af28388",
+      "hash": "15193a1bf4b7c11281bf5cf0e1309c3aaf27995accd92dbefc434719caccf42e",
       "title": "Dynamics 365 Business Central: AL transaction isolation levels and cache usage.",
       "source": "demiliani-com",
-      "at": "2026-10-08T01:51:07.595Z",
+      "at": "2026-12-11T01:04:26.738Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
           "quote": "Record.ReadIsolation sets the isolation level for reads on a specific record instance"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "only Default and ReadUncommitted serve Get() from the NST cache"
         }
       ]
     },
@@ -27246,32 +27247,28 @@
     "post/demiliani-com/15968": {
       "kind": "post",
       "key": "post/demiliani-com/15968",
-      "hash": "e13c63565651d8a5a608db921a2c9dc7a18a0b6d1af4ac6998155a4806124ef1",
+      "hash": "69c825fe5df227721660a73332dc34b9134b8017c99056ae5f6187cb9d2c7b01",
       "title": "Dynamics 365 Business Central: AL Query objects and the new ReadState property.",
       "source": "demiliani-com",
-      "at": "2026-10-08T01:51:07.595Z",
+      "at": "2026-12-11T01:04:26.738Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
-          "quote": "AL query objects now support the ReadState property in Dynamics 365 Business Central"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "ReadState property lets developers specify transaction isolation levels for individual queries"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
+          "quote": "AL query objects now support the ReadState property to control transaction isolation levels"
         }
       ]
     },
     "post/demiliani-com/15981": {
       "kind": "post",
       "key": "post/demiliani-com/15981",
-      "hash": "332050469cf4e86929bce06cb63a3fa45a3bbad8a60d206b719d79ae17b9cc4c",
+      "hash": "e3dae3ae176bc2ccb9411436ccd611ef4ccb77331b638712587d44c63ba32297",
       "title": "Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.",
       "source": "demiliani-com",
-      "at": "2026-11-26T01:01:56.888Z",
+      "at": "2026-12-11T01:04:13.112Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to/microsoft-fabric-preview",
-          "quote": "data mirroring for Dynamics 365 Business Central to Microsoft Fabric"
+          "quote": "Data mirroring for Dynamics 365 Business Central to Microsoft Fabric, enabling customers to replicate"
         }
       ]
     },
@@ -27755,14 +27752,14 @@
     "post/duiliotacconi-com/1694": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1694",
-      "hash": "8bc3718f037619c538ea0dcca45ef6a4db70d52c97f3b3d1873951b05c658a60",
+      "hash": "37458d24b3400b1139ba5fbe5a52f016b1374a31aacfca7808467b23bdf3d350",
       "title": "SQL Statement in AL Profiles",
       "source": "duiliotacconi-com",
-      "at": "2026-10-07T01:56:48.890Z",
+      "at": "2026-12-11T01:04:26.738Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler",
-          "quote": "SQL Statement collection in AL performance profiles available in Business Central 2025 Wave 2"
+          "quote": "SQL Statement collection in AL performance profiles allows developers to see which SQL queries run"
         }
       ]
     },
@@ -27823,32 +27820,32 @@
     "post/duiliotacconi-com/1786": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1786",
-      "hash": "e25ea505a847995cde3358ab575369b2e9dc155b5b22b0789556164d789be4e2",
+      "hash": "c8ad47f6c0561aa4dca3c8af8db8dc718d52e7096e289776bcb4a4f5065456b1",
       "title": "Guid.CreateSequentialGuid in AL",
       "source": "duiliotacconi-com",
-      "at": "2026-10-08T06:23:11.362Z",
+      "at": "2026-12-11T01:04:30.353Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "reducing index fragmentation and improving performance for GUID-based keys"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
+          "quote": "Guid.CreateSequentialGuid, a new AL statement that generates sequential"
         }
       ]
     },
     "post/duiliotacconi-com/1850": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1850",
-      "hash": "5319a3fbdedfa6f6499d86e5a3cd1d1269df10237f968c5a7f24760234c9491e",
+      "hash": "6c28aa6cd73e9727eae854f86ea82b614f984af73a8e4290d0486d41ef007060",
       "title": "Rec.Truncate in AL",
       "source": "duiliotacconi-com",
-      "at": "2026-10-08T06:23:12.472Z",
+      "at": "2026-12-11T01:04:30.353Z",
       "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "Rec.Truncate is a new AL method based on SQL Server TRUNCATE"
-        },
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
           "quote": "Truncating a whole table without filters is far faster than DeleteAll"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
+          "quote": "Rec.Truncate is a new AL method based on SQL Server TRUNCATE TABLE"
         }
       ]
     },
@@ -27990,18 +27987,14 @@
     "post/duiliotacconi-com/2201": {
       "kind": "post",
       "key": "post/duiliotacconi-com/2201",
-      "hash": "779c4364fca4003fb55a55081d79a6ec15004a23cf7d596c6ec685d45a84246c",
+      "hash": "32b1c3d504e11728b3e5fb84c3b982f4c136849d97de05cc6abdae3a252f0f2d",
       "title": "Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2",
       "source": "duiliotacconi-com",
-      "at": "2026-10-08T01:51:07.595Z",
+      "at": "2026-12-11T01:04:30.353Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Maximum of 1018 regular fields can be defined in a table"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "The 8KB SQL Server limit applies only to primitive data types"
+          "quote": "field count limits (1018 fields), SQL Server 8KB record size constraints"
         }
       ]
     },
@@ -28532,11 +28525,16 @@
     "post/freddysblog/https://freddysblog.com/2026/08/15/the-engineering-stairway-to-heaven": {
       "kind": "post",
       "key": "post/freddysblog/https://freddysblog.com/2026/08/15/the-engineering-stairway-to-heaven",
-      "hash": "b9a195920fbac8b90e5740645d354ebd00cefa70d4fa5f6087311525329554b8",
+      "hash": "b352ad4f17b984cc3390349bd9638e909373de0bb01a269f4768ff0edd46d117",
       "title": "The Engineering Stairway to Heaven",
       "source": "freddysblog",
-      "at": "2026-10-08T01:51:12.914Z",
-      "matches": []
+      "at": "2026-12-11T01:04:30.353Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "orchestrating systems of AI agents. The post describes how engineers move"
+        }
+      ]
     },
     "post/freddysblog/https://freddysblog.com/2026/08/17/which-tasks-should-you-delegate-to-ai-agents": {
       "kind": "post",
@@ -29116,11 +29114,20 @@
     "post/gerardorenteria-blog/12030": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/12030",
-      "hash": "3dc7c1e7f76c277419ddf430ab6a644c7049d1b37b00e34a37dac4b4a03de1bc",
+      "hash": "64cec87964d6ad57ddeb2443e33b7828af54803ea83aa71545a4de3964812107",
       "title": "📖 Improving the error experience in BC with contextual links 📢",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-07T01:56:52.351Z",
-      "matches": []
+      "at": "2026-12-11T01:04:30.353Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
+          "quote": "contextual help URLs for common errors. Custom ForwardLinks can be added"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
+          "quote": "Event Subscribers to complement Microsoft's standard links, helping users solve"
+        }
+      ]
     },
     "post/gerardorenteria-blog/12114": {
       "kind": "post",
@@ -29782,10 +29789,10 @@
     "post/gerardorenteria-blog/14231": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/14231",
-      "hash": "9f7f543668f45e27366997d73dd208117509844fd24100a2a3e9c19ffcad73cd",
+      "hash": "e98ff3b3bf854e631c1432a712f14e8b234610fc8e75bc2aa1f53829a3afb9f9",
       "title": "⚡ “Compacting conversation…” small message, big impact on your session 🔄",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-08T06:23:22.209Z",
+      "at": "2026-12-11T01:04:30.353Z",
       "matches": []
     },
     "post/gerardorenteria-blog/14351": {
@@ -29846,11 +29853,16 @@
     "post/gerardorenteria-blog/14585": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/14585",
-      "hash": "6e3b1e511449efc1cc4b5fc6c3f6678282748406a1ce4412987e68588fd25baa",
+      "hash": "38b964e18829550858a8cbed37f491dd68cb27caf9ec71b69ca129aaf4e6127b",
       "title": "New Application Ideas of Dynamics 365 Business Central (2026 MAR)",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-08T06:23:22.209Z",
-      "matches": []
+      "at": "2026-12-11T01:04:30.446Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development",
+          "quote": "Development ideas include native AL support for SQL READPAST"
+        }
+      ]
     },
     "post/gerardorenteria-blog/14595": {
       "kind": "post",
@@ -30243,11 +30255,16 @@
     "post/gerardorenteria-blog/1968": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/1968",
-      "hash": "7515ceb59a82626feb15fb9bd78ce38acfd5d3a783d7a881e546af99f2ec727b",
+      "hash": "aea194c6bc353fcb2fa95a0cb6d4b5274f811ce526fb36166f1990d7520b8994",
       "title": "Visual Studio Code – versions",
       "source": "gerardorenteria-blog",
-      "at": "2026-11-17T00:55:37.777Z",
-      "matches": []
+      "at": "2026-12-11T01:04:30.446Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development",
+          "quote": "visual studio code; agents; copilot; ai development; editor"
+        }
+      ]
     },
     "post/gerardorenteria-blog/9061": {
       "kind": "post",
@@ -30375,11 +30392,16 @@
     "post/jeremyvyska-com/1449": {
       "kind": "post",
       "key": "post/jeremyvyska-com/1449",
-      "hash": "24826f44c202a58cd13c02368e0497d1e9f1399ef9d151516f6c756d37173303",
+      "hash": "72260b0781cbd0194146c52cf0483b54f6f55e7492988487d0f863a9fb7814d6",
       "title": "BC Code Intelligence: Your New VS Code AI Development Partner",
       "source": "jeremyvyska-com",
-      "at": "2026-11-27T01:01:37.442Z",
-      "matches": []
+      "at": "2026-12-11T01:04:30.446Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
+          "quote": "BC-specific guidance from 14 specialized AI experts covering architecture, coding, debugging, testing, security"
+        }
+      ]
     },
     "post/jeremyvyska-com/1524": {
       "kind": "post",
@@ -30609,16 +30631,11 @@
     "post/jpearson-blog/1590": {
       "kind": "post",
       "key": "post/jpearson-blog/1590",
-      "hash": "e5d3f6540015d0a1afb0a32fa896823c02856e64e99da542b935ca371467bea8",
+      "hash": "c32332a3b98b9c177cb7be0262a9908e6cdd5c256c273044a6af455a67cbf5a4",
       "title": "Why do all my tests show up twice in the test explorer?",
       "source": "jpearson-blog",
-      "at": "2026-10-08T06:23:18.374Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "Tests show up twice in the VS Code test explorer when the pre-release AL Language extension"
-        }
-      ]
+      "at": "2026-12-11T01:04:30.446Z",
+      "matches": []
     },
     "post/jpearson-blog/1601": {
       "kind": "post",
@@ -31088,14 +31105,14 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2404641747766690790": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2404641747766690790",
-      "hash": "04b27190c0f5b586cf10f93339f43108cf3468143b6ae0335d1f867e8b11d778",
+      "hash": "782ee261458b2ea5b5dceb8580629f9e28b539e30f15d7291bfdf468697166f5",
       "title": "Analysis Mode killed half the Excel exports on your client's shared drive",
       "source": "mohana-blog",
-      "at": "2026-10-07T00:20:16.988Z",
+      "at": "2026-12-11T01:04:13.112Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
-          "quote": "lets users group, filter, and pivot data on Business Central list pages"
+          "quote": "Analysis Mode is a feature that lets users group, filter, and pivot data on Business Central list pages"
         }
       ]
     },
@@ -31197,40 +31214,23 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619",
-      "hash": "9e099687770af155f554d08a814220fa2f2f44785672538f45dacd553c2179c6",
+      "hash": "9503c3e58d9881a0496fa49ebcd09829dfe153af93c043f8ca49dbf86bf79962",
       "title": "Composite Layouts in Business Central 29.0: Brand One Report End to End",
       "source": "mohana-blog",
-      "at": "2026-10-08T01:51:23.296Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Composite layouts split a document into a Body layout plus a reusable header/footer"
-        },
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Composite layouts in Business Central 29.0: branding is split into three separate parts"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
-          "quote": "In AL, the Subtype, HeaderFooterPart and ThemePart properties configure this"
-        }
-      ]
+      "at": "2026-12-11T01:04:13.112Z",
+      "matches": []
     },
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-483274250682537951": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-483274250682537951",
-      "hash": "a737a5c6bfd2e8043f2ebaab045010b8090b59f5d203fbd8dcd14fd0bf9ae25f",
+      "hash": "819acfdb685a9e7bbc5c2e0578296fb17c6802651cf090d4b6badc963c8e4950",
       "title": "BC 29 lets a single index span base table and table extension fields",
       "source": "mohana-blog",
-      "at": "2026-10-07T00:19:54.908Z",
+      "at": "2026-12-11T01:04:30.446Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "Business Central 29 allows table extension keys to span both base table and extension fields in a single index"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Developers must still consider the 40-key-per-table limit and write performance costs when adding new indexes"
+          "quote": "table extension keys to span both base table and extension fields in a single index"
         }
       ]
     },
@@ -31291,11 +31291,16 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-5842643051210707156": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-5842643051210707156",
-      "hash": "9f0cd7369fb373790bd407e1d35b3e9b8ec72aeb92ad202272e8b5e17f89beb7",
+      "hash": "69ccb232a21793b0f2925c13ae84480b27fce42382cbdf6560a5fa982bd79467",
       "title": "Public Preview for Business Central 29.0 (2026 Release Wave 2) Is Here",
       "source": "mohana-blog",
-      "at": "2026-11-27T01:01:37.442Z",
-      "matches": []
+      "at": "2026-12-11T01:04:30.446Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Test by recompiling AL extensions against 29.0 symbols to find deprecations and breaking changes"
+        }
+      ]
     },
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-6059752303506296242": {
       "kind": "post",
@@ -34560,14 +34565,14 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-76-barcode-fonts-in-rdl/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-76-barcode-fonts-in-rdl/",
-      "hash": "294934c7c4417e96e10cf563de7f125e8ec338f2d02a1c0f4d71a61ae4a408e2",
+      "hash": "09588640db168705aac6e18204b4d0cb3924d9daf3a97207b4aafca693bcd99f",
       "title": "BC Friday Tips #76 Barcode Fonts in RDL Reports",
       "source": "thatnavguy-com",
-      "at": "2026-10-07T00:20:16.988Z",
+      "at": "2026-12-11T01:04:12.792Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Creating barcodes in Business Central SaaS reports requires setting the FontFamily property"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Set FontFamily directly in RDL text boxes to render barcodes"
         }
       ]
     },
@@ -35763,18 +35768,14 @@
     "post/thinkaboutit-be/7503": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7503",
-      "hash": "7fadb61334b265406b09fa518dd8eb07f769515871c93ed72e6e1e7d941f6a1f",
+      "hash": "51905ef72dccbe8f48fdd5f3ff8b16db7262c6ce96b59450a58a30107781454a",
       "title": "How Do I: Analyze List Pages and Data Using Analysis Mode in Business Central",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T01:57:17.392Z",
+      "at": "2026-12-11T01:04:12.792Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
-          "quote": "Analysis Mode is a built-in Business Central feature that lets users interactively explore list data"
-        },
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
-          "quote": "bridges the gap between operational lists and formal reporting, replacing many traditional ad-hoc reports"
+          "quote": "Analysis Mode allows users to group, aggregate, and filter list data interactively"
         }
       ]
     },
@@ -36146,18 +36147,14 @@
     "post/thinkaboutit-be/7943": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7943",
-      "hash": "8b33f018863c9bbbfb3c62092032f25082dd8a4d1643e00f03606bf7fe3a768b",
+      "hash": "fb71f63738c19f22b6c5a8a26edde21e8a7397897e40d72dcb1146215c65808c",
       "title": "Quick Tip: How Can You Download the Standard Business Central Power BI Reports?",
       "source": "thinkaboutit-be",
-      "at": "2026-11-26T01:01:56.888Z",
+      "at": "2026-12-11T01:04:12.792Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central",
-          "quote": "Standard Power BI reports for Business Central through official Power BI template apps"
-        },
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
-          "quote": "Power BI template apps; download PBIX files from Power BI workspaces"
+          "quote": "Standard Power BI reports for Business Central are available through official Microsoft Power BI template apps"
         }
       ]
     },
@@ -36187,22 +36184,14 @@
     "post/thinkaboutit-be/7995": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7995",
-      "hash": "e9197ae431e75e59c5ab6af58c33a8916fb168f0c5184f53ccc39459af17fbef",
+      "hash": "cc68c526f13c504801e6c6533c3becacfc41c369dc653d8f02666ecb01dc814a",
       "title": "Quick Tip: Troubleshooting Business Central Power BI Reports: My 5-Minute Checklist",
       "source": "thinkaboutit-be",
-      "at": "2026-11-26T01:01:56.756Z",
+      "at": "2026-12-11T01:04:12.792Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
-          "quote": "Power BI and Business Central each have their own security model"
-        },
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
-          "quote": "troubleshooting checklist covering environment connectivity, data source verification"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings",
-          "quote": "SUPER in Business Central does not grant Power BI access"
+          "quote": "Most Business Central Power BI issues stem from configuration problems"
         }
       ]
     },
@@ -36510,14 +36499,14 @@
     "post/thinkaboutit-be/8250": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8250",
-      "hash": "4d0d426b1ccd081962602557cd513f896708eab28698a20c69f7b6bedb7898e5",
+      "hash": "a0b8fca66f19c42630cc6cf340d4867abc24e8bfdb5a860c42eafa83bb20731a",
       "title": "Business Central 29: Introducing Composite Document Layouts",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T00:20:19.050Z",
+      "at": "2026-12-11T01:04:12.792Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Composite Document Layouts, a modular approach to Word document layouts"
+          "quote": "Composite layouts separate concerns: Body Layout, Theme, and Header/Footer Layout"
         }
       ]
     },
@@ -36784,22 +36773,14 @@
     "post/thinkaboutit-be/8442": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8442",
-      "hash": "5e5191bc85c9feac99fb648c2bb08084b995636fe5c41fde1a38333c0d5ffc82",
+      "hash": "e97a951a8c1a636166dc4896b104fa688f35c57b18a3b40f12b3c11569c4c36d",
       "title": "Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)",
       "source": "thinkaboutit-be",
-      "at": "2026-12-05T01:00:39.849Z",
+      "at": "2026-12-11T01:04:12.792Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Editing standard Word layouts for reports in Business Central 29"
-        },
-        {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Edit Layout can fail for standard Word layouts in Business Central"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
-          "quote": "Business Central 29 and 29.1, Edit Layout on a standard Word"
+          "quote": "Edit Layout on a standard Word layout can fail with an UnsupportedExternalContentFields error"
         }
       ]
     },
@@ -37743,10 +37724,10 @@
     "post/waldo-be/318581": {
       "kind": "post",
       "key": "post/waldo-be/318581",
-      "hash": "382b92ef5cdde30cb278f6fca37b812299abfa17785b8b603bae849d28835662",
+      "hash": "3f1dfa95b000620d8f67d5803a1b442941538c7656dcdc68c19dfa0f92b08a72",
       "title": "BC Telemetry Buddy .. now with (community) knowledge",
       "source": "waldo-be",
-      "at": "2026-10-08T06:24:29.585Z",
+      "at": "2026-12-11T01:04:14.038Z",
       "matches": []
     },
     "post/waldo-be/318604": {
@@ -37805,14 +37786,14 @@
     "post/waldo-be/318707": {
       "kind": "post",
       "key": "post/waldo-be/318707",
-      "hash": "6c18fe42b54832350d0fbaca3a8ff8c8e6d9466096cc812a34fae643728f056b",
+      "hash": "d620ae0295779cc55425f342afb698b9fd289cc27458dec4b35eb6a05b75b161",
       "title": "Business Central data in Fabric: the way it should be",
       "source": "waldo-be",
-      "at": "2026-11-26T01:01:56.756Z",
+      "at": "2026-12-11T01:04:14.038Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to/microsoft-fabric-preview",
-          "quote": "native data mirroring to Microsoft Fabric, allowing users to replicate"
+          "quote": "native data mirroring to Microsoft Fabric allowing users to replicate"
         },
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric",
@@ -38565,10 +38546,10 @@
     "post/yzhums-com/62564": {
       "kind": "post",
       "key": "post/yzhums-com/62564",
-      "hash": "a253d2859380825b7b3780034435878fcddcf65f4c6a898bdee9f31d7d9328d9",
+      "hash": "5cca5636ef0d95ec9fdc152cca1d83d769065977e41b4723ef7e89444b9b2f73",
       "title": "Business Central 2025 wave 1 (BC26.2): Add fields/columns from related tables in analysis mode (No customization)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.621Z",
+      "at": "2026-12-11T01:04:14.038Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
@@ -40389,16 +40370,11 @@
     "post/yzhums-com/67892": {
       "kind": "post",
       "key": "post/yzhums-com/67892",
-      "hash": "ce42afd8813c3135467514567004e6419f927138a53289f893b81e5ad495ff80",
+      "hash": "7323d9e56825c2ac02b4ee249102c569a8da45603239bcca212d90842af105f6",
       "title": "Business Central 2025 wave 2 (BC27): Add data fields to report layouts using Word add-in (new data picker)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.621Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "new data picker task pane in the Word add-in that simplifies adding data fields"
-        }
-      ]
+      "at": "2026-12-11T01:04:14.038Z",
+      "matches": []
     },
     "post/yzhums-com/67896": {
       "kind": "post",
@@ -41044,18 +41020,18 @@
     "post/yzhums-com/69019": {
       "kind": "post",
       "key": "post/yzhums-com/69019",
-      "hash": "2093bd6814c10a11af2d09cae1de84052188b785ff1165771f0847d1f4bfe0f5",
+      "hash": "0a3cbb97bc603eb699157464dc7350f8d883969933f5accd6b29b62bd1194fd3",
       "title": "Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.625Z",
+      "at": "2026-12-11T01:04:14.038Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
-          "quote": "OnPreRendering trigger enables developers to add PDF password protection"
+          "quote": "OnPreRendering report trigger enables developers to add PDF password protection"
         },
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Password protection works for both standard report exports and Attach as PDF"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-triggers-and-events",
+          "quote": "OnPreRendering trigger runs after the report dataset is finalized but before rendering"
         }
       ]
     },
@@ -41429,18 +41405,18 @@
     "post/yzhums-com/69812": {
       "kind": "post",
       "key": "post/yzhums-com/69812",
-      "hash": "42a528337b3e10201649e3e051468d7f67d82cf9838c3f347cd8e11d6cad8184",
+      "hash": "a779d449d46471c8416a601da75cd93f5adbd0be228cde67d93b29ce27148738",
       "title": "Dynamics 365 Business Central: How to view excel reports (Excel Layout) directly from the web without downloading files (Excel Online)",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:56.756Z",
+      "at": "2026-12-11T01:04:14.038Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Reports with Excel layouts can open in Excel for the web"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
+          "quote": "Reports with Excel layouts can open in Excel for the web instead of downloading"
         },
         {
           "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-excel",
-          "quote": "Use OneDrive for system features is turned on in the OneDrive Setup"
+          "quote": "Excel layouts copied to OneDrive and shown in the browser"
         }
       ]
     },
@@ -43016,18 +42992,22 @@
     "post/yzhums-com/72933": {
       "kind": "post",
       "key": "post/yzhums-com/72933",
-      "hash": "4d23ab5425b8403d535f49258f1740105a6c77390aea669ee8b0e7539e32f620",
+      "hash": "aa0c90d14bf3ae5def5ada758b85a8ed103093d3f3f3921c4d77497d92e16c9b",
       "title": "Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.628Z",
+      "at": "2026-12-11T01:04:20.391Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "control the lifecycle of report layouts by assigning statuses"
+          "quote": "Report layout administrators can now control the lifecycle of report layouts"
         },
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports",
-          "quote": "Layout statuses control approval stages: Draft, Pending Approval, Approved, and Retired"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Layout Status control approval stages: Draft, Pending Approval, Approved"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
+          "quote": "Only Approved layouts appear on report request pages for user selection"
         }
       ]
     },
@@ -44314,14 +44294,18 @@
     "post/yzhums-com/76147": {
       "kind": "post",
       "key": "post/yzhums-com/76147",
-      "hash": "b9cb3ba829ead1379d6e42c859ebbaf2403ff116c509c9adc03c0d8e9b40102a",
+      "hash": "13623458a442687cc86f165ade59c1063e12627d405e5df5c36edf62a29805a0",
       "title": "Business Central 2026 release wave 2 (BC29): Brand document reports with report themes",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.629Z",
+      "at": "2026-12-11T01:04:20.391Z",
       "matches": [
         {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
+          "quote": "Brand document reports with report themes using Word themes saved"
+        },
+        {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Brand document reports with composable layout themes"
+          "quote": "New composable layouts feature allows applying report themes to Word layouts"
         }
       ]
     },
@@ -44342,14 +44326,18 @@
     "post/yzhums-com/76231": {
       "kind": "post",
       "key": "post/yzhums-com/76231",
-      "hash": "1b4cbf7d4625abc9a62a48c18e0fe9b12afe05e6c3122079b16606a0dcbd727c",
+      "hash": "4e5991fd3a2cec4c92dcfcaa148c4403796bc4e3e7de5cbd9460c13378376e88",
       "title": "Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.629Z",
+      "at": "2026-12-11T01:04:20.391Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
           "quote": "reuse and apply consistent header/footer layouts across document reports"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "New Subtype field on Word layouts distinguishes between Default HeaderFooter"
         }
       ]
     },
@@ -44680,28 +44668,36 @@
     "post/yzhums-com/76655": {
       "kind": "post",
       "key": "post/yzhums-com/76655",
-      "hash": "7f3cc79e662dcc9423a6e95bad070ca9ecdadd27f4dc11c03f86a9a1c310defe",
+      "hash": "b5cf4ca68a7e26d4b4749fc0668ea697b85036b31b80b539635cb134a6d20372",
       "title": "Business Central 2026 release wave 2 (BC29): Use conditional visibility in the updated Word add-in (Hide If Empty/False in Word Layout)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:13.670Z",
+      "at": "2026-12-11T01:04:20.391Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "BC29's updated Word add-in adds a HideIf logic control so Word layouts can show or hide content conditionally"
+          "quote": "conditional visibility controls in the Word add-in allowing developers to design reports"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Hide If False opens a dialog whose options depend on current selection"
         }
       ]
     },
     "post/yzhums-com/76696": {
       "kind": "post",
       "key": "post/yzhums-com/76696",
-      "hash": "99133c573b27fc609e4344adea3177a92bc3ae2ab94f375923c92332be088ccb",
+      "hash": "e4984c0889c267a46369e217a2f4eb6a82f34d9f1082c8cad0839dc1d9b1b7ef",
       "title": "Business Central 2026 release wave 2 (BC29): Design document reports with the updated Word add-in (New design components)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:13.670Z",
+      "at": "2026-12-11T01:04:20.391Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "introduces new design components in the Word add-in for document reporting, allowing developers to create report layouts faster"
+          "quote": "new design components in the Word add-in for document reporting allowing developers"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "The updated Word add-in for BC29 adds design components for common document parts"
         }
       ]
     },
@@ -44736,22 +44732,18 @@
     "post/yzhums-com/76763": {
       "kind": "post",
       "key": "post/yzhums-com/76763",
-      "hash": "364a862f2a91ff4e152185f0027b7d2ffc23bb5c5e69d312674bcb5dbf51ebe4",
+      "hash": "a33ffb0a0554ffe3bd1432eebc6ff2cf456e79256a20b402abbda1842fc1accf",
       "title": "Dynamics 365 Business Central: How to quickly copy a report layout (Create a copy of the selected layout)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:44.631Z",
+      "at": "2026-12-11T01:04:20.391Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Report layouts determine which fields, arrangement, and styling appear in reports"
-        },
-        {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Copied layouts can be customized after creation"
+          "quote": "Users can quickly copy an existing layout by selecting it toggling Save Changes"
         },
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
-          "quote": "Users can quickly copy an existing layout by selecting it, toggling 'Save Changes to Copy'"
+          "quote": "Report layouts determine which fields arrangement and styling appear in reports"
         }
       ]
     },
@@ -44818,22 +44810,18 @@
     "post/yzhums-com/77038": {
       "kind": "post",
       "key": "post/yzhums-com/77038",
-      "hash": "be016f5dadc0fd798b3c617f7da95ae3051366b515a62723ea716bc201628188",
+      "hash": "9c10bba17afc4e722fa1da8e80aa2d26596f14b0d1be498fed13f4f88fbcf6d5",
       "title": "Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed",
       "source": "yzhums-com",
-      "at": "2026-11-02T00:54:18.365Z",
+      "at": "2026-12-11T01:04:18.365Z",
       "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Custom Report Layouts have been removed in Business Central 2026 wave 2"
-        },
         {
           "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
           "quote": "Custom Report Layouts are now deprecated and have been removed"
         },
         {
-          "topic": "topic/business-central/get-started/get-productive-in-business-central/change-the-look-of-externally-facing-doc/use-obsolete-features",
-          "quote": "This legacy feature from Dynamics NAV was already obsolete but retained"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
+          "quote": "migrate all custom layouts to the new Report Layouts feature"
         }
       ]
     },
@@ -44862,18 +44850,14 @@
     "post/yzhums-com/77067": {
       "kind": "post",
       "key": "post/yzhums-com/77067",
-      "hash": "fceccfc07cf7695a935e48758cc98038ef0f741fbb3a23f0ec9ee807373e6f5a",
+      "hash": "818b3be350867056a8643ad0c1bebe217945dbe7d6abb00397f95b340c904d03",
       "title": "Dynamics 365 Business Central Blog Series: Word Add-in",
       "source": "yzhums-com",
-      "at": "2026-12-08T01:02:06.971Z",
+      "at": "2026-12-11T01:04:18.365Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Word add-in features for designing and customizing report layouts"
-        },
-        {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "New features include data field picker, conditional visibility"
+          "quote": "Word add-in used for Business Central report layouts"
         }
       ]
     },
@@ -44984,18 +44968,22 @@
     "post/yzhums-com/77184": {
       "kind": "post",
       "key": "post/yzhums-com/77184",
-      "hash": "1846b2fd2a883b2eb65f8164c3fff29870ad3fba11959b21802046d64c1786b2",
+      "hash": "d672926a06603610e21e3363dbe3c6705cce3afc7db89a0fb263fef6c21df342",
       "title": "Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:56.756Z",
+      "at": "2026-12-11T01:04:18.365Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to/microsoft-fabric-preview",
-          "quote": "data mirroring to Microsoft Fabric, enabling organizations to synchronize selected companies"
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric",
+          "quote": "data mirroring to Microsoft Fabric enabling organizations to synchronize"
         },
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric",
-          "quote": "Data mirroring replicates Business Central data to Microsoft Fabric's OneLake"
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
+          "quote": "data becomes available for analytics experiences including Fabric IQ, Power BI"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization",
+          "quote": "Data mirroring replicates Business Central data to Microsoft Fabric"
         }
       ]
     },
@@ -45377,10 +45365,10 @@
     "video/-vdhfNMNZQk": {
       "kind": "video",
       "key": "video/-vdhfNMNZQk",
-      "hash": "bbe7afb04c2ac10853e5ac36d5d9cb859782c8fb61cd08538c41154992f997dc",
+      "hash": "de987b6f9a881fbeeea0ab944313939b357dfcc3e0d2f5eb5bf85c539d3f9721",
       "title": "Introducing: Composite Document Layouts (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:05.284Z",
+      "at": "2026-12-11T01:04:12.760Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
@@ -45518,10 +45506,10 @@
     "video/1ft4o9lQzsU": {
       "kind": "video",
       "key": "video/1ft4o9lQzsU",
-      "hash": "192ca45ee4d2d92816c4bc9f166475984eeff8add7addab4fae25bcdbb094dee",
+      "hash": "fdd473cae8cabd628c579435bb52a8057b372fd7997f40932bfb27d5f4b6ed11",
       "title": "20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting",
       "source": "yt-areopa",
-      "at": "2026-11-26T01:01:56.652Z",
+      "at": "2026-12-11T01:04:12.760Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
@@ -45529,11 +45517,7 @@
         },
         {
           "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-excel",
-          "quote": "OneDrive integration for Excel reports; Excel report layout testing"
-        },
-        {
-          "topic": "topic/dev-itpro/integration/web-services/apis",
-          "quote": "Business Central API structure and authentication; Custom APIs for Excel reports"
+          "quote": "OneDrive integration for Excel reports; Office 365 collaboration"
         }
       ]
     },
@@ -45577,11 +45561,16 @@
     "video/1OiiA7SgqBY": {
       "kind": "video",
       "key": "video/1OiiA7SgqBY",
-      "hash": "1b63f18caced0a918971ca84079c591f0e8b81f461ca93d9f4f48161d32d82ff",
+      "hash": "e434b015c56b288368eba6116b061ef5633ea66dc5637c2da14cd8ebc6248347",
       "title": "#BCTalent Stories: SOCITAS",
       "source": "yt-microsoft",
-      "at": "2026-10-07T23:41:35.910Z",
-      "matches": []
+      "at": "2026-12-11T01:04:18.442Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-apis",
+          "quote": "API and AI Model Integration"
+        }
+      ]
     },
     "video/1QuV_vkbNVU": {
       "kind": "video",
@@ -45645,14 +45634,18 @@
     "video/1xdpUmeun-s": {
       "kind": "video",
       "key": "video/1xdpUmeun-s",
-      "hash": "c66bef90fa3dbacccebc5776302382abb4140df3eeb3c177098b21078d5f89ce",
+      "hash": "45bb85301e74c2d0519e7401e8b60e8866e95e61c10987632f29c7feb2a79f4d",
       "title": "Business Central Under the Hood episode 12: Evolving AL for Performance",
       "source": "yt-microsoft",
-      "at": "2026-10-07T23:41:35.910Z",
+      "at": "2026-12-11T01:04:18.442Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Evolving AL for Performance optimization data transfer set load fields"
+          "quote": "performance optimization; data transfer; set load fields"
+        },
+        {
+          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler",
+          "quote": "Sampling profiler tool"
         }
       ]
     },
@@ -46037,11 +46030,16 @@
     "video/4mD9R50V134": {
       "kind": "video",
       "key": "video/4mD9R50V134",
-      "hash": "d719725115c3eeb52221d55f1ac10cf2fa06bed3c46e8506d15deea05a152f63",
+      "hash": "04edc266a554ee90a5e86323c5330fb0e9a75298f2ad03cfcc85ebcf5be182c0",
       "title": "What's New: Smarter Pipelines (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:20.680Z",
-      "matches": []
+      "at": "2026-12-11T01:04:18.442Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/get-started/altool",
+          "quote": "AL command line tool via dotnet tools"
+        }
+      ]
     },
     "video/4nFViDASGhg": {
       "kind": "video",
@@ -46187,11 +46185,16 @@
     "video/5GoAzII20L0": {
       "kind": "video",
       "key": "video/5GoAzII20L0",
-      "hash": "bc279433deba1663dbd830a250b65c78ea1fe06b832883964942fc1250a1cf13",
+      "hash": "1eaf06413ecf31ae73d0e7c66e6ac47e7675061f330a54817ec6cf82b568f1c9",
       "title": "What's New: Run Page Scripts in CICD Pipelines (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:17.236Z",
-      "matches": []
+      "at": "2026-12-11T01:04:18.442Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Page scripting; automated testing; ci/cd pipelines"
+        }
+      ]
     },
     "video/5OZ0g5IgC8Q": {
       "kind": "video",
@@ -46614,18 +46617,14 @@
     "video/7lxkboRGw28": {
       "kind": "video",
       "key": "video/7lxkboRGw28",
-      "hash": "2f9a4854c4c1ee398e239c69e4e6d58c030b3a2b1a4b3aa6f360bf5dc99c6c0c",
+      "hash": "0363cd5d16cf76d9a6e7c2cb4e3a05439cebc9d0270913f207e0f5ff06375548",
       "title": "20261109 - Not a Developer No Problem! Deploy & Embed Power BI Apps in Business Central",
       "source": "yt-areopa",
-      "at": "2026-11-26T01:01:56.652Z",
+      "at": "2026-12-11T01:04:12.760Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central",
-          "quote": "Power BI apps for Business Central; Five-click deployment for Business Central Power BI apps"
-        },
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to/microsoft-fabric-preview",
-          "quote": "Business Central mirroring to Fabric; Fabric mirrored database setup; Multi-company reporting"
+          "quote": "Power BI apps for Business Central; Five-click deployment"
         }
       ]
     },
@@ -46669,14 +46668,14 @@
     "video/7rIHz0zrgWU": {
       "kind": "video",
       "key": "video/7rIHz0zrgWU",
-      "hash": "08d1ceb7df018220c844dca7f26810ec35ddcc25937d221bba682b6337b7508a",
+      "hash": "f9c507eeae00251cca1dd7ed5da1fcacfa4129fa4e3a3b6c58fc279c3dec487a",
       "title": "What's New: Telemetry (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-26T01:01:56.652Z",
+      "at": "2026-12-11T01:04:12.760Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
-          "quote": "AI assisted performance analysis; Key influencers analysis; Top segments analysis"
+          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
+          "quote": "telemetry; performance analysis; ai insights; error troubleshooting"
         }
       ]
     },
@@ -47210,18 +47209,14 @@
     "video/a3j6JjyWDv0": {
       "kind": "video",
       "key": "video/a3j6JjyWDv0",
-      "hash": "245c6fa1da36b42c3c80e66ca0e9e3d839a93fdcf497735f3eb6c2263eeb933a",
+      "hash": "fb710e77c3c0d8cec7b58fb735608a585694b1114f034a8927c77eb2de864cc1",
       "title": "20261026 - The Rollback That Wasn’t Transaction & Error Handling",
       "source": "yt-areopa",
-      "at": "2026-11-27T01:01:39.240Z",
+      "at": "2026-12-11T01:04:24.044Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "transaction handling; error handling; rollback behavior; commit semantics; try-catch patterns"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/running-things-in-the-background",
-          "quote": "External Business Events post-commit behavior; Batch checkpoint pattern; Commit Behavior function attribute"
+          "quote": "Transaction & Error Handling. Topics: transaction handling; error handling; rollback behavior"
         }
       ]
     },
@@ -47342,25 +47337,34 @@
     "video/aNRzlbxVPWE": {
       "kind": "video",
       "key": "video/aNRzlbxVPWE",
-      "hash": "683ba8dfccf93aac863c12ceaae482a689ca14ce52ea560a7f3432e7c0260c2f",
+      "hash": "0ab49bedecf20d118aa2ffe09eb153f80dfe426da4115e1538cc6c83ff049a0b",
       "title": "Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:54:42.529Z",
+      "at": "2026-12-11T01:04:24.044Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "Agent task flow mapping; multi-turn conversation testing; Test library data creation"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Getting Started With Agent Testing: How to Write Agent Evals in AL"
         }
       ]
     },
     "video/Aqi8Uq2bQyI": {
       "kind": "video",
       "key": "video/Aqi8Uq2bQyI",
-      "hash": "0bcb7cbdfb133cd74ccc3b4bdf3d321bdf20f96f25621770902a33e31ededdfa",
+      "hash": "b5974153f305ed28a8d2f5b8f3f664106e080a6063b2aa451f11bb3bff3e18f0",
       "title": "What's new in Page Scripting  (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:22.473Z",
-      "matches": []
+      "at": "2026-12-11T01:04:18.442Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "user acceptance testing; test recording; localization"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Agent-generated page scripts"
+        }
+      ]
     },
     "video/AR2FiD64wbw": {
       "kind": "video",
@@ -47526,28 +47530,28 @@
     "video/b54ehH4AlFA": {
       "kind": "video",
       "key": "video/b54ehH4AlFA",
-      "hash": "c33b1c24ca10a36f881a7314c1621653263a2739d8e249b861fa29fa89b6ad2d",
+      "hash": "b44d1b425377908a413e3e33cca3ff9e5384bf056d6c82e7cc906ff4197e1c9c",
       "title": "What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:12.018Z",
+      "at": "2026-12-11T01:04:15.174Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics/financial-reporting",
-          "quote": "telemetry; financial reporting; application insights; row definitions"
+          "quote": "telemetry; financial reporting; application insights; row definitions; column definitions"
         },
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
-          "quote": "telemetry; financial reporting; application insights; row definitions"
+          "quote": "Financial Report Creation Telemetry; Row Definition Telemetry; Column Definition Telemetry"
         }
       ]
     },
     "video/B8cWQGwajwQ": {
       "kind": "video",
       "key": "video/B8cWQGwajwQ",
-      "hash": "b752906a90d67bc60facfc4c28cf91a9d04dec56497ea11147836bd78b42d5db",
+      "hash": "edc495b99986497fcdddc813507ed0ac848010a3c9808320f46f90da8835bae4",
       "title": "In Preview: User Acceptance Testing with the Page Scripting Tool (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:22.473Z",
+      "at": "2026-12-11T01:04:20.180Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/testing",
@@ -47558,14 +47562,14 @@
     "video/B8PLDeZ73Y4": {
       "kind": "video",
       "key": "video/B8PLDeZ73Y4",
-      "hash": "3beab67a4c30a3e35e22be919e08d9fbd019c9fe1839616f371e5545732b4ecf",
+      "hash": "e5e121fea36ee36d4efcb7d205e3e9ed7b84c36d048e02122787ee4180ac7a74",
       "title": "Snapshot Debugging vs AL Profiler in Business Central — When to Use Each",
       "source": "yt-bcmusings",
-      "at": "2026-10-07T00:19:22.473Z",
+      "at": "2026-12-11T01:04:18.442Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler",
-          "quote": "Snapshot Debugging vs AL Profiler in Business Central"
+          "quote": "Performance Profiler; Scheduled Profiler"
         }
       ]
     },
@@ -47730,14 +47734,14 @@
     "video/BOY2442wHSc": {
       "kind": "video",
       "key": "video/BOY2442wHSc",
-      "hash": "8508cbb93942b3b162ee00486d1b542ab12a162688f9a3f2a5826dd3a9cb4d06",
+      "hash": "46b8f16d829214c8251931944b0b3d68c7bbc6a5da821ebb264dd332f8c5763b",
       "title": "Connect Power BI Telemetry Apps to Read your Business Central Telemetry Data (2023)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:04.975Z",
+      "at": "2026-12-11T01:04:12.760Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "power bi; telemetry; application insights; data connection"
+          "quote": "Power BI Telemetry Apps for Business Central; Data Connection Configuration"
         }
       ]
     },
@@ -47854,18 +47858,22 @@
     "video/c3paEbmDNmM": {
       "kind": "video",
       "key": "video/c3paEbmDNmM",
-      "hash": "ce100f0873263910021ddf46cd3ae521a4751c02788a922e7f63879f99fffb41",
+      "hash": "977eb0bada063fd8abb75b7fee86c17b72eebf0f5b3ab1d25d3259b4daa3e067",
       "title": "What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T23:41:57.951Z",
+      "at": "2026-12-11T01:04:15.174Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-datasets",
-          "quote": "Server-Side Analysis Views on Queries; Excel Layout Multiple Data Sheets"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
+          "quote": "Data Analysis on Queries; Server-Side Analysis Views on Queries"
         },
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
-          "quote": "Data Analysis on Queries; Analysis views on queries"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Excel Layout Multiple Data Sheets; Excel Power Query and Power Pivot Support"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/using-query-objects",
+          "quote": "Data Analysis on Queries; Server-Side Analysis Views on Queries"
         }
       ]
     },
@@ -47935,10 +47943,10 @@
     "video/CBRjbRd7uLM": {
       "kind": "video",
       "key": "video/CBRjbRd7uLM",
-      "hash": "6db36bb00dc485170a1b80dc8b737012148adb4395472582ab99df584164712c",
+      "hash": "9e85a1b1d12be9aa15414b0170b68684da199685ce96df280111cf743e697874",
       "title": "Building the World's Best ControlAddIn for AL code in Business Central",
       "source": "yt-hougaard",
-      "at": "2026-11-24T01:01:47.075Z",
+      "at": "2026-12-11T01:04:20.180Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
@@ -48762,40 +48770,32 @@
     "video/eUkx_VCcyoU": {
       "kind": "video",
       "key": "video/eUkx_VCcyoU",
-      "hash": "7b21270aaf33f5fac9ed605820f96cc66d999ca9fbc204bfd0f97e8faa2f07ab",
+      "hash": "91af0f770d5aaa5b51ac5c89a86e2f37f3f1093d371495d9f2009b021eec5517",
       "title": "What's New: AL Language (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:32.891Z",
+      "at": "2026-12-11T01:04:24.044Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language",
-          "quote": "AL Language; resources; pages; reports; strings; json; yaml"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
-          "quote": "reports; strings; json; yaml; testing; Report Tooltips; Excel Layout"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "testing; http client; call stack; HTTP Client Handler for Testing"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language",
+          "quote": "What's New: AL Language (2025 release wave 1). Topics: al language"
         }
       ]
     },
     "video/EurgqGU1jG0": {
       "kind": "video",
       "key": "video/EurgqGU1jG0",
-      "hash": "f9dba6dd9a226a3b8fae9f7410b3d835e92a3cabb499362c677d202b6424b981",
+      "hash": "34e58894552ecfbfaa96cdb60cb54aa2d048803d5cff8524da1cabb01e607b19",
       "title": "20260504 - Super fast tests covering 100% of your code",
       "source": "yt-areopa",
-      "at": "2026-11-27T01:01:39.240Z",
+      "at": "2026-12-11T01:04:20.180Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "automated testing; code coverage; test patterns; environment configuration"
+          "quote": "automated testing; code coverage; interfaces; al development"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces",
-          "quote": "Interfaces; Context interfaces pattern; Environment interfaces; Interface pattern"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
+          "quote": "Payment API integration with environment-aware mode switching"
         }
       ]
     },
@@ -49154,14 +49154,14 @@
     "video/fWBehdiuDpE": {
       "kind": "video",
       "key": "video/fWBehdiuDpE",
-      "hash": "20db0967ccc9988da563f70d0c119e5e21eb78b0c76ef390600859e97d366ac9",
+      "hash": "6c9b4a680bec05578388f43feb54b89343bf0e7fdd49610ea74c2856e56741d2",
       "title": "Translate your app with an LLM in Business Central",
       "source": "yt-hougaard",
-      "at": "2026-11-27T01:01:39.240Z",
+      "at": "2026-12-11T01:04:24.044Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/translation",
-          "quote": "app translation; llm integration; xliff files; localization; developer comments"
+          "quote": "Translate your app with an LLM in Business Central. Topics: app translation; llm integration"
         }
       ]
     },
@@ -49182,22 +49182,22 @@
     "video/fy96_jdL1PQ": {
       "kind": "video",
       "key": "video/fy96_jdL1PQ",
-      "hash": "1467539de0fc2f62a4eab33bc96e4c6572d3559deb7d269dc27e98ef7916c344",
+      "hash": "a2022fbdd193eb3d503dea438a155563223c613d89c16e83af8258546e4e8d8a",
       "title": "Episode 520: Reports, Dashboards, and Scorecards: A Complete Guide to Reporting in Business Central",
       "source": "yt-dynamicscorner",
-      "at": "2026-11-26T01:01:56.888Z",
+      "at": "2026-12-11T01:04:15.385Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports",
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports",
           "quote": "reporting capabilities; training strategy; user adoption; learning management"
         },
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
-          "quote": "PowerBI integration and reporting; PowerBI Data Modeling; PowerBI Dashboards"
+          "quote": "PowerBI Dashboards; PowerBI Scorecards; Scorecards with conditional formatting"
         },
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Multiple report layouts; RDLC reports and layouts; Word report layouts; Excel report layouts"
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
+          "quote": "Multiple report layouts; Analysis views on list pages; RDLC reports and layouts"
         }
       ]
     },
@@ -49606,10 +49606,10 @@
     "video/H_PHi8pe53w": {
       "kind": "video",
       "key": "video/H_PHi8pe53w",
-      "hash": "23cad78bf30656350f67ce38bd8ae775646a3fd31ffc70c9f946f4e5ea22e46d",
+      "hash": "1babf51f39ccdd7bc020327e941c0c377c515905a2982ff7164479038aecfda2",
       "title": "Business Central 29 0 Default Implementations in AL Interfaces",
       "source": "yt-saurav",
-      "at": "2026-10-07T23:41:42.997Z",
+      "at": "2026-12-11T01:04:20.180Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces",
@@ -49662,14 +49662,14 @@
     "video/H7R_m8Ue38g": {
       "kind": "video",
       "key": "video/H7R_m8Ue38g",
-      "hash": "3e1ad4f29e908bdcbb090ab17eab149cb87b41a45c7fcbb9b65df73669c4e319",
+      "hash": "449e8a31dc28261f47bbaf01cf8b21c5031a68833127b8a12ecff265490396a1",
       "title": "Business Central v29: System Audit Fields Now Available in Analysis Mode",
       "source": "yt-saurav",
-      "at": "2026-10-07T00:20:09.883Z",
+      "at": "2026-12-11T01:04:12.760Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
-          "quote": "System audit fields in profile customization; Audit fields in analysis mode"
+          "quote": "System audit fields as flow fields; Audit fields in analysis mode"
         }
       ]
     },
@@ -49840,13 +49840,17 @@
     "video/hn92Al_x-s8": {
       "kind": "video",
       "key": "video/hn92Al_x-s8",
-      "hash": "0b8efc57607d6620c783c051ddd6f3ff11949db871add6f88c852c6bc5a82a83",
+      "hash": "343b353e2bf7e308956518742fc9291b806f78a8b0bb6cf96777a372e162053f",
       "title": "What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:12.824Z",
+      "at": "2026-12-11T01:04:15.385Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
+          "quote": "Export Report Schema for Word; Create Blank Report Layouts; Update and Export Layout"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
           "quote": "report layouts; word documents; excel reports; metadata; named formulas"
         }
       ]
@@ -50125,14 +50129,14 @@
     "video/iHgaNJucyvI": {
       "kind": "video",
       "key": "video/iHgaNJucyvI",
-      "hash": "f42c45e529692370716aa1cdeb27cebaf010a92b7f23b0c598bce80f73662d02",
+      "hash": "302df7159aed38dde2aaa6f888c6474cd140bf67f7dfc70bb9ec6af496812f39",
       "title": "What's new: Add existing table fields to pages (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:31.616Z",
+      "at": "2026-12-11T01:04:24.044Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
-          "quote": "Add existing table fields to pages; role customization; personalization; page design"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
+          "quote": "Add existing table fields to pages; Enhanced field discovery with tooltips"
         }
       ]
     },
@@ -50426,32 +50430,32 @@
     "video/JI5KlMxrtoA": {
       "kind": "video",
       "key": "video/JI5KlMxrtoA",
-      "hash": "725f5f44ac0d5e00fc013e8f06c75a56d59716768fd28e0b9343069b87f4aa96",
+      "hash": "d7dfa190ffb00960699c330e7acf90a0a51b0737c29a7106bfb8b87767f81711",
       "title": "How Good Can AL Code Get? — A Live ISO 5055 Review",
       "source": "yt-stefanmaron",
-      "at": "2026-10-07T23:41:42.997Z",
+      "at": "2026-12-11T01:04:20.180Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "Code quality; static analysis; al cops; Default Analyzers Configuration"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Read Isolation and Concurrency Rule; Lock release on variable scope"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
+          "quote": "Security; CWE 732 Permission Assignment Mapping; Isolated Storage Encryption"
         }
       ]
     },
     "video/JI9OpaBx0nk": {
       "kind": "video",
       "key": "video/JI9OpaBx0nk",
-      "hash": "a7e451a7d6fd0a0c3ec1d9fa7b1f13e2aa41027a10aed5bdfa35f95fcd0ac437",
+      "hash": "195f0edaa8426d262cdc62cb51c29a618cab21ba88e10e8a0727a75e92c7eb8f",
       "title": "Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:23.967Z",
+      "at": "2026-12-11T01:04:20.180Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "outbound http testing; mocking; HTTP client handler; test isolation; request interception"
+          "quote": "outbound http testing; mocking; http client handler; al test"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
+          "quote": "external services; test isolation; request interception"
         }
       ]
     },
@@ -50980,14 +50984,14 @@
     "video/KmuTVkodRXM": {
       "kind": "video",
       "key": "video/KmuTVkodRXM",
-      "hash": "59d494e9d5992a80321bb71dfa5364d50f4ee6d2eccca5fc850aaee3306ffd59",
+      "hash": "6269077d1c461cefa48855e344d309cd007d0adfa5db68ae40375227b4471b9c",
       "title": "All new goodies about AL Namespace in BC 2025 wave 2",
       "source": "yt-bcmusings",
-      "at": "2026-10-07T00:19:23.967Z",
+      "at": "2026-12-11T01:04:19.871Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/namespaces-in-al",
-          "quote": "AL namespace; record id formatting; system reflection; fully qualified names"
+          "quote": "AL namespace; record id formatting; system reflection"
         }
       ]
     },
@@ -51031,27 +51035,32 @@
     "video/KnyS6ZKI_2c": {
       "kind": "video",
       "key": "video/KnyS6ZKI_2c",
-      "hash": "cc923776cde63455a74ecfe05fab30890691880a6f4e45cbf512e895bc80d2bd",
+      "hash": "c50773fc07a4ae52664f94edc39ec7d4be6a39d8f94046e3d110e835761eed34",
       "title": "What's New: Page Scripting Enhancements (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:23.870Z",
-      "matches": []
+      "at": "2026-12-11T01:04:19.871Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "page scripting; user acceptance testing; recording enhancements"
+        }
+      ]
     },
     "video/kOCiyVql0go": {
       "kind": "video",
       "key": "video/kOCiyVql0go",
-      "hash": "cc0c754dba7a75668edac0f04208f4f1402eb4c3288e08e2d20432d5f232ae96",
+      "hash": "b771256e5f6e540a36a4c3202b1eeb2acabe69a4c98c768cb3b8324eddba9f60",
       "title": "Introducing: Business Central Integration with Microsoft Fabric (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-26T01:01:56.888Z",
+      "at": "2026-12-11T01:04:15.385Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to/microsoft-fabric-preview",
-          "quote": "Microsoft Fabric integration; Mirror database in OneLake; Multi-company Power BI apps"
+          "quote": "Business Central Fabric mirroring; Mirror database in OneLake; Multi-company Power BI apps"
         },
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
-          "quote": "Power BI apps; multi-company reporting; synchronization; monitoring"
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric",
+          "quote": "Microsoft Fabric integration app; Synchronization overview and details logs; Fabric integration APIs"
         }
       ]
     },
@@ -51274,11 +51283,16 @@
     "video/LDzOda1IOnE": {
       "kind": "video",
       "key": "video/LDzOda1IOnE",
-      "hash": "707c7691b647ab684856ec67baec25bea7a39370ac99c5419ea646b55cc167da",
+      "hash": "7f5e735133346874b76b9312913c47194b61268b65606ed2b9c09c088656d56d",
       "title": "What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:54:42.676Z",
-      "matches": []
+      "at": "2026-12-11T01:04:19.871Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "visual studio code; copilot integration; symbol search"
+        }
+      ]
     },
     "video/LerAo-GGl8U": {
       "kind": "video",
@@ -51297,13 +51311,13 @@
     "video/lH2Z4xfdhmY": {
       "kind": "video",
       "key": "video/lH2Z4xfdhmY",
-      "hash": "5fceed842247fca3604bf5ed26b1557a21734e6f88cb82cbb1d7a1f852b990db",
+      "hash": "5161f88bea10978f13f970a14a0fad48f7b8bbcbe943a2b702abef7d6875187a",
       "title": "What’s New: Data Search Improvements (For Developers) (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T16:27:53.374Z",
+      "at": "2026-12-11T01:04:24.684Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language",
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
           "quote": "Modern search; full-text search; optimized for text search property"
         }
       ]
@@ -51360,37 +51374,46 @@
     "video/lofGuQRe1BM": {
       "kind": "video",
       "key": "video/lofGuQRe1BM",
-      "hash": "9a4ac686202039f9cbaa3c8f7616bef983c89c3efac2f7b013d9fa67fbb2a83b",
+      "hash": "29cf02d8c6b7eeb9f00ae7963aa483954125a7cea272ac825f8ba18ddb09164a",
       "title": "What's New: AL - Language (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:31.616Z",
+      "at": "2026-12-11T01:04:24.684Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements",
-          "quote": "AL language; tables; pages; interfaces; queries; ternary operator"
+          "quote": "al language; tables; pages; interfaces; queries; date and time"
         }
       ]
     },
     "video/LohKv5znIaY": {
       "kind": "video",
       "key": "video/LohKv5znIaY",
-      "hash": "cf314a0d41f334e96a97980a5b90192db7d7c3acd02129c7491153c74be46b41",
+      "hash": "bfab688fb2e90e44d89b1f8bdb2da911a55a26b34cb11d52d6cbcce138ee895a",
       "title": "Use Actionable Error Messages to Unblock Users",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:23.870Z",
-      "matches": []
+      "at": "2026-12-11T01:04:19.871Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
+          "quote": "error handling; onboarding; actionable errors"
+        }
+      ]
     },
     "video/lpwDSdEJrIQ": {
       "kind": "video",
       "key": "video/lpwDSdEJrIQ",
-      "hash": "f360533255881e9e73967165fc93c3de91ecc52e43e1fe4346e4a738e738dc5a",
+      "hash": "85a6737aa6287a4594b585d88a228d00d47d4b8e1d2f43b54a6c05987875c6f3",
       "title": "Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast",
       "source": "yt-microsoft",
-      "at": "2026-10-07T23:41:36.828Z",
+      "at": "2026-12-11T01:04:24.684Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "al code performance; database optimization; sql queries; indexing; caching"
+          "quote": "al code performance; database optimization; sql queries; indexing"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
+          "quote": "telemetry; performance testing; Telemetry monitoring for long-running queries"
         }
       ]
     },
@@ -51434,10 +51457,10 @@
     "video/LuAHCXiwYn4": {
       "kind": "video",
       "key": "video/LuAHCXiwYn4",
-      "hash": "e96d6f249f77c89ed6b9b96624fd240018be5b9f69d56f74c7f591dcee2b179a",
+      "hash": "7d6b5946663277eb44710d5e8537d72d07d57e2e3d4c396bd3b60377cb7f9b3c",
       "title": "Swappable Claude Profiles: Per-Project Configs via Container Mounting (Part 3)",
       "source": "yt-stefanmaron",
-      "at": "2026-11-11T00:54:42.676Z",
+      "at": "2026-12-11T01:04:19.871Z",
       "matches": []
     },
     "video/LW2JNV01sJo": {
@@ -51651,18 +51674,14 @@
     "video/mnxOSl1Y9PI": {
       "kind": "video",
       "key": "video/mnxOSl1Y9PI",
-      "hash": "089d509598986664e8b31d137575bf74bfa8cea5c1e867717049bb5b30feed9b",
+      "hash": "7258a9b994b0f718c264a63abecc50dccb8b2f5145bee2cbe1d99f90b92edd0d",
       "title": "What's New: Key Updates in our Learning Content (documentation) For Developers (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:37.813Z",
+      "at": "2026-12-11T01:04:24.684Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
-          "quote": "Telemetry for AL Developers; Security for Developers; Extensibility Overview"
-        },
-        {
-          "topic": "topic/dev-itpro/development",
-          "quote": "Key Updates in our Learning Content documentation For Developers 2024 release wave 1"
+          "topic": "topic/dev-itpro/development/data-analytics-and-reporting",
+          "quote": "data analytics; reporting; error handling; troubleshooting; background processing"
         }
       ]
     },
@@ -52039,22 +52058,18 @@
     "video/nMiLzdfidos": {
       "kind": "video",
       "key": "video/nMiLzdfidos",
-      "hash": "bc64d3b6b0e36a5a5ff0a14c902fcba5dc8e6a250e432151a6916c83f2e73dd1",
+      "hash": "8494b174a0fd749e42d3a41f4602cd1387fe3d2ce37c5820f77adc8957b01d8b",
       "title": "What's New: AL Language (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:54:43.546Z",
+      "at": "2026-12-11T01:04:24.684Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "AL tools for GitHub Copilot in VS Code; Automatic diagnostic fixing with Copilot"
         },
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
           "quote": "AL MCP server for non-VS Code agents; Automated agentic pipelines with AL MCP"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language",
-          "quote": "json support; data transfer; namespaces; fully qualified names"
         }
       ]
     },
@@ -52494,22 +52509,14 @@
     "video/P-7dYVfB73E": {
       "kind": "video",
       "key": "video/P-7dYVfB73E",
-      "hash": "14a5977a635463f331e9cb445a3e3a698a54e6a2a61c486ce461dba5552f920c",
+      "hash": "6c39436809c105fbcfb8ff73f3622b5957d8b088e6b1b42c49fa942a3bb58186",
       "title": "Business Central Under the Hood episode 6: We Have Too Many Events!",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:31.227Z",
+      "at": "2026-12-11T01:04:19.871Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
-          "quote": "Events; extensibility; componentization; code customization; extensions; cloud migration; event telemetry"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extensibility/using-events",
-          "quote": "Integration Events; Workflow Events; Event Usage Telemetry; Handled events"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
-          "quote": "Event telemetry; Event Usage Telemetry; Event Distribution Analysis"
+          "quote": "Integration Events; extensibility; interfaces"
         }
       ]
     },
@@ -52671,14 +52678,14 @@
     "video/PHmFqehrPG4": {
       "kind": "video",
       "key": "video/PHmFqehrPG4",
-      "hash": "e78e06e4595359912be4db4f9506ca969ea39aa96159c6bbc02b60012a70f2b2",
+      "hash": "7134584d019e8dfecd317af18a03d299d964eb92ae2f4eadb7cf1e65bee503d0",
       "title": "What's New: AL - Interfaces (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:31.227Z",
+      "at": "2026-12-11T01:04:20.758Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces",
-          "quote": "Interface Extension; Type Checking with Is Operator for Interfaces; Interface Casting with As Operator"
+          "quote": "interfaces; extensibility; interface extension; type checking; casting"
         }
       ]
     },
@@ -52788,14 +52795,14 @@
     "video/PZVTTem-nZw": {
       "kind": "video",
       "key": "video/PZVTTem-nZw",
-      "hash": "853be4f8ccf871478758665102b25136258e84fd810d57b4eafc74bf8013128a",
+      "hash": "2cca54d1578ce9f079ead03104fc05a91ea8d094ef2b5e6a3987ac6297445dd0",
       "title": "Creating TableExtensions in BC29 like we're back in NAV (But Business Central)",
       "source": "yt-hougaard",
-      "at": "2026-10-07T00:19:31.227Z",
+      "at": "2026-12-11T01:04:20.758Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Table extensions; cross-app keys; Load fields for selective field retrieval"
+          "quote": "table extensions; cross-app keys; sql performance; extension storage"
         }
       ]
     },
@@ -52865,11 +52872,16 @@
     "video/q2Fu_dqn2qo": {
       "kind": "video",
       "key": "video/q2Fu_dqn2qo",
-      "hash": "f39cd4f3f8e386461f897f87e689660d43dccd5736c15c80bff3e90606e591e6",
+      "hash": "b307dd534d1c9b6bac091b5b394557b18b16343502badda017edbba19827db38",
       "title": "What's New: Enhanced Demo Data (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T23:41:57.951Z",
-      "matches": []
+      "at": "2026-12-11T01:04:15.385Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Purchasing Demo Data Enhancements; Purchasing; demo data"
+        }
+      ]
     },
     "video/q3xnjJD32kk": {
       "kind": "video",
@@ -52942,22 +52954,14 @@
     "video/qABlX4AL3GM": {
       "kind": "video",
       "key": "video/qABlX4AL3GM",
-      "hash": "01f215acc09ce160e84899a9cb7363d7732b52e6d07b941d2810dd6e7c0b38c1",
+      "hash": "14e7260ad313047737079233bc94c55d7b8f7a40e22ac07a6a33199d18e791e2",
       "title": "Business Central 29.0: Major Change to Table Extensions & SQL.",
       "source": "yt-saurav",
-      "at": "2026-10-07T23:41:42.465Z",
+      "at": "2026-12-11T01:04:24.684Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
-          "quote": "table extensions; sql storage model; database performance; indexes"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "Unified table storage for extensions; Cross-field indexes spanning base and extension tables"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Improved database operation performance for extensions; Partial record loading with set load field"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
+          "quote": "table extensions; sql storage model; database performance; unified table storage"
         }
       ]
     },
@@ -53113,14 +53117,14 @@
     "video/QhHgkCe3kkk": {
       "kind": "video",
       "key": "video/QhHgkCe3kkk",
-      "hash": "0c07d5bb49e5b26b1040aae486a916f05da1e63bac8394fb5c5cf1c9d5648441",
+      "hash": "7299240649e192d3864175db57e2e5fc0b8ab95e0e08ceeaf851a8acd328d09e",
       "title": "What's New in AL:  Embedding Resources in Applications (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:31.227Z",
+      "at": "2026-12-11T01:04:20.758Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language",
-          "quote": "Embedding resources in applications; get resource function; Multiple resource folders"
+          "quote": "Embedding resources in applications; get resource function; al development"
         }
       ]
     },
@@ -53172,18 +53176,14 @@
     "video/qlFEdXPjX6A": {
       "kind": "video",
       "key": "video/qlFEdXPjX6A",
-      "hash": "c0acd9d9c46340fd39efe573bc5f5f0650e37aaa8d47875850a376b3e765a6e7",
+      "hash": "96c6623a0f0ecacd62ddada0272e12130c9fda6394cb5f1c056c0accff473148",
       "title": "What's New: AL Language (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:35.644Z",
+      "at": "2026-12-11T01:04:26.007Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements",
-          "quote": "AL Language (2025 release wave 2). Topics: al language; allowing customizations; mask type; extended data types"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "AI Test Type; Required Test Isolation Property; Cancellation Token Propagation in VS Code"
+          "topic": "topic/dev-itpro/development/the-al-programming-language",
+          "quote": "AL Language (2025 release wave 2). Topics: al language; allowing customizations; mask type"
         }
       ]
     },
@@ -53610,14 +53610,22 @@
     "video/Rh1AFX9A1x4": {
       "kind": "video",
       "key": "video/Rh1AFX9A1x4",
-      "hash": "ed8a9d4acb57dcca0ea3a5a44b1c63d676df14ed717dd06d92c57da11aafcde8",
+      "hash": "b21a6b35e3e2a5cbf37f9b63909f548b32572af4e641b48a11aba72d70b440f6",
       "title": "What's New: Data Analysis (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-10T00:52:31.739Z",
+      "at": "2026-12-11T01:04:15.174Z",
       "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
+          "quote": "Add columns from related tables in analysis mode; Open analysis mode data in Excel; Copilot analysis assist"
+        },
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
           "quote": "analysis mode; related tables; data analysis; excel export; list pages"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-apis",
+          "quote": "AL get URL method parameter for analysis layout"
         }
       ]
     },
@@ -53937,11 +53945,20 @@
     "video/SHOAw9GehdI": {
       "kind": "video",
       "key": "video/SHOAw9GehdI",
-      "hash": "59975986d5619e470eb270e633971b288a57a7ed830fbffba3448708635d0b06",
+      "hash": "a90517392cdaefaf94e428f350dadf9c0b8ebeadcb6030206290abc40c0ffae2",
       "title": "What's New: Data Analysis (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-10T00:52:31.739Z",
-      "matches": []
+      "at": "2026-12-11T01:04:15.174Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
+          "quote": "Analysis Assist Copilot; Add Columns from Related Tables; Data Analysis Feature"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis",
+          "quote": "data analysis; analysis mode; pivot; date hierarchy; ad hoc analysis; server-side loading"
+        }
+      ]
     },
     "video/sIWz2yPqLpo": {
       "kind": "video",
@@ -54256,10 +54273,10 @@
     "video/TH70oJI4Ae0": {
       "kind": "video",
       "key": "video/TH70oJI4Ae0",
-      "hash": "e637e4dc0d1e6db2ad1ade9c02fbf603c32ece7270b73ee79d9a51f8c8fe919b",
+      "hash": "7151407082e627eab4df24ba20c02535ff772c23454268d6da7c0806b74e19c5",
       "title": "Business Central 29: How Many Fields Can a Table Really Have?",
       "source": "yt-saurav",
-      "at": "2026-10-07T23:41:39.412Z",
+      "at": "2026-12-11T01:04:20.758Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
@@ -54435,11 +54452,16 @@
     "video/TVQ9ydSq6F8": {
       "kind": "video",
       "key": "video/TVQ9ydSq6F8",
-      "hash": "62eb6c6614ca3397f64f834aa03ec5b6c598902ad0963f490ed55f39f761bbe8",
+      "hash": "b2c2d19cca3623dcbe4d9af115e79bb8ed9a52e6879f4fdbc13f288d285ea8ac",
       "title": "What's Cooking in Business Central: Adding Resources to AL Applications",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:27.398Z",
-      "matches": []
+      "at": "2026-12-11T01:04:20.758Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language",
+          "quote": "al resources; resource folders; blob data; json parsing; extension packaging"
+        }
+      ]
     },
     "video/Ty6ZvzJYAvI": {
       "kind": "video",
@@ -54466,18 +54488,14 @@
     "video/TY82NR2hGEg": {
       "kind": "video",
       "key": "video/TY82NR2hGEg",
-      "hash": "80fb1ed3c60a29003d42fe1cbfd8c81cde99ef845c9c943519a76c2fac411a52",
+      "hash": "153e22b3db852005ae7c0476b747283509bba62333e90c80341041cdf7752b09",
       "title": "What's New: Business Central Developer Tools (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-27T01:01:39.240Z",
+      "at": "2026-12-11T01:04:20.758Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/namespaces-in-al",
-          "quote": "Namespaces in AL language; Using directives for namespace imports; Namespace code actions"
-        },
-        {
-          "topic": "topic/dev-itpro/development/development-environment/configure-the-development-environment/json-files",
-          "quote": "AL Doc reference documentation tool; XML documentation comments; DocFX integration"
+          "topic": "topic/dev-itpro/development/development-environment/configure-the-development-environment",
+          "quote": "AL language extension; pre-release versions; linux support; wsl; namespaces"
         }
       ]
     },
@@ -54808,20 +54826,11 @@
     "video/urLsKPqOSbc": {
       "kind": "video",
       "key": "video/urLsKPqOSbc",
-      "hash": "affd8c83d223efd0b86e993416d1ae9f924978c98d7de6f111889481bef72a3e",
+      "hash": "c466b2b76f4396a7dbbb53408333e23abd89812d275e6baa00b4ad2a8f646397",
       "title": "Exploring Rabbit Holes with AL Tool Graphs",
       "source": "yt-hougaard",
-      "at": "2026-10-28T08:41:34.228Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "AL Tool Graph method filtering with selectors; AL graph visualization"
-        },
-        {
-          "topic": "topic/dev-itpro/development/get-started/altool",
-          "quote": "AL Tool Graphs; AL tools; call graphs; code analysis"
-        }
-      ]
+      "at": "2026-12-11T01:04:26.007Z",
+      "matches": []
     },
     "video/UTxX4XPLcgQ": {
       "kind": "video",
@@ -54854,10 +54863,10 @@
     "video/uxQRfChp96c": {
       "kind": "video",
       "key": "video/uxQRfChp96c",
-      "hash": "870337ce00583d257c4e5838b7a75291bfe69666f00da1d630afa55ffc656756",
+      "hash": "8e8420bac2eb6682803857374b32474c38b4f121c5c327e64044ab1233501763",
       "title": "What's New: Enhanced Financial Reporting (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:15.066Z",
+      "at": "2026-12-11T01:04:15.385Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics/financial-reporting",
@@ -54868,14 +54877,14 @@
     "video/uxYuoJP-uH8": {
       "kind": "video",
       "key": "video/uxYuoJP-uH8",
-      "hash": "7d819bffc513f471064eb55e7914cb48369ea0b36bbdbd21a77bcc0f39f4b85f",
+      "hash": "3e20df00c7f4967851de64f89c036a59f5656f581d50de6b5a752af1c7b9ef2f",
       "title": "Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas",
       "source": "yt-bcmusings",
-      "at": "2026-10-07T00:19:37.381Z",
+      "at": "2026-12-11T01:04:26.007Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extensibility",
-          "quote": "Application Area extension; Enable custom area function; Application area validation"
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
+          "quote": "Extend ApplicationArea with custom areas. application area extension; enable custom area function"
         }
       ]
     },
@@ -55093,14 +55102,18 @@
     "video/vLcb31rfZ48": {
       "kind": "video",
       "key": "video/vLcb31rfZ48",
-      "hash": "dc7434b09f901ead7e5b132d7121bfc93ee9c00b0086812247a74e053d98562e",
+      "hash": "9c5ff93e141babd2ba382cbb9bdad8af12a1834ba28f13301fe85e8eb36158c0",
       "title": "What's New: Document Reporting (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:15.066Z",
+      "at": "2026-12-11T01:04:15.385Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "word layouts; data picker; document reporting; word addin"
+          "quote": "Word Addin with Data Picker; Add Field Functionality; Add Repeater Functionality"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
+          "quote": "word layouts; document reporting; word addin; content controls; repeater fields"
         }
       ]
     },
@@ -55239,14 +55252,14 @@
     "video/vQU-oYfDn88": {
       "kind": "video",
       "key": "video/vQU-oYfDn88",
-      "hash": "1603a48aac425b64b0f54127f36a4d29e6ffef767607efe931c61d6f1c977450",
+      "hash": "d6032383e3c0af6388951afa33ca8b5c26f57a07c8a45fb3bed698de28643444",
       "title": "What's New: Moving Tables and Fields Between AppSource Extensions (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:19:37.381Z",
+      "at": "2026-12-11T01:04:26.007Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/moving-tables-and-fields-between-extensi",
-          "quote": "Move Tables and Fields Between Extensions; Obsolation Property; MoveTo and MoveFrom Properties"
+          "quote": "Moving Tables and Fields Between AppSource Extensions; Move Down Scenario; Move Up Scenario"
         }
       ]
     },
@@ -55349,14 +55362,18 @@
     "video/W003w36Isto": {
       "kind": "video",
       "key": "video/W003w36Isto",
-      "hash": "26d209fa164e7040ee9094f5216a8f020d7c718c1ce9204184f411cc9693f5da",
+      "hash": "1ceb6a2c5bc5aaf4ee945b19ac0892a0999d2b23810d245bfcfba15c20545850",
       "title": "What's New: Reporting (For Developers) (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:11.008Z",
+      "at": "2026-12-11T01:04:15.174Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Override Excel multiple data sheets property at layout level"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
+          "quote": "Obsolete report layouts using AL; Word layout date/time hierarchy"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deprecating-code",
+          "quote": "Obsoleting reports developer documentation"
         }
       ]
     },
@@ -56073,14 +56090,18 @@
     "video/XLUAuUWtJDw": {
       "kind": "video",
       "key": "video/XLUAuUWtJDw",
-      "hash": "58e19e4f16f34241a2c7d19982f3b244089bdc578e6fed516fb5d0588a29a946",
+      "hash": "8e81b5ea4ef2a7abebace9130a967f57aadd77ccf3c26c5d96972cb4dfe58b41",
       "title": "What's new in Document Reporting: Word add-in (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:11.008Z",
+      "at": "2026-12-11T01:04:15.174Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts",
-          "quote": "Word add-in; document reporting; data picker; company information"
+          "quote": "Table builder; design blocks; themes; header footer; layouts"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-excel",
+          "quote": "Word add-in; document reporting; table builder; design blocks"
         }
       ]
     },
@@ -56551,11 +56572,16 @@
     "video/yXz3ZlSioWQ": {
       "kind": "video",
       "key": "video/yXz3ZlSioWQ",
-      "hash": "9e260bbe19d158869d965f9e31b8b7aac2262677ad808f77f3483973cac1ab93",
+      "hash": "9108fb3336e23fbf66f3ee33644b5d6df743f7f3803901976df7becc4d0217c3",
       "title": "Introducing: Discover and Explore Reports (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:20:17.076Z",
-      "matches": []
+      "at": "2026-12-11T01:04:13.112Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
+          "quote": "Report Explorer; Information Icons on Report Links; Open Report in New Window"
+        }
+      ]
     },
     "video/Yy5km7Ml0_0": {
       "kind": "video",
@@ -56578,14 +56604,14 @@
     "video/Z0K38pXvjWk": {
       "kind": "video",
       "key": "video/Z0K38pXvjWk",
-      "hash": "3a9929765df9eee526ae2a8b9f6335ba7805da579250f476b2fec04497a37997",
+      "hash": "88fdc6562ee33cc60445ee233441865a1c95bce22fd12c724cac7c8e299571e7",
       "title": "Business Central: ToolTip Property Now Available on Pages",
       "source": "yt-saurav",
-      "at": "2026-11-11T00:54:42.529Z",
+      "at": "2026-12-11T01:04:24.044Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-          "quote": "ToolTip property on page objects; Action tooltip inheritance; Page-level tooltip consistency"
+          "quote": "ToolTip property on page objects; Action tooltip inheritance"
         }
       ]
     },

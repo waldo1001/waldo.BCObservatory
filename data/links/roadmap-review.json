@@ -36,58 +36,63 @@
     "573253": {
       "docs/learn-devitpro/dev-itpro/compliance/apptest-countries-and-translations.md@90b44bac961a4a76": {
         "verdict": "drop",
-        "reason": "General Business Central country/language availability page, not about Expense Agent.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "General Business Central country/language availability page, not specific to Expense Agent.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "docs/learn-smb-docs/business-central/about-locale-language.md@3d7fc4f5543ca12f": {
         "verdict": "drop",
-        "reason": "General multilanguage settings for Business Central, unrelated to Expense Agent language expansion.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "General multilanguage and region settings, unrelated to the Expense Agent expansion.",
+        "at": "2026-12-11T01:03:27.842Z"
+      },
+      "docs/learn-smb-docs/business-central/copilot-agents-region-language-availability.md@ee7893406918b882": {
+        "verdict": "keep",
+        "reason": "Reference page for Copilot and agent country/language availability that lists Expense Agent, so it documents this feature's scope.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Czech/fixed-assets.md@adbfab4b4d92d780": {
         "verdict": "drop",
         "reason": "Czech fixed assets localization, unrelated to Expense Agent.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Czech/how-to-depreciate-holidays-for-fixed-assets.md@3578c623e02c707c": {
         "verdict": "drop",
         "reason": "Czech depreciation holidays, unrelated to Expense Agent.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Czech/how-to-post-disposal-of-fixed-asset.md@9f78f5d153f7c559": {
         "verdict": "drop",
-        "reason": "Czech fixed asset disposal posting, unrelated to Expense Agent.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Czech FA disposal posting, unrelated to Expense Agent.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "video/Ax8yXCf7BY4#8@540c7fa06cc0c991": {
         "verdict": "drop",
         "reason": "Intrastat Czech localization, a different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "video/cVfZoDwKYpI#4@eaf903be6424c76f": {
         "verdict": "drop",
-        "reason": "Describes reading receipts in many languages, not new Expense Agent UI languages or regions.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Reading receipts in many languages is a different capability from supporting more user-interface languages and countries.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "video/kDixaZFPYE8#0@383ecc27de286746": {
         "verdict": "drop",
-        "reason": "Describes the earlier wave 1 languages (Danish, French, German, Spanish, English), not the new ones added by this feature.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Covers the earlier wave 1 languages (Danish, French, German, Spanish, English), not the new ones.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "video/kDixaZFPYE8#1@383ecc27de286746": {
         "verdict": "drop",
-        "reason": "Describes the earlier wave 1 country expansion, not the worldwide rollout in this feature.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Covers the earlier wave 1 country expansion, not worldwide availability.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "video/tj1vvsmAMVs#16@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Announces the new Expense Agent languages Czech, Dutch, Icelandic, Italian, Norwegian, and Swedish.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Announces the new Expense Agent languages: Czech, Dutch, Icelandic, Italian, Norwegian and Swedish.",
+        "at": "2026-12-11T01:03:27.842Z"
       },
       "video/tj1vvsmAMVs#17@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Announces the Expense Agent rollout to all countries starting in October.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Announces Expense Agent rolling out to all countries, the regional part of this feature.",
+        "at": "2026-12-11T01:03:27.842Z"
       }
     },
     "573254": {
@@ -4590,213 +4595,218 @@
     "573362": {
       "docs/learn-devitpro/dev-itpro/developer/ai-build-experience.md@380338ec7abcd417": {
         "verdict": "drop",
-        "reason": "PromptDialog page type is a developer UX pattern, not the new Copilot chat experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "PromptDialog page type is a developer UX framework, not the new Microsoft Copilot chat experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-23-1.md@f44dfb1e9d78ff4d": {
         "verdict": "drop",
-        "reason": "Update 23.1 covers older Copilot features unrelated to the new chat experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Update 23.1 notes cover other Copilot features, not the new chat experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-25-3.md@09bbc9e0701a0d94": {
         "verdict": "drop",
-        "reason": "Describes availability of the older Chat with Copilot in more countries.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Describes expansion of the older Chat with Copilot to more countries, not the new Microsoft Copilot experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-1.md@61057c2e42803890": {
         "verdict": "drop",
-        "reason": "Copilot test automation and e-documents are unrelated.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Update 26.1 notes about Copilot test automation and e-documents are unrelated.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "docs/learn-smb-docs/business-central/chat-with-copilot-faq.md@9c080f828ee14fa0": {
         "verdict": "keep",
-        "reason": "FAQ documents the new Microsoft Copilot experience replacing Chat with Copilot in version 29.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "FAQ documents the new Microsoft Copilot experience that replaces Chat with Copilot starting in version 29.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "docs/learn-smb-docs/business-central/chat-with-copilot.md@8c2f948df7cfe686": {
         "verdict": "keep",
-        "reason": "Documents using the new Microsoft Copilot in Business Central from version 29.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Learn page documents using the new Microsoft Copilot in Business Central from version 29.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
-      "docs/learn-smb-docs/business-central/enable-ai.md@09e2b1ef588fec9a": {
+      "docs/learn-smb-docs/business-central/copilot-agents-region-language-availability.md@ee7893406918b882": {
         "verdict": "drop",
-        "reason": "General Copilot and agent capabilities admin page without describing the new chat experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Generic availability reference listing many Copilot features without describing this one.",
+        "at": "2026-12-11T01:03:37.603Z"
+      },
+      "docs/learn-smb-docs/business-central/enable-ai.md@bff918f9b1245fc3": {
+        "verdict": "drop",
+        "reason": "General capability configuration page that only lists chat among many capabilities.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "docs/learn-smb-docs/business-central/microsoft-copilot-in-business-central-application-card.md@bb5a8202cb65cbf6": {
         "verdict": "keep",
-        "reason": "Application card describes Microsoft Copilot in Business Central, the new chat experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Application card describes how the new Microsoft Copilot works in Business Central, its capabilities and safeguards.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/06vgkq2EXmA#0@2fc13d2016352ab8": {
         "verdict": "drop",
-        "reason": "Describes the older built-in Copilot Chat implementation.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Describes how the older Copilot Chat was built, not the new Microsoft Copilot experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/2uXVammbab0#0@10681f557720691d": {
         "verdict": "drop",
-        "reason": "Describes the 2025 wave 1 Chat with Copilot, an older capability.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Covers the 2025 wave 1 Chat with Copilot, an older capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/gvIGhtqADS0#0@c312f59280bf514f": {
         "verdict": "drop",
-        "reason": "2024 wave 1 conversational chat is the older capability.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Covers the 2024 wave 1 conversational chat, an older capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/gvIGhtqADS0#1@c312f59280bf514f": {
         "verdict": "drop",
-        "reason": "Follow-up questions in the older 2024 chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Follow-up questions in the 2024 chat are an older capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/gvIGhtqADS0#2@c312f59280bf514f": {
         "verdict": "drop",
-        "reason": "Virtual assistant behavior of the older 2024 chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Virtual assistant in the 2024 chat is an older capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/H5EuObmeF4o#13@81bcc46a2071446e": {
         "verdict": "drop",
-        "reason": "Language enhancements to the older Chat with Copilot.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Language support for the 2025 wave 2 enhanced chat is an older capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/jdevJbGgB-k#1@459361fb7b123e3c": {
         "verdict": "drop",
-        "reason": "Describes the original chat Copilot in Business Central.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Describes the original chat Copilot, not the new Microsoft Copilot experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/mhfjycxWTyY#0@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Announces the new modern unified Copilot chat interface.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Announces the new modern, unified Copilot chat interface that is consistent across platforms.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/mhfjycxWTyY#1@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Shows Business Central data access in the new chat experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows the new chat experience reasoning over Business Central data.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/mhfjycxWTyY#3@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Shows admins enabling or disabling the new Copilot chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows the admin setting that enables or disables the new Copilot chat.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/mhfjycxWTyY#5@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Explains the new conversational interaction model of the new chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Explains the new conversational interaction model of the new chat experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/mhfjycxWTyY#8@a115c19762736a40": {
         "verdict": "keep",
         "reason": "Demonstrates multi-step reasoning in the new chat experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/mHrY_OI0qNo#11@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "2024 wave 1 chat for data discovery is the older capability.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Covers the 2024 chat for data discovery, an older capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/qP0id91bIlA#18@59f12f0e6854c074": {
         "verdict": "drop",
-        "reason": "Analysis assist is a different feature.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Analysis assist is a different Copilot feature.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/qP0id91bIlA#22@59f12f0e6854c074": {
         "verdict": "drop",
-        "reason": "Older Copilot and AI capabilities page, not the new chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "The 2024 Copilot and AI capabilities admin page is not part of the new chat experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/qP0id91bIlA#7@59f12f0e6854c074": {
         "verdict": "drop",
         "reason": "Prompt dialog page type is a different capability.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/TSLXzbeyE7Y#0@5adf71e51cbacc4f": {
         "verdict": "keep",
-        "reason": "Introduces Microsoft Copilot Chat built into Business Central (2026 wave 2).",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Introduces Microsoft Copilot Chat built into Business Central in 2026 wave 2.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/uMKLsKfKPc0#6@c699c51e2d0fb42c": {
         "verdict": "drop",
-        "reason": "Publishing Copilot Studio agents to M365 Copilot is a different capability.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "About publishing Copilot Studio agents to M365 Copilot, a different capability.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/V7NgFOIcGgM#0@b3bb1623a2426321": {
         "verdict": "keep",
-        "reason": "Announces the new Microsoft Copilot Chat coming to all Business Central users.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Announces the new Microsoft Copilot Chat in Business Central, with answers grounded in data and the web.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/V7NgFOIcGgM#7@b3bb1623a2426321": {
         "verdict": "keep",
-        "reason": "Explains admin opt-in/out control for the new Copilot chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Explains admin access control for the new Copilot chat.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/wBx8TkIHJ04#0@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Demonstrates the new Microsoft Copilot chat experience integrated into Business Central.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Introduces the new Microsoft Copilot chat experience integrated into Business Central.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/wBx8TkIHJ04#1@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Shows multi-turn conversations in the new Copilot chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows multi-turn conversations in the new 2026 Copilot chat.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/wBx8TkIHJ04#2@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Shows the new chat searching Business Central data including customizations.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows the new Copilot chat searching data, including customizations.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/wBx8TkIHJ04#3@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Shows permission-based filtering in the new chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows that the new Copilot chat respects user permissions and company context.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/WL3m2dffwU8#0@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Describes the unified Microsoft Copilot Chat across Microsoft products.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Describes the unified Microsoft Copilot experience across products that this feature brings.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/WL3m2dffwU8#2@7c5d71a65cba4c32": {
         "verdict": "keep",
         "reason": "Shows the Copilot button that opens the updated unified experience.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/WL3m2dffwU8#3@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Shows question answering on Business Central data in the new chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Demonstrates question answering on Business Central data in the new chat.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/WL3m2dffwU8#4@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Shows side-by-side data viewing in the new chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows side-by-side data viewing in the new chat experience.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/WL3m2dffwU8#5@7c5d71a65cba4c32": {
         "verdict": "keep",
         "reason": "Shows multi-turn conversation in the new chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/YX9UfUF0EsA#0@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Describes M365 Copilot chat replacing the old BC chat as unified home.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Explains that M365 Copilot chat replaces the isolated Business Central chat.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/YX9UfUF0EsA#12@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Describes Business Central tools powering the new M365 Copilot chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Describes the Business Central tools that power the new M365 Copilot chat.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/YX9UfUF0EsA#13@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Shows rich content responses in the new Copilot chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows rich content and citations in the new Copilot chat responses.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/YX9UfUF0EsA#14@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Explains M365 Copilot replacing the existing Copilot chat in BC.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Explains that the existing chat is being replaced by M365 Copilot.",
+        "at": "2026-12-11T01:03:37.603Z"
       },
       "video/YX9UfUF0EsA#9@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Shows page and record context awareness in the new Copilot chat.",
-        "at": "2026-11-30T14:55:02.314Z"
+        "reason": "Shows the new chat understanding the current page and record.",
+        "at": "2026-12-11T01:03:37.603Z"
       }
     },
     "573363": {

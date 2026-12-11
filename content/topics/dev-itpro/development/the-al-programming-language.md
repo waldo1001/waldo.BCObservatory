@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -321,7 +321,7 @@ links:
     - topic/dev-itpro/development/the-al-programming-language/code-analysis
   localizations: []
   videos:
-    - video/eUkx_VCcyoU
+    - video/qlFEdXPjX6A
   posts:
     - post/gerardorenteria-blog/10701
   guidelines: []
@@ -397,6 +397,6 @@ Start with "Programming in AL" for the basics, then move to the statements and m
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 15.0.1433841 (New version)](../../../posts/gerardorenteria-blog/10701.md) (community post): "The AL Language extension version 15.0 introduces implicit conversion between Record and RecordRef"
-- [What's New: AL Language (2025 release wave 1)](../../../videos/eUkx_VCcyoU.md) (video): "AL Language; resources; pages; reports; strings; json; yaml"
+- [What's New: AL Language (2025 release wave 2)](../../../videos/qlFEdXPjX6A.md) (video): "AL Language (2025 release wave 2). Topics: al language; allowing customizations; mask type"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

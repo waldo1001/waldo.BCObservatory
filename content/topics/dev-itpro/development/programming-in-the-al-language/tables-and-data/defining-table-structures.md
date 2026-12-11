@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T21:13:11.962Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,10 +84,10 @@ links:
   videos:
     - video/KkOr-hX0frQ
     - video/PZVTTem-nZw
+    - video/qABlX4AL3GM
     - video/TH70oJI4Ae0
   posts:
     - post/aardvarklabs-blog/2827
-    - post/demiliani-com/12623
     - post/duiliotacconi-com/2201
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504
@@ -123,8 +123,8 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 3
-  blog: 13
+  video: 4
+  blog: 12
   guideline: 0
 bc_forms: []
 member_hash: f4fef1b2446c586c258d687af1fd453a03d9d093168b44db9f072869a19e2480
@@ -181,9 +181,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#208 2 AL/BC patterns: TableRelation field length and RecordRef.Open Temp parameter](../../../../../changes/bcquality/208.md) (code change): "Table relation fields shorter than their target compile cleanly but fail at runtime"
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../../changes/bcquality/237.md) (code change): "storing it on business-owned records rather than relying on Job Queue Entry existence"
 - [#256 Fixtures: make two samples comply with the sibling articles they trip](../../../../../changes/bcquality/256.md) (code change): "upgrade tag in the InitValue good sample is now registered"
-- [How to Use Concealed Text Fields in Business Central AL](../../../../../posts/aardvarklabs-blog/2827.md) (community post): "Developers set MaskType = Concealed on field definitions in AL code"
-- [Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.](../../../../../posts/demiliani-com/12623.md) (community post): "Allows rendering PDF files and images in FactBox elements"
-- [Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2](../../../../../posts/duiliotacconi-com/2201.md) (community post): "Maximum of 1018 regular fields can be defined in a table"
+- [How to Use Concealed Text Fields in Business Central AL](../../../../../posts/aardvarklabs-blog/2827.md) (community post): "apply the MaskType property to Code, Text, Decimal, and Integer fields"
+- [Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2](../../../../../posts/duiliotacconi-com/2201.md) (community post): "field count limits (1018 fields), SQL Server 8KB record size constraints"
 - [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "Business Central version 29 enables developers to migrate table fields from Integer to BigInteger"
 - [Business Central 29: How Many Fields Can a Table Really Have?](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504.md) (community post): "BC 29 changed table-extension storage from companion tables to a single database table"
 - [BC Friday Tips #55 CaptionClass](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-55-captionclass--dc79ed3961.md) (community post): "CaptionClass property enables dynamic captions that adapt based on data"
@@ -195,7 +194,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field](../../../../../posts/yzhums-com/68658.md) (community post): "MinValue and MaxValue properties on table or page fields"
 - [Business Central 2026 release wave 2 (BC29): Migrate table fields from Integer to BigInteger (Support for BigInteger field migration)](../../../../../posts/yzhums-com/76388.md) (community post): "Migrate table fields from Integer to BigInteger data types with compiler warnings"
 - [How to Migrate Business Central Table Fields from Integer to BigInteger \| Version 29 Preview](../../../../../videos/KkOr-hX0frQ.md) (video): "Migrate Business Central Table Fields from Integer to BigInteger"
-- [Creating TableExtensions in BC29 like we're back in NAV (But Business Central)](../../../../../videos/PZVTTem-nZw.md) (video): "Table extensions; cross-app keys; Load fields for selective field retrieval"
+- [Creating TableExtensions in BC29 like we're back in NAV (But Business Central)](../../../../../videos/PZVTTem-nZw.md) (video): "table extensions; cross-app keys; sql performance; extension storage"
+- [Business Central 29.0: Major Change to Table Extensions & SQL.](../../../../../videos/qABlX4AL3GM.md) (video): "table extensions; sql storage model; database performance; unified table storage"
 - [Business Central 29: How Many Fields Can a Table Really Have?](../../../../../videos/TH70oJI4Ae0.md) (video): "table extensions; field limits; sql server columns; data types"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

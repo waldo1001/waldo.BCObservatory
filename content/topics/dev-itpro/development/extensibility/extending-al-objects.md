@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,7 +82,7 @@ links:
     - topic/dev-itpro/development/extensibility
   localizations: []
   videos:
-    - video/qABlX4AL3GM
+    - video/uxYuoJP-uH8
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1
     - post/yzhums-com/61818
@@ -162,6 +162,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9217 [Extensibility][SubscriptionBilling]: Make IsLineAttachedToBillingLine accessible from external apps in Sales Line and Purchase Line](../../../../changes/bcapps/9217.md) (code change): "IsLineAttachedToBillingLine procedure visibility changed from internal to public"
 - [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "table extension fields are stored in the database"
 - [Dynamics 365 Business Central: How to substitute a page for another page via AL](../../../../posts/yzhums-com/61818.md) (community post): "Page substitution in Dynamics 365 Business Central allows developers to redirect"
-- [Business Central 29.0: Major Change to Table Extensions & SQL.](../../../../videos/qABlX4AL3GM.md) (video): "table extensions; sql storage model; database performance; indexes"
+- [Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas](../../../../videos/uxYuoJP-uH8.md) (video): "Extend ApplicationArea with custom areas. application area extension; enable custom area function"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

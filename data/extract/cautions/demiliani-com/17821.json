@@ -1,0 +1,42 @@
+{
+  "item_id": "blog/demiliani-com/17821",
+  "page_id": "post/demiliani-com/17821",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "Windows Server 2012 and 2012 R2 were not included in Microsoft's list at release time, so no fix is listed for them.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "breaking",
+      "quote": "In my analysis, a container created before the December update is still vulnerable even on a fully patched host.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Do not do this on Business Central web servers, because Setup requires it.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Restarting a container does not update it.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005604,
+    "posts_in_call": 1
+  }
+}

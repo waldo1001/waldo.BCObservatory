@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -414,6 +414,7 @@ links:
     - video/D56EVy3JgHA
     - video/DvZd6y69sWk
     - video/kDiDMPEaU0E
+    - video/q2Fu_dqn2qo
     - video/sqjb_gsXqM8
     - video/WjF_sESaIPo
   posts:
@@ -494,7 +495,7 @@ children:
 coverage:
   learn: 62
   code: 82
-  video: 8
+  video: 9
   blog: 17
   guideline: 0
 bc_forms:
@@ -718,6 +719,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching"
 - [What's Cooking in Business Central: Edit Purchase Order Emails before Sending them to your Supplier](../../../videos/DvZd6y69sWk.md) (video): "Edit purchase order emails before sending them to your Supplier"
 - [What's New: Matching Purchase Invoices to Order and Receipt Lines (2026 release wave 1)](../../../videos/kDiDMPEaU0E.md) (video): "Match invoice line to multiple order lines; Match invoice to partial"
+- [What's New: Enhanced Demo Data (2026 release wave 1)](../../../videos/q2Fu_dqn2qo.md) (video): "Purchasing Demo Data Enhancements; Purchasing; demo data"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Drop Shipment Process Enhancements"
 - [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "purchase order creation; vendor management; automated"
 

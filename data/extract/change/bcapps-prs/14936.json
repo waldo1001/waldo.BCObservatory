@@ -8,11 +8,11 @@
   ],
   "summary": "MCP configuration now displays billing information in a simple notice instead of a dialog, removes \"Billable\" labels from tool names, and configuration imports preserve settings without requiring user confirmation.",
   "key_points": [
-    "Billing confirmation replaced with clickable notice on configuration card",
-    "\"Billable\" removed from Data Query Tools and Agent Tools names",
-    "Configuration imports retain Data Query Tools settings automatically",
-    "Unused confirmation page marked obsolete for 30.0 release",
-    "Regression tests updated for new behavior"
+    "Data Query Tools billing confirmation replaced by a clickable Copilot credits notice on the MCP configuration card",
+    "\"Billable\" removed from Data Query Tools and Agent Tools names; \"Preview\" kept",
+    "Configuration imports keep the Data Query Tools setting without interactive acknowledgement",
+    "Unused confirmation page retained as pending obsolete behind #if not CLEAN30",
+    "MCP Config Test updated for activation, imports and captions"
   ],
   "change_kind": "feature",
   "behavior_change": true,

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -97,6 +97,6 @@ Start with the concept page to understand the properties and staging. Then follo
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's New: Moving Tables and Fields Between AppSource Extensions (2025 release wave 1)](../../../../videos/vQU-oYfDn88.md) (video): "Move Tables and Fields Between Extensions; Obsolation Property; MoveTo and MoveFrom Properties"
+- [What's New: Moving Tables and Fields Between AppSource Extensions (2025 release wave 1)](../../../../videos/vQU-oYfDn88.md) (video): "Moving Tables and Fields Between AppSource Extensions; Move Down Scenario; Move Up Scenario"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

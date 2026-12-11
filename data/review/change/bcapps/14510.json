@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14510",
+  "input_hash": "9f0ae09726e8fd2ba8106cb205681644c1b78b4f43e5e9e04fcd2a87ca3bae7c",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:24.412Z",
+  "issues": [
+    "The summary reads the bug title as the defect: deletion was blocked and is now allowed. That is a reasonable reading of a 2-line fix in Subc. Transfer Management plus a test."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.033688,
+    "changes_in_call": 6
+  }
+}

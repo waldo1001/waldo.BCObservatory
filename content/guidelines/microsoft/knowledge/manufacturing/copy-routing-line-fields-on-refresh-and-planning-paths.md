@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dc0497faa463dfe756af12164c0be568fa12ed37
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/copy-routing-line-fields-on-refresh-and-planning-paths.md
     title: "microsoft/BCQuality: Copy routing line fields on both the refresh and the planning path"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/table/5409
       title: table 5409 "Prod. Order Routing Line"
@@ -162,6 +163,10 @@ See sample: [`copy-routing-line-fields-on-refresh-and-planning-paths.bad.al`](ht
 - [table 99000830 "Planning Routing Line"](../../../../objects/table/99000830.md) (possibly related: a code span names it)
 - [codeunit 99000773 "Calculate Prod. Order"](../../../../objects/codeunit/99000773.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -1,5 +1,5 @@
 {
-  "hubs": 609,
+  "hubs": 608,
   "generated_by": "pipeline/link/toc.ts",
   "topics": [
     {
@@ -12397,7 +12397,6 @@
         "topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview",
         "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
         "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
-        "topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview",
         "topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview",
         "topic/business-central/copilot-and-agent-capabilities/summarize-preview"
       ],
@@ -12450,8 +12449,6 @@
         "docs/learn-smb-docs/business-central/faqs-sales-order-taker-agent.md",
         "docs/learn-smb-docs/business-central/shopify/shopify-tax-matching.md",
         "docs/learn-smb-docs/business-central/shopify-tax-matching-application-card.md",
-        "docs/learn-smb-docs/business-central/suggest-item-substitutions-copilot.md",
-        "docs/learn-smb-docs/business-central/faq-suggest-item-substitutions-with-copilot.md",
         "docs/learn-smb-docs/business-central/suggest-number-series-copilot.md",
         "docs/learn-smb-docs/business-central/faq-suggest-number-series-with-copilot.md",
         "docs/learn-smb-docs/business-central/summarize-with-copilot.md",
@@ -12459,7 +12456,7 @@
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-troubleshoot.md"
       ],
       "system": "copilot",
-      "member_hash": "0a01e25dacff814bf56e43aab1b9ef5fc4ac9a13da4e2569f52b38e5b6d3ca6f"
+      "member_hash": "3fa2694ca1aefcecd935e5a06096236e82f59d384c2f284601ada801556c2051"
     },
     {
       "id": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
@@ -12695,22 +12692,6 @@
       "member_hash": "071b888cbfe701f4d2a9cb43121f620d432f1a9a592da3d8977e10abffab772a"
     },
     {
-      "id": "topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview",
-      "title": "Suggest item substitutions (preview)",
-      "toc": "business-central/TOC.md",
-      "breadcrumb": [
-        "Copilot and agent capabilities"
-      ],
-      "parent": "topic/business-central/copilot-and-agent-capabilities",
-      "children": [],
-      "members": [
-        "docs/learn-smb-docs/business-central/suggest-item-substitutions-copilot.md",
-        "docs/learn-smb-docs/business-central/faq-suggest-item-substitutions-with-copilot.md"
-      ],
-      "system": "inventory",
-      "member_hash": "8856a82342e458e25801ee163784ecc52082111e6ad5eecfdeeb315501d09a67"
-    },
-    {
       "id": "topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview",
       "title": "Suggest number series (preview)",
       "toc": "business-central/TOC.md",
@@ -12764,12 +12745,11 @@
         "docs/learn-smb-docs/business-central/faqs-payables-agent.md",
         "docs/learn-smb-docs/business-central/faq-sales-suggest-sales-lines-with-copilot.md",
         "docs/learn-smb-docs/business-central/faqs-sales-order-taker-agent.md",
-        "docs/learn-smb-docs/business-central/faq-suggest-item-substitutions-with-copilot.md",
         "docs/learn-smb-docs/business-central/faq-suggest-number-series-with-copilot.md",
         "docs/learn-smb-docs/business-central/faqs-summarize.md"
       ],
       "system": "copilot",
-      "member_hash": "f2775e8972cfc70743070e264192dc1ce538505db6e68fedc8c2bce0d391ad5d"
+      "member_hash": "dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1"
     },
     {
       "id": "topic/dev-itpro/what-s-new-and-planned",

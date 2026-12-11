@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.909Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -141,6 +141,7 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-missing-sales-invoices-in-the-api--9b9a0831d9
     - post/yzhums-com/63916
     - post/yzhums-com/71914
+    - post/yzhums-com/77184
   guidelines: []
   changes:
     - change/bcapps/14470
@@ -156,7 +157,7 @@ coverage:
   learn: 15
   code: 1
   video: 0
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 7214
@@ -229,6 +230,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [D365 Business Central: How to Fix Missing Sales Invoices in the API](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-missing-sales-invoices-in-the-api--9b9a0831d9.md) (community post): "data synchronization; troubleshooting; job queue"
 - [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Standard Dataverse connector uses scheduled job queue entries"
 - [Business Central 2026 release wave 1 (BC28): Map new Dataverse fields (New and custom Dataverse tables are readily available for mapping from the lookup on Integration Table column)](../../../../posts/yzhums-com/71914.md) (community post): "New fields added to Dataverse can now be mapped through the Integration Table Mappings page"
+- [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../../../../posts/yzhums-com/77184.md) (community post): "Data mirroring replicates Business Central data to Microsoft Fabric"
 
 ## Business Central pages and reports
 

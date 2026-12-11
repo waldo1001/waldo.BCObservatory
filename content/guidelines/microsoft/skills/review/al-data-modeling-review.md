@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:18:12.744Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 05990b07234ba51fca593a3e2f61a6cd353f440f
@@ -39,6 +39,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/298
     - change/bcquality/292
     - change/bcquality/290
     - change/bcquality/237
@@ -452,6 +453,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
 - [#292 Refactor review fixtures into article-local registrations](../../../../changes/bcquality/292.md), 2026-12-01
 - [#290 Attachment cleanup by document type](../../../../changes/bcquality/290.md), 2026-11-30
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../changes/bcquality/237.md), 2026-10-20

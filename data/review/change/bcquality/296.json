@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcquality-prs/296",
+  "input_hash": "2c24d180473ef6b557e50623e5bd74a5faae5ad143d0a746a2c03ee2edf02176",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-11T01:06:24.412Z",
+  "issues": [
+    "The '60+ articles' count is not supported. The 118 files include paired .bad.al/.good.al/.md triples and fixtures, so 60 articles is very unlikely and cannot be checked from the list.",
+    "The rest matches the description: price precedence, list lifecycle, field propagation, returns and corrections, AL examples, router/index registration."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.033688,
+    "changes_in_call": 6
+  }
+}

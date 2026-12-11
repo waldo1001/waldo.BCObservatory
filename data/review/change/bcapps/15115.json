@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15115",
+  "input_hash": "966619d062007c3c556ce64253569342451c22ab232c3591537a554399dd37eb",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-11T01:06:26.715Z",
+  "issues": [
+    "Matches the described cause and fix across W1 and seven country layers with a regression test"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025443,
+    "changes_in_call": 6
+  }
+}

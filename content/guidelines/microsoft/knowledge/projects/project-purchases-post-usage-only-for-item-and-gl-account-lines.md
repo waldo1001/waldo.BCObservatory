@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f65a89f5946e0cc00bf7652019f5cf791712fb8a
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/project-purchases-post-usage-only-for-item-and-gl-account-lines.md
     title: "microsoft/BCQuality: Project purchases post usage only for item and G/L account lines"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/table/210
       title: table 210 "Job Journal Line"
@@ -187,6 +188,10 @@ See sample: [`project-purchases-post-usage-only-for-item-and-gl-account-lines.ba
 - [codeunit 212 "Res. Jnl.-Post Line"](../../../../objects/codeunit/212.md) (possibly related: a code span names it)
 - [table 203 "Res. Ledger Entry"](../../../../objects/table/203.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:20.467Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e5f1efa04ef60cd439d8858c75806d04ee532488
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/296
   related:
     - to: object/table/7000
       title: table 7000 "Price List Header"
@@ -297,6 +298,10 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 - [codeunit 7001 "Price Calculation Mgt."](../../../../objects/codeunit/7001.md) (possibly related: a code span names it)
 - [codeunit 7017 "Price List Management"](../../../../objects/codeunit/7017.md) (possibly related: a code span names it)
 - [enum 7009 "Price Type"](../../../../objects/enum/7009.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
 
 ---
 

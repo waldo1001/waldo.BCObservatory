@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcquality-prs/297",
+  "input_hash": "e3701b0fb493843f6ae73a7db6fa09a4a027e0945622a756d5ede0331746267d",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-11T01:06:15.361Z",
+  "issues": [
+    "Key point claims 19 knowledge articles; the file list shows 17 article markdown files (8 manufacturing, 9 projects)."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.04007,
+    "changes_in_call": 2
+  }
+}

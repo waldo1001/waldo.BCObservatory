@@ -42950,8 +42950,16 @@
         "30"
       ],
       "introduced": "29",
-      "changed": [],
-      "obsoleted": [],
+      "changed": [
+        "30"
+      ],
+      "obsoleted": [
+        {
+          "version": "29",
+          "state": "Pending",
+          "tag": "30.0"
+        }
+      ],
       "removed": null
     },
     "8378": {

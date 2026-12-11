@@ -3,7 +3,7 @@
 > Microsoft's BCQuality knowledge base for AL (microsoft/BCQuality, MIT): each rule and review skill as a page with its own text,
 > its good and bad examples, the objects and Learn pages it names and the pull requests that changed it. Frontmatter: schemas/frontmatter.guideline.json.
 
-608 rules and review skills, by domain.
+609 rules and review skills, by domain.
 
 ## performance
 
@@ -342,6 +342,7 @@
 - [OnAfterPostPurchaseDoc has no PreviewMode parameter](microsoft/knowledge/sales-purchase/onafterpostpurchasedoc-has-no-previewmode-parameter.md): Purch.-Post raises OnAfterPostPurchaseDoc after its commit step, like Sales-Post raises OnAfterPostSalesDoc. (microsoft)
 - [OnAfterPostSalesDoc runs after the posting commit](microsoft/knowledge/sales-purchase/onafterpostsalesdoc-runs-after-the-posting-commit.md): In normal sales posting, Sales-Post calls Commit() after finalizing the posted documents and entries, and only then raises OnAfterPostSalesDoc. (microsoft)
 - [Plan the full path of a custom sales field before building it](microsoft/knowledge/sales-purchase/plan-the-full-path-of-a-custom-sales-field.md): A field added to Sales Header or Sales Line does not travel through posting on its own. (microsoft)
+- [Posting checks must accept credit memos the system creates](microsoft/knowledge/sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md): A posting check that rejects a value on credit memos also rejects the credit memo that Cancel creates. (microsoft)
 - [Prepayment posting uses its own copy events](microsoft/knowledge/sales-purchase/prepayment-posting-uses-its-own-copy-events.md): Prepayment invoices and credit memos are posted by Sales-Post Prepayments and Purchase-Post Prepayments, not by Sales-Post or Purch.-Post. (microsoft)
 - [Propagate sales and purchase header fields to lines the standard way](microsoft/knowledge/sales-purchase/propagate-sales-and-purchase-header-fields-to-lines.md): Sales Header and Purchase Header have a routine for pushing a changed header field to the existing lines: UpdateSalesLinesByFieldNo and UpdatePurchLinesByFieldNo. (microsoft)
 - [Quote and blanket order conversion copies custom fields by record assignment](microsoft/knowledge/sales-purchase/quote-and-blanket-order-conversion-copies-custom-fields-by-assignment.md): Sales-Quote to Order (86), Blanket Sales Order to Order (87), Purch.-Quote to Order (96) and Blanket Purch. (microsoft)

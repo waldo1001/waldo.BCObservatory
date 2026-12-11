@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcquality-prs/295",
+  "input_hash": "a0b709d78f67c64ba90c0e7fdb21d7bf856441ff4c9beee1c9c6402ef9af0ccd",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-11T01:06:24.412Z",
+  "issues": [
+    "The '50+ articles' count is not supported. 106 files split into bad/good/md triples plus fixtures cannot be counted to 50 articles from what was given.",
+    "The SCM guidance on adjusted sales cost and the updates to existing SCM articles were left out."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.033688,
+    "changes_in_call": 6
+  }
+}

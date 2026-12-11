@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 5574f6f167ef2c5da6373344fdc47495548bfa29
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/service/carry-service-item-fields-through-service-item-lines-and-posting.md
     title: "microsoft/BCQuality: Carry service item fields through service item lines and service posting"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/294
   related:
     - to: object/table/5901
       title: table 5901 "Service Item Line"
@@ -208,6 +209,10 @@ See sample: [`carry-service-item-fields-through-service-item-lines-and-posting.b
 - [table 203 "Res. Ledger Entry"](../../../../objects/table/203.md) (possibly related: a code span names it)
 - [table 32 "Item Ledger Entry"](../../../../objects/table/32.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../../changes/bcquality/294.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

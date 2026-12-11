@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.991Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-11T01:08:04.134Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -105,7 +105,9 @@ links:
   topics:
     - topic/dev-itpro/development/programming-in-the-al-language
   localizations: []
-  videos: []
+  videos:
+    - video/1OiiA7SgqBY
+    - video/Rh1AFX9A1x4
   posts:
     - post/aardvarklabs-blog/2565
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
@@ -131,7 +133,7 @@ children: []
 coverage:
   learn: 10
   code: 0
-  video: 0
+  video: 2
   blog: 5
   guideline: 0
 bc_forms: []
@@ -194,5 +196,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #66 API v2 app](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579.md) (community post): "The app holds the standard API V2 objects used by Business Central"
 - [Quick Tip: Say Goodbye to OData on Microsoft Pages in Business Central 2027 Wave 1 (version 30.0)](../../../../posts/thinkaboutit-be/7061.md) (community post): "Developers must audit current integrations, migrate to custom extensions or query objects"
 - [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "OAuth 2.0 authentication is required for API access as Basic Auth was removed"
+- [#BCTalent Stories: SOCITAS](../../../../videos/1OiiA7SgqBY.md) (video): "API and AI Model Integration"
+- [What's New: Data Analysis (2025 release wave 1)](../../../../videos/Rh1AFX9A1x4.md) (video): "AL get URL method parameter for analysis layout"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

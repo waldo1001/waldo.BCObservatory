@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:23.791Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c5841468af7736dc300fce20f668231b42c25c95
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/296
   related:
     - to: object/codeunit/1303
       title: codeunit 1303 "Correct Posted Sales Invoice"
@@ -108,7 +109,7 @@ Cancel also posts the credit memo in the same run, normally after a `Commit`. If
 
 Classify every custom field that is mirrored on the posted invoice. Business data stays mirrored and needs no code; see [mirror sales fields on every TransferFields target](mirror-sales-fields-on-every-transferfields-target.md). Per-document state is cleared in a subscriber to `OnAfterCopySalesHeaderDone` on `Copy Document Mgt.`, which runs after the header copy and before the header is modified. Use `OnAfterCopyPurchHeaderDone` for purchases. Clearing it there covers Cancel, Correct, creating a corrective credit memo without posting, and a manual Copy Document from a posted invoice.
 
-Make custom posting checks valid for a credit memo created this way; see [posting checks must accept credit memos the system creates](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md). Test Cancel on an invoice that has the custom fields filled, and read the posted credit memo back.
+Make custom posting checks valid for a credit memo created this way; see [posting checks must accept credit memos the system creates](posting-checks-must-accept-credit-memos-the-system-creates.md). Test Cancel on an invoice that has the custom fields filled, and read the posted credit memo back.
 
 See sample: [`corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.good.al).
 
@@ -135,6 +136,10 @@ See sample: [`corrective-credit-memo-copies-custom-fields-from-the-posted-invoic
 - [codeunit 6620 "Copy Document Mgt."](../../../../objects/codeunit/6620.md) (possibly related: a code span names it)
 - [table 114 "Sales Cr.Memo Header"](../../../../objects/table/114.md) (possibly related: a code span names it)
 - [codeunit 1313 "Correct Posted Purch. Invoice"](../../../../objects/codeunit/1313.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
 
 ---
 

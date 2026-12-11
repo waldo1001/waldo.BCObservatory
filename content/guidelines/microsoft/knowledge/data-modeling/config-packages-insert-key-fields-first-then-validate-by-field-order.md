@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f58eca44acda939d305ae17d5068207704b603d6
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/config-packages-insert-key-fields-first-then-validate-by-field-order.md
     title: "microsoft/BCQuality: Configuration packages insert key fields first, then validate the rest in field order"
     date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/298
   related:
     - to: object/codeunit/8611
       title: codeunit 8611 "Config. Package Management"
@@ -139,6 +140,10 @@ Related: [initialize document defaults in InitRecord](initialize-document-defaul
 - [codeunit 8622 "Config. Insert With Validation"](../../../../objects/codeunit/8622.md) (possibly related: a code span names it)
 - [table 8616 "Config. Package Field"](../../../../objects/table/8616.md) (possibly related: a code span names it)
 
+## Changed by
+
+- [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
+
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

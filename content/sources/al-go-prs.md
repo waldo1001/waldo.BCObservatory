@@ -2,7 +2,7 @@
 id: source/al-go-prs
 type: source
 title: microsoft/AL-Go pull requests
-summary: "microsoft/AL-Go pull requests: 48 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot."
+summary: "microsoft/AL-Go pull requests: 50 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fed59caf9a43ae989ffa2485bde5870a84518694401c668fa43bfcd8627848d0
+  input_hash: f56e38efa7eaf7104aa4e7d424a51b01184286f4989f7604c5d69ca4a8e2a7a7
 evidence:
   - kind: code
     url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
@@ -82,6 +82,8 @@ links:
     - change/al-go/2425
     - change/al-go/2460
     - change/al-go/2485
+    - change/al-go/2483
+    - change/al-go/2500
     - change/al-go/2492
 source_id: al-go-prs
 kind: github-pr
@@ -89,26 +91,26 @@ url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 48
+item_count: 50
 footprint:
   systems:
     - id: platform
-      weight: 70
+      weight: 73
     - id: development
-      weight: 47
+      weight: 49
     - id: copilot
       weight: 4
     - id: integration
       weight: 2
   topics:
     - id: main
-      weight: 48
+      weight: 50
     - id: fix
-      weight: 31
+      weight: 32
     - id: feature
       weight: 14
     - id: other
-      weight: 2
+      weight: 3
     - id: refactor
       weight: 1
   objects: []
@@ -119,7 +121,7 @@ last_item: "2026-12-09"
 
 # microsoft/AL-Go pull requests
 
-> microsoft/AL-Go pull requests: 48 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot.
+> microsoft/AL-Go pull requests: 50 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot.
 
 [https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -127,10 +129,10 @@ last_item: "2026-12-09"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| platform (70) | main (48) |  |
-| development (47) | fix (31) |  |
+| platform (73) | main (50) |  |
+| development (49) | fix (32) |  |
 | copilot (4) | feature (14) |  |
-| integration (2) | other (2) |  |
+| integration (2) | other (3) |  |
 |  | refactor (1) |  |
 
 ## Flight path
@@ -138,11 +140,13 @@ last_item: "2026-12-09"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************************** 26
-- 2026-Q4: ********************** 22
+- 2026-Q4: ************************ 24
 
 ## Most recent
 
 - [#2492 Update signing tool and log its exit code](../changes/al-go/2492.md) (2026-12-09)
+- [#2500 Update default BCQuality content to v1.11](../changes/al-go/2500.md) (2026-12-09)
+- [#2483 Isolate build resources and cleanup on shared Docker hosts](../changes/al-go/2483.md) (2026-12-09)
 - [#2485 Recognize Application Test Library dependencies](../changes/al-go/2485.md) (2026-12-07)
 - [#2460 Fix non-ASCII characters in generated release notes](../changes/al-go/2460.md) (2026-12-07)
 - [#2425 Admin API for PTE publishing/installing for BC29 and later](../changes/al-go/2425.md) (2026-12-04)
@@ -160,7 +164,5 @@ Items per quarter, oldest first:
 - [#2407 Enable AL-Go for GitHub on GitHub Enterprise Cloud with data residency](../changes/al-go/2407.md) (2026-10-22)
 - [#2413 Only enable automatic Copilot review triggers when opted in](../changes/al-go/2413.md) (2026-10-20)
 - [#2402 Move Copilot review engine into AL-Go](../changes/al-go/2402.md) (2026-10-20)
-- [#2403 Fix dependency filenames containing commas](../changes/al-go/2403.md) (2026-10-14)
-- [#2396 Fix deployment environment discovery pagination](../changes/al-go/2396.md) (2026-10-09)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

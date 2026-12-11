@@ -20,7 +20,7 @@ review:
   at: "2026-10-08T01:56:09.637Z"
   flags: []
 generated:
-  at: "2026-12-02T00:15:44.908Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -105,7 +105,7 @@ preview:
   image_h: null
   site_name: Kine's info
   favicon: https://blog.kine.cz/favicon.ico?v=1
-  probed_at: "2026-11-10T00:49:31.089Z"
+  probed_at: "2026-12-11T01:02:44.387Z"
 ---
 
 # Business Central Development Serie - Part 2: Using AI for BC development

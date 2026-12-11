@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:10.494Z"
+  at: "2026-12-11T00:15:48.880Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8b29ff4e1cab99816d7f872817ba1e4dd4748bce
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/297
   related:
     - to: object/table/83
       title: table 83 "Item Journal Line"
@@ -137,6 +138,10 @@ See sample: [`carry-production-order-fields-to-output-and-consumption-journal-li
 - [tableextension 99000758 "Mfg. Item Journal Line"](../../../../objects/tableextension/99000758.md) (possibly related: a code span names it)
 - [codeunit 5510 "Production Journal Mgt"](../../../../objects/codeunit/5510.md) (possibly related: a code span names it)
 - [codeunit 5406 "Output Jnl.-Expl. Route"](../../../../objects/codeunit/5406.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08
 
 ---
 
