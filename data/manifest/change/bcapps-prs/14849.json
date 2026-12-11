@@ -6,10 +6,35 @@
   "title": "Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled",
   "url": "https://github.com/microsoft/BCApps/pull/14849",
   "published_at": "2026-12-10T14:08:31Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:17:58.449Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-11T00:18:05.265Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004368
+    },
+    "linked": {
+      "at": "2026-12-11T00:18:05.490Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-11T00:18:05.496Z",
+      "path": "content/changes/bcapps/14849.md"
     }
   },
   "input_hash": "c7a8937b3ede8c3838d3244f1ae3d72d21788e17:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "reminders keep create reminders setup filters when one is removed or the dialog is cancelled"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "18309dbe80572a98591dd57babe9aad900c9b6b0bd84647406b7d95d18a9225f"
 }

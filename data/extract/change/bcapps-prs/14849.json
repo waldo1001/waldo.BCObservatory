@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14849",
+  "number": 14849,
+  "title": "Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Create Reminders Setup now preserves all filters when one is removed or when the dialog is cancelled, preventing stored XML corruption that previously cleared all filters.",
+  "key_points": [
+    "Fixed filter BLOB clearing bug that corrupted stored XML when filters were edited or removed",
+    "Filters are now read first, written to temp blob, and only stored after user confirmation",
+    "Applied same pattern used in Issue and Send Reminders Setup tables for consistency",
+    "Five new tests validate filter preservation during removal and cancellation scenarios",
+    "No schema, signature, event or permission changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "finance"
+  ],
+  "quote": "Removing one filter from Overdue Entries Filter or Apply Fee Entries Filter cleared every filter in that selector.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004368,
+    "changes_in_call": 1
+  }
+}

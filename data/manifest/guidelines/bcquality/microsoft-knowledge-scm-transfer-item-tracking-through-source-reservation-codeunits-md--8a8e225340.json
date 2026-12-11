@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:15:00.621Z",
-      "blob": "719a9d776bf3db31ae2a1d55e8420468639672b6",
-      "words": 357,
+      "at": "2026-12-11T00:17:46.987Z",
+      "blob": "02b03b6141beb0da7d10f0ced8bad7642afa0167",
+      "words": 405,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:15:02.238Z",
+      "at": "2026-12-11T00:17:49.345Z",
       "path": "content/guidelines/microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.md"
     }
   },
@@ -43,8 +43,10 @@
       "quantity-base"
     ],
     "ai_usage": null,
-    "words": 357,
-    "identifiers": [],
+    "words": 405,
+    "identifiers": [
+      "TestItemFields"
+    ],
     "identifiers_rule": 2,
     "bcq": {
       "domain": "scm",
@@ -76,5 +78,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "719a9d776bf3db31ae2a1d55e8420468639672b6"
+  "output_hash": "02b03b6141beb0da7d10f0ced8bad7642afa0167"
 }

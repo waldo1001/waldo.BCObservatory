@@ -1,0 +1,61 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 316,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/316",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-10T13:07:22Z",
+  "merge_commit_sha": "f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)",
+  "body_hash": "82fd95b1c4b22b316585abb954ccc7ff39c42b024f12f371f9f16fe6977179e3",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "skills/do.md",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "skills/read.md",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 4,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 32,
+    "deletions": 8,
+    "al": 2
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "skills/do.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "skills/read.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

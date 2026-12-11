@@ -1,0 +1,96 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15145,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15145",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-10T13:31:46Z",
+  "merge_commit_sha": "5b5a952cf186a4eebc27152ae9e9af741530241a",
+  "author": "mynjj",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "PA V2 fixes to some failure modes",
+  "body_hash": "416344362573bb4b802cbec0cf3f41ee55834caf26c920b0ac313b311c728bc9",
+  "fixes_issues": [],
+  "work_items": [
+    659521
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/.resources/Prompts/PayablesAgent-AgentInstructions-V2.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/.resources/Prompts/PayablesAgent-PdfTextExtraction-SystemPrompt-V2.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAAgentTaskExecution.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAPDFTextExtraction.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 14,
+    "deletions": 6,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAAgentTaskExecution.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3314",
+        "type": "codeunit",
+        "id": 3314,
+        "name": "PA Agent Task Execution",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3314"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/Supporting/PAPDFTextExtraction.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3336",
+        "type": "codeunit",
+        "id": 3336,
+        "name": "PA PDF Text Extraction",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3336"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
+}

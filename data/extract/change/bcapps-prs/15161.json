@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15161",
+  "number": 15161,
+  "title": "Add GPT-6 chat deployment getters to System Application",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The System Application AI SDK now exposes getter methods for GPT-6 chat deployments and allows file-content messages with GPT-6 chat preview deployments.",
+  "key_points": [
+    "Added GetGPT6ChatLatest() returning gpt-6-chat-latest and GetGPT6ChatPreview() returning gpt-6-chat-preview methods",
+    "Enables callers to select latest and preview deployments without hard-coding deployment names",
+    "File-content messages now supported with GPT-6 chat preview alongside existing preview deployments",
+    "Updated compatibility error messaging to recommend the new preview option",
+    "Regression tests added to verify getter names and deployment compatibility"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004397,
+    "changes_in_call": 1
+  }
+}

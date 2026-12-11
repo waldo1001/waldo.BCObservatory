@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:59.095Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3164a907e64e328176c9da1cf052fcea2fb608a4
+  input_hash: a233e54e3256f964deca760b3925db229d67f226
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/xmlport/xmlport-run-import-argument-must-match-direction.md
     title: "microsoft/BCQuality: The `Import` argument of `Xmlport.Run` must match the XMLport's `Direction`"
-    date: "2026-11-19"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -56,7 +56,8 @@ countries:
 application_area:
   - all
 examples: 2
-identifiers: []
+identifiers:
+  - RequestWindow
 ---
 
 # The `Import` argument of `Xmlport.Run` must match the XMLport's `Direction`
@@ -81,7 +82,7 @@ See sample: [`xmlport-run-import-argument-must-match-direction.good.al`](https:/
 
 `Xmlport.Run(Xmlport::"Customer Export", false);` against an XMLport declared with `Direction = Export`. The author suppressed the request page and assumed the declared direction would be used; the omitted third argument defaults to import and the call raises a run-time error. Reviewer signal: a two-argument `Xmlport.Run` whose target XMLport is export-only.
 
-Do not report a two-argument call when the target's `Direction` is `Import`, and do not infer the direction from the XMLport's name when its definition is not available.
+Do not report a two-argument call when the target's `Direction` is `Import`, and do not infer the direction from the XMLport's name when its definition is not available. A three-argument call such as `Xmlport.Run(Id, false, false)` is the compliant shape for an export-only XMLport, not a violation: the second argument is `RequestWindow` and the third is `Import`, so `Import` is already passed as `false`.
 
 See sample: [`xmlport-run-import-argument-must-match-direction.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/xmlport/xmlport-run-import-argument-must-match-direction.bad.al).
 
@@ -100,4 +101,4 @@ See sample: [`xmlport-run-import-argument-must-match-direction.bad.al`](https://
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

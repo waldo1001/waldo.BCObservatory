@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:01.502Z"
+  at: "2026-12-11T00:18:45.181Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 06090b126004c5e976c76a800b6ae8acec0119a3
+  input_hash: 55cc41cbb01e2d6fddf03757901389d6598f840e
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-finance-review.md
     title: "microsoft/BCQuality: AL Finance review"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -223,7 +223,93 @@ unrecoverable retrieval or evaluation error.
 ## Output
 
 Output conforms to the DO findings-report contract. Every finding this skill
-emits MUST set `findings[].domain` to `"Finance"`.
+emits MUST set `findings[].domain` to `"Finance"`. A populated example:
+
+```json
+{
+  "skill": {
+    "id": "al-finance-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "microsoft/knowledge/finance/apply-ledger-entries-through-application-codeunits.md",
+      "severity": "major",
+      "message": "The routine settles customer invoices by setting Open to false and Remaining Amount to zero on Cust. Ledger Entry. Settlement must go through the application workflow so detailed ledger entries are posted.",
+      "location": {
+        "file": "src/Finance/SettleInvoices.Codeunit.al",
+        "line": 40,
+        "range": {
+          "start-line": 40,
+          "end-line": 44
+        }
+      },
+      "references": [
+        {
+          "path": "microsoft/knowledge/finance/apply-ledger-entries-through-application-codeunits.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Finance",
+      "suggested-code-omission-reason": "application requires the posting codeunit flow, not a local edit"
+    }
+  ],
+  "suppressed": []
+}
+```
+
+When no applicable knowledge is available, the report is:
+
+```json
+{
+  "skill": {
+    "id": "al-finance-review",
+    "version": 1
+  },
+  "outcome": "no-knowledge",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 0,
+      "items-evaluated": 0
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}
+```
+
+### Before returning
+
+Validate the draft report before returning it. Save it to a temporary file and run
+`tools/Validate-FindingsReport.ps1 -ReportPath <draft> -SourceRoot <review root> -SourcePaths <reviewed files> -RetrievedArticlePaths <every article path whose complete body Get-KnowledgeArticles returned>`
+from the BCQuality root. If it reports errors, correct the draft and validate again; never return a report that fails.
+Common corrections:
+
+- Always include `suppressed`; emit `[]` when nothing was suppressed.
+- Never emit `sub-results` or `skipped-sub-skills` from a leaf, not even as empty arrays.
+- Omit optional fields instead of emitting empty or guessed values. Omit `suggested-code` and set `suggested-code-omission-reason` when there is no safe replacement. Omit `references[].sha` unless you were given the BCQuality commit SHA; never use a helper's content `sha256`.
+- Keep `location.range.start-line` equal to `line`, and `items-evaluated` at most `worklist-size`.
+
+If the validator cannot run, check these rules and the DO contract by hand. Either way this check is self-attestation; the consumer still validates the returned report.
 
 ## Names
 
@@ -241,4 +327,4 @@ emits MUST set `findings[].domain` to `"Finance"`.
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

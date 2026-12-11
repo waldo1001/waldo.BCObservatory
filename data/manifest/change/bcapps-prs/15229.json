@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "72d72243b28cc5f7a6bab545da4292ad779eb901:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15229,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "expense agent temporarily disable cardlinecannotbedeclaredlostwhennoreceiptisnotallowed to unblock main"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-11T02:17:43.750Z"
 }

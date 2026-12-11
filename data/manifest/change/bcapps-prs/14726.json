@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "4ccd88004c6b191bceac72ab5d27c12cd0e3d009:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 14726,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "bug 661276 eet entry card page editability"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-11T02:17:43.744Z"
 }

@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/welcome",
   "published_at": "2026-12-10T13:57:27.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T18:01:29.875Z",
+      "at": "2026-12-11T00:17:45.498Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.011256
+      "cost_usd": 0.010752
     },
     "summarized": {
-      "at": "2026-10-06T18:01:29.904Z",
+      "at": "2026-12-11T00:17:45.499Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T18:01:29.905Z",
+      "at": "2026-12-11T00:17:45.500Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T18:01:29.906Z",
+      "at": "2026-12-11T00:17:45.501Z",
       "page": false
     }
   },
@@ -56,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e1caec9719e89b859699f4711edb7e0c3cc812b3"
+  "output_hash": "11a87133646fb92269bab89ef3d98a5e1fb17e18b85bb5021e2000b607428e7d"
 }

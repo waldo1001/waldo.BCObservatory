@@ -22,16 +22,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:49.911Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5888b8c5cfaff65209a1cd1b665cd76e856b2e83
+  input_hash: 8ebe4148589da42223d0470b5a4920bb1dddba5f
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md
     title: "microsoft/BCQuality: Carry usage data values to contract invoices through Usage Data Billing"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -160,7 +160,7 @@ Carry an extra usage value in three hops:
 - Usage Data Billing: add the field and copy it in `OnBeforInsertUsageDataBilling` from `UsageDataGenericImportGlobal`. No `Modify` is needed. If the value is only for the customer side, check `UsageDataBilling.Partner`.
 - Invoice line: in `OnBeforeInsertSalesLineFromContractLine`, read `Usage Data Billing` with the filters the app uses. These are `Partner` Customer, the contract number and line number from `TempBillingLine`, `Document Type` None and an empty `Document No.`. Copy the value to the sales line. Vendor invoices use `OnBeforeInsertPurchaseLineFromContractLine`.
 
-One invoice line can cover many usage data billing rows, from several imported lines or periods. The design must say which value wins, or how values are combined. Mirror the sales line field on the posted tables; see [carry contract line fields to billing lines and contract invoices](carry-contract-line-fields-to-billing-lines-and-contract-invoices.md). To support a new supplier format rather than a new column, add a value to `Usage Data Supplier Type` with its own `Usage Data Processing` implementation.
+One invoice line can cover many usage data billing rows, from several imported lines or periods. The design must say which value wins, or how values are combined. This rule ends at the sales line insert. Mirroring the sales line field on the posted tables is a separate rule; see [carry contract line fields to billing lines and contract invoices](carry-contract-line-fields-to-billing-lines-and-contract-invoices.md). Do not report missing posted-table fields under this article; a change that stops at the sales line complies with it. To support a new supplier format rather than a new column, add a value to `Usage Data Supplier Type` with its own `Usage Data Processing` implementation.
 
 See sample: [`carry-usage-data-values-to-contract-invoices-through-usage-data-billing.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.good.al).
 
@@ -200,4 +200,4 @@ See sample: [`carry-usage-data-values-to-contract-invoices-through-usage-data-bi
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

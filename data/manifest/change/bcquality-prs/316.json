@@ -6,10 +6,18 @@
   "title": "Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)",
   "url": "https://github.com/microsoft/BCQuality/pull/316",
   "published_at": "2026-12-10T13:07:22Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:18:13.640Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 0,
+      "unjoined": 2
     }
   },
   "input_hash": "f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "clarify leaf report shape in do and domain snapshot discovery in read lands 315"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "90fbd578877d9e8e446bd5a5f2b2511ebad7e73bb10df60a38864f76d464c079"
 }

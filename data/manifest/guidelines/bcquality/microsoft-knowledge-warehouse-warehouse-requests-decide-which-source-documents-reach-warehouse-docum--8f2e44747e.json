@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/warehouse-requests-decide-which-source-documents-reach-warehouse-documents.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:16:07.341Z",
-      "blob": "26c7acf2918e34036e6efb0fde1a7f03e37795cb",
-      "words": 535,
+      "at": "2026-12-11T00:17:51.235Z",
+      "blob": "9886225c78c30492d2aa46104d7c31fc8dfb88e7",
+      "words": 601,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:16:17.787Z",
+      "at": "2026-12-11T00:17:54.800Z",
       "path": "content/guidelines/microsoft/knowledge/warehouse/warehouse-requests-decide-which-source-documents-reach-warehouse-documents.md"
     }
   },
@@ -46,7 +46,7 @@
       "release"
     ],
     "ai_usage": null,
-    "words": 535,
+    "words": 601,
     "identifiers": [
       "OnBeforeCreateWhseRequest",
       "OnSetFiltersOnSourceTables",
@@ -92,5 +92,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "26c7acf2918e34036e6efb0fde1a7f03e37795cb"
+  "output_hash": "9886225c78c30492d2aa46104d7c31fc8dfb88e7"
 }

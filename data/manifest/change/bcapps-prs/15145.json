@@ -6,10 +6,18 @@
   "title": "PA V2 fixes to some failure modes",
   "url": "https://github.com/microsoft/BCApps/pull/15145",
   "published_at": "2026-12-10T13:31:46Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:18:05.723Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
     }
   },
   "input_hash": "5b5a952cf186a4eebc27152ae9e9af741530241a:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "pa v2 fixes to some failure modes"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "929c4d44debfa240a7acf7e9815cd110ec32ddc8aa47fe679bd18128d5c7c086"
 }

@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15101,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15101",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-10T13:31:06Z",
+  "merge_commit_sha": "ba30c3f71f540ef9a26567b4fed05ae4e84a5aad",
+  "author": "mynjj",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "removing PA-adhoc assigning of permissionsets",
+  "body_hash": "ce6c8229e93fe484a5adac4c997864d54df24fbe7f93c5b9837c2ba4d334aa8f",
+  "fixes_issues": [],
+  "work_items": [
+    663211
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PASetupUpdate.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 15,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 2,
+    "deletions": 15,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Configuration/PASetupUpdate.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3344",
+        "type": "codeunit",
+        "id": 3344,
+        "name": "PA Setup Update",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3344"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
+}

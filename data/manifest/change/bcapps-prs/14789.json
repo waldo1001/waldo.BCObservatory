@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "426cb81e81fc9503f6e1b79f70b65bd6b0386ede:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 14789,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "shopify import restocking and return shipping fees"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-11T02:18:45.236Z"
 }

@@ -23,16 +23,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:55.290Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2da57e5e4b063b2be31f230c2de22521ed2a9fe0
+  input_hash: b0fa832971eb029c51c94c0f2be94c23d6d87f98
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/warehouse-shipment-and-receipt-posting-commits-per-source-document.md
     title: "microsoft/BCQuality: Warehouse shipment and receipt posting commits per source document"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -130,7 +130,7 @@ What happens when one source document fails depends on `Shipment Posting Policy`
 
 Put everything that must become part of the posted documents on the source document before it is posted; see [carry warehouse shipment and receipt values to the source document before posting](carry-warehouse-shipment-and-receipt-values-to-the-source-document-before-posting.md).
 
-Treat per-document follow-up as sales or purchase follow-up. Subscribe to `OnAfterPostSalesDoc` and use `WhseShip` or `WhseReceiv` when the work applies only to warehouse-driven posting. That event runs once per source document, after that document is committed. Guard it with `PreviewMode` and `CommitIsSuppressed`, as described in OnAfterPostSalesDoc runs after the posting commit and choose the after-posting hook per posting routine.
+Treat per-document follow-up as sales or purchase follow-up. Subscribe to `OnAfterPostSalesDoc` and use `WhseShip` or `WhseReceiv` when the work applies only to warehouse-driven posting. That event runs once per source document, after that document is committed. Exit on `PreviewMode` before any side effect. `CommitIsSuppressed` needs no exit for database-only follow-up such as an outbox row: it means the caller owns the transaction, so do not call `Commit()`, and the row commits or rolls back with that transaction. See OnAfterPostSalesDoc runs after the posting commit and choose the after-posting hook per posting routine.
 
 Use `OnAfterPostWhseShipment` only for work about the warehouse shipment as a whole, such as a notification. Expect that some source documents may not have posted under "Posting errors are not processed". Design for partial shipments: a later shipment for the same order runs the same subscribers again with new quantities. Values written to the source lines persist into that next run unless the subscriber overwrites them.
 
@@ -169,4 +169,4 @@ See sample: [`warehouse-shipment-and-receipt-posting-commits-per-source-document
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

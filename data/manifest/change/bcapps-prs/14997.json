@@ -6,7 +6,7 @@
   "title": "[main] bug 662888 - Refactor FinanceChargeMemo report calculations to handle detailed interest rates correctly",
   "url": "https://github.com/microsoft/BCApps/pull/14997",
   "published_at": "2026-12-10T13:54:59Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
@@ -28,5 +28,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 662888 refactor financechargememo report calculations to handle detailed interest rates correctly"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-11T00:17:54.809Z",
+  "retry_after": null
 }

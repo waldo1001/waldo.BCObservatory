@@ -23,16 +23,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:54.661Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 26c7acf2918e34036e6efb0fde1a7f03e37795cb
+  input_hash: 9886225c78c30492d2aa46104d7c31fc8dfb88e7
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/warehouse-requests-decide-which-source-documents-reach-warehouse-documents.md
     title: "microsoft/BCQuality: Warehouse requests decide which source documents reach warehouse documents"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -158,6 +158,8 @@ For a header-level value, such as a delivery route, add the field to `Warehouse 
 - `OnBeforeCreateWhseRequest` on `Whse.-Purch. Release`, with the `Purchase Header`.
 - `OnBeforeCreateWhseRequest` on `Whse.-Transfer Release`, raised for both the inbound and the outbound request.
 
+Subscribe only in the release codeunits whose documents carry the value. A value that exists only on `Sales Header`, such as a delivery route, needs only the `Whse.-Sales Release` subscriber. Requests from the other releases keep the field blank and are excluded only while a user filters on it, which is the intended result. Do not report missing purchase or transfer subscribers for such a value.
+
 To filter by it, add the field to `Warehouse Source Filter` and to page `Source Document Filter Card`. Then apply it in `OnSetFiltersOnSourceTables` on `Warehouse Source Filter`, which passes the `Warehouse Request` filter record by `var` before it reaches the report. Picking a single document for a shipment goes through `GetSingleOutboundDoc` and the `Source Documents` list instead; filter that list in `OnGetSingleOutboundDocOnAfterSetFilters` on `Get Source Doc. Outbound`.
 
 For a line-level condition, such as excluding lines with a hold flag, do not use `Warehouse Request`. It has one record per document and location. Use `OnAfterSetSalesLineFilters` or `OnAfterSetPurchLineFilters` on `Get Source Documents`.
@@ -205,4 +207,4 @@ See sample: [`warehouse-requests-decide-which-source-documents-reach-warehouse-d
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

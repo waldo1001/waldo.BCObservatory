@@ -2,34 +2,36 @@
   "item_id": "docs/learn-smb-docs/business-central/welcome.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/welcome",
   "title": "Welcome to Microsoft Dynamics 365 Business Central",
-  "blob": "17f59db536380d808bfbba7978c9268001b62a8e",
-  "summary": "Welcome and overview page for Business Central. Guides new users to sign in, access trials, quickstarts, and core business functionality across finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, assembly, warehouse, and service management. Also covers Copilot AI features and analytics.",
+  "blob": "e1caec9719e89b859699f4711edb7e0c3cc812b3",
+  "summary": "Welcome and introduction to Microsoft Dynamics 365 Business Central covering core business functionality, Copilot capabilities, analytics, and integration with Microsoft apps and Power Platform.",
   "systems": [
     "finance",
     "sales",
     "purchasing"
   ],
   "topics": [
-    "onboarding",
+    "getting started",
     "core functionality",
     "copilot",
     "analytics",
-    "integration",
     "microsoft teams",
     "power platform",
-    "excel"
+    "excel integration"
   ],
   "objects": [],
   "features": [
-    "trial signup",
-    "guided tour",
-    "financial reporting",
-    "power bi analytics",
-    "ad-hoc data analysis",
-    "teams integration",
-    "excel integration",
-    "power automate",
-    "copilot assist"
+    "Finance management",
+    "Sales processes",
+    "Purchasing management",
+    "Inventory management",
+    "Project management",
+    "Fixed assets",
+    "Production planning",
+    "Assembly management",
+    "Manufacturing",
+    "Warehouse management",
+    "Service management",
+    "Copilot analysis"
   ],
   "versions": [],
   "parts": 1,
@@ -38,8 +40,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.011256,
-      "pages_in_call": 2
+      "cost_usd": 0.010752,
+      "pages_in_call": 1
     }
   ]
 }

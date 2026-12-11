@@ -6,10 +6,35 @@
   "title": "Add GPT-6 chat deployment getters to System Application",
   "url": "https://github.com/microsoft/BCApps/pull/15161",
   "published_at": "2026-12-10T13:32:38Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:18:02.684Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-11T00:18:08.683Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004397
+    },
+    "linked": {
+      "at": "2026-12-11T00:18:08.904Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-11T00:18:08.911Z",
+      "path": "content/changes/bcapps/15161.md"
     }
   },
   "input_hash": "4c98624ffd0a3a9b82a5ef16874ccbd8cc8c6e7d:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "add gpt 6 chat deployment getters to system application"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c58573bdbfa78f0f87c706561a390502a73fb121a48d7b2c4937a1be9c34f359"
 }

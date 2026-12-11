@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:49.320Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 719a9d776bf3db31ae2a1d55e8420468639672b6
+  input_hash: 02b03b6141beb0da7d10f0ced8bad7642afa0167
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.md
     title: "microsoft/BCQuality: Transfer item tracking through source reservation codeunits"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -68,7 +68,8 @@ countries:
 application_area:
   - all
 examples: 2
-identifiers: []
+identifiers:
+  - TestItemFields
 ---
 
 # Transfer item tracking through source reservation codeunits
@@ -85,7 +86,7 @@ Moving lot/serial tracking between document lines is a source-ownership operatio
 
 Reservation codeunits provide source-specific tracking workflows. For the tracking portion of blanket-sales-order or quote conversion to a sales order, `"Sales Line-Reserve".TransferSaleLineToSalesLine` takes the existing source line, prepared destination line, and quantity to transfer in **base units**. It delegates the source/status and quantity movement to `"Create Reserv. Entry".TransferReservEntry`.
 
-The caller still owns document conversion and destination-line preparation; this method does not create a sales order. The source and destination must have compatible item, variant, location, and source identity. Purchases, transfers, assembly, and production have their own source-specific wrappers rather than sharing the sales conversion contract.
+The caller still owns document conversion and destination-line preparation; this method does not create a sales order. The source and destination must have the same item, variant and location. The routine enforces this itself: it calls `TestItemFields` with the source line's item, variant and location on the destination line and on every reservation entry it moves. A wrapper that checks only the item number, or no line fields at all, before calling it is therefore not a defect. Purchases, transfers, assembly, and production have their own source-specific wrappers rather than sharing the sales conversion contract.
 
 `"Item Tracking Management".CopyItemTracking` serves a different purpose: it creates Prospect copies, not a transfer of reservation ownership. That is valid for its intended copy workflow. Temporary Tracking Specification processing and persisted historical tracking specifications are also normal; the working/historic representation differs from the current source booking.
 
@@ -127,4 +128,4 @@ See sample: [`transfer-item-tracking-through-source-reservation-codeunits.bad.al
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

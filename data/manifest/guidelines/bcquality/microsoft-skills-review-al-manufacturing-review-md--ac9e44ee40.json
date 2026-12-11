@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-manufacturing-review.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:18:35.371Z",
-      "blob": "d57070c35c3bf2c8e694c3a5d7f92ed5ff55eaed",
-      "words": 692,
+      "at": "2026-12-11T00:19:04.314Z",
+      "blob": "adfbb6a30d93ec256004439aa9918eccf67bfcc0",
+      "words": 856,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:18:35.778Z",
+      "at": "2026-12-11T00:19:13.059Z",
       "path": "content/guidelines/microsoft/skills/review/al-manufacturing-review.md"
     }
   },
@@ -35,7 +35,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 692,
+    "words": 856,
     "identifiers": [
       "OnAfterTransProdOrder",
       "OnAfterCreateItemJnlLineFromAssemblyLine",
@@ -68,5 +68,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d57070c35c3bf2c8e694c3a5d7f92ed5ff55eaed"
+  "output_hash": "adfbb6a30d93ec256004439aa9918eccf67bfcc0"
 }

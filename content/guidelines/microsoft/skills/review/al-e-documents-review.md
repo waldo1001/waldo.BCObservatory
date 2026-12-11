@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:18:14.060Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 01e0ccb4e6b018cffd61b528be07d9474d72f0d5
+  input_hash: 06ecb3b59e8eff54f515671794442cc09a80b239
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-e-documents-review.md
     title: "microsoft/BCQuality: AL e-documents review"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -196,7 +196,89 @@ Outcome selection follows DO: `completed`, `no-knowledge`, `not-applicable`, `pa
 
 ## Output
 
-Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"E-documents"`.
+Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"E-documents"`. A populated example:
+
+```json
+{
+  "skill": {
+    "id": "al-e-documents-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "microsoft/knowledge/e-documents/add-an-e-document-format-through-the-format-enum.md",
+      "severity": "major",
+      "message": "The custom format is selected with a hard-coded case on the service code instead of extending the E-Document Format enum with an implementation, so E-Document Core never dispatches to it.",
+      "location": {
+        "file": "src/EDocuments/CustomFormat.Codeunit.al",
+        "line": 12
+      },
+      "references": [
+        {
+          "path": "microsoft/knowledge/e-documents/add-an-e-document-format-through-the-format-enum.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "E-documents",
+      "suggested-code-omission-reason": "requires adding an enum extension and an interface implementation"
+    }
+  ],
+  "suppressed": []
+}
+```
+
+When no applicable knowledge is available, the report is:
+
+```json
+{
+  "skill": {
+    "id": "al-e-documents-review",
+    "version": 1
+  },
+  "outcome": "no-knowledge",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 0,
+      "items-evaluated": 0
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}
+```
+
+### Before returning
+
+Validate the draft report before returning it. Save it to a temporary file and run
+`tools/Validate-FindingsReport.ps1 -ReportPath <draft> -SourceRoot <review root> -SourcePaths <reviewed files> -RetrievedArticlePaths <every article path whose complete body Get-KnowledgeArticles returned>`
+from the BCQuality root. If it reports errors, correct the draft and validate again; never return a report that fails.
+Common corrections:
+
+- Always include `suppressed`; emit `[]` when nothing was suppressed.
+- Never emit `sub-results` or `skipped-sub-skills` from a leaf, not even as empty arrays.
+- Omit optional fields instead of emitting empty or guessed values. Omit `suggested-code` and set `suggested-code-omission-reason` when there is no safe replacement. Omit `references[].sha` unless you were given the BCQuality commit SHA; never use a helper's content `sha256`.
+- Keep `location.range.start-line` equal to `line`, and `items-evaluated` at most `worklist-size`.
+
+If the validator cannot run, check these rules and the DO contract by hand. Either way this check is self-attestation; the consumer still validates the returned report.
 
 ## Names
 
@@ -219,4 +301,4 @@ Output conforms to the DO findings-report contract. Every finding this skill emi
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
