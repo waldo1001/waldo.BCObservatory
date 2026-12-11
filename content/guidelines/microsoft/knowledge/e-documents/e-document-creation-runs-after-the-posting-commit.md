@@ -21,16 +21,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:21:23.610Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b117d5be95613f7de8341e92bd2f23880aa92ae6
+  input_hash: 34eff2170788926f2e64f104ee82ac15773d8443
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md
     title: "microsoft/BCQuality: E-document creation runs after the posting commit"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -109,7 +109,7 @@ From BC28, the sales-posting subscriber skips creation when `OnAfterPostSalesDoc
 
 ## Best Practice
 
-Put every rule that must stop posting in the format's `Check`, and use the processing phase to decide when it applies. Keep `Create` for building the file. Log problems there with `"E-Document Error Helper"` so that they show on the E-Document.
+Put every rule that must stop posting in the format's `Check`, and use the processing phase to decide when it applies. `Check` also runs for credit memos that Cancel and Correct create and post in one step, so a rule about an inherited header value must not reject them; see [posting checks must accept credit memos the system creates](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md). Keep `Create` for building the file. Log problems there with `"E-Document Error Helper"` so that they show on the E-Document.
 
 When a feature posts sales documents from code with commit suppressed, do not expect an E-Document right after posting. Plan for the user to send the posted document, or let the normal posting commit run. Tests must also enable the document sending profile, the workflow and the supported types. Without them, no E-Document is created and no error is raised.
 
@@ -143,4 +143,4 @@ See sample: [`e-document-creation-runs-after-the-posting-commit.bad.al`](https:/
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15104,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15104",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T13:45:41Z",
+  "merge_commit_sha": "db4921543eaf32f4b8f9c64a6faf186d857d9730",
+  "author": "darjoo",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Make the Quality Management outbound transfer test number series deterministic",
+  "body_hash": "fe5cde8af121e6ef0b32c14374460303b9b267a7bf646a86d761fdcf5f871e09",
+  "fixes_issues": [],
+  "work_items": [
+    662854
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 3,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

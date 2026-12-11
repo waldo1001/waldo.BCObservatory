@@ -6,7 +6,7 @@
   "title": "Make the Quality Management outbound transfer test number series deterministic",
   "url": "https://github.com/microsoft/BCApps/pull/15104",
   "published_at": "2026-12-09T13:45:41Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -31,5 +31,7 @@
     "title_key": "make the quality management outbound transfer test number series deterministic"
   },
   "last_error": "fetch failed",
-  "retry_after": "2026-12-10T02:18:55.516Z"
+  "retry_after": null,
+  "skip": "non-code",
+  "skipped_at": "2026-12-11T00:21:24.404Z"
 }

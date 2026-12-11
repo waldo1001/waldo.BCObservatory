@@ -1,0 +1,110 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15016,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15016",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T13:13:37Z",
+  "merge_commit_sha": "f3259951825cb374cc08ddf83824ca80a08b73ab",
+  "author": "gggdttt",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "[Report Filename Manager] Invite layout editors to try filename patterns",
+  "body_hash": "c27cea33d7c91c2a19053714bf7ea5d10f5358902b848259aac18672311af9dd",
+  "fixes_issues": [],
+  "work_items": [
+    662890
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotifSub.Codeunit.al",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotification.Codeunit.al",
+      "status": "added",
+      "additions": 156,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/App/src/permissionset/ReportFilenameMgr.PermissionSet.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/Test/src/FilenameLayoutEdit.PermissionSet.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/Test/src/FilenameLayoutRead.PermissionSet.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ReportFilenameManager/Test/src/FilenameNotificationTests.Codeunit.al",
+      "status": "added",
+      "additions": 348,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 569,
+    "deletions": 0,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/permissionset/ReportFilenameMgr.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/8125",
+        "type": "permissionset",
+        "id": 8125,
+        "name": "Report Filename Mgr.",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "permissionset/8125"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotifSub.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotification.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "platform"
+  ],
+  "apps": [
+    "ReportFilenameManager"
+  ]
+}

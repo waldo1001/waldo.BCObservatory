@@ -6,14 +6,22 @@
   "title": "Add missing settings to JSON schema",
   "url": "https://github.com/microsoft/AL-Go/pull/2451",
   "published_at": "2026-12-09T13:53:58Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:21:23.879Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
     }
   },
   "input_hash": "da51dc4cc0dfc1b0eea35ab154cfb29196022220:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 2451,
@@ -27,6 +35,7 @@
     "community_contribution": false,
     "title_key": "add missing settings to json schema"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-10T02:18:54.808Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e8b98af72439e19c77a8f333447e8952bc241dd39c7e6607e43d28d25196591b"
 }

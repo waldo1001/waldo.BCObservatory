@@ -1,0 +1,2134 @@
+{
+  "video_id": "qTZ3g75n9lk",
+  "item_id": "video/yt-areopa/qTZ3g75n9lk",
+  "title": "20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure",
+  "duration_s": 5067,
+  "systems": [
+    "platform",
+    "administration",
+    "integration"
+  ],
+  "topics": [
+    "cloud infrastructure",
+    "azure regions",
+    "data centers",
+    "availability zones",
+    "security",
+    "latency",
+    "service fabric",
+    "redundancy",
+    "fiber network",
+    "sustainability",
+    "power usage effectiveness",
+    "cooling systems"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction and housekeeping",
+      "t_start": 0,
+      "t_end": 262.5
+    },
+    {
+      "title": "On-premises vs. cloud infrastructure overview",
+      "t_start": 262.5,
+      "t_end": 327.6
+    },
+    {
+      "title": "Microsoft cloud infrastructure scale",
+      "t_start": 327.6,
+      "t_end": 403.1
+    },
+    {
+      "title": "Data center requirements and availability zones concept",
+      "t_start": 403.1,
+      "t_end": 595
+    },
+    {
+      "title": "Availability zones deep dive and Service Fabric",
+      "t_start": 595,
+      "t_end": 688.7
+    },
+    {
+      "title": "Availability zone latency and performance",
+      "t_start": 688.7,
+      "t_end": 807
+    },
+    {
+      "title": "Security infrastructure and Microsoft investments",
+      "t_start": 807,
+      "t_end": 907
+    },
+    {
+      "title": "Data center sustainability: carbon, water, waste and community",
+      "t_start": 907,
+      "t_end": 1131
+    },
+    {
+      "title": "Key data center components: IT, power, cooling, operations",
+      "t_start": 1131,
+      "t_end": 1279
+    },
+    {
+      "title": "Italy North data center: three plus zero architecture",
+      "t_start": 1279,
+      "t_end": 1421
+    },
+    {
+      "title": "Data center evolution and power usage effectiveness metric",
+      "t_start": 1421,
+      "t_end": 1632
+    },
+    {
+      "title": "Cooling as critical data center component and direct outside air cooling",
+      "t_start": 1632,
+      "t_end": 1738.6
+    },
+    {
+      "title": "Adiabatic cooling technology and airflow architecture",
+      "t_start": 1738.6,
+      "t_end": 1861.1
+    },
+    {
+      "title": "Swedish data center sustainability example",
+      "t_start": 1861.1,
+      "t_end": 1952.2
+    },
+    {
+      "title": "Carbon neutrality and direct air capture",
+      "t_start": 1952.2,
+      "t_end": 2056.3
+    },
+    {
+      "title": "Custom processors - Azure Cobalt for general purpose",
+      "t_start": 2056.3,
+      "t_end": 2151.1
+    },
+    {
+      "title": "Azure Maia AI accelerator and specialized rack design",
+      "t_start": 2151.1,
+      "t_end": 2243.7
+    },
+    {
+      "title": "Liquid cooling for AI workloads and hardware summary",
+      "t_start": 2243.7,
+      "t_end": 2334.2
+    },
+    {
+      "title": "Service rollout sequence for new regions and Business Central scale metrics",
+      "t_start": 2334.2,
+      "t_end": 2525
+    },
+    {
+      "title": "Operational performance limits and workload capacity",
+      "t_start": 2525,
+      "t_end": 2634.3
+    },
+    {
+      "title": "Infrastructure architecture and DevOps integration",
+      "t_start": 2634.3,
+      "t_end": 2753.5
+    },
+    {
+      "title": "Control plane services and global architecture",
+      "t_start": 2753.5,
+      "t_end": 2854.9
+    },
+    {
+      "title": "Regional services and environment management",
+      "t_start": 2854.9,
+      "t_end": 2930.6
+    },
+    {
+      "title": "Tenant hierarchy and runtime tenant ID structure",
+      "t_start": 2930.6,
+      "t_end": 3061
+    },
+    {
+      "title": "Scale units and Business Central regions architecture",
+      "t_start": 3061,
+      "t_end": 3252.5
+    },
+    {
+      "title": "Connection routing and tenant resolution",
+      "t_start": 3252.5,
+      "t_end": 3375.1
+    },
+    {
+      "title": "Web client services and stateless architecture",
+      "t_start": 3375.1,
+      "t_end": 3458.7
+    },
+    {
+      "title": "API and MCP isolation and routing",
+      "t_start": 3458.7,
+      "t_end": 3570.3
+    },
+    {
+      "title": "Azure SQL databases, elastic pools and pool optimizer",
+      "t_start": 3570.3,
+      "t_end": 3787.6
+    },
+    {
+      "title": "Read replicas and secondary database instances",
+      "t_start": 3787.6,
+      "t_end": 3883.7
+    },
+    {
+      "title": "Automatic index optimization and telemetry analysis",
+      "t_start": 3883.7,
+      "t_end": 4005.8
+    },
+    {
+      "title": "Auto-scaling mechanisms across three levels and resource safety metrics",
+      "t_start": 4005.8,
+      "t_end": 4188.9
+    },
+    {
+      "title": "Geo-distribution, availability zones and infrastructure patching",
+      "t_start": 4188.9,
+      "t_end": 4324.2
+    },
+    {
+      "title": "Platform and application deployment through safe deployment practices",
+      "t_start": 4324.2,
+      "t_end": 4553.2
+    },
+    {
+      "title": "Service fabric updates and Q&A: read scale-out replicas and on-prem migration",
+      "t_start": 4553.2,
+      "t_end": 4790.6
+    },
+    {
+      "title": "Migration considerations, scalability, data sovereignty and AI advantages",
+      "t_start": 4790.6,
+      "t_end": 4968.6
+    },
+    {
+      "title": "Session conclusion and upcoming events",
+      "t_start": 4968.6,
+      "t_end": 5067
+    }
+  ],
+  "features": [
+    {
+      "name": "Azure availability zones",
+      "description": "Three or more physically separated data centers within a region with independent power, cooling, and network infrastructure. Maximum distance of 40 km within a zone and 120 km between zones, with millisecond latency guarantees.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 403.1,
+      "t_end": 745,
+      "is_demoed": false,
+      "caveats": [
+        "latency may fluctuate during maintenance",
+        "maximum 1.2 milliseconds inter-zone latency",
+        "requires 40 km minimum intra-zone spacing"
+      ],
+      "tags": [
+        "availability zones",
+        "data centers",
+        "redundancy",
+        "latency"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Microsoft Azure SQL backbone",
+      "description": "Azure SQL databases serve as the foundation for Business Central online, deployed across availability zones as one of the mainstream workloads supported by the infrastructure.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 487.7,
+      "t_end": 536.6,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "azure sql",
+        "database",
+        "infrastructure"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Service Fabric microservices platform",
+      "description": "Service Fabric is the top-in-class platform for building microservices and forms the foundation upon which Business Central itself is built. It is one of the three mainstream workloads requiring three availability zones.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 662.9,
+      "t_end": 688.7,
+      "is_demoed": false,
+      "caveats": [
+        "not to be confused with Microsoft Fabric"
+      ],
+      "tags": [
+        "service fabric",
+        "microservices",
+        "infrastructure"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Global Azure infrastructure scale",
+      "description": "Microsoft operates more than 80 Azure regions with more than 500 data centers worldwide, backed by over 75,000 miles of fiber optics and 190 network points of presence for global connectivity.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 327.6,
+      "t_end": 378.5,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "azure regions",
+        "data centers",
+        "global scale"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Microsoft security infrastructure",
+      "description": "Microsoft analyzes close to 80 trillion security signals daily with more than 10,000 security experts working to prevent DDoS attacks, denial of service attacks, and other threats using AI agents for threat detection and response.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 807,
+      "t_end": 878.6,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "security",
+        "ddos protection",
+        "threat detection",
+        "ai"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center regional rollout timeline",
+      "description": "When Microsoft announces a new region, the full deployment takes 3-5 years from kickoff. The timeline includes physical data center construction, then Azure services deployment, then Office 365 services, and finally business applications like Business Central.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 499.3,
+      "t_end": 568.9,
+      "is_demoed": false,
+      "caveats": [
+        "timeline varies based on physical construction needs"
+      ],
+      "tags": [
+        "data centers",
+        "regional rollout",
+        "timeline"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Microsoft 20 billion dollar security investment",
+      "description": "Microsoft has invested more than 20 billion dollars in security starting from 2020 or 2021. Azure is the only cloud platform created and operated by a security provider.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 878.6,
+      "t_end": 907,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "security investment",
+        "azure security",
+        "platform security"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center sustainability four pillars",
+      "description": "Microsoft data centers are designed around four sustainability pillars: carbon, water, waste, and community (CWCC). All new Microsoft data centers are LEED certified.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 909.2,
+      "t_end": 1011.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "sustainability",
+        "leed certification",
+        "carbon",
+        "environmental"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center power usage effectiveness below 1.12",
+      "description": "Every Microsoft data center currently operates with power usage effectiveness of less than 1.12, meaning minimal waste as power is converted to useful work rather than heat loss.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 932.7,
+      "t_end": 970.3,
+      "is_demoed": false,
+      "caveats": [
+        "PUE can never reach 1.0 due to entropy"
+      ],
+      "tags": [
+        "power efficiency",
+        "sustainability",
+        "data center operations"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center renewable energy and solar integration",
+      "description": "Microsoft data centers use solar panels in desert locations in the United States and plan to power backup generators with renewable biofuel blend in Italy to reduce net carbon emissions.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 970.3,
+      "t_end": 998.7,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "renewable energy",
+        "solar",
+        "biofuel",
+        "carbon reduction"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center zero water usage architecture",
+      "description": "Microsoft implemented architecture to avoid water usage when temperatures are below 29.4 degrees Celsius using air cooling instead, reducing water consumption for cooling.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1031.4,
+      "t_end": 1049.6,
+      "is_demoed": false,
+      "caveats": [
+        "effectiveness varies by seasonal temperatures and weather patterns"
+      ],
+      "tags": [
+        "water conservation",
+        "cooling systems",
+        "sustainability"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center circular economy and equipment recycling",
+      "description": "Microsoft uses circular economy practices where server equipment is not thrown away but recycled. 78 percent of equipment is reused, and the remaining 22 percent is completely recycled.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1082.7,
+      "t_end": 1115.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "circular economy",
+        "equipment recycling",
+        "waste reduction"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Microsoft data center community investment program",
+      "description": "Since 2010 Microsoft has invested 200,000 dollars for community programs using AI to improve education and local opportunities where data centers are established.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1115.1,
+      "t_end": 1131.2,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "community investment",
+        "sustainability",
+        "education"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center four main component categories",
+      "description": "Modern data centers consist of four main categories: IT (servers, storage, network), Power (electricity, UPS, generators), Cooling (chillers, air handling), and Operations (people, tools, monitoring, security).",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1165,
+      "t_end": 1279.5,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "data center architecture",
+        "infrastructure",
+        "operations"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Italy North three plus zero data center architecture",
+      "description": "Italy North is a three plus zero data center with three physical availability zones each with separate power and cooling, located in the Milan area. It has no paired region, ensuring data stays within Italy.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1293.7,
+      "t_end": 1365,
+      "is_demoed": false,
+      "caveats": [
+        "No paired region means resilience relies on the three zones"
+      ],
+      "tags": [
+        "availability zones",
+        "resilience",
+        "italy north",
+        "data residency"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Italy North inter-zone latency and synchronization",
+      "description": "The three zones in Italy North data center are connected with approximately two milliseconds latency, allowing applications to replicate and synchronize across zones without user perception.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1379.8,
+      "t_end": 1393.5,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "latency",
+        "zone redundancy",
+        "performance"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Italy North 99.99% uptime SLA and durability guarantee",
+      "description": "Virtual machines and services deployed across zones in Italy North are guaranteed 99.99% uptime (four nines). Zone redundant storage is designed to 12 nines of durability.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1408.2,
+      "t_end": 1421.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "uptime sla",
+        "durability",
+        "availability guarantees"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center power usage effectiveness evolution metric",
+      "description": "Power usage effectiveness (PUE) measures total facility power divided by power reaching IT equipment. Microsoft data centers evolved from 2.0 PUE in 1989 to current 1.11-1.12 in modern sustainable designs.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1445.6,
+      "t_end": 1532.8,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "power efficiency",
+        "pue metric",
+        "data center evolution"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Modular data center era cloud scaling 2011",
+      "description": "Starting around 2011 the cloud era began with modular data centers enabling Microsoft Azure to become hyperscaled, creating large European regions like Ireland, North Europe, and Western Europe.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1545.7,
+      "t_end": 1591.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "cloud era",
+        "hyperscale",
+        "modular design",
+        "azure"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Ballard design data center standardization 2017-2020",
+      "description": "From 2017 to 2020 Microsoft used Ballard design where the same building block is repeated across locations enabling faster region deployment with power usage effectiveness of 1.15-1.18.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1578.5,
+      "t_end": 1602.4,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "ballard design",
+        "standardization",
+        "data center architecture"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Current generation data center design from 2021",
+      "description": "Starting from 2021 the current generation of Microsoft data centers is designed for multiple availability zones and sustainability from day one with power usage effectiveness around 1.11-1.12.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1602.4,
+      "t_end": 1632.3,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "current generation",
+        "availability zones",
+        "sustainability",
+        "2021"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Italy North most efficient data center design",
+      "description": "Italy North is built on the most efficient design that Microsoft has, representing the newest European regions including Poland, Sweden, and Spain with optimized sustainability.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1632.3,
+      "t_end": 1657.2,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "italy north",
+        "efficiency",
+        "european regions"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data center cooling as critical cost factor",
+      "description": "Cooling is a critical component in data centers because nearly all electricity used by servers is converted to heat. Large data centers with thousands of servers require significant cooling investment and monitoring.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1657.2,
+      "t_end": 1670.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "cooling systems",
+        "heat management",
+        "cost factor"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Direct outside air cooling",
+      "description": "Data centers cooled directly with outside air up to 29 degrees, covering a large part of the year in climates like northern Italy without running additional cooling systems.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1711.4,
+      "t_end": 1738.6,
+      "is_demoed": false,
+      "caveats": [
+        "not effective in all climate zones"
+      ],
+      "tags": [
+        "cooling",
+        "sustainability",
+        "free cooling"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Adiabatic cooling",
+      "description": "Cooling technology where air handler units push outside air through wet evaporative media, allowing water evaporation to lower air temperature before delivery to the data center, similar to the effect of stepping out of a swimming pool.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1749.4,
+      "t_end": 1809.9,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "cooling",
+        "efficiency",
+        "adiabatic"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Swedish data center carbon-free operations",
+      "description": "Microsoft data center in Sweden running on fully carbon-free energy 24/7, cooled with outside air only thanks to Nordic climate, with rain capture systems for automatic water recycling.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1872.5,
+      "t_end": 1952.2,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "sustainability",
+        "carbon-free",
+        "renewable energy",
+        "cooling"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Prime evolution diesel plus",
+      "description": "Fuel made largely from renewable raw materials instead of standard fossil diesel, used for backup generators in data centers as part of fully green consumption strategy.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1966.7,
+      "t_end": 1996.6,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "sustainability",
+        "backup power",
+        "renewable fuel"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Direct air capture units by Climeworks",
+      "description": "Carbon capture technology deployed in Iceland data centers. Large fans pull in ambient air, filters capture CO2 and store it deep underground. Microsoft is one of the first buyers and has achieved an estimated 1,040 metric tons of permanent carbon removal.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2007.9,
+      "t_end": 2056.3,
+      "is_demoed": true,
+      "caveats": [
+        "carbon removal is small compared to total emissions"
+      ],
+      "tags": [
+        "sustainability",
+        "carbon capture",
+        "climeworks"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Azure Cobalt custom processor",
+      "description": "Microsoft's first cloud-native chip based on ARM architecture, optimized for performance, power efficiency and cost effectiveness. A 64-bit processor designed by Microsoft for the cloud, claimed to be the fastest ARM CPU of any cloud provider. Powers part of Microsoft Teams, Azure Communication Services and Azure SQL Engines.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2083.2,
+      "t_end": 2151.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "custom processors",
+        "arm architecture",
+        "performance"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Azure Maia AI accelerator",
+      "description": "Microsoft's first fully custom AI accelerator chip optimized for handling large language models and training them. A 5-nanometer processor created in tandem with NVIDIA and now fully handled by Microsoft. Powers OpenAI models, GitHub Copilot, ChatGPT and other AI services.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2163.9,
+      "t_end": 2200.9,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "ai accelerator",
+        "custom chip",
+        "5nm",
+        "language models"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "AI-optimized rack design",
+      "description": "Specialized rack design built around Maia processors to handle AI workloads which draw far more power and heat than traditional cloud workloads. Requires denser networking and cannot rely on air cooling alone.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2218.2,
+      "t_end": 2243.7,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "ai infrastructure",
+        "rack design",
+        "power consumption"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Liquid cooling system for AI racks",
+      "description": "Cooling system using liquid that flows in a closed loop near chips to absorb heat and cool down again via specialized units. Designed like a car radiator to handle extreme heat from AI workloads. Business Central runs inside these racks.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2297.1,
+      "t_end": 2324.1,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "cooling",
+        "liquid cooling",
+        "ai workloads"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Service rollout layering for new regions",
+      "description": "New regions receive services in layers: Azure core services first (0-3 months), Microsoft 365 productivity services second (3-6 months), then Microsoft Dynamics 365 services including Business Central. Each layer depends on the one below it being stable.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2334.2,
+      "t_end": 2450.7,
+      "is_demoed": false,
+      "caveats": [
+        "some regions like Italy North delay Business Central deployment when lower-layer services are not yet available"
+      ],
+      "tags": [
+        "regional rollout",
+        "service deployment",
+        "layered architecture"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Business Central API scale",
+      "description": "Business Central services receive approximately two billion API calls per week globally, with peak spikes reaching 416 API calls per second and 10 million API calls per day in single environments.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2462.7,
+      "t_end": 2548.4,
+      "is_demoed": false,
+      "caveats": [
+        "these are not operational limits but observed maximum workloads"
+      ],
+      "tags": [
+        "api",
+        "scale",
+        "metrics",
+        "performance"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Global Business Central deployment",
+      "description": "Business Central is deployed across 21 Azure data centers in 163 countries. Italian environments represent 2.6 percent of environments around the world.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2499,
+      "t_end": 2525,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "global",
+        "deployment",
+        "regions",
+        "countries"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Service fabric orchestration",
+      "description": "Business Central is built as a native multi-tenant solution since 2018 based on Service Fabric for orchestrating microservices, hosted on Azure infrastructure.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2673.8,
+      "t_end": 2685.6,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "service fabric",
+        "multi-tenant",
+        "microservices",
+        "architecture"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Integrated product development and DevOps",
+      "description": "Product development, service, and DevOps for Business Central are run by the same Microsoft team, enabling efficient escalation and coordination within Microsoft for infrastructure issues.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2713.8,
+      "t_end": 2753.5,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "devops",
+        "product development",
+        "infrastructure"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Control plane architecture",
+      "description": "The control plane is the brain of Business Central Online that decides where things are and manages them without running business data. It includes global services like global client endpoint, global tenant manager, web services API endpoint, and app management endpoint.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2767.7,
+      "t_end": 2838.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "control plane",
+        "architecture",
+        "global services"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Regional services deployment",
+      "description": "Regional services are deployed seven times in each region for redundancy and include management service, tenant upgrade app service, tenant buffering service, and notification service for orchestrating environment lifecycle and asynchronous communication.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2854.9,
+      "t_end": 2902.5,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "regional services",
+        "redundancy",
+        "environment management"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Runtime tenant ID structure",
+      "description": "Every Business Central environment receives an automatically assigned runtime ID starting with MS, followed by region code, app part, and tenant number. This ID is used internally to route requests and keep environments isolated.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2997.9,
+      "t_end": 3047.8,
+      "is_demoed": false,
+      "caveats": [
+        "runtime tenant IDs can be found in telemetry and scheduled tasks"
+      ],
+      "tags": [
+        "tenant id",
+        "telemetry",
+        "architecture"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Scale units architecture",
+      "description": "Scale units are clusters made of virtual machine scale sets that can scale up and down independently and automatically. They contain eight services including gateway, tenant balancer, web client services, DNST, extension proxy, task handler, task scheduler, Copilot service, and consumption tracker.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3118.5,
+      "t_end": 3235.5,
+      "is_demoed": false,
+      "caveats": [
+        "Microsoft may add more services beyond the current eight"
+      ],
+      "tags": [
+        "scale units",
+        "virtual machines",
+        "architecture"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Business Central regions",
+      "description": "Data is organized by Business Central regions which contain multiple scale units. For example Italy will soon have its own region instead of being split between West Europe and North Europe.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3129.5,
+      "t_end": 3146,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "regions",
+        "infrastructure",
+        "data-residency"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Global tenant manager and routing",
+      "description": "The global tenant manager is a repository that knows tenant IDs, runtime tenant information, and where each tenant lives. It enables the global client endpoint to route browsers to the appropriate region and scale unit.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3275,
+      "t_end": 3317,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "routing",
+        "tenant-resolution",
+        "architecture"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Azure front door global routing",
+      "description": "Azure Front Door handles global routing to appropriate regions, provides security gates, and enables fast connections. After initial connection is established, browsers can bypass the front door via sticky sessions.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3317,
+      "t_end": 3357.4,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "routing",
+        "performance",
+        "security"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Warm page load caching",
+      "description": "Web client services guarantee warm page load by indexing all page structure at the browser level while only downloading actual business data, resulting in instantaneous layout display.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3389.9,
+      "t_end": 3412.3,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "performance",
+        "ui",
+        "caching"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Stateless web client with stateful DNST architecture",
+      "description": "Architecture combining stateless web client services with stateful DNST per tenant allows infinite horizontal scaling. Web client and DNST remain connected to avoid re-authentication on subsequent requests.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3458.7,
+      "t_end": 3473.6,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "architecture",
+        "scalability",
+        "stateless"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "API isolation with intelligent reverse proxy",
+      "description": "API calls route through an intelligent reverse proxy that connects to the global tenant manager and directs requests to a separate scale unit endpoint, ensuring API load does not affect web services.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3473.6,
+      "t_end": 3507.7,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "api",
+        "isolation",
+        "load-balancing"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "MCP isolated endpoint routing",
+      "description": "Model Context Protocol calls use a completely isolated endpoint separate from API calls. MCP requests are routed through global tenant manager to dedicated service API scale set endpoints.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3507.7,
+      "t_end": 3560.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "mcp",
+        "isolation",
+        "copilot"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Azure SQL database elastic pools",
+      "description": "Business Central uses Azure SQL Database in elastic pools where multiple databases share resources measured in vCore or Database Transactional Units, enabling automatic scaling and performance guarantees.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3600.9,
+      "t_end": 3639.4,
+      "is_demoed": false,
+      "caveats": [
+        "Different from on-premise SQL Server"
+      ],
+      "tags": [
+        "database",
+        "azure-sql",
+        "elastic-pools"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "DTU and vCore resource options",
+      "description": "Elastic pools can be licensed or limited based on vCore or Database Transactional Units. DTUs combine CPU, memory, read and write operations, and IO capacity.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3695.5,
+      "t_end": 3731.3,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "database",
+        "licensing",
+        "performance"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Pool optimizer service",
+      "description": "Microsoft's pool optimizer service recognizes noisy neighbor databases and automatically moves them to other elastic pools with appropriate resources, minimizing downtime.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3744.1,
+      "t_end": 3787.6,
+      "is_demoed": false,
+      "caveats": [
+        "No downtime described as minimum to zero"
+      ],
+      "tags": [
+        "optimization",
+        "automation",
+        "database"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Read-only replica for high tier databases",
+      "description": "High tier databases in business critical tier receive read-only replicas that offload reporting and API read operations, allowing secondary replica to handle read-only load while primary handles writes.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3805.8,
+      "t_end": 3865.8,
+      "is_demoed": false,
+      "caveats": [
+        "Only for high tier in business critical"
+      ],
+      "tags": [
+        "database",
+        "replication",
+        "reporting"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Automatic index creation and optimization",
+      "description": "Microsoft continuously analyzes workload patterns and automatically creates needed indexes and optimizes database parameters to fit ERP workload at environment level.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3883.7,
+      "t_end": 3902.4,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "optimization",
+        "indexes",
+        "database"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data administration and management service telemetry",
+      "description": "DAMS analyzes database signals from telemetries and DMVs to adjust resources based on environment needs. Database dumps are created containing non-PII signals that help tailor infrastructure resources.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3923.9,
+      "t_end": 3954.9,
+      "is_demoed": false,
+      "caveats": [
+        "No PII included in signals"
+      ],
+      "tags": [
+        "telemetry",
+        "optimization",
+        "monitoring"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "VM scale set auto-scaling",
+      "description": "Virtual machine scale set auto scaling automatically adds nodes when demand grows and removes them when demand drops, providing the first level of elasticity.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 3993.2,
+      "t_end": 4005.8,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "auto-scaling",
+        "elasticity",
+        "vm-scale-sets"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Azure SQL database scaling",
+      "description": "Second level of auto-scaling where the database tier can move to higher or lower tiers measured in DTU or VCore, with storage and compute scaling together.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4033.7,
+      "t_end": 4047.3,
+      "is_demoed": false,
+      "caveats": [
+        "Storage and compute scale together",
+        "Database tier dependent scaling"
+      ],
+      "tags": [
+        "auto-scaling",
+        "database",
+        "azure-sql",
+        "tier"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Tenant balancer",
+      "description": "Third level of auto-scaling inside the cluster that moves tenants to less loaded VMs in real time based on the actual load of each tenant.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4047.3,
+      "t_end": 4071.4,
+      "is_demoed": false,
+      "caveats": [
+        "Real-time tenant movement",
+        "Load-based decision making"
+      ],
+      "tags": [
+        "auto-scaling",
+        "tenant",
+        "real-time",
+        "load-balancing"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data-driven auto-scaling",
+      "description": "All auto-scaling mechanisms are data-driven, real-time, and automatic with no manual scaling by Microsoft and no schedule-based scaling.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4071.4,
+      "t_end": 4081.7,
+      "is_demoed": false,
+      "caveats": [
+        "No scheduled scaling",
+        "No manual intervention"
+      ],
+      "tags": [
+        "auto-scaling",
+        "data-driven",
+        "real-time",
+        "automation"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Resource safety metrics",
+      "description": "Compute resources spend 99.81% of time in the safe zone with no congestion on CPU or memory, and database spends 99.85% in safe zone. Users experience resource pressure only about 2 minutes 20 seconds per week.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4095.7,
+      "t_end": 4159.8,
+      "is_demoed": false,
+      "caveats": [
+        "Based on Microsoft shared metrics",
+        "0.19% of time under pressure"
+      ],
+      "tags": [
+        "metrics",
+        "resource-safety",
+        "performance",
+        "monitoring"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Availability zones with auto-failover",
+      "description": "Inside regions, resources are spread across multiple availability zones (separate data centers) with automatic transparent traffic redirection if one zone fails.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4188.9,
+      "t_end": 4212.1,
+      "is_demoed": false,
+      "caveats": [
+        "Transparent to customer",
+        "Automatic failover"
+      ],
+      "tags": [
+        "geo-distribution",
+        "availability-zones",
+        "failover",
+        "resilience"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Geo-redundancy and regional failover",
+      "description": "Across regions, companies can place environments in different regions so countries do not compete for resources. Backups are geo-redundant and fully automated with regional failover guaranteed by Microsoft.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4188.9,
+      "t_end": 4248.7,
+      "is_demoed": false,
+      "caveats": [
+        "No customer action required",
+        "Fully platform-handled"
+      ],
+      "tags": [
+        "geo-distribution",
+        "geo-redundancy",
+        "failover",
+        "backup"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Monthly infrastructure patching",
+      "description": "Operating system is reformatted on nodes once per month with patches applied to service fabric at low level plus .NET framework.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4271.5,
+      "t_end": 4324.2,
+      "is_demoed": false,
+      "caveats": [
+        "Not controlled by partner or customer",
+        "Applied during low user traffic hours"
+      ],
+      "tags": [
+        "infrastructure-patching",
+        "update-cadence",
+        "os",
+        "service-fabric"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Safe deployment practices",
+      "description": "Platform office and critical applications are continuously patched by Microsoft after testing and validation using SDP (safe deployment practices) with pipelines distributed to all cluster nodes during low user traffic hours.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4357.7,
+      "t_end": 4393.3,
+      "is_demoed": false,
+      "caveats": [
+        "Not controlled by partner or customer",
+        "Deployed during low traffic hours"
+      ],
+      "tags": [
+        "safe-deployment",
+        "patching",
+        "validation",
+        "sdp"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Application hotfix scheduling",
+      "description": "Scheduled application patching after testing and validation allows customers to opt in and schedule deployment with observation of environment maintenance windows.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4417.6,
+      "t_end": 4431.1,
+      "is_demoed": false,
+      "caveats": [
+        "Customer controlled scheduling",
+        "Post-testing deployment"
+      ],
+      "tags": [
+        "hotfix",
+        "patching",
+        "scheduling",
+        "customer-control"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Major and minor update waves",
+      "description": "Major and minor updates occur at two time periods called release waves in April and October, with minor versions containing regulatory and fixes, controlled and managed by customer.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4431.1,
+      "t_end": 4455.1,
+      "is_demoed": false,
+      "caveats": [
+        "Two annual waves",
+        "Customer controlled"
+      ],
+      "tags": [
+        "update-cadence",
+        "release-waves",
+        "major-minor",
+        "regulatory"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Staged safe deployment process",
+      "description": "Fix deployment uses multi-stage pipeline with 2% environments in stage one (24 hours), 5% in stage two (24 hours), 7% in stage three (2 days with 14% starting), then 14%, 28%, 28%, and 25.1% in final stages covering 100% of deployment with rollback for regressions.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4455.1,
+      "t_end": 4515.9,
+      "is_demoed": false,
+      "caveats": [
+        "Staged rollout",
+        "Telemetry analysis required",
+        "Rollback on regressions"
+      ],
+      "tags": [
+        "safe-deployment",
+        "staged-rollout",
+        "quality-gates",
+        "telemetry"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Service fabric explorer cluster updates",
+      "description": "Service fabric explorer provides visibility into cluster updates with a matrix of all services and notifications if services are not working appropriately during cluster uptime.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4515.9,
+      "t_end": 4553.2,
+      "is_demoed": false,
+      "caveats": [
+        "No downtime updates",
+        "Engineer notification required"
+      ],
+      "tags": [
+        "service-fabric",
+        "cluster-updates",
+        "monitoring",
+        "no-downtime"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Database access intent for read-only replicas",
+      "description": "Signal RT0028 tells if report uses read-write or read-only database access intent, allowing diligence in defining which queries, APIs, pages, or reports use read-only access intent.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4610.2,
+      "t_end": 4653,
+      "is_demoed": false,
+      "caveats": [
+        "No signal shows if request goes to replica",
+        "Only intent signal available",
+        "Default is read-only"
+      ],
+      "tags": [
+        "read-scale-out",
+        "database-access-intent",
+        "telemetry",
+        "replica"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "On-prem integration with Business Central online",
+      "description": "Business Central online can integrate with on-prem systems using IL box or third-party services including Azure services to write to on-prem databases.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4745.2,
+      "t_end": 4790.6,
+      "is_demoed": false,
+      "caveats": [
+        "Requires IL box or third-party services",
+        "Azure services needed for on-prem database writes"
+      ],
+      "tags": [
+        "integration",
+        "on-prem",
+        "hybrid",
+        "il-box"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Business Central online reliability and stability",
+      "description": "Business Central online is positioned as a reliable platform suitable for encouraging customer migration. The speakers describe it as capable of handling very large customer workloads with confidence.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4723.4,
+      "t_end": 4857.3,
+      "is_demoed": false,
+      "caveats": [
+        "Some complex integration scenarios may require careful evaluation",
+        "Scalability rules must be respected compared to on-premises"
+      ],
+      "tags": [
+        "platform",
+        "cloud",
+        "reliability"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "AI and agent capabilities in Business Central online",
+      "description": "Moving to Business Central online enables customers to stay on top of the AI wave with automatic improvements in every release from an agentic and automating perspective.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4892.6,
+      "t_end": 4918.6,
+      "is_demoed": false,
+      "caveats": [
+        "Requires being on Business Central online to benefit"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "automation",
+        "erp modernization"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Release 29 performance improvements",
+      "description": "Release 29 introduces significant performance improvements, superseding Dynamics NAV capabilities. Performance improvements are described as getting better with each release and control of performance is significantly improved.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 4918.6,
+      "t_end": 4955.7,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "performance",
+        "release 29",
+        "dynamics nav"
+      ],
+      "system": "platform"
+    }
+  ],
+  "objects": [
+    {
+      "type": "other",
+      "name": "Azure Cobalt",
+      "t": 2110.5
+    },
+    {
+      "type": "other",
+      "name": "Azure Maia",
+      "t": 2163.9
+    },
+    {
+      "type": "other",
+      "name": "Climeworks",
+      "t": 2007.9
+    },
+    {
+      "type": "other",
+      "name": "Service Fabric",
+      "t": 2673.8
+    },
+    {
+      "type": "other",
+      "name": "Azure Front Door",
+      "t": 2701.5
+    },
+    {
+      "type": "other",
+      "name": "Traffic Manager",
+      "t": 2713.8
+    },
+    {
+      "type": "other",
+      "name": "SignalR",
+      "t": 2713.8
+    },
+    {
+      "type": "other",
+      "name": "Service Bus",
+      "t": 2713.8
+    },
+    {
+      "type": "other",
+      "name": "VM Scale Set",
+      "t": 2713.8
+    },
+    {
+      "type": "other",
+      "name": "Azure OpenAI",
+      "t": 2713.8
+    },
+    {
+      "type": "other",
+      "name": "DNST",
+      "t": 3198.5
+    },
+    {
+      "type": "other",
+      "name": "PTE",
+      "t": 3209.8
+    },
+    {
+      "type": "other",
+      "name": "MCP",
+      "t": 3507.7
+    },
+    {
+      "type": "other",
+      "name": "DAMS",
+      "t": 3936.7
+    },
+    {
+      "type": "other",
+      "name": "Data Administration Management Service",
+      "t": 3936.7
+    },
+    {
+      "type": "other",
+      "name": "Service Fabric Explorer",
+      "t": 4515.9
+    },
+    {
+      "type": "other",
+      "name": "Safe Deployment Practices (SDP)",
+      "t": 4368.3
+    }
+  ],
+  "presenters": [
+    {
+      "name": "Tina Staric",
+      "confidence": "high"
+    },
+    {
+      "name": "Dulia Tacconi",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stefano D'Amilani",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stefano",
+      "confidence": "high"
+    },
+    {
+      "name": "Duilio",
+      "confidence": "medium"
+    },
+    {
+      "name": "Giulio",
+      "confidence": "medium"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 21.1,
+      "text": "To me always Business Central online has been like this black box. You don't have to worry about infrastructure. Microsoft worries about infrastructure.",
+      "why_it_matters": "Establishes the core premise for why understanding the infrastructure matters - it's hidden from users by design but represents significant value.",
+      "check": "exact"
+    },
+    {
+      "t": 327.6,
+      "text": "The Microsoft cloud infrastructure, it is the largest on the planet and with more than 80 80 plus Azure regions and more than 500",
+      "why_it_matters": "Quantifies the massive global scale underpinning Business Central online deployments.",
+      "check": "exact"
+    },
+    {
+      "t": 625.8,
+      "text": "Availability zones are important because those are completely separated between between each other for power, cooling, network infrastructure and even the vendor has to",
+      "why_it_matters": "Explains why availability zones provide protection - multiple layers of independence prevent cascading failures.",
+      "check": "exact"
+    },
+    {
+      "t": 676.1,
+      "text": "Business Central itself it is made on on top of Service Fabric",
+      "why_it_matters": "Reveals the core infrastructure technology that runs Business Central - Service Fabric microservices platform.",
+      "check": "exact"
+    },
+    {
+      "t": 817.5,
+      "text": "Microsoft is analyzing close to 80 trillion of security signal analyzed every day that for people like me or otherwise that are analyzing just",
+      "why_it_matters": "Demonstrates the scale disparity between Microsoft's security infrastructure and what individual companies or consultants can achieve.",
+      "check": "exact"
+    },
+    {
+      "t": 878.6,
+      "text": "Microsoft and most probably starting from 2020 or 2021 they have invested more than 20 billion of dollars in security",
+      "why_it_matters": "Quantifies Microsoft's commitment to security infrastructure as a foundational investment in the platform.",
+      "check": "exact"
+    },
+    {
+      "t": 890.8,
+      "text": "Azure is the only cloud platform that has been created and operated by a security provider. So you have the whole cake of the",
+      "why_it_matters": "Highlights a unique differentiator - security is built in by a company whose core business includes security.",
+      "check": "exact"
+    },
+    {
+      "t": 932.7,
+      "text": "every right now, every data center has less than 1.12 power users affecting this",
+      "why_it_matters": "Establishes a specific metric for data center energy efficiency showing minimal waste in current operations.",
+      "check": "exact"
+    },
+    {
+      "t": 1031.4,
+      "text": "Microsoft started and implemented an architecture an other architecture in order to avoid the usage zero water usage when the ...",
+      "why_it_matters": "Describes a specific sustainability innovation in data center design that reduces environmental impact.",
+      "check": "exact"
+    },
+    {
+      "t": 1312.1,
+      "text": "Three means that is it has three availability zones, three physical separate data center sites each with its own power, its own cooling and",
+      "why_it_matters": "Explains the three plus zero architecture design ensuring resilience and data redundancy for Business Central deployments.",
+      "check": "exact"
+    },
+    {
+      "t": 1352.5,
+      "text": "Italy north at the moment has no a paired region. So resilience can from free the free zones inside the region. So the data",
+      "why_it_matters": "Highlights data residency benefits of the three plus zero architecture for compliance-sensitive customers.",
+      "check": "exact"
+    },
+    {
+      "t": 1408.2,
+      "text": "as for 99.99% uptime guaranteed by Microsoft four nines and zone redundant storage is designed to 12 nines of durability",
+      "why_it_matters": "Specifies the availability and durability guarantees provided by the Italy North data center architecture.",
+      "check": "exact"
+    },
+    {
+      "t": 1481.3,
+      "text": "this metric is called power usage effectiveness. So the total facility power divided by the power that actually reaches the IT equipment",
+      "why_it_matters": "Defines the key metric used to measure and track data center energy efficiency improvements over time.",
+      "check": "exact"
+    },
+    {
+      "t": 1591.1,
+      "text": "data centers where same building block is repeated everywhere. So new region can be built faster and it runs at about 1.15",
+      "why_it_matters": "Demonstrates the efficiency improvement in legacy Ballard design through modular architecture, establishing baseline for power effectiveness comparison.",
+      "check": "exact"
+    },
+    {
+      "t": 1602.4,
+      "text": "Today the current generation so starting from 2021 is designed for multiple availability zones and especially for sustainability from day one.",
+      "why_it_matters": "Marks the strategic shift toward sustainability as a core design principle rather than an afterthought in modern data center architecture.",
+      "check": "exact"
+    },
+    {
+      "t": 1684.6,
+      "text": "In a legacy data center usually cooling and supporting the IT load could take almost as much power as running the load itself.",
+      "why_it_matters": "Quantifies the efficiency problem that motivates the entire cooling innovation strategy, showing cooling and IT load were nearly 1-to-1 historically.",
+      "check": "exact"
+    },
+    {
+      "t": 1905.9,
+      "text": "Here this data center for example runs on fully carbon-free energy 24/7. The cooling thanks to the Nordic climate is ...",
+      "why_it_matters": "Demonstrates Microsoft's achieved state-of-the-art sustainability with real example of carbon-neutral operations combined with passive cooling.",
+      "check": "exact"
+    },
+    {
+      "t": 2045.6,
+      "text": "And today there's an estimation of around 1,040 metric tons of carbon permanently removed.",
+      "why_it_matters": "Provides concrete quantification of carbon capture impact achieved through direct air capture technology in Iceland data centers.",
+      "check": "exact"
+    },
+    {
+      "t": 2110.5,
+      "text": "So Azure Cobalt is the first cloud native chip based on architecture and optimized for performance, power efficiency and cost effectiveness created by Microsoft.",
+      "why_it_matters": "Announces Microsoft's strategic move to custom chip design for general purpose workloads as a core infrastructure differentiator.",
+      "check": "exact"
+    },
+    {
+      "t": 2134.4,
+      "text": "this is accordingly to Microsoft the fastest ARM CPU of any cloud providers. And Cobalt already powers part of the Microsoft Teams, the Azure",
+      "why_it_matters": "Establishes Azure Cobalt's production deployment status and competitive positioning while listing live services it powers.",
+      "check": "exact"
+    },
+    {
+      "t": 2355.7,
+      "text": "When the region becomes generally available, all the core Azure services are deployed.",
+      "why_it_matters": "Establishes the foundational deployment sequence for regional availability of Business Central.",
+      "check": "exact"
+    },
+    {
+      "t": 2407.8,
+      "text": "After that period is the period where the the Microsoft Dynamics 365 services are deployed.",
+      "why_it_matters": "Clarifies Business Central's position in the regional rollout sequence as part of the Microsoft Dynamics 365 layer, dependent on prior layers.",
+      "check": "exact"
+    },
+    {
+      "t": 2428.2,
+      "text": "Business Application runs on the Microsoft 365 and the Azure platform. So they can only arrive once those are stable in that region.",
+      "why_it_matters": "Explains the dependency chain determining Business Central deployment order in new regions.",
+      "check": "exact"
+    },
+    {
+      "t": 2462.7,
+      "text": "This is the number of API calls that the Business Central services actually receives. So two billions for weeks API calls inside the service.",
+      "why_it_matters": "Quantifies the massive scale of API traffic handled by Business Central infrastructure globally.",
+      "check": "exact"
+    },
+    {
+      "t": 2537.2,
+      "text": "Those does not represents of course an operational limit but those are the ones that has been found.",
+      "why_it_matters": "Clarifies that reported workload numbers represent observed maximums, not guaranteed limits.",
+      "check": "exact"
+    },
+    {
+      "t": 2673.8,
+      "text": "Dynamics 365 central line is a native native multi-tenant solution since 2018 and it is based on service fabric",
+      "why_it_matters": "Establishes the foundational architecture approach for Business Central Online since its inception.",
+      "check": "exact"
+    },
+    {
+      "t": 2778.6,
+      "text": "The control plane you can think of it as the brain of Business Central online. It does not run your business data, but it's",
+      "why_it_matters": "Defines the critical role of the control plane in managing infrastructure without handling customer data.",
+      "check": "exact"
+    },
+    {
+      "t": 2854.9,
+      "text": "these are deployed in each region seven times in each region. So redundancies.",
+      "why_it_matters": "Demonstrates the high-availability approach through regional service redundancy.",
+      "check": "exact"
+    },
+    {
+      "t": 3129.5,
+      "text": "these region are Business Central region",
+      "why_it_matters": "Clarifies that regions are organized at the Business Central level rather than raw Azure regions, affecting data residency and compliance",
+      "check": "exact"
+    },
+    {
+      "t": 3158.8,
+      "text": "The scale units are you can imagine as a cluster made of different virtual machine scale set. And this one can scale up and",
+      "why_it_matters": "Explains the core infrastructure unit that enables horizontal scaling without manual intervention",
+      "check": "exact"
+    },
+    {
+      "t": 3317,
+      "text": "that it is the asian front door that it is the global s that is doing the routing to the",
+      "why_it_matters": "Describes how Azure Front Door provides global routing and security while ensuring fast connections",
+      "check": "fuzzy"
+    },
+    {
+      "t": 3458.7,
+      "text": "This is called the stateless web client plus NST stateful per tenant that means that with this kind of architecture you can infinitely scale",
+      "why_it_matters": "Key architectural decision that enables unlimited horizontal scaling without shared state",
+      "check": "exact"
+    },
+    {
+      "t": 3489.1,
+      "text": "goes into a separate part of your scale unit three that it is handling this kind of load. So your kind of load it",
+      "why_it_matters": "States that API traffic is isolated from web client load, a key architectural point in the key points.",
+      "check": "exact"
+    },
+    {
+      "t": 3600.9,
+      "text": "Azure SQL database is hosted in elastic pools",
+      "why_it_matters": "Fundamental design choice for how databases are provisioned and shared in multi-tenant infrastructure",
+      "check": "exact"
+    },
+    {
+      "t": 3744.1,
+      "text": "Microsoft shared already in Tech Days 2017. Imagine that. 10 years ago they have already created this this this a kind of microservices that",
+      "why_it_matters": "Pool optimizer service has been in place for a decade, showing long-term infrastructure maturity",
+      "check": "exact"
+    },
+    {
+      "t": 3883.7,
+      "text": "it is analyzing if there are indexes that needs to be created and those are created as indexes automatically",
+      "why_it_matters": "Automatic optimization reduces manual tuning burden and adapts to workload patterns",
+      "check": "exact"
+    },
+    {
+      "t": 3936.7,
+      "text": "Data Administration Management Service has a tool that it is looking for all of the databases signals that are emitted into telemetries or all",
+      "why_it_matters": "Explains how Microsoft collects non-PII telemetry signals to optimize resource allocation for Business Central tenants.",
+      "check": "exact"
+    },
+    {
+      "t": 4005.8,
+      "text": "nodes on any any scale sets are added when demand grows and it's they are removed when the demand drops",
+      "why_it_matters": "Describes how infrastructure elasticity works at the VM level to match demand",
+      "check": "exact"
+    },
+    {
+      "t": 4071.4,
+      "text": "The key message of these services are that all of this is data driven. So, real time and automatic. Nobody at Microsoft is scaling",
+      "why_it_matters": "Clarifies that auto-scaling is fully automatic and data-driven with no manual intervention by Microsoft staff.",
+      "check": "exact"
+    },
+    {
+      "t": 4107.9,
+      "text": "So, compute is 91 99.81 percent. Session spends 99.81 percent of their time on compute nodes where resources are in ...",
+      "why_it_matters": "Provides specific metric proving auto-scaling effectiveness with 99.81% of time in safe zone without congestion.",
+      "check": "exact"
+    },
+    {
+      "t": 4199.8,
+      "text": "Inside the regions resources are spread across multiple availability zones. Remember that an availability zone is a separate data center in a different physical",
+      "why_it_matters": "Explains how geo-redundancy is achieved through distribution across physically separate availability zones.",
+      "check": "exact"
+    },
+    {
+      "t": 4283.9,
+      "text": "So the operative system is reformatted the nodes once per month and then you just have to apply within the infrastructure, of course, some",
+      "why_it_matters": "Specifies the monthly infrastructure patching cadence including OS reformatting and service fabric patches.",
+      "check": "exact"
+    },
+    {
+      "t": 4313.2,
+      "text": "And this infrastructure cannot be controlled by partner and customer. This means that if this one it is really a critic",
+      "why_it_matters": "Supports the key point that infrastructure patching is not customer-controlled.",
+      "check": "exact"
+    },
+    {
+      "t": 4468.2,
+      "text": "In the stage one you just have in 24 hours you have 2% of the environment that are covered. And then Microsoft it is",
+      "why_it_matters": "Details the first stage of safe deployment process with telemetry analysis before proceeding to next stages.",
+      "check": "exact"
+    },
+    {
+      "t": 4723.4,
+      "text": "For for me Business Central on prem today Business Central online is absolutely a reliable platform. So honestly we try to encourage every customer",
+      "why_it_matters": "Demonstrates confidence that Business Central Online is reliable enough to migrate all customers from on-prem.",
+      "check": "exact"
+    },
+    {
+      "t": 4723.4,
+      "text": "For me Business Central on prem today Business Central online is absolutely a reliable platform. So honestly we try to encourage every customer we",
+      "why_it_matters": "Establishes the core position that online is now sufficiently mature and reliable for general customer migration.",
+      "check": "exact"
+    },
+    {
+      "t": 4775.3,
+      "text": "We we, I always try to explain that there are no blockers in terms of integration today, also if you ...",
+      "why_it_matters": "Addresses migration concerns by stating no integration blockers exist for on-prem hybrid scenarios.",
+      "check": "exact"
+    },
+    {
+      "t": 4775.3,
+      "text": "I always try to explain that there are no blockers in terms of integration today, also if you have on-prem systems",
+      "why_it_matters": "Addresses the key concern that on-premises system integration is no longer a barrier to cloud adoption.",
+      "check": "exact"
+    },
+    {
+      "t": 4810.4,
+      "text": "What probably remains a critical aspect is when you have extremely complex routines, because simply because on-prem you can scale ...",
+      "why_it_matters": "Identifies scalability and complexity as the remaining technical differentiation between on-premises and online deployments.",
+      "check": "exact"
+    },
+    {
+      "t": 4892.6,
+      "text": "if you move directly into the online, then you can be on top of the AI wave, as you know, in the first, in",
+      "why_it_matters": "Articulates the strategic advantage of cloud adoption: automatic access to new AI capabilities in each release.",
+      "check": "exact"
+    },
+    {
+      "t": 4940.2,
+      "text": "Within this release 29, we we have we have not paired what was it Dynamics NAV, but we superseded what it is Dynamics NAV.",
+      "why_it_matters": "States that Release 29 has surpassed Dynamics NAV capabilities, reinforcing online as the definitive migration target.",
+      "check": "exact"
+    },
+    {
+      "t": 4955.7,
+      "text": "I think 98% just say 98 just to don't say 99% 98% of the businesses can go straight away to to the online version.",
+      "why_it_matters": "Provides a quantified assessment that the vast majority of businesses should adopt online, with only niche cases requiring on-premises.",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 2056.3,
+      "kind": "other",
+      "text": "It's small compared with the total emission probably but it's it's a step in this in this direction."
+    },
+    {
+      "t": 2438.6,
+      "kind": "not-in-this-release",
+      "text": "Italy North has delayed the deployment of some services like Business Central simply because some other services are not available at the moment."
+    },
+    {
+      "t": 2438.6,
+      "kind": "subject-to-change",
+      "text": "Italy North has delayed the deployment of some services like Business Central"
+    },
+    {
+      "t": 2548.4,
+      "kind": "other",
+      "text": "Those does not represents of course an operational limit but those are the ones that has been found."
+    },
+    {
+      "t": 3171.2,
+      "kind": "other",
+      "text": "Microsoft maybe it can add even more services beyond the current eight"
+    },
+    {
+      "t": 4295.3,
+      "kind": "other",
+      "text": "rumors about patching the .NET with .NET 10 that it is completely accomplished for all over the tenants"
+    },
+    {
+      "t": 4405.1,
+      "kind": "other",
+      "text": "Maybe with AI and agents that these things will change because AI and agents stays on top of it every day included Sunday"
+    }
+  ],
+  "checks": {
+    "quotes_kept": 51,
+    "quotes_dropped": 0,
+    "evidence_verified": 0,
+    "evidence_unverified": 73
+  },
+  "windows": 7,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.024931000000000002
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.035502
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.033079
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.029926
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.0354092
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.0387127
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.018576999999999996
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.09864
+    }
+  ]
+}

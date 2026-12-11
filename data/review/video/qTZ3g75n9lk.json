@@ -1,0 +1,32 @@
+{
+  "video_id": "qTZ3g75n9lk",
+  "item_id": "video/yt-areopa/qTZ3g75n9lk",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "Job queue capacity feature claims 350,000 jobs per day, but the transcript is garbled ('three 150,000', 2624.1) and the speakers stress these figures are not operational limits; dropped.",
+    "Quote at 403.1 is a fragment with no useful content; dropped.",
+    "Duplicate near-identical quotes at t=4723.4 and t=4775.3 (both verbatim variants); cannot drop one without the other by t, flagged for manual dedupe.",
+    "Liquid cooling feature says Business Central runs inside the AI racks; transcript ('Also our lovely business center runs inside one of them') is ambiguous.",
+    "Direct air capture description attributes the 1,040 metric tons to Microsoft; transcript only says 'there's an estimation of around 1,040 metric tons'.",
+    "Fiber mileage and staged rollout percentages come from garbled captions; page reproduces them as stated.",
+    "All features correctly left unclear; the session is an architecture explainer with no preview/GA claims.",
+    "Summary, key points and chapters are supported by the transcript."
+  ],
+  "input_hash": "1ef4fec5fe71bae3bd56d6ac525d66d47c6461f4c1fe6747d330f86f113260a6",
+  "by": "opus",
+  "at": "2026-12-11T00:24:13.318Z",
+  "applied": [
+    "dropped 1 feature(s)",
+    "dropped 1 quote(s)",
+    "quote at 3489s",
+    "quote at 4313s"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.44909999999999994
+  }
+}

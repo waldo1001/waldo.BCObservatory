@@ -6,14 +6,22 @@
   "title": "Improve file handling in Update AL-Go System Files",
   "url": "https://github.com/microsoft/AL-Go/pull/2273",
   "published_at": "2026-12-09T13:13:54Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:21:26.035Z",
+      "change_class": "code",
+      "files": 13,
+      "al": 6,
+      "objects": 0,
+      "unjoined": 6
     }
   },
   "input_hash": "540b9d005fc61ad35db5640110fa051dbe9d8143:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 2273,
@@ -27,6 +35,7 @@
     "community_contribution": false,
     "title_key": "improve file handling in update al go system files"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-10T02:20:00.540Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4cdd1fdb78814e20459177b702dde2195de5f8b0a7eac76542a092de26e5e094"
 }

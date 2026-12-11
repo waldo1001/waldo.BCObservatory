@@ -6,14 +6,22 @@
   "title": "[Report Filename Manager] Invite layout editors to try filename patterns",
   "url": "https://github.com/microsoft/BCApps/pull/15016",
   "published_at": "2026-12-09T13:13:37Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:21:26.030Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 3,
+      "objects": 1,
+      "unjoined": 2
     }
   },
   "input_hash": "f3259951825cb374cc08ddf83824ca80a08b73ab:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15016,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "report filename manager invite layout editors to try filename patterns"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-10T02:20:08.314Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "19c34d596850f041b19507d4d41ba490a32b47c9dd65d6481c3c8305c772d883"
 }

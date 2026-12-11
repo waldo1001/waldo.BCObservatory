@@ -1,0 +1,29 @@
+{
+  "video_id": "qTZ3g75n9lk",
+  "item_id": "video/yt-areopa/qTZ3g75n9lk",
+  "summary": "Business Central online infrastructure, as explained in an Areopa webinar: Azure regions and availability zones, data center design and sustainability, the Service Fabric based architecture (control plane, scale units, tenant routing), Azure SQL elastic pools, auto-scaling, and patching and deployment practices.",
+  "overview": "The webinar starts with the Microsoft cloud infrastructure that Business Central runs on. It covers Azure regions, availability zones, the Italy North three plus zero design, security investment, power usage effectiveness, cooling, and custom Cobalt and Maia chips. It also describes how new regions get services in layers, with Business Central arriving after Azure and Microsoft 365 services.\n\nThe second part covers the Business Central architecture. Topics are the control plane, regional services, runtime tenant IDs, scale units, routing through Azure Front Door and the global tenant manager, and isolated API and MCP endpoints. It then covers Azure SQL elastic pools, read replicas, three levels of auto-scaling, monthly patching and staged safe deployment. The session closes with Q&A on read scale-out, on-prem integration and migration to online.",
+  "key_points": [
+    "Availability zones are separate data centers with independent power, cooling and network. The stated limits are up to 40 km within a zone and 120 km between zones, with inter-zone latency of at most 1.2 ms. Italy North has about 2 ms between zones and no paired region.",
+    "New regions get services in layers: Azure core first, then Microsoft 365, then Dynamics 365 including Business Central. The full rollout takes 3-5 years, and Italy North delayed Business Central because lower-layer services were not yet available.",
+    "Business Central has been native multi-tenant on Service Fabric since 2018. The control plane (global tenant manager, global client endpoint) routes requests to regions and scale units. Each environment has a runtime tenant ID starting with MS.",
+    "API and MCP calls use endpoints separate from the web client, so API load does not affect web services. Web client services are stateless and the DNST is stateful per tenant.",
+    "Databases run in Azure SQL elastic pools. A pool optimizer moves noisy neighbors, and only high-tier business critical databases get read-only replicas. Signal RT0028 shows read-write or read-only access intent, but not whether a request went to a replica.",
+    "Auto-scaling works at three levels: VM scale sets, the database tier, and the tenant balancer. All three are data-driven with no manual or scheduled scaling. Microsoft reports compute in the safe zone 99.81% of the time and database 99.85%.",
+    "Infrastructure is patched monthly during low-traffic hours and is not controlled by the customer. Fix deployment is staged (2%, 5%, 7%, then larger groups) with rollback on regressions. Major and minor updates come in April and October waves, which the customer controls."
+  ],
+  "audience": [
+    "administrator",
+    "functional consultant",
+    "partner",
+    "decision maker",
+    "developer"
+  ],
+  "extraction_hash": "e21cdcae6382930f3fec1c4c0e5b28b864fc1284d6138963a47a7411a60a0f0c",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.066038
+  }
+}

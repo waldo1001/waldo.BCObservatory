@@ -23,16 +23,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:21:23.791Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0d23dcb8c9428d739b8fc9fa6ea799dc965f65f9
+  input_hash: c5841468af7736dc300fce20f668231b42c25c95
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.md
     title: "microsoft/BCQuality: A corrective credit memo copies custom fields from the posted invoice"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -108,7 +108,7 @@ Cancel also posts the credit memo in the same run, normally after a `Commit`. If
 
 Classify every custom field that is mirrored on the posted invoice. Business data stays mirrored and needs no code; see [mirror sales fields on every TransferFields target](mirror-sales-fields-on-every-transferfields-target.md). Per-document state is cleared in a subscriber to `OnAfterCopySalesHeaderDone` on `Copy Document Mgt.`, which runs after the header copy and before the header is modified. Use `OnAfterCopyPurchHeaderDone` for purchases. Clearing it there covers Cancel, Correct, creating a corrective credit memo without posting, and a manual Copy Document from a posted invoice.
 
-Make custom posting checks valid for a credit memo created this way. Test Cancel on an invoice that has the custom fields filled, and read the posted credit memo back.
+Make custom posting checks valid for a credit memo created this way; see [posting checks must accept credit memos the system creates](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md). Test Cancel on an invoice that has the custom fields filled, and read the posted credit memo back.
 
 See sample: [`corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/corrective-credit-memo-copies-custom-fields-from-the-posted-invoice.good.al).
 
@@ -138,4 +138,4 @@ See sample: [`corrective-credit-memo-copies-custom-fields-from-the-posted-invoic
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
