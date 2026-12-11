@@ -6,10 +6,18 @@
   "title": "Remove duplicate AU layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12702",
   "published_at": "2026-12-10T10:39:29Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:20:07.994Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 0,
+      "unjoined": 2
     }
   },
   "input_hash": "16a0b5b20e1c42638e31d2a2465e084e6aafbeb5:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "remove duplicate au layer files"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "36345886858dce594b1cfea934048a349b7af6a9ab907082399399f06de54271"
 }

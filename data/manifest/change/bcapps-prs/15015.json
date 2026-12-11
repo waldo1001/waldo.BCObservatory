@@ -6,14 +6,22 @@
   "title": "[Expense Agent] Card line lost-receipt declaration and receipt requirement check API",
   "url": "https://github.com/microsoft/BCApps/pull/15015",
   "published_at": "2026-12-09T15:43:23Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:21:17.320Z",
+      "change_class": "code",
+      "files": 22,
+      "al": 16,
+      "objects": 13,
+      "unjoined": 3
     }
   },
   "input_hash": "4a3d4c0818e3c6d520d8c88d91ffd361afe1ee01:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15015,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "expense agent card line lost receipt declaration and receipt requirement check api"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-10T02:18:05.197Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ce67c844be1254598688cbbde5e848c2c72c6f5f25e2ef5afc69226532c5d1f4"
 }

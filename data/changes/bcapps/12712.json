@@ -1,0 +1,177 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12712,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12712",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T16:08:12Z",
+  "merge_commit_sha": "06c28b75dbe061fbda6d4a4083bca4f0ed214fe8",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate GB layer files",
+  "body_hash": "cb2b242c58063f0da81ddc75ab06f4d3a2fe56ef707a8740edac3c391919b337",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportHeader.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 757,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/CalculateCustom1Depr.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 476,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/CalculateDepreciation.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 100,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/CopyDepreciationBook.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 382,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/DepreciationBook.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 593,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/TableDeprCalculation.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 202,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/FixedAsset/FAJnlCheckLine.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 741,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/OtherCapabilities/Email/BaseEmailScenario.EnumExt.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 69,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/OtherCapabilities/Email/EmailScenarioMapping.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 74,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Purchases/Vendor/VendorTemplCard.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 402,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/DemoTool/InterfaceBasisData.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 926,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/GB/Tests/ApplicationTestLibrary/LibraryERMCountryData.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 305,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "additions": 0,
+    "deletions": 5027,
+    "al": 10
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportHeader.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/CalculateCustom1Depr.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/CalculateDepreciation.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/CopyDepreciationBook.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/DepreciationBook.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/TableDeprCalculation.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/FixedAsset/FAJnlCheckLine.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/OtherCapabilities/Email/BaseEmailScenario.EnumExt.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/OtherCapabilities/Email/EmailScenarioMapping.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Purchases/Vendor/VendorTemplCard.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

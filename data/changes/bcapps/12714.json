@@ -1,0 +1,86 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12714,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12714",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-09T21:00:41Z",
+  "merge_commit_sha": "81e1021bed4141de954c646cd5185b0f8c481047",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate IS layer files",
+  "body_hash": "e7f68c606f4c5535da260828ff9f098f05192a157689c0bf94b3b08537acdf86",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/IS/BaseApp/Finance/RoleCenters/AccountingManagerRoleCenter.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1019,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IS/BaseApp/RoleCenters/SmallBusinessOwnerRC.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1056,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IS/BaseApp/Utilities/DataClassEvalDataCountry.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 241,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IS/Tests/Report/ERMSalesReport.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 5660,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 0,
+    "deletions": 7976,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/IS/BaseApp/Finance/RoleCenters/AccountingManagerRoleCenter.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/IS/BaseApp/RoleCenters/SmallBusinessOwnerRC.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/IS/BaseApp/Utilities/DataClassEvalDataCountry.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

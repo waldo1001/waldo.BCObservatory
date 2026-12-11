@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:25.990Z"
+  at: "2026-12-11T00:19:51.993Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 018cadc3f3e1176b74391da2a1632fb31a3f2859
+  input_hash: 8cd32dff200ff31f58fc4aa48dde75e0212cd932
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-query-review.md
     title: "microsoft/BCQuality: AL Query review"
-    date: "2026-10-20"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -115,7 +115,89 @@ Outcome selection follows DO: `completed`, `no-knowledge`, `not-applicable`, `pa
 
 ## Output
 
-Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"Query"`.
+Output conforms to the DO findings-report contract. Every finding this skill emits MUST set `findings[].domain` to `"Query"`. A populated example:
+
+```json
+{
+  "skill": {
+    "id": "al-query-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "microsoft/knowledge/query/dataitemtablefilter-cannot-be-overwritten-at-runtime.md",
+      "severity": "major",
+      "message": "SetFilter is called on the Status column to widen the query beyond the dataitem's DataItemTableFilter, but that static filter cannot be overwritten at runtime, so the wider filter is ignored.",
+      "location": {
+        "file": "src/Queries/OpenOrders.Codeunit.al",
+        "line": 14
+      },
+      "references": [
+        {
+          "path": "microsoft/knowledge/query/dataitemtablefilter-cannot-be-overwritten-at-runtime.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Query",
+      "suggested-code-omission-reason": "the fix belongs in the query definition, not at the call site"
+    }
+  ],
+  "suppressed": []
+}
+```
+
+When no applicable knowledge is available, the report is:
+
+```json
+{
+  "skill": {
+    "id": "al-query-review",
+    "version": 1
+  },
+  "outcome": "no-knowledge",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 0,
+      "items-evaluated": 0
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}
+```
+
+### Before returning
+
+Validate the draft report before returning it. Save it to a temporary file and run
+`tools/Validate-FindingsReport.ps1 -ReportPath <draft> -SourceRoot <review root> -SourcePaths <reviewed files> -RetrievedArticlePaths <every article path whose complete body Get-KnowledgeArticles returned>`
+from the BCQuality root. If it reports errors, correct the draft and validate again; never return a report that fails.
+Common corrections:
+
+- Always include `suppressed`; emit `[]` when nothing was suppressed.
+- Never emit `sub-results` or `skipped-sub-skills` from a leaf, not even as empty arrays.
+- Omit optional fields instead of emitting empty or guessed values. Omit `suggested-code` and set `suggested-code-omission-reason` when there is no safe replacement. Omit `references[].sha` unless you were given the BCQuality commit SHA; never use a helper's content `sha256`.
+- Keep `location.range.start-line` equal to `line`, and `items-evaluated` at most `worklist-size`.
+
+If the validator cannot run, check these rules and the DO contract by hand. Either way this check is self-attestation; the consumer still validates the returned report.
 
 ## Changed by
 
@@ -127,4 +209,4 @@ Output conforms to the DO findings-report contract. Every finding this skill emi
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

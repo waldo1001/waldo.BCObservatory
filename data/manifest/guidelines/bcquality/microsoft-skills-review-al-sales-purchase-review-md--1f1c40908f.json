@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-sales-purchase-review.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:14:37.036Z",
-      "blob": "e584468b8583fd803498f02a5a418bf972e85002",
-      "words": 1289,
+      "at": "2026-12-11T00:19:54.625Z",
+      "blob": "7cfb768a6c7732d8a459b3ba1a1bd8cabdb6d02d",
+      "words": 1623,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:14:39.635Z",
+      "at": "2026-12-11T00:20:07.752Z",
       "path": "content/guidelines/microsoft/skills/review/al-sales-purchase-review.md"
     }
   },
@@ -35,9 +35,10 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 1289,
+    "words": 1623,
     "identifiers": [
       "ArchiveManagement",
+      "TestField",
       "ModifyAll",
       "UpdateSalesLinesByFieldNo",
       "UpdatePurchLinesByFieldNo",
@@ -64,6 +65,8 @@
       "OnAfterCopySalesHeaderDone",
       "OnAfterCopyPurchHeaderDone",
       "OnAfterCreateCopyDocument",
+      "OnAfterCheckSalesDoc",
+      "OnAfterCheckPurchDoc",
       "OnAfterInitRecord",
       "OnAfterResetQuantityFields",
       "OnAfterCopyFieldsFromReturnReceiptLine",
@@ -93,5 +96,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e584468b8583fd803498f02a5a418bf972e85002"
+  "output_hash": "7cfb768a6c7732d8a459b3ba1a1bd8cabdb6d02d"
 }

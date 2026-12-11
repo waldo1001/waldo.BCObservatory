@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-pricing-review.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:14:29.839Z",
-      "blob": "e2b8ad4ec49c2fc6c2fb05fe83ac5644644f0b3f",
-      "words": 663,
+      "at": "2026-12-11T00:19:15.484Z",
+      "blob": "e5f1efa04ef60cd439d8858c75806d04ee532488",
+      "words": 827,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:14:38.285Z",
+      "at": "2026-12-11T00:19:20.710Z",
       "path": "content/guidelines/microsoft/skills/review/al-pricing-review.md"
     }
   },
@@ -35,7 +35,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 663,
+    "words": 827,
     "identifiers": [
       "OnUpdateUnitPriceOnBeforeFindPrice",
       "OnUpdateDirectUnitCostOnBeforeFindPrice",
@@ -76,5 +76,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e2b8ad4ec49c2fc6c2fb05fe83ac5644644f0b3f"
+  "output_hash": "e5f1efa04ef60cd439d8858c75806d04ee532488"
 }

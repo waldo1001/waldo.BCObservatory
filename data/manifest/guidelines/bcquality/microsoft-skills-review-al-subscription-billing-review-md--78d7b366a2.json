@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-subscription-billing-review.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:18:15.318Z",
-      "blob": "7b2125aa1a0b4b0604c8d5c0124428ab5b68f721",
-      "words": 604,
+      "at": "2026-12-11T00:21:10.152Z",
+      "blob": "06c6deea6013d59e61592a939f8d1dfa2d4a3852",
+      "words": 768,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:18:15.690Z",
+      "at": "2026-12-11T00:21:13.497Z",
       "path": "content/guidelines/microsoft/skills/review/al-subscription-billing-review.md"
     }
   },
@@ -35,7 +35,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 604,
+    "words": 768,
     "identifiers": [
       "OnBeforeInsertSalesLineFromContractLine",
       "OnBeforeInsertTempBillingLine",
@@ -73,5 +73,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7b2125aa1a0b4b0604c8d5c0124428ab5b68f721"
+  "output_hash": "06c6deea6013d59e61592a939f8d1dfa2d4a3852"
 }

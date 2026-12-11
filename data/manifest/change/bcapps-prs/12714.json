@@ -6,14 +6,22 @@
   "title": "Remove duplicate IS layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12714",
   "published_at": "2026-12-09T21:00:41Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:21:14.413Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
     }
   },
   "input_hash": "81e1021bed4141de954c646cd5185b0f8c481047:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12714,
@@ -31,6 +39,7 @@
     "community_contribution": true,
     "title_key": "remove duplicate is layer files"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-10T02:16:57.208Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f3d2598228a433be4233371c50546e2ad026c3fb195a83e73b4346aeb1dcf3e3"
 }

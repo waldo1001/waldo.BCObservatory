@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md",
   "published_at": "2026-12-10T10:53:01.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:18:30.626Z",
-      "blob": "b117d5be95613f7de8341e92bd2f23880aa92ae6",
-      "words": 452,
+      "at": "2026-12-11T00:21:17.046Z",
+      "blob": "34eff2170788926f2e64f104ee82ac15773d8443",
+      "words": 490,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:18:30.963Z",
+      "at": "2026-12-11T00:21:23.768Z",
       "path": "content/guidelines/microsoft/knowledge/e-documents/e-document-creation-runs-after-the-posting-commit.md"
     }
   },
@@ -44,7 +44,7 @@
       "e-document-processing-phase"
     ],
     "ai_usage": null,
-    "words": 452,
+    "words": 490,
     "identifiers": [
       "OnAfterCheckAndUpdate",
       "OnBeforeReleaseSalesDoc",
@@ -84,5 +84,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "b117d5be95613f7de8341e92bd2f23880aa92ae6"
+  "output_hash": "34eff2170788926f2e64f104ee82ac15773d8443"
 }

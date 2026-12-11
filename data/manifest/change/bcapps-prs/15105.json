@@ -6,14 +6,22 @@
   "title": "Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'",
   "url": "https://github.com/microsoft/BCApps/pull/15105",
   "published_at": "2026-12-09T15:46:17Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
+    },
+    "fetched": {
+      "at": "2026-12-11T00:21:16.932Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 8,
+      "objects": 8,
+      "unjoined": 0
     }
   },
   "input_hash": "8a6e6fb7c4ca21ef92741f86c31afa4ee9baf7f5:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15105,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "bug 662975 expense agent bugbash use lost receipt instead of no receipt"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-10T02:18:03.071Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "98b0c25c5e3bc6eb51ad554b2859fc85704caecfb9c88a202fac7b15318e34b9"
 }

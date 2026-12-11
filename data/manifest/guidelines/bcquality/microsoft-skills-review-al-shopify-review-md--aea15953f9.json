@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-shopify-review.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:18:15.303Z",
-      "blob": "5339ee7e975543e40a7ab7936dba966b638ee240",
-      "words": 606,
+      "at": "2026-12-11T00:20:46.884Z",
+      "blob": "b6f4db468fe28d8e83730be86bfb1b28b396d4f1",
+      "words": 770,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:18:15.536Z",
+      "at": "2026-12-11T00:20:55.833Z",
       "path": "content/guidelines/microsoft/skills/review/al-shopify-review.md"
     }
   },
@@ -35,7 +35,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 606,
+    "words": 770,
     "identifiers": [
       "OnAfterCreateSalesHeader",
       "OnAfterCreateItemSalesLine",
@@ -80,5 +80,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5339ee7e975543e40a7ab7936dba966b638ee240"
+  "output_hash": "b6f4db468fe28d8e83730be86bfb1b28b396d4f1"
 }

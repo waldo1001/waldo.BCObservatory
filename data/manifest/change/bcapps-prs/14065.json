@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "a398a9e3b89bebdc35f6a471fd76de84328560bb:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 14065,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "decimal range error when reducing direct unit cost on a purchase line linked to a foreign currency project"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-11T02:20:52.685Z"
 }

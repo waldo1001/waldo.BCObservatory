@@ -1,0 +1,56 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2451,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2451",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-09T13:53:58Z",
+  "merge_commit_sha": "da51dc4cc0dfc1b0eea35ab154cfb29196022220",
+  "author": "ChrisBlankDe",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Add missing settings to JSON schema",
+  "body_hash": "c0ab638adf0c06be1dd4123b880b311875220dfe2879bb90398efe1fdd51d56f",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/.Modules/settings.schema.json",
+      "status": "modified",
+      "additions": 148,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "docs"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 152,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/.Modules/settings.schema.json",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}
