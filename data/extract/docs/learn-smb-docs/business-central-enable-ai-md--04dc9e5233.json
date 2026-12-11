@@ -2,22 +2,21 @@
   "item_id": "docs/learn-smb-docs/business-central/enable-ai.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
   "title": "Configure Copilot and agent capabilities",
-  "blob": "586ce5f31ab9dbba116f500365b6e25eb9d33820",
-  "summary": "Configure Copilot and agent capabilities in Business Central by controlling feature availability, data movement across geographies, user access through permissions, and feedback settings. Administrators use the Copilot & agent capabilities page to activate or deactivate individual features and manage agent models.",
+  "blob": "0393a77d0a91f0c10168ad598e12a651cdd0f896",
+  "summary": "Configure Copilot and agent capabilities in Business Central by controlling feature activation, user access permissions, and data movement across geographies. Administrators can deactivate individual capabilities, grant user access, and manage transparency settings.",
   "systems": [
     "copilot",
     "administration",
-    "integration"
+    "platform"
   ],
   "topics": [
-    "copilot configuration",
-    "agent capabilities",
+    "copilot",
+    "agents",
     "permissions",
+    "access control",
     "data governance",
-    "feature activation",
-    "user access control",
-    "ai models",
-    "geographic data processing"
+    "ai capabilities",
+    "feature activation"
   ],
   "objects": [
     {
@@ -42,14 +41,6 @@
     },
     {
       "type": "page",
-      "name": "Item Subst. Suggestion"
-    },
-    {
-      "type": "page",
-      "name": "Item Subst. Suggestion Sub"
-    },
-    {
-      "type": "page",
       "name": "E-Doc. PO Copilot Prop"
     },
     {
@@ -67,17 +58,14 @@
   ],
   "features": [
     "Allow data movement across geographies",
+    "Activate and deactivate features",
+    "User access control via permissions",
     "Chat capability",
     "Analysis assist",
     "Autofill",
     "Bank reconciliation assist",
-    "Expense Agent",
-    "Payables Agent",
-    "Sales Order Agent",
-    "No. series suggestions",
-    "Suggest substitute items",
-    "Map e-documents",
-    "Marketing text suggestions"
+    "Bing Search integration",
+    "Copilot feedback control"
   ],
   "versions": [
     "Business Central version 29"
@@ -88,7 +76,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013748,
+      "cost_usd": 0.012262,
       "pages_in_call": 1
     }
   ]

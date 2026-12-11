@@ -6,7 +6,7 @@
   "title": "Add AL guidance for data imports and document integrations",
   "url": "https://github.com/microsoft/BCQuality/pull/298",
   "published_at": "2026-12-08T14:04:17Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 32,
       "objects": 0,
       "unjoined": 32
+    },
+    "extracted": {
+      "at": "2026-12-11T00:17:31.819Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.005415
+    },
+    "linked": {
+      "at": "2026-12-11T00:17:34.359Z",
+      "objects": 0,
+      "unjoined": 32,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-11T00:17:35.449Z",
+      "path": "content/changes/bcquality/298.md"
     }
   },
   "input_hash": "cbf371a42b77885dc7d5faa64a4d7af61fffb465:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e952a7b6b36de111cde4cf759f0ae76a3ae00dd6c2571b9471373b5bbdb13a15"
+  "output_hash": "367330442ed1218cb3a17131e537d108ef812b36083d29a544898bc48aebbfc5"
 }

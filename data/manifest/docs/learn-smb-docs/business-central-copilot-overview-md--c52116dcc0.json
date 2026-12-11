@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/copilot-overview",
   "published_at": "2026-12-10T13:57:27.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-05T00:15:31.621Z",
+      "at": "2026-12-11T00:17:04.018Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005243
+      "cost_usd": 0.005252
     },
     "summarized": {
-      "at": "2026-11-05T00:15:31.623Z",
+      "at": "2026-12-11T00:17:04.019Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-05T00:15:31.624Z",
+      "at": "2026-12-11T00:17:04.020Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-05T00:15:31.625Z",
+      "at": "2026-12-11T00:17:04.021Z",
       "page": false
     }
   },
@@ -56,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5c2087620c6454d5a48f62577c2a672e15d7a2da"
+  "output_hash": "f80d3de49aafda203ea840f68b7e81e1ec1af6486af5787935391a2c94bbf0eb"
 }

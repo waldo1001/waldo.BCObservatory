@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcquality-prs/294",
+  "number": 294,
+  "title": "Add AL guidance for Service, Subscription Billing and Shopify",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Adds AL development guidance for Service, Subscription Billing, and Shopify extensions covering field copying, posting paths, contract invoicing, and synchronization patterns.",
+  "key_points": [
+    "Provides good/bad AL code examples for Service ledger entries, warranty fields, and service item posting workflows",
+    "Covers Subscription Billing contract line fields, usage data, and contract invoice creation",
+    "Documents Shopify order synchronization, customer-item sync patterns, and metafield data extensions",
+    "Includes new review leaves and fixtures for consistent code evaluation",
+    "Adds reference guidance for choosing appropriate posting hooks across processes"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "service",
+    "sales",
+    "development"
+  ],
+  "quote": "Add review leaves for Service, Subscription Billing, and Shopify extension points.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005415,
+    "changes_in_call": 6
+  }
+}

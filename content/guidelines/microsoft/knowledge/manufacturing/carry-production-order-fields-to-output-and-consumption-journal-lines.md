@@ -23,16 +23,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:10.494Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1c37db442bb3c51af6dcc97033da1c4d67eb2861
+  input_hash: 8b29ff4e1cab99816d7f872817ba1e4dd4748bce
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-production-order-fields-to-output-and-consumption-journal-lines.md
     title: "microsoft/BCQuality: Carry production order fields to output and consumption lines on every path"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -85,6 +85,8 @@ identifiers:
   - CopyFromProdOrderComp
   - OnAfterCopyFromProdOrderLine
   - OnAfterCopyFromProdOrderComp
+  - ItemJournalLine
+  - ProdOrderLine
 ---
 
 # Carry production order fields to output and consumption lines on every path
@@ -104,7 +106,7 @@ Output and consumption are posted from `Item Journal Line` rows with `Order Type
 
 ## Best Practice
 
-Add the field to `Item Journal Line` and decide which paths the users of the feature run. Cover each of them with its event. When typed consumption or Calc. Consumption passes a component, read the parent production order line using the component's status, order number and order line number. Keep the copy in one procedure that all subscribers call. From the journal line, carry the value to the entries as described in [carry production journal fields to capacity and item ledger entries](carry-production-journal-fields-to-capacity-and-item-ledger.md).
+Add the field to `Item Journal Line` and decide which paths the users of the feature run. Cover each of them with its event. Subscribers bind publisher parameters by name and may omit the ones they do not use, so a Production Journal subscriber that declares only `ItemJournalLine` and `ProdOrderLine` matches both events; see [adding a parameter to an event is not a breaking change](../events/adding-a-parameter-to-an-event-is-not-a-breaking-change.md). When typed consumption or Calc. Consumption passes a component, read the parent production order line using the component's status, order number and order line number. Keep the copy in one procedure that all subscribers call. From the journal line, carry the value to the entries as described in [carry production journal fields to capacity and item ledger entries](carry-production-journal-fields-to-capacity-and-item-ledger.md).
 
 A path the request does not mention is a question for the requester, not one to skip silently: a value that appears only when users work from the Production Journal page is a defect the first time someone explodes a routing instead.
 
@@ -138,4 +140,4 @@ See sample: [`carry-production-order-fields-to-output-and-consumption-journal-li
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

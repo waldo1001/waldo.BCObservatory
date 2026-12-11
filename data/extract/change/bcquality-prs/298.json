@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcquality-prs/298",
+  "number": 298,
+  "title": "Add AL guidance for data imports and document integrations",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Extends AL guidance to cover configuration packages, data attachments, e-document integrations, and notification patterns for data import and document workflows.",
+  "key_points": [
+    "Documents configuration package field insertion order and validation sequencing",
+    "Covers document attachment enablement on custom tables",
+    "Provides e-document format, mapping, and service connector extension patterns",
+    "Adds user notification registration and external business event design for Power Automate",
+    "Includes data exchange definition imports and new e-documents review leaf"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "development"
+  ],
+  "quote": "Cover Configuration Packages, Data Exchange Definitions, custom-table attachments, user notifications, external business event design, and E-Documents format, mapping, and connector behavior.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005415,
+    "changes_in_call": 6
+  }
+}

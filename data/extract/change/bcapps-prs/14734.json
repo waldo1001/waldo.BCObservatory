@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14734",
+  "number": 14734,
+  "title": "[Expense Agent] Expose itemization support and refine validation",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expenses Agent exposes itemization capability support and refines validation rules to distinguish policy-driven from explicit itemization requirements.",
+  "key_points": [
+    "Adds ItemizationForPolicies capability enum value always enabled to advertise backend support",
+    "Exposes read-only supportsItemization field on expenses API reflecting policy-driven or explicit itemization needs",
+    "Modifies validation logic to skip missing-itemization checks when only policy enforcement applies",
+    "Covers mileage and per diem without itemization; explicit Itemize mode still requires it",
+    "Adds comprehensive tests for capability detection, missing itemization violations, and policy-only itemization support"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Add the ItemizationForPolicies expense capability, always enabled, so API clients can detect backend support for policy-driven itemization.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005415,
+    "changes_in_call": 6
+  }
+}

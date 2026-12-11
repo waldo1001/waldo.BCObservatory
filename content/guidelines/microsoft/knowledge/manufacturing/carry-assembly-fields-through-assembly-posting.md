@@ -22,16 +22,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:01.659Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 979b40061a664995a0bed06d770897ca94d19273
+  input_hash: 81935287fd4e9667d27cb4831407b580c8edfd54
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.md
     title: "microsoft/BCQuality: Carry assembly fields through assembly posting"
-    date: "2026-12-08"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -72,6 +72,11 @@ links:
       by: code
     - to: object/table/83
       title: table 83 "Item Journal Line"
+      label: possibly related
+      why: a code span in the rule names it
+      by: code
+    - to: object/table/32
+      title: table 32 "Item Ledger Entry"
       label: possibly related
       why: a code span in the rule names it
       by: code
@@ -117,6 +122,8 @@ For posted assembly documents, give the field the same number, type and length o
 
 For item ledger entries, add the field to `Item Journal Line` and copy it in the event of the line kind that must carry it, then from the journal line to the entry with `OnAfterInitItemLedgEntry`, as in carry sales line fields to the item ledger. Use `OnBeforePostItemConsumption` for component items.
 
+This rule is the choice of event per line kind. Copying from the journal line to the entry is the separate rule in carry sales line fields to the item ledger. A change that copies the value to `Item Journal Line` in the right event complies with this article even when the `Item Ledger Entry` hop is not part of the reviewed code; do not report it under this article.
+
 See sample: [`carry-assembly-fields-through-assembly-posting.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.good.al).
 
 ## Anti Pattern
@@ -142,7 +149,8 @@ See sample: [`carry-assembly-fields-through-assembly-posting.bad.al`](https://gi
 - [table 900 "Assembly Header"](../../../../objects/table/900.md) (possibly related: a code span names it)
 - [table 901 "Assembly Line"](../../../../objects/table/901.md) (possibly related: a code span names it)
 - [table 83 "Item Journal Line"](../../../../objects/table/83.md) (possibly related: a code span names it)
+- [table 32 "Item Ledger Entry"](../../../../objects/table/32.md) (possibly related: a code span names it)
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

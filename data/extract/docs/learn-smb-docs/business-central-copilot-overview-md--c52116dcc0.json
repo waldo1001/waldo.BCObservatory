@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/copilot-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/copilot-overview",
   "title": "Copilot FAQ",
-  "blob": "60bc75d68c871f32b9573471407994d4e2be316d",
-  "summary": "Copilot in Business Central is an AI-powered assistant included with Business Central licenses that helps users boost productivity across tasks like data analysis, chat, autofill, and marketing text creation. Available only online, it respects user data permissions, supports web search, and can be extended by developers.",
+  "blob": "5c2087620c6454d5a48f62577c2a672e15d7a2da",
+  "summary": "Copilot FAQ answers common questions about AI-powered Copilot in Business Central, covering features, availability, security, privacy, capabilities, and deployment options.",
   "systems": [
     "copilot",
     "platform",
@@ -11,24 +11,24 @@
   ],
   "topics": [
     "copilot",
-    "ai assistance",
+    "ai assistant",
     "security and privacy",
-    "responsible ai",
     "data permissions",
-    "web search",
-    "extensibility",
-    "availability"
+    "responsible ai",
+    "availability",
+    "customizations",
+    "web search"
   ],
   "objects": [],
   "features": [
-    "Data analysis assist",
+    "Copilot in Business Central",
+    "Analysis assist",
     "Chat with Copilot",
-    "Autofill capability",
-    "Marketing text creation",
-    "Web search integration",
-    "Custom page support",
-    "Sales order suggestions",
-    "Bank reconciliation"
+    "Data permissions inheritance",
+    "EU Data Boundary compliance",
+    "Web search capability",
+    "Custom page and table support",
+    "Copilot Studio integration"
   ],
   "versions": [
     "26.3"
@@ -39,7 +39,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005243,
+      "cost_usd": 0.005252,
       "pages_in_call": 1
     }
   ]

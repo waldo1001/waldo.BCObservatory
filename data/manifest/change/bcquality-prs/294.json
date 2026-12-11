@@ -6,7 +6,7 @@
   "title": "Add AL guidance for Service, Subscription Billing and Shopify",
   "url": "https://github.com/microsoft/BCQuality/pull/294",
   "published_at": "2026-12-08T14:28:05Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 44,
       "objects": 0,
       "unjoined": 44
+    },
+    "extracted": {
+      "at": "2026-12-11T00:17:31.816Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.005415
+    },
+    "linked": {
+      "at": "2026-12-11T00:17:32.053Z",
+      "objects": 0,
+      "unjoined": 44,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-11T00:17:33.218Z",
+      "path": "content/changes/bcquality/294.md"
     }
   },
   "input_hash": "4ba7b9ae46c91c32c2db5b42cac534bef9c66f4e:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ff2e2a1370489c0bed5a98e3ade119267520c456bf454da800ba7d9289a0a181"
+  "output_hash": "c4f6071c620c40ecae69a64b09185928a403e8944083b1ceff87801aba621d8c"
 }

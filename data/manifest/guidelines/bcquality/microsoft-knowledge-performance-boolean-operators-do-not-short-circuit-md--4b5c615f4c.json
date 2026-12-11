@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:17:33.064Z",
-      "blob": "e2b494a01eef220e8b95aa8aa11f083919742b31",
-      "words": 811,
+      "at": "2026-12-11T00:17:13.549Z",
+      "blob": "0bf66e6367513b503dc27c8d84875ac6cb244817",
+      "words": 855,
       "forms": 0
     },
     "published": {
-      "at": "2026-11-19T00:17:43.313Z",
+      "at": "2026-12-11T00:17:18.371Z",
       "path": "content/guidelines/microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md"
     }
   },
@@ -45,7 +45,7 @@
       "early-exit"
     ],
     "ai_usage": null,
-    "words": 811,
+    "words": 855,
     "identifiers": [
       "IsEmpty"
     ],
@@ -82,5 +82,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e2b494a01eef220e8b95aa8aa11f083919742b31"
+  "output_hash": "0bf66e6367513b503dc27c8d84875ac6cb244817"
 }

@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.md",
   "published_at": "2026-12-10T13:03:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:18:32.453Z",
-      "blob": "979b40061a664995a0bed06d770897ca94d19273",
-      "words": 262,
+      "at": "2026-12-11T00:16:57.509Z",
+      "blob": "81935287fd4e9667d27cb4831407b580c8edfd54",
+      "words": 332,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:18:32.727Z",
+      "at": "2026-12-11T00:17:01.719Z",
       "path": "content/guidelines/microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.md"
     }
   },
@@ -45,7 +45,7 @@
       "onaftercreateitemjnllinefromassemblyheader"
     ],
     "ai_usage": null,
-    "words": 262,
+    "words": 332,
     "identifiers": [
       "PostResourceConsumption",
       "OnAfterInitItemLedgEntry",
@@ -85,5 +85,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "979b40061a664995a0bed06d770897ca94d19273"
+  "output_hash": "81935287fd4e9667d27cb4831407b580c8edfd54"
 }

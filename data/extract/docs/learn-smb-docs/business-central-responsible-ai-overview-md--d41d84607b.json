@@ -2,23 +2,36 @@
   "item_id": "docs/learn-smb-docs/business-central/responsible-ai-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/responsible-ai-overview",
   "title": "Responsible AI FAQs for Dynamics 365 Business Central",
-  "blob": "9176c6460570b380a88d88118e358ac9311579c3",
-  "summary": "Index of Responsible AI FAQs for Dynamics 365 Business Central covering data security, Copilot features, agents, and other AI capabilities. Use this to find specific responsible AI documentation for BC features.",
+  "blob": "d0157f9d2904ac463d672acb8d591254a8bc419d",
+  "summary": "Responsible AI FAQs for Dynamics 365 Business Central provides guidance on AI and Copilot features including data security, privacy, and responsible use across various business processes. Use this when evaluating AI capabilities, understanding data handling, or implementing copilot features in Business Central.",
   "systems": [
     "copilot",
-    "administration",
+    "integration",
     "platform"
   ],
   "topics": [
     "responsible ai",
-    "faqs",
     "copilot",
+    "faq",
     "data security",
     "privacy",
-    "agents"
+    "ai features"
   ],
   "objects": [],
-  "features": [],
+  "features": [
+    "Advanced Tell Me",
+    "Analysis assist",
+    "Autofill",
+    "Bank reconciliation assist",
+    "Chat with Copilot",
+    "Expense Agent",
+    "Map e-documents with Copilot",
+    "Marketing text suggestions",
+    "Payables Agent",
+    "Sales Order Agent",
+    "Sales line suggestions with Copilot",
+    "Shopify tax matching"
+  ],
   "versions": [],
   "parts": 1,
   "prompt_version": 1,
@@ -26,8 +39,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.011398,
-      "pages_in_call": 3
+      "cost_usd": 0.003588,
+      "pages_in_call": 1
     }
   ]
 }

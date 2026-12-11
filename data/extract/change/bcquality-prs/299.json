@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcquality-prs/299",
+  "number": 299,
+  "title": "Add AL review guidance for Finance extensions",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Adds AL review guidance for finance extensions covering postings, dimensions, allocations, deferrals, payments, bank reconciliation, fixed assets, and intercompany workflows.",
+  "key_points": [
+    "Documents field carriage through allocation accounts, recurring allocations, deferral GL entries, and FA posting",
+    "Covers cash receipt and bank reconciliation line field mapping to ledger entries",
+    "Provides patterns for intercompany document and payment export customization",
+    "Includes dimension application and suggested payment line field handling",
+    "Adds new Finance Extensions review leaf and 16 knowledge articles with samples"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "fixed-assets",
+    "development"
+  ],
+  "quote": "Add Finance Extensions guidance for posting, dimensions, allocations, deferrals, payments, bank reconciliation, fixed assets, and intercompany data flows.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005415,
+    "changes_in_call": 6
+  }
+}

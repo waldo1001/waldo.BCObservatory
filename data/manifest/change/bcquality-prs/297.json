@@ -6,7 +6,7 @@
   "title": "Add AL review guidance for manufacturing and projects",
   "url": "https://github.com/microsoft/BCQuality/pull/297",
   "published_at": "2026-12-08T13:44:16Z",
-  "state": "fetched",
+  "state": "linked",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,19 @@
       "al": 54,
       "objects": 0,
       "unjoined": 54
+    },
+    "extracted": {
+      "at": "2026-12-11T00:17:31.821Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.005415
+    },
+    "linked": {
+      "at": "2026-12-11T00:17:35.745Z",
+      "objects": 0,
+      "unjoined": 54,
+      "commit": null
     }
   },
   "input_hash": "0c98d247b39735596765940587375bc89b2850b5:c1",
@@ -37,5 +50,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f73e859ca5317267f3b4ef2676dda9ea3677f636cba71afeb95afb60bc019f4b"
+  "output_hash": "e62c1a1afd871416c90756a58178b6a1c1682cb02c46674d25c35b8e16a256f1"
 }

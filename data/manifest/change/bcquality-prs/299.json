@@ -6,7 +6,7 @@
   "title": "Add AL review guidance for Finance extensions",
   "url": "https://github.com/microsoft/BCQuality/pull/299",
   "published_at": "2026-12-08T14:16:39Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 52,
       "objects": 0,
       "unjoined": 52
+    },
+    "extracted": {
+      "at": "2026-12-11T00:17:31.818Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.005415
+    },
+    "linked": {
+      "at": "2026-12-11T00:17:33.220Z",
+      "objects": 0,
+      "unjoined": 52,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-11T00:17:34.357Z",
+      "path": "content/changes/bcquality/299.md"
     }
   },
   "input_hash": "4602762aa0af56b6495576741b6a20b6b3c5db25:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "448c732b43612a99ca43f058fdd1a568eb7a858a43fc820024ae6eed8072a1f1"
+  "output_hash": "dcf92fb0d49c219ce26e6fd4ae6ed5a5c7a1e3d54b51e4709ba53aa8d0ed4f08"
 }

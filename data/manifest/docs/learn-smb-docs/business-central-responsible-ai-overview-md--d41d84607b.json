@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/responsible-ai-overview",
   "published_at": "2026-12-10T13:57:27.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:17.459Z",
-      "blob": "9176c6460570b380a88d88118e358ac9311579c3",
-      "words": 86,
+      "at": "2026-12-11T00:17:09.243Z",
+      "blob": "d0157f9d2904ac463d672acb8d591254a8bc419d",
+      "words": 81,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:11:10.467Z",
+      "at": "2026-12-11T00:17:20.170Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.011398
+      "cost_usd": 0.003588
     },
     "summarized": {
-      "at": "2026-10-06T13:11:33.915Z",
+      "at": "2026-12-11T00:17:20.172Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:11:33.915Z",
+      "at": "2026-12-11T00:17:20.173Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:11:33.915Z",
+      "at": "2026-12-11T00:17:20.174Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/responsible-ai-overview.md",
     "description": "Responsible AI FAQs provide information about the AI technology used in  Business Central, along with key considerations and details about how the AI is used, how it was tested and evaluated, and any specific limitations.",
-    "ms_date": "2026-10-02",
+    "ms_date": "2026-12-10",
     "ms_topic": "faq",
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 86,
+    "words": 81,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "95b5e39ba24981377d093c90fb8058605aaa2cb66de1626cb74e443cbce9c5d1"
+  "output_hash": "f8bd0f8795400734fffc3e342b6684e681e7d920d4e3e7961a1f721fd062dc88"
 }

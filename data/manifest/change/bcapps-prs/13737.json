@@ -6,7 +6,7 @@
   "title": "Bug 658069: [29.x] ICM 21000000019532: Original invoice reference (BT-25) missing from XRechnung and ZUGFeRD credit memo exports",
   "url": "https://github.com/microsoft/BCApps/pull/13737",
   "published_at": "2026-12-08T13:44:37Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -18,6 +18,23 @@
       "al": 7,
       "objects": 7,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-11T00:17:31.820Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005415
+    },
+    "linked": {
+      "at": "2026-12-11T00:17:35.736Z",
+      "objects": 7,
+      "unjoined": 0,
+      "commit": "df528c7edb1f959e90e2135bf918a8c1a580e609"
+    },
+    "published": {
+      "at": "2026-12-11T00:17:35.744Z",
+      "path": "content/changes/bcapps/13737.md"
     }
   },
   "input_hash": "29ad5d586f593871b3a61f56d086baea559fb23f:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c05e6b1318372415cafcdf0cdd56a67de9eea6ed372c61a5526adeb763b428a5"
+  "output_hash": "78e3809c5a082221a456f4b633beeb4064feb14c35944d5f9f56e3b279fc64d7"
 }

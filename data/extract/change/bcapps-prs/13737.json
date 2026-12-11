@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13737",
+  "number": 13737,
+  "title": "Bug 658069: [29.x] ICM 21000000019532: Original invoice reference (BT-25) missing from XRechnung and ZUGFeRD credit memo exports",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Fixes missing original invoice reference (BT-25) in XRechnung and ZUGFeRD exports for posted sales and service credit memos by resolving and writing the reference correctly.",
+  "key_points": [
+    "Resolves original invoice reference from corresponding sales or service invoice history",
+    "Writes reference in correct UBL/CII locations and prevents stale references between exports",
+    "Preserves existing PEPPOL document-provider behavior and legacy provider support",
+    "Bounds imported XRechnung attachment extensions to field length",
+    "Adds 26 Germany format and 6 PEPPOL tests covering valid, missing, and colliding references"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Include the original invoice reference (BT-25) in XRechnung and ZUGFeRD exports of posted sales and service credit memos.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005415,
+    "changes_in_call": 6
+  }
+}

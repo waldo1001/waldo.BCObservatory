@@ -22,16 +22,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-11T00:17:18.356Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e2b494a01eef220e8b95aa8aa11f083919742b31
+  input_hash: 0bf66e6367513b503dc27c8d84875ac6cb244817
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md
     title: "microsoft/BCQuality: AL boolean operators do not short-circuit"
-    date: "2026-11-18"
-    commit: 39daa488c3eb2bb5ecf90df519a3768d8abe69ec
+    date: "2026-12-10"
+    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
     t: null
     quote: null
 links:
@@ -90,6 +90,8 @@ See sample: [`boolean-operators-do-not-short-circuit.good.al`](https://github.co
 
 A single condition that joins a guard with an operand depending on that guard, or with an expensive operand, using `and` or `or`. The consequence is either wasted work on every evaluation — a database call or validation procedure invoked even when the outcome is already decided — or a runtime error or silently wrong result that the guard was written to prevent. Applying the `and` fix to an `or` condition is a distinct mistake: rewriting `A or B` as nested `if`s drops the `A`-true/`B`-false case instead of preserving it. Detection signals: an operand that indexes an array or list with a variable whose bounds are checked in a sibling operand; `Record.Get(...)` or a `Find`/`IsEmpty` call as one operand of `and` with a field read of the same record as another; an expensive or unsafe operand combined with `or` next to a condition that alone already makes the result true; a boolean-returning procedure call combined with a cheap field test; and `Rec.Get(Key)` used as the condition behind a key-is-set check (`Key <> 0` or `Key <> ''`) that only returns a field value or a default, where the guard means "key not set" (0 or blank can identify a real record in AL, so the guard must be intentional) and nothing breaks, but every call with an unset key runs an unnecessary `Get` whose result the guard excludes. The pattern is common in code ported from a language that does short-circuit, and in conditions grown by appending a clause to an existing `if`.
 
+Not a violation: an `and` that joins only independent bound checks, such as `(Index >= 1) and (Index <= ArrayLen(Arr))`, with the subscript in a nested inner `if`. The subscript is not an operand of the combined expression, so it runs only after both checks passed.
+
 See sample: [`boolean-operators-do-not-short-circuit.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.bad.al).
 
 ## See also
@@ -109,4 +111,4 @@ See sample: [`boolean-operators-do-not-short-circuit.bad.al`](https://github.com
 
 ---
 
-From microsoft/BCQuality at 39daa48, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

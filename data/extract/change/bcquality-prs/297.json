@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcquality-prs/297",
+  "number": 297,
+  "title": "Add AL review guidance for manufacturing and projects",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Adds AL review guidance for manufacturing and project management covering production, assembly, routing, flushing, posting, WIP, and timesheet patterns.",
+  "key_points": [
+    "Documents assembly and production journal field carriage through posting workflows",
+    "Covers routing field handling in subcontracting and planning refresh paths",
+    "Provides timesheet archiving, approval, and posting patterns for resource journals",
+    "Includes project WIP recognition events, job journal line creation from multiple sources",
+    "Adds manufacturing and projects review leaves with 19 knowledge articles and fixtures"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "projects",
+    "assembly"
+  ],
+  "quote": "Add review domains for production, assembly, routing, flushing, project posting, WIP and timesheets.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005415,
+    "changes_in_call": 6
+  }
+}

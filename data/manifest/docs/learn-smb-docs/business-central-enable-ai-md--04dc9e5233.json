@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
   "published_at": "2026-12-10T13:57:27.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-04T00:17:54.896Z",
-      "blob": "586ce5f31ab9dbba116f500365b6e25eb9d33820",
-      "words": 1724,
+      "at": "2026-12-11T00:16:58.765Z",
+      "blob": "0393a77d0a91f0c10168ad598e12a651cdd0f896",
+      "words": 1697,
       "forms": 3
     },
     "extracted": {
-      "at": "2026-12-04T00:18:09.951Z",
+      "at": "2026-12-11T00:17:11.491Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 11,
-      "cost_usd": 0.013748
+      "objects": 9,
+      "cost_usd": 0.012262
     },
     "summarized": {
-      "at": "2026-12-04T00:18:09.952Z",
+      "at": "2026-12-11T00:17:11.493Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-04T00:18:09.953Z",
+      "at": "2026-12-11T00:17:11.494Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-04T00:18:09.954Z",
+      "at": "2026-12-11T00:17:11.495Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/enable-ai.md",
     "description": "Learn how to control Copilot and agent features in Business Central, including deactivation, user access, and data governance controls.",
-    "ms_date": "2026-12-01",
+    "ms_date": "2026-12-10",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -66,11 +66,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1724,
+    "words": 1697,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f831505e0c6350fe1e1f567472341513efa3a697fa8bcd8737eaecaef0721c5f"
+  "output_hash": "41376d15e1615e75c6844130832e2b83989753be7fa4270278349742f1debf6c"
 }

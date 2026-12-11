@@ -6,7 +6,7 @@
   "title": "Add AL review guidance for sales, purchasing, and pricing",
   "url": "https://github.com/microsoft/BCQuality/pull/296",
   "published_at": "2026-12-08T14:50:44Z",
-  "state": "linked",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
@@ -31,6 +31,10 @@
       "objects": 0,
       "unjoined": 88,
       "commit": null
+    },
+    "published": {
+      "at": "2026-12-11T00:16:53.956Z",
+      "path": "content/changes/bcquality/296.md"
     }
   },
   "input_hash": "ceaf9ff627da9c5a97b28947983df9c5033ecf1a:c1",
@@ -50,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ebbbeece8623b16b72fb48d5467799699e61538e858cbb951c75098159179f5a"
+  "output_hash": "a4ad848963f24d759a7f660bafe193c27a7b2ae2836b493185999c7d7e1a5206"
 }
