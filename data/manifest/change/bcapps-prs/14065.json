@@ -6,14 +6,22 @@
   "title": "[Main]Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project",
   "url": "https://github.com/microsoft/BCApps/pull/14065",
   "published_at": "2026-12-10T05:34:41Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:20:34.106Z",
+      "change_class": "code",
+      "files": 16,
+      "al": 14,
+      "objects": 14,
+      "unjoined": 0
     }
   },
   "input_hash": "a398a9e3b89bebdc35f6a471fd76de84328560bb:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14065,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "decimal range error when reducing direct unit cost on a purchase line linked to a foreign currency project"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-11T02:20:52.685Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1bc3a1a8085217e8466d0cf5160d636332675c590674fba76ebd21faa524cada"
 }
