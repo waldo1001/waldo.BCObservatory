@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.203Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -57,11 +57,8 @@ links:
   topics: []
   localizations: []
   videos:
-    - video/7SSNcUMFtCw
-    - video/fgWFOMPJd6U
-    - video/juUBVPfIp8A
-    - video/lNASlydCidI
-    - video/qP0id91bIlA
+    - video/NE7NIjpkX3c
+    - video/UQmuMPRlHek
   posts:
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
   guidelines: []
@@ -73,7 +70,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 5
+  video: 2
   blog: 1
   guideline: 0
 bc_forms: []
@@ -117,10 +114,7 @@ Start with the note that matches the feature you build or use.
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
-- [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "content safety; data privacy; billing; responsible ai"
-- [Business Central Under the Hood 11: New Data-Driven Copilot Experiences – Summarize with Copilot](../../videos/fgWFOMPJd6U.md) (video): "Harm testing for AI responses; Accuracy and grounding testing"
-- [What's New: AI Development Toolkit (2026 release wave 1)](../../videos/juUBVPfIp8A.md) (video): "Prompt injection protection; Copilot credit insights in evaluations"
-- [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../videos/lNASlydCidI.md) (video): "Responsible AI Principles and Guidelines; AI-generated Content Disclaimer"
-- [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../videos/qP0id91bIlA.md) (video): "responsible ai; risk management; preview and undo"
+- [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../videos/NE7NIjpkX3c.md) (video): "hallucinations; fabrications; Hallucinations and Fabrications Management"
+- [What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)](../../videos/UQmuMPRlHek.md) (video): "data privacy; Data privacy - no AI model training"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

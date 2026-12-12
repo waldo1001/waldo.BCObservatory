@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -214,7 +214,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9749 OIOUBL fixes after schematron update](../../../../changes/bcapps/9749.md) (code change): "OIOUBL export now correctly handles discounts by reporting them with proper VAT categories"
 - [#9878 Add buyer order reference to ZUGFeRD export](../../../../changes/bcapps/9878.md) (code change): "ZUGFeRD export now includes the buyer order reference"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../../posts/thinkaboutit-be/8393.md) (community post): "e-documents (self-billing)"
-- [What's new in E-Documents: Overview (2026 release wave 2)](../../../../videos/07G7aC14Y_w.md) (video): "EDI; e-documents; purchase order; sales order; xml"
+- [What's new in E-Documents: Overview (2026 release wave 2)](../../../../videos/07G7aC14Y_w.md) (video): "EDI functionality in Business Central; Purchase order EDI document type; Sales order automatic creation from EDI"
 - [What's New: E-Documents Connectors (2025 release wave 1)](../../../../videos/GM0DNxu39LM.md) (video): "E-Documents Connectors; connectors; appsource; electronic invoicing; integration setup"
 - [What's New: E-Documents ZUGFeRD Format (2025 release wave 2)](../../../../videos/gVjrKPHlrgM.md) (video): "ZUGFeRD Format Support; PDF/A-3 Format for Long-term Archival; Outgoing E-Document"
 - [What's New: E-Documents and Clearance Model (2025 release wave 2)](../../../../videos/h6a8BVzvuZ4.md) (video): "Clearance model for e-documents; E-document workflow orchestration; Clearance service"

@@ -2,7 +2,7 @@
 id: topic/dev-itpro/administration/prepare-business-central
 type: topic
 title: Prepare Business Central
-summary: "Prepare Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and feature management. It answers how-to questions about preparing an environment or a new customer."
+summary: "Preparing Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and Feature Management. It answers questions on how to set up a new company, deploy add-ins and extensions, and handle upgrades and features that became mandatory."
 tier: official
 language: en
 system: administration
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: c34f66ecd7e66d0bb4bbc1d657f507c9de88cc4d423e44ee987fb3a6cfdb182e
+  input_hash: 4c571ce3de39cc872b31a78361e31a1f58e1fd56774e659b37ed797a67e60e1e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
@@ -63,7 +63,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/setup
     title: Overview of tasks to set up Business Central
-    date: "2026-04-07"
+    date: "2026-11-25"
     commit: null
     t: null
     quote: null
@@ -144,6 +144,7 @@ links:
   localizations: []
   videos:
     - video/lRiED3AUfps
+    - video/XNfgf7tCeaw
   posts:
     - post/miljan-rs/639
     - post/yzhums-com/77109
@@ -158,7 +159,7 @@ children: []
 coverage:
   learn: 13
   code: 13
-  video: 1
+  video: 2
   blog: 3
   guideline: 0
 bc_forms:
@@ -181,28 +182,28 @@ narrative: generated
 
 # Prepare Business Central
 
-> Prepare Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and feature management. It answers how-to questions about preparing an environment or a new customer.
+> Preparing Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and Feature Management. It answers questions on how to set up a new company, deploy add-ins and extensions, and handle upgrades and features that became mandatory.
 
 Path: [Administration](../administration.md) > Prepare Business Central · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects the tasks needed to get a Business Central environment ready for use. It starts with an overview of setup tasks (assisted setup guides, company configuration, number series, base calendars, email, printers). It then covers configuration packages and questionnaires, which partners use to set up new customers and migrate data.
+This section gathers the tasks needed to get a Business Central environment ready for use. It starts with an overview of setup tasks (assisted setup guides, company configuration, number series, base calendars, email, mobile app and integration with Microsoft products). Read that page first to see the whole workflow.
 
-Several pages cover deployment. The Excel add-in has a deployment page (Centralized Deployment or manual installation) and a network preparation page. The Outlook add-ins (Contact Insights and Document Links) have their own page. Extension pages explain how to deploy per-tenant extensions, upgrade Marketplace apps by uninstalling and reinstalling, and resolve naming conflicts between extensions. Other pages cover app key vaults and the Recommended Apps extension.
+Company setup is covered by two pages on configuration packages. One explains how to build reusable packages and templates for standard setups. The other explains how to apply packages and questionnaires to set up new customers and import data, online or on-premises.
 
-Feature Management is covered in two pages. One explains how to enable upcoming features early. The other lists optional features that became mandatory from 2023 release wave 1 through 2026 release wave 2. A good starting point is the setup tasks overview. After that, go to the page for the specific task.
+Other pages cover deployment. They include the Excel add-in (deployment and network preparation), the Outlook add-ins (Contact Insights and Document Links), per-tenant extensions, Marketplace app upgrades, conflict resolution during extension upgrades, app key vaults, and the Recommended Apps extension. Two pages cover Feature Management: enabling upcoming features early, and the list of optional features that became mandatory from 2023 release wave 1 to 2026 release wave 2.
 
 ## Key points
 
-- The setup overview lists assisted setup guides, configuration packages, base calendars, number series, email and printer setup.
-- Configuration packages and questionnaires let partners set up new customers and import data, including from Excel, for online and on-premises. Packages can be reused as templates and exported as RapidStart files.
-- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or manually per user. A separate page covers the network endpoints it needs.
-- The Outlook add-ins (Contact Insights, Document Links) have deployment methods for online, on-premises and individual users.
-- Per-tenant extension .app files are uploaded and scheduled for installation through the Admin Center or the Extension Management page. App uniqueness and version management are required.
-- Marketplace app upgrades in production use an uninstall and reinstall workflow, with data retention options and dependency considerations.
-- App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and granted permissions.
-- Feature Management enables upcoming features early on sandbox and production. Some features are irreversible or dependent, and optional features eventually become mandatory.
+- Configuration packages and questionnaires let partners set up new customers and import data (for example from Excel), map tables and fields, create journals and post opening balances.
+- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually for individual users. A separate page covers the network endpoints it needs.
+- The Outlook add-ins (Contact Insights and Document Links) have deployment methods for online, on-premises and individual users.
+- Per-tenant extension .app files are uploaded and scheduled for installation through the Admin Center or the Extension Management page. Apps must meet uniqueness and version requirements.
+- Upgrading Marketplace apps in production uses an uninstall and reinstall workflow, with attention to dependencies and data retention.
+- Per-tenant extensions that conflict with others on object or field names must be fixed by uninstalling, removing the conflicting elements and reinstalling to avoid schema errors.
+- Feature Management lets administrators enable upcoming features early on sandbox and production, using Try it out, scheduled data updates and dependency checks. Some features are irreversible.
+- App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and permissions, and supports multiple key vaults.
 
 ## Learn pages
 
@@ -286,6 +287,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../posts/yzhums-com/77109.md) (community post): "exporting and importing data, posting imported documents, showing all package errors"
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "Business Central can automatically populate the Company Information page by pulling organization details from Microsoft 365"
 - [Getting Started with Business Central (2025)](../../../videos/lRiED3AUfps.md) (video): "getting started; sample company; data migration; setup guide; company creation"
+- [Overview of Customer and Partner Onboarding Journeys](../../../videos/XNfgf7tCeaw.md) (video): "configuration; chart of accounts; prospect profiling"
 
 ## Business Central pages and reports
 

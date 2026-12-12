@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f1dbba42e33f5c41569e78796ed7b9cff4ba8e48d3dd174c52b959817d225fb
@@ -329,6 +329,7 @@ links:
     - topic/dev-itpro/integration/web-services/apis/finance-reports-api
   localizations: []
   videos:
+    - video/1ft4o9lQzsU
     - video/2N2NhNH7dsk
     - video/S5Xw-b8YF-c
   posts:
@@ -369,7 +370,7 @@ children:
 coverage:
   learn: 261
   code: 1
-  video: 2
+  video: 3
   blog: 13
   guideline: 0
 bc_forms:
@@ -466,6 +467,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Does the API support Multi-level Expand (Multi layers)](../../../../posts/yzhums-com/70369.md) (community post): "Business Central REST API supports multi-level expand nested data retrieval"
 - [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing approval workflows for auditors and IT staff](../../../../posts/yzhums-com/74390.md) (community post): "Seven new API V2.0 endpoints provide read-only access to workflow approval data"
 - [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../../../../posts/yzhums-com/77607.md) (community post): "new API Overview page that provides a standard way to explore all available APIs"
+- [20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting](../../../../videos/1ft4o9lQzsU.md) (video): "Business Central API structure and authentication; Custom APIs for Excel reports"
 - [What's new in reporting: Layout Management and Report Inbox API's (2026 release wave 2)](../../../../videos/2N2NhNH7dsk.md) (video): "Report inbox APIs; API overview page for report inbox"
 - [What's New: APIs in E-Documents (2025 release wave 2)](../../../../videos/S5Xw-b8YF-c.md) (video): "E-Documents APIs; E-Document Business Events; Create E-Document from External Sources"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.171Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -90,12 +90,16 @@ links:
     - change/bcapps/14082
     - change/bcapps/14136
     - change/bcapps/14241
+    - change/bcapps/14409
     - change/bcapps/14492
     - change/bcapps/14541
     - change/bcapps/14598
     - change/bcapps/14706
+    - change/bcapps/14734
+    - change/bcapps/14802
     - change/bcapps/14839
     - change/bcapps/14884
+    - change/bcapps/15226
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -168,18 +172,22 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14082 [29.x]-Bug 656406: [Expense Agent] Setup wizard access text should mention the mobile app (Android/iOS) alongside Web](../../../../changes/bcapps/14082.md) (code change): "Expense Agent setup wizard text is updated to clarify that users can submit expenses"
 - [#14136 [Main] - Bug 659462: [Expense Agent] Add configurable rounding precision for partial-day per diem](../../../../changes/bcapps/14136.md) (code change): "Expense Agent now supports configurable rounding precision for partial-day per diem calculations"
 - [#14241 [Expense Agent] Fix corporate card data integrity](../../../../changes/bcapps/14241.md) (code change): "Five corporate card data integrity issues are fixed: settlement membership serialization"
+- [#14409 [Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../../../../changes/bcapps/14409.md) (code change): "Expense Agent workflow now supports configurable interim approvers"
 - [#14492 [Main] Expense Agent: register the Copilot capability as generally available](../../../../changes/bcapps/14492.md) (code change): "Expense Agent Copilot capability is now registered as Generally Available"
 - [#14541 [Expense Agent] Send company scope header on company-bound requests](../../../../changes/bcapps/14541.md) (code change): "Expense Agent now sends an X-ERP-Scope header on company-bound requests"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../../changes/bcapps/14598.md) (code change): "receipts can be matched, attached, and their extracted data applied to expenses"
 - [#14706 [main] Clarify Expense Agent evaluation wording](../../../../changes/bcapps/14706.md) (code change): "Expense Agent setup wizard now clarifies that the evaluation is experimental"
+- [#14734 [Expense Agent] Expose itemization support and refine validation](../../../../changes/bcapps/14734.md) (code change): "Expenses Agent exposes itemization capability support and refines validation"
+- [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../../../changes/bcapps/14802.md) (code change): "The Expense Agent now uses read isolation for an IsEmpty check"
 - [#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../../changes/bcapps/14839.md) (code change): "Create Expense GL Account codeunit in the Expense Agent app now applies safer filtering"
 - [#14884 [Expense Agent] Replace the receipt of a corporate card expense](../../../../changes/bcapps/14884.md) (code change): "Expense Agent now supports replacing receipts on corporate card expenses"
+- [#15226 [Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines](../../../../changes/bcapps/15226.md) (code change): "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
 - [What's New: User Experience Enhancements (2025 release wave 2)](../../../../videos/_Bv3VX-kkpo.md) (video): "sales order agent; agent instructions; agent assistant instructions"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../../videos/4TE8uwIi91k.md) (video): "Receipt scanning with auto capture; Bulk receipt upload; Mileage expense creation"
 - [Expense Agent: Web App Experience (2026 release wave 1)](../../../../videos/ARKckFygbWQ.md) (video): "receipt capture; receipt extraction; automatic categorization; itemization; compliance rules"
-- [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../../../videos/cVfZoDwKYpI.md) (video): "Expense Agent; Receipt Extraction via AI; Mobile Expense Submission"
+- [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../../../videos/cVfZoDwKYpI.md) (video): "Expense Agent; Receipt Extraction via AI; Mileage Expense Calculation"
 - [Introducing: Expense Agent in Business Central (2026 release wave 1)](../../../../videos/egE6UdOfar0.md) (video): "expense agent in business central; receipt processing; expense categorization"
 - [Episode 516: Business Central Is Transforming Business Management: Insights from Mike Morton](../../../../videos/Hct_HE0KzEc.md) (video): "Expense Agent; Natural Language Invoice Processing; AI-Enhanced Payables Processing"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction; Automatic Expense Report Creation"

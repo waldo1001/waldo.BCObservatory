@@ -3,21 +3,21 @@
     7,
     [
       1,
-      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
+      "1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3",
       "5",
-      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
+      "1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3",
       "5"
     ]
   ],
   "schema": "bcobs-field-docs@1",
   "major": "29",
   "stats": {
-    "tooltips": 18990,
-    "bound": 12889,
+    "tooltips": 18994,
+    "bound": 12890,
     "unparsed": 3003,
-    "unmatched": 3098,
+    "unmatched": 3101,
     "tables": 1097,
-    "fields": 9067
+    "fields": 9068
   },
   "tables": {
     "table/4": {
@@ -20179,6 +20179,11 @@
         "tooltip": "Specifies the post code to use when no values specified in the customer or vendor card.",
         "page": "page/5264",
         "control": "DefaultPostCode"
+      },
+      "SAF-T Modification": {
+        "tooltip": "Specifies the version of the Danish SAF-T Financial format that is used when you export audit files. The version cannot be changed while an export is in progress. To get the audit files of a completed export in another version, change the version and restart the export.",
+        "page": "pageextension/13688",
+        "control": "SAFTVersionDK"
       },
       "Standard Account Type": {
         "tooltip": "Specifies the default type of the standard general ledger accounts.",

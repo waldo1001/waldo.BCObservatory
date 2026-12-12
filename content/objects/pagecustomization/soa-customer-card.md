@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:59:09.344Z"
+  at: "2026-12-12T00:58:25.069Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f0f89a8e04627a40a531b1f082edbf53ddf97d1417da40c0cc256cf956b8c4a2
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/SalesOrderAgent/app/src/Profile/PageCustomizations/SOACustomerCard.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/SalesOrderAgent/app/src/Profile/PageCustomizations/SOACustomerCard.PageCust.al
     title: src/Apps/W1/SalesOrderAgent/app/src/Profile/PageCustomizations/SOACustomerCard.PageCust.al (releases/29.x)
     date: null
-    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
+    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Page customization "SOA Customer Card" in SalesOrderAgent (Microsoft.Agent.SalesOrderAgent). Introduced in BC29, still in BC30.
 
-SalesOrderAgent · Microsoft.Agent.SalesOrderAgent · BC29-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/SalesOrderAgent/app/src/Profile/PageCustomizations/SOACustomerCard.PageCust.al) · facts from BC29
+SalesOrderAgent · Microsoft.Agent.SalesOrderAgent · BC29-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/SalesOrderAgent/app/src/Profile/PageCustomizations/SOACustomerCard.PageCust.al) · facts from BC29
 
 ## Across versions
 

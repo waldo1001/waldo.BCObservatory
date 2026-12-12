@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14984",
+  "input_hash": "9902cc5a01e37be14ef65b57f5eaf07c3cd3bce2d084174c468c74ccac98c238",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:37.694Z",
+  "issues": [
+    "Breaking flag wrong: normal builds keep fields, enums and API properties as pending obsolete, so existing extensions keep compiling; removal only under CLEAN30/CLEANSCHEMA30",
+    "Obsoletion list matches the five fields and two enums described"
+  ],
+  "applied": [
+    "breaking false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.02584,
+    "changes_in_call": 6
+  }
+}

@@ -2,12 +2,12 @@
   "inputs": [
     7,
     [
-      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
+      "1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3",
       "5",
       9478,
-      "5ca870b3975e2ec467fcdf73a875c6ce1e8c2783",
+      "1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3",
       "5",
-      7095
+      7106
     ]
   ],
   "schema": "al-relations@1",
@@ -18934,6 +18934,16 @@
       "k": "source_table"
     },
     {
+      "s": "page/7142",
+      "t": "table/6944",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7146",
+      "t": "table/6944",
+      "k": "source_table"
+    },
+    {
       "s": "page/7147",
       "t": "table/6940",
       "k": "source_table"
@@ -19826,6 +19836,11 @@
     {
       "s": "page/7425",
       "t": "table/7420",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7426",
+      "t": "table/7435",
       "k": "source_table"
     },
     {
@@ -24031,6 +24046,11 @@
     {
       "s": "pageextension/13687",
       "t": "page/5266",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/13688",
+      "t": "page/5264",
       "k": "extends"
     },
     {
@@ -95756,6 +95776,30 @@
       "via": "Setup System ID"
     },
     {
+      "s": "table/6944",
+      "t": "page/7146",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/6944",
+      "t": "page/7146",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/6944",
+      "t": "table/6906",
+      "k": "table_relation",
+      "via": "Source Record System ID",
+      "cond": true
+    },
+    {
+      "s": "table/6944",
+      "t": "table/6915",
+      "k": "table_relation",
+      "via": "Source Record System ID",
+      "cond": true
+    },
+    {
       "s": "table/6951",
       "t": "table/6923",
       "k": "calc_formula",
@@ -100286,6 +100330,18 @@
       "t": "table/7427",
       "k": "table_relation",
       "via": "Receipt Data Id"
+    },
+    {
+      "s": "table/7435",
+      "t": "table/4",
+      "k": "table_relation",
+      "via": "Currency Code"
+    },
+    {
+      "s": "table/7435",
+      "t": "table/6921",
+      "k": "table_relation",
+      "via": "Expense Category"
     },
     {
       "s": "table/744",
@@ -110627,6 +110683,11 @@
       "t": "table/9988",
       "k": "table_relation",
       "via": "Code"
+    },
+    {
+      "s": "tableextension/13687",
+      "t": "table/5264",
+      "k": "extends"
     },
     {
       "s": "tableextension/1680",
@@ -134328,7 +134389,13 @@
       "OnAfterCheckItemAndVariant": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000822",
+            "proc": "OnAfterCheckItemAndVariant",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnAfterCheckItemTracking": {
         "kind": "integration",
@@ -134604,13 +134671,7 @@
       "OnAfterPrepareItem": {
         "kind": "integration",
         "obsolete": null,
-        "subs": [
-          {
-            "s": "codeunit/99000822",
-            "proc": "OnAfterPrepareItem",
-            "app": "Base Application"
-          }
-        ]
+        "subs": []
       },
       "OnAfterSetupSplitJnlLine": {
         "kind": "integration",
@@ -151614,6 +151675,17 @@
             "s": "codeunit/5281",
             "proc": "OnBeforeModifyAuditFileExportHeaderToStartExport",
             "app": "SAF-T"
+          }
+        ]
+      },
+      "OnBeforeRestartTaskOnExportLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/13697",
+            "proc": "CheckSAFTVersionOnBeforeRestartTaskOnExportLine",
+            "app": "SAFTModificationDK"
           }
         ]
       },
@@ -292637,6 +292709,12 @@
       "reason": "unknown"
     },
     {
+      "s": "table/6944",
+      "k": "calc_formula",
+      "raw": "lookup(Field.\"Field Caption\" where(TableNo = field(\"Table ID\"), \"No.\" = field(\"Field No.\")))",
+      "reason": "unknown"
+    },
+    {
       "s": "table/6968",
       "k": "table_relation",
       "raw": "\"User AI Consumption Data\".\"Unique Id\"",
@@ -295189,19 +295267,19 @@
   ],
   "stats": {
     "runs_on": 740,
-    "unresolved_unknown": 1502,
-    "extends": 1852,
-    "source_table": 3648,
+    "unresolved_unknown": 1503,
+    "extends": 1854,
+    "source_table": 3651,
     "card_page": 321,
-    "lookup_page": 829,
-    "table_relation": 10241,
+    "lookup_page": 830,
+    "table_relation": 10245,
     "calc_formula": 2565,
-    "drilldown_page": 526,
+    "drilldown_page": 527,
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 78,
-    "subscribes": 5208,
-    "edges": 20722,
-    "published_events": 26352,
+    "subscribes": 5209,
+    "edges": 20733,
+    "published_events": 26353,
     "dead_events": 22510
   }
 }

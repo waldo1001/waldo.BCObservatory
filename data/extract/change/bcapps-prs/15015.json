@@ -8,11 +8,11 @@
   ],
   "summary": "New APIs and capabilities added to the Expense Agent for declaring lost receipts on corporate card report lines and checking receipt requirements without creating expenses.",
   "key_points": [
-    "New API endpoint for creating and canceling lost-receipt declarations on expense report lines from corporate cards",
-    "Receipt requirement check API validates receipt needs without saving draft expenses",
-    "Expense report lines now track their own lost-receipt declarations with declaration IDs",
-    "Receipt replacement and declaration updates handle card transactions on open reports",
-    "Expense capability enum extended with new receipt-related capabilities"
+    "New createNoReceiptDeclaration and cancelNoReceiptDeclaration actions on corporate card expense report lines",
+    "New receiptRequirementChecks API on expense users returns receiptRequired without saving a draft expense",
+    "Report lines expose noReceiptDeclarationId, which now points at the line's own copy of the declaration PDF",
+    "Editing Description or Justification on a declared card line deletes its declaration, which must then be redone",
+    "Receipt replacement also works when only the card line has a lost-receipt declaration"
   ],
   "change_kind": "feature",
   "behavior_change": true,

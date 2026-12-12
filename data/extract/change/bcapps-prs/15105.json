@@ -8,14 +8,14 @@
   ],
   "summary": "Terminology in the Expense Agent has been updated to use 'Lost Receipt' instead of 'No Receipt' for clearer communication throughout the application.",
   "key_points": [
-    "All references to 'No Receipt' changed to 'Lost Receipt' in labels and UI text",
-    "Updates applied across tables, pages, reports, and codeunits in Expense Agent",
-    "Applies to expense declaration management, reports, and related functionality",
-    "Terminology change only; no functional logic modifications",
-    "Improves clarity of the lost receipt declaration concept"
+    "Labels and UI text now say 'Lost Receipt' instead of 'No Receipt'",
+    "Text updated across Expense Agent tables, pages, the declaration report and codeunit",
+    "Related test codeunits adjusted to the new wording",
+    "Label changes only; no logic modifications",
+    "Makes clear the only declaration offered is for a lost receipt"
   ],
   "change_kind": "fix",
-  "behavior_change": true,
+  "behavior_change": false,
   "breaking": false,
   "obsoletions": [],
   "systems": [

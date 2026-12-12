@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:59:09.344Z"
+  at: "2026-12-12T00:58:25.069Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 50ebf03482b1800bb63cfbd8adcb2a485a61bf1fbc40d858e8ced319ca79bb88
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/APIV2/app/src/Entitlements/Dynamics365AdminPartnerAPIV2.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/APIV2/app/src/Entitlements/Dynamics365AdminPartnerAPIV2.Entitlement.al
     title: src/Apps/W1/APIV2/app/src/Entitlements/Dynamics365AdminPartnerAPIV2.Entitlement.al (releases/29.x)
     date: null
-    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
+    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Dynamics 365 Admin - Partner APIV2" in APIV2 (Microsoft.API.V2). Introduced in BC29, still in BC30.
 
-APIV2 · Microsoft.API.V2 · BC29-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Apps/W1/APIV2/app/src/Entitlements/Dynamics365AdminPartnerAPIV2.Entitlement.al) · facts from BC29
+APIV2 · Microsoft.API.V2 · BC29-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/APIV2/app/src/Entitlements/Dynamics365AdminPartnerAPIV2.Entitlement.al) · facts from BC29
 
 ## Across versions
 

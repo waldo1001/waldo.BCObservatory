@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14409",
+  "input_hash": "3dcf440c3f1fadd759bdd49720a62da07d16942533061dd7c3e5d6ff15515426",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-12T01:06:37.694Z",
+  "issues": [
+    "Summary and key points match the description of the interim approver setup, prefill, resolution on submission and new capability"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.02584,
+    "changes_in_call": 6
+  }
+}

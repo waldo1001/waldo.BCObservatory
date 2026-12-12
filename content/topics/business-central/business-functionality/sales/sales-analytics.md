@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:03.979Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -516,7 +516,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [You can't see your stale documents, and that's why they're stale](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6634996257036493772--55ed189793.md) (community post): "Consolidates sales quotes, orders, and unposted invoices into one read-only view"
 - [Business Central 2026 release wave 1 (BC28): Analyze customer loyalty and other sales scenarios](../../../../posts/yzhums-com/73030.md) (community post): "New analysis views on the Sales Orders list are planned for expected sales volume"
-- [What's New: Enhanced Sales Analytics (2026 release wave 1)](../../../../videos/fJGY6d-2lO8.md) (video): "customer retention; churn analysis; abc analysis; power bi; sales analytics"
+- [What's New: Enhanced Sales Analytics (2026 release wave 1)](../../../../videos/fJGY6d-2lO8.md) (video): "customer retention; churn analysis; abc analysis; sales analytics"
 
 ## Business Central pages and reports
 

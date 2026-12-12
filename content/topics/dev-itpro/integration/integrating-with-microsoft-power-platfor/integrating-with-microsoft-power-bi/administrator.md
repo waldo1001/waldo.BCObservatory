@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:06.030Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,6 +102,6 @@ The architecture page explains the components and workflow: Power BI connectors,
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13164 Inventory and Sustainability Power BI reports missing from Role Explorer despite being searchable](../../../../../changes/bcapps/13164.md) (code change): "Sustainability and Inventory Valuation Power BI reports now appear in Role Explorer"
-- [Business Central 2026 release wave 1 (BC28.2): Power BI Report Deployments (Centralized Management of Power BI Apps)](../../../../../posts/yzhums-com/72067.md) (community post): "Power BI Report Deployments page, enabling centralized management and batch deployment"
+- [Business Central 2026 release wave 1 (BC28.2): Power BI Report Deployments (Centralized Management of Power BI Apps)](../../../../../posts/yzhums-com/72067.md) (community post): "Power BI Report Deployments page manages the standard Power BI apps centrally"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c5841468af7736dc300fce20f668231b42c25c95
@@ -45,6 +45,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/312
     - change/bcquality/296
   related:
     - to: object/codeunit/1303
@@ -139,6 +140,7 @@ See sample: [`corrective-credit-memo-copies-custom-fields-from-the-posted-invoic
 
 ## Changed by
 
+- [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../../../../changes/bcquality/312.md), 2026-12-10
 - [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
 
 ---

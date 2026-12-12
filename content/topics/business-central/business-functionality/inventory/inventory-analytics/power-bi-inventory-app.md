@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.865Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -170,7 +170,6 @@ links:
   localizations: []
   videos:
     - video/6lUli23t3fU
-    - video/DpYJOkwKxTY
   posts: []
   guidelines: []
 learn_toc_path:
@@ -184,7 +183,7 @@ children: []
 coverage:
   learn: 16
   code: 15
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -262,7 +261,6 @@ Start with the landing page, Inventory Power BI App Reports and Analytics, to pi
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: Power BI for Projects and Inventory (2025 release wave 2)](../../../../../videos/6lUli23t3fU.md) (video): "Inventory Forecasting Report; Seasonality Control in Forecasting"
-- [What's New: Power BI Reporting for Business Central - New Apps (2024 release wave 2)](../../../../../videos/DpYJOkwKxTY.md) (video): "Power BI Apps for Inventory; Demo Data for Power BI"
 
 ## Business Central pages and reports
 

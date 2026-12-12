@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:12.958Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,7 +59,6 @@ links:
   localizations: []
   videos:
     - video/06vgkq2EXmA
-    - video/2isrH3RcSK8
     - video/mhfjycxWTyY
     - video/TSLXzbeyE7Y
     - video/V7NgFOIcGgM
@@ -67,6 +66,7 @@ links:
     - video/WL3m2dffwU8
     - video/YX9UfUF0EsA
   posts:
+    - post/demiliani-com/12439
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1848764778201254677--3bedc35442
     - post/thinkaboutit-be/8342
     - post/thinkaboutit-be/8348
@@ -77,6 +77,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11204
+    - change/bcapps/15100
     - change/bcapps/9206
 learn_toc_path:
   - Copilot and agent capabilities
@@ -87,8 +88,8 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 8
-  blog: 7
+  video: 7
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 2062629c7a6a6ebd37a1793d9251eb5c396f63abc802c925e789a385ca6b189a
@@ -132,8 +133,10 @@ Start with the usage page, then read the data page for concrete scenarios. Use t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11204 Chat v2 privacy notice behavior changed to not auto agree for Eval companies](../../../changes/bcapps/11204.md) (code change): "Copilot chat privacy notice now requires explicit agreement for evaluation companies"
+- [#15100 Rename the Chat capability to Microsoft Copilot](../../../changes/bcapps/15100.md) (code change): "Rename the Chat capability to Microsoft Copilot"
 - [#9206 Added new privacy policy for BizChat depending on Microsoft Copilot 365 with EEA environments behavior changes](../../../changes/bcapps/9206.md) (code change): "Added new privacy policy for Microsoft Copilot in Chat V2 with EEA-specific behavior changes"
-- [Microsoft Copilot in Business Central: What the New Unified Chat Experience Means](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1848764778201254677--3bedc35442.md) (community post): "unified Copilot-style chat that reasons over Business Central data"
+- [Dynamics 365 Business Central: controlling the Summary system part.](../../../posts/demiliani-com/12439.md) (community post): "developers can control the Summary part using the DefaultSummaryPart identifier"
+- [Microsoft Copilot in Business Central: What the New Unified Chat Experience Means](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1848764778201254677--3bedc35442.md) (community post): "unified Copilot-style chat that reasons over Business Central data together with web search"
 - [Business Central 29: Exploring the New Microsoft Copilot Chat](../../../posts/thinkaboutit-be/8342.md) (community post): "Business Central 29 introduces a new unified Microsoft Copilot Chat"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "Edit with Copilot enables users to modify business data using natural language"
 - [Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps](../../../posts/yzhums-com/65781.md) (community post): "Copilot chat to explain and guide users through installed add-on apps"
@@ -141,12 +144,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Enable unified Copilot chat experience consistent with Microsoft Copilot (New Chat with Copilot)](../../../posts/yzhums-com/75811.md) (community post): "unified Copilot chat experience consistent with Microsoft Copilot"
 - [Microsoft Announces New Business Central + Copilot Bundles Starting January 2027](../../../posts/yzhums-com/77170.md) (community post): "From BC29 (2026 release wave 2), Copilot is available directly inside Business Central"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "How we built Copilot Chat in Business Central. Topics: copilot chat; prompt engineering"
-- [Business Central Launch Event 2024 Release Wave 2 - Recording of Live Opening](../../../videos/2isrH3RcSK8.md) (video): "Copilot Chat for data inquiries; Copilot Chat multilingual support; Copilot for Finance"
-- [Business Central Gets a New Microsoft Copilot Chat Experience](../../../videos/mhfjycxWTyY.md) (video): "Business Central Gets a New Microsoft Copilot Chat Experience"
+- [Business Central Gets a New Microsoft Copilot Chat Experience](../../../videos/mhfjycxWTyY.md) (video): "Unified Copilot Chat Experience; Business Central Data Integration in Chat; Web Search Integration"
 - [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/TSLXzbeyE7Y.md) (video): "Microsoft Copilot Chat in Business Central; Sales data analysis with Copilot"
-- [What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/V7NgFOIcGgM.md) (video): "Microsoft Copilot Chat in Business Central; Agentic Loop; Citations and Verification"
+- [What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/V7NgFOIcGgM.md) (video): "Microsoft Copilot Chat in Business Central; copilot chat; agentic loop; MCP Server"
 - [Introducing: Copilot Chat in Business Central (2026)](../../../videos/wBx8TkIHJ04.md) (video): "Introducing: Copilot Chat in Business Central (2026)"
 - [Introducing: New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/WL3m2dffwU8.md) (video): "Unified Microsoft Copilot Chat; Copilot with Work IQ integration"
-- [Microsoft presents: Introducing M365 Copilot Chat in Business Central](../../../videos/YX9UfUF0EsA.md) (video): "M365 Copilot chat in Business Central; Business Central data access from chat"
+- [Microsoft presents: Introducing M365 Copilot Chat in Business Central](../../../videos/YX9UfUF0EsA.md) (video): "M365 Copilot replaces Copilot chat in BC"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

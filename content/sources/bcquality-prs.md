@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 136 code changes in the knowledge base, 2026-07-09 to 2026-12-08, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 138 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5b8022fe1bd161eec34288f9807fc2209f29d241d8077e867510e6d8637c74ac
+  input_hash: 2a84b0ce224cf0ee9fcc5448d6f3126a1e2c846ea85a3eb4bf58dd7bed9174f0
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -171,17 +171,19 @@ links:
     - change/bcquality/296
     - change/bcquality/310
     - change/bcquality/311
+    - change/bcquality/312
+    - change/bcquality/316
 source_id: bcquality-prs
 kind: github-pr
 url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 136
+item_count: 138
 footprint:
   systems:
     - id: development
-      weight: 241
+      weight: 245
     - id: platform
       weight: 30
     - id: copilot
@@ -194,24 +196,24 @@ footprint:
       weight: 7
   topics:
     - id: main
-      weight: 136
+      weight: 138
     - id: feature
-      weight: 80
+      weight: 81
     - id: fix
       weight: 32
     - id: other
-      weight: 17
+      weight: 18
     - id: refactor
       weight: 7
   objects: []
   features: []
 first_item: "2026-07-09"
-last_item: "2026-12-08"
+last_item: "2026-12-10"
 ---
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 136 code changes in the knowledge base, 2026-07-09 to 2026-12-08, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 138 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -219,10 +221,10 @@ last_item: "2026-12-08"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (241) | main (136) |  |
-| platform (30) | feature (80) |  |
+| development (245) | main (138) |  |
+| platform (30) | feature (81) |  |
 | copilot (17) | fix (32) |  |
-| integration (11) | other (17) |  |
+| integration (11) | other (18) |  |
 | administration (9) | refactor (7) |  |
 | reporting (7) |  |  |
 
@@ -231,10 +233,12 @@ last_item: "2026-12-08"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 59
+- 2026-Q4: **************************************** 61
 
 ## Most recent
 
+- [#316 Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)](../changes/bcquality/316.md) (2026-12-10)
+- [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../changes/bcquality/312.md) (2026-12-10)
 - [#311 Restore filename labels for inherent-permissions samples](../changes/bcquality/311.md) (2026-12-08)
 - [#310 Correct inherent permissions least-privilege guidance](../changes/bcquality/310.md) (2026-12-08)
 - [#296 Add AL review guidance for sales, purchasing, and pricing](../changes/bcquality/296.md) (2026-12-08)
@@ -253,7 +257,5 @@ Items per quarter, oldest first:
 - [#280 knowledge(testing): ExpectedError must identify the intended error](../changes/bcquality/280.md) (2026-11-19)
 - [#281 fix: align READ domain examples and the event parameter addition article](../changes/bcquality/281.md) (2026-11-19)
 - [#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call](../changes/bcquality/275.md) (2026-11-18)
-- [#211 knowledge(error-handling): a bare [TryFunction] call propagates its error](../changes/bcquality/211.md) (2026-11-17)
-- [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../changes/bcquality/273.md) (2026-11-13)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

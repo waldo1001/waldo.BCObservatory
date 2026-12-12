@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15101",
+  "input_hash": "f0e35195ca373b5a74e3ce67650a4b6e7b3278df9e5e8cef45c70d98ad4ff724",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:36.619Z",
+  "issues": [
+    "The description only says SOA and never expands it. Spelling it out as Service Operations Agent is unsupported outside knowledge.",
+    "Could add that the code had not shipped yet and was only needed on main."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020326,
+    "changes_in_call": 6
+  }
+}

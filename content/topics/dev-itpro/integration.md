@@ -12,7 +12,7 @@ review:
   at: "2026-12-09T01:04:54.887Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -404,7 +404,6 @@ links:
     - change/bcapps/14471
     - change/bcapps/14537
     - change/bcapps/14679
-    - change/bcapps/14699
     - change/bcapps/14872
     - change/bcapps/15041
     - change/bcapps/8698
@@ -574,7 +573,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14471 Fix incoming document attachment overview Line No. type](../../changes/bcapps/14471.md) (code change): "incoming document attachment overview table is changed"
 - [#14537 [Main][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - Copy](../../changes/bcapps/14537.md) (code change): "Fixed a unit code resolution error in PEPPOL e-invoicing when posting subscription"
 - [#14679 [29.x][all-e]Subscription Billing: posting or previewing a contract renewal Sales Order fails with "International Standard Code" error when e-invoicing (PEPPOL / XRechnung) is active in the German version. - CopyInitila commit](../../changes/bcapps/14679.md) (code change): "PEPPOL unit-code resolver now handles extension-defined subscription sales line types"
-- [#14699 [main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.](../../changes/bcapps/14699.md) (code change): "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number"
 - [#14872 Allow customer identifier validation overrides in DE e-documents](../../changes/bcapps/14872.md) (code change): "German e-document formats XRechnung and ZUGFeRD now support selective customer"
 - [#15041 Bug 662981: [29.x] [BCApps #13822]Fix XRechnung export truncating item name to 40 characters](../../changes/bcapps/15041.md) (code change): "XRechnung export no longer truncates item names to 40 characters"
 - [#8698 [E-Documents Core] [Peppol] - Enabling EDI capabilities with E-Documents. PEPPOL Order Response Message Handling](../../changes/bcapps/8698.md) (code change): "Enabling EDI capabilities with E-Documents. PEPPOL Order Response"

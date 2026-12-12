@@ -1726,28 +1726,23 @@
     "573314": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-table-index-trace.md@575e7e33bd95bba1": {
         "verdict": "keep",
-        "reason": "Documents telemetry for index enabled/disabled events from runtime index management, a behavior of this feature.",
-        "at": "2026-11-30T14:55:02.378Z"
+        "reason": "Documents telemetry for index enabled/disabled events from runtime index management, a behavior of the feature in version 28.0.",
+        "at": "2026-12-12T01:03:21.093Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-table-keys.md@99a6b1f290768b0c": {
         "verdict": "drop",
-        "reason": "General table keys page; does not describe turning indexes on/off from AL code at runtime.",
-        "at": "2026-11-30T14:55:02.378Z"
+        "reason": "General table keys page; it lists an Enabled property but does not describe turning indexes on or off from AL code.",
+        "at": "2026-12-12T01:03:21.093Z"
       },
-      "video/1x3QyBX3swg#2@a139808ee668f539": {
-        "verdict": "keep",
-        "reason": "Shows indexes defined disabled in AL and selectively enabled at runtime, which is this capability.",
-        "at": "2026-11-30T14:55:02.378Z"
-      },
-      "video/2u5_F9Ztt7U#4@2ee38684e0681185": {
+      "video/1x3QyBX3swg#1@3bafd5ef1edf2247": {
         "verdict": "drop",
-        "reason": "Describes index usage insights and removing unused indexes, a different capability.",
-        "at": "2026-11-30T14:55:02.378Z"
+        "reason": "Describes users enabling or disabling indexes themselves, a separate older capability rather than AL code control.",
+        "at": "2026-12-12T01:03:21.093Z"
       },
       "video/Sh3ySQSTw-o#6@ab5f899d72a2f29f": {
         "verdict": "keep",
-        "reason": "Directly describes indexes defined with enabled=false and enabled/disabled at runtime from code.",
-        "at": "2026-11-30T14:55:02.378Z"
+        "reason": "Directly shows indexes defined as disabled and turned on or off at runtime from code based on feature usage.",
+        "at": "2026-12-12T01:03:21.093Z"
       }
     },
     "573315": {
@@ -1805,63 +1800,68 @@
     "573316": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-table-index-trace.md@575e7e33bd95bba1": {
         "verdict": "drop",
-        "reason": "Telemetry page about index lifecycle events in general; it does not describe turning SIFT indexes on/off in the client.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Covers telemetry for index enable/disable events, not the client capability to turn SIFT indexes on or off.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-ncci-performance.md@8a71ccefd6e44dce": {
         "verdict": "drop",
-        "reason": "NCCI performance guidance only mentions SIFT configuration generally, not the admin on/off capability.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "About evaluating nonclustered columnstore indexes; it only mentions SIFT configuration in passing.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-sift-performance.md@c01166c049c1ec99": {
         "verdict": "drop",
-        "reason": "Covers SIFT design and the developer MaintainSIFTIndex property, an older capability, not the in-app toggle.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "General SIFT design and the AL MaintainSIFTIndex property, not turning SIFT on or off in the application.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
-      "video/1x3QyBX3swg#0@a139808ee668f539": {
+      "video/1x3QyBX3swg#0@3bafd5ef1edf2247": {
         "verdict": "drop",
-        "reason": "Describes the earlier index management page for regular indexes, not SIFT toggling.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Describes the earlier hidden Index Management page for regular indexes, not SIFT toggling.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
-      "video/1x3QyBX3swg#1@a139808ee668f539": {
+      "video/1x3QyBX3swg#1@3bafd5ef1edf2247": {
         "verdict": "drop",
-        "reason": "Enable/disable of regular indexes from the earlier index management release, a different capability.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Earlier enable/disable for regular indexes; SIFT is not mentioned.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
-      "video/2u5_F9Ztt7U#4@2ee38684e0681185": {
+      "video/1x3QyBX3swg#2@3bafd5ef1edf2247": {
         "verdict": "drop",
-        "reason": "Index usage insights from 2026 release wave 1, with no SIFT on/off control.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Per-company management of regular indexes from the earlier release; SIFT is not mentioned.",
+        "at": "2026-12-12T01:03:13.830Z"
+      },
+      "video/2u5_F9Ztt7U#4@39d5ad1e3b40cdf9": {
+        "verdict": "drop",
+        "reason": "General index usage insights; nothing about SIFT indexes.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "video/bVPFIhkvZEA#0@842f3879d1936592": {
         "verdict": "keep",
         "reason": "Directly announces that administrators can turn SIFT indexes on or off from the Business Central client.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "video/bVPFIhkvZEA#1@842f3879d1936592": {
-        "verdict": "keep",
-        "reason": "Shows the Index Management page in the SIFT video where admins see indexes and their enabled state, which is part of the feature.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "verdict": "drop",
+        "reason": "Describes the existing Index Management page and its statistics without mentioning SIFT toggling.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "video/bVPFIhkvZEA#2@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Shows the page now classifying indexes as SIFT or secondary key, which is part of the SIFT toggle experience.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Shows the new index type column that tells SIFT indexes apart from secondary keys, which is part of the SIFT management experience.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "video/bVPFIhkvZEA#3@842f3879d1936592": {
-        "verdict": "keep",
-        "reason": "Explains company-level enable/disable control, a behavior of the SIFT on/off feature.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "verdict": "drop",
+        "reason": "Company-level control of indexes in general, with no specific mention of SIFT.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "video/bVPFIhkvZEA#5@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Explains that disabling a SIFT is immediate and enabling is deferred, a behavior of the feature.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Explains that disabling a SIFT takes effect immediately while enabling waits for the next overnight maintenance cycle.",
+        "at": "2026-12-12T01:03:13.830Z"
       },
       "video/IAacWsvav1E#2@5e0f4b69e6d247f1": {
         "verdict": "drop",
-        "reason": "Describes the 2026 release wave 1 runtime toggle for regular indexes, which this SIFT feature extends; an older capability.",
-        "at": "2026-12-02T01:03:25.926Z"
+        "reason": "Earlier runtime toggle for regular indexes (2026 release wave 1), not SIFT indexes.",
+        "at": "2026-12-12T01:03:13.830Z"
       }
     },
     "573317": {
@@ -2073,73 +2073,78 @@
     "573320": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-report-layout-lifecycle-trace.md@2af6e59333e05004": {
         "verdict": "drop",
-        "reason": "Covers telemetry for layout add/edit/delete actions, not setting layout status.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers telemetry for layout actions, not setting a status to control which layouts are available.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "docs/learn-smb-docs/business-central/ui-get-started-layouts.md@eb24ffab05a007dc": {
         "verdict": "keep",
-        "reason": "Documents managing layout status and retirement through the Report Layouts page.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Documents managing layout status and retirement on the Report Layouts page, which is the core of this feature.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
-      "video/-vdhfNMNZQk#9@e0a03c793cdd31f1": {
+      "video/-vdhfNMNZQk#8@b4bdbdd3ea35ccc1": {
+        "verdict": "drop",
+        "reason": "Covers feature management for turning on the composite document experience, not layout status.",
+        "at": "2026-12-12T01:03:12.750Z"
+      },
+      "video/-vdhfNMNZQk#9@b4bdbdd3ea35ccc1": {
         "verdict": "keep",
-        "reason": "Shows setting status on Microsoft-shipped layouts to hide them from users.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Shows setting layout status to hide layouts, including Microsoft-shipped ones.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/2N2NhNH7dsk#0@909245c324bc87dd": {
         "verdict": "keep",
-        "reason": "Announces layout status control extended to app-supplied and Microsoft-shipped layouts.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Explains that layout status now extends to app-supplied layouts, including Microsoft-shipped ones.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/2N2NhNH7dsk#1@909245c324bc87dd": {
         "verdict": "keep",
-        "reason": "Explains the lifecycle states and the layout status menu used to manage them.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Shows the lifecycle states and the layout status menu used to manage them.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/2N2NhNH7dsk#2@909245c324bc87dd": {
         "verdict": "keep",
-        "reason": "Explains how status controls which layouts end users see on the request page.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Explains that users see only approved layouts, which is how status controls availability.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
-      "video/2u5_F9Ztt7U#7@2ee38684e0681185": {
+      "video/2u5_F9Ztt7U#7@39d5ad1e3b40cdf9": {
         "verdict": "keep",
-        "reason": "Announces lifecycle control for any layout in the system through status stages.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Announces lifecycle control through status stages for any layout in the system.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/G0avZpiDFtI#14@6046aebc307e389f": {
         "verdict": "drop",
-        "reason": "Describes layout obsolescence, an older and different capability.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers an older capability: marking layouts obsolete with obsolete tags.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/G0avZpiDFtI#15@6046aebc307e389f": {
         "verdict": "drop",
-        "reason": "Covers Report Layouts page property enhancements, not layout status control.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers general new properties on the Report Layouts page, not lifecycle status.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/mS6NDhj20yI#4@abd33439ebae895b": {
         "verdict": "drop",
-        "reason": "Limited to user-defined layouts, the earlier capability this feature extends to all layout types.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers status only for user-defined layouts, the older capability this feature extends.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/uxQRfChp96c#2@061212d3b3f262cc": {
         "verdict": "drop",
-        "reason": "About financial report definition status, not report layouts.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers lifecycle status for financial report definitions, not report layouts.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/W003w36Isto#2@273910026fa8d69c": {
         "verdict": "drop",
-        "reason": "About Excel layout properties, a different capability.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers Excel layout properties, a different capability.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/W003w36Isto#3@273910026fa8d69c": {
         "verdict": "drop",
-        "reason": "About layout validation, a different capability.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers the layout validation action, a different capability.",
+        "at": "2026-12-12T01:03:12.750Z"
       },
       "video/W003w36Isto#4@273910026fa8d69c": {
         "verdict": "drop",
-        "reason": "About the show layout info action, a different capability.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers the action that shows layout info, a different capability.",
+        "at": "2026-12-12T01:03:12.750Z"
       }
     },
     "573321": {
@@ -2415,237 +2420,252 @@
     "573326": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-report-layout-declaration.md@b83f78298b17611c": {
         "verdict": "keep",
-        "reason": "Documents the developer-side DefaultHeaderFooterPart and composite Word layouts with header/footer parts, which are part of this feature.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Documents the DefaultHeaderFooterPart property and composite Word layouts with header/footer parts, the AL side of this feature.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
       "docs/learn-smb-docs/business-central/quick-start-reports-and-documents.md@3948d8b333cce10d": {
         "verdict": "drop",
-        "reason": "General reports quick start with no mention of header/footer layouts or composable layouts.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "A general quick start on reports and layouts with no mention of reusable header/footer layouts.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
       "docs/learn-smb-docs/business-central/ui-get-started-layouts.md@eb24ffab05a007dc": {
         "verdict": "keep",
-        "reason": "Explicitly covers header/footer layouts and reusable themes as part of creating report layouts.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Lists header/footer layouts and reusable themes as part of creating report layouts.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
       "docs/learn-smb-docs/business-central/ui-manage-report-layouts.md@b69c200c99099b4f": {
         "verdict": "keep",
-        "reason": "Describes composite layouts combining reusable themes and headers, which is the feature.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Describes composite layouts that combine reusable themes and headers.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-report-layout.md@8af529c009f2c971": {
         "verdict": "keep",
-        "reason": "Its feature list includes header/footer layouts, theme assignment and composite branding in layout selection and per-company defaults.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Covers header/footer layouts, composite branding and per-company defaults in layout selection.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-up-report-themes-header-footer-layouts.md@94db52fcdd96d7b2": {
         "verdict": "keep",
-        "reason": "Documents setting up reusable header/footer layouts with global, company and layout-specific defaults.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Directly documents setting up header/footer layouts, with priority levels running from layout-specific to global defaults.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
-      "video/-vdhfNMNZQk#0@e0a03c793cdd31f1": {
+      "video/-vdhfNMNZQk#0@b4bdbdd3ea35ccc1": {
         "verdict": "keep",
-        "reason": "Video introduces composite layouts with reusable header-footer layouts applied across reports.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Introduces composite layouts in which header/footer layouts are reusable components applied across reports.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
-      "video/-vdhfNMNZQk#3@e0a03c793cdd31f1": {
-        "verdict": "keep",
-        "reason": "Shows applying header-footer layouts at global, company, report or layout level.",
-        "at": "2026-11-30T14:55:02.363Z"
+      "video/-vdhfNMNZQk#1@b4bdbdd3ea35ccc1": {
+        "verdict": "drop",
+        "reason": "Only explains the body layout and says nothing about applying headers/footers.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
-      "video/-vdhfNMNZQk#4@e0a03c793cdd31f1": {
+      "video/-vdhfNMNZQk#3@b4bdbdd3ea35ccc1": {
         "verdict": "keep",
-        "reason": "Explains the layered default levels for header-footer layouts, as described in the feature.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Shows header/footer layouts being applied at runtime, set at global, company, report or layout level.",
+        "at": "2026-12-12T01:03:07.036Z"
+      },
+      "video/-vdhfNMNZQk#4@b4bdbdd3ea35ccc1": {
+        "verdict": "keep",
+        "reason": "Explains the layered defaults for header/footer layouts at global, company, report and layout level.",
+        "at": "2026-12-12T01:03:07.036Z"
       },
       "video/G0avZpiDFtI#11@6046aebc307e389f": {
         "verdict": "drop",
-        "reason": "Covers PDF post-processing triggers, a different capability.",
-        "at": "2026-11-30T14:55:02.363Z"
+        "reason": "Describes PDF post-processing, which is a different capability.",
+        "at": "2026-12-12T01:03:07.036Z"
       }
     },
     "573327": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-report-layout-declaration.md@b83f78298b17611c": {
         "verdict": "keep",
-        "reason": "Documents the AL theme parts and DefaultThemePart property for composite Word layouts, the developer side of this feature.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Documents the AL side of composite Word layouts: theme parts and the DefaultThemePart property.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
       "docs/learn-smb-docs/business-central/ui-manage-report-layouts.md@b69c200c99099b4f": {
         "verdict": "keep",
-        "reason": "Describes composite layouts that combine reusable themes, which is this feature.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes composite layouts that combine reusable themes, which is the capability this feature adds.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-report-layout.md@8af529c009f2c971": {
         "verdict": "keep",
-        "reason": "Lists theme assignment and composite branding as part of choosing a report's layout.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Covers theme assignment and composite branding when setting the layout a report uses.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-up-report-themes-header-footer-layouts.md@94db52fcdd96d7b2": {
         "verdict": "keep",
-        "reason": "Directly documents setting up report themes, with defaults from layout-specific up to global.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Explains setting up report themes, with defaults resolved from layout-specific up to global level.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
-      "video/-vdhfNMNZQk#0@e0a03c793cdd31f1": {
+      "video/-vdhfNMNZQk#0@b4bdbdd3ea35ccc1": {
         "verdict": "keep",
-        "reason": "Introduces composite layouts with themes used for branding colors and fonts.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Introduces composite layouts with themes as reusable branding parts.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
-      "video/-vdhfNMNZQk#2@e0a03c793cdd31f1": {
+      "video/-vdhfNMNZQk#2@b4bdbdd3ea35ccc1": {
         "verdict": "keep",
-        "reason": "Shows themes being applied to body layouts at runtime for consistent styling.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Demonstrates applying themes to body layouts at runtime.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
-      "video/-vdhfNMNZQk#4@e0a03c793cdd31f1": {
+      "video/-vdhfNMNZQk#4@b4bdbdd3ea35ccc1": {
         "verdict": "keep",
-        "reason": "Shows theme defaults at global, company, report and layout level, as the feature describes.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Shows theme defaults at the global, company, report and layout levels.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
       "video/9ZmmQEpPyB4#0@09cd6d40b87f2700": {
         "verdict": "drop",
-        "reason": "Covers the older 2024 Office-theme layouts, not the composable report themes.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes the older 2024 Office-themeable layouts, not composite report themes.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
       "video/9ZmmQEpPyB4#2@09cd6d40b87f2700": {
         "verdict": "drop",
-        "reason": "Covers watermarks in Word layouts, a different capability.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "About watermarks in Word layouts, a different capability.",
+        "at": "2026-12-12T01:03:06.618Z"
       },
       "video/V8CSor5qBRE#7@54e96bd21214fb5a": {
         "verdict": "drop",
-        "reason": "Describes the older 2024 Office theme support in Word layouts, not composable report themes with layered defaults.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes the 2024 practice of applying Office themes inside Word layouts, not composite theme parts.",
+        "at": "2026-12-12T01:03:06.618Z"
       }
     },
     "573328": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-hyperlinks-in-word-report-layouts.md@b9346ca48f03fee3": {
         "verdict": "drop",
         "reason": "Hyperlinks in Word layouts are a different capability from the new design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "docs/learn-smb-docs/business-central/m365-integration-overview.md@a54a061d547b0902": {
         "verdict": "drop",
-        "reason": "This is a general Microsoft 365 integration page that only mentions Word layouts in passing.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "General Microsoft 365 integration overview with no mention of the design controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "docs/learn-smb-docs/business-central/ui-design-word-layouts-business-central-add-in.md@ba6f303e1644b2d2": {
         "verdict": "drop",
-        "reason": "It describes the add-in's add data, table, repeater and hide-if-empty tools, not the new design controls for addresses, field groups and the rest.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Covers Add Data, Insert table, repeaters and hide-if-empty, but not the address, field group, amounts, signature or notes controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "docs/learn-smb-docs/business-central/ui-how-add-fields-word-report-layout.md@70a0410d70e095aa": {
         "verdict": "drop",
-        "reason": "Mapping fields with the XML Mapping pane is a different and older capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "XML Mapping pane field mapping is an older, different capability.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
-      "video/2u5_F9Ztt7U#6@2ee38684e0681185": {
+      "video/-vdhfNMNZQk#5@b4bdbdd3ea35ccc1": {
         "verdict": "drop",
-        "reason": "It covers the earlier add-in update with a new UI, data picker search and table definition, not the design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Custom themes and header-footer layouts are about composite layouts, not the design controls.",
+        "at": "2026-12-12T01:03:18.930Z"
+      },
+      "video/-vdhfNMNZQk#6@b4bdbdd3ea35ccc1": {
+        "verdict": "drop",
+        "reason": "The theme and header-footer management page is a different capability.",
+        "at": "2026-12-12T01:03:18.930Z"
+      },
+      "video/2u5_F9Ztt7U#6@39d5ad1e3b40cdf9": {
+        "verdict": "drop",
+        "reason": "The 2026 wave 1 add-in update (UI, search, tables) is an earlier, different enhancement.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/9X-IWRkI2GM#6@1e2ec5609b656b93": {
         "verdict": "drop",
-        "reason": "It covers new manufacturing report layouts, not the Word add-in design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "New manufacturing report layouts, not add-in design controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/fy96_jdL1PQ#14@374f3a36917fa2dc": {
         "verdict": "drop",
-        "reason": "This is a general history of Word layouts plus conditional visibility and blank zero, not the design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "General history of Word layouts and the add-in.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/fy96_jdL1PQ#16@374f3a36917fa2dc": {
         "verdict": "drop",
-        "reason": "Blank zero and conditional visibility are different add-in capabilities.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Blank-zero and conditional visibility in the add-in are different functionality.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/G0avZpiDFtI#12@6046aebc307e389f": {
         "verdict": "drop",
         "reason": "Report metadata in Word layouts is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/hn92Al_x-s8#0@76223401643212e1": {
         "verdict": "drop",
         "reason": "Exporting the report schema is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/hn92Al_x-s8#1@76223401643212e1": {
         "verdict": "drop",
         "reason": "Creating blank layouts is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/hn92Al_x-s8#2@76223401643212e1": {
         "verdict": "drop",
         "reason": "Updating and exporting a layout is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/hn92Al_x-s8#3@76223401643212e1": {
         "verdict": "drop",
-        "reason": "Named formulas are an Excel feature and unrelated to this one.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Named formulas for Excel are unrelated to the Word design controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/M1S2_bgLd3Q#10@b48a0d1bb3ed1101": {
         "verdict": "drop",
-        "reason": "Data picker tooltips are a different add-in feature.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Data picker tooltips are an earlier, different add-in feature.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/mS6NDhj20yI#3@abd33439ebae895b": {
         "verdict": "drop",
-        "reason": "The insert table action is a different add-in feature from the design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "The Insert table action is a different add-in feature from the listed design controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/qCqe8uw8Od4#4@9967cc2beca27eb8": {
         "verdict": "drop",
-        "reason": "It covers updated inventory report layouts, not the design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Inventory report layout modernization is a different capability.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/V8CSor5qBRE#0@54e96bd21214fb5a": {
         "verdict": "drop",
-        "reason": "It introduces the original Word add-in from 2024, not the new design controls.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Introduction of the original 2024 add-in, an older capability.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/V8CSor5qBRE#6@54e96bd21214fb5a": {
         "verdict": "drop",
-        "reason": "Word sections support is a different capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Word sections with merge data item is a different capability.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/vLcb31rfZ48#0@d048a3d0fe35384f": {
         "verdict": "drop",
-        "reason": "The data picker experience is an older add-in capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "The 2025 wave 2 data picker is an earlier, different add-in feature.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/vLcb31rfZ48#1@d048a3d0fe35384f": {
         "verdict": "drop",
-        "reason": "The add data action is an older add-in capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "The Add Data action is an earlier, different add-in feature.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/vLcb31rfZ48#2@d048a3d0fe35384f": {
         "verdict": "drop",
-        "reason": "The add field feature is an older add-in capability.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Add field is an earlier, different add-in feature.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/XLUAuUWtJDw#2@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "It shows the address design control, which the feature lists.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows the Address design control, one of the listed controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/XLUAuUWtJDw#3@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "It shows the field group design control, which the feature lists.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows the Field group design control, one of the listed controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/XLUAuUWtJDw#4@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "It shows the amounts design control, which the feature lists.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows the Amounts design control, one of the listed controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/XLUAuUWtJDw#5@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "It shows the signature line design control, which the feature lists.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows the Signature line design control, one of the listed controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       },
       "video/XLUAuUWtJDw#6@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "It shows the notes design control, which the feature lists.",
-        "at": "2026-11-30T14:55:02.327Z"
+        "reason": "Shows the Notes design control, one of the listed controls.",
+        "at": "2026-12-12T01:03:18.930Z"
       }
     },
     "573329": {
@@ -3018,103 +3038,108 @@
     "573335": {
       "docs/learn-devitpro/dev-itpro/administration/scheduled-performance-profiler-overview.md@ce3aa440da046452": {
         "verdict": "keep",
-        "reason": "The profiler page lists AI agent profiling and MCP server integration as features, which is this capability.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "The scheduled profiler Learn page lists AI agent profiling and MCP server integration as features.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-al-tool.md@93a59715cb771090": {
         "verdict": "keep",
-        "reason": "ALTool's performance profiling MCP proxy is the tool agents use to schedule and collect profiles.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "ALTool reference documents the performance profiling MCP proxy that lets agents profile sessions.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
-      "video/0qt0Zy9ZsRo#1@7ff261a9571f8291": {
+      "video/0qt0Zy9ZsRo#0@f7a08b919f138d59": {
         "verdict": "drop",
-        "reason": "Describes 2024 scheduled profiles, an older capability with no AI agent involved.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Describes the older interactive in-client profiler, not agent-driven profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
-      "video/0qt0Zy9ZsRo#2@7ff261a9571f8291": {
+      "video/0qt0Zy9ZsRo#1@f7a08b919f138d59": {
         "verdict": "drop",
-        "reason": "Shows the manual profile schedule setup screen from 2024, not agent-driven profiling.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Describes 2024 scheduled profiles without any AI agent involvement.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
-      "video/0qt0Zy9ZsRo#3@7ff261a9571f8291": {
+      "video/0qt0Zy9ZsRo#2@f7a08b919f138d59": {
         "verdict": "drop",
-        "reason": "Shows the older page for viewing captured profiles, with no agent involved.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Shows how to set up a profile schedule by hand, which is an older capability.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
-      "video/0qt0Zy9ZsRo#4@7ff261a9571f8291": {
+      "video/0qt0Zy9ZsRo#3@f7a08b919f138d59": {
         "verdict": "drop",
-        "reason": "Shows manual call tree analysis from 2024, not an agent finding costly AL paths.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Shows the Performance Profiles page in general, not agent profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
+      },
+      "video/0qt0Zy9ZsRo#4@f7a08b919f138d59": {
+        "verdict": "drop",
+        "reason": "Shows call tree analysis in the existing profiler, not agent-driven analysis.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/D_Lur52IrIg#15@1d309b6a70eb87de": {
         "verdict": "keep",
-        "reason": "Coding agents capture performance profiles through MCP tools without an active debugging session, which matches the feature.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Announces that coding agents can capture performance profiles through MCP tools without an active debugging session.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/D_Lur52IrIg#16@1d309b6a70eb87de": {
         "verdict": "keep",
-        "reason": "The profiling MCP proxy lets agents start and monitor profiling, which is the core of the feature.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Demonstrates the profiling MCP proxy that lets agents start and monitor profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/D_Lur52IrIg#17@1d309b6a70eb87de": {
         "verdict": "drop",
-        "reason": "Covers the snapshot recording proxy, a separate snapshot debugging capability.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers the snapshot recording MCP proxy, which is a different capability from profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/M1S2_bgLd3Q#13@b48a0d1bb3ed1101": {
         "verdict": "drop",
-        "reason": "Adds SQL data to profiles in 2025, an older change with no agent involved.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers SQL call information in profiles from 2025, an older feature with no agent involvement.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/mBU2Iu0urw8#13@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers tools available during a debugging session, not agent-scheduled profiling.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers MCP troubleshooting tools during debugging sessions, not profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/mBU2Iu0urw8#20@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers database statistics access during debugging, not profiling a session.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers agent access to database statistics while debugging, not profiling capture.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/mBU2Iu0urw8#21@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers stack trace analysis while debugging, a different capability.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers agent stack trace analysis in the debugger, not performance profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/mBU2Iu0urw8#8@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "A general overview of MCP servers for AL development, too broad to show this feature.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "General overview of MCP servers for AL development, too broad to tie to this feature.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/MNwTt06ZxwY#21@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Covers AI evaluation tools for testing agents, which is unrelated.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers AI evaluation tools for testing agents, which is unrelated to profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/MNwTt06ZxwY#30@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Covers an agent evaluation extension for testing, which is unrelated.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers an agent test toolkit extension, which is unrelated to profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/MNwTt06ZxwY#31@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Covers an agent test library, which is unrelated.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Covers an agent test library, which is unrelated to profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/UFLo2XGGS14#0@9a29ae3529dd40c9": {
         "verdict": "keep",
-        "reason": "The agentic developer loop has the agent coordinate profiling to investigate production problems.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Describes an AI-guided workflow in which the agent coordinates profiling to investigate production problems.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/UFLo2XGGS14#2@9a29ae3529dd40c9": {
         "verdict": "keep",
-        "reason": "The AL tool acting as an MCP proxy enables agents to run sampling profiling.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Shows the AL tool acting as an MCP proxy that gives agents sampling profiling.",
+        "at": "2026-12-12T01:03:10.696Z"
       },
       "video/zQg48VT0crU#12@c7edd0a349fde963": {
         "verdict": "drop",
-        "reason": "A community-built custom MCP server, not the Microsoft feature.",
-        "at": "2026-11-30T14:55:02.345Z"
+        "reason": "Describes a developer's own custom MCP server, not Microsoft's feature.",
+        "at": "2026-12-12T01:03:10.696Z"
       }
     },
     "573336": {
@@ -4239,43 +4264,43 @@
     "573354": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-extension-advanced-example.md@910544607054113b": {
         "verdict": "drop",
-        "reason": "A general extension walkthrough that mentions context-sensitive help but says nothing about reading links through ModuleInfo.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "This is a general walkthrough for building an extension that mentions context-sensitive help, but it says nothing about reading app links through ModuleInfo.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
       "docs/learn-devitpro/dev-itpro/embedapps/embed-app-deployment-package.md@869b2aec291f73b1": {
         "verdict": "drop",
-        "reason": "Covers manifest setup for embed app deployment packages, not reading app links at runtime through ModuleInfo.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "This page covers manifest.json for embed app deployment packages, which is unrelated to ModuleInfo properties.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
       "docs/learn-devitpro/dev-itpro/help/context-sensitive-help.md@5e655f0247fb4328": {
         "verdict": "drop",
-        "reason": "Explains the existing way to set help properties in the manifest, not the new ModuleInfo properties for reading them at runtime.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "This page explains how to set help URLs in the app manifest, an older capability, not how to read them at runtime through ModuleInfo.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
-      "video/-vCiEloR61U#0@eddf8f79f870076d": {
+      "video/-vCiEloR61U#0@99b25a8bd05b5d02": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo help property, which returns an app's help link from code.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "It shows the new ModuleInfo property that returns the app's help link.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
-      "video/-vCiEloR61U#1@eddf8f79f870076d": {
+      "video/-vCiEloR61U#1@99b25a8bd05b5d02": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo property that returns the app's EULA link.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "It shows the new ModuleInfo property that returns the app's EULA link.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
-      "video/-vCiEloR61U#2@eddf8f79f870076d": {
+      "video/-vCiEloR61U#2@99b25a8bd05b5d02": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo property that returns the app's privacy statement link.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "It shows the new ModuleInfo property that returns the app's privacy statement link.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
-      "video/-vCiEloR61U#3@eddf8f79f870076d": {
+      "video/-vCiEloR61U#3@99b25a8bd05b5d02": {
         "verdict": "keep",
-        "reason": "Shows the new ModuleInfo property that returns the context-sensitive help URL in the user's locale.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "It shows the new ModuleInfo property that returns the context-sensitive help URL in the user's locale.",
+        "at": "2026-12-12T01:03:04.532Z"
       },
-      "video/-vCiEloR61U#4@eddf8f79f870076d": {
+      "video/-vCiEloR61U#4@99b25a8bd05b5d02": {
         "verdict": "keep",
-        "reason": "Introduces the four new ModuleInfo properties for reading app manifest metadata from code, which is this feature.",
-        "at": "2026-12-02T01:03:17.686Z"
+        "reason": "It introduces the four new ModuleInfo properties that read app manifest metadata, which is this feature.",
+        "at": "2026-12-12T01:03:04.532Z"
       }
     },
     "573355": {
@@ -4595,218 +4620,228 @@
     "573362": {
       "docs/learn-devitpro/dev-itpro/developer/ai-build-experience.md@380338ec7abcd417": {
         "verdict": "drop",
-        "reason": "PromptDialog page type is a developer UX framework, not the new Microsoft Copilot chat experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "PromptDialog page type is a different developer capability, not the new chat experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-23-1.md@f44dfb1e9d78ff4d": {
         "verdict": "drop",
-        "reason": "Update 23.1 notes cover other Copilot features, not the new chat experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Older 23.1 release notes about marketing text and bank reconciliation, unrelated to the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-25-3.md@09bbc9e0701a0d94": {
         "verdict": "drop",
-        "reason": "Describes expansion of the older Chat with Copilot to more countries, not the new Microsoft Copilot experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Describes expansion of the older Chat with Copilot, not the new Microsoft Copilot experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-1.md@61057c2e42803890": {
         "verdict": "drop",
-        "reason": "Update 26.1 notes about Copilot test automation and e-documents are unrelated.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Copilot test automation and e-documents are unrelated to the new chat experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-smb-docs/business-central/chat-with-copilot-faq.md@9c080f828ee14fa0": {
         "verdict": "keep",
-        "reason": "FAQ documents the new Microsoft Copilot experience that replaces Chat with Copilot starting in version 29.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "FAQ covers the new Microsoft Copilot experience that replaces Chat with Copilot in version 29.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-smb-docs/business-central/chat-with-copilot.md@8c2f948df7cfe686": {
         "verdict": "keep",
-        "reason": "Learn page documents using the new Microsoft Copilot in Business Central from version 29.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Documents using the new Microsoft Copilot in Business Central, available from version 29.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-smb-docs/business-central/copilot-agents-region-language-availability.md@ee7893406918b882": {
         "verdict": "drop",
-        "reason": "Generic availability reference listing many Copilot features without describing this one.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "General availability reference that only lists Microsoft Copilot among many features.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-smb-docs/business-central/enable-ai.md@bff918f9b1245fc3": {
-        "verdict": "drop",
-        "reason": "General capability configuration page that only lists chat among many capabilities.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "verdict": "keep",
+        "reason": "Version 29 configuration page covering activation of the chat capability, an admin setting of the new experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "docs/learn-smb-docs/business-central/microsoft-copilot-in-business-central-application-card.md@bb5a8202cb65cbf6": {
         "verdict": "keep",
-        "reason": "Application card describes how the new Microsoft Copilot works in Business Central, its capabilities and safeguards.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Application Card describes the capabilities of the new Microsoft Copilot in Business Central.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/06vgkq2EXmA#0@2fc13d2016352ab8": {
         "verdict": "drop",
-        "reason": "Describes how the older Copilot Chat was built, not the new Microsoft Copilot experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Describes the older Copilot Chat built earlier, not the new Microsoft Copilot experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
-      "video/2uXVammbab0#0@10681f557720691d": {
+      "video/2uXVammbab0#0@aa520ba8bfcb64ef": {
         "verdict": "drop",
-        "reason": "Covers the 2025 wave 1 Chat with Copilot, an older capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "2025 wave 1 Chat with Copilot is the older chat experience.",
+        "at": "2026-12-12T01:03:32.478Z"
+      },
+      "video/2uXVammbab0#4@aa520ba8bfcb64ef": {
+        "verdict": "drop",
+        "reason": "Older Chat with Copilot inventory search scenario.",
+        "at": "2026-12-12T01:03:32.478Z"
+      },
+      "video/2uXVammbab0#5@aa520ba8bfcb64ef": {
+        "verdict": "drop",
+        "reason": "Older chat generating analysis tabs, not the new experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/gvIGhtqADS0#0@c312f59280bf514f": {
         "verdict": "drop",
-        "reason": "Covers the 2024 wave 1 conversational chat, an older capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "2024 wave 1 conversational chat is the older experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/gvIGhtqADS0#1@c312f59280bf514f": {
         "verdict": "drop",
-        "reason": "Follow-up questions in the 2024 chat are an older capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Follow-up questions in the 2024 older chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/gvIGhtqADS0#2@c312f59280bf514f": {
         "verdict": "drop",
-        "reason": "Virtual assistant in the 2024 chat is an older capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Virtual assistant behavior of the older 2024 chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/H5EuObmeF4o#13@81bcc46a2071446e": {
         "verdict": "drop",
-        "reason": "Language support for the 2025 wave 2 enhanced chat is an older capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Language expansion of the older Chat with Copilot in 2025 wave 2.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/jdevJbGgB-k#1@459361fb7b123e3c": {
         "verdict": "drop",
-        "reason": "Describes the original chat Copilot, not the new Microsoft Copilot experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Describes the original chat Copilot, not the new experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/mhfjycxWTyY#0@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Announces the new modern, unified Copilot chat interface that is consistent across platforms.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows the new modern Microsoft Copilot chat interface consistent across platforms.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/mhfjycxWTyY#1@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Shows the new chat experience reasoning over Business Central data.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows Business Central data reasoning in the new chat experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/mhfjycxWTyY#3@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Shows the admin setting that enables or disables the new Copilot chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows admin enable/disable of the new Copilot chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/mhfjycxWTyY#5@a115c19762736a40": {
         "verdict": "keep",
-        "reason": "Explains the new conversational interaction model of the new chat experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Explains the conversational interaction model of the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/mhfjycxWTyY#8@a115c19762736a40": {
         "verdict": "keep",
         "reason": "Demonstrates multi-step reasoning in the new chat experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/mHrY_OI0qNo#11@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "Covers the 2024 chat for data discovery, an older capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "2024 older chat for data discovery.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/qP0id91bIlA#18@59f12f0e6854c074": {
         "verdict": "drop",
-        "reason": "Analysis assist is a different Copilot feature.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Analysis assist is a different capability.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/qP0id91bIlA#22@59f12f0e6854c074": {
         "verdict": "drop",
-        "reason": "The 2024 Copilot and AI capabilities admin page is not part of the new chat experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Older 2024 Copilot capabilities page, not specific to the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/qP0id91bIlA#7@59f12f0e6854c074": {
         "verdict": "drop",
         "reason": "Prompt dialog page type is a different capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/TSLXzbeyE7Y#0@5adf71e51cbacc4f": {
         "verdict": "keep",
-        "reason": "Introduces Microsoft Copilot Chat built into Business Central in 2026 wave 2.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Introduces the new Microsoft Copilot Chat in Business Central (2026 wave 2).",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/uMKLsKfKPc0#6@c699c51e2d0fb42c": {
         "verdict": "drop",
-        "reason": "About publishing Copilot Studio agents to M365 Copilot, a different capability.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Publishing Copilot Studio agents to M365 Copilot is a different capability.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/V7NgFOIcGgM#0@b3bb1623a2426321": {
         "verdict": "keep",
-        "reason": "Announces the new Microsoft Copilot Chat in Business Central, with answers grounded in data and the web.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Announces the new Microsoft Copilot Chat for all Business Central users in 2026 wave 2.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/V7NgFOIcGgM#7@b3bb1623a2426321": {
         "verdict": "keep",
         "reason": "Explains admin access control for the new Copilot chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/wBx8TkIHJ04#0@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Introduces the new Microsoft Copilot chat experience integrated into Business Central.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Introduces the new Microsoft Copilot chat experience in Business Central.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/wBx8TkIHJ04#1@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Shows multi-turn conversations in the new 2026 Copilot chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows multi-turn conversations in the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/wBx8TkIHJ04#2@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Shows the new Copilot chat searching data, including customizations.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows the new chat searching data including customizations.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/wBx8TkIHJ04#3@7f2e6c4e17e6d44e": {
         "verdict": "keep",
-        "reason": "Shows that the new Copilot chat respects user permissions and company context.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Explains permission-based filtering in the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/WL3m2dffwU8#0@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Describes the unified Microsoft Copilot experience across products that this feature brings.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Describes the unified Microsoft Copilot chat across products.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/WL3m2dffwU8#2@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Shows the Copilot button that opens the updated unified experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows the new Copilot button opening the updated experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/WL3m2dffwU8#3@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Demonstrates question answering on Business Central data in the new chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows question answering in the new chat experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/WL3m2dffwU8#4@7c5d71a65cba4c32": {
         "verdict": "keep",
-        "reason": "Shows side-by-side data viewing in the new chat experience.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows side-by-side viewing in the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/WL3m2dffwU8#5@7c5d71a65cba4c32": {
         "verdict": "keep",
         "reason": "Shows multi-turn conversation in the new chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/YX9UfUF0EsA#0@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Explains that M365 Copilot chat replaces the isolated Business Central chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Explains M365 Copilot chat replacing the old BC chat as the unified experience.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/YX9UfUF0EsA#12@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Describes the Business Central tools that power the new M365 Copilot chat.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Describes the BC tools powering the new M365 Copilot chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/YX9UfUF0EsA#13@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Shows rich content and citations in the new Copilot chat responses.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows rich content responses in the new Copilot chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/YX9UfUF0EsA#14@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Explains that the existing chat is being replaced by M365 Copilot.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Explains the old chat being replaced by M365 Copilot.",
+        "at": "2026-12-12T01:03:32.478Z"
       },
       "video/YX9UfUF0EsA#9@b6ef07d5636dda1f": {
         "verdict": "keep",
-        "reason": "Shows the new chat understanding the current page and record.",
-        "at": "2026-12-11T01:03:37.603Z"
+        "reason": "Shows page and record context awareness in the new chat.",
+        "at": "2026-12-12T01:03:32.478Z"
       }
     },
     "573363": {
@@ -6724,63 +6759,68 @@
     "576815": {
       "docs/learn-devitpro/dev-itpro/administration/administration-center-api_app_management.md@12c23394d30f0b13": {
         "verdict": "keep",
-        "reason": "API reference documents PTE upload, install and scheduled installs endpoints.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Admin center API reference documents PTE upload, install and scheduled installs.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "docs/learn-devitpro/dev-itpro/administration/telemetry-pte-upload-validation-trace.md@18e29d033fa79328": {
         "verdict": "drop",
-        "reason": "Covers upload validation telemetry, not the admin center upload/install capability.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Telemetry on upload validation is a different capability from admin center PTE management.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md@908d4537b09f54aa": {
         "verdict": "keep",
-        "reason": "Explains uploading and scheduling installation of PTEs through the Admin Center.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Describes uploading and scheduling installation of PTE .app files through the Admin Center.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/_nmA6xJXKiY#0@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "Describes the earlier viewing of PTEs, which the feature treats as pre-existing.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Only viewing PTEs in the admin center, which was already available before this feature.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/_nmA6xJXKiY#1@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "Describes earlier API querying of installed extensions, not upload/install.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Querying installed extensions via the API is the earlier capability, not upload/install.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/_nmA6xJXKiY#2@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "App filter dropdown is an older viewing capability, not this feature.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "An app filter dropdown is an older viewing capability.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
-      "video/22duXC6j_No#5@89ce2017e289590b": {
+      "video/22duXC6j_No#3@b09896ee42a0888d": {
         "verdict": "drop",
-        "reason": "Uninstalling is a pre-existing capability, not the new upload/install feature.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "General app installation from the admin center in an older video, not PTE upload and install.",
+        "at": "2026-12-12T01:03:22.979Z"
+      },
+      "video/22duXC6j_No#5@b09896ee42a0888d": {
+        "verdict": "drop",
+        "reason": "Uninstalling PTEs was already possible before this feature.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/3Xus5tm2xKI#0@7e66401e8955175c": {
         "verdict": "keep",
         "reason": "Directly shows PTE upload, install and update in the admin center.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/3Xus5tm2xKI#3@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "Shows scheduling installations of PTEs, part of the new scheduling capability.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Shows multiple scheduled PTE installations, part of the scheduling capability.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/3Xus5tm2xKI#4@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "Shows managing scheduled PTE installations by cancelling them, part of this feature.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Cancelling a scheduled PTE installation is part of managing scheduled installs.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/3Xus5tm2xKI#5@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "Shows audit of PTE install and scheduling operations as part of the new lifecycle management.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "Audit page of PTE install and scheduling operations is part of the new lifecycle management.",
+        "at": "2026-12-12T01:03:22.979Z"
       },
       "video/3Xus5tm2xKI#6@7e66401e8955175c": {
         "verdict": "keep",
-        "reason": "Covers admin center API usage to orchestrate PTE installation, part of the API capability.",
-        "at": "2026-11-30T14:55:02.374Z"
+        "reason": "S2S permissions for admin center APIs that orchestrate PTE installation are part of the API surface.",
+        "at": "2026-12-12T01:03:22.979Z"
       }
     },
     "576832": {

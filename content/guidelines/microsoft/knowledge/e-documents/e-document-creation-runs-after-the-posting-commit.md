@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 34eff2170788926f2e64f104ee82ac15773d8443
@@ -43,6 +43,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/312
     - change/bcquality/298
   related:
     - to: object/codeunit/6103
@@ -144,6 +145,7 @@ See sample: [`e-document-creation-runs-after-the-posting-commit.bad.al`](https:/
 
 ## Changed by
 
+- [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../../../../changes/bcquality/312.md), 2026-12-10
 - [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
 
 ---

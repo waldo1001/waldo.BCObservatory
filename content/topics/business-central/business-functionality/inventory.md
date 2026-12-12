@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -429,12 +429,12 @@ links:
   videos:
     - video/198d9piIoE0
     - video/64_cQzp8BP4
+    - video/gBB0elWQWM8
     - video/sqjb_gsXqM8
   posts:
     - post/duiliotacconi-com/1457
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73
     - post/olofsimren-com/3585
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-84-item-missing-from-sales-line-lookup--ac89a8fbc6
     - post/yzhums-com/68852
     - post/yzhums-com/70554
     - post/yzhums-com/70952
@@ -474,8 +474,8 @@ children:
 coverage:
   learn: 75
   code: 101
-  video: 3
-  blog: 12
+  video: 4
+  blog: 11
   guideline: 0
 bc_forms:
   - 30
@@ -675,7 +675,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "Define Item Attributes for Item Variants"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central, such as reorder points"
-- [BC Friday Tips #84 Why Is Your Item Missing from the Sales Line Lookup?](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-84-item-missing-from-sales-line-lookup--ac89a8fbc6.md) (community post): "Blocked and Sales Blocked fields on the Item card"
 - [Dynamics 365 Business Central: Is it possible to change the Variant Code for an item that has already been posted?](../../../posts/yzhums-com/68852.md) (community post): "Changing a variant code for an already-posted item in Business Central"
 - [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "Extended text allows you to expand descriptions for items, stock-keeping units, general ledger accounts"
 - [Business Central 2026 release wave 1 (BC28): Add pictures to item variants to differentiate product options](../../../posts/yzhums-com/70952.md) (community post): "Users can store images for item variants directly in the Item Variant"
@@ -686,6 +685,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish between positive and negative adjustments created from Item Journals"
 - [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../videos/198d9piIoE0.md) (video): "Reservation Worksheet and Fulfillment Suggestions"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
+- [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "stock out warning; inventory management; sales order entry"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Item Variants with Pictures and Attributes"
 
 ## Business Central pages and reports

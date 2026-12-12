@@ -2,7 +2,7 @@
 id: source/katson-com
 type: source
 title: Katson.com
-summary: "Katson.com (Dmitry Katson, MVP): 5 posts in the knowledge base, 2025-11-05 to 2026-07-17, mostly about development, copilot, integration."
+summary: "Katson.com (Dmitry Katson, MVP): 6 posts in the knowledge base, 2025-11-05 to 2026-12-11, mostly about development, copilot, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-08T01:26:53.141Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0c4171d8a46759812fd5bf82aeacc0a5b2af1d0c4a2536e5ea1caca077dcc9fb
+  input_hash: 62ba1dd0bd7c26585bcca96b46403b07a46709fbce9166667f4cff391b57b15d
 evidence:
   - kind: blog
     url: https://katson.com
@@ -38,6 +38,7 @@ links:
     - post/katson-com/4727
     - post/katson-com/4756
     - post/katson-com/5026
+    - post/katson-com/5556
   guidelines: []
 source_id: katson-com
 kind: blog
@@ -45,18 +46,18 @@ url: https://katson.com
 author: Dmitry Katson
 mvp: true
 full_text: false
-item_count: 5
+item_count: 6
 footprint:
   systems:
     - id: development
-      weight: 6
+      weight: 8
     - id: copilot
-      weight: 5
+      weight: 6
     - id: integration
       weight: 3
-    - id: administration
-      weight: 1
     - id: platform
+      weight: 2
+    - id: administration
       weight: 1
   topics:
     - id: ai agents
@@ -77,19 +78,19 @@ footprint:
       weight: 1
     - id: ai development
       weight: 1
-    - id: ai integration
+    - id: ai development toolkit
       weight: 1
   objects:
     - id: page Model Context Protocol (MCP) Server Configurations
       weight: 1
   features: []
 first_item: "2025-11-05"
-last_item: "2026-07-17"
+last_item: "2026-12-11"
 ---
 
 # Katson.com
 
-> Katson.com (Dmitry Katson, MVP): 5 posts in the knowledge base, 2025-11-05 to 2026-07-17, mostly about development, copilot, integration.
+> Katson.com (Dmitry Katson, MVP): 6 posts in the knowledge base, 2025-11-05 to 2026-12-11, mostly about development, copilot, integration.
 
 [https://katson.com](https://katson.com) · blog · tier community
 
@@ -97,16 +98,16 @@ last_item: "2026-07-17"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (6) | ai agents (2) | page Model Context Protocol (MCP) Server Configurations (1) |
-| copilot (5) | business central api (2) |  |
+| development (8) | ai agents (2) | page Model Context Protocol (MCP) Server Configurations (1) |
+| copilot (6) | business central api (2) |  |
 | integration (3) | mcp (2) |  |
-| administration (1) | setup (2) |  |
-| platform (1) | agentic coding (1) |  |
+| platform (2) | setup (2) |  |
+| administration (1) | agentic coding (1) |  |
 |  | agentic development (1) |  |
 |  | agents (1) |  |
 |  | ai automation (1) |  |
 |  | ai development (1) |  |
-|  | ai integration (1) |  |
+|  | ai development toolkit (1) |  |
 
 ## Flight path
 
@@ -116,9 +117,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ** 2
 - 2026-Q2: * 1
 - 2026-Q3: * 1
+- 2026-Q4: * 1
 
 ## Most recent
 
+- [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../posts/katson-com/5556.md) (2026-12-11)
 - [How to Connect Business Central MCP to Claude Desktop](../posts/katson-com/5026.md) (2026-07-17)
 - [Spec-Driven Development — The Way to Build Apps with Agents](../posts/katson-com/4756.md) (2026-05-17)
 - [Spread the Fire. Don’t Keep It to Yourself.](../posts/katson-com/4727.md) (2026-03-09)

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15100",
+  "input_hash": "cff6af9d56ce1bf8c941fd18e99d8c05feffaa9e982965158b5f3d5211a11c00",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:37.694Z",
+  "issues": [
+    "Key point claiming no impact on behavior contradicts behavior_change true; the PR says identity, activation status and placement are unchanged"
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.02584,
+    "changes_in_call": 6
+  }
+}

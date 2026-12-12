@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -312,7 +312,6 @@ links:
     - topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview
   localizations: []
   videos:
-    - video/7SSNcUMFtCw
     - video/q9Q1fOA0818
   posts: []
   guidelines: []
@@ -328,7 +327,7 @@ children:
 coverage:
   learn: 56
   code: 3
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -374,7 +373,6 @@ For connecting outside tools, the Model Context Protocol pages describe the Busi
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "Business Central AI Resources; copilot; azure openai; content safety; data privacy"
 - [Microsoft Dynamics 365 Business Central](../../videos/q9Q1fOA0818.md) (video): "ai integration; Dynamics 365 Copilot; Automated workflows; Real-time insights"
 
 ## Business Central pages and reports

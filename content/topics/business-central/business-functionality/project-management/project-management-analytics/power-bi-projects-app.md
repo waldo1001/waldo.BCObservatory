@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.960Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -211,7 +211,7 @@ Start with the app page for an overview of the reports, then open the report tha
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10158 Add details to project sales tooltip](../../../../../changes/bcapps/10158.md) (code change): "Project Sales by Project chart now displays project description and customer name"
-- [What's New: Power BI for Projects and Inventory (2025 release wave 2)](../../../../../videos/6lUli23t3fU.md) (video): "Project Profitability Analysis; Project Invoice Sales by Type"
+- [What's New: Power BI for Projects and Inventory (2025 release wave 2)](../../../../../videos/6lUli23t3fU.md) (video): "Project Power BI App Open Source; Project Profitability Analysis"
 
 ## Business Central pages and reports
 

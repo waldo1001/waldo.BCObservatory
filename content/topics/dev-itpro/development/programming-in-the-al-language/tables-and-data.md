@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-12T01:08:48.973Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -420,7 +420,7 @@ narrative: generated
 
 > Tables and data in AL covers defining tables, reading and modifying records, Query objects, FlowFields, indexing (SIFT and NCCI), streaming, XMLport and Excel import/export, number sequences, and DataTransfer. It answers how-to and performance questions about storing and working with Business Central data in AL code.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

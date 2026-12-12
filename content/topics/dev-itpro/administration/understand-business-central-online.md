@@ -2,21 +2,21 @@
 id: topic/dev-itpro/administration/understand-business-central-online
 type: topic
 title: Understand Business Central online
-summary: "Business Central online fundamentals: infrastructure and tenants, environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, reseller and delegated admin access, and technical support. It answers questions about how the online service is structured, run and supported."
+summary: "Business Central online is covered here: infrastructure (tenants, environments, companies), environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, support, and partner reseller and delegated admin access. It answers questions on how the online service is structured, run and supported."
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.878Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: efee16a37811b55a3d62af55f206c8f34efb9d1afee06cdcf2bba978faeeaf41
+  input_hash: beb3b405914b64cd6002dfac2884acb0342d776a7c4f74cae7ee63a9b65ee858
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment-extend-enhancements
@@ -63,7 +63,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments
     title: Prepare for Major Updates with Preview Environments
-    date: "2025-11-26"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
@@ -196,28 +196,26 @@ narrative: generated
 
 # Understand Business Central online
 
-> Business Central online fundamentals: infrastructure and tenants, environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, reseller and delegated admin access, and technical support. It answers questions about how the online service is structured, run and supported.
+> Business Central online is covered here: infrastructure (tenants, environments, companies), environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, support, and partner reseller and delegated admin access. It answers questions on how the online service is structured, run and supported.
 
-Path: [Administration](../administration.md) > Understand Business Central online · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Administration](../administration.md) > Understand Business Central online · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how Business Central online is built and operated. The infrastructure page describes tenant topology, Microsoft Entra ID integration, environments and companies, and how they relate to licensing. The Environment types subtopic covers production, sandbox, preview, test and demo environments and how quotas apply.
-
-Operational pages cover update cycles (preview, update, grace and enforced periods, with scheduling in the admin center), version numbering mapped to release waves, and operation limits for connections, data, database operations, reports and web service requests. A country/region page lists availability, languages, localization providers and Azure geographies.
-
-Partner and customer onboarding pages cover trials and subscriptions, getting started as a reseller, delegated admin access through GDAP, and technical support. Start with the infrastructure page for the concepts, then move to environment types, update cycles or the topic that matches your task.
+This section explains how Business Central online works from an administrator's or partner's point of view. It starts with the infrastructure page, which describes how Microsoft Entra tenants, environments and companies relate to each other and to licensing. The Environment types subtopic builds on that with production, sandbox, preview, test and demo environments.
+Operating topics follow: update cycles (preview, update, grace and enforced periods), version numbering mapped to release waves, and operation limits that protect service availability. Country/region availability and supported languages help when planning a deployment.
+Commercial and support pages cover trials and subscriptions, getting started as a reseller, delegated admin access through GDAP, and technical support. Start with the infrastructure page, then Environment types and Update cycles. Partners can move on to the reseller and delegated access pages.
 
 ## Key points
 
-- Infrastructure: environments belong to a Microsoft Entra tenant, one environment can hold multiple companies, and environments can be transferred between tenants.
-- Environment types subtopic (7 pages) covers production, sandbox, preview, test and demo environments, trials, partner sandboxes, previewing major updates and quotas.
-- Update cycles: major and minor updates pass through preview, update, grace and enforced periods; admins configure maintenance windows and reschedule updates in the admin center.
+- Infrastructure: environments belong to a Microsoft Entra tenant, an environment can hold multiple companies, and environments can be transferred between tenants.
+- Environment types subtopic (7 pages) covers production, sandbox, preview, test and demo environments, trial and partner test environments, and quotas.
+- Update cycles describe major and minor updates with preview, update, grace and enforced periods. Admins can configure maintenance windows and reschedule updates in the admin center.
 - Version numbers use the major.minor.build.revision format, with platform and application versions mapped to release waves (versions 24 to 28 are listed).
-- Operation limits restrict client connections, file and database size, search and SQL command timeouts, background sessions, and OData and SOAP requests.
-- Country/region page lists availability, supported languages, localization providers (Microsoft or partners) and Azure geography mapping.
-- Delegated admin access uses GDAP relationships and the Dynamics 365 Business Central Administrator role with least-privilege guidance; delegated admins have limitations, such as with job queues.
-- Trials and subscriptions cover free trial signup, extending trials, buying subscriptions, data import, removing licenses and cancelling; the reseller guide covers CSP, indirect reseller model and Partner Center.
+- Operation limits cover client connections, file and database size, search and SQL command timeouts, background sessions, and OData and SOAP requests.
+- Country/region page lists availability, supported languages, localization providers, and Azure geography mapping for environment deployment.
+- Trials and subscriptions cover free trial signup, extending trials, purchasing, data migration, removing licenses and canceling.
+- Partners: delegated admin uses GDAP relationships and the Dynamics 365 Business Central Administrator role, with limitations such as job queues. Reseller setup covers Microsoft AI Cloud Partner Program enrollment, CSP and the indirect reseller model.
 
 ## Subtopics
 

@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15015",
+  "input_hash": "fa4df511771ae90ea637dabe164d3fde70460a8d4e2468b25843463fa0f51202",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:40.995Z",
+  "issues": [
+    "The key point about the enum gaining several new receipt-related capabilities is not supported by the description shown; the enum only gained 10 lines.",
+    "Summary and the other key points are supported."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023298,
+    "changes_in_call": 6
+  }
+}

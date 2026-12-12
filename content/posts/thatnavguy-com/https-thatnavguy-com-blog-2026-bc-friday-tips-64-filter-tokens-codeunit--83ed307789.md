@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:56:55.282Z"
   flags: []
 generated:
-  at: "2026-11-10T00:14:28.203Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -88,7 +88,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-10T00:49:38.667Z"
+  probed_at: "2026-12-12T01:02:04.239Z"
 ---
 
 # BC Friday Tips #64 Filter Tokens Codeunit

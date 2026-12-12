@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/katson-com/5556",
+  "page_id": "post/katson-com/5556",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "AI is not free. Every call costs tokens, and as a developer, you need to keep an eye on it.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003473,
+    "posts_in_call": 3
+  }
+}

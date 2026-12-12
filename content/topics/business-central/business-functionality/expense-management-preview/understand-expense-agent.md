@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.159Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,6 +73,8 @@ links:
     - change/bcapps/13910
     - change/bcapps/14327
     - change/bcapps/14527
+    - change/bcapps/14915
+    - change/bcapps/14984
 learn_toc_path:
   - Business functionality
   - Expense management (preview)
@@ -133,6 +135,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13910 [Main] - Bug 657627: [Expense Agent] Expense User Card rejects manual approval setup with duplicate error](../../../../changes/bcapps/13910.md) (code change): "The Expense User Card now reuses an existing unassigned approval setup"
 - [#14327 Expose Payables Agent infotip sources through test fixtures](../../../../changes/bcapps/14327.md) (code change): "Payables Agent now expose infotip sources and business context, allowing offline evaluations"
 - [#14527 Don't reuse a Payables Agent user that has no permissions in the company](../../../../changes/bcapps/14527.md) (code change): "Payables Agent setup now verifies that a reused agent user has permissions"
+- [#14915 [Main] - Bug 661937: Deprecate unused Expense Agent setup settings](../../../../changes/bcapps/14915.md) (code change): "Unused prepayment, cash advance, and transaction grouping settings in Expense Agent Setup"
+- [#14984 [Main] - Bug 661938: [ExpenseAgent] Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance, communication channel, grouping)](../../../../changes/bcapps/14984.md) (code change): "Five unused fields in Expense Agent Setup are marked for obsoletion"
 - [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../../videos/M0IzeLSn7qU.md) (video): "AI-driven approval policies; Enhanced approval history and audit trail"
 - [Introducing: Expense Management (2026 release wave 1)](../../../../videos/pjML7lXSsd0.md) (video): "Expense agent with AI-driven categorization; Expense collection and itemization"
 

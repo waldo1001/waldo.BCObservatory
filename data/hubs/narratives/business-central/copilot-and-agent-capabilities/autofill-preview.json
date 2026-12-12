@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
-  "input_hash": "0160f8539591794e6118ee65c63eb20b14090bcb4ab5fbcbe1bb12f0bee74b0d",
-  "summary": "Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. This section answers how autofill works, where suggestions come from (business data, AI, web search), and how to review them responsibly.",
-  "overview": "Autofill is a Copilot preview feature that proposes values for editable blank fields when you create or change records on card and document pages. Suggestions are based on business data, AI, or web searches, and you decide which ones to accept or discard.\n\nThe section has two pages. The first, \"Autofill fields with Copilot (preview)\", is the how-to: it covers the suggestion experience, auto paste from the clipboard, Bing web search, suggestion details and feedback, FastTab support, and the Keep all button. The second, \"Responsible AI FAQ for Autofill (preview)\", explains capabilities, evaluation, limitations, data residency, security, content filtering, and best practices for reviewing suggestions.\n\nStart with the how-to page to learn the behavior, then read the FAQ before enabling it for users, especially if data handling or web search matters in your organization.",
+  "input_hash": "8406a11490be61746269d91e2f2beca6a554a13163db5043f73b92c451e15ddd",
+  "summary": "Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. It answers questions about how to use suggestions, clipboard and web search sources, and about responsible AI, limits, data handling and review practices.",
+  "overview": "Autofill with Copilot fills in blank editable fields on card and document pages. It suggests values based on page context, clipboard content, or web search. Users review each suggestion and can accept or discard it before saving. The pages refer to update 26.4 / version 26.4.\n\nThe section has two pages. \"Autofill fields with Copilot (preview)\" is the how-to page. It covers the Copilot icon on fields, auto paste from clipboard, web search suggestions, managing suggestions, keyboard shortcuts and clipboard access control. \"Responsible AI FAQ for Autofill (preview)\" explains capabilities, evaluation methodology, limitations, data residency, security and best practices for reviewing suggestions.\n\nStart with the usage page to learn how the feature works. Then read the FAQ before enabling it for users, especially if clipboard access or web search (Bing Search) matters for your data policies.",
   "key_points": [
-    "Autofill suggests values for editable blank fields on card and document pages.",
-    "Suggestions can come from business data, AI, or web searches (Bing).",
-    "Users stay in control: accept or discard individual suggestions, or use Keep all to accept them in one step.",
-    "Auto paste can generate suggestions from clipboard content.",
-    "Suggestion details and feedback options are available, and FastTabs are supported.",
-    "The how-to page mentions update 26.4 and update 29; the FAQ refers to version 26.4.",
-    "The Responsible AI FAQ covers limitations, data residency, security, content filtering, and review best practices.",
-    "The feature is in preview."
+    "Autofill suggests values for blank editable fields on card and document pages.",
+    "Suggestions can come from page context, clipboard content, or web search.",
+    "Users can accept or discard suggestions individually before saving.",
+    "Auto paste from clipboard is supported, with clipboard access control.",
+    "Keyboard shortcuts are available for working with suggestions.",
+    "The feature is in preview and the pages reference update/version 26.4.",
+    "The Responsible AI FAQ covers evaluation, limitations, data residency, security and content filtering.",
+    "The FAQ advises reviewing suggestions before saving them."
   ],
   "members_used": 2,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-02T01:08:37.402Z",
+  "at": "2026-12-12T01:08:24.114Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.010027
+    "cost_usd": 0.009964999999999998
   }
 }

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,13 +204,13 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
+    - video/9zQZHfXK-PQ
     - video/aNRzlbxVPWE
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
     - video/MNwTt06ZxwY
     - video/moPzf04Mwlc
     - video/nbGw2g3KMXI
-    - video/nMiLzdfidos
     - video/nPF84Ufkn4k
     - video/V4zCPAsYi_Y
     - video/Vq9Nk6_uxmQ
@@ -222,11 +222,11 @@ links:
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
-    - post/demiliani-com/12644
-    - post/demiliani-com/13470
-    - post/demiliani-com/17741
-    - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
+    - post/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af
     - post/kauffmann-nl/8436
+    - post/thinkaboutit-be/8170
+    - post/thinkaboutit-be/8359
+    - post/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c
     - post/yzhums-com/70502
     - post/yzhums-com/74431
   guidelines: []
@@ -241,7 +241,12 @@ links:
     - change/bcapps/14623
     - change/bcapps/14651
     - change/bcapps/14695
+    - change/bcapps/14723
     - change/bcapps/14848
+    - change/bcapps/15015
+    - change/bcapps/15101
+    - change/bcapps/15140
+    - change/bcapps/15145
     - change/bcapps/8967
     - change/bcapps/9359
     - change/bcapps/9910
@@ -331,7 +336,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
 - [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Support Markdown files in Business Skills import with YAML frontmatter parsing"
+- [#14723 Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views](../../../changes/bcapps/14723.md) (code change): "Sales Order Agent now checks AI quota using Daybreak"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Agent evaluation tests showed 42 of 42 task stalls eliminated"
+- [#15015 [Expense Agent] Card line lost-receipt declaration and receipt requirement check API](../../../changes/bcapps/15015.md) (code change): "New APIs and capabilities added to the Expense Agent"
+- [#15101 removing PA-adhoc assigning of permissionsets](../../../changes/bcapps/15101.md) (code change): "Agent system module now handles permission set assignment at creation based on metadata"
+- [#15140 [SOA] Add Business Skills customization guide](../../../changes/bcapps/15140.md) (code change): "A customization guide resource was added to the Sales Order Agent app"
+- [#15145 PA V2 fixes to some failure modes](../../../changes/bcapps/15145.md) (code change): "Payables Agent V2 fixes agent confusion about external document numbers"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4"
@@ -346,24 +356,24 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "create, configure, and register agents programmatically in Business Central using AL"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "compares agents built directly in Business Central with those created in Copilot Studio"
-- [Dynamics 365 Business Central: debugging agent sessions.](../../../posts/demiliani-com/12644.md) (community post): "debug agent sessions directly from Visual Studio Code"
-- [Creating MCP servers for Dynamics 365 Business Central with Azure Logic Apps.](../../../posts/demiliani-com/13470.md) (community post): "creating AI-powered agent tools for Dynamics 365 Business Central through low-code workflows"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC need tools to access data and take actions"
-- [Can an AI model be brainwashed?](../../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "A compromised agent in Business Central could change vendor bank accounts, approve invoices without matching purchase order"
-- [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
-- [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "users build custom AI agents that turn natural language goals into actions"
+- [The future of the Web Client](../../../posts/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af.md) (community post): "automation, agents, and small apps take over repetitive and focused work"
+- [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code by exporting the agent XML"
+- [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../../../posts/thinkaboutit-be/8170.md) (community post): "Plan is now a proper role that reads workspace context, creates structured implementation plans"
+- [Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric](../../../posts/thinkaboutit-be/8359.md) (community post): "agentic AL development is shifting from code generation to managing development workflows"
+- [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](../../../posts/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c.md) (community post): "AI and agents were the top community topic in every quarter"
+- [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
+- [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "AI agents with specification context; Agent framework"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../videos/aNRzlbxVPWE.md) (video): "Getting Started With Agent Testing: How to Write Agent Evals in AL"
-- [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "AI Development Toolkit; agent development and design"
+- [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Agent development and design; BC AI Resources authentication simplified"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "agents; agent configuration; permissions; profiles; instructions"
 - [What's New: How To Create Agents in Business Central](../../../videos/moPzf04Mwlc.md) (video): "How To Create Agents in Business Central; agent creation; no-code configuration"
-- [20260713 - From Zero to Agent Building agents in Business Central](../../../videos/nbGw2g3KMXI.md) (video): "agents; custom agents; agent building; sandbox environment"
-- [What's New: AL Language (2026 release wave 1)](../../../videos/nMiLzdfidos.md) (video): "AL tools for GitHub Copilot in VS Code; Automatic diagnostic fixing with Copilot"
+- [20260713 - From Zero to Agent Building agents in Business Central](../../../videos/nbGw2g3KMXI.md) (video): "From Zero to Agent Building agents in Business Central; Sales order agent; Payables agent; Expense agent; Custom agent creation"
 - [Business Central Under the Hood episode 13: Inside the Agent Runtime](../../../videos/nPF84Ufkn4k.md) (video): "agent runtime; task execution engine; agent memory; grounding; hallucination prevention"
 - [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; yaml configuration"
-- [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Custom agents; agent instructions; agent profiles; permissions; prompt engineering"
+- [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Building Agents in Business Central; custom agents; agent instructions; agent profiles"
 - [What's New: Business Central Agent Instruction History](../../../videos/WFAZLsUTk20.md) (video): "agent instruction history; autosave; version control; instruction playground; download instructions"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

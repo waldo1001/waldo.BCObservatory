@@ -1,24 +1,28 @@
 {
   "week": "2026-W50",
-  "input_hash": "cfeed96cb10e2a52c3f54d39760e1fcab7c2c0a51feb86fbe7de4b9a6036886d",
-  "text": "Most of the week's 71 pull requests changed behaviour, and none were marked breaking. The largest group was fixes in supply chain and manufacturing: #14994 and #14981 stop duplicate reservation entry errors on consumption journal item tracking, #14701 fixes warehouse picks that fail with non-default shipment bins, #14811 fixes routing line scheduling with queue time, and #14803 and #14677 correct cost adjustment and revaluation. Subcontracting got several fixes, including #14918 and #14991 for Create Return. Localization and e-document work followed. #13733 and #13737 add the original invoice reference to XRechnung and ZUGFeRD credit memos, #15041 stops item name truncation, and #14860 adds Danish SAF-T 2.1. #14826 backports Norwegian SAF-T 1.4 to 29.x. Finance fixes include #14644 for prepayment posting groups and #14791 for leap-year proration. #14818 and #15137 change when IC Partner indexes are managed. Agent work covered Expense Agent (#14734, #14817, #14915, which marks unused setup settings pending obsolete) and Sales Order Agent quota checks (#14723). #14936 simplifies MCP billing messaging and #15161 adds GPT-6 deployment getters. In AL-Go, #2500 moves the default BCQuality content to v1.11. BCQuality gained review guidance in #294 to #299. #10801 makes Extend Contract parameter procedures non-internal.",
-  "changes": 71,
+  "input_hash": "34b3b56b07787e634262c7d48fd380f361126ceae27cb6c9300e3f830c120cef",
+  "text": "Most of the week's 80 pull requests changed behaviour, mainly through fixes. In posting and inventory, #15116 makes VAT settlement update analysis views set to Update on Posting, #14644 corrects the posting group on prepayment deduction lines, #14755 stops VAT being added twice in Spanish allocation accounts, and #15115 lets items with unadjusted costs be deleted. Manufacturing and subcontracting got #14811, #14994, #14981, #14918 and #14897. In e-documents, #13733 and #13737 add the original invoice reference to XRechnung and ZUGFeRD credit memos, and #15041 stops XRechnung cutting item names to 40 characters. For SAF-T, #14860 adds Danish format 2.1 and #14826 backports Norwegian 1.4 to version 29. The Expense Agent had the most activity: #14409 adds interim approvers, #15015 adds lost-receipt and receipt-check APIs, #14946 gives clearer registration errors, and #14984 and #14915 retire unused setup fields. Other agent and Copilot work includes #15100, which renames the Chat capability, #15161 (GPT-6 deployment getters), #14723 (Sales Order Agent quota checks) and #15145 (Payables Agent V2 fixes). #14818 and #15137 limit IC Partner index changes. In AL-Go, #2503 skips warning comparison when no baseline build exists, and #2500 moves the default BCQuality content to v1.11. Duplicate AU, IS and GB layer files were removed in #12702, #12714 and #12712.",
+  "changes": 80,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.072606,
-  "at": "2026-12-11T00:15:48.880Z",
+  "cost_usd": 0.081346,
+  "at": "2026-12-12T00:15:19.223Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-11T01:06:58.417Z",
-    "verdict": "approve",
+    "at": "2026-12-12T01:07:24.944Z",
+    "verdict": "fix",
     "issues": [
-      "Minor: #15041 is specific to XRechnung export (item names were cut to 40 characters); the paragraph could say so for clarity.",
-      "Minor: #14644 is specifically about the Gen. Prod. Posting Group on the prepayment deduction line of final sales invoices; 'prepayment posting groups' is a slight simplification.",
-      "Minor: #294 and #298 are described as AL development guidance rather than strictly review guidance, but grouping #294 to #299 as review guidance is reasonable."
+      "#14860 and #14826 are SAF-T audit file exports, not e-documents; they now have their own sentence.",
+      "#14826 copies the existing Norwegian SAF-T 1.4 export back to version 29 (BC29). It does not add a new Norwegian version, so 'add SAF-T versions for Norway' overstated it.",
+      "#15041 only changes the XRechnung export; the text now says so.",
+      "#15161, #14723 and #15145 were listed with no description; each now says briefly what it did.",
+      "Everything else checks out: every number is one of the week's, the claim that most changed behaviour holds (70 of 80), and no break is claimed, which matches the flags."
     ],
-    "input_hash": "cfeed96cb10e2a52c3f54d39760e1fcab7c2c0a51feb86fbe7de4b9a6036886d",
-    "cost_usd": 0.18130400000000002,
-    "applied": [],
+    "input_hash": "34b3b56b07787e634262c7d48fd380f361126ceae27cb6c9300e3f830c120cef",
+    "cost_usd": 0.24072,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }

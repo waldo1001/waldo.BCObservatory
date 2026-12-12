@@ -2,7 +2,7 @@
 id: source/al-go-prs
 type: source
 title: microsoft/AL-Go pull requests
-summary: "microsoft/AL-Go pull requests: 50 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot."
+summary: "microsoft/AL-Go pull requests: 53 code changes in the knowledge base, 2026-07-10 to 2026-12-11, mostly about platform, development, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: f56e38efa7eaf7104aa4e7d424a51b01184286f4989f7604c5d69ca4a8e2a7a7
+  input_hash: 294a9ede2568a9916089a9af049bc9c072415a6b51744cab5206f77b5b01b0b5
 evidence:
   - kind: code
     url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
@@ -85,30 +85,33 @@ links:
     - change/al-go/2483
     - change/al-go/2500
     - change/al-go/2492
+    - change/al-go/2273
+    - change/al-go/2451
+    - change/al-go/2503
 source_id: al-go-prs
 kind: github-pr
 url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 50
+item_count: 53
 footprint:
   systems:
     - id: platform
-      weight: 73
+      weight: 75
     - id: development
-      weight: 49
+      weight: 55
     - id: copilot
       weight: 4
     - id: integration
       weight: 2
   topics:
     - id: main
-      weight: 50
+      weight: 53
     - id: fix
-      weight: 32
+      weight: 34
     - id: feature
-      weight: 14
+      weight: 15
     - id: other
       weight: 3
     - id: refactor
@@ -116,12 +119,12 @@ footprint:
   objects: []
   features: []
 first_item: "2026-07-10"
-last_item: "2026-12-09"
+last_item: "2026-12-11"
 ---
 
 # microsoft/AL-Go pull requests
 
-> microsoft/AL-Go pull requests: 50 code changes in the knowledge base, 2026-07-10 to 2026-12-09, mostly about platform, development, copilot.
+> microsoft/AL-Go pull requests: 53 code changes in the knowledge base, 2026-07-10 to 2026-12-11, mostly about platform, development, copilot.
 
 [https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -129,9 +132,9 @@ last_item: "2026-12-09"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| platform (73) | main (50) |  |
-| development (49) | fix (32) |  |
-| copilot (4) | feature (14) |  |
+| platform (75) | main (53) |  |
+| development (55) | fix (34) |  |
+| copilot (4) | feature (15) |  |
 | integration (2) | other (3) |  |
 |  | refactor (1) |  |
 
@@ -140,10 +143,13 @@ last_item: "2026-12-09"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************************** 26
-- 2026-Q4: ************************ 24
+- 2026-Q4: *************************** 27
 
 ## Most recent
 
+- [#2503 Skip PR warning comparison when no baseline build exists](../changes/al-go/2503.md) (2026-12-11)
+- [#2451 Add missing settings to JSON schema](../changes/al-go/2451.md) (2026-12-09)
+- [#2273 Improve file handling in Update AL-Go System Files](../changes/al-go/2273.md) (2026-12-09)
 - [#2492 Update signing tool and log its exit code](../changes/al-go/2492.md) (2026-12-09)
 - [#2500 Update default BCQuality content to v1.11](../changes/al-go/2500.md) (2026-12-09)
 - [#2483 Isolate build resources and cleanup on shared Docker hosts](../changes/al-go/2483.md) (2026-12-09)
@@ -161,8 +167,5 @@ Items per quarter, oldest first:
 - [#2427 Add opt-in setting to skip draft PR builds](../changes/al-go/2427.md) (2026-11-06)
 - [#2343 RunTests action](../changes/al-go/2343.md) (2026-10-27)
 - [#2293 Add support for protectedSettings to override lower priority settings](../changes/al-go/2293.md) (2026-10-23)
-- [#2407 Enable AL-Go for GitHub on GitHub Enterprise Cloud with data residency](../changes/al-go/2407.md) (2026-10-22)
-- [#2413 Only enable automatic Copilot review triggers when opted in](../changes/al-go/2413.md) (2026-10-20)
-- [#2402 Move Copilot review engine into AL-Go](../changes/al-go/2402.md) (2026-10-20)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

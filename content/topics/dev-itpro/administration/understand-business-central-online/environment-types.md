@@ -2,21 +2,21 @@
 id: topic/dev-itpro/administration/understand-business-central-online/environment-types
 type: topic
 title: Environment types
-summary: "Environment types in Business Central online: production, sandbox, preview, test and demo environments. It answers questions about which environment to use, how to create trials or partner sandboxes, how to preview major updates, and how quotas apply."
+summary: "Environment types in Business Central online: production, sandbox, preview, test and demo environments. It answers questions about which environment to use, how to prepare for major updates, how to create trial or partner test environments, and how quotas apply."
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:22:21.770Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 8245c44315487475348d91410d04efb1be2bdc3e9f8b4cebd6f62adc6bde7f81
+  input_hash: 951c897ed0d44aec8c568fdfa35921281c250905e02ffe7c494d3bd772209d8d
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment-extend-enhancements
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments
     title: Prepare for Major Updates with Preview Environments
-    date: "2025-11-26"
+    date: "2026-12-10"
     commit: null
     t: null
     quote: null
@@ -110,28 +110,27 @@ narrative: generated
 
 # Environment types
 
-> Environment types in Business Central online: production, sandbox, preview, test and demo environments. It answers questions about which environment to use, how to create trials or partner sandboxes, how to preview major updates, and how quotas apply.
+> Environment types in Business Central online: production, sandbox, preview, test and demo environments. It answers questions about which environment to use, how to prepare for major updates, how to create trial or partner test environments, and how quotas apply.
 
-Path: [Administration](../../administration.md) > [Understand Business Central online](../understand-business-central-online.md) > Environment types · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Administration](../../administration.md) > [Understand Business Central online](../understand-business-central-online.md) > Environment types · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section describes the kinds of environments you can run in Business Central online and what each is for. Production and sandbox environments are the core pair, and the sandbox page covers partner sandboxes for lower-cost nonproduction use, with full premium functionality and storage and environment quotas that depend on licenses.
+Business Central online offers several kinds of environments for different purposes. Production and sandbox environments are the core types. Partner sandboxes give a cost-effective option for nonproduction scenarios and include full premium functionality. Environment and storage quotas depend on the licenses.
 
-Other pages cover specific purposes. Preview environments let you test major updates before release by creating or updating a sandbox to a preview version, during public preview or early access preview. The test environments page explains 30-day trials created via Partner Center and dedicated environments for resellers and partners who test or demonstrate functionality.
+Preview environments are sandbox environments on preview versions, marked (Preview) in the admin center. They let you review new features, validate extensions and prepare for major updates during the public preview (March/September) or early access preview periods. Test environments can be created as 30-day trials through Partner Center, or as dedicated environments for resellers and partners who test or demonstrate functionality.
 
-The Demo environments subtopic goes further on demos. It compares an MDX demo environment, a prospect trial and a sandbox, and explains setup and enhancements such as Contoso Coffee demo data, connectivity apps, and Sales and Field Service integrations. Start with Production and Sandbox Environments, then go to the page that matches your goal.
+Start with the Production and Sandbox Environments page to understand the basic types and quotas. Then use the preview and test environment pages for update readiness and trials. The Demo environments subtopic helps you choose between an MDX demo environment, a prospect trial and a sandbox, and covers setup and enhancements.
 
 ## Key points
 
-- Production and sandbox environments serve different uses in Business Central online.
+- Production and sandbox are the main online environment types, with environment and storage quotas based on licenses.
 - Partner sandboxes offer a cost-effective option for nonproduction scenarios with full premium functionality.
-- Storage quota and environment quota are based on licenses.
-- Preview environments test major updates before release, in public preview or early access preview periods.
-- A preview is made by creating a sandbox or updating an existing one to a preview version, and feedback can be submitted.
-- Test environments can be 30-day trials created via Partner Center, or dedicated environments for resellers and partners.
-- Demo environments subtopic compares an MDX demo environment, a prospect trial and a sandbox.
-- Demo enhancements include Contoso Coffee demo data, connectivity apps, and Sales and Field Service integrations.
+- Preview environments are sandboxes on preview versions, marked (Preview) in the admin center.
+- Preview periods include public preview (March/September) and early access preview, used to test new features and validate extensions before the April and October major versions.
+- Preview environments support automatic updates, environment transfer and feedback submission.
+- Test environments can be 30-day trials created via Partner Center, or dedicated partner environments for testing and demos.
+- The Demo environments subtopic compares MDX demo environments, prospect trials and sandboxes, and covers Contoso Coffee demo data, connectivity apps, and Sales and Field Service integrations.
 
 ## Subtopics
 
@@ -139,15 +138,15 @@ The Demo environments subtopic goes further on demos. It compares an MDX demo en
 
 ## More Learn pages
 
-- [Prepare for Major Updates with Preview Environments](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments): Learn how to use preview sandboxes to help prepare for the next major update of Business Central online.
-  - Preview environments are sandbox environments created on or updated to a preview version of Business Central.
-  - Status: Public preview runs in March and September before major updates, with environments deleted 30 days after GA.
-  - Status: Early access preview coincides with update period; only Partner Sandbox license tenants can participate.
-  - Limit: Early access preview environments auto-update every Sunday to latest build; failed updates result in auto-deletion.
-  - During early access preview, environments can only transfer to another tenant with Partner Sandbox license.
-  - Limit: Preview environments cannot be updated to a different version; data must be exported before preview period ends.
-  - Sandbox copies of production enable testing new functionality with existing data, setup, and customizations.
-  - Testing extensions in preview sandbox verifies compatibility and functionality before major version release.
+- [Prepare for Major Updates with Preview Environments](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments): Learn how to use Business Central preview sandboxes to test upcoming features and prepare for major updates, including early access update risks.
+  - Status: Public preview runs in March and September each year, the months before a major update release.
+  - Preview environments are sandbox environments running a preview version of Business Central before general availability.
+  - Step: To create a new preview environment, use the admin center, select sandbox type, choose a version marked (Preview), and confirm.
+  - Step: To update an existing sandbox to preview, schedule an update on a sandbox and select a version marked (Preview) as target.
+  - Prerequisite: Only Partner Sandbox license tenants can create environments during early access preview periods.
+  - Limit: Early access preview only supports DE, GB, and US localizations.
+  - Early access preview environments auto-update every Sunday with the latest build; you cannot manage or reschedule this.
+  - Export any data, setup, and customizations before the preview period ends, as preview environments are deleted 30 days after general availability.
 - [Preparing test environments of Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/test-environment): Get an overview of your options for deploying test environments for Dynamics 365 Business Central for performance testing.
   - Partners can create test environments for testing or pre-sales demonstrations.
   - Test environments based on free 30-day trials require CSP access in Partner Center.

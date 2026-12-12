@@ -2,7 +2,7 @@
 id: app/saftmodificationdk
 type: app
 title: SAFTModificationDK
-summary: "SAFTModificationDK (Microsoft.Finance): 23 objects in BC29-30 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 enum extensions, ...); no Learn hub documents its objects yet."
+summary: "SAFTModificationDK (Microsoft.Finance): 25 objects in BC29-30 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 page extensions, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-12T01:00:57.473Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 193a459369334d824aac5c6e740b8f1b777cfdb0c6c8c34a0eca5e431cf21f93
+  input_hash: 9eecee56200b33e56ddf320764801c5730c894309d395df07fec39d6753eb7c3
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SAFTModificationDK/app
@@ -31,9 +31,11 @@ links:
   learn: []
   objects:
     - object/table/13687
+    - object/tableextension/13687
     - object/page/13687
     - object/page/13688
     - object/pageextension/13687
+    - object/pageextension/13688
     - object/codeunit/13687
     - object/codeunit/13688
     - object/codeunit/13689
@@ -65,15 +67,16 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 23
+  objects: 25
   by_type:
     codeunit: 8
     permissionsetextension: 6
     permissionset: 3
     page: 2
+    pageextension: 2
     enumextension: 2
     table: 1
-    pageextension: 1
+    tableextension: 1
   hubs: 0
   videos: 0
   posts: 0
@@ -81,19 +84,25 @@ counts:
 
 # SAFTModificationDK
 
-> SAFTModificationDK (Microsoft.Finance): 23 objects in BC29-30 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 enum extensions, ...); no Learn hub documents its objects yet.
+> SAFTModificationDK (Microsoft.Finance): 25 objects in BC29-30 (8 codeunits, 6 permission set extensions, 3 permission sets, 2 pages, 2 page extensions, ...); no Learn hub documents its objects yet.
 
 First-party app · folder `src/Apps/W1/SAFTModificationDK/app` · namespace `Microsoft.Finance` · BC29-30 · system finance · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
-23 objects, by type.
+25 objects, by type.
 
 ### Tables (1)
 
 | Id | Name | Caption |
 |---|---|---|
 | 13687 | [Imported SAF-T File DK](../objects/table/13687.md) |  |
+
+### Table extensions (1)
+
+| Id | Name | Caption |
+|---|---|---|
+| 13687 | [Audit File Export Setup DK](../objects/tableextension/13687.md) |  |
 
 ### Pages (2)
 
@@ -102,11 +111,12 @@ First-party app · folder `src/Apps/W1/SAFTModificationDK/app` · namespace `Mic
 | 13687 | [RB Accounting File](../objects/page/13687.md) |  |
 | 13688 | [Imported SAF-T Files DK](../objects/page/13688.md) | Import SAF-T Files |
 
-### Page extensions (1)
+### Page extensions (2)
 
 | Id | Name | Caption |
 |---|---|---|
 | 13687 | [Audit File Export Docs. DK](../objects/pageextension/13687.md) |  |
+| 13688 | [Audit File Export Setup DK](../objects/pageextension/13688.md) |  |
 
 ### Codeunits (8)
 

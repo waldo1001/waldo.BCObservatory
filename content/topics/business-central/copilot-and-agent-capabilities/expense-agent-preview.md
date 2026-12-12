@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.975Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -176,11 +176,12 @@ links:
     - change/bcapps/14598
     - change/bcapps/14706
     - change/bcapps/14739
-    - change/bcapps/14802
     - change/bcapps/14804
     - change/bcapps/14810
+    - change/bcapps/14817
     - change/bcapps/14840
-    - change/bcapps/14915
+    - change/bcapps/15021
+    - change/bcapps/15105
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -289,11 +290,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
 - [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "clarified that evaluation processing is subject to change"
 - [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "Payables Agent now supports data query tools and benefits from refined"
-- [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../../changes/bcapps/14802.md) (code change): "Concurrent expense API requests no longer cause blocking on Expense Rule Violation table"
 - [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../changes/bcapps/14804.md) (code change): "Expense Agent setup wizard page since the agent is now generally available"
 - [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../changes/bcapps/14810.md) (code change): "Expense Agent now allows missing receipt numbers for expenses below"
+- [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../changes/bcapps/14817.md) (code change): "Expense Agent corporate cards now support provider-specific identification"
 - [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "Part of the Expense Agent app on BC29"
-- [#14915 [Main] - Bug 661937: Deprecate unused Expense Agent setup settings](../../../changes/bcapps/14915.md) (code change): "Unused prepayment, cash advance, and transaction grouping settings in Expense Agent Setup"
+- [#15021 [Expense Agent] Do not reuse an agent without access to the current company](../../../changes/bcapps/15021.md) (code change): "Expense Agent setup now validates company access when reusing an existing agent"
+- [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Terminology in the Expense Agent has been updated to use 'Lost Receipt'"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
 - [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"

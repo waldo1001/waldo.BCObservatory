@@ -4,7 +4,7 @@
   "title": "Add missing settings to JSON schema",
   "repo": "microsoft/AL-Go",
   "systems_joined": [],
-  "summary": "The AL-Go JSON schema now includes definitions for previously undocumented settings such as analyzer flags, CI/CD branch filters, trusted NuGet feeds, conditional settings, and workflow scheduling and concurrency options.",
+  "summary": "The AL-Go settings JSON schema now defines settings that were documented but missing from it: analyzer flags, CI/CD branch filters, BcContainerHelper version, trusted NuGet feeds, conditional settings, workflow schedule and workflow concurrency.",
   "key_points": [
     "Schema coverage for analyzer flags and CI/CD branch filters",
     "Definitions added for BcContainerHelper version and trusted NuGet feeds",
@@ -12,7 +12,7 @@
     "Settings were documented but absent from JSON schema",
     "No new tests or telemetry added"
   ],
-  "change_kind": "refactor",
+  "change_kind": "fix",
   "behavior_change": false,
   "breaking": false,
   "obsoletions": [],

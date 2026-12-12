@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:27.474Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -135,18 +135,15 @@ links:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central/test-copilot-capability-in-al
   localizations: []
   videos:
-    - video/7SSNcUMFtCw
     - video/jdevJbGgB-k
     - video/lNASlydCidI
     - video/NE7NIjpkX3c
-    - video/qP0id91bIlA
     - video/UgagVZVKCso
     - video/ytYKvn2MiGs
   posts:
     - post/aardvarklabs-blog/1816
     - post/aardvarklabs-blog/2759
     - post/thinkaboutit-be/8204
-    - post/yzhums-com/67462
   guidelines: []
   changes:
     - change/bcquality/229
@@ -162,8 +159,8 @@ children:
 coverage:
   learn: 15
   code: 0
-  video: 7
-  blog: 4
+  video: 5
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 2ff560236f34656dcd4015f51cfddab4d5ae4484d1dfe47d2ddcd8d76f8788c0
@@ -212,13 +209,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Creating Data Driven Text with AI in Business Central](../../../../posts/aardvarklabs-blog/1816.md) (community post): "build a Copilot in Business Central that generates personalized reminder text for overdue customer balances"
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../../posts/aardvarklabs-blog/2759.md) (community post): "implementing a Copilot prompt dialog that generates formatted HTML summaries"
 - [Quick Tip: What’s in Business Central Update 28.5?](../../../../posts/thinkaboutit-be/8204.md) (community post): "Developers can now build Copilot extensions using Microsoft-managed Azure OpenAI resources"
-- [Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)](../../../../posts/yzhums-com/67462.md) (community post): "Developers must manually set the billing type when registering capabilities"
-- [What's New: Business Central AI Resources (2025 release wave 1)](../../../../videos/7SSNcUMFtCw.md) (video): "System prompts for AI safety; Model deprecation notifications via telemetry; Azure OpenAI Deployments"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../../videos/jdevJbGgB-k.md) (video): "Few-shot learning prompting technique; Chain of Thought prompting; Function calling"
-- [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../../videos/lNASlydCidI.md) (video): "Prompt Dialogue Page Type; Azure OpenAI Text Completion"
-- [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../../videos/NE7NIjpkX3c.md) (video): "Copilot Extension Cloud Deployment; Function Calling for Copilot"
-- [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../../videos/qP0id91bIlA.md) (video): "Designing Generative AI Experiences copilot; prompt dialogue; unstructured input"
+- [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../../videos/lNASlydCidI.md) (video): "Azure OpenAI Text Completion; Azure OpenAI Chat Completions; Embeddings with Azure OpenAI"
+- [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../../videos/NE7NIjpkX3c.md) (video): "copilot extension; prompt engineering; function calling; Copilot Extensions"
 - [Business Central Partner Learnings from the Red Carpet Copilot Program](../../../../videos/UgagVZVKCso.md) (video): "copilot development; prompt engineering; testing and validation"
-- [What's New: Extending Copilot Using AL Code (2024 Release Wave 1)](../../../../videos/ytYKvn2MiGs.md) (video): "Extending Copilot Using AL Code (2024 Release Wave 1)"
+- [What's New: Extending Copilot Using AL Code (2024 Release Wave 1)](../../../../videos/ytYKvn2MiGs.md) (video): "Extending Copilot Using AL Code; function calling; copilot actions"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

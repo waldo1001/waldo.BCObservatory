@@ -5,16 +5,16 @@
   "source": "yzhums-com",
   "published_at": "2026-04-28T01:50:30.000Z",
   "words": 683,
-  "summary": "The standard Sent Emails page in Business Central does not display the 'Sent To' field, only sender information. This post explains how to extend the page using AL to add the missing 'Sent To' field by leveraging the Email Message codeunit and RecordRef to retrieve recipient information from the internal Sent Email table.",
+  "summary": "The standard Sent Emails page (8883) shows who sent an email but not who received it, and the Sent Email table has no recipient field. Most of its fields are Internal, and so is the Email Message Impl. codeunit. The post's workaround is a page extension that reads the Message Id with RecordRef, loads the message through the public Email Message codeunit, and calls GetRecipients to show the To addresses. A table extension field can be added if you need to filter on them.",
   "key_points": [
-    "The Sent Emails page (8883) lacks a 'Sent To' field even though the data exists in the Sent Email table",
-    "The Sent Email table uses Internal access properties, requiring workarounds to access the data",
-    "Use codeunit 8904 'Email Message' with its GetRecipients method to retrieve recipient information",
-    "A page extension can display recipients as a computed field or add a real field to the Sent Email table for filtering"
+    "Sent Emails uses a temporary source table, and table 8889 Sent Email has no Sent To field; every field except Id is Internal.",
+    "The standard Email Viewer page gets recipients through Email Message Impl., which is Internal and so cannot be called from an extension.",
+    "Codeunit 8904 Email Message exposes Get and GetRecipients, which can stand in for the internal codeunit.",
+    "RecordRef and FieldRef can read the internal Message Id field so the message can be loaded and its To recipients joined into one text value.",
+    "If you need to filter, add a real field with a table extension on Sent Email instead of using a page variable."
   ],
   "systems": [
     "integration",
-    "administration",
     "development"
   ],
   "topics": [

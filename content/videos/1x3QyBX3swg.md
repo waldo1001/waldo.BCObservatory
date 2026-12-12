@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:18:14.341Z"
   flags: []
 generated:
-  at: "2026-11-15T00:44:19.225Z"
+  at: "2026-12-12T01:03:32.482Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -96,9 +96,7 @@ links:
     - object/table/405
     - object/table/5802
   features:
-    - feature/573314
     - feature/573315
-    - feature/573332
   topics: []
   localizations: []
   videos: []
@@ -232,12 +230,10 @@ features:
     verified: false
     status_source: video
   - name: Per-Company Index Management
-    status: ga
+    status: unclear
     t: 353
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573314"
+    status_source: video
   - name: Index Usage Statistics
     status: unclear
     t: 774
@@ -321,12 +317,10 @@ features:
     roadmap_ids:
       - "573315"
   - name: Index management upgrade performance impact
-    status: ga
+    status: unclear
     t: 1887
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573332"
+    status_source: video
   - name: Indexes list part page
     status: unclear
     t: 1990
@@ -425,7 +419,7 @@ The talk also covers usage statistics (seek, scan, lookup, update counts since t
 |---|---|---|---|
 | Index Management Page | status not stated, demoed | [2:04](https://www.youtube.com/watch?v=1x3QyBX3swg&t=124s) |  |
 | Enable/Disable Indexes | status not stated, demoed | [4:16](https://www.youtube.com/watch?v=1x3QyBX3swg&t=256s) |  |
-| Per-Company Index Management | generally available (roadmap [AL developers can turn indexes on/off in AL code.](../features/573314.md)), demoed | [5:53](https://www.youtube.com/watch?v=1x3QyBX3swg&t=353s) |  |
+| Per-Company Index Management | status not stated, demoed | [5:53](https://www.youtube.com/watch?v=1x3QyBX3swg&t=353s) |  |
 | Index Usage Statistics | status not stated, demoed | [12:54](https://www.youtube.com/watch?v=1x3QyBX3swg&t=774s) |  |
 | Index Storage Information on Table Information Page | status not stated | [2:04](https://www.youtube.com/watch?v=1x3QyBX3swg&t=124s) |  |
 | Index storage metrics | status not stated, demoed | [15:39](https://www.youtube.com/watch?v=1x3QyBX3swg&t=939s) |  |
@@ -442,7 +436,7 @@ The talk also covers usage statistics (seek, scan, lookup, update counts since t
 | DAMS re-index stats table | status not stated | [25:34](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1534s) |  |
 | Automatic Database Tuning Advisor | status not stated | [26:02](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1562s) |  |
 | Extension fields merging to base tables in version 29 | generally available (roadmap [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md)), demoed | [29:39](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1779s) | "we actually have it out in the early access preview now. We're merging back the extension fields into the base table." ([30:02](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1802s)) |
-| Index management upgrade performance impact | generally available (roadmap [Faster data loading with improved data model for table extensions](../features/573332.md)) | [31:27](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1887s) |  |
+| Index management upgrade performance impact | status not stated | [31:27](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1887s) |  |
 | Indexes list part page | status not stated, demoed | [33:10](https://www.youtube.com/watch?v=1x3QyBX3swg&t=1990s) |  |
 | Record length validation in version 28 | status not stated | [34:43](https://www.youtube.com/watch?v=1x3QyBX3swg&t=2083s) |  |
 | Index maintenance window scheduling | status not stated | [35:53](https://www.youtube.com/watch?v=1x3QyBX3swg&t=2153s) |  |

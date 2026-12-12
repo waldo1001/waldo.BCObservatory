@@ -2,20 +2,20 @@
 id: topic/business-central/business-functionality
 type: topic
 title: Business functionality
-summary: "Business functionality in Business Central covers the business processes the product supports: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability, Shopify, local country features, setup and design details. It helps an agent route how-to, setup and how-it-works questions to the right area."
+summary: "Business functionality in Business Central is the top-level section for what the product does by business area: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability and more. It also covers local functionality, setup and design details. It answers where to find how-to, setup and how-it-works guidance for a given process."
 tier: official
 language: en
 review:
   state: reviewed
   by: opus
-  at: "2026-12-10T01:08:27.524Z"
+  at: "2026-12-12T01:08:55.830Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 10edb719261fd110e42ab92e081c5e4d8a142cfe7c769492ef92dee9aea925ac
+  input_hash: cf85f9c6d1995f92a69cac7ad7529d5dad56815d005474963fb06626b31d2e83
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-abc-analysis
@@ -277,6 +277,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central
+    title: Adopt Business Central for your existing Shopify business
+    date: "2026-12-10"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/ui-extensions-advance-payments-localization-cz
     title: Advance Payments Localization for Czech (Extension)
     date: "2026-10-08"
@@ -287,13 +294,6 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/ui-extensions-advanced-localization-pack-cz
     title: Advanced Localization Pack for Czech (Extension) [CZ]
     date: "2026-10-08"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/reports/report-4403
-    title: Aged Accounts Payable (Excel Report)
-    date: "2026-11-13"
     commit: null
     t: null
     quote: null
@@ -1934,7 +1934,7 @@ children:
   - topic/business-central/business-functionality/set-up-business-central
   - topic/business-central/business-functionality/design-details
 coverage:
-  learn: 1718
+  learn: 1719
   code: 1577
   video: 0
   blog: 0
@@ -3829,34 +3829,30 @@ bc_forms:
   - 99001560
   - 99001561
   - 99003804
-member_hash: 5b66c84d0ce45627072d1a42cff7b6d2e461d1bef28b4110290cf1ec66dec33a
+member_hash: 79ab30898cd9925f1ff9e5bd230ba04171af2590d00fd012fddc3401847506fe
 narrative: generated
 ---
 
 # Business functionality
 
-> Business functionality in Business Central covers the business processes the product supports: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability, Shopify, local country features, setup and design details. It helps an agent route how-to, setup and how-it-works questions to the right area.
+> Business functionality in Business Central is the top-level section for what the product does by business area: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability and more. It also covers local functionality, setup and design details. It answers where to find how-to, setup and how-it-works guidance for a given process.
 
 Path: Business functionality · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section is the entry point to the functional areas of Business Central. Its own page is an overview that lists what the product supports: finance and payments, sales and quotes, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management.
-
-Each area has its own subtopic. Core trade and accounting areas are Finance (the largest, with 258 pages), Sales, Purchasing and Inventory. Production-related areas are Planning, Assembly management, Manufacturing, Warehouse management and Quality management. Other areas are Project management, Fixed assets, Relationship management, Human resources, Service management, Sustainability management, Expense management (preview), the Shopify connector and Company hub.
-
-Three subtopics work across areas. General business functionality covers shared features such as posting, job queues, workflows and incoming documents. Set up Business Central covers company-wide settings and per-area configuration. Design details explains internal logic such as costing and planning. Local functionality is the largest subtopic (603 pages) and holds country-specific rules. Start with the area that matches the process, then check Set up for configuration and Local functionality for country requirements.
+This section groups the functional areas of Business Central. One overview page lists the supported areas: finance and payments, sales and quotes, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management. Each area has its own subtopic with how-to and setup pages.\n\nThe subtopics fall into a few groups. Core transaction areas are Finance, Sales, Purchasing and Inventory. Operations areas are Project management, Fixed assets, Planning, Assembly management, Manufacturing, Warehouse management, Quality management and Service management. Relationship management covers contacts, segments, opportunities and the Dynamics 365 Sales integration, and Human resources covers employee records and absences. Cross-area features sit in General business functionality, such as posting, job queues, workflows, incoming documents and email. Specialized areas include Sustainability management, Online store with Shopify, Expense management (preview) and Company hub.\n\nFor configuration before use, go to Set up Business Central. For country-specific tax, banking and e-invoicing, go to Local functionality. For how calculations and posting work internally (supply planning, inventory costing, item tracking, dimensions), go to Design details. Start with the overview page, then pick the area that matches your process.
 
 ## Key points
 
-- The overview page lists supported areas: finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service.
-- Finance covers the general ledger, dimensions, currencies, receivables, payables, bank reconciliation, VAT, cost accounting, cash flow, period closing, E-Documents and consolidation.
-- Sales covers the order-to-cash process, and has subtopics for sales analytics and subscription billing. Purchasing covers quotes through returns, approvals and purchasing analytics.
-- Planning (forecasts, MPS and MRP), Assembly management, Manufacturing and Warehouse management cover supply and production processes.
+- Finance is the largest business-process area (258 pages): general ledger, dimensions, currencies, receivables, payables, bank reconciliation, VAT, cost accounting, cash flow, period closing, E-Documents and consolidation. Local functionality is larger overall at 603 pages.
+- Sales covers order-to-cash (quotes, orders, invoices, shipments, returns, prepayments) with subtopics for sales analytics and subscription billing.
+- Purchasing covers quotes, orders, invoices, receipts, returns, approvals and electronic documents, with a purchasing analytics subtopic.
+- Inventory, Planning, Assembly, Manufacturing and Warehouse management cover item setup, tracking, MPS/MRP planning, assembly orders, production orders and warehouse processes.
 - Service management is available only with the Premium experience.
-- Expense management is a preview feature. It covers manual expense submission and the AI-powered Expense Agent.
-- Local functionality covers 22 countries and regions, plus localization strategy and how to submit regulatory alerts.
-- Set up Business Central covers company-wide settings. Design details explains calculation logic for supply planning, inventory costing, item tracking and non-deductible VAT.
+- Quality management uses the Microsoft-published Quality Management extension for automatic, manual and scheduled inspections.
+- Expense management is in preview and includes an AI-powered Expense Agent; the Shopify connector syncs items, inventory, prices, customers, orders and payouts.
+- Local functionality covers 22 countries and regions, and Set up Business Central explains where to configure each area before use.
 
 ## Subtopics
 
@@ -3876,7 +3872,7 @@ Three subtopics work across areas. General business functionality covers shared 
 - [Quality management](business-functionality/quality-management.md) (11 pages)
 - [Service management](business-functionality/service-management.md) (56 pages)
 - [Sustainability management](business-functionality/sustainability-management.md) (37 pages)
-- [Online store with Shopify](business-functionality/online-store-with-shopify.md) (16 pages)
+- [Online store with Shopify](business-functionality/online-store-with-shopify.md) (17 pages)
 - [Expense management (preview)](business-functionality/expense-management-preview.md) (25 pages)
 - [Company hub](business-functionality/company-hub.md) (3 pages)
 - [Local functionality](business-functionality/local-functionality.md) (603 pages)

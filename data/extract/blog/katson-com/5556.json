@@ -28,19 +28,9 @@
     "capability registration",
     "cost management"
   ],
-  "objects": [
-    {
-      "type": "page",
-      "name": "PromptDialog"
-    },
-    {
-      "type": "codeunit",
-      "name": "AOAI Function"
-    }
-  ],
+  "objects": [],
   "features": [
     "AI Development Toolkit",
-    "Copilot Studio integration",
     "Tool Calling",
     "PromptDialog",
     "System.AI module",

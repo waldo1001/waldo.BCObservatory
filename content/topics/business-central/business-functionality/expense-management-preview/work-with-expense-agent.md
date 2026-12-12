@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.048Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,6 +98,9 @@ links:
     - change/bcapps/14295
     - change/bcapps/14335
     - change/bcapps/14344
+    - change/bcapps/14817
+    - change/bcapps/14882
+    - change/bcapps/14946
 learn_toc_path:
   - Business functionality
   - Expense management (preview)
@@ -160,6 +163,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14295 [Main] Expense Management: make core expense business objects public](../../../../changes/bcapps/14295.md) (code change): "Expense Management core business objects are now publicly accessible for extensions"
 - [#14335 [Main] Expense Management: make Expense Management Setup public; keep agent and corporate card surface internal](../../../../changes/bcapps/14335.md) (code change): "Table 6930 Expense Agent Setup, which holds company-wide expense management settings, is now public"
 - [#14344 [SOA] Keep setup buffer current after instruction sync (AB#660003)](../../../../changes/bcapps/14344.md) (code change): "The SOA Setup timestamp helper now saves through the caller's buffer"
+- [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../../changes/bcapps/14817.md) (code change): "enhanced setup flows, sample scenarios, and navigation between providers"
+- [#14882 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../../changes/bcapps/14882.md) (code change): "Affects the Expense Agent setup"
+- [#14946 [Expense Agent] Show actionable errors when ERP registration fails](../../../../changes/bcapps/14946.md) (code change): "environment registration fails, helping admins diagnose permission"
 - [Expense Agent: Finance Controlling (2026 release wave 1)](../../../../videos/54uIhzZq3Os.md) (video): "Expense Agent; Default dimensions on employee records; Billable information on expenses"
 - [Expense Agent: Mileage Allowances (2026 release wave 1)](../../../../videos/Fz8NLByllRc.md) (video): "Automatic mileage rate calculation; Round trip toggle; Mileage rate configuration"
 - [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../../videos/M0IzeLSn7qU.md) (video): "Expense Agent; approval process; audit trail; delegated approvers"

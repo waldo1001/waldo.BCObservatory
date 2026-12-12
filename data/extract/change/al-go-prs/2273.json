@@ -4,10 +4,10 @@
   "title": "Improve file handling in Update AL-Go System Files",
   "repo": "microsoft/AL-Go",
   "systems_joined": [],
-  "summary": "Update AL-Go System Files now reads custom template settings immediately during the same run, includes rules from both custom and original templates, adds destinationName support for file copying, and rejects symlinks and junctions in paths.",
+  "summary": "Update AL-Go System Files now reads the custom template's current settings in the same run. Include and exclude rules are resolved against files in both the custom and the original AL-Go template. The update also adds destinationName to filesToInclude and fails on paths redirected through symlinks or junctions.",
   "key_points": [
     "Custom template settings take effect in the same update run, not waiting for next update",
-    "File selection resolves rules from both custom and original AL-Go templates",
+    "Include and exclude rules match files in both templates, so original-template files missing from the custom template (such as Power Platform workflows) can be propagated",
     "destinationName enables copying files under different names",
     "Destination collisions resolved by keeping first match; custom-template matches prioritized",
     "Symlinks and junctions in paths cause update checks and updates to fail with error"

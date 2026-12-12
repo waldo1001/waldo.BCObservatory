@@ -8,10 +8,10 @@
   ],
   "summary": "Payables Agent V2 fixes agent confusion about external document numbers, sender/receiver identification, and currency symbol defaults.",
   "key_points": [
-    "Updated agent prompt to prevent confusing external PDF document number with purchase invoice number",
-    "Improved extraction prompt to better distinguish receiver and sender information",
-    "Now includes sender display name in extraction when available",
-    "Fixed currency symbol that was defaulting to dollar sign when blank"
+    "Agent instructions prompt updated so the agent stops wrongly using the received PDF's external document no. as the purchase invoice's external document number",
+    "PDF extraction prompt changed to better tell the receiver apart from the sender",
+    "Extraction now includes the display name when one is available",
+    "Currency symbol in the agent system prompt no longer defaults to $ when blank"
   ],
   "change_kind": "fix",
   "behavior_change": true,

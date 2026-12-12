@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:42.483Z"
   flags: []
 generated:
-  at: "2026-11-13T01:01:22.016Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -81,7 +81,8 @@ links:
   topics:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central
   localizations: []
-  videos: []
+  videos:
+    - video/qP0id91bIlA
   posts: []
   guidelines: []
 learn_toc_path:
@@ -95,7 +96,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -136,5 +137,11 @@ Most pages are developer how-tos. Read them in order when building a new Copilot
 - [Design the prompt mode of prompt dialog page](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/copilot-design-prompt-mode): Learn how to define the screen of a Copilot prompt dialog page where users can add input that the AI generation logic uses for producing results.
 - [Error handling in prompt dialogs](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-prompt-error-handling): Discover how to manage errors directly within Copilot prompt dialogs in Business Central.
 - [Prompting using a floating action bar](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-prompting-floating-actionbar): Learn how to create prompt actions to promote AI capabilities in Business Central
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../../../videos/qP0id91bIlA.md) (video): "Prompt dialogue interface; Output mode regeneration and iteration; AI human-in-the-loop interaction"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

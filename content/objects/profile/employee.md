@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:59:09.344Z"
+  at: "2026-12-12T00:58:25.069Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3aa4b3229909139b0aee9140e12597aaf734595ef4fed8cd32377d51688266ae
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Layers/W1/BaseApp/HumanResources/RoleCenters/Employee.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Layers/W1/BaseApp/HumanResources/RoleCenters/Employee.Profile.al
     title: src/Layers/W1/BaseApp/HumanResources/RoleCenters/Employee.Profile.al (releases/29.x)
     date: null
-    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
+    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "EMPLOYEE" in Base Application (Microsoft.HumanResources.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.HumanResources.RoleCenters · captioned "Employee" · BC23-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/Layers/W1/BaseApp/HumanResources/RoleCenters/Employee.Profile.al) · facts from BC29
+Base Application · Microsoft.HumanResources.RoleCenters · captioned "Employee" · BC23-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Layers/W1/BaseApp/HumanResources/RoleCenters/Employee.Profile.al) · facts from BC29
 
 ## Properties
 

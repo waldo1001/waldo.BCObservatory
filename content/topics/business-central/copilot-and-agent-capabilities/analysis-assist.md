@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -149,10 +149,10 @@ Start with the analyze data in lists page to understand what you can ask for, th
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot](../../../posts/yzhums-com/68492.md) (community post): "Copilot analysis assist enables users to request data analysis views using natural language"
+- [Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot](../../../posts/yzhums-com/68492.md) (community post): "New capabilities include system permissions control, the ability to include fields"
 - [Microsoft Copilot in Business Central](../../../videos/58yOwN3GY2Q.md) (video): "Copilot; ai assistant; analysis views for data-driven decisions"
 - [What's New: Analysis Assist with Copilot (2024 release wave 2)](../../../videos/GbMjcJurkFE.md) (video): "Analysis assist; copilot; prompt guides; analysis tabs; data insights"
-- [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "AI-Powered Analysis with Copilot; analysis assist; natural language"
+- [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "Analysis Assist; Analyze List Action; Semantic Understanding for Filters"
 - [AI-Powered Analysis with Copilot in Dynamics 365 Business Central (2024)](../../../videos/ofq4OBTuPvE.md) (video): "AI-Powered Analysis with Copilot; data exploration; insights; trends and outliers"
 - [What's New: Data Analysis (2025 release wave 1)](../../../videos/Rh1AFX9A1x4.md) (video): "Add columns from related tables in analysis mode; Open analysis mode data in Excel; Copilot analysis assist"
 - [What's New: Data Analysis (2025 release wave 2)](../../../videos/SHOAw9GehdI.md) (video): "Analysis Assist Copilot; Add Columns from Related Tables; Data Analysis Feature"

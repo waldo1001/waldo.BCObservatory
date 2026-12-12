@@ -1,37 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
-  "input_hash": "8245c44315487475348d91410d04efb1be2bdc3e9f8b4cebd6f62adc6bde7f81",
-  "summary": "Environment types in Business Central online: production, sandbox, preview, test and demo environments. It answers questions about which environment to use, how to create trials or partner sandboxes, how to preview major updates, and how quotas apply.",
-  "overview": "This section describes the kinds of environments you can run in Business Central online and what each is for. Production and sandbox environments are the core pair, and the sandbox page covers partner sandboxes for lower-cost nonproduction use, with full premium functionality and storage and environment quotas that depend on licenses.\n\nOther pages cover specific purposes. Preview environments let you test major updates before release by creating or updating a sandbox to a preview version, during public preview or early access preview. The test environments page explains 30-day trials created via Partner Center and dedicated environments for resellers and partners who test or demonstrate functionality.\n\nThe Demo environments subtopic goes further on demos. It compares an MDX demo environment, a prospect trial and a sandbox, and explains setup and enhancements such as Contoso Coffee demo data, connectivity apps, and Sales and Field Service integrations. Start with Production and Sandbox Environments, then go to the page that matches your goal.",
+  "input_hash": "951c897ed0d44aec8c568fdfa35921281c250905e02ffe7c494d3bd772209d8d",
+  "summary": "Environment types in Business Central online: production, sandbox, preview, test and demo environments. It answers questions about which environment to use, how to prepare for major updates, how to create trial or partner test environments, and how quotas apply.",
+  "overview": "Business Central online offers several kinds of environments for different purposes. Production and sandbox environments are the core types. Partner sandboxes give a cost-effective option for nonproduction scenarios and include full premium functionality. Environment and storage quotas depend on the licenses.\n\nPreview environments are sandbox environments on preview versions, marked (Preview) in the admin center. They let you review new features, validate extensions and prepare for major updates during the public preview (March/September) or early access preview periods. Test environments can be created as 30-day trials through Partner Center, or as dedicated environments for resellers and partners who test or demonstrate functionality.\n\nStart with the Production and Sandbox Environments page to understand the basic types and quotas. Then use the preview and test environment pages for update readiness and trials. The Demo environments subtopic helps you choose between an MDX demo environment, a prospect trial and a sandbox, and covers setup and enhancements.",
   "key_points": [
-    "Production and sandbox environments serve different uses in Business Central online.",
+    "Production and sandbox are the main online environment types, with environment and storage quotas based on licenses.",
     "Partner sandboxes offer a cost-effective option for nonproduction scenarios with full premium functionality.",
-    "Storage quota and environment quota are based on licenses.",
-    "Preview environments test major updates before release, in public preview or early access preview periods.",
-    "A preview is made by creating a sandbox or updating an existing one to a preview version, and feedback can be submitted.",
-    "Test environments can be 30-day trials created via Partner Center, or dedicated environments for resellers and partners.",
-    "Demo environments subtopic compares an MDX demo environment, a prospect trial and a sandbox.",
-    "Demo enhancements include Contoso Coffee demo data, connectivity apps, and Sales and Field Service integrations."
+    "Preview environments are sandboxes on preview versions, marked (Preview) in the admin center.",
+    "Preview periods include public preview (March/September) and early access preview, used to test new features and validate extensions before the April and October major versions.",
+    "Preview environments support automatic updates, environment transfer and feedback submission.",
+    "Test environments can be 30-day trials created via Partner Center, or dedicated partner environments for testing and demos.",
+    "The Demo environments subtopic compares MDX demo environments, prospect trials and sandboxes, and covers Contoso Coffee demo data, connectivity apps, and Sales and Field Service integrations."
   ],
   "members_used": 3,
   "subtopics_used": 1,
   "prompt_version": 1,
-  "at": "2026-10-07T02:08:56.386Z",
+  "at": "2026-12-12T01:08:15.625Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011303
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-07T02:22:21.770Z",
-    "verdict": "approve",
-    "issues": [
-      "Summary says the hub answers how to create partner sandboxes; the production and sandbox page summary covers partner sandboxes and their quotas, but does not explicitly say it covers how to create them. This is a minor stretch.",
-      "Overview's 'lower-cost' paraphrases 'cost-effective'; acceptable."
-    ],
-    "input_hash": "8245c44315487475348d91410d04efb1be2bdc3e9f8b4cebd6f62adc6bde7f81",
-    "cost_usd": 0.0289432
+    "cost_usd": 0.014677999999999998
   }
 }

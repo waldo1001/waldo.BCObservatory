@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:59:09.344Z"
+  at: "2026-12-12T00:58:25.069Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0e9fc28489f16bb3554977b512c7b9dda2d877f4152c0e85093cdea4c994de52
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/System%20Application/App/SharePoint/src/Diagnostics/HTTPDiagnostics.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/System%20Application/App/SharePoint/src/Diagnostics/HTTPDiagnostics.Interface.al
     title: src/System Application/App/SharePoint/src/Diagnostics/HTTPDiagnostics.Interface.al (releases/29.x)
     date: null
-    commit: 5ca870b3975e2ec467fcdf73a875c6ce1e8c2783
+    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "HTTP Diagnostics" in System Application (System.Integration.Sharepoint). 5 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Integration.Sharepoint · BC23-30 · [source at 5ca870b3](https://github.com/microsoft/BCApps/blob/5ca870b3975e2ec467fcdf73a875c6ce1e8c2783/src/System%20Application/App/SharePoint/src/Diagnostics/HTTPDiagnostics.Interface.al) · facts from BC29
+System Application · System.Integration.Sharepoint · BC23-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/System%20Application/App/SharePoint/src/Diagnostics/HTTPDiagnostics.Interface.al) · facts from BC29
 
 ## Properties
 

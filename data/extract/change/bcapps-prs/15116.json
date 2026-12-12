@@ -6,15 +6,15 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Added regression tests for VAT settlement to verify analysis views are updated when posting with Update on Posting enabled.",
+  "summary": "Calc. and Post VAT Settlement (report 20) now updates analysis views set to Update on Posting when it posts. The report fix covers the AU, BE, ES, IT, NO and W1 layers, and regression tests were added for AU, BE, ES and W1.",
   "key_points": [
-    "Tests added for Australia, Belgium, Spain, and W1 to verify analysis view updates after VAT settlement posting",
-    "Verifies both view refresh and amount updates occur during posting",
-    "Confirms manual view updates and calculation-only runs remain unchanged",
-    "Tests target the posting path reliability for analysis-view entry refresh"
+    "Report 20 changed in the AU, BE, ES, IT, NO and W1 layers so posting refreshes analysis views set to Update on Posting",
+    "Regression tests added in AU, BE, ES and W1 ERMReverseAndVATSettlement",
+    "Tests check that posting updates both the view and its amounts",
+    "Manual-update views and calculation-only runs stay unchanged"
   ],
   "change_kind": "fix",
-  "behavior_change": false,
+  "behavior_change": true,
   "breaking": false,
   "obsoletions": [],
   "systems": [

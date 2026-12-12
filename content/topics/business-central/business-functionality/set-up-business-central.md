@@ -2,20 +2,20 @@
 id: topic/business-central/business-functionality/set-up-business-central
 type: topic
 title: Set up Business Central
-summary: "Setup of Business Central: company-wide settings (company information, number series, base calendars, report selection, online maps, change log auditing, mobile and desktop apps) plus subtopics for each functional area. It answers how to configure Business Central before use and where each setting lives."
+summary: "Setting up Business Central: company-wide setup (company information, number series, base calendars, report selection, online maps, change log auditing, mobile and desktop apps) plus subtopics for finance, banking, sales, purchase, inventory, projects, fixed assets, warehouse, manufacturing, quality, service, email, workflows, printers and data import. It answers where and how to configure each area before use."
 tier: official
 language: en
 review:
   state: reviewed
   by: opus
-  at: "2026-11-21T01:00:47.906Z"
+  at: "2026-12-12T01:08:44.514Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: dc577ff717eef36dcf9dda02c5c2dcfe0f48339f38823fb20aede6aa607288fe
+  input_hash: 6631a7856e68b0bdb3678d470c3514c71b8fd2989ac7d2a6013ac5e4f46e918d
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/finance-how-enable-application-ledger-entries-different-currencies
@@ -1162,28 +1162,28 @@ narrative: generated
 
 # Set up Business Central
 
-> Setup of Business Central: company-wide settings (company information, number series, base calendars, report selection, online maps, change log auditing, mobile and desktop apps) plus subtopics for each functional area. It answers how to configure Business Central before use and where each setting lives.
+> Setting up Business Central: company-wide setup (company information, number series, base calendars, report selection, online maps, change log auditing, mobile and desktop apps) plus subtopics for finance, banking, sales, purchase, inventory, projects, fixed assets, warehouse, manufacturing, quality, service, email, workflows, printers and data import. It answers where and how to configure each area before use.
 
 Path: [Business functionality](../business-functionality.md) > Set up Business Central · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section is the starting point for configuring Business Central. Its own pages cover company-wide settings: company information and badges, number series, base calendars, report selection for documents, online maps, auditing setup changes with the Change Log, and getting the mobile and desktop apps. An overview page lists the setup tasks, including assisted setup guides and configuration packages.
+This section covers everything to configure before day-to-day use of Business Central. The hub's own pages handle company-wide items: company information (addresses, badge, display name, experience), number series, base calendars, report selection for documents, online maps, and auditing setup changes with the Change Log. It also covers getting the mobile app and the desktop app for Windows and macOS.
 
-The subtopics go area by area: finance, banking, sales, purchase, inventory, project management, fixed assets, warehouse management, manufacturing, quality management and service management. Others cover email, approval workflows, printers, data import, and best practices for costing methods and supply planning.
+The subtopics go area by area: finance, banking, sales, purchase, inventory, project management, fixed assets, warehouse management, manufacturing, quality management and service management. Cross-cutting setup is split out too: email, approval workflows, printers, importing data, and best practices for costing methods and supply planning.
 
-Start with "Overview of tasks to set up Business Central" to see the order of work. Then set company information, number series and base calendars. After that, go to the subtopic for the area you are configuring. Use Import data when you need to bring in existing customers, vendors, items or accounts.
+Start with "Overview of tasks to set up Business Central" to see the full setup workflow and assisted setup guides. Then set company information, number series and base calendars, and move on to the functional areas you use. Use Import data to bring in existing records.
 
 ## Key points
 
-- Number series assign unique sequential codes to customers, vendors, documents and master data; options include Manual Nos., Default Nos. and Allow Gaps in Nos.
-- Company information covers headquarters and warehouse addresses, company badge, display name, company switcher and experience selection.
-- Base calendars set working and non-working days for the company and business partners, used in date calculations for orders and production planning.
-- Report Selection sets default reports and layouts per document type, including email body and attachment use.
-- The Change Log captures setup changes by table, with email notifications for sensitive fields; automatic tracking of financial report changes starts in 2026 release wave 2.
-- The Business Central app is available for mobile (App Store, Google Play) and as a desktop app for Windows and macOS, for online and on-premises environments.
-- Online maps can be configured to show locations and route directions for customer and vendor addresses.
-- Subtopics cover functional areas (finance, banking, sales, purchase, inventory, projects, fixed assets, warehouse, manufacturing, quality, service) and email, approval workflows, printers and data import.
+- Overview of tasks page lists the setup workflow: assisted setup guides, configuration packages, base calendars, number series, mobile app and email setup.
+- Number series assign sequential codes to records and documents; options include Manual Nos., Default Nos. and Allow Gaps in Nos. for non-financial transactions.
+- Base calendars define working and non-working days and feed date calculations in orders and production planning.
+- Report selection sets default reports and layouts per document type, including email body and attachment use.
+- Change Log records setup changes by table, with automatic tracking of financial report changes starting in 2026 release wave 2 and email notifications for sensitive fields.
+- Company information covers addresses, company badge, display name, experience level and the company switcher.
+- Business Central apps exist for mobile (App Store, Google Play) and desktop (Windows, macOS), working with cloud and on-premises.
+- Service management setup requires the Premium experience.
 
 ## Subtopics
 

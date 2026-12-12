@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -254,6 +254,8 @@ links:
     - post/demiliani-com/12874
     - post/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26
   guidelines: []
+  changes:
+    - change/al-go/2402
 learn_toc_path:
   - Development
   - Get started
@@ -326,10 +328,11 @@ Three subtopics extend this: ALTool for compiling, packaging, and testing in CI/
 - [Use the AL Outline View in Visual Studio Code](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-outline-view): Use the Visual Studio Code Outline view to browse AL symbols, follow the active cursor, filter symbols, and review problem decorations.
 - [Work with XLIFF Translation Files](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-work-with-translation-files): Learn how to generate, maintain, and package XLIFF translation files for multilingual Business Central extensions, including namespace-aware IDs.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#2402 Move Copilot review engine into AL-Go](../../../changes/al-go/2402.md) (code change): "Move Copilot review engine into AL-Go"
 - [“Hacking” Google Antigravity to develop AL extensions for Dynamics 365 Business Central.](../../../posts/demiliani-com/12874.md) (community post): "Google Antigravity is an agentic development platform that can be configured to develop AL extensions"
 - [How to Set Up a New Business Central Development Project – The 100% Correct Way](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26.md) (community post): "This guide covers the essential setup steps for creating a new Business Central AL development project"
 

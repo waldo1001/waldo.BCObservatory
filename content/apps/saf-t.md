@@ -2,7 +2,7 @@
 id: app/saf-t
 type: app
 title: SAF-T
-summary: "SAF-T (Microsoft.Finance): 54 objects in BC29-30 (13 codeunits, 7 queries, 6 table extensions, 6 permission set extensions, 5 page extensions, ...); no Learn hub documents its objects yet."
+summary: "SAF-T (Microsoft.Finance): 56 objects in BC29-30 (13 codeunits, 8 queries, 6 table extensions, 6 permission set extensions, 5 page extensions, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-12T01:00:57.473Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0420fd552f9021ebfd8d91db054f5091883b825c5f6d62bb257fefccd59ca520
+  input_hash: 30eb5c6f76b82bb1a9a7d45e37fb3d77d3b6e25b3ffa840471f7c805d4674cb2
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SAF-T/app
@@ -67,6 +67,7 @@ links:
     - object/query/5284
     - object/query/5285
     - object/query/5286
+    - object/query/5287
     - object/enum/5280
     - object/enumextension/5280
     - object/enumextension/5282
@@ -74,6 +75,7 @@ links:
     - object/interface/createstandarddatasaft
     - object/interface/datachecksaft
     - object/interface/dataupgradesaft
+    - object/interface/exportoptionssaft
     - object/interface/xmldatahandlingsaft
     - object/permissionset/5280
     - object/permissionset/5281
@@ -98,15 +100,15 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 54
+  objects: 56
   by_type:
     codeunit: 13
-    query: 7
+    query: 8
     tableextension: 6
     permissionsetextension: 6
     pageextension: 5
+    interface: 5
     page: 4
-    interface: 4
     enumextension: 3
     permissionset: 3
     table: 2
@@ -118,13 +120,13 @@ counts:
 
 # SAF-T
 
-> SAF-T (Microsoft.Finance): 54 objects in BC29-30 (13 codeunits, 7 queries, 6 table extensions, 6 permission set extensions, 5 page extensions, ...); no Learn hub documents its objects yet.
+> SAF-T (Microsoft.Finance): 56 objects in BC29-30 (13 codeunits, 8 queries, 6 table extensions, 6 permission set extensions, 5 page extensions, ...); no Learn hub documents its objects yet.
 
 First-party app · folder `src/Apps/W1/SAF-T/app` · namespace `Microsoft.Finance` · BC29-30 · system finance · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
-54 objects, by type.
+56 objects, by type.
 
 ### Tables (2)
 
@@ -181,7 +183,7 @@ First-party app · folder `src/Apps/W1/SAF-T/app` · namespace `Microsoft.Financ
 | 5291 | [Mapping Helper SAF-T](../objects/codeunit/5291.md) |  |
 | 5292 | [Xml Helper SAF-T Public](../objects/codeunit/5292.md) |  |
 
-### Queries (7)
+### Queries (8)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -192,6 +194,7 @@ First-party app · folder `src/Apps/W1/SAF-T/app` · namespace `Microsoft.Financ
 | 5284 | [G/L Entry SAF-T](../objects/query/5284.md) |  |
 | 5285 | [FA Ledger Entry SAF-T](../objects/query/5285.md) |  |
 | 5286 | [G/L Entry By Trans. SAF-T](../objects/query/5286.md) |  |
+| 5287 | [G/L Entry Account SAF-T](../objects/query/5287.md) |  |
 
 ### Enums (1)
 
@@ -207,13 +210,14 @@ First-party app · folder `src/Apps/W1/SAF-T/app` · namespace `Microsoft.Financ
 | 5282 | [Audit Export Data Type SAF-T](../objects/enumextension/5282.md) |  |
 | 5283 | [Partner Type SAF-T](../objects/enumextension/5283.md) |  |
 
-### Interfaces (4)
+### Interfaces (5)
 
 | Id | Name | Caption |
 |---|---|---|
 |  | [CreateStandardDataSAFT](../objects/interface/createstandarddatasaft.md) |  |
 |  | [DataCheckSAFT](../objects/interface/datachecksaft.md) |  |
 |  | [DataUpgradeSAFT](../objects/interface/dataupgradesaft.md) |  |
+|  | [ExportOptionsSAFT](../objects/interface/exportoptionssaft.md) |  |
 |  | [XmlDataHandlingSAFT](../objects/interface/xmldatahandlingsaft.md) |  |
 
 ### Permission sets (3)

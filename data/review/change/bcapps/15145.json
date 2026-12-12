@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15145",
+  "input_hash": "d04d1f8a94be51cabaccf5b9ac838d5d6606533a725956582432d47b02f0f28c",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:36.619Z",
+  "issues": [
+    "The first key point gets the confusion wrong. The description says the agent wrongly assigned the PDF's external document no. as the external document number of the purchase invoice. It does not say the agent confused it with the invoice number.",
+    "The description does not say whose display name is now included, so calling it the sender display name is unsupported."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020326,
+    "changes_in_call": 6
+  }
+}

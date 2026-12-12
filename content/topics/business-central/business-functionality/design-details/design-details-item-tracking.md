@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,6 +99,7 @@ links:
   localizations: []
   videos:
     - video/SdQVQLNXVS0
+    - video/WZUQ9X26MLo
   posts:
     - post/yzhums-com/67269
     - post/yzhums-com/68786
@@ -139,7 +140,7 @@ children: []
 coverage:
   learn: 9
   code: 0
-  video: 1
+  video: 2
   blog: 4
   guideline: 0
 bc_forms: []
@@ -223,5 +224,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../../posts/yzhums-com/72006.md) (community post): "serial-tracked items get one line with quantity 1 per serial number while lot-tracked items"
 - [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../../posts/yzhums-com/73895.md) (community post): "tracking items via Item Tracking Lines, selecting lot numbers to consolidate"
 - [What's New in Manufacturing: Order Processing (2025 release wave 1)](../../../../videos/SdQVQLNXVS0.md) (video): "Item tracking in consumption and output journals; Barcode label printing for tracked items"
+- [What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)](../../../../videos/WZUQ9X26MLo.md) (video): "EUDR item marking on item card; Lot number certificate information"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

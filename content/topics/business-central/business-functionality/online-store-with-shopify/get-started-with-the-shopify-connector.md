@@ -2,22 +2,29 @@
 id: topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector
 type: topic
 title: Get started with the Shopify connector
-summary: "Getting started with the Shopify connector for Business Central: setting up a Shopify test account, installing and connecting the connector, and testing the sync of items, prices, inventory, customers, and orders. It answers questions about prerequisites, authentication, and test setup."
+summary: "Getting started with the Shopify Connector for Business Central: prerequisites, installation, OAuth connection, creating a Shopify test account, and adopting the connector for an existing Shopify store. It answers setup, testing and onboarding questions."
 tier: official
 language: en
 system: integration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-24T00:56:59.535Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: bf811fdea6b163205367687f7aa10ac001f200d6ef0ff62e8be8fde1f2587baa
+  input_hash: 69d285252eef92a3f51f3fbf19848d1b8c331f679905a0f222c739181a2ba187
 evidence:
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central
+    title: Adopt Business Central for your existing Shopify business
+    date: "2026-12-10"
+    commit: null
+    t: null
+    quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-account
     title: Create and set up a Shopify account
@@ -34,6 +41,7 @@ evidence:
     quote: null
 links:
   learn:
+    - https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central
     - https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-account
     - https://learn.microsoft.com/dynamics365/business-central/shopify/get-started
   objects:
@@ -68,7 +76,7 @@ toc_file: business-central/TOC.md
 parent: topic/business-central/business-functionality/online-store-with-shopify
 children: []
 coverage:
-  learn: 2
+  learn: 3
   code: 6
   video: 1
   blog: 0
@@ -80,39 +88,37 @@ bc_forms:
   - 30103
   - 30104
   - 30135
-member_hash: 2e15db73e26122c3c46b434a012fbb2a50d3f86ab19c70fb426c146737508213
+member_hash: 6739c1d6f79775fa44197d1431b4247a1b6cc47c70423df865b595f817093b32
 narrative: generated
 ---
 
 # Get started with the Shopify connector
 
-> Getting started with the Shopify connector for Business Central: setting up a Shopify test account, installing and connecting the connector, and testing the sync of items, prices, inventory, customers, and orders. It answers questions about prerequisites, authentication, and test setup.
+> Getting started with the Shopify Connector for Business Central: prerequisites, installation, OAuth connection, creating a Shopify test account, and adopting the connector for an existing Shopify store. It answers setup, testing and onboarding questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Online store with Shopify](../online-store-with-shopify.md) > Get started with the Shopify connector · tier official · system integration · narrative reviewed (checked by Opus)
+Path: [Business functionality](../../business-functionality.md) > [Online store with Shopify](../online-store-with-shopify.md) > Get started with the Shopify connector · tier official · system integration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the first steps for connecting a Shopify online store to Business Central. It has two pages and no subtopics.
+This section covers the first steps of connecting a Shopify online store to Business Central with the Shopify Connector. The main page walks through prerequisites, installing the app, authenticating with OAuth, and testing strategies for synchronizing items, prices, inventory, customers, and orders.
 
-"Get started with the Shopify Connector" is the main page. It covers prerequisites, installing the Shopify Connector app, OAuth authentication, and testing strategies for synchronizing items, prices, inventory, customers, and orders. It also covers settings such as automatically creating unknown items, unknown customers, and sales documents, and whether Shopify can update items.
+Two further pages handle specific starting situations. One explains how to create and configure a Shopify account for testing: a trial for end-users, or a development store for partners. The other gives guidance for companies that already run a Shopify store and want to adopt Business Central, covering adoption strategy, data preparation, record import, and sales order processing.
 
-"Create and set up a Shopify account" supports testing. It describes creating a trial account for end-users or a development store for partners. It also covers choosing a plan, configuring customer accounts, and activating test payments.
-
-Start with the account page if you have no Shopify store to test with. Otherwise start with the main connector page.
+Start with "Get started with the Shopify Connector" for the general setup. Use the test account page if you need a safe store to try things in. Use the adoption page if the store already has products, customers, and orders.
 
 ## Key points
 
-- The Shopify Connector app is installed in Business Central and connects to the store using OAuth authentication.
-- The connector synchronizes items, prices, inventory, customers, and orders.
-- Offline access tokens are part of the authentication setup.
-- Options include auto create unknown items, auto create unknown customers, and auto create sales documents.
-- A 'Shopify can update items' option controls whether Shopify changes items.
-- End-users can test with a Shopify trial account. Partners can use a development store.
-- Test account setup covers plan selection, customer account configuration, and test payment activation.
-- Test payments can use the Bogus Gateway or Shopify Payments.
+- The Shopify Connector app connects a Shopify store to Business Central and synchronizes items, prices, inventory, customers, and orders.
+- Setup covers prerequisites, installation, and OAuth authentication, including offline access tokens.
+- Connector settings named in the pages include auto create unknown items, auto create unknown customers, auto create sales documents, and shopify can update items.
+- Test accounts: end-users can use a Shopify trial, and partners can use a development store.
+- Test account setup includes plan selection, customer account configuration, and activating test payments with Bogus Gateway or Shopify Payments.
+- For an existing Shopify business, the adoption guidance covers strategy, data preparation, record import, and sales order processing.
+- Adoption keeps flexibility in which information is synchronized: orders, products, customers, prices, and inventory.
 
 ## Learn pages
 
+- [Adopt Business Central for your existing Shopify business](https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central): Plan how to add Business Central to your Shopify business, choose which processes to manage in each system, and prepare initial imports.
 - [Create and set up a Shopify account](https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-account): Learn how to get a Shopify account so you can demonstrate the workflow for integrating Shopify and Business Central.
 - [Get started with the Shopify Connector](https://learn.microsoft.com/dynamics365/business-central/shopify/get-started): Learn how to connect one or more Shopify online stores to Business Central, including prerequisites, installation options, and testing strategies.
 

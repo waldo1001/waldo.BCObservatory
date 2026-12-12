@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -104,6 +104,7 @@ links:
     - video/yXz3ZlSioWQ
     - video/z7UTBiCNOo8
   posts:
+    - post/thinkaboutit-be/7537
     - post/yzhums-com/69812
     - post/yzhums-com/72933
     - post/yzhums-com/76763
@@ -118,7 +119,7 @@ coverage:
   learn: 8
   code: 9
   video: 4
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 680
@@ -177,6 +178,7 @@ Start with the overview page, then "Run and Print Reports". Move to layouts, sav
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [How Do I: Replace Reports with Analysis Mode in Business Central](../../../posts/thinkaboutit-be/7537.md) (community post): "Analysis Mode works best for answering questions rather than producing formatted documents"
 - [Dynamics 365 Business Central: How to view excel reports (Excel Layout) directly from the web without downloading files (Excel Online)](../../../posts/yzhums-com/69812.md) (community post): "Reports with Excel layouts can open in Excel for the web instead of downloading"
 - [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../posts/yzhums-com/72933.md) (community post): "Only Approved layouts appear on report request pages for user selection"
 - [Dynamics 365 Business Central: How to quickly copy a report layout (Create a copy of the selected layout)](../../../posts/yzhums-com/76763.md) (community post): "Report layouts determine which fields arrangement and styling appear in reports"

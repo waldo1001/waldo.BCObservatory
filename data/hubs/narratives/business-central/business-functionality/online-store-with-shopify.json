@@ -1,38 +1,25 @@
 {
   "hub_id": "topic/business-central/business-functionality/online-store-with-shopify",
-  "input_hash": "a77c231cf02b652405abd7a5b74041dab354d89e3793823ef03fa941799ace19",
-  "summary": "Online store with Shopify covers the Shopify Connector for Business Central: setup, synchronization of items, prices, inventory, customers, orders, transactions and payouts, background jobs, tax matching, POS, troubleshooting, support and technical FAQ. It answers how-to, configuration and error-resolution questions.",
-  "overview": "The Shopify Connector synchronizes products, inventory, customers, orders, fulfillments, transactions and payouts between one or more Shopify stores and Business Central, with data flowing in both directions. The section starts with an overview page and a getting-started subtopic that covers a Shopify test account, installing and connecting the connector, and testing the sync.\n\nAfter that, one page covers each data area: items, prices, inventory, customers and companies (DTC and B2B), sales orders and fulfillment, and transactions and payouts. Further pages cover running syncs in the background on a schedule, AI-assisted Shopify Tax Matching for US orders, and Shopify POS. The general setup and use walkthrough ties these areas together.\n\nFor operations and support, use the troubleshooting page (logging, skipped records, access tokens), the technical FAQ (API versions, extensibility) and the support page. A sensible path is: overview, getting started, setup and use walkthrough, then the page for each sync area you need.",
+  "input_hash": "fc672e569028e877682e89c2b6c4df1014ebe1f72b28096b7a08f0a87e87cdb9",
+  "summary": "Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, tax matching, background jobs, troubleshooting, support and technical FAQ. It answers how to connect a shop and keep data in sync.",
+  "overview": "The Shopify Connector links one or more Shopify stores with Business Central so products, inventory, customers, orders, fulfillments, transactions and payouts are managed in one place. The overview page describes the scope, and the \"Get started\" subtopic covers prerequisites, installation, OAuth connection, a Shopify test account, and adopting the connector for an existing store.\n\nAfter setup, the \"Set up and use the Shopify Connector\" walkthrough ties the flows together. Dedicated pages then cover each area: items, inventory, prices, customers and companies (DTC and B2B), sales orders and fulfillment, and transactions and payouts. Shopify POS and Shopify Tax Matching (AI suggestions for tax jurisdictions on US orders) are separate pages.\n\nFor operations, use the page on background and recurring syncs with Job Queue Entries, and the troubleshooting page for logging, skipped records and access tokens. The technical FAQ explains API versioning and extensibility, and the support page lists support paths. Start with the overview and getting started, then go to the area page you need.",
   "key_points": [
-    "Getting started: set up a Shopify test account, install and connect the connector, then test sync of items, prices, inventory, customers and orders.",
-    "Item sync supports both directions (To Shopify / From Shopify), with SKU mapping, auto-creation of unknown items and item templates.",
-    "Price sync sends prices from Business Central to Shopify, including multiple currencies, VAT, markets, B2B catalogs and customer price groups.",
-    "Inventory sync sends stock levels to Shopify; options include stock calculation methods, location filter and default product location.",
-    "Customer and company sync supports DTC and B2B, with customer mapping type, auto-creation of unknown customers and templates.",
-    "Order sync covers import settings, location, shipment and payment terms mapping, fulfillment, returns/refunds and tax handling.",
-    "Background syncs use the Run Syncs in Background toggle and Job Queue Entries, with Skipped Records for monitoring.",
-    "Tax Matching uses AI to suggest tax jurisdictions for unmatched US order tax lines, configured per shop with review modes and a dedicated permission set."
+    "Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts, with support for multiple stores.",
+    "Getting started covers prerequisites, installation, OAuth connection, a Shopify test account, and adopting an existing store.",
+    "Item sync is bidirectional (To Shopify / From Shopify), with SKU mapping, auto-creation of unknown items and item templates.",
+    "Inventory sync sends stock levels from Business Central to Shopify, manually or on a schedule, with location and variant filters.",
+    "Customer sync supports DTC and B2B companies, mapping by email/phone or bill-to address, and auto-creation of unknown customers and companies.",
+    "Order sync includes import settings, location, shipment and payment mapping, fulfillment, returns/refunds and tax handling.",
+    "Background syncs use the Run Syncs in Background toggle and Job Queue Entries; troubleshooting uses Logging Mode, Skipped Records and request IDs.",
+    "Shopify Tax Matching uses AI to suggest tax jurisdictions for unmatched tax lines on US orders, with per-shop review modes and approval before sales documents are created."
   ],
   "members_used": 14,
   "subtopics_used": 1,
   "prompt_version": 1,
-  "at": "2026-10-24T00:52:53.306Z",
+  "at": "2026-12-12T01:08:25.938Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.021509
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-24T00:54:31.349Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: no key point covers transactions and payouts (payment method mapping, payout import for reconciliation), though the overview mentions them.",
-      "Minor: Shopify POS specifics (cash rounding, Default Customer No., licensing requirements) are not reflected in key points.",
-      "Minor: 'Skipped Records for monitoring' in the background-sync key point is a fair reading, since Skipped Records is a listed feature of that page, but it is mainly a troubleshooting tool."
-    ],
-    "input_hash": "a77c231cf02b652405abd7a5b74041dab354d89e3793823ef03fa941799ace19",
-    "cost_usd": 0.0524552
+    "cost_usd": 0.022093
   }
 }

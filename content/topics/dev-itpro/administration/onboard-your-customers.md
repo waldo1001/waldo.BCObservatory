@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.032Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -216,7 +216,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [ERP JumpStart: A Better Way to Get Started with Business Central](../../../posts/olofsimren-com/3763.md) (community post): "ERP JumpStart is a guided self-service implementation product"
 - [Why Onboarding Experiences are Important](../../../videos/3uVf6BEXt1w.md) (video): "Customer self-service onboarding; Template-based setup approach; Partner and solution matching"
 - [What's New: Creating Customer Centric Onboarding Experiences (2023 release wave 2)](../../../videos/NwMLT-k6J6Q.md) (video): "Questionnaire-driven trial personalization; App loading based on prospect profile"
-- [Overview of Customer and Partner Onboarding Journeys](../../../videos/XNfgf7tCeaw.md) (video): "customer onboarding; partner-led experience; trial setup; prospect profiling"
+- [Overview of Customer and Partner Onboarding Journeys](../../../videos/XNfgf7tCeaw.md) (video): "customer onboarding; partner-led experience; trial setup"
 - [#BCTalent in APAC: Bridging the Talent Gap Together](../../../videos/y4yexz_hWPc.md) (video): "talent acquisition; team scaling; consultant training; enablement strategy"
 
 ## Business Central pages and reports

@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcquality-prs/312",
+  "input_hash": "20f9b4f7f4d36a7a185663eafd3c1e789686425992232a0ed2546a1249704e7f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:36.619Z",
+  "issues": [
+    "The content is accurate.",
+    "behavior_change should be true. The review skill's worklist and relevance gate changed, so the review now reports a major finding for cases it used to mark not-applicable."
+  ],
+  "applied": [
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020326,
+    "changes_in_call": 6
+  }
+}

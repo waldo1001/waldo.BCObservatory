@@ -32340,35 +32340,20 @@
     "video/-_TaZY2Clh0": {
       "kind": "video",
       "key": "video/-_TaZY2Clh0",
-      "hash": "c48d6c93fc7da444ef462e0ac052ce83909e4ecda93809c55f9d88d8779fa540",
+      "hash": "fd416b09c11528f88f82f5826a736573fe489630fdc0d263a5553f9c2b8c1166",
       "video_id": "-_TaZY2Clh0",
       "title": "Concurrency in Business Central: Parallel processes without deadlocks and timeouts",
-      "at": "2026-11-05T00:49:08.182Z",
+      "at": "2026-12-12T01:02:40.650Z",
       "matches": []
     },
     "video/-q8Gm7u7R2A": {
       "kind": "video",
       "key": "video/-q8Gm7u7R2A",
-      "hash": "dbb771c233322aa80c72bf501ed5ccd08c14379e17ddf13b28a3d144f6c7f244",
+      "hash": "518f8f411b59cba0ad57827fb69f8e20e9e8cf9892f8dc5af2aa539e2ab00a3e",
       "video_id": "-q8Gm7u7R2A",
       "title": "What's New: Business Central Integration with Dataverse (2024 release wave 1)",
-      "at": "2026-11-15T00:43:41.242Z",
-      "matches": [
-        {
-          "feature": 7,
-          "name": "Data Sync Overview",
-          "t": 135,
-          "roadmap_id": "573365",
-          "quote": "Data synchronization capability that replicates data changes when data is created, updated, or deleted"
-        },
-        {
-          "feature": 8,
-          "name": "Virtual Tables",
-          "t": 156,
-          "roadmap_id": "573365",
-          "quote": "Virtual table capability that enables inbound interaction from Dataverse into Business Central using a Business Central API"
-        }
-      ]
+      "at": "2026-12-12T01:02:38.795Z",
+      "matches": []
     },
     "video/-SGaVGOkiF0": {
       "kind": "video",
@@ -32432,19 +32417,19 @@
     "video/-uAvdZAWWwI": {
       "kind": "video",
       "key": "video/-uAvdZAWWwI",
-      "hash": "7187cd9721e9d8b026c2ac2f38059e44c44195a96f11e445ed250f50f5256090",
+      "hash": "2405b7aee89820d447cf9e4f27290b16b9df06594bfd075b31cd0452ca75712b",
       "video_id": "-uAvdZAWWwI",
       "title": "Transfer Environments",
-      "at": "2026-11-15T00:43:40.035Z",
+      "at": "2026-12-12T01:02:39.735Z",
       "matches": []
     },
     "video/-vCiEloR61U": {
       "kind": "video",
       "key": "video/-vCiEloR61U",
-      "hash": "eddf8f79f870076d09fc4446ed83d14db669018a0104cb751b142b956ffcd59f",
+      "hash": "99b25a8bd05b5d0205a840924b40561879f44119d494aa470a47c28c83d4f326",
       "video_id": "-vCiEloR61U",
       "title": "Business Central 29: New ModuleInfo Properties Explained",
-      "at": "2026-11-05T00:49:07.495Z",
+      "at": "2026-12-12T01:02:38.914Z",
       "matches": [
         {
           "feature": 0,
@@ -32458,38 +32443,38 @@
           "name": "ModuleInfo ULA property",
           "t": 164,
           "roadmap_id": "573354",
-          "quote": "end user license agreement link, accessible programmatically from AL code"
+          "quote": "returns the application end user license agreement link"
         },
         {
           "feature": 2,
           "name": "ModuleInfo privacy statement property",
           "t": 175,
           "roadmap_id": "573354",
-          "quote": "privacy statement link for a particular application, accessible programmatically"
+          "quote": "returns the privacy statement link for a particular application"
         },
         {
           "feature": 3,
           "name": "ModuleInfo context sensitive help URL property",
           "t": 180,
           "roadmap_id": "573354",
-          "quote": "help URL in the user locale for a particular application, enabling localized help access"
+          "quote": "help URL in the user locale for a particular application"
         },
         {
           "feature": 4,
           "name": "ModuleInfo type enhancements",
           "t": 99,
           "roadmap_id": "573354",
-          "quote": "ModuleInfo type that provides information about an application or extension, expanded in version 29 with four new properties"
+          "quote": "ModuleInfo is an AL type with four new properties for accessing app manifest"
         }
       ]
     },
     "video/-vdhfNMNZQk": {
       "kind": "video",
       "key": "video/-vdhfNMNZQk",
-      "hash": "e0a03c793cdd31f1887d414e0956ad4d77fe3789e1368b71af8bfba5b84dc032",
+      "hash": "b4bdbdd3ea35ccc1b095d97fe0f0e4706a574c751c37ebd85e58b0427b7d4369",
       "video_id": "-vdhfNMNZQk",
       "title": "Introducing: Composite Document Layouts (2026 release wave 2)",
-      "at": "2026-11-15T00:43:40.308Z",
+      "at": "2026-12-12T01:02:39.073Z",
       "matches": [
         {
           "feature": 0,
@@ -32503,7 +32488,14 @@
           "name": "Composite layouts for documents",
           "t": 6,
           "roadmap_id": "573327",
-          "quote": "themes for branding colors and fonts, and header-footer layouts for document headers"
+          "quote": "Split report layouts into reusable components - body layout for structure, themes for branding"
+        },
+        {
+          "feature": 1,
+          "name": "Body layout",
+          "t": 61,
+          "roadmap_id": "573326",
+          "quote": "Structural report layout without styling - defines the raw structure and data presentation"
         },
         {
           "feature": 2,
@@ -32517,21 +32509,42 @@
           "name": "Header-footer layout application",
           "t": 87,
           "roadmap_id": "573326",
-          "quote": "Apply header-footer layouts to body layouts at runtime. Can be set at global, company"
+          "quote": "Apply header-footer layouts to body layouts at runtime. Can be set at global, company, report"
         },
         {
           "feature": 4,
           "name": "Layered layout defaults",
           "t": 243,
           "roadmap_id": "573326",
-          "quote": "Set default themes and header-footer layouts at global level for all reports"
+          "quote": "Set default themes and header-footer layouts at global level for all reports, at company level"
         },
         {
           "feature": 4,
           "name": "Layered layout defaults",
           "t": 243,
           "roadmap_id": "573327",
-          "quote": "Set default themes and header-footer layouts at global level for all reports"
+          "quote": "Set default themes and header-footer layouts at global level for all reports, at company level"
+        },
+        {
+          "feature": 5,
+          "name": "Custom theme and header-footer layouts",
+          "t": 297,
+          "roadmap_id": "573328",
+          "quote": "Create custom themes and header-footer layouts through the UI or from AL code"
+        },
+        {
+          "feature": 6,
+          "name": "Managed theme and header-footer layouts page",
+          "t": 313,
+          "roadmap_id": "573328",
+          "quote": "UI page where users can create new themes or header-footer layouts by name and description"
+        },
+        {
+          "feature": 8,
+          "name": "Feature management for composite layouts",
+          "t": 575,
+          "roadmap_id": "573320",
+          "quote": "Enable or disable the new document experience via feature management. Can gradually roll out"
         },
         {
           "feature": 9,
@@ -32545,10 +32558,10 @@
     "video/01GoAUnpBnw": {
       "kind": "video",
       "key": "video/01GoAUnpBnw",
-      "hash": "b91416f4e74c75962e898ffaa6b6eed2e27c70eb14dcab14916be1876ed3ad78",
+      "hash": "547ff991df002fa94afd0bb7373ef60f81d9dee429f260ab826d0a11762ee980",
       "video_id": "01GoAUnpBnw",
       "title": "What's New: Migrate Record Links and Notes (2025 release wave 2)",
-      "at": "2026-11-15T00:43:40.239Z",
+      "at": "2026-12-12T01:02:38.523Z",
       "matches": []
     },
     "video/06vgkq2EXmA": {
@@ -32689,24 +32702,31 @@
     "video/0qt0Zy9ZsRo": {
       "kind": "video",
       "key": "video/0qt0Zy9ZsRo",
-      "hash": "7ff261a9571f8291d054be6baedc46f69f5bafe6ad8a94ecbdc78d84a8aab231",
+      "hash": "f7a08b919f138d59cccd4dc2479ee7e2b040b2d138ace51b020f4859c918522d",
       "video_id": "0qt0Zy9ZsRo",
       "title": "What's New: Analyze Performance Issues with Scheduled Profiles (2024 release wave 2)",
-      "at": "2026-11-05T00:49:13.970Z",
+      "at": "2026-12-12T01:02:43.339Z",
       "matches": [
+        {
+          "feature": 0,
+          "name": "In-Client Performance Profiler",
+          "t": 5,
+          "roadmap_id": "573335",
+          "quote": "Interactive tool for investigating performance issues across extensions directly inside"
+        },
         {
           "feature": 1,
           "name": "Scheduled Profiles",
           "t": 262,
           "roadmap_id": "573335",
-          "quote": "Scheduled Profiles. Automatic, non-interactive performance profile capture based on well-defined rules"
+          "quote": "Automatic, non-interactive performance profile capture based on well-defined rules"
         },
         {
           "feature": 2,
           "name": "Profile Schedule Configuration",
           "t": 363,
           "roadmap_id": "573335",
-          "quote": "Interface for defining rules for automatic profile capture including enable/disable toggle, start and end times"
+          "quote": "Interface for defining rules for automatic profile capture including enable/disable"
         },
         {
           "feature": 3,
@@ -32720,7 +32740,7 @@
           "name": "Technical Information and Call Tree Analysis",
           "t": 140,
           "roadmap_id": "573335",
-          "quote": "Detailed analysis capability within profile results showing time spent by application objects"
+          "quote": "Detailed analysis capability within profile results showing time spent by application"
         }
       ]
     },
@@ -32767,10 +32787,10 @@
     "video/1ft4o9lQzsU": {
       "kind": "video",
       "key": "video/1ft4o9lQzsU",
-      "hash": "80b6c98ffc69990eddf20e8295042a0c45df4b306dffbae493dca4efca4385e5",
+      "hash": "e6f4c3977f212bef9c4204195998113a6c6802059bbe111543c0f118d12d9990",
       "video_id": "1ft4o9lQzsU",
       "title": "20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting",
-      "at": "2026-11-15T00:43:48.463Z",
+      "at": "2026-12-12T01:02:46.163Z",
       "matches": []
     },
     "video/1ht5nxubZ9c": {
@@ -32794,19 +32814,19 @@
     "video/1OiiA7SgqBY": {
       "kind": "video",
       "key": "video/1OiiA7SgqBY",
-      "hash": "8a298cb4de243c75637bc63ce2a53919df5f0c1bfd91969c6f803d9aa248115c",
+      "hash": "6ec96688e8a453bf7d267cb28df803394bfb294a3c1ca1648365481d9ade0901",
       "video_id": "1OiiA7SgqBY",
       "title": "#BCTalent Stories: SOCITAS",
-      "at": "2026-11-05T00:49:19.338Z",
+      "at": "2026-12-12T01:02:45.828Z",
       "matches": []
     },
     "video/1QuV_vkbNVU": {
       "kind": "video",
       "key": "video/1QuV_vkbNVU",
-      "hash": "64b8826245fcabb54652d344ada767d634308253e24dc97246ce5af428fa93c4",
+      "hash": "6c78339a5f0f20c17d018f82afc6153289a29e4fc9b49b1285190f9869c37def",
       "video_id": "1QuV_vkbNVU",
       "title": "Introducing Spreadsheets for Business Central",
-      "at": "2026-11-15T00:43:46.500Z",
+      "at": "2026-12-12T01:02:46.229Z",
       "matches": []
     },
     "video/1ugAYeEZLaU": {
@@ -32821,17 +32841,17 @@
     "video/1x3QyBX3swg": {
       "kind": "video",
       "key": "video/1x3QyBX3swg",
-      "hash": "a139808ee668f539ae169fd5cb8b68cccfdf790658ddcaf37f11928ac2c90428",
+      "hash": "3bafd5ef1edf2247388a65a35fb5c9be215f4518b50826f4bdac985aadafc2c3",
       "video_id": "1x3QyBX3swg",
       "title": "Microsoft presents: Index management",
-      "at": "2026-11-15T00:43:49.327Z",
+      "at": "2026-12-12T01:02:46.828Z",
       "matches": [
         {
           "feature": 0,
           "name": "Index Management Page",
           "t": 124,
           "roadmap_id": "573316",
-          "quote": "view and manage indexes on tables, showing index key names"
+          "quote": "new hidden page that allows users to view and manage indexes"
         },
         {
           "feature": 1,
@@ -32841,35 +32861,35 @@
           "quote": "Users can disable indexes immediately and enable them on-demand"
         },
         {
+          "feature": 1,
+          "name": "Enable/Disable Indexes",
+          "t": 256,
+          "roadmap_id": "573314",
+          "quote": "Users can disable indexes immediately and enable them on-demand"
+        },
+        {
           "feature": 2,
           "name": "Per-Company Index Management",
           "t": 353,
-          "roadmap_id": "573314",
-          "quote": "Indexes can be defined with enable false in AL"
+          "roadmap_id": "573316",
+          "quote": "For company tables, indexes can now be managed on a per-company basis"
         },
         {
           "feature": 18,
           "name": "Extension fields merging to base tables in version 29",
           "t": 1779,
           "roadmap_id": "573315",
-          "quote": "extension fields will be merged back into the base table"
-        },
-        {
-          "feature": 19,
-          "name": "Index management upgrade performance impact",
-          "t": 1887,
-          "roadmap_id": "573332",
-          "quote": "Runtime operations will be faster with merged extension fields"
+          "quote": "extension fields will be merged back into the base table in SQL schema"
         }
       ]
     },
     "video/1xdpUmeun-s": {
       "kind": "video",
       "key": "video/1xdpUmeun-s",
-      "hash": "0a172bea339e2b5717d1c44e11dbaedde192af8142968ba2bc01a59c9414a5d4",
+      "hash": "ff1ea1994d8f513e367b53b92d6c9fa5b15b1aa1dbf669449649f8dd3b9af71d",
       "video_id": "1xdpUmeun-s",
       "title": "Business Central Under the Hood episode 12: Evolving AL for Performance",
-      "at": "2026-11-06T00:55:31.040Z",
+      "at": "2026-12-12T01:02:48.807Z",
       "matches": []
     },
     "video/2_yYu3RgYwo": {
@@ -32893,37 +32913,59 @@
     "video/22duXC6j_No": {
       "kind": "video",
       "key": "video/22duXC6j_No",
-      "hash": "89ce2017e289590b35b54970f58ad43a51b22585987864d8b7dc649a67542530",
+      "hash": "b09896ee42a0888d5b5efe6629bae70ee37b2f48af9dde6633efeb831882ab93",
       "video_id": "22duXC6j_No",
       "title": "Manage all your Apps And Updates in Admin Center for Business Central",
-      "at": "2026-11-15T00:43:50.667Z",
+      "at": "2026-12-12T01:02:50.083Z",
       "matches": [
+        {
+          "feature": 3,
+          "name": "App installation from Admin Center",
+          "t": 389,
+          "roadmap_id": "576815",
+          "quote": "Users can install new apps directly from Admin Center"
+        },
         {
           "feature": 5,
           "name": "Uninstall apps from Admin Center",
           "t": 375,
           "roadmap_id": "576815",
-          "quote": "Users can uninstall both PTE and regular apps directly from the Admin Center interface."
+          "quote": "Users can uninstall both PTE and regular apps directly from the Admin Center interface"
         }
       ]
     },
     "video/2430rfEywuI": {
       "kind": "video",
       "key": "video/2430rfEywuI",
-      "hash": "dedfc8a8dd8d97b766e170c765b799cd3eacb0dee89f3ec857db8fba62b16bfa",
+      "hash": "7604f9782b791bd2c6008e9560fa10f634db5edaf9345426ed31d5404f33a74b",
       "video_id": "2430rfEywuI",
       "title": "GP Assessment Tool - Optimize Your Migration to Dynamics 365 Business Central (2024)",
-      "at": "2026-11-15T00:43:51.582Z",
+      "at": "2026-12-12T01:02:49.110Z",
       "matches": []
     },
     "video/2isrH3RcSK8": {
       "kind": "video",
       "key": "video/2isrH3RcSK8",
-      "hash": "c00f39cde191e46a619d9171153f30832b530e536abdea1b700e689a99e0c31f",
+      "hash": "ba45964ebbcb0f20b9dd1ef5ed9af39290f3f4fbab7b96bf61ab6ff1c6bc79c6",
       "video_id": "2isrH3RcSK8",
       "title": "Business Central Launch Event 2024 Release Wave 2 - Recording of Live Opening",
-      "at": "2026-11-15T00:43:56.500Z",
-      "matches": []
+      "at": "2026-12-12T01:02:55.799Z",
+      "matches": [
+        {
+          "feature": 37,
+          "name": "Managed AI resources private preview",
+          "t": 1844,
+          "roadmap_id": "577820",
+          "quote": "ISVs and solution providers can use Microsoft-managed AI resources instead of bringing their own"
+        },
+        {
+          "feature": 42,
+          "name": "Page scripting in pipelines",
+          "t": 2176,
+          "roadmap_id": "573384",
+          "quote": "Page scripting tool now supports running recorded user interface tests in CI/CD pipelines"
+        }
+      ]
     },
     "video/2N2NhNH7dsk": {
       "kind": "video",
@@ -32966,18 +33008,11 @@
     "video/2u5_F9Ztt7U": {
       "kind": "video",
       "key": "video/2u5_F9Ztt7U",
-      "hash": "2ee38684e0681185ac84c83231dbef4bdb05ac3806ff037ca435a44093cd41bb",
+      "hash": "39d5ad1e3b40cdf92d8ccad87e70267378787883d75983d98667352b2bd3fa08",
       "video_id": "2u5_F9Ztt7U",
       "title": "What's New: Server and Database (2026 release wave 1)",
-      "at": "2026-11-16T00:54:06.413Z",
+      "at": "2026-12-12T01:02:54.798Z",
       "matches": [
-        {
-          "feature": 4,
-          "name": "Index Usage Insights and Management",
-          "t": 281,
-          "roadmap_id": "573314",
-          "quote": "Ability to remove unused metadata-defined indexes or auto-tune indexes"
-        },
         {
           "feature": 4,
           "name": "Index Usage Insights and Management",
@@ -32990,14 +33025,14 @@
           "name": "Word Add-in for Document Reports Enhancement",
           "t": 404,
           "roadmap_id": "573328",
-          "quote": "Updated Word add-in for document reports with improved UI"
+          "quote": "Updated Word add-in for document reports with improved UI, search functionality"
         },
         {
           "feature": 7,
           "name": "Layout Lifecycle Control for Report Layouts",
           "t": 449,
           "roadmap_id": "573320",
-          "quote": "Organizations can now control the lifecycle of any layout in the system"
+          "quote": "control the lifecycle of any layout in the system through status stages"
         },
         {
           "feature": 10,
@@ -33042,36 +33077,50 @@
     "video/2uXVammbab0": {
       "kind": "video",
       "key": "video/2uXVammbab0",
-      "hash": "10681f557720691d54334a2a06ea2193ecaea028137b10e31e38be25dcac51ff",
+      "hash": "aa520ba8bfcb64efd3d5145317e588353b86ac53764c0aff10b87a44dde09f68",
       "video_id": "2uXVammbab0",
       "title": "What's New: Chat with Copilot (2025 release wave 1)",
-      "at": "2026-11-16T00:54:05.120Z",
+      "at": "2026-12-12T01:02:53.814Z",
       "matches": [
         {
           "feature": 0,
           "name": "Chat with Copilot",
           "t": 4,
           "roadmap_id": "573362",
-          "quote": "Natural language chat interface to interact with business data using filters, sorting and searching"
+          "quote": "Natural language chat interface to interact with business data"
+        },
+        {
+          "feature": 4,
+          "name": "Inventory search by price and category",
+          "t": 457,
+          "roadmap_id": "573362",
+          "quote": "Ask Copilot to find items in stock within specific price ranges"
+        },
+        {
+          "feature": 5,
+          "name": "Analysis tabs generation",
+          "t": 560,
+          "roadmap_id": "573362",
+          "quote": "Copilot can generate analysis tabs from natural language questions"
         }
       ]
     },
     "video/2vUCR16b85o": {
       "kind": "video",
       "key": "video/2vUCR16b85o",
-      "hash": "91b2f27ff599bc77de08fafac770805f11ef342e788eb47d135a726c62477614",
+      "hash": "d6923794641ddcc83c69202eaf738066c8e36093dc24737625df27effae55370",
       "video_id": "2vUCR16b85o",
       "title": "Store Files Outside Business Central Using External File Accounts (BC 2025 Wave 1)",
-      "at": "2026-11-16T00:54:06.496Z",
+      "at": "2026-12-12T01:02:55.348Z",
       "matches": []
     },
     "video/2Zz55J8rt8I": {
       "kind": "video",
       "key": "video/2Zz55J8rt8I",
-      "hash": "80a80ee56caaf9ffa222c5a8be17b6044136900e3f96d3997af9cdbbc7315e63",
+      "hash": "42fcde0f3baedc2aed1ec3fd3506e1a0d1031dbd040c43bd04fdcfe11087e077",
       "video_id": "2Zz55J8rt8I",
       "title": "Use Teaching Tips to Educate and Guide Users",
-      "at": "2026-11-15T00:43:55.580Z",
+      "at": "2026-12-12T01:02:52.262Z",
       "matches": []
     },
     "video/3jr6gUuGem4": {

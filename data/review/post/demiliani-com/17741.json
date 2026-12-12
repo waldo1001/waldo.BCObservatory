@@ -1,25 +1,21 @@
 {
   "item_id": "blog/demiliani-com/17741",
-  "input_hash": "ce38c0c0352a57b035a4467d22499d4041f41682db77bcb5d5e76c76ffc8c341",
-  "verdict": "fix",
+  "input_hash": "c9e59765ab2ce75896b94844fcebe812a761064d273b9cbfd13dafc7e8223a14",
+  "verdict": "approve",
   "by": "opus",
-  "at": "2026-12-10T01:05:41.791Z",
+  "at": "2026-12-12T01:06:11.863Z",
   "issues": [
-    "The summary leaves out that this is the hub post for a series across four blogs, tied to the authors' book, and that it maps each chapter to a different AI approach.",
-    "The summary presents the tool and testing material as covered here in depth. The post mostly outlines what the book chapters cover.",
-    "The last key point says custom agents suit problems with clear ownership. The post only says the room-assignment agent leaves the organizer in control, so that point was reworded.",
-    "The systems, objects and features all come from the post. Objects typed as other are not AL objects, but the post names them, so they stay. No quotes to check."
+    "The summary and key points match the series overview and its advice about bottlenecks, boundaries and testing.",
+    "The objects listed as other (the MCP server, Logic Apps Agent Loop and the AI Development Toolkit) are all named in the post.",
+    "The quote is verbatim and relevant."
   ],
-  "applied": [
-    "summary rewritten",
-    "key points rewritten"
-  ],
+  "applied": [],
   "rejected_edits": [],
   "prompt_version": 1,
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.069796,
-    "posts_in_call": 1
+    "cost_usd": 0.030981,
+    "posts_in_call": 4
   }
 }

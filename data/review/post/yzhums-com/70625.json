@@ -1,0 +1,20 @@
+{
+  "item_id": "blog/yzhums-com/70625",
+  "input_hash": "5de94f77c4b33652f7d56125ef6752818d7a861c61dfdae64ad7bbfb00f6f654",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-12T01:06:11.863Z",
+  "issues": [
+    "The summary and key points correctly describe IsNormalField in Codeunit 423 and the FieldRef.Class alternative.",
+    "Both quotes appear in the post and are useful."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030981,
+    "posts_in_call": 4
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:27.085Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,6 +98,6 @@ Start with the how-to page to learn the workflow, then read the FAQ to understan
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: Introducing the Business Foundation and the No. Series Module (2024 release wave 1)](../../../videos/kbRTIWH-nio.md) (video): "Copilot Support for Number Series Module"
-- [What's New: Suggest Number Series with Copilot (2024 release wave 2)](../../../videos/MpDKjl7zzdk.md) (video): "Suggest Number Series with Copilot; number series; ai-generated content"
+- [What's New: Suggest Number Series with Copilot (2024 release wave 2)](../../../videos/MpDKjl7zzdk.md) (video): "Suggest Number Series with Copilot; number series; copilot; ai-generated content"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -1,6 +1,6 @@
 # BC Observatory: Codeunit objects
 
-4160 objects, by id.
+4162 objects, by id.
 
 - [Codeunit 2 "Company-Initialize"](2.md): Base Application
 - [Codeunit 3 "G/L Account-Indent"](3.md): Base Application
@@ -2584,6 +2584,7 @@
 - [Codeunit 6924 "Travel Req. Linked Reports"](6924.md): ExpenseAgent
 - [Codeunit 6925 "No Receipt Declaration Mgt."](6925.md): ExpenseAgent
 - [Codeunit 6926 "Expense Activity Log Mgt."](6926.md): ExpenseAgent
+- [Codeunit 6927 "Exp. Report Change Log Mgt."](6927.md): ExpenseAgent
 - [Codeunit 6930 "Expense Agent MCP Config."](6930.md): ExpenseAgent, obsolete 28.0
 - [Codeunit 6931 "Expense Vendor Matching"](6931.md): ExpenseAgent
 - [Codeunit 6935 "EA Agent Scheduler"](6935.md): ExpenseAgent
@@ -2833,6 +2834,7 @@
 - [Codeunit 7448 "EA Corp Card Expense Match"](7448.md): ExpenseAgent
 - [Codeunit 7449 "EA Corp Card Liability Mgt"](7449.md): ExpenseAgent
 - [Codeunit 7450 "EA Card Receipt Data Apply"](7450.md): ExpenseAgent
+- [Codeunit 7451 "EA Receipt Requirement"](7451.md): ExpenseAgent
 - [Codeunit 7499 "Item From Picture"](7499.md): Base Application
 - [Codeunit 7500 "Item Attribute Management"](7500.md): Base Application
 - [Codeunit 7568 "Geolocation"](7568.md): System Application

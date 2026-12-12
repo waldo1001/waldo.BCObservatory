@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.784Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -241,6 +241,7 @@ links:
   localizations: []
   videos:
     - video/DVgclv3alZU
+    - video/fJGY6d-2lO8
     - video/rAaUiKByyEE
     - video/zXoSeH1cmaE
   posts: []
@@ -256,7 +257,7 @@ children: []
 coverage:
   learn: 24
   code: 22
-  video: 3
+  video: 4
   blog: 0
   guideline: 0
 bc_forms:
@@ -347,7 +348,8 @@ Start with the Power BI Sales app page and the Sales Overview report. Then use t
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's New: Enhanced Power BI and Excel with Business Central (2026 release wave 1)](../../../../../videos/DVgclv3alZU.md) (video): "Power BI Sales App - Customer Retention Analysis; abc analysis"
+- [What's New: Enhanced Power BI and Excel with Business Central (2026 release wave 1)](../../../../../videos/DVgclv3alZU.md) (video): "Power BI Sales App - Customer Retention Analysis; Power BI Inventory App"
+- [What's New: Enhanced Sales Analytics (2026 release wave 1)](../../../../../videos/fJGY6d-2lO8.md) (video): "Power BI; sales analytics; Customer Retention Overview Reports"
 - [What's New: Sales Analytics (2025 release wave 2)](../../../../../videos/rAaUiKByyEE.md) (video): "Sales forecasting in PowerBI; Support for non-item sales types"
 - [What's New: Power BI (for Sales) (2025 release wave 1)](../../../../../videos/zXoSeH1cmaE.md) (video): "Enhanced Power BI Sales App; Opportunity Overview Report; Sales Quote Overview"
 

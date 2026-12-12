@@ -2,7 +2,7 @@
 id: topic/business-central/copilot-and-agent-capabilities/autofill-preview
 type: topic
 title: Autofill (preview)
-summary: Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. This section answers how autofill works, where suggestions come from (business data, AI, web search), and how to review them responsibly.
+summary: Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. It answers questions about how to use suggestions, clipboard and web search sources, and about responsible AI, limits, data handling and review practices.
 tier: official
 language: en
 system: copilot
@@ -12,16 +12,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 0160f8539591794e6118ee65c63eb20b14090bcb4ab5fbcbe1bb12f0bee74b0d
+  input_hash: 8406a11490be61746269d91e2f2beca6a554a13163db5043f73b92c451e15ddd
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/autofill-fields-with-copilot
     title: Autofill fields with Copilot (preview)
-    date: "2026-11-24"
+    date: "2026-12-01"
     commit: null
     t: null
     quote: null
@@ -42,6 +42,7 @@ links:
     - topic/business-central/copilot-and-agent-capabilities
   localizations: []
   videos:
+    - video/_JkZCp64jNw
     - video/PB2ZG8fM3EE
     - video/SH4Ffukj3P4
   posts:
@@ -57,7 +58,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 2
+  video: 3
   blog: 2
   guideline: 0
 bc_forms: []
@@ -67,28 +68,28 @@ narrative: generated
 
 # Autofill (preview)
 
-> Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. This section answers how autofill works, where suggestions come from (business data, AI, web search), and how to review them responsibly.
+> Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. It answers questions about how to use suggestions, clipboard and web search sources, and about responsible AI, limits, data handling and review practices.
 
 Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Autofill (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Autofill is a Copilot preview feature that proposes values for editable blank fields when you create or change records on card and document pages. Suggestions are based on business data, AI, or web searches, and you decide which ones to accept or discard.
+Autofill with Copilot fills in blank editable fields on card and document pages. It suggests values based on page context, clipboard content, or web search. Users review each suggestion and can accept or discard it before saving. The pages refer to update 26.4 / version 26.4.
 
-The section has two pages. The first, "Autofill fields with Copilot (preview)", is the how-to: it covers the suggestion experience, auto paste from the clipboard, Bing web search, suggestion details and feedback, FastTab support, and the Keep all button. The second, "Responsible AI FAQ for Autofill (preview)", explains capabilities, evaluation, limitations, data residency, security, content filtering, and best practices for reviewing suggestions.
+The section has two pages. "Autofill fields with Copilot (preview)" is the how-to page. It covers the Copilot icon on fields, auto paste from clipboard, web search suggestions, managing suggestions, keyboard shortcuts and clipboard access control. "Responsible AI FAQ for Autofill (preview)" explains capabilities, evaluation methodology, limitations, data residency, security and best practices for reviewing suggestions.
 
-Start with the how-to page to learn the behavior, then read the FAQ before enabling it for users, especially if data handling or web search matters in your organization.
+Start with the usage page to learn how the feature works. Then read the FAQ before enabling it for users, especially if clipboard access or web search (Bing Search) matters for your data policies.
 
 ## Key points
 
-- Autofill suggests values for editable blank fields on card and document pages.
-- Suggestions can come from business data, AI, or web searches (Bing).
-- Users stay in control: accept or discard individual suggestions, or use Keep all to accept them in one step.
-- Auto paste can generate suggestions from clipboard content.
-- Suggestion details and feedback options are available, and FastTabs are supported.
-- The how-to page mentions update 26.4 and update 29; the FAQ refers to version 26.4.
-- The Responsible AI FAQ covers limitations, data residency, security, content filtering, and review best practices.
-- The feature is in preview.
+- Autofill suggests values for blank editable fields on card and document pages.
+- Suggestions can come from page context, clipboard content, or web search.
+- Users can accept or discard suggestions individually before saving.
+- Auto paste from clipboard is supported, with clipboard access control.
+- Keyboard shortcuts are available for working with suggestions.
+- The feature is in preview and the pages reference update/version 26.4.
+- The Responsible AI FAQ covers evaluation, limitations, data residency, security and content filtering.
+- The FAQ advises reviewing suggestions before saving them.
 
 ## Learn pages
 
@@ -100,7 +101,8 @@ Start with the how-to page to learn the behavior, then read the FAQ before enabl
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Business Central 2025 wave 2 (BC27): Autofill contact details with Copilot](../../../posts/yzhums-com/68043.md) (community post): "Copilot autofill now searches the web via Bing to suggest customer or vendor contact details"
-- [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../../../posts/yzhums-com/77758.md) (community post): "Auto paste is a new enhancement to the existing Autofill Fields with Copilot"
+- [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../../../posts/yzhums-com/77758.md) (community post): "Auto paste, an enhancement to the Autofill Fields with Copilot feature"
+- [Business Central Launch Event 2025 Release Wave 1 - Recording of Live Opening](../../../videos/_JkZCp64jNw.md) (video): "Copilot Autofill; Copilot Summarize"
 - [What's New: Autofill Fields with Copilot (2025 release wave 1)](../../../videos/PB2ZG8fM3EE.md) (video): "copilot autofill; field suggestions; keyboard shortcuts; web search"
 - [What's New: Autofill Contact Details with Copilot (2025 release wave 2)](../../../videos/SH4Ffukj3P4.md) (video): "Copilot Autofill with Web Search for Contact Details; Bing Search"
 

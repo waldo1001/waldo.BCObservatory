@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.732Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -523,7 +523,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9478 feat(Sustainability): Add Reverse Transaction for Sustainability Ledger Entries](../../../changes/bcapps/9478.md) (code change): "Users can now reverse posted Sustainability Ledger Entries manually from the page"
 - [#9613 [Master] - Sustainability: Specific Carbon Tracking, Item Charge emissions & setup fixes (Bugs 641051, 641486, 641487, 641049, 641222, 641055, 641289, 641224, 641309)](../../../changes/bcapps/9613.md) (code change): "Sustainability module fixes for carbon tracking with item charges"
 - [Introducing: Sustainability in Business Central (2024 release wave 1)](../../../videos/_ynMUzh956w.md) (video): "Sustainability journal; Chart of sustainability accounts; Emissions calculation formulas"
-- [What's New: Default Sustainability Information (2025 release wave 1)](../../../videos/2_yYu3RgYwo.md) (video): "Default Sustainability Information; sustainability setup; emissions; carbon equivalent"
+- [What's New: Default Sustainability Information (2025 release wave 1)](../../../videos/2_yYu3RgYwo.md) (video): "default values; sustainability setup; emissions; carbon equivalent"
 - [What's New: Sustainability Copilot (2025 release wave 2)](../../../videos/bHXEbtsx0JY.md) (video): "Calculate CO2 in Sustainability Journal; Emission Factor Lookup"
 - [What's New in Sustainability: Track Your Energy Consumption (2025 release wave 2)](../../../videos/i-MTLNYwA9o.md) (video): "Track Your Energy Consumption emissions reporting energy sources kilowatt hours"
 - [What's New: Copilot for Sustainability (2025 release wave 1)](../../../videos/JBGuaqk5nXk.md) (video): "Calculate CO2 copilot action; Emission factor file uploads"
@@ -533,11 +533,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Water and Waste Management (2025 release wave 1)](../../../videos/MaMwHvimNTY.md) (video): "Water and waste management; sustainability ledger; emissions tracking"
 - [What's New in Sustainability (2024 release wave 2)](../../../videos/NYG4pOtW-Xw.md) (video): "Emissions tracking; carbon accounting; sustainability ledger; carbon credits"
 - [What's New in Sustainability: Reporting CSRD (2025 release wave 2)](../../../videos/qPInVj03wkY.md) (video): "CSRD reporting; esg aggregation; compliance reporting; sustainability ledger"
-- [What's new in Sustainability (2026 release wave 2)](../../../videos/t_UXxbvgnHY.md) (video): "formulas; value chain emissions; scope three; item tracking; fixed assets"
+- [What's new in Sustainability (2026 release wave 2)](../../../videos/t_UXxbvgnHY.md) (video): "formulas; value chain emissions; scope three; ESG reporting"
 - [End To End Sustainability Tracking and Reporting for SMBs](../../../videos/uan4dV9eVCA.md) (video): "End To End Sustainability Tracking and Reporting for SMBs"
 - [What's New in Sustainability: Measure All Gasses as Carbon Equivalents (2025 release wave 2)](../../../videos/UKVp28M5TtU.md) (video): "Measure All Gasses as Carbon Equivalents carbon equivalents; emission factors; sustainability setup"
-- [What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)](../../../videos/WZUQ9X26MLo.md) (video): "EUDR Certificate Capture; item tracking; deforestation regulation; supply chain compliance"
-- [What's New in Sustainability: Sustainability Journals Approval (2025 release wave 2)](../../../videos/XYr0xwgpomA.md) (video): "Sustainability Journals Approval approval workflow; compliance reporting; csrd; batch approval"
+- [What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)](../../../videos/WZUQ9X26MLo.md) (video): "EUDR Certificate Capture; item tracking; deforestation regulation"
+- [What's New in Sustainability: Sustainability Journals Approval (2025 release wave 2)](../../../videos/XYr0xwgpomA.md) (video): "sustainability journal approval; approval workflow; compliance reporting"
 
 ## Business Central pages and reports
 

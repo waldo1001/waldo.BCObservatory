@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -247,7 +247,6 @@ links:
   localizations: []
   videos:
     - video/cc6rEVDhlzs
-    - video/gBB0elWQWM8
     - video/tP-0VcN7fcU
   posts:
     - post/yzhums-com/77717
@@ -267,7 +266,7 @@ children:
 coverage:
   learn: 22
   code: 50
-  video: 3
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -392,7 +391,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../../../../posts/yzhums-com/77717.md) (community post): "Logo Position on Documents setting in Sales & Receivables Setup allows you"
 - [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../../videos/cc6rEVDhlzs.md) (video): "Customer templates in Business Central"
-- [Warn Salespeople That a Product Will Soon be Out of Stock](../../../../videos/gBB0elWQWM8.md) (video): "Stock out warning on sales lines; Stock out warning toggle"
 - [Comparing Classes and Templates between Dynamics GP and Dynamics Business Central (2024)](../../../../videos/tP-0VcN7fcU.md) (video): "Customer templates; Posting groups in customer templates"
 
 ## Business Central pages and reports

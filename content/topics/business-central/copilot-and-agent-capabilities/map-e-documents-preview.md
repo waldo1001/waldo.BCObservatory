@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:20.721Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -95,6 +95,6 @@ Start with the how-to page to understand the workflow, then read the FAQ for the
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "Introducing: E-Invoice Matching with Copilot (2024 release wave 1)"
+- [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "E-Invoice Matching with Copilot; electronic documents; semantic matching"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

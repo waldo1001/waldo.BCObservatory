@@ -8,11 +8,11 @@
   ],
   "summary": "The system-owned Chat capability is renamed to Microsoft Copilot when the MicrosoftCopilotGA feature gate is enabled, while other apps' Chat capabilities retain their current names.",
   "key_points": [
-    "Chat entry renamed to Microsoft Copilot only for system-owned capability when GA gate is active",
-    "Other apps' capabilities and all activation statuses remain unchanged",
-    "Display-only change with no schema or registration modifications",
-    "New tests added to verify Chat capabilities of other apps and capability names stay unchanged",
-    "No impact on capability identity, placement, or behavior"
+    "System-owned Chat capability shows as Microsoft Copilot when the MicrosoftCopilotGA gate is enabled",
+    "Without the gate the existing caption is kept",
+    "Other apps' capabilities keep their names",
+    "Capability identity, activation status and availability section are unchanged",
+    "Display-only change with no schema or registration changes; new tests cover unchanged names"
   ],
   "change_kind": "feature",
   "behavior_change": true,

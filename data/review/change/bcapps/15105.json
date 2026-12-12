@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15105",
+  "input_hash": "2004e8f61237b95bec72d20e83e62d532df972b71a5ea5c3db7499ccb5c4cd40",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-12T01:06:40.995Z",
+  "issues": [
+    "The description says only labels changed, so behavior_change true conflicts with the page's own 'no functional logic modifications' point.",
+    "Saying 'all references' changed overstates it; object names such as 'No Receipt Declaration Mgt.' are unchanged."
+  ],
+  "applied": [
+    "key points rewritten",
+    "behaviour change false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023298,
+    "changes_in_call": 6
+  }
+}

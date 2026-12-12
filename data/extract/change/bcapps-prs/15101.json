@@ -8,10 +8,10 @@
   ],
   "summary": "Removed custom permission set assignment code from Payables Agent setup that was overriding user-assigned permission sets on every setup update.",
   "key_points": [
-    "Stopped overriding custom permission sets assigned to the agent during setup updates",
-    "Agent system module now handles permission set assignment at creation based on metadata",
-    "Aligns Payables Agent behavior with Service Operations Agent approach",
-    "Fixes regression from V2 foundations merge that affected V1"
+    "Setup updates no longer overwrite custom permission sets assigned to the Payables Agent",
+    "Agent system module already assigns the permission set declared in metadata when the agent is created",
+    "Matches how SOA handles permission sets",
+    "Fixes a V1 regression from the PA V2 foundations merge; the affected code had not shipped yet"
   ],
   "change_kind": "fix",
   "behavior_change": true,

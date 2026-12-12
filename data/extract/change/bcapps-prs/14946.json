@@ -8,11 +8,10 @@
   ],
   "summary": "The Expense Agent HTTP client now returns specific, actionable error messages based on HTTP status codes and service response codes when environment registration fails, helping admins diagnose permission, sign-in, and configuration issues.",
   "key_points": [
-    "HTTP status codes and JSON error codes determine which error message to show",
-    "Messages guide users to retry, contact administrators, or update permissions and settings",
-    "Navigation actions to Expense Management Setup appear when users lack Can Configure Agent permission",
-    "Generic 'Failed to register environment' message replaced with detailed diagnostic context",
-    "Details include operation type, HTTP status, correlation ID, and timestamp"
+    "EA Http Client raises an ErrorInfo chosen from the HTTP status and JSON errorCode instead of one generic message",
+    "Separate messages for no response, sign-in failures, tenant mismatch and missing Agent Access Control entries",
+    "An Open Expense Management Setup action is offered for permission errors when the user can manage agents",
+    "Detailed message includes operation, HTTP status, correlation ID and UTC time; the service's own text is not shown"
   ],
   "change_kind": "feature",
   "behavior_change": true,

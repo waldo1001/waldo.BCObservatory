@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.255Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,7 +43,6 @@ links:
   localizations: []
   videos:
     - video/_1LhwG2ZgFw
-    - video/bCIcq1zESKk
     - video/cZCSi6khZFo
     - video/qmGxeq5FJis
   posts:
@@ -64,7 +63,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 4
+  video: 3
   blog: 1
   guideline: 0
 bc_forms: []
@@ -114,7 +113,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14307 [SLS][29.x] Backport production app updates for GPT-5.6 Ceres](../../../changes/bcapps/14307.md) (code change): "Sales Lines Suggestions production changes from main to 29.x"
 - [Dynamics 365 Business Central Blog Series: Handle CSV (comma-separated values) files](../../../posts/yzhums-com/68672.md) (community post): "Since 2024 wave 2 (BC25), Copilot can suggest sales lines from a CSV file."
 - [What's New: Sales Lines Suggestions with Copilot (2024 release wave 1)](../../../videos/_1LhwG2ZgFw.md) (video): "sales line suggestions; copilot; keyword extraction; context understanding"
-- [What's New: Item Substitution with Copilot (2024 release wave 2)](../../../videos/bCIcq1zESKk.md) (video): "Sales line suggestion with Copilot; Data search enhancement"
 - [Introducing: Sales Lines Suggestions with Copilot ( 2024 release wave 1)](../../../videos/cZCSi6khZFo.md) (video): "Sales Line Suggestion with Copilot; Item Search via Attributes and Catalog"
 - [Create Sales Lines with Copilot in Dynamics 365 Business Central (2024)](../../../videos/qmGxeq5FJis.md) (video): "Create Sales Lines with Copilot in Dynamics 365 Business Central"
 

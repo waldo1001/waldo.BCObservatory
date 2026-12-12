@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:23.944Z"
+  at: "2026-12-12T00:15:19.223Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1938ee8155fe4169b1385804673f5313efd4c602
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/312
   related:
     - to: object/codeunit/1303
       title: codeunit 1303 "Correct Posted Sales Invoice"
@@ -123,6 +124,10 @@ See sample: [`posting-checks-must-accept-credit-memos-the-system-creates.bad.al`
 
 - [codeunit 1303 "Correct Posted Sales Invoice"](../../../../objects/codeunit/1303.md) (possibly related: a code span names it)
 - [codeunit 1313 "Correct Posted Purch. Invoice"](../../../../objects/codeunit/1313.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../../../../changes/bcquality/312.md), 2026-12-10
 
 ---
 

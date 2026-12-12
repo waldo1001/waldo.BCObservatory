@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:29.802Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-12T01:08:55.831Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,10 +74,11 @@ links:
     - topic/dev-itpro/integration
   localizations: []
   videos:
-    - video/3tmaVpPTQLw
     - video/5Qfc7r618OM
     - video/6vHJQggN4F4
     - video/AR2FiD64wbw
+    - video/ayXdXFyFEjY
+    - video/B-pxLlb-UN0
     - video/cuez5kIanKo
     - video/e5Dr3jzCLM8
     - video/gy_6QnFpiEw
@@ -86,6 +87,7 @@ links:
     - video/lClKXB8xXIE
     - video/NMO822Jf_4E
     - video/p-pwG6f5srY
+    - video/StIVhsnOHWY
     - video/VjYMhjjc3uw
     - video/YSDfDjrMUb0
   posts: []
@@ -112,6 +114,7 @@ links:
     - change/bcapps/11611
     - change/bcapps/11658
     - change/bcapps/11660
+    - change/bcapps/11815
     - change/bcapps/11854
     - change/bcapps/11866
     - change/bcapps/11899
@@ -121,12 +124,15 @@ links:
     - change/bcapps/12260
     - change/bcapps/12691
     - change/bcapps/13678
+    - change/bcapps/13737
+    - change/bcapps/13794
     - change/bcapps/13883
     - change/bcapps/13899
     - change/bcapps/14060
     - change/bcapps/14123
     - change/bcapps/14282
     - change/bcapps/14390
+    - change/bcapps/14699
     - change/bcapps/8554
     - change/bcapps/8577
     - change/bcapps/8587
@@ -152,6 +158,7 @@ links:
     - change/bcapps/9737
     - change/bcapps/9751
     - change/bcapps/9772
+    - change/bcapps/9860
     - change/bcapps/9952
 learn_toc_path:
   - Integration
@@ -162,7 +169,7 @@ children: []
 coverage:
   learn: 4
   code: 16
-  video: 14
+  video: 16
   blog: 0
   guideline: 0
 bc_forms:
@@ -245,6 +252,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11611 [Shopify] Add GraphQL type to request telemetry](../../../changes/bcapps/11611.md) (code change): "Shopify request telemetry now includes a GraphQL Type custom dimension"
 - [#11658 [Shopify] Limit webhook subscription payload fields](../../../changes/bcapps/11658.md) (code change): "Shopify webhook subscriptions now request only the required fields"
 - [#11660 Fix #11377: Prevent invalid FatturaPA CAP values](../../../changes/bcapps/11660.md) (code change): "Validates company and domestic customer post codes before FatturaPA document generation"
+- [#11815 Improvements to E-Documents PO matching (E2E findings)](../../../changes/bcapps/11815.md) (code change): "E-Documents PO matching now correctly handles draft page warnings"
 - [#11854 [Shopify] Make refund currency codes read-only](../../../changes/bcapps/11854.md) (code change): "Currency Code fields on the Shopify Refund Header table are now read-only"
 - [#11866 [Shopify] Disable Sync Shipments To Shopify when no Shopify orders exist](../../../changes/bcapps/11866.md) (code change): "Sync Shipments To Shopify action on the Shopify Orders page is now disabled"
 - [#11899 [Shopify] Tax matching fixes for country, Canadian HST, and zero-rate lines](../../../changes/bcapps/11899.md) (code change): "Tax matching now runs only for US and Canadian orders"
@@ -254,12 +262,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12260 [Shopify] Fix shop card transaction navigation](../../../changes/bcapps/12260.md) (code change): "Shopify Shop Card payment transaction navigation now opens the correct"
 - [#12691 Support customer registration number as e-document party identifier for DE](../../../changes/bcapps/12691.md) (code change): "German customers can now use their registration number as the buyer identifier"
 - [#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company](../../../changes/bcapps/13678.md) (code change): "Shopify customer creation from companies now correctly applies payment terms"
+- [#13737 Bug 658069: [29.x] ICM 21000000019532: Original invoice reference (BT-25) missing from XRechnung and ZUGFeRD credit memo exports](../../../changes/bcapps/13737.md) (code change): "original invoice reference (BT-25) missing from XRechnung and ZUGFeRD credit memo exports"
+- [#13794 Fix buyer VAT country handling in electronic document exports](../../../changes/bcapps/13794.md) (code change): "Electronic document exports now correctly handle buyer VAT country information"
 - [#13883 [Shopify] Initialize return processing for existing shops on upgrade](../../../changes/bcapps/13883.md) (code change): "Initialize return processing for existing shops on upgrade"
 - [#13899 Bugfix/issue 13425 shopify wrong curr amount refund](../../../changes/bcapps/13899.md) (code change): "Fixed Shopify refund sales line creation to use the correct amount"
 - [#14060 [Shopify] Automatically move negative exchange lines](../../../changes/bcapps/14060.md) (code change): "Automatically move negative exchange lines from return orders into separate sales"
 - [#14123 [Shopify] Keep gift cards from unverified POS returns on the sales invoice](../../../changes/bcapps/14123.md) (code change): "Shopify gift card handling on POS unverified returns so they remain on sales invoices"
 - [#14282 [Shopify] Check staff access independently of plan detection](../../../changes/bcapps/14282.md) (code change): "Shopify connector now checks staff member access independently through API queries"
 - [#14390 [main] [E-Documents][PEPPOL] V1 import fails for UBL invoices using alternate cac/cbc namespace prefixes](../../../changes/bcapps/14390.md) (code change): "PEPPOL import for UBL invoices now handles alternate"
+- [#14699 [main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.](../../../changes/bcapps/14699.md) (code change): "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number"
 - [#8554 [Shopify] Fix incorrect G/L line on credit memo for refund with exchange item](../../../changes/bcapps/8554.md) (code change): "Shopify connector now correctly handles credit memos for refunds"
 - [#8577 [Shopify] Fix #7724: Resolve Option 1 Name from existing Shopify Variant records](../../../changes/bcapps/8577.md) (code change): "Fix #7724: Resolve Option 1 Name from existing Shopify Variant records"
 - [#8587 [Shopify] Make codeunit 30272 "Shpfy Update Price Source" public](../../../changes/bcapps/8587.md) (code change): "Make codeunit 30272 "Shpfy Update Price Source" public. Codeunit 30272"
@@ -285,21 +296,24 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9737 [E-Document] Move Data Exchange definitions from labels to app resource files](../../../changes/bcapps/9737.md) (code change): "E-Document installation moved eight PEPPOL Data Exchange Definition XMLs from translatable AL labels"
 - [#9751 Extract invoice date into Invoice Date field and recover due date fro…](../../../changes/bcapps/9751.md) (code change): "Invoice Date on the purchase draft is now filled from the extracted invoice date"
 - [#9772 [PA][Pioneer]: Numeric line fields mis-extracted (discount, quantity, unit of measure)](../../../changes/bcapps/9772.md) (code change): "E-Document importer now preserves zero quantities instead of forcing them to 1"
+- [#9860 [Bug]: [DE] XRechnung/ZUGFeRD - Item Charge lines exported without a valid unit of measure code (BR-CL-23 / BR-23 on BT-130)](../../../changes/bcapps/9860.md) (code change): "Item charge lines are now correctly exported as allowances or charges in XRechnung and ZUGFeRD"
 - [#9952 Show address lines 1-3 in address lookup display text](../../../changes/bcapps/9952.md) (code change): "address lookup modal for Ideal Postcodes now displays address lines"
-- [What's New: Shopify Connector B2B Functionality (2024 release wave 1)](../../../videos/3tmaVpPTQLw.md) (video): "Shopify Connector B2B Functionality order editing company synchronization inventory"
-- [What's New in Shopify Connector: Troubleshoot export issues -skipped records page (2025)](../../../videos/5Qfc7r618OM.md) (video): "Shopify skipped records page; Logging mode field for Shopify connector"
-- [What's New: Product Information Management in Shopify Connector (2026 release wave 1)](../../../videos/6vHJQggN4F4.md) (video): "Item Variant Image Export to Shopify; Item Attributes for Shopify Options"
-- [What's New: Shopify Connector (2024 release wave 2) in 2 minutes](../../../videos/AR2FiD64wbw.md) (video): "Meta Fields Import/Export; Language Translation Synchronization"
+- [What's New in Shopify Connector: Troubleshoot export issues -skipped records page (2025)](../../../videos/5Qfc7r618OM.md) (video): "Shopify skipped records page; Logging mode field for Shopify connector; Show record functionality in skipped records page"
+- [What's New: Product Information Management in Shopify Connector (2026 release wave 1)](../../../videos/6vHJQggN4F4.md) (video): "Item Variant Image Export to Shopify; Item Attributes for Shopify Options; Custom Product Collections"
+- [What's New: Shopify Connector (2024 release wave 2) in 2 minutes](../../../videos/AR2FiD64wbw.md) (video): "Meta Fields Import/Export; Language Translation Synchronization; Company Catalogs Pricing Sync"
+- [Drive Sales with AI-Generated Product Descriptions in Business Central (2024 release wave 1)](../../../videos/ayXdXFyFEjY.md) (video): "Shopify integration; e-commerce; Shopify connector"
+- [What's New: Shopify Connector - Overview (2026 release wave 1)](../../../videos/B-pxLlb-UN0.md) (video): "Item variant images and attributes support; Shopify collections import and mapping; Item import from Shopify with product details"
 - [What's New in Shopify Connector: Activate Sales Channels (2025 release wave 1)](../../../videos/cuez5kIanKo.md) (video): "Shopify connector; sales channels; product export; channel activation"
-- [Introducing: Shopify and Dynamics 365 Business Central (2023)](../../../videos/e5Dr3jzCLM8.md) (video): "shopify integration; inventory synchronization; order fulfillment"
+- [Introducing: Shopify and Dynamics 365 Business Central (2023)](../../../videos/e5Dr3jzCLM8.md) (video): "Shopify integration with Business Central; Automatic inventory synchronization"
 - [What's New in Shopify Connector: Prices for Markets (2025 release wave 2)](../../../videos/gy_6QnFpiEw.md) (video): "shopify connector; market pricing; multi-currency; price catalogs"
 - [What's New in Shopify Connector: Metafields (2025 release wave 1)](../../../videos/h5PQI4I4b7c.md) (video): "shopify connector; metafields; synchronization; extensibility"
 - [What's New in Shopify Connector: Point of Sale (2025 release wave 2)](../../../videos/inuqqx12yJ8.md) (video): "shopify pos; point of sale; shopify connector; order synchronization"
-- [What's New: Troubleshooting Shopify Integration (2023 release wave 2)](../../../videos/lClKXB8xXIE.md) (video): "shopify integration; logging; troubleshooting; order synchronization"
+- [What's New: Troubleshooting Shopify Integration (2023 release wave 2)](../../../videos/lClKXB8xXIE.md) (video): "shopify integration; logging; troubleshooting; order synchronization; fulfillment"
 - [What's New: Processing of Presentment Currencies in Shopify (2026 release wave 1)](../../../videos/NMO822Jf_4E.md) (video): "Presentment currency support in Shopify order processing"
-- [What's New: Shopify Connector (2024 release wave 2)](../../../videos/p-pwG6f5srY.md) (video): "shopify connector; custom fields; product synchronization; translations"
+- [What's New: Shopify Connector (2024 release wave 2)](../../../videos/p-pwG6f5srY.md) (video): "shopify connector; custom fields; meta fields; product synchronization; translations"
+- [What's New in Shopify Connector: Troubleshoot Synchronization (2025 release wave 2)](../../../videos/StIVhsnOHWY.md) (video): "Shopify connector; troubleshooting; synchronization; job queue; logging"
 - [What's New in Shopify Connector: Shopify B2B Companies and Company Locations (2025 release wave 2)](../../../videos/VjYMhjjc3uw.md) (video): "Shopify B2B Companies with Multiple Locations; Shopify Orders Import"
-- [What's new in Shopify Connector: Overview (2026 release wave 2)](../../../videos/YSDfDjrMUb0.md) (video): "product synchronization; tariff codes; b2b; company synchronization"
+- [What's new in Shopify Connector: Overview (2026 release wave 2)](../../../videos/YSDfDjrMUb0.md) (video): "shopify connector; product synchronization; tariff codes; b2b; company synchronization"
 
 ## Business Central pages and reports
 
