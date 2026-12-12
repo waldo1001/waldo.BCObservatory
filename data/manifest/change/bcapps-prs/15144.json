@@ -6,7 +6,7 @@
   "title": "Pin BCApps code review to BCQuality 1.11",
   "url": "https://github.com/microsoft/BCApps/pull/15144",
   "published_at": "2026-12-11T14:04:40Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
@@ -31,5 +31,8 @@
     ],
     "community_contribution": false,
     "title_key": "pin bcapps code review to bcquality 1 11"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-12T00:17:28.267Z",
+  "retry_after": null
 }

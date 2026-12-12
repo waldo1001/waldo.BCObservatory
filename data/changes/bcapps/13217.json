@@ -1,0 +1,197 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 13217,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/13217",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-11T11:01:50Z",
+  "merge_commit_sha": "667eb59f5b2c6f7f53cef4143a104839bf42caa9",
+  "author": "ventselartur",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[FR] Redirect payment management pages based on feature state",
+  "body_hash": "7f231e275f918a0c7a8a73718886300b075ca24591be563f0a6707c37211ab38",
+  "fixes_issues": [],
+  "work_items": [
+    656576
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/app/src/PageExtensions/PaymentReport.PageExt.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 11,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/app/src/PageExtensions/ViewEditPaymentLine.PageExt.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 11,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/app/src/Pages/PaymentReportFR.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/app/src/Pages/PaymentSlipListFR.Page.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/app/src/Pages/ViewEditPaymentLineFR.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/test/src/RegularTests/UTTABPaymentManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 143,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Local/BankMgt/Payment/PaymentReport.Page.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Local/BankMgt/Payment/PaymentSlipList.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Local/BankMgt/Payment/ViewEditPaymentLine.Page.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "additions": 199,
+    "deletions": 35,
+    "al": 8
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/FR/PaymentManagementFR/app/src/PageExtensions/PaymentReport.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/10843",
+        "type": "pageextension",
+        "id": 10843,
+        "name": "Payment Report",
+        "app": "PaymentManagementFR",
+        "cc": "fr",
+        "page": "pageextension/10843-fr"
+      },
+      {
+        "path": "src/Apps/FR/PaymentManagementFR/app/src/PageExtensions/ViewEditPaymentLine.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/10845",
+        "type": "pageextension",
+        "id": 10845,
+        "name": "View/Edit Payment Line",
+        "app": "PaymentManagementFR",
+        "cc": "fr",
+        "page": "pageextension/10845-fr"
+      },
+      {
+        "path": "src/Apps/FR/PaymentManagementFR/app/src/Pages/PaymentReportFR.Page.al",
+        "status": "modified",
+        "key": "page/10841",
+        "type": "page",
+        "id": 10841,
+        "name": "Payment Report FR",
+        "app": "PaymentManagementFR",
+        "cc": "fr",
+        "page": "page/10841-fr"
+      },
+      {
+        "path": "src/Apps/FR/PaymentManagementFR/app/src/Pages/PaymentSlipListFR.Page.al",
+        "status": "modified",
+        "key": "page/10846",
+        "type": "page",
+        "id": 10846,
+        "name": "Payment Slip List FR",
+        "app": "PaymentManagementFR",
+        "cc": "fr",
+        "page": "page/10846-fr"
+      },
+      {
+        "path": "src/Apps/FR/PaymentManagementFR/app/src/Pages/ViewEditPaymentLineFR.Page.al",
+        "status": "modified",
+        "key": "page/10857",
+        "type": "page",
+        "id": 10857,
+        "name": "View/Edit Payment Line FR",
+        "app": "PaymentManagementFR",
+        "cc": "fr",
+        "page": "page/10857-fr"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Local/BankMgt/Payment/PaymentReport.Page.al",
+        "status": "modified",
+        "key": "page/10863",
+        "type": "page",
+        "id": 10863,
+        "name": "Payment Report",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "page/10863-fr"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Local/BankMgt/Payment/PaymentSlipList.Page.al",
+        "status": "modified",
+        "key": "page/10870",
+        "type": "page",
+        "id": 10870,
+        "name": "Payment Slip List",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "page/10870-fr"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Local/BankMgt/Payment/ViewEditPaymentLine.Page.al",
+        "status": "modified",
+        "key": "page/10862",
+        "type": "page",
+        "id": 10862,
+        "name": "View/Edit Payment Line",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "page/10862-fr"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application",
+    "PaymentManagementFR"
+  ]
+}

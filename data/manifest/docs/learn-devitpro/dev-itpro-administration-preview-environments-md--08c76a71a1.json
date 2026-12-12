@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments",
   "published_at": "2026-12-11T09:58:15.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T17:43:42.393Z",
+      "at": "2026-12-12T00:17:09.280Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005543
+      "cost_usd": 0.004215
     },
     "summarized": {
-      "at": "2026-10-06T17:44:15.088Z",
+      "at": "2026-12-12T00:17:09.282Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T17:44:15.097Z",
+      "at": "2026-12-12T00:17:09.283Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T17:44:15.126Z",
+      "at": "2026-12-12T00:17:09.284Z",
       "page": false
     }
   },
@@ -63,5 +63,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "fb36c322cc762ab81e8ecdc19683df5b7de57a1b"
+  "output_hash": "a3a6845a474b8e9339acbc8d481e718d7b85eaf965cd3e3655b0c9b0273835b5"
 }

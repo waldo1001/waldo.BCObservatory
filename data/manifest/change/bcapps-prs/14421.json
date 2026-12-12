@@ -6,14 +6,22 @@
   "title": "[29x]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled- #14243",
   "url": "https://github.com/microsoft/BCApps/pull/14421",
   "published_at": "2026-12-10T10:51:30Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:20:24.954Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "2bbfb59df9d359d3637b18643171bda631856a77:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14421,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "29x lot for lot accumulation splits supply into multiple requisition lines when dampener period and safety stock are enabled 14243"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-11T02:19:50.288Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ee0a93422d5aa40488c1a829f0a29d69191a1b679247c3030df94ff5a4a8f1cb"
 }

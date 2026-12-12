@@ -6,14 +6,22 @@
   "title": "[Bug][DE] ZUGFeRD export does not include document attachments (BG-24), unlike XRechnung",
   "url": "https://github.com/microsoft/BCApps/pull/14434",
   "published_at": "2026-12-10T10:45:11Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:20:25.613Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
     }
   },
   "input_hash": "629715895124da48af911cdbd1e4e453e18d19c6:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14434,
@@ -31,6 +39,7 @@
     "community_contribution": true,
     "title_key": "bug de zugferd export does not include document attachments bg 24 unlike xrechnung"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-11T02:20:06.074Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a1d98c7d8b5de650a404e5e9a77d7eb48dad7f40a28023427416f86257dcd075"
 }

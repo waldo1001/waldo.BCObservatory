@@ -1,0 +1,207 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14789,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14789",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-10T12:22:40Z",
+  "merge_commit_sha": "426cb81e81fc9503f6e1b79f70b65bd6b0386ede",
+  "author": "onbuyuka",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "[Shopify] Import restocking and return-shipping fees",
+  "body_hash": "66dd88f54e3d8ab99231535a6df2be1bb8641b89a03eeed8ae4b960d3e5e04b3",
+  "fixes_issues": [],
+  "work_items": [
+    660395
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Shopify/App/.resources/graphql/Returns/GetNextReturnLines.graphql",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/.resources/graphql/Returns/GetReturnHeader.graphql",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/.resources/graphql/Returns/GetReturnLines.graphql",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Tables/ShpfyRefundHeader.Table.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Return Refund Processing/Codeunits/ShpfyCreateSalesDocRefund.Codeunit.al",
+      "status": "modified",
+      "additions": 100,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Returns/Codeunits/ShpfyReturnsAPI.Codeunit.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Returns/Pages/ShpfyReturn.Page.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Returns/Pages/ShpfyReturnLines.Page.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Returns/Tables/ShpfyReturnHeader.Table.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Returns/Tables/ShpfyReturnLine.Table.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/README.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/Test/Order Refunds/ShpfyOrderRefundTest.Codeunit.al",
+      "status": "modified",
+      "additions": 553,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 12,
+    "additions": 737,
+    "deletions": 12,
+    "al": 7
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Tables/ShpfyRefundHeader.Table.al",
+        "status": "modified",
+        "key": "table/30142",
+        "type": "table",
+        "id": 30142,
+        "name": "Shpfy Refund Header",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "table/30142"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Return Refund Processing/Codeunits/ShpfyCreateSalesDocRefund.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/30246",
+        "type": "codeunit",
+        "id": 30246,
+        "name": "Shpfy Create Sales Doc. Refund",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "codeunit/30246"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Returns/Codeunits/ShpfyReturnsAPI.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/30250",
+        "type": "codeunit",
+        "id": 30250,
+        "name": "Shpfy Returns API",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "codeunit/30250"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Returns/Pages/ShpfyReturn.Page.al",
+        "status": "modified",
+        "key": "page/30151",
+        "type": "page",
+        "id": 30151,
+        "name": "Shpfy Return",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "page/30151"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Returns/Pages/ShpfyReturnLines.Page.al",
+        "status": "modified",
+        "key": "page/30149",
+        "type": "page",
+        "id": 30149,
+        "name": "Shpfy Return Lines",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "page/30149"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Returns/Tables/ShpfyReturnHeader.Table.al",
+        "status": "modified",
+        "key": "table/30147",
+        "type": "table",
+        "id": 30147,
+        "name": "Shpfy Return Header",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "table/30147"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Returns/Tables/ShpfyReturnLine.Table.al",
+        "status": "modified",
+        "key": "table/30141",
+        "type": "table",
+        "id": 30141,
+        "name": "Shpfy Return Line",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "table/30141"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Shopify"
+  ]
+}

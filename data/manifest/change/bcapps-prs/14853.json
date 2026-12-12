@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "38e9feecc9778cdb0295c349e05063ef6a09d7be:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 14853,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "report 400 convert applied refunds into the payment currency for the total"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-12T02:18:09.317Z"
 }

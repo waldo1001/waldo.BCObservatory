@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15082,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15082",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-11T10:14:02Z",
+  "merge_commit_sha": "30304309d4d204c29724ea774e9f716521e610b0",
+  "author": "DavidHolusa",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug 663112 - Fix interest and rounding amounts in the Czech Reminder report",
+  "body_hash": "78cffd64368b8daa40be6220e4614271f59b0a0ddf7ab5a2560ecdee4f4dd4b3",
+  "fixes_issues": [],
+  "work_items": [
+    663112
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Reports/Reminder.rdl",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 6,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Reports/ReminderCZL.Report.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 6,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 19,
+    "deletions": 12,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Reports/ReminderCZL.Report.al",
+        "status": "modified",
+        "key": "report/31182",
+        "type": "report",
+        "id": 31182,
+        "name": "Reminder CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "report/31182-cz"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "CoreLocalizationPack"
+  ]
+}

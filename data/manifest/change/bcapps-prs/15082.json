@@ -6,10 +6,18 @@
   "title": "[main] bug 663112 - Fix interest and rounding amounts in the Czech Reminder report",
   "url": "https://github.com/microsoft/BCApps/pull/15082",
   "published_at": "2026-12-11T10:14:02Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:18:58.100Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "30304309d4d204c29724ea774e9f716521e610b0:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 663112 fix interest and rounding amounts in the czech reminder report"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0684b257f84164dcdc66987422c8fb9d0592d07ac48b42100b56356ca203f7f0"
 }

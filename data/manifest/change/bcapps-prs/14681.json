@@ -6,7 +6,7 @@
   "title": "[main] bug 661264 - Add Cash Document Amount Type field to Payment Method and update related procedures",
   "url": "https://github.com/microsoft/BCApps/pull/14681",
   "published_at": "2026-12-09T13:33:38Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -25,6 +25,16 @@
       "kind": "feature",
       "behavior": true,
       "cost_usd": 0.003575
+    },
+    "linked": {
+      "at": "2026-12-12T00:17:08.239Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:17:08.246Z",
+      "path": "content/changes/bcapps/14681.md"
     }
   },
   "input_hash": "090adfb8bd78df22bfe91f2412b0dc05310dbdec:c1",
@@ -46,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "fce2a527d647bcf33423cc3ce96f300bdfa7bd843ba3fa2642c742761651dd69"
+  "output_hash": "03e72912465f558e000c8fe29efa66b341fe0679fe9b8d02d2a5b5e26269852d"
 }

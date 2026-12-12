@@ -1,0 +1,42 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15144,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15144",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-11T14:04:40Z",
+  "merge_commit_sha": "5662d940f3104e2a1b7328fe40f7242a1ef78b24",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "Build: Automation",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Pin BCApps code review to BCQuality 1.11",
+  "body_hash": "221ea041241e80bac3b4a00c4cd21f8b9b912f5a16457b7978f9cc61b4320bc6",
+  "fixes_issues": [],
+  "work_items": [
+    663695
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

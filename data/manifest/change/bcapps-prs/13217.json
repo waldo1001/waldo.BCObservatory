@@ -6,10 +6,18 @@
   "title": "[FR] Redirect payment management pages based on feature state",
   "url": "https://github.com/microsoft/BCApps/pull/13217",
   "published_at": "2026-12-11T11:01:50Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:18:30.020Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 8,
+      "objects": 8,
+      "unjoined": 0
     }
   },
   "input_hash": "667eb59f5b2c6f7f53cef4143a104839bf42caa9:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "fr redirect payment management pages based on feature state"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "86be325b6acd1dc0895fafecee8a3030e43f45f5b0153d091111bb44afb6f3ac"
 }

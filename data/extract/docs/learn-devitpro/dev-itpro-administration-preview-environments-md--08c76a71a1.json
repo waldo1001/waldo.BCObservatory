@@ -2,31 +2,33 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/preview-environments.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments",
   "title": "Prepare for Major Updates with Preview Environments",
-  "blob": "d01c10e597f1ab25ddd86595cdf26180fce4cddd",
-  "summary": "Preview environments allow testing major Business Central updates before release by creating or updating sandbox environments to preview versions, supporting both public preview and early access preview periods.",
+  "blob": "fb36c322cc762ab81e8ecdc19683df5b7de57a1b",
+  "summary": "Preview environments let you test new Business Central functionality before major updates using sandbox environments on preview versions marked (Preview) in the admin center. Use this to review new features, validate extensions, and prepare for updates during public preview (March/September) or early access preview periods.",
   "systems": [
+    "administration",
     "platform",
-    "administration"
+    "development"
   ],
   "topics": [
-    "preview",
+    "preview environments",
     "sandbox",
-    "update",
-    "testing",
-    "early access"
+    "major updates",
+    "early access",
+    "environment management",
+    "testing"
   ],
   "objects": [],
   "features": [
     "preview environments",
-    "public preview",
+    "public preview period",
     "early access preview",
-    "sandbox creation",
-    "environment updates",
+    "automatic updates",
+    "environment transfer",
     "feedback submission"
   ],
   "versions": [
-    "preview versions",
-    "major updates"
+    "April major version",
+    "October major version"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -34,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005543,
-      "pages_in_call": 8
+      "cost_usd": 0.004215,
+      "pages_in_call": 1
     }
   ]
 }

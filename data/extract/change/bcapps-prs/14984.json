@@ -1,0 +1,69 @@
+{
+  "item_id": "change/bcapps-prs/14984",
+  "number": 14984,
+  "title": "[Main] - Bug 661938: [ExpenseAgent] Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance, communication channel, grouping)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Five unused fields in Expense Agent Setup are marked for obsoletion in BC 30.0, along with two related enums, to streamline the setup configuration after their functionality was no longer needed.",
+  "key_points": [
+    "Fields marked obsolete: Create Expense Reports Automatically, Communication Channel, System Communication Channel, Time Tolerance for Calendar, and Expense Report Grouping",
+    "Associated enums Expense Communication Channel and Expense Reports Grouping are also deprecated",
+    "Setup page and API properties show pending obsolete status for affected fields",
+    "Normal builds retain fields for compatibility; CLEAN30 and CLEANSCHEMA30 builds remove them progressively",
+    "API consumers should migrate away from timeToleranceForCalendar, expenseReportGrouping, and systemCommunicationChannel"
+  ],
+  "change_kind": "obsoletion",
+  "behavior_change": false,
+  "breaking": true,
+  "obsoletions": [
+    {
+      "object": "Expense Agent Setup",
+      "member": "Create Expense Reports Automatically",
+      "replacement": null
+    },
+    {
+      "object": "Expense Agent Setup",
+      "member": "Communication Channel",
+      "replacement": null
+    },
+    {
+      "object": "Expense Agent Setup",
+      "member": "System Communication Channel",
+      "replacement": null
+    },
+    {
+      "object": "Expense Agent Setup",
+      "member": "Time Tolerance for Calendar",
+      "replacement": null
+    },
+    {
+      "object": "Expense Agent Setup",
+      "member": "Expense Report Grouping",
+      "replacement": null
+    },
+    {
+      "object": "Expense Communication Channel",
+      "member": null,
+      "replacement": null
+    },
+    {
+      "object": "Expense Reports Grouping",
+      "member": null,
+      "replacement": null
+    }
+  ],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005594,
+    "changes_in_call": 1
+  }
+}

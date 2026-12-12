@@ -1,0 +1,54 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-business-skills.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-business-skills",
+  "title": "Business Skills in Business Central (Preview)",
+  "blob": "58dcc3ed2c9c5ed1a98e74dfb529873a083b1c2f",
+  "summary": "Business skills are shared organizational assets stored in Business Central that guide Copilot and custom agents by describing business processes and work procedures in natural language. This early access preview allows users to create, activate, and use business skills to enhance how Copilot and agents execute tasks.",
+  "systems": [
+    "copilot",
+    "administration",
+    "platform"
+  ],
+  "topics": [
+    "business skills",
+    "copilot",
+    "agents",
+    "preview",
+    "task guidance",
+    "ai",
+    "workflow automation"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Business skills"
+    },
+    {
+      "type": "page",
+      "name": "Copilot"
+    }
+  ],
+  "features": [
+    "business skills creation and authoring",
+    "skill discovery and matching",
+    "Copilot integration",
+    "custom agent integration",
+    "skill activation",
+    "usage-based billing for agents",
+    "feedback submission"
+  ],
+  "versions": [
+    "version 30.0.59454.0",
+    "2024 release wave 2"
+  ],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.011695,
+      "pages_in_call": 1
+    }
+  ]
+}

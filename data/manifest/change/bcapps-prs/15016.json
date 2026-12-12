@@ -6,7 +6,7 @@
   "title": "[Report Filename Manager] Invite layout editors to try filename patterns",
   "url": "https://github.com/microsoft/BCApps/pull/15016",
   "published_at": "2026-12-09T13:13:37Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -25,6 +25,16 @@
       "kind": "feature",
       "behavior": true,
       "cost_usd": 0.003575
+    },
+    "linked": {
+      "at": "2026-12-12T00:17:08.526Z",
+      "objects": 1,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:17:08.532Z",
+      "path": "content/changes/bcapps/15016.md"
     }
   },
   "input_hash": "f3259951825cb374cc08ddf83824ca80a08b73ab:c1",
@@ -47,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "aba7e52de03ae27e3d3b4a1e0927c4945ec7113e6c5bac367a4cc95a2678dc34"
+  "output_hash": "416a416ef8780ffc0baf90be0473659274a208ed7f7583a46635a78f9429e720"
 }

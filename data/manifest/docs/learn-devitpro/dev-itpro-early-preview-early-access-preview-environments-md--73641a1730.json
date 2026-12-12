@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-environments",
   "published_at": "2026-12-11T06:34:15.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-24T00:14:07.313Z",
-      "blob": "886fbab13042af82927b3e105a3d7f5f62ce5d11",
-      "words": 165,
+      "at": "2026-12-12T00:17:10.503Z",
+      "blob": "bb8bd6f266a7e2a3f047f1905d18db6114666ebc",
+      "words": 171,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-24T00:14:14.692Z",
+      "at": "2026-12-12T00:17:18.988Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005653
+      "cost_usd": 0.003122
     },
     "summarized": {
-      "at": "2026-11-24T00:14:14.694Z",
+      "at": "2026-12-12T00:17:18.989Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-24T00:14:14.695Z",
+      "at": "2026-12-12T00:17:18.990Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-24T00:14:14.695Z",
+      "at": "2026-12-12T00:17:18.991Z",
       "page": false
     }
   },
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 165,
+    "words": 171,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6271b1c71b5059c7650639a4c5034a7852114beaa4ac479e96a93273040c751f"
+  "output_hash": "fbc974f39878d55f513902f65d5541ae1f156fc55d0fb27b8ac1b9b68f475064"
 }

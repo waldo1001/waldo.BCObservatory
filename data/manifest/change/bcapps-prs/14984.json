@@ -6,10 +6,35 @@
   "title": "[Main] - Bug 661938: [ExpenseAgent] Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance, communication channel, grouping)",
   "url": "https://github.com/microsoft/BCApps/pull/14984",
   "published_at": "2026-12-11T14:33:51Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:17:08.782Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-12T00:17:15.589Z",
+      "prompt": "extract-change@1",
+      "kind": "obsoletion",
+      "behavior": false,
+      "cost_usd": 0.005594
+    },
+    "linked": {
+      "at": "2026-12-12T00:17:15.800Z",
+      "objects": 5,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:17:15.808Z",
+      "path": "content/changes/bcapps/14984.md"
     }
   },
   "input_hash": "08d55f51ca0c86b08f7574574187a033afc2c5ad:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 661938 expenseagent obsolete unused expense agent setup fields report creation reminder calendar tolerance communication channel grouping"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "171f89dbfa261e5c65a41b15cbcda7dfc3dfa15777d7be8639c6a942c83426c7"
 }

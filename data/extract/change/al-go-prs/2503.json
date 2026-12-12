@@ -1,0 +1,29 @@
+{
+  "item_id": "change/al-go-prs/2503",
+  "number": 2503,
+  "title": "Skip PR warning comparison when no baseline build exists",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "AL-Go now skips warning comparison when no baseline build exists instead of failing with a 404 error when fetching artifacts for run ID 0.",
+  "key_points": [
+    "Test-ForNewWarnings logs a notice and skips comparison when baseline run ID is 0 or empty",
+    "Prevents 404 errors when target branch has no successful CI/CD build",
+    "Artifact lookups and warning comparisons for valid run IDs remain unchanged",
+    "Applies to failOn: newWarning scenarios in PR builds"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003611,
+    "changes_in_call": 1
+  }
+}

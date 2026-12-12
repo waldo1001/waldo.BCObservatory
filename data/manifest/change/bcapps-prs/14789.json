@@ -6,14 +6,22 @@
   "title": "[Shopify] Import restocking and return-shipping fees",
   "url": "https://github.com/microsoft/BCApps/pull/14789",
   "published_at": "2026-12-10T12:22:40Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:20:20.675Z",
+      "change_class": "code",
+      "files": 12,
+      "al": 7,
+      "objects": 7,
+      "unjoined": 0
     }
   },
   "input_hash": "426cb81e81fc9503f6e1b79f70b65bd6b0386ede:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14789,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "shopify import restocking and return shipping fees"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-11T02:18:45.236Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4143340e6f838f3fd781ac166771f27292fce303c34fee93ef813ca75e0711fd"
 }

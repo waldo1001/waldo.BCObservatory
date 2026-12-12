@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14409",
+  "number": 14409,
+  "title": "[Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent workflow now supports configurable interim approvers that organizations can define per user to approve expense reports before the final approver. The interim approver is prepopulated when reports are created and resolved on submission, with optional override capability for submitters.",
+  "key_points": [
+    "New interim approver field in Expense Approval Setup with validation to prevent self-approval",
+    "Interim approver is prepopulated on report creation and re-resolved on submission with alternate handling",
+    "Setup option Allow Interim Approvers and Can Overwrite Interim Approver controls approval flow behavior",
+    "Interim approver is cleared if stale, disabled, or would create approval conflicts",
+    "New InterimApproverOverwrite capability exposed to web app when feature is enabled"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Adds configurable interim approval to the Expense Agent approval workflow.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005002,
+    "changes_in_call": 1
+  }
+}

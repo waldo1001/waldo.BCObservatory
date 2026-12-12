@@ -6,10 +6,35 @@
   "title": "[Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
   "url": "https://github.com/microsoft/BCApps/pull/14409",
   "published_at": "2026-12-11T16:52:45Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:17:16.940Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 13,
+      "objects": 13,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-12T00:17:23.783Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005002
+    },
+    "linked": {
+      "at": "2026-12-12T00:17:24.004Z",
+      "objects": 13,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:17:24.010Z",
+      "path": "content/changes/bcapps/14409.md"
     }
   },
   "input_hash": "e8eff48aeab7e7c4f6a325121633b3dbb3d17751:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "slice 638116 expense agent vendor adding interim approver to the workflow january 27"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e6bd676ff2b3fd23ecc344fdcc9d62ea80d295af6abc1d749b07e10371c1a9c2"
 }
