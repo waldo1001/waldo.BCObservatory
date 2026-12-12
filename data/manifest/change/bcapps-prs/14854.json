@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14854",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Financial Reports: Print uses the additional reporting currency setting",
+  "url": "https://github.com/microsoft/BCApps/pull/14854",
+  "published_at": "2026-12-11T12:04:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "7bef8ec8e88cbcc768d00b77dd8e894ba7db7aea:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14854,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7bef8ec8e88cbcc768d00b77dd8e894ba7db7aea",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "financial reports print uses the additional reporting currency setting"
+  }
+}

@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Overview of tasks to set up Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/setup",
-  "published_at": "2026-11-04T09:48:51.000Z",
+  "published_at": "2026-12-11T13:42:21.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,39 +13,39 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-05T00:17:23.325Z",
-      "blob": "85fdcf5aabc83a1e5d48f83aae7b98bb93981b35",
-      "words": 1084,
+      "at": "2026-12-12T00:15:45.453Z",
+      "blob": "150ba046024d9c08b381486dc526772c99a94dc5",
+      "words": 1106,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-05T00:17:35.751Z",
+      "at": "2026-12-12T00:15:51.469Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005221
+      "cost_usd": 0.009513
     },
     "summarized": {
-      "at": "2026-11-05T00:17:35.752Z",
+      "at": "2026-12-12T00:15:51.471Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-05T00:17:35.753Z",
+      "at": "2026-12-12T00:15:51.472Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-05T00:17:35.753Z",
+      "at": "2026-12-12T00:15:51.473Z",
       "page": false
     }
   },
-  "input_hash": "85fdcf5aabc83a1e5d48f83aae7b98bb93981b35",
+  "input_hash": "150ba046024d9c08b381486dc526772c99a94dc5",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/setup.md",
     "description": "Read an overview of the tasks necessary to set up, initialize, and configure Business Central to suit your needs.",
-    "ms_date": "2026-04-07",
+    "ms_date": "2026-11-25",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [
@@ -53,11 +53,11 @@
       "initialize"
     ],
     "ai_usage": null,
-    "words": 1084,
+    "words": 1106,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f70189c47368a5660714c34b48bc984a5c04a63eb1e3d65beabdea98caef1ac8"
+  "output_hash": "43920385bf7a1395bb12c7c7c807bc6fd6afd891da69c732b475e3e5bdc18af2"
 }

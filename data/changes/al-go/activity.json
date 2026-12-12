@@ -10,7 +10,33 @@
       "labels": [],
       "draft": false,
       "created_at": "2026-12-10T12:56:22Z",
-      "updated_at": "2026-12-10T14:45:04Z",
+      "updated_at": "2026-12-11T14:28:50Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2501,
+      "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
+      "url": "https://github.com/microsoft/AL-Go/pull/2501",
+      "base": "main",
+      "major": null,
+      "author": "mazhelez",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-09T16:14:29Z",
+      "updated_at": "2026-12-11T10:00:14Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2385,
+      "title": "Issue 2336 - Option to fail deployment",
+      "url": "https://github.com/microsoft/AL-Go/pull/2385",
+      "base": "main",
+      "major": null,
+      "author": "thomasroennTRM",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-09-28T08:59:48Z",
+      "updated_at": "2026-12-11T05:21:37Z",
       "community_contribution": false
     },
     {
@@ -24,19 +50,6 @@
       "draft": false,
       "created_at": "2026-11-10T16:21:10Z",
       "updated_at": "2026-12-09T21:29:16Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2501,
-      "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
-      "url": "https://github.com/microsoft/AL-Go/pull/2501",
-      "base": "main",
-      "major": null,
-      "author": "mazhelez",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-09T16:14:29Z",
-      "updated_at": "2026-12-09T16:18:23Z",
       "community_contribution": false
     },
     {
@@ -102,19 +115,6 @@
       "draft": true,
       "created_at": "2026-11-13T13:53:21Z",
       "updated_at": "2026-12-04T15:34:55Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2385,
-      "title": "Issue 2336 - Option to fail deployment",
-      "url": "https://github.com/microsoft/AL-Go/pull/2385",
-      "base": "main",
-      "major": null,
-      "author": "thomasroennTRM",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-09-28T08:59:48Z",
-      "updated_at": "2026-12-04T12:46:25Z",
       "community_contribution": false
     },
     {

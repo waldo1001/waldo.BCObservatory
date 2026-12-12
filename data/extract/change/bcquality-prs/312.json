@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/312",
+  "number": 312,
+  "title": "knowledge(sales-purchase): posting checks must accept credit documents the system creates",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "New article and worklist checks guide developers to ensure posting validation rules accept credit memos automatically created by system correction functions.",
+  "key_points": [
+    "New article covers posting checks that must accept credit memos created by Correct Posted Invoice/Purch. Invoice functions",
+    "Prevents checks from blocking Cancel/Correct operations when they reject header values copied from posted documents",
+    "Adds worklist check in sales-purchase review excluding return-order-only checks and type-independent checks",
+    "Worklist relevance expanded to include E-Document format checks with credit memo rejection capability",
+    "Cross-links from related articles and evidence of blind agent validation"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003399,
+    "changes_in_call": 6
+  }
+}

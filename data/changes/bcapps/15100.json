@@ -1,0 +1,132 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15100,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15100",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-11T17:21:12Z",
+  "merge_commit_sha": "77aac96094f6ab12984e13d43c7db788638ad04d",
+  "author": "juliamakulec",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Rename the Chat capability to Microsoft Copilot",
+  "body_hash": "092d8acdf520dc73477c0b805ca1cf4c27a963d430df8a5dbec6449309c2b448",
+  "fixes_issues": [],
+  "work_items": [
+    657910
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/AI/src/Copilot/CopilotCapEarlyPreview.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/CopilotCapabilitiesGA.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/CopilotCapabilitiesPreview.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/CopilotSettings.Table.al",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test Library/AI/src/CopilotSettingsTestLibrary.Codeunit.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/AI/src/CopilotTest.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 82,
+    "deletions": 3,
+    "al": 4
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/AI/src/Copilot/CopilotCapEarlyPreview.Page.al",
+        "status": "modified",
+        "key": "page/7770",
+        "type": "page",
+        "id": 7770,
+        "name": "Copilot Cap. Early Preview",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7770"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Copilot/CopilotCapabilitiesGA.Page.al",
+        "status": "modified",
+        "key": "page/7774",
+        "type": "page",
+        "id": 7774,
+        "name": "Copilot Capabilities GA",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7774"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Copilot/CopilotCapabilitiesPreview.Page.al",
+        "status": "modified",
+        "key": "page/7773",
+        "type": "page",
+        "id": 7773,
+        "name": "Copilot Capabilities Preview",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7773"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Copilot/CopilotSettings.Table.al",
+        "status": "modified",
+        "key": "table/7775",
+        "type": "table",
+        "id": 7775,
+        "name": "Copilot Settings",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "table/7775"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

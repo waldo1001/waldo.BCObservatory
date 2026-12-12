@@ -5,17 +5,17 @@
   "tier": "official",
   "title": "Synchronize customers and companies",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-customers",
-  "published_at": "2026-10-23T11:09:26.000Z",
+  "published_at": "2026-12-11T13:42:21.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-23T22:00:03.385Z",
-      "blob": "6bc3d4f78bc756c6199d8342deb44ea758b7068d",
-      "words": 3934,
+      "at": "2026-12-12T00:16:01.503Z",
+      "blob": "0f902d5299c23dad6a70ea1f1ae570b46ec98f30",
+      "words": 3883,
       "forms": 5
     },
     "extracted": {
@@ -38,14 +38,14 @@
       "page": false
     }
   },
-  "input_hash": "6bc3d4f78bc756c6199d8342deb44ea758b7068d",
+  "input_hash": "0f902d5299c23dad6a70ea1f1ae570b46ec98f30",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/shopify/synchronize-customers.md",
     "description": "Import customers and companies from or export to Shopify.",
-    "ms_date": "2026-10-14",
+    "ms_date": "2026-12-01",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -76,11 +76,11 @@
     ],
     "keywords": [],
     "ai_usage": null,
-    "words": 3934,
+    "words": 3883,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1ed2af2a9be932d9ce5fa87031e65a9e8a5aa00bfb61a61bc11c5dc365ee30aa"
+  "output_hash": "0f902d5299c23dad6a70ea1f1ae570b46ec98f30"
 }

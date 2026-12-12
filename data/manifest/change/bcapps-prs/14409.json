@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14409",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
+  "url": "https://github.com/microsoft/BCApps/pull/14409",
+  "published_at": "2026-12-11T16:52:45Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "e8eff48aeab7e7c4f6a325121633b3dbb3d17751:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14409,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "e8eff48aeab7e7c4f6a325121633b3dbb3d17751",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "slice 638116 expense agent vendor adding interim approver to the workflow january 27"
+  }
+}

@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Shopify Connector overview",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
-  "published_at": "2026-10-23T11:09:26.000Z",
+  "published_at": "2026-12-11T13:42:21.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-23T21:59:52.708Z",
-      "blob": "1e9777ca2a1b65f568fc424822376fa5d5dbc356",
-      "words": 769,
+      "at": "2026-12-12T00:15:51.903Z",
+      "blob": "020190380542f9cf4f734725b3dfdfe70628f359",
+      "words": 797,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-23T22:00:01.902Z",
+      "at": "2026-12-12T00:15:57.928Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004377
+      "cost_usd": 0.00457
     },
     "summarized": {
-      "at": "2026-10-23T22:00:01.903Z",
+      "at": "2026-12-12T00:15:57.930Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-23T22:00:01.905Z",
+      "at": "2026-12-12T00:15:57.931Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-23T22:00:01.906Z",
+      "at": "2026-12-12T00:15:57.932Z",
       "page": false
     }
   },
-  "input_hash": "1e9777ca2a1b65f568fc424822376fa5d5dbc356",
+  "input_hash": "020190380542f9cf4f734725b3dfdfe70628f359",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/shopify/shopify-connector-overview.md",
     "description": "Learn how the Shopify Connector synchronizes products, inventory, customers, orders, and transactions between Shopify and Business Central.",
-    "ms_date": "2026-09-24",
+    "ms_date": "2026-12-08",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 769,
+    "ai_usage": "ai-assisted",
+    "words": 797,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "fa0052b7ac283c8b49e34685c0cf3d1b5cd947e9da0623b87ad71b0fbf833981"
+  "output_hash": "2dea1c876de0204643ae52a0515c5f4050b4653ba616d0a1e47274d0a465bda7"
 }

@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/70625",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)",
+  "url": "https://yzhums.com/70625/",
+  "published_at": "2026-12-11T02:18:18.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:15:47.366Z",
+      "path": "vault:posts/yzhums-com/70625.md",
+      "words": 278
+    },
+    "extracted": {
+      "at": "2026-12-12T00:15:56.883Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.00466
+    },
+    "summarized": {
+      "at": "2026-12-12T00:15:56.884Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-12T00:15:56.885Z"
+    },
+    "published": {
+      "at": "2026-12-12T00:15:56.897Z",
+      "path": "content/posts/yzhums-com/70625.md"
+    }
+  },
+  "input_hash": "2026-12-11T02:18:47.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7a166cf3f3d3c04cd088fb513465508c706e7d0efd6f88ab0196705c7942c15a"
+}

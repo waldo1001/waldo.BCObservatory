@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/yzhums-com/70625",
+  "url": "https://yzhums.com/70625/",
+  "title": "Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-11T02:18:18.000Z",
+  "words": 278,
+  "summary": "The post explains how to use the IsNormalField method in Codeunit 423 to determine whether a field is a Normal field that stores data or a virtual FlowField or FlowFilter in Business Central AL code. This is useful when working dynamically with RecordRef and FieldRef objects.",
+  "key_points": [
+    "Business Central has three field classes: Normal (stores data), FlowField (virtual, calculated), and FlowFilter (applies filters)",
+    "Codeunit 423 'Change Log Management' provides the IsNormalField method that takes a FieldRef parameter and returns true for Normal fields",
+    "IsNormalField is a wrapper around checking the FieldRef.Class property directly",
+    "This method is especially useful when processing fields dynamically with RecordRef and FieldRef"
+  ],
+  "systems": [
+    "development"
+  ],
+  "topics": [
+    "al code",
+    "fields",
+    "fieldref",
+    "codeunit",
+    "field classes"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Change Log Management"
+    }
+  ],
+  "features": [
+    "IsNormalField method",
+    "field class detection",
+    "RecordRef handling",
+    "FieldRef processing"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Normal: A regular field that stores data in the database.",
+      "why_it_matters": "Defines what distinguishes a Normal field from other field types in Business Central"
+    },
+    {
+      "text": "This can be useful when working with RecordRef and FieldRef, especially when processing fields dynamically.",
+      "why_it_matters": "Explains the practical use case where IsNormalField becomes valuable in AL development"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00466,
+    "posts_in_call": 1
+  }
+}

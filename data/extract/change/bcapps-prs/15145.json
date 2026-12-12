@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15145",
+  "number": 15145,
+  "title": "PA V2 fixes to some failure modes",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Payables Agent V2 fixes agent confusion about external document numbers, sender/receiver identification, and currency symbol defaults.",
+  "key_points": [
+    "Updated agent prompt to prevent confusing external PDF document number with purchase invoice number",
+    "Improved extraction prompt to better distinguish receiver and sender information",
+    "Now includes sender display name in extraction when available",
+    "Fixed currency symbol that was defaulting to dollar sign when blank"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "copilot"
+  ],
+  "quote": "Fixes on some failure modes observed after the first pipeline jobs with data query tools",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003399,
+    "changes_in_call": 6
+  }
+}

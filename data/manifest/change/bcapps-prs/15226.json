@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15226",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines",
+  "url": "https://github.com/microsoft/BCApps/pull/15226",
+  "published_at": "2026-12-11T23:39:07Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:15:46.737Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-12T00:16:06.857Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003399
+    },
+    "linked": {
+      "at": "2026-12-12T00:16:07.092Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:16:07.155Z",
+      "path": "content/changes/bcapps/15226.md"
+    }
+  },
+  "input_hash": "301dd94b875f4783d0889a2ed558996a8e8d3689:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15226,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "301dd94b875f4783d0889a2ed558996a8e8d3689",
+    "author": "claudiuciumedean",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent lost receipt under the no receipt limit and payment changes on manual expense report lines"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8ae50bc7f72bc889681b845f02ed0b7233d22384e078c3c889d3c09381255e0b"
+}

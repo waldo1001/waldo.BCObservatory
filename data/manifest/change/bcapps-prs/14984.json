@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14984",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 661938: [ExpenseAgent] Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance, communication channel, grouping)",
+  "url": "https://github.com/microsoft/BCApps/pull/14984",
+  "published_at": "2026-12-11T14:33:51Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "08d55f51ca0c86b08f7574574187a033afc2c5ad:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14984,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "08d55f51ca0c86b08f7574574187a033afc2c5ad",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 661938 expenseagent obsolete unused expense agent setup fields report creation reminder calendar tolerance communication channel grouping"
+  }
+}

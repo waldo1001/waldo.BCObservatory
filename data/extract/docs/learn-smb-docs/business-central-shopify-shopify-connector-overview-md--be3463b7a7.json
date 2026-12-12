@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/shopify-connector-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
   "title": "Shopify Connector overview",
-  "blob": "1e9777ca2a1b65f568fc424822376fa5d5dbc356",
-  "summary": "The Shopify Connector synchronizes products, inventory, customers, orders, fulfillments, transactions, and payouts between Shopify stores and Business Central, supporting multiple stores and bidirectional data flow.",
+  "blob": "020190380542f9cf4f734725b3dfdfe70628f359",
+  "summary": "The Shopify Connector synchronizes products, inventory, customers, orders, fulfillments, transactions, and payouts between Shopify stores and Business Central to manage ecommerce and business operations in one place.",
   "systems": [
     "integration",
     "sales",
@@ -11,23 +11,24 @@
   ],
   "topics": [
     "shopify",
-    "ecommerce",
     "connector",
+    "ecommerce",
     "synchronization",
-    "multi-channel",
-    "inventory management",
-    "order management"
+    "products",
+    "orders",
+    "inventory",
+    "customers"
   ],
   "objects": [],
   "features": [
-    "bidirectional product synchronization",
-    "inventory level synchronization",
-    "customer and company synchronization",
-    "order import from multiple sales channels",
-    "fulfillment tracking",
-    "posted sales invoice export",
-    "payout information import",
-    "automatic background synchronization via job queue"
+    "Multiple store support",
+    "Bidirectional product synchronization",
+    "Inventory level synchronization",
+    "Customer and company synchronization",
+    "Sales order import",
+    "Fulfillment tracking",
+    "Transaction and payout synchronization",
+    "Job queue automation"
   ],
   "versions": [],
   "parts": 1,
@@ -36,7 +37,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004377,
+      "cost_usd": 0.00457,
       "pages_in_call": 1
     }
   ]

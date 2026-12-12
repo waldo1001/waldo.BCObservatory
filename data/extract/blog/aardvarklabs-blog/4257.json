@@ -1,0 +1,54 @@
+{
+  "item_id": "blog/aardvarklabs-blog/4257",
+  "url": "https://aardvarklabs.blog/2026/12/11/business-centrals-new-match-production-configuration-feature-explained/",
+  "title": "Business Central’s New Match Production Configuration Feature Explained",
+  "source": "aardvarklabs-blog",
+  "published_at": "2026-12-11T13:00:00.000Z",
+  "words": 271,
+  "summary": "Match Production Configuration is a new Business Central feature that lets sandbox environments temporarily adopt the same database performance characteristics as production for 72 hours, enabling more realistic performance testing and load validation. Teams can use this up to three times monthly to identify bottlenecks before deployment.",
+  "key_points": [
+    "Sandbox database configuration temporarily aligns with production environment specifications",
+    "Matched configuration lasts 72 hours before automatic reversion to standard setup",
+    "Administrators can activate the feature from Admin Center with up to three uses per month",
+    "Ideal for performance toolkit testing, extension validation, cloud migrations, and pre-go-live verification"
+  ],
+  "systems": [
+    "platform",
+    "administration",
+    "development"
+  ],
+  "topics": [
+    "sandbox",
+    "performance testing",
+    "production configuration",
+    "database",
+    "load testing",
+    "admin center",
+    "environment management"
+  ],
+  "objects": [],
+  "features": [
+    "Match Production Configuration",
+    "Performance Toolkit (BCPT) testing",
+    "Extension validation",
+    "Cloud migration support",
+    "Load testing",
+    "Database configuration alignment"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Match Production Database Configuration. This new feature allows a sandbox environment to temporarily use the same database configuration characteristics as a production environment.",
+      "why_it_matters": "Explains the core capability that enables realistic performance benchmarking in sandbox environments without a dedicated production setup."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00426,
+    "posts_in_call": 1
+  }
+}

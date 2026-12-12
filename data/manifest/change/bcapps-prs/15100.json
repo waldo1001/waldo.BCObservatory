@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15100",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Rename the Chat capability to Microsoft Copilot",
+  "url": "https://github.com/microsoft/BCApps/pull/15100",
+  "published_at": "2026-12-11T17:21:12Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:15:52.685Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 4,
+      "objects": 4,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "77aac96094f6ab12984e13d43c7db788638ad04d:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15100,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "77aac96094f6ab12984e13d43c7db788638ad04d",
+    "author": "juliamakulec",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "rename the chat capability to microsoft copilot"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "17e9c052e80d824028df338238b665d82bc46db8d0c50d0752eeed671d5f0f65"
+}

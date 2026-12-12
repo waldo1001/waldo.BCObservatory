@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14760",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 660523: [Expense Agent] Duplicate detection treats a blank receipt number as a match",
+  "url": "https://github.com/microsoft/BCApps/pull/14760",
+  "published_at": "2026-12-11T12:04:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "0dc9c59a40ae2baf712608009e9e94f7cd7b82d9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14760,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0dc9c59a40ae2baf712608009e9e94f7cd7b82d9",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 660523 expense agent duplicate detection treats a blank receipt number as a match"
+  }
+}

@@ -1421,6 +1421,15 @@
       "title_key": "dataverse use commercial endpoints in business central online"
     }
   ],
+  "14214": [
+    {
+      "number": 15025,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T14:18:30Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15025",
+      "title_key": "fix web service test permissions and application test fixtures"
+    }
+  ],
   "14215": [
     {
       "number": 14564,
@@ -1482,6 +1491,15 @@
       "merged_at": "2026-11-27T20:45:47Z",
       "url": "https://github.com/microsoft/BCApps/pull/14636",
       "title_key": "deliverable 660219 29 x prepare 1099 iris for 2026 tax year"
+    }
+  ],
+  "14434": [
+    {
+      "number": 15211,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T11:35:01Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15211",
+      "title_key": "bug 663136 29 x de zugferd export does not include document attachments bg 24 unlike xrechnung"
     }
   ],
   "14442": [
@@ -1574,6 +1592,15 @@
       "title_key": "backport process isolation for country test containers"
     }
   ],
+  "14656": [
+    {
+      "number": 14875,
+      "base": "main",
+      "merged_at": "2026-12-11T15:54:10Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14875",
+      "title_key": "bug 662047 sales fr feature activation optimize field migration and document audit field behavior"
+    }
+  ],
   "14706": [
     {
       "number": 14707,
@@ -1599,6 +1626,24 @@
       "merged_at": "2026-12-02T17:29:25Z",
       "url": "https://github.com/microsoft/BCApps/pull/14816",
       "title_key": "bug 661831 customer balance to date is slow because it checks every closed entry in the customer s history"
+    }
+  ],
+  "14803": [
+    {
+      "number": 15072,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T09:27:19Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15072",
+      "title_key": "adjust cost item entries fails with production blocked is output error when creating a rounding adjustment for existing output entries"
+    }
+  ],
+  "14860": [
+    {
+      "number": 15159,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T18:00:29Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15159",
+      "title_key": "support saf t financial format version 2 1"
     }
   ],
   "14866": [
@@ -1655,6 +1700,15 @@
       "title_key": "update test runner pool assignments"
     }
   ],
+  "15015": [
+    {
+      "number": 15218,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T08:13:12Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15218",
+      "title_key": "expense agent card line lost receipt declaration and receipt requirement check api 15015"
+    }
+  ],
   "15098": [
     {
       "number": 15146,
@@ -1662,6 +1716,15 @@
       "merged_at": "2026-12-10T12:54:33Z",
       "url": "https://github.com/microsoft/BCApps/pull/15146",
       "title_key": "bug 663202 update declared permissions on review g l entries pages"
+    }
+  ],
+  "15106": [
+    {
+      "number": 15191,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T12:24:18Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15191",
+      "title_key": "bug 662604 29 x irs forms propagate replaces a partially liable invoice s reporting amount with the full invoice amount"
     }
   ],
   "unmatched": [
@@ -3491,6 +3554,41 @@
       "merged_at": "2026-12-10T20:03:29Z",
       "url": "https://github.com/microsoft/BCApps/pull/15182",
       "title_key": "manufacturing open subcontracting worksheet without extension permissions"
+    },
+    {
+      "number": 15084,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T08:50:53Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15084",
+      "title_key": "bug 663116 fix interest and rounding amounts in the czech reminder report"
+    },
+    {
+      "number": 15216,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T09:55:00Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15216",
+      "title_key": "bug 663907 fix payment order approval workflow steps"
+    },
+    {
+      "number": 15230,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T10:58:15Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15230",
+      "title_key": "expense agent do not reuse an agent without access to the current company"
+    },
+    {
+      "number": 15018,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T12:24:12Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15018",
+      "title_key": "bug 662858 expense agent duplicate detection treats a blank receipt number as a match"
+    },
+    {
+      "number": 14190,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-11T16:17:39Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14190",
+      "title_key": "bug 659575 expense agent if the accountant wants to change some simple things like dimensions or accounts to post to the entire approval flow has to be redone"
     }
   ]
 }

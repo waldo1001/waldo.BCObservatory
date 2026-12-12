@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/setup.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/setup",
   "title": "Overview of tasks to set up Business Central",
-  "blob": "85fdcf5aabc83a1e5d48f83aae7b98bb93981b35",
-  "summary": "Overview of setup tasks for Business Central including assisted setup guides, company configuration, general functionality, business processes, and integration with Microsoft products.",
+  "blob": "150ba046024d9c08b381486dc526772c99a94dc5",
+  "summary": "Overview of Business Central setup tasks including assisted setup guides, company configuration, general functionality, business processes, and integration with Microsoft products. Use this to understand the complete setup workflow when deploying Business Central.",
   "systems": [
     "administration",
     "finance",
@@ -12,11 +12,12 @@
   "topics": [
     "setup",
     "configuration",
-    "onboarding",
-    "implementation",
     "assisted setup",
-    "data migration",
-    "integration"
+    "deployment",
+    "company setup",
+    "integration",
+    "mobile access",
+    "data migration"
   ],
   "objects": [],
   "features": [
@@ -24,13 +25,11 @@
     "configuration packages",
     "base calendars",
     "number series",
-    "email communication",
+    "mobile app",
+    "email setup",
     "printer setup",
     "report selection",
-    "chart of accounts",
-    "bank accounts",
-    "payment methods",
-    "extensions"
+    "chart of accounts"
   ],
   "versions": [],
   "parts": 1,
@@ -39,7 +38,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005221,
+      "cost_usd": 0.009513,
       "pages_in_call": 1
     }
   ]

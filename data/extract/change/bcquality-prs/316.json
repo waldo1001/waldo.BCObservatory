@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/316",
+  "number": 316,
+  "title": "Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Clarified leaf report shapes in DO skill and domain/snapshot discovery contracts in READ skill for Business Central quality rules.",
+  "key_points": [
+    "DO: Leaf reports omit sub-results and skipped-sub-skills; suppressed field is required",
+    "DO: Optional strings are omitted rather than emitted empty; references SHA is BCQuality commit, not content hash",
+    "DO: Added checklist constraints for start-line and items-evaluated",
+    "READ: Domain routing errors occur when caller chooses absent domain; fixed domains returning no-knowledge on filtering",
+    "READ: Request article chunks without snapshot; pass only current chunk's continuation snapshot"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "Splits the report template into a leaf shape and a super-skill shape",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003399,
+    "changes_in_call": 6
+  }
+}

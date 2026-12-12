@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14853",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Report 400: convert applied refunds into the payment currency for the total",
+  "url": "https://github.com/microsoft/BCApps/pull/14853",
+  "published_at": "2026-12-11T12:04:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "38e9feecc9778cdb0295c349e05063ef6a09d7be:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14853,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "38e9feecc9778cdb0295c349e05063ef6a09d7be",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "report 400 convert applied refunds into the payment currency for the total"
+  }
+}

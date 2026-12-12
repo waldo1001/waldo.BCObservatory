@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15214",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] bug 663903 - Fix Payment Order Approval Workflow Steps",
+  "url": "https://github.com/microsoft/BCApps/pull/15214",
+  "published_at": "2026-12-11T11:17:36Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "8b2c77c1fc592d7d578c156ed3e072231c12a998:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15214,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "8b2c77c1fc592d7d578c156ed3e072231c12a998",
+    "author": "DavidHolusa",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 663903 fix payment order approval workflow steps"
+  }
+}

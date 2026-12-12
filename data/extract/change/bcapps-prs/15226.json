@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15226",
+  "number": 15226,
+  "title": "[Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them, and manual expense report lines can update their source expense when payment details change.",
+  "key_points": [
+    "Declarations of lost receipts are kept if the user made them intentionally, even when the amount is under the category limit",
+    "Outdated declarations automatically become 'Receipt not needed' when line details change",
+    "Corporate card lines retain their declaration ID when category changes place them under the limit",
+    "Manual expense report lines can now update their source expense's payment method, reimbursement type, and corporate card",
+    "Card transaction lines remain locked to prevent mismatching between line and expense payments"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003399,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15176",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections",
+  "url": "https://github.com/microsoft/BCApps/pull/15176",
+  "published_at": "2026-12-11T17:21:12Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "0453ccf926078985476c2be781163a9f6c9a6500:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15176,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0453ccf926078985476c2be781163a9f6c9a6500",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "saf t blank tax codes vat totals line accounts products asset valuations 2 1 checks of exported sections"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2503",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Skip PR warning comparison when no baseline build exists",
+  "url": "https://github.com/microsoft/AL-Go/pull/2503",
+  "published_at": "2026-12-11T14:25:58Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    }
+  },
+  "input_hash": "ecc47346db1ee2049484317006a4495ecd3ef598:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2503,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "ecc47346db1ee2049484317006a4495ecd3ef598",
+    "author": "aholstrup1",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "skip pr warning comparison when no baseline build exists"
+  }
+}

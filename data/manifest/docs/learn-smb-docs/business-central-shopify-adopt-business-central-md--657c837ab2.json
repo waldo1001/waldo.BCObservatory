@@ -1,0 +1,65 @@
+{
+  "id": "docs/learn-smb-docs/business-central/shopify/adopt-business-central.md",
+  "pillar": "docs",
+  "source": "learn-smb-docs",
+  "tier": "official",
+  "title": "Adopt Business Central for your existing Shopify business",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central",
+  "published_at": "2026-12-11T13:42:21.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:15:45.441Z",
+      "blob": "1f8ac984574851e3fe11215fd3b7009fa81151ab",
+      "words": 833,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-12T00:15:51.841Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 1,
+      "cost_usd": 0.004419
+    },
+    "summarized": {
+      "at": "2026-12-12T00:15:51.842Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-12T00:15:51.843Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-12T00:15:51.844Z",
+      "page": false
+    }
+  },
+  "input_hash": "1f8ac984574851e3fe11215fd3b7009fa81151ab",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-docs",
+    "path": "business-central/shopify/adopt-business-central.md",
+    "description": "Plan how to add Business Central to your Shopify business, choose which processes to manage in each system, and prepare initial imports.",
+    "ms_date": "2026-12-10",
+    "ms_topic": "concept-article",
+    "search_form": [],
+    "keywords": [
+      "Shopify",
+      "migration",
+      "existing store",
+      "data ownership"
+    ],
+    "ai_usage": "ai-generated",
+    "words": 833,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3cda55df0c734421864e226c0a27a2b8b5bd50b5592e82ad99827a58fed59737"
+}

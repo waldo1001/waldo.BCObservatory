@@ -1,0 +1,48 @@
+{
+  "item_id": "docs/learn-smb-docs/business-central/shopify/adopt-business-central.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central",
+  "title": "Adopt Business Central for your existing Shopify business",
+  "blob": "1f8ac984574851e3fe11215fd3b7009fa81151ab",
+  "summary": "Guidance for integrating an existing Shopify store with Business Central using the Shopify Connector, covering adoption strategy, data preparation, record import, and sales order processing while maintaining flexibility in what information is synchronized.",
+  "systems": [
+    "sales",
+    "inventory",
+    "integration"
+  ],
+  "topics": [
+    "shopify integration",
+    "connector setup",
+    "data synchronization",
+    "sales orders",
+    "product imports",
+    "customer management",
+    "testing strategy"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Shopify Shop Card"
+    }
+  ],
+  "features": [
+    "Shopify Connector",
+    "order import",
+    "product synchronization",
+    "customer synchronization",
+    "price synchronization",
+    "inventory synchronization",
+    "fulfillment options",
+    "data sync controls"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004419,
+      "pages_in_call": 1
+    }
+  ]
+}
