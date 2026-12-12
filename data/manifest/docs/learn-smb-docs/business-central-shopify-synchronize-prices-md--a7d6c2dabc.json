@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-prices",
   "published_at": "2026-12-11T13:42:21.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:19.300Z",
-      "blob": "086477db23a26ab7118c6b90fc405fa43fd52359",
-      "words": 2570,
+      "at": "2026-12-12T00:16:26.088Z",
+      "blob": "e499afa728324062e1b00cb23067bb2af09d6af8",
+      "words": 2687,
       "forms": 4
     },
     "extracted": {
-      "at": "2026-10-06T14:01:40.444Z",
+      "at": "2026-12-12T00:16:39.743Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.01081
+      "objects": 8,
+      "cost_usd": 0.015247
     },
     "summarized": {
-      "at": "2026-10-06T14:01:40.446Z",
+      "at": "2026-12-12T00:16:39.744Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T14:01:40.446Z",
+      "at": "2026-12-12T00:16:39.745Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T14:01:40.447Z",
+      "at": "2026-12-12T00:16:39.746Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/shopify/synchronize-prices.md",
     "description": "Set up and manage price synchronization between Business Central and Shopify, including B2B pricing, market-specific pricing, and how tax settings affect exported prices.",
-    "ms_date": "2026-09-04",
+    "ms_date": "2026-12-08",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -70,12 +70,12 @@
       }
     ],
     "keywords": [],
-    "ai_usage": null,
-    "words": 2570,
+    "ai_usage": "ai-assisted",
+    "words": 2687,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "218145c51179f147e55ab5da78d639ba9819918b083f67d0331ca6990938ec16"
+  "output_hash": "69ded1cdfa6ecd4935c33ca3914a790a6f73ca331f9591ff1756983dcf08a1a5"
 }

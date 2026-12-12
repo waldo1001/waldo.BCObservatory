@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15100",
+  "number": 15100,
+  "title": "Rename the Chat capability to Microsoft Copilot",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The system-owned Chat capability is renamed to Microsoft Copilot when the MicrosoftCopilotGA feature gate is enabled, while other apps' Chat capabilities retain their current names.",
+  "key_points": [
+    "Chat entry renamed to Microsoft Copilot only for system-owned capability when GA gate is active",
+    "Other apps' capabilities and all activation statuses remain unchanged",
+    "Display-only change with no schema or registration modifications",
+    "New tests added to verify Chat capabilities of other apps and capability names stay unchanged",
+    "No impact on capability identity, placement, or behavior"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00338,
+    "changes_in_call": 6
+  }
+}

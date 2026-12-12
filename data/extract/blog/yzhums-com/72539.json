@@ -4,24 +4,26 @@
   "title": "Dynamics 365 Business Central: How to display/add “Sent To” on the Sent Emails (8883, List) page?",
   "source": "yzhums-com",
   "published_at": "2026-04-28T01:50:30.000Z",
-  "words": 543,
-  "summary": "The Sent Emails page (8883) shows the sender but not the recipients. The post adds a Sent To column with a page extension that reads the internal Message Id from table Sent Email via RecordRef and FieldRef, then calls Get and GetRecipients on the public Email Message codeunit to build a semicolon-separated list of To recipients.",
+  "words": 683,
+  "summary": "The standard Sent Emails page in Business Central does not display the 'Sent To' field, only sender information. This post explains how to extend the page using AL to add the missing 'Sent To' field by leveraging the Email Message codeunit and RecordRef to retrieve recipient information from the internal Sent Email table.",
   "key_points": [
-    "Sent Emails uses a temporary source table, and table 8889 Sent Email has no Sent To field; all its fields except Id are internal.",
-    "The standard Email Viewer gets recipients through Email Message Impl., which is internal and cannot be used from an extension.",
-    "The public codeunit Email Message offers Get and GetRecipients, which can stand in for the internal implementation.",
-    "RecordRef and FieldRef on the Sent Email table get around the internal access to read the Message Id in OnAfterGetRecord."
+    "The Sent Emails page (8883) lacks a 'Sent To' field even though the data exists in the Sent Email table",
+    "The Sent Email table uses Internal access properties, requiring workarounds to access the data",
+    "Use codeunit 8904 'Email Message' with its GetRecipients method to retrieve recipient information",
+    "A page extension can display recipients as a computed field or add a real field to the Sent Email table for filtering"
   ],
   "systems": [
     "integration",
-    "administration"
+    "administration",
+    "development"
   ],
   "topics": [
-    "email",
     "sent emails",
+    "email integration",
     "page extension",
-    "recipients",
-    "customization"
+    "table extension",
+    "al development",
+    "recipient display"
   ],
   "objects": [
     {
@@ -43,14 +45,19 @@
     {
       "type": "codeunit",
       "name": "Email Message Impl."
+    },
+    {
+      "type": "enum",
+      "name": "Email Recipient Type"
     }
   ],
   "features": [
-    "Email functionality",
-    "Sent Emails page",
-    "Page extensions",
-    "Email recipients",
-    "Email Message API"
+    "email functionality",
+    "sent emails display",
+    "page extension",
+    "table extension",
+    "recipient retrieval",
+    "record reference"
   ],
   "versions": [],
   "language": "en",
@@ -59,8 +66,8 @@
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
-    "cached": true,
-    "cost_usd": null,
+    "cached": false,
+    "cost_usd": 0.006057,
     "posts_in_call": 1
   }
 }

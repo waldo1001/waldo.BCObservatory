@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15015",
+  "number": 15015,
+  "title": "[Expense Agent] Card line lost-receipt declaration and receipt requirement check API",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "New APIs and capabilities added to the Expense Agent for declaring lost receipts on corporate card report lines and checking receipt requirements without creating expenses.",
+  "key_points": [
+    "New API endpoint for creating and canceling lost-receipt declarations on expense report lines from corporate cards",
+    "Receipt requirement check API validates receipt needs without saving draft expenses",
+    "Expense report lines now track their own lost-receipt declarations with declaration IDs",
+    "Receipt replacement and declaration updates handle card transactions on open reports",
+    "Expense capability enum extended with new receipt-related capabilities"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot",
+    "integration"
+  ],
+  "quote": "Card transactions are added to expense reports automatically, and the user works on the report line in the web app.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00338,
+    "changes_in_call": 6
+  }
+}

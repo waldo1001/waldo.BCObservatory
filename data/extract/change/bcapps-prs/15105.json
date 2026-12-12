@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15105",
+  "number": 15105,
+  "title": "Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Terminology in the Expense Agent has been updated to use 'Lost Receipt' instead of 'No Receipt' for clearer communication throughout the application.",
+  "key_points": [
+    "All references to 'No Receipt' changed to 'Lost Receipt' in labels and UI text",
+    "Updates applied across tables, pages, reports, and codeunits in Expense Agent",
+    "Applies to expense declaration management, reports, and related functionality",
+    "Terminology change only; no functional logic modifications",
+    "Improves clarity of the lost receipt declaration concept"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "We only have a 'lost receipt' declaration.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00338,
+    "changes_in_call": 6
+  }
+}

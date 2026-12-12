@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/12714",
+  "number": 12714,
+  "title": "Remove duplicate IS layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Four duplicate IS layer source files that are compiler-equivalent to their W1 counterparts have been removed to reduce maintenance overhead.",
+  "key_points": [
+    "Removed 4 redundant IS layer files including role centers, utilities, and test reports",
+    "Files were compiler-token equivalent to W1 sources",
+    "Materialized IS view inherits W1 sources after removal",
+    "Reduces maintenance burden and drift risk between IS and W1",
+    "No functional impact on compiled output"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "The IS layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00338,
+    "changes_in_call": 6
+  }
+}

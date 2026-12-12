@@ -1,0 +1,71 @@
+{
+  "item_id": "blog/katson-com/5556",
+  "url": "https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself",
+  "title": "Copilots & Agents for BC #3: The Agenda Won’t Build Itself",
+  "source": "katson-com",
+  "published_at": "2026-12-11T01:00:00.000Z",
+  "words": 1572,
+  "summary": "The post explains how to build four copilots in Business Central using the AI Development Toolkit to organize a conference: planning events, creating projects with tasks, importing session proposals from Excel, and building conference agendas using tool calling. It demonstrates full data access and integration with Business Central workflows compared to Copilot Studio.",
+  "key_points": [
+    "AI Development Toolkit provides direct access to tables and code, integrating copilots into Business Central UI rather than separate chat windows",
+    "Copilots are built from three parts: PromptDialog page type, System.AI module for Azure OpenAI communication, and capability registration for governance",
+    "Tool calling transforms AI from text generator into orchestrator by giving it AL code execution capabilities through the AOAI Function interface",
+    "LLMs respond in JSON format which is then parsed into temporary tables for review before saving actual records, maintaining data integrity",
+    "AI usage requires cost monitoring through token counting, billing models (Business Central AI resources or custom Azure OpenAI), and telemetry tracking"
+  ],
+  "systems": [
+    "development",
+    "platform",
+    "copilot"
+  ],
+  "topics": [
+    "copilots",
+    "ai development toolkit",
+    "tool calling",
+    "conference planning",
+    "json responses",
+    "prompt engineering",
+    "capability registration",
+    "cost management"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "PromptDialog"
+    },
+    {
+      "type": "codeunit",
+      "name": "AOAI Function"
+    }
+  ],
+  "features": [
+    "AI Development Toolkit",
+    "Copilot Studio integration",
+    "Tool Calling",
+    "PromptDialog",
+    "System.AI module",
+    "Capability registration",
+    "JSON mode responses",
+    "Telemetry tracking"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Copilot suggests, while Agent executes.",
+      "why_it_matters": "Clarifies the distinction between the two AI Development Toolkit modules and their different operational purposes"
+    },
+    {
+      "text": "The AI plans the steps, calls the tools, reads the results and decides what to do next.",
+      "why_it_matters": "Shows how tool calling enables AI to act as an orchestrator making autonomous decisions based on data returned from AL code"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011955,
+    "posts_in_call": 1
+  }
+}

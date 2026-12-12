@@ -7,15 +7,15 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments",
   "published_at": "2026-12-11T09:58:15.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:23.094Z",
-      "blob": "d01c10e597f1ab25ddd86595cdf26180fce4cddd",
-      "words": 1067,
+      "at": "2026-12-12T00:16:53.818Z",
+      "blob": "fb36c322cc762ab81e8ecdc19683df5b7de57a1b",
+      "words": 935,
       "forms": 0
     },
     "extracted": {
@@ -44,8 +44,8 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/preview-environments.md",
-    "description": "Learn how to use preview sandboxes to help prepare for the next major update of Business Central online.",
-    "ms_date": "2025-11-26",
+    "description": "Learn how to use Business Central preview sandboxes to test upcoming features and prepare for major updates, including early access update risks.",
+    "ms_date": "2026-12-10",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [
@@ -56,12 +56,12 @@
       "sandbox",
       "update"
     ],
-    "ai_usage": null,
-    "words": 1067,
+    "ai_usage": "ai-assisted",
+    "words": 935,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d97db823a07dc87c49eb38b320181ba136a11ad1d398baf3520215d85b23db73"
+  "output_hash": "fb36c322cc762ab81e8ecdc19683df5b7de57a1b"
 }

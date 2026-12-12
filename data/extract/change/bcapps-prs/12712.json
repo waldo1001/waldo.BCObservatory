@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/12712",
+  "number": 12712,
+  "title": "Remove duplicate GB layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Twelve duplicate GB layer source files that are compiler-equivalent to their W1 counterparts have been removed to reduce maintenance overhead.",
+  "key_points": [
+    "Removed 12 redundant GB layer files across finance, fixed assets, purchases, email, and testing areas",
+    "Files were compiler-token equivalent to W1 sources",
+    "Materialized GB view inherits W1 sources after removal",
+    "Reduces maintenance burden and drift risk between GB and W1",
+    "No functional impact on compiled output"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "The GB layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00338,
+    "changes_in_call": 6
+  }
+}

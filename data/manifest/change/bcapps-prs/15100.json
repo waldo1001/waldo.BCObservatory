@@ -6,7 +6,7 @@
   "title": "Rename the Chat capability to Microsoft Copilot",
   "url": "https://github.com/microsoft/BCApps/pull/15100",
   "published_at": "2026-12-11T17:21:12Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
@@ -18,6 +18,23 @@
       "al": 4,
       "objects": 4,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-12T00:16:19.788Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.00338
+    },
+    "linked": {
+      "at": "2026-12-12T00:16:19.976Z",
+      "objects": 4,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:16:19.991Z",
+      "path": "content/changes/bcapps/15100.md"
     }
   },
   "input_hash": "77aac96094f6ab12984e13d43c7db788638ad04d:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "17e9c052e80d824028df338238b665d82bc46db8d0c50d0752eeed671d5f0f65"
+  "output_hash": "e1ad640db8ba4e8ecfe859d9e83f06e76e3c77f280f4b3a6e640320cdd543470"
 }

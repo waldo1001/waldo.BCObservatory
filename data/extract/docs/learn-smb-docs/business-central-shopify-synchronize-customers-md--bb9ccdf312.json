@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/synchronize-customers.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-customers",
   "title": "Synchronize customers and companies",
-  "blob": "6bc3d4f78bc756c6199d8342deb44ea758b7068d",
-  "summary": "Synchronize customers and companies between Shopify and Business Central for direct-to-consumer (DTC) and B2B business models, including configuration options for customer mapping, auto-creation, and metafield support.",
+  "blob": "0f902d5299c23dad6a70ea1f1ae570b46ec98f30",
+  "summary": "The Shopify Connector synchronizes customers and companies between Shopify and Business Central, supporting DTC (direct-to-consumer) and B2B flows with configurable mapping options, auto-creation, and metafield support.",
   "systems": [
     "integration",
     "sales",
@@ -12,11 +12,10 @@
   "topics": [
     "shopify connector",
     "customer synchronization",
-    "b2b companies",
-    "dtc orders",
-    "customer mapping",
-    "metafields",
-    "e-commerce"
+    "b2b commerce",
+    "dtc",
+    "company mapping",
+    "metafields"
   ],
   "objects": [
     {
@@ -41,10 +40,6 @@
     },
     {
       "type": "page",
-      "name": "Shopify Company"
-    },
-    {
-      "type": "page",
       "name": "Shopify Companies"
     },
     {
@@ -61,22 +56,26 @@
     },
     {
       "type": "page",
-      "name": "Shopify Metafields"
+      "name": "Customer Card"
     },
     {
       "type": "page",
-      "name": "Customer Card"
+      "name": "Company Information"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Metafields"
     }
   ],
   "features": [
-    "Customer Import from Shopify",
-    "Customer Mapping Type",
-    "Shopify Can Update Customers",
-    "Auto Create Unknown Customers",
-    "Customer/Company Template Code",
-    "Company Import from Shopify",
-    "Company Mapping Type",
-    "Shopify Metafields support"
+    "DTC customer import and export",
+    "B2B company synchronization",
+    "Customer mapping by email/phone",
+    "Customer mapping by bill-to address",
+    "Auto-create unknown customers",
+    "Auto-create unknown companies",
+    "Tax area configuration",
+    "Metafield support"
   ],
   "versions": [],
   "parts": 1,
@@ -85,7 +84,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.018967,
+      "cost_usd": 0.019506,
       "pages_in_call": 1
     }
   ]

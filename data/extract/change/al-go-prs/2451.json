@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2451",
+  "number": 2451,
+  "title": "Add missing settings to JSON schema",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "The AL-Go JSON schema now includes definitions for previously undocumented settings such as analyzer flags, CI/CD branch filters, trusted NuGet feeds, conditional settings, and workflow scheduling and concurrency options.",
+  "key_points": [
+    "Schema coverage for analyzer flags and CI/CD branch filters",
+    "Definitions added for BcContainerHelper version and trusted NuGet feeds",
+    "Conditional blocks reuse root settings schema; concurrency accepts YAML lines or arrays",
+    "Settings were documented but absent from JSON schema",
+    "No new tests or telemetry added"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": "Several supported settings were documented but absent from the JSON schema.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003575,
+    "changes_in_call": 5
+  }
+}

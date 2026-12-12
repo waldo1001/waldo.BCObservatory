@@ -6,7 +6,7 @@
   "title": "Improve file handling in Update AL-Go System Files",
   "url": "https://github.com/microsoft/AL-Go/pull/2273",
   "published_at": "2026-12-09T13:13:54Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -18,6 +18,13 @@
       "al": 6,
       "objects": 0,
       "unjoined": 6
+    },
+    "extracted": {
+      "at": "2026-12-12T00:17:07.682Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003575
     }
   },
   "input_hash": "540b9d005fc61ad35db5640110fa051dbe9d8143:c1",
@@ -37,5 +44,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4cdd1fdb78814e20459177b702dde2195de5f8b0a7eac76542a092de26e5e094"
+  "output_hash": "cbb42218b24cba211e0a605ee4800eb2e993781f63885ec46bd283140ce50587"
 }

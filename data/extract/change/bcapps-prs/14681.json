@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14681",
+  "number": 14681,
+  "title": "[main] bug 661264 - Add Cash Document Amount Type field to Payment Method and update related procedures",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "The Czech Cash Desk Localization app now includes a Cash Document Amount Type field on payment methods, which is automatically transferred to cash document lines when created from posted invoices or credit memos.",
+  "key_points": [
+    "New field configures the amount type per payment method for EET processing",
+    "Amount type transfers automatically to cash document lines during creation",
+    "Field requires a Cash Desk Code to accept non-blank values",
+    "Tooltip explains default-value application",
+    "Affects all six creation flows: sales, purchase, and service invoices and credit memos"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003575,
+    "changes_in_call": 5
+  }
+}

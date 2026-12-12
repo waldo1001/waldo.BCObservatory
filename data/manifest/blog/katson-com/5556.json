@@ -7,13 +7,39 @@
   "url": "https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself",
   "published_at": "2026-12-11T01:00:00.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:16:31.268Z",
+      "path": "vault:posts/katson-com/5556.md",
+      "words": 1572
+    },
+    "extracted": {
+      "at": "2026-12-12T00:16:45.620Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.011955
+    },
+    "summarized": {
+      "at": "2026-12-12T00:16:45.622Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-12T00:16:45.623Z"
+    },
+    "published": {
+      "at": "2026-12-12T00:16:45.639Z",
+      "path": "content/posts/katson-com/5556.md"
     }
   },
   "input_hash": null,
   "attempts": 0,
-  "flags": []
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "95833af219d70d90aa369038896b74d0ee1dffb7b2a8bda42220c0e8d2a34c3d"
 }

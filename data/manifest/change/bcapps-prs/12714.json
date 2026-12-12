@@ -6,7 +6,7 @@
   "title": "Remove duplicate IS layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12714",
   "published_at": "2026-12-09T21:00:41Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -18,6 +18,23 @@
       "al": 3,
       "objects": 0,
       "unjoined": 3
+    },
+    "extracted": {
+      "at": "2026-12-12T00:16:19.790Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.00338
+    },
+    "linked": {
+      "at": "2026-12-12T00:16:20.429Z",
+      "objects": 0,
+      "unjoined": 3,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:16:20.438Z",
+      "path": "content/changes/bcapps/12714.md"
     }
   },
   "input_hash": "81e1021bed4141de954c646cd5185b0f8c481047:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f3d2598228a433be4233371c50546e2ad026c3fb195a83e73b4346aeb1dcf3e3"
+  "output_hash": "c13753d6d3060cb51fa7f0a2d4aca1852e8b61cfa118b091e14a49eeeceb4b4b"
 }

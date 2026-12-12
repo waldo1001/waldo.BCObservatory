@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15016",
+  "number": 15016,
+  "title": "[Report Filename Manager] Invite layout editors to try filename patterns",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "Report Filename Manager invites layout editors to try the feature through role center notifications, targeting users with layout page and tenant report layout permissions, with setup actions available only to users with configuration rights.",
+  "key_points": [
+    "Discovery notification targets users with effective Report Layouts execute permission and tenant report layout modify permission",
+    "Setup-capable users receive 'Open setup' action; layout editors without setup rights see administrator-contact wording instead",
+    "Company-session singleton limits discovery to once per user and company session",
+    "Don't show again preference persists through My Notifications; enabled companies and non-interactive sessions excluded",
+    "Callback rechecks setup permissions without granting them; existing pattern-page warning unchanged"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "reporting",
+    "integration"
+  ],
+  "quote": "Invite existing users to try Report Filename Manager through the standard Role Center notification framework.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003575,
+    "changes_in_call": 5
+  }
+}

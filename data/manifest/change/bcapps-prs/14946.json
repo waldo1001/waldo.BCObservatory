@@ -6,10 +6,35 @@
   "title": "[Expense Agent] Show actionable errors when ERP registration fails",
   "url": "https://github.com/microsoft/BCApps/pull/14946",
   "published_at": "2026-12-11T17:04:11Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-12T00:16:44.085Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-12T00:17:01.922Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003575
+    },
+    "linked": {
+      "at": "2026-12-12T00:17:07.996Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-12T00:17:08.015Z",
+      "path": "content/changes/bcapps/14946.md"
     }
   },
   "input_hash": "2ec1f0c8d4398503f03cf03737c1e0e87c0695d8:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "expense agent show actionable errors when erp registration fails"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "591976dbd3a9f2f7c5c116d4305aeef000f0c691c6da1e9f395f4c81cf648ba7"
 }

@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-customers",
   "published_at": "2026-12-11T13:42:21.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 5
     },
     "extracted": {
-      "at": "2026-10-23T22:00:24.026Z",
+      "at": "2026-12-12T00:16:22.314Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 12,
-      "cost_usd": 0.018967
+      "cost_usd": 0.019506
     },
     "summarized": {
-      "at": "2026-10-23T22:00:24.030Z",
+      "at": "2026-12-12T00:16:22.316Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-23T22:00:24.031Z",
+      "at": "2026-12-12T00:16:22.317Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-23T22:00:24.033Z",
+      "at": "2026-12-12T00:16:22.318Z",
       "page": false
     }
   },
@@ -82,5 +82,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "0f902d5299c23dad6a70ea1f1ae570b46ec98f30"
+  "output_hash": "28318a90d36a48e4044db6b8d477589d01eb89bac61679a4fc9f6d9fb6af044b"
 }

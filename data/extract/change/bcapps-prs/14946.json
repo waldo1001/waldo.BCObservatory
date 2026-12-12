@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14946",
+  "number": 14946,
+  "title": "[Expense Agent] Show actionable errors when ERP registration fails",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Agent HTTP client now returns specific, actionable error messages based on HTTP status codes and service response codes when environment registration fails, helping admins diagnose permission, sign-in, and configuration issues.",
+  "key_points": [
+    "HTTP status codes and JSON error codes determine which error message to show",
+    "Messages guide users to retry, contact administrators, or update permissions and settings",
+    "Navigation actions to Expense Management Setup appear when users lack Can Configure Agent permission",
+    "Generic 'Failed to register environment' message replaced with detailed diagnostic context",
+    "Details include operation type, HTTP status, correlation ID, and timestamp"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Every failure showed the same \"Failed to register environment…\" message, and the HTTP status and response were discarded.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003575,
+    "changes_in_call": 5
+  }
+}

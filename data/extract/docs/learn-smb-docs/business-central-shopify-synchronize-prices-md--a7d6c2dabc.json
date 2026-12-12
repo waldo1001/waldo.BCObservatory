@@ -2,30 +2,69 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/synchronize-prices.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-prices",
   "title": "Synchronize prices with Shopify",
-  "blob": "086477db23a26ab7118c6b90fc405fa43fd52359",
-  "summary": "Synchronize product prices from Business Central to a Shopify store, including support for multiple currencies, VAT, markets, B2B catalogs, and customer price groups.",
+  "blob": "e499afa728324062e1b00cb23067bb2af09d6af8",
+  "summary": "Configure price synchronization between Business Central and Shopify, including domestic and international pricing scenarios, B2B catalogs, market-specific pricing, and how various tax settings affect storefront prices.",
   "systems": [
-    "integration",
     "sales",
+    "integration",
     "administration"
   ],
   "topics": [
     "shopify connector",
     "price synchronization",
+    "pricing and taxes",
     "b2b catalogs",
-    "market pricing",
-    "vat handling",
-    "currency conversion"
+    "market catalogs",
+    "currency exchange",
+    "vat settings"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Shopify Products"
+    },
+    {
+      "type": "page",
+      "name": "Shopify B2B Catalogs"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Market Catalogs"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Shop Card"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Bulk Operations"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Skipped Records"
+    },
+    {
+      "type": "page",
+      "name": "Item Card"
+    },
+    {
+      "type": "page",
+      "name": "Sales Price List"
+    }
+  ],
   "features": [
-    "price synchronization",
-    "customer price groups",
-    "customer discount groups",
-    "VAT inclusion",
-    "market-specific pricing",
+    "Price synchronization to Shopify",
+    "Compare at Price export",
+    "Customer Price Group configuration",
+    "Customer Discount Group settings",
+    "Line discount allowance",
+    "VAT inclusion in prices",
+    "Currency code for pricing",
     "B2B catalog pricing",
-    "compare at price"
+    "Market-specific pricing",
+    "Dynamic tax-inclusive pricing",
+    "Bulk price synchronization",
+    "Price calculation logic"
   ],
   "versions": [],
   "parts": 1,
@@ -34,8 +73,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01081,
-      "pages_in_call": 5
+      "cost_usd": 0.015247,
+      "pages_in_call": 1
     }
   ]
 }

@@ -4,37 +4,30 @@
   "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
-  "words": 1081,
-  "summary": "Hub post for a nine-part series built on the book Copilots and Agents for Dynamics 365 Business Central, following the fictional Cronus Events as it runs CronusConf on BC. It maps each chapter to an approach: Copilot Studio, the standard BC MCP server, AL copilots with the AI Development Toolkit, built-in Payables and Sales agents, a custom agent, Logic Apps Agent Loop and Microsoft Agent Framework.",
+  "words": 1083,
+  "summary": "An introductory overview of a 9-part series demonstrating how AI agents enhance Business Central workflows through the fictional CronusConf conference. The series teaches practical agent design by showing when to use AI, how to set permissions and testing boundaries, and which existing agents to leverage versus building custom solutions.",
   "key_points": [
-    "A model needs tools to act in BC, and the application must decide what each tool may do and validate the results.",
-    "Choose deliberately between a fixed workflow with a single AI step and an agent that picks its next tool; maximum autonomy is not the goal.",
-    "Define readable data, allowed actions and required human approvals before adding autonomy; a longer prompt cannot compensate for overly broad permissions.",
-    "Verify business outcomes in BC rather than fluent replies, keep agent actions traceable, and give the model only the context it needs to control cost.",
-    "Finance can start with the built-in Payables Agent and Sales Agent, while room assignment uses a custom agent with the organizer kept in control."
+    "AI agents work best when solving specific, measurable bottlenecks rather than attempting autonomous control over entire processes",
+    "Agents must have clear permission boundaries and require business outcome validation, not just fluent responses",
+    "Business Central includes built-in agents for finance and sales that offer starting points; custom agents suit specialized problems like room assignment"
   ],
   "systems": [
     "copilot",
-    "finance",
-    "sales"
+    "integration",
+    "platform"
   ],
   "topics": [
     "ai agents",
     "copilot studio",
-    "business central",
+    "business central agents",
     "conference management",
-    "agent design",
-    "testing",
-    "permissions"
+    "process automation",
+    "agent design patterns"
   ],
   "objects": [
     {
       "type": "other",
-      "name": "Model Context Protocol (MCP) server"
-    },
-    {
-      "type": "other",
-      "name": "AI Development Toolkit"
+      "name": "Business Central Model Context Protocol (MCP) server"
     },
     {
       "type": "other",
@@ -42,28 +35,32 @@
     },
     {
       "type": "other",
-      "name": "Microsoft Agent Framework"
+      "name": "AI Development Toolkit"
     }
   ],
   "features": [
-    "Copilot Studio",
-    "AI agents",
-    "Large language models",
-    "Model Context Protocol",
-    "AI Development Toolkit",
-    "Built-in Payables Agent",
-    "Built-in Sales Agent",
-    "Custom agents"
+    "Copilot Studio agents",
+    "custom AL copilots",
+    "Payables Agent",
+    "Sales Agent",
+    "attendee chatbot",
+    "organizer-facing agent",
+    ".NET Microsoft Agent Framework"
   ],
   "versions": [],
   "language": "en",
-  "quotes": [],
+  "quotes": [
+    {
+      "text": "Start with a bottleneck you can measure. Pick a process where you know what takes time and what a good result looks like.",
+      "why_it_matters": "Provides foundational guidance for successful agent implementation by anchoring AI to concrete business problems rather than technology-first approaches"
+    }
+  ],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
-    "cached": true,
-    "cost_usd": null,
+    "cached": false,
+    "cost_usd": 0.006269,
     "posts_in_call": 1
   }
 }

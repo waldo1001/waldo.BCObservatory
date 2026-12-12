@@ -6,7 +6,7 @@
   "title": "Add missing settings to JSON schema",
   "url": "https://github.com/microsoft/AL-Go/pull/2451",
   "published_at": "2026-12-09T13:53:58Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-10T00:15:07.672Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 0,
       "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-12T00:17:07.678Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003575
+    },
+    "linked": {
+      "at": "2026-12-12T00:17:08.017Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-12T00:17:08.022Z",
+      "path": "content/changes/al-go/2451.md"
     }
   },
   "input_hash": "da51dc4cc0dfc1b0eea35ab154cfb29196022220:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e8b98af72439e19c77a8f333447e8952bc241dd39c7e6607e43d28d25196591b"
+  "output_hash": "74bc4a8ec284092c9c5d1ad279e59a9c3a260339b4e14d645cc14900d2387974"
 }

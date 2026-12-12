@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2273",
+  "number": 2273,
+  "title": "Improve file handling in Update AL-Go System Files",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "Update AL-Go System Files now reads custom template settings immediately during the same run, includes rules from both custom and original templates, adds destinationName support for file copying, and rejects symlinks and junctions in paths.",
+  "key_points": [
+    "Custom template settings take effect in the same update run, not waiting for next update",
+    "File selection resolves rules from both custom and original AL-Go templates",
+    "destinationName enables copying files under different names",
+    "Destination collisions resolved by keeping first match; custom-template matches prioritized",
+    "Symlinks and junctions in paths cause update checks and updates to fail with error"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003575,
+    "changes_in_call": 5
+  }
+}
