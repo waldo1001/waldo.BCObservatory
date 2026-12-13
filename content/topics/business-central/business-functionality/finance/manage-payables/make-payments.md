@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.005Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,6 +161,7 @@ links:
     - change/bcapps/13054
     - change/bcapps/13358
     - change/bcapps/13447
+    - change/bcapps/14065
     - change/bcapps/14096
     - change/bcapps/9984
 learn_toc_path:
@@ -299,6 +300,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13054 [FR] Delocalize delayed VAT and SEPA payment-slip integration](../../../../../changes/bcapps/13054.md) (code change): "SEPA direct debit export now supports filtered and temporary entries"
 - [#13358 [main] bug 656582 Add Maintenance Code field on purchase order subpage and purchase invoice subpage](../../../../../changes/bcapps/13358.md) (code change): "Maintenance Code field added to the Purch. Invoice Subform page"
 - [#13447 [master]"El título Importe pendiente resulta ambiguo entre varios campos de la tabla Mov. proveedor." error if you try to Create Payment for some Vendor Ledger Entries filtered by Remaining Amount <> 0 in the Spanish version.](../../../../../changes/bcapps/13447.md) (code change): "Create Payment for some Vendor Ledger Entries filtered by Remaining Amount"
+- [#14065 [Main]Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project](../../../../../changes/bcapps/14065.md) (code change): "decimal range error occurring when reducing Direct Unit Cost on purchase lines"
 - [#14096 [29.x]-"El título Importe pendiente resulta ambiguo entre varios campos de la tabla Mov. proveedor." error if you try to Create Payment for some Vendor Ledger Entries filtered by Remaining Amount <> 0 in the Spanish version.](../../../../../changes/bcapps/14096.md) (code change): "Create Payment no longer fails with an ambiguous 'Importe pendiente' caption error"
 - [#9984 [Main] Error with unposted prepayment amounts on Order](../../../../../changes/bcapps/9984.md) (code change): "Error with unposted prepayment amounts on Order"
 - [Comparing the Pay Vendor Process in Dynamics SL with Dynamics 365 Business Central](../../../../../videos/fpc_XlVEnWw.md) (video): "Payment journals; Suggest vendor payments wizard; Vendor priority functionality"

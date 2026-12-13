@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14128",
+  "input_hash": "8b945e39d6d47ad681401f600b8315d0a1f4ac74a02d184e17825af3dc00cff1",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:37.298Z",
+  "issues": [
+    "The description is only a bug link, so the claims have to rest on the title and the file list.",
+    "The key point about the Expense Agent offering edits is not supported. The title is about accountants making changes.",
+    "The key point that modified reports keep their approval state is a guess. Reworded to stay with what the title says."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025607,
+    "changes_in_call": 6
+  }
+}

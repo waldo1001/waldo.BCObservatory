@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.712Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -395,6 +395,7 @@ links:
     - change/bcapps/9083
     - change/bcapps/9280
     - change/bcapps/9315
+    - change/bcquality/297
 learn_toc_path:
   - Business functionality
   - Project management
@@ -530,6 +531,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9083 Bug 639857: Project journal ignores task-level Bill-to Customer for pricing](../../../changes/bcapps/9083.md) (code change): "Project journal pricing now respects task-level bill-to customer settings"
 - [#9280 Project Task Billing Method reverts to original value in project card without validation or error](../../../changes/bcapps/9280.md) (code change): "Project Task Billing Method field now persists correctly when changed from One Customer to Multiple Customers"
 - [#9315 [Projects] Add Assigned Resources to projects and project tasks](../../../changes/bcapps/9315.md) (code change): "Projects now support assigning resources at the project level or to specific posting-type tasks"
+- [#297 Add AL review guidance for manufacturing and projects](../../../changes/bcquality/297.md) (code change): "Covers routing field handling in subcontracting and planning refresh paths"
 - [What's New: Project Management (2024 release wave 1)](../../../videos/dD_2NEs3A40.md) (video): "Jobs renamed to Projects; Project details box visible by default"
 - [What's New: Entering and Approving Time Sheets (2024 release wave 1)](../../../videos/MgWlmZAlqGI.md) (video): "time sheet entry; time sheet approval; context-aware actions"
 - [Expense Agent: Project Expenses (2026 release wave 1)](../../../videos/NI6WYze-JSU.md) (video): "Project and task visibility in Expense Agent; project assignment capability"

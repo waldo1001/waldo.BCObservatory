@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:58:25.069Z"
+  at: "2026-12-13T00:59:05.861Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 518d28ae78e72db17e132a9011f5320901c3ddffaf125065fcb4f01395034ff7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/Email%20-%20Outlook%20REST%20API/app/src/EmailOutlookAPIClientv2.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/W1/Email%20-%20Outlook%20REST%20API/app/src/EmailOutlookAPIClientv2.Interface.al
     title: src/Apps/W1/Email - Outlook REST API/app/src/EmailOutlookAPIClientv2.Interface.al (releases/29.x)
     date: null
-    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
+    commit: ffd1a82d646948e08c0d67193da8b722dd71c126
     t: null
     quote: null
 links:
@@ -79,7 +79,7 @@ relations:
 
 > Interface "Email - Outlook API Client v2" in Email - Outlook REST API (System.Email). 2 public procedures. Introduced in BC29, still in BC30. Obsolete (Pending since 28.0).
 
-Email - Outlook REST API · System.Email · BC29-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/Email%20-%20Outlook%20REST%20API/app/src/EmailOutlookAPIClientv2.Interface.al) · facts from BC29
+Email - Outlook REST API · System.Email · BC29-30 · [source at ffd1a82d](https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/W1/Email%20-%20Outlook%20REST%20API/app/src/EmailOutlookAPIClientv2.Interface.al) · facts from BC29
 
 ## Properties
 

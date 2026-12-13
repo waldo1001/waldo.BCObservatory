@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:15.797Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -57,7 +57,6 @@ links:
   changes:
     - change/bcapps/10046
     - change/bcapps/10341
-    - change/bcapps/12066
     - change/bcapps/12187
     - change/bcapps/13207
     - change/bcapps/9635
@@ -113,7 +112,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10046 Obsolete objects and add deprecation notices for PTE upload/install in Extension Management](../../../../changes/bcapps/10046.md) (code change): "marked pending obsolete in 30.0, with removal behind CLEAN30"
 - [#10341 Remove Anthropic privacy notice from Expense Agent](../../../../changes/bcapps/10341.md) (code change): "Anthropic privacy notice components are removed from Expense Agent"
-- [#12066 Bugs/remove asm inv mfg clean27 tags for wave2 2026](../../../../changes/bcapps/12066.md) (code change): "Removes the obsolete code that was kept under CLEAN27 conditional compilation"
 - [#12187 Restore parent table relations for Comment Line configuration imports](../../../../changes/bcapps/12187.md) (code change): "Restored twelve conditional table relations for Comment Line records during configuration"
 - [#13207 Skip missing and removed tables when loading record sets](../../../../changes/bcapps/13207.md) (code change): "Record Set Management now gracefully skips table references that have been removed"
 - [#9635 Obsolete MLLM Payables Agent rollout scaffold](../../../../changes/bcapps/9635.md) (code change): "MLLM processing is now the permanent behavior for the Payables Agent feature"

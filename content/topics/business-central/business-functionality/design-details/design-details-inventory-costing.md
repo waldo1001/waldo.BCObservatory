@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:53.515Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -202,14 +202,11 @@ links:
   localizations: []
   videos:
     - video/64_cQzp8BP4
-    - video/8IOEXgk7q5I
-  posts:
-    - post/thedynamicsexplorer-com/37371
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10094
     - change/bcapps/10430
-    - change/bcapps/10575
     - change/bcapps/10663
     - change/bcapps/11714
     - change/bcapps/12153
@@ -237,8 +234,8 @@ children:
 coverage:
   learn: 22
   code: 1
-  video: 2
-  blog: 1
+  video: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 8645
@@ -314,10 +311,9 @@ Start with "Design details - Inventory costing" for the overview, then "Costing 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10094 [Main]- Standard-cost purchase receipts use Direct Unit Cost instead of Standard Cost when cumulative expected-cost rounding is enabled](../../../../changes/bcapps/10094.md) (code change): "Standard-cost items now correctly use Standard Cost instead of Direct Unit Cost"
-- [#10430 [Master]-ACY amount on Value Entries is recalculated from LCY when the document currency equals the Additional Reporting Currency, causing a mismatch with G/L Entries]](../../../../changes/bcapps/10430.md) (code change): "ACY amounts on value entries are no longer recalculated from LCY"
-- [#10575 Calculate Inventory: scope Default Dimension reads by source table](../../../../changes/bcapps/10575.md) (code change): "Calculate Inventory now scopes Default Dimension reads by source table"
-- [#10663 [Main]-Stock card report shows incorrect received quantity](../../../../changes/bcapps/10663.md) (code change): "Stock Card report shows incorrect received quantity"
+- [#10094 [Main]- Standard-cost purchase receipts use Direct Unit Cost instead of Standard Cost when cumulative expected-cost rounding is enabled](../../../../changes/bcapps/10094.md) (code change): "Standard-cost purchase receipts use Direct Unit Cost instead of Standard Cost"
+- [#10430 [Master]-ACY amount on Value Entries is recalculated from LCY when the document currency equals the Additional Reporting Currency, causing a mismatch with G/L Entries]](../../../../changes/bcapps/10430.md) (code change): "ACY amount on Value Entries is recalculated from LCY"
+- [#10663 [Main]-Stock card report shows incorrect received quantity](../../../../changes/bcapps/10663.md) (code change): "Stock Card report now correctly shows received quantities and costs when purchase receipts are split"
 - [#11714 [Main]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment.](../../../../changes/bcapps/11714.md) (code change): "Cost adjustment for assembly items now uses unit-amount rounding precision"
 - [#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/12153.md) (code change): "variance value entries incorrectly marked as expected cost instead of actual cost"
 - [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "Adjust Cost creates an additional unexpected variance amount due to rounding precision"
@@ -333,9 +329,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Manufacturing-enabled installations route to production data XMLPorts"
 - [#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit](../../../../changes/bcapps/9398.md) (code change): "Fixes wrong Cost Amount (Actual) in value entries for assembly orders after Calc. Assembly Std. Cost"
 - [#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line](../../../../changes/bcapps/9467.md) (code change): "InsertPostValueEntryToGL changed from local to public"
-- [Dynamics 365 Business Central – Some Considerations when Changing Standard Cost on an Item Card](../../../../posts/thedynamicsexplorer-com/37371.md) (community post): "Existing on-hand inventory retains its original cost and is not revalued when you change"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
-- [What's New: Cost Adjustment (2025 release wave 1)](../../../../videos/8IOEXgk7q5I.md) (video): "iterative adjustment for high-volume items; specific order adjustment"
 
 ## Business Central pages and reports
 

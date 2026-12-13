@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:29.120Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -78,6 +78,7 @@ links:
     - post/yzhums-com/68482
   guidelines: []
   changes:
+    - change/bcapps/10005
     - change/bcapps/10631
     - change/bcapps/13256
     - change/bcapps/13431
@@ -136,6 +137,7 @@ Start with the overview to understand the scope, then follow the setup page to e
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../changes/bcapps/10005.md) (code change): "Error messages when reversing shipped or received lines now distinguish"
 - [#10631 Integration/main to releases 29.x 31a860b5](../../../changes/bcapps/10631.md) (code change): "Sales Order Agent, Shopify, Sustainability, Withholding Tax and Excel Reports apps"
 - [#13256 [SOA] Expose Email 2 on Contact Card](../../../changes/bcapps/13256.md) (code change): "Sales Order Agent app now exposes an Email 2 field on the Contact Card"
 - [#13431 Extend sales document edit permissions with subscrition billing edit](../../../changes/bcapps/13431.md) (code change): "Sales Order Agent to add items with subscription billing to sales documents"

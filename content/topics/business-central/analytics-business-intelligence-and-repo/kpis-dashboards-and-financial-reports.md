@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.910Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -213,7 +213,8 @@ links:
   localizations: []
   videos:
     - video/9g1vwaXmy2s
-  posts: []
+  posts:
+    - post/yzhums-com/71758
   guidelines: []
 learn_toc_path:
   - Analytics, business intelligence, and reporting
@@ -227,7 +228,7 @@ coverage:
   learn: 14
   code: 84
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 25
@@ -358,6 +359,7 @@ Two subtopics cover Power BI. One covers getting Business Central data into Powe
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)](../../../posts/yzhums-com/71758.md) (community post): "new Item Statistics page that provides financial and performance metrics"
 - [What's Cooking in Business Central: Financial Report Scheduling](../../../videos/9g1vwaXmy2s.md) (video): "financial report scheduling; recurring schedules; export to excel"
 
 ## Business Central pages and reports

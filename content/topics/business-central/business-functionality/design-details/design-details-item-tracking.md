@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,17 +98,20 @@ links:
     - topic/business-central/business-functionality/design-details
   localizations: []
   videos:
-    - video/SdQVQLNXVS0
     - video/WZUQ9X26MLo
   posts:
     - post/yzhums-com/67269
     - post/yzhums-com/68786
+    - post/yzhums-com/70952
+    - post/yzhums-com/70986
     - post/yzhums-com/72006
     - post/yzhums-com/73895
+    - post/yzhums-com/74458
   guidelines: []
   changes:
     - change/bcapps/10150
     - change/bcapps/10254
+    - change/bcapps/10524
     - change/bcapps/10624
     - change/bcapps/10716
     - change/bcapps/10934
@@ -140,8 +143,8 @@ children: []
 coverage:
   learn: 9
   code: 0
-  video: 2
-  blog: 4
+  video: 1
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: 888b74b93d1eeef22093ba36d001ab2c7bf2b77c2a4111f3091c847717c8cf31
@@ -196,11 +199,12 @@ Start with "Design details - Item tracking" for the scope and links, then read "
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10150 [Bug 617189] Clarify strict expiration posting tooltip](../../../../changes/bcapps/10150.md) (code change): "First-Expired-First-Out picking for tracked items, independent of the location"
-- [#10254 Fix 644744: Undo subcontracting receipt keys Item Entry Relation with Capacity Ledger Entry No.](../../../../changes/bcapps/10254.md) (code change): "item entry relations from the actual posted Output Item Ledger Entry"
-- [#10624 [MAIN]-Bug 647352 Issue with lot no assignment after posting a transfer order](../../../../changes/bcapps/10624.md) (code change): "Transfer shipments for tracked items now correctly consume the matching lot"
-- [#10716 [Main] [ALL-E] "Item tracking is defined for item 1000 in the Requisition Line. You must delete the existing item tracking before modifying or deleting the Requisition line" err when creating a Purchase Order from a Sales Order including DROP Shipment Bug 643358](../../../../changes/bcapps/10716.md) (code change): "Fixes the item tracking error raised for the requisition line"
-- [#10934 [29.x][REPAIR] [ALL-E] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order level](../../../../changes/bcapps/10934.md) (code change): "Changes how Item Tracking Data Collection validates assigned lot numbers"
+- [#10150 [Bug 617189] Clarify strict expiration posting tooltip](../../../../changes/bcapps/10150.md) (code change): "Strict Expiration Posting in Item Tracking Code now clarifies that it uses First-Expired-First-Out"
+- [#10254 Fix 644744: Undo subcontracting receipt keys Item Entry Relation with Capacity Ledger Entry No.](../../../../changes/bcapps/10254.md) (code change): "tracked items. Undo of tracked subcontracting receipts now keys"
+- [#10524 Add a purchase order matching API](../../../../changes/bcapps/10524.md) (code change): "New public codeunits let other apps create Matched Order Line records through a validated match group"
+- [#10624 [MAIN]-Bug 647352 Issue with lot no assignment after posting a transfer order](../../../../changes/bcapps/10624.md) (code change): "Transfer shipments for tracked items now correctly consume the matching lot or serial number"
+- [#10716 [Main] [ALL-E] "Item tracking is defined for item 1000 in the Requisition Line. You must delete the existing item tracking before modifying or deleting the Requisition line" err when creating a Purchase Order from a Sales Order including DROP Shipment Bug 643358](../../../../changes/bcapps/10716.md) (code change): "item tracking error raised for the requisition line when a purchase order is created from a sales order"
+- [#10934 [29.x][REPAIR] [ALL-E] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order level](../../../../changes/bcapps/10934.md) (code change): "Item tracking validation when lot numbers are assigned concerns the warehouse pick level"
 - [#11156 Allow controlled changes to item tracking codes](../../../../changes/bcapps/11156.md) (code change): "Item Tracking Code can be changed on items with posting history when inventory is zero"
 - [#12542 [Main]Incorrect Calculation of Remaining Prod. Order Comp.](../../../../changes/bcapps/12542.md) (code change): "Incorrect calculation of remaining production order component quantities"
 - [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "Disabled item tracking for reversing capacity ledger entries that have zero output quantity"
@@ -219,11 +223,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9864 [Extensibility Request] issue 29078: Add OnBeforeTestTransferLine event](../../../../changes/bcapps/9864.md) (code change): "An OnBeforeTestTransferLine integration event was added to the TestTransferLine"
 - [#9898 [Main]-The Reservation Entry does not exist error when creating a Purchase Order from a Sales Order](../../../../changes/bcapps/9898.md) (code change): "Reservation Entry does not exist error when creating a Purchase Order from a Sales Order"
 - [#9982 [Main] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order levelInitial Commit](../../../../changes/bcapps/9982.md) (code change): "item tracking validation for assigned lot numbers was evaluated at the warehouse pick level"
-- [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../../posts/yzhums-com/67269.md) (community post): "automatically create Lot and Serial Number Information cards during purchase order posting"
+- [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../../posts/yzhums-com/67269.md) (community post): "automatically create Lot/Serial No. Information card on posting; item tracking; lot numbers; serial numbers"
 - [Dynamics 365 Business Central: How to record extra serial or lot number information (Item Tracking Comments)](../../../../posts/yzhums-com/68786.md) (community post): "Recording extra information for serial or lot numbers using the Item Tracking Comments feature"
-- [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../../posts/yzhums-com/72006.md) (community post): "serial-tracked items get one line with quantity 1 per serial number while lot-tracked items"
-- [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../../posts/yzhums-com/73895.md) (community post): "tracking items via Item Tracking Lines, selecting lot numbers to consolidate"
-- [What's New in Manufacturing: Order Processing (2025 release wave 1)](../../../../videos/SdQVQLNXVS0.md) (video): "Item tracking in consumption and output journals; Barcode label printing for tracked items"
+- [Business Central 2026 release wave 1 (BC28): Add pictures to item variants to differentiate product options](../../../../posts/yzhums-com/70952.md) (community post): "Users can store images for item variants directly in the Item Variant Card"
+- [Business Central 2026 release wave 1 (BC28): Define item attributes for item variants](../../../../posts/yzhums-com/70986.md) (community post): "Item variants can now have attribute values assigned at the variant level"
+- [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../../posts/yzhums-com/72006.md) (community post): "serial-tracked items get one line with quantity 1 per serial number"
+- [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../../posts/yzhums-com/73895.md) (community post): "merging multiple inventory lot numbers into one lot in Business Central"
+- [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../../../../posts/yzhums-com/74458.md) (community post): "extend the Item Ledger Entries page to include filtering by item attributes"
 - [What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)](../../../../videos/WZUQ9X26MLo.md) (video): "EUDR item marking on item card; Lot number certificate information"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

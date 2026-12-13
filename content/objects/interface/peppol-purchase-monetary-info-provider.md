@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:58:25.069Z"
+  at: "2026-12-13T00:59:05.861Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8b83e412eaa8df99a0aa5b2fb5f84d1a5ce1579dc036d39629894b1d32a5a3c5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseMonetaryInfoProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseMonetaryInfoProvider.Interface.al
     title: src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseMonetaryInfoProvider.Interface.al (releases/29.x)
     date: null
-    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
+    commit: ffd1a82d646948e08c0d67193da8b722dd71c126
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "PEPPOL Purchase Monetary Info Provider" in PEPPOL (Microsoft.Peppol). 2 public procedures. Introduced in BC29, still in BC30.
 
-PEPPOL · Microsoft.Peppol · BC29-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseMonetaryInfoProvider.Interface.al) · facts from BC29
+PEPPOL · Microsoft.Peppol · BC29-30 · [source at ffd1a82d](https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLPurchaseMonetaryInfoProvider.Interface.al) · facts from BC29
 
 ## Procedures
 

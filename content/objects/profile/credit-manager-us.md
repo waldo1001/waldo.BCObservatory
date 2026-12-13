@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:58:25.069Z"
+  at: "2026-12-13T00:59:05.861Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8cc253a313611c0c75bed86aff2c61759b3ac3164261025431f9ccd3c0ca9671
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al
     title: src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al (releases/29.x)
     date: null
-    commit: 1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3
+    commit: ffd1a82d646948e08c0d67193da8b722dd71c126
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Profile "CREDIT MANAGER" (US) in the US country layer. Introduced in BC29, still in BC30.
 
-US country layer · captioned "Credit and Collections Manager" · BC29-30 · [source at 1dfb6cbe](https://github.com/microsoft/BCApps/blob/1dfb6cbeb9e71e46e3d6b0a55d3850e4e8ef08c3/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al) · facts from BC29
+US country layer · captioned "Credit and Collections Manager" · BC29-30 · [source at ffd1a82d](https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al) · facts from BC29
 
 An object of the [US localization](../../localizations/us.md), not part of W1.
 

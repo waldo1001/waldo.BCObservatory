@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -252,7 +252,6 @@ links:
     - post/yzhums-com/77717
   guidelines: []
   changes:
-    - change/bcapps/11256
     - change/bcapps/12538
     - change/bcapps/13642
 learn_toc_path:
@@ -386,7 +385,6 @@ The subscription billing subtopic covers setup for recurring billing: contract d
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11256 [main] Add setup option to restore Sales and Purchase Order quantities when posting returns](../../../../changes/bcapps/11256.md) (code change): "setup option to restore Sales and Purchase Order quantities when posting returns"
 - [#12538 Remove CLEAN27 for Create Item from Item No. setup fields](../../../../changes/bcapps/12538.md) (code change): "Removes CLEAN27 code for the Create Item from Item No. fields in tables 311 and 312"
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../../../../posts/yzhums-com/77717.md) (community post): "Logo Position on Documents setting in Sales & Receivables Setup allows you"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -127,7 +127,6 @@ links:
     - change/bcapps/13326
     - change/bcapps/14738
     - change/bcapps/8771
-    - change/bcapps/9067
     - change/bcapps/9077
     - change/bcapps/9225
     - change/bcapps/9637
@@ -218,7 +217,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13326 [Fabric] Clean up test events, app naming, authentication and telemetry](../../../../changes/bcapps/13326.md) (code change): "Five test-only IsHandled events in Fabric Platform"
 - [#14738 [Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion](../../../../changes/bcapps/14738.md) (code change): "Approve, Reject, and Delegate events in Vendor Bank Account Approval Workflow could not be re-added after deletion"
 - [#8771 Add OnBeforeFilterRemovedSourceRecords integration event in Email Impl](../../../../changes/bcapps/8771.md) (code change): "Adds an OnBeforeFilterRemovedSourceRecords integration event with an IsHandled guard"
-- [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "Event publishers expanded with new parameters and integration points like OnBeforeGetProdOrderNeeds"
 - [#9077 [Quality Management] Bug 620326: Reset IsChangingStatus on handled Reopen/Finish early-exit](../../../../changes/bcapps/9077.md) (code change): "Quality Management's Reopen/Finish procedures now properly reset the IsChangingStatus flag"
 - [#9225 [Extensibility][SubscriptionBilling]: Make usage data billing filtering extensible in SetUsageDataBillingFilters](../../../../changes/bcapps/9225.md) (code change): "Added OnAfterSetUsageDataBillingFilters integration event for extensibility"
 - [#9637 [Event Requests] Add integration events across base app and SMTP module](../../../../changes/bcapps/9637.md) (code change): "adding new integration events or extra parameters on existing ones"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:00.486Z"
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -93,10 +93,12 @@ links:
   posts: []
   guidelines: []
   changes:
-    - change/bcapps/10030
     - change/bcapps/10166
+    - change/bcapps/10213
+    - change/bcapps/10225
     - change/bcapps/11222
     - change/bcapps/11411
+    - change/bcapps/11476
     - change/bcapps/12098
     - change/bcapps/12124
     - change/bcapps/12188
@@ -104,7 +106,6 @@ links:
     - change/bcapps/12690
     - change/bcapps/12760
     - change/bcapps/13562
-    - change/bcapps/13704
     - change/bcapps/14243
     - change/bcapps/9118
     - change/bcapps/9196
@@ -181,10 +182,12 @@ Start with the Supply Planning page and the central concepts page. Then read pla
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10030 [main]planning worksheet requires second runof calculate regenerative plan](../../../../changes/bcapps/10030.md) (code change): "planning worksheets generate all required planning lines in a single run"
 - [#10166 [Extensibility Request] issue 29643: enable split transfer demand profiles](../../../../changes/bcapps/10166.md) (code change): "Transfer demand profile handling now supports an event that allows extensions"
-- [#11222 Improve Low-Level Code Calculator performance](../../../../changes/bcapps/11222.md) (code change): "Low-Level Code Calculator performance improved by filtering out items without a Production BOM"
+- [#10213 Bug 8845 Old Prices Calculated in Req. Worksheet](../../../../changes/bcapps/10213.md) (code change): "Validating other Requisition Line fields no longer sets Order Date earlier than the work date"
+- [#10225 [Master]-When we run the Order Planning Worksheet by Project, a supply suggestion is created for items that are already received but not invoiced in Purchase Orders, but only after updating Order and Posting Dates on Purchase Order.](../../../../changes/bcapps/10225.md) (code change): "Order Planning Worksheet run by project creating supply suggestions for items already received"
+- [#11222 Improve Low-Level Code Calculator performance](../../../../changes/bcapps/11222.md) (code change): "Low-Level Code Calculator performance improved by filtering out items without"
 - [#11411 [Master]-Item Availability by BOM Level Produces Inconsistent Able-to-Make Results When G-TOP-BOM-02 Replenishment Changes from Assembly to Purchase - 2606050050002529](../../../../changes/bcapps/11411.md) (code change): "Fixed inconsistent able-to-make calculations in BOM analysis when a component's"
+- [#11476 [29.X]-Item Availability by BOM Level Produces Inconsistent Able-to-Make Results When G-TOP-BOM-02 Replenishment Changes from Assembly to Purchase - 2606050050002529- #11411](../../../../changes/bcapps/11476.md) (code change): "Fixed inconsistent able-to-make results in Item Availability by BOM Level"
 - [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
 - [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../../changes/bcapps/12124.md) (code change): "Fixed default bin assignment for drop shipments when creating purchase orders"
 - [#12188 [Master]-Reserved quantities do not match the expected quantities after planning - regression due to correction](../../../../changes/bcapps/12188.md) (code change): "reserved quantities did not match the expected quantities after planning"
@@ -192,7 +195,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "reversing capacity entries without requiring serial number assignment"
 - [#12760 [29.X]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../../changes/bcapps/12760.md) (code change): "Order planning calculation no longer stops when it reaches a blocked item"
 - [#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy](../../../../changes/bcapps/13562.md) (code change): "Production order can now be finished when the component consumption"
-- [#13704 [Subcontracting] Add quantity-ready-to-start tracking for production routing operations](../../../../changes/bcapps/13704.md) (code change): "The calculation respects send-ahead quantities and thresholds"
 - [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../../../../changes/bcapps/14243.md) (code change): "Fixed Lot-for-Lot accumulation in inventory planning to consolidate multiple requisition lines"
 - [#9118 Bugs/master GitHub event batch 1745](../../../../changes/bcapps/9118.md) (code change): "planning, availability check and item budget Excel reports"
 - [#9196 [Master] - What If Impact on Planning and Supply](../../../../changes/bcapps/9196.md) (code change): "supply what-if analysis to analyze the negative impact of supply changes on demand"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:40.869Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,7 +44,6 @@ links:
   videos:
     - video/ByRoL46n-Gg
     - video/Jbo2DOCd7Pw
-    - video/WvG4EOHQuiw
   posts: []
   guidelines: []
 learn_toc_path:
@@ -56,7 +55,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 3
+  video: 2
   blog: 0
   guideline: 0
 bc_forms: []
@@ -101,6 +100,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Introducing: Dynamics 365 Field Service Integration with Business Central (2024 release wave 1)](../../../videos/ByRoL46n-Gg.md) (video): "field service integration; work orders; master data synchronization"
 - [What's New: Integration with Dynamics 365 Field Service (2025 release wave 1)](../../../videos/Jbo2DOCd7Pw.md) (video): "field service integration; data synchronization; dataverse; service order; work order"
-- [What's New: Field Service Integration to Service Management (2024 release wave 2)](../../../videos/WvG4EOHQuiw.md) (video): "Field Service Integration to Service Management; Integration Type Selection"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -244,7 +244,6 @@ links:
     - post/yzhums-com/69215
   guidelines: []
   changes:
-    - change/bcapps/10005
     - change/bcapps/10011
     - change/bcapps/10504
     - change/bcapps/11158
@@ -414,7 +413,6 @@ Collection and control pages cover statements, reminders, finance charge memos, 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../../changes/bcapps/10005.md) (code change): "Error messages when reversing shipped or received lines now distinguish between"
 - [#10011 Improve performance when posting credit memos by skipping unnecessary lookups on empty keys](../../../../changes/bcapps/10011.md) (code change): "Credit memo posting now skips unnecessary table lookups when source keys are empty"
 - [#10504 [Reminders] Complete the communication texts model uptake](../../../../changes/bcapps/10504.md) (code change): "Reminder attachment and email communication model is now the permanent behavior"
 - [#11158 [Master]-"The record in table Reminder Line already exists." error appears if you Create Reminders for a Customer with all the Open Entries On Hold and no Reminder Free applied on the Reminder Terms used](../../../../changes/bcapps/11158.md) (code change): "Fixed a duplicate record error in Reminder Communication when creating reminders"

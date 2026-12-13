@@ -1,28 +1,24 @@
 {
   "week": "2026-W50",
-  "input_hash": "34b3b56b07787e634262c7d48fd380f361126ceae27cb6c9300e3f830c120cef",
-  "text": "Most of the week's 80 pull requests changed behaviour, mainly through fixes. In posting and inventory, #15116 makes VAT settlement update analysis views set to Update on Posting, #14644 corrects the posting group on prepayment deduction lines, #14755 stops VAT being added twice in Spanish allocation accounts, and #15115 lets items with unadjusted costs be deleted. Manufacturing and subcontracting got #14811, #14994, #14981, #14918 and #14897. In e-documents, #13733 and #13737 add the original invoice reference to XRechnung and ZUGFeRD credit memos, and #15041 stops XRechnung cutting item names to 40 characters. For SAF-T, #14860 adds Danish format 2.1 and #14826 backports Norwegian 1.4 to version 29. The Expense Agent had the most activity: #14409 adds interim approvers, #15015 adds lost-receipt and receipt-check APIs, #14946 gives clearer registration errors, and #14984 and #14915 retire unused setup fields. Other agent and Copilot work includes #15100, which renames the Chat capability, #15161 (GPT-6 deployment getters), #14723 (Sales Order Agent quota checks) and #15145 (Payables Agent V2 fixes). #14818 and #15137 limit IC Partner index changes. In AL-Go, #2503 skips warning comparison when no baseline build exists, and #2500 moves the default BCQuality content to v1.11. Duplicate AU, IS and GB layer files were removed in #12702, #12714 and #12712.",
+  "input_hash": "4c60e071794c770fe4a3ccee56524e2c4605283c556cddb78c51bb86f355aed9",
+  "text": "Most of the week's 80 merged pull requests are behaviour-changing fixes. In inventory and costing, #15231 removes a ReadUncommitted read in Item Jnl.-Post Line that could give wrong remaining quantities under concurrent posting, #15115 makes deleting items with unadjusted cost reliable, and #14677 fixes backdated standard cost revaluation. Planning and warehouse fixes include #14421, #14701 and #14994. In electronic documents, #13733 and #13737 add the original invoice reference (BT-25) to XRechnung and ZUGFeRD credit memos, #14434 embeds attachments in ZUGFeRD exports, and #15041 stops item names being cut to 40 characters. SAF-T work covers Danish format 2.1 in #14860, export fixes in #15176 and a Norwegian downport in #14826. The Expense Agent had many changes, including interim approvers in #14409, accountant edits without a new approval flow in #14128, and the setting deprecation in #14915. AI quota checks move to AI Monetization V2 in #14795 and #14723. #14818 turns off IC Partner indexes for tenants without partners, and #15137 limits index changes to SaaS. Czech localization saw fixes in #15214, #15082 and #14660. For AL-Go, #2503 skips warning comparison when no baseline build exists, and #2500 raises the default BCQuality content to v1.11.",
   "changes": 80,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.081346,
-  "at": "2026-12-12T00:15:19.223Z",
+  "cost_usd": 0.08365199999999999,
+  "at": "2026-12-13T00:16:24.893Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-12T01:07:24.944Z",
-    "verdict": "fix",
+    "at": "2026-12-13T01:08:00.056Z",
+    "verdict": "approve",
     "issues": [
-      "#14860 and #14826 are SAF-T audit file exports, not e-documents; they now have their own sentence.",
-      "#14826 copies the existing Norwegian SAF-T 1.4 export back to version 29 (BC29). It does not add a new Norwegian version, so 'add SAF-T versions for Norway' overstated it.",
-      "#15041 only changes the XRechnung export; the text now says so.",
-      "#15161, #14723 and #15145 were listed with no description; each now says briefly what it did.",
-      "Everything else checks out: every number is one of the week's, the claim that most changed behaviour holds (70 of 80), and no break is claimed, which matches the flags."
+      "#15041 is specific to the XRechnung export; the paragraph leaves the format implicit, which is acceptable given the electronic documents context.",
+      "#14723 is the Sales Order Agent checking AI quota with Daybreak and moving billing views to the shared page when V2 is active; grouping it with #14795 under the AI Monetization V2 move is a fair summary.",
+      "#14994 is an item tracking fix on consumption journals with warehouse picks; listing it under planning and warehouse is reasonable."
     ],
-    "input_hash": "34b3b56b07787e634262c7d48fd380f361126ceae27cb6c9300e3f830c120cef",
-    "cost_usd": 0.24072,
-    "applied": [
-      "text"
-    ],
+    "input_hash": "4c60e071794c770fe4a3ccee56524e2c4605283c556cddb78c51bb86f355aed9",
+    "cost_usd": 0.19322,
+    "applied": [],
     "rejected_edits": []
   }
 }

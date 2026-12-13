@@ -12,7 +12,7 @@ review:
   at: "2026-11-29T00:47:14.563Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -346,6 +346,7 @@ links:
     - topic/business-central/business-functionality/service-management/deliver-service
   localizations: []
   videos:
+    - video/7v0jxCl_WR8
     - video/N8Unj6WLB6U
     - video/pEXl-POet_4
     - video/WvG4EOHQuiw
@@ -356,6 +357,8 @@ links:
     - change/bcapps/10126
     - change/bcapps/10735
     - change/bcapps/12290
+    - change/bcapps/15039
+    - change/bcquality/294
 learn_toc_path:
   - Business functionality
   - Service management
@@ -369,7 +372,7 @@ children:
 coverage:
   learn: 56
   code: 35
-  video: 3
+  video: 4
   blog: 1
   guideline: 0
 bc_forms:
@@ -454,11 +457,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10126 [Extensibility Request] issue 30389: allow skipping service item confirmation](../../../changes/bcapps/10126.md) (code change): "ServItemManagement codeunit now allows extensions to skip"
 - [#10735 [Slice-631381] Add Mark as Accepted in posted documents for Spanish SII](../../../changes/bcapps/10735.md) (code change): "posted sales, purchase, and service invoice and credit memo pages for Spanish localization"
-- [#12290 Remove CLEAN27 from Service Management](../../../changes/bcapps/12290.md) (code change): "Remove CLEAN27 from Service Management. Removes code"
+- [#12290 Remove CLEAN27 from Service Management](../../../changes/bcapps/12290.md) (code change): "Remove CLEAN27 from Service Management across W1 and many localization"
+- [#15039 Fix service consumption undo and tracking validation test setup](../../../changes/bcapps/15039.md) (code change): "Service consumption undo logic now properly checks line type before accessing"
+- [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../changes/bcquality/294.md) (code change): "Adds AL development guidance for Service, Subscription Billing, and Shopify"
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Service Shipment Lines pages to help users quickly locate"
+- [What's New: Service Management Demo Data (2023 release wave 2)](../../../videos/7v0jxCl_WR8.md) (video): "Service Management Model in Contoso Demo Tool; Simplified Configuration Pages"
 - [What's New: Service Management (2024 release wave 1)](../../../videos/N8Unj6WLB6U.md) (video): "Service quote; service order; service contract; service items; invoicing policy"
 - [What's New: Project and Service Management (2024 release wave 1)](../../../videos/pEXl-POet_4.md) (video): "service archiving; service filing; service contract filing improvements"
-- [What's New: Field Service Integration to Service Management (2024 release wave 2)](../../../videos/WvG4EOHQuiw.md) (video): "Field Service Integration to Service Management; Service Management Setup Changes"
+- [What's New: Field Service Integration to Service Management (2024 release wave 2)](../../../videos/WvG4EOHQuiw.md) (video): "Field Service Integration to Service Management; Integration Type Selection"
 
 ## Business Central pages and reports
 

@@ -20,5 +20,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012489
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-13T01:08:50.447Z",
+    "verdict": "approve",
+    "issues": [
+      "The suggested reading order (lifecycle guide, then process planning, then migration) is the writer's own advice and isn't in the summaries. It's reasonable and harmless.",
+      "Key point 5 is worded oddly: the subtopic doesn't 'support' source systems, it covers migration from them. Small wording issue only.",
+      "The overview says the guide 'ties' planning and go-live work to process setup and admin tasks. The source says it links to them. Close enough to keep."
+    ],
+    "input_hash": "039b7702fc6824cea145f1c17b588a8b8f93a22742dfa8a654854de02e6fe5b1",
+    "cost_usd": 0.039972
   }
 }

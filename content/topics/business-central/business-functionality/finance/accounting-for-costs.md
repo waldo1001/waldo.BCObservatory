@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.004Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -137,7 +137,8 @@ links:
   topics:
     - topic/business-central/business-functionality/finance
   localizations: []
-  videos: []
+  videos:
+    - video/DHODFt_jVO4
   posts: []
   guidelines: []
   changes:
@@ -163,7 +164,7 @@ children: []
 coverage:
   learn: 9
   code: 40
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -266,6 +267,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14774 [29x]Track failed BCApps validation](../../../../changes/bcapps/14774.md) (code change): "Purchase Alloc. Acc. Mgt. codeunit for purchase allocation accounts"
 - [#9545 636017 Move Cost Accounting report action tooltips to report objects](../../../../changes/bcapps/9545.md) (code change): "Report action tooltips for Cost Accounting reports are moved from page actions to report objects"
 - [#9943 [Master]-Purchase invoice in USD with deferral shows 0 "Amount LCY" in Deferral Schedule View"](../../../../changes/bcapps/9943.md) (code change): "Purchase invoices in a foreign currency with deferrals"
+- [What's New in Manufacturing: Costing (2025 release wave 1)](../../../../videos/DHODFt_jVO4.md) (video): "standard costing; stock keeping unit; production bill of material; cost rollup"
 
 ## Business Central pages and reports
 

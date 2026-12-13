@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14789",
+  "input_hash": "74ef8b3052df39092e6b3e3a083b9125d7aa8cd277fdb86707c104372ef95cbf",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:36.240Z",
+  "issues": [
+    "The description says only 'both currencies'; 'local and original order currencies' is not stated.",
+    "Fee placement was imprecise: the restocking fee goes on the first refund document for that item, and return shipping on the first refund document for the return."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022688,
+    "changes_in_call": 6
+  }
+}

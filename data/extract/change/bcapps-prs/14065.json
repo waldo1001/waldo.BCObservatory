@@ -6,7 +6,7 @@
   "systems_joined": [
     "purchasing"
   ],
-  "summary": "Resolved decimal range error occurring when reducing Direct Unit Cost on purchase lines linked to foreign-currency projects by correcting unit cost calculation logic.",
+  "summary": "Fixes a decimal range error raised when the Direct Unit Cost is reduced on a purchase line linked to a foreign-currency project. The Purchase Line table is changed in W1 and 13 localization layers, and new tests are added.",
   "key_points": [
     "Fixes decimal overflow error in purchase line cost calculations for foreign-currency projects",
     "Applied to 14 localization layers across the Purchase Line table",

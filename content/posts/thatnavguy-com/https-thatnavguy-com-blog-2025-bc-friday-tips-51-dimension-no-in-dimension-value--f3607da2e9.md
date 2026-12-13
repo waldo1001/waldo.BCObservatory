@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:58:57.907Z"
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-13T00:16:24.893Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -136,7 +136,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-12T00:50:50.233Z"
+  probed_at: "2026-12-13T01:03:06.158Z"
 ---
 
 # BC Friday Tips #51 Dimension No. in Dimension Value

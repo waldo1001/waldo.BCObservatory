@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -419,11 +419,10 @@ links:
   posts:
     - post/duiliotacconi-com/1667
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6099911235084496190--4c366f79d5
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
     - post/thedynamicsexplorer-com/10122
     - post/thedynamicsexplorer-com/36954
-    - post/thedynamicsexplorer-com/7097
     - post/yzhums-com/66212
+    - post/yzhums-com/67269
     - post/yzhums-com/69444
     - post/yzhums-com/70554
     - post/yzhums-com/71008
@@ -436,13 +435,14 @@ links:
     - post/yzhums-com/76268
   guidelines: []
   changes:
+    - change/bcapps/10005
     - change/bcapps/10290
     - change/bcapps/10528
+    - change/bcapps/10700
     - change/bcapps/10898
     - change/bcapps/11134
     - change/bcapps/11149
     - change/bcapps/11161
-    - change/bcapps/11256
     - change/bcapps/11274
     - change/bcapps/11339
     - change/bcapps/11367
@@ -465,7 +465,7 @@ links:
     - change/bcapps/14138
     - change/bcapps/14225
     - change/bcapps/14429
-    - change/bcapps/14613
+    - change/bcapps/14608
     - change/bcapps/14771
     - change/bcapps/14879
     - change/bcapps/14903
@@ -495,7 +495,7 @@ coverage:
   learn: 62
   code: 82
   video: 8
-  blog: 17
+  blog: 16
   guideline: 0
 bc_forms:
   - 29
@@ -647,15 +647,16 @@ Start with "Overview of tasks to manage to purchase" for the map of processes, t
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../changes/bcapps/10005.md) (code change): "reversible quantities and already-reversed lines in Purchase"
 - [#10290 [Main] -Drop shipment undo receipt fails for service and non-inventory items.](../../../changes/bcapps/10290.md) (code change): "Undo receipt and undo shipment operations now work correctly for drop shipments"
 - [#10528 Track receipt on invoice per purchase order line](../../../changes/bcapps/10528.md) (code change): "Receipt on invoice can now be set per purchase order line"
+- [#10700 29.x: PO matching API, E-Documents integration and receipt-on-invoice line tracking](../../../changes/bcapps/10700.md) (code change): "purchase order matching API to the Base Application with receipt-on-invoice"
 - [#10898 [Extensibility Request] issue 30434: add purchase prepayment amount event](../../../changes/bcapps/10898.md) (code change): "purchase prepayment amount event. An extensibility event allows purchase prepayment"
 - [#11134 [Main][All-E][Repair Item] Posted Purchase Invoice Order No. is blank when invoice rounding creates a generated line](../../../changes/bcapps/11134.md) (code change): "Posted Purchase Invoice Order No. is blank when invoice rounding"
 - [#11149 [BE][Purchase Ledger Report] Wrong VAT Amounts on the report](../../../changes/bcapps/11149.md) (code change): "Belgium-specific Purchase Ledger report now displays correct VAT"
 - [#11161 [29.x][BE][Purchase Ledger Report] Wrong VAT Amounts on the report](../../../changes/bcapps/11161.md) (code change): "Belgium-specific Purchase Ledger report now displays correct VAT"
-- [#11256 [main] Add setup option to restore Sales and Purchase Order quantities when posting returns](../../../changes/bcapps/11256.md) (code change): "control whether credit memo and invoice-correction operations restore quantities on originating sales and purchase orders"
 - [#11274 [Master]-[Drop shipment reversal] Undo Shipment fails with blank Bin Code at bin-mandatory location](../../../changes/bcapps/11274.md) (code change): "Undo Shipment fails with blank Bin Code at bin-mandatory location"
-- [#11339 Prevent order matching for invoice lines created by Get Receipt Lines](../../../changes/bcapps/11339.md) (code change): "Matched order line functionality now rejects invoice lines created through Get Receipt"
+- [#11339 Prevent order matching for invoice lines created by Get Receipt Lines](../../../changes/bcapps/11339.md) (code change): "preventing inconsistent matching information when working with similar purchase orders"
 - [#11367 [29.X][Repair Item][SaaS][Drop shipment reversal] Undo Shipment fails with blank Bin Code at bin-mandatory location](../../../changes/bcapps/11367.md) (code change): "Undo Shipment fails with blank Bin Code at bin-mandatory location"
 - [#12003 [Main]- Project Planning Lines are created in reverse order when purchase line descriptions are copied](../../../changes/bcapps/12003.md) (code change): "Project Planning Lines are created in reverse order when posting purchase invoices"
 - [#12532 [Master]-Dispute Status code is not retained in some scenarios within the Vendor/Purchase Side, but works well in Customer/Sales side](../../../changes/bcapps/12532.md) (code change): "Dispute Status code is not retained in some scenarios within the Vendor/Purchase"
@@ -665,7 +666,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12867 [29.X]-Modifying Description resets Quantity to 1 on Purchase Invoice Lines](../../../changes/bcapps/12867.md) (code change): "editing the Description on purchase invoice or credit memo subform lines reset the Quantity to 1"
 - [#12931 [29.x][Repair Item] Purchase Order vendor change is automatically applied to the next order after navigation](../../../changes/bcapps/12931.md) (code change): "Purchase Order vendor change is automatically applied to the next order"
 - [#13075 [MAIN] [IN] Add extensibility events to support deferred TDS calculation on purchase documents](../../../changes/bcapps/13075.md) (code change): "deferred TDS calculation on purchase documents"
-- [#13200 [Backport 29.x] Batch SCM extensibility requests](../../../changes/bcapps/13200.md) (code change): "Purchase Line and Customer updated in W1 and many localization layers"
+- [#13200 [Backport 29.x] Batch SCM extensibility requests](../../../changes/bcapps/13200.md) (code change): "Purchase Line updated in W1 and many localization layers"
 - [#13344 [29.x]- Bug 647007 Copy Document on a Purchase Credit Memo 'Quantity Received', and 'Quantity Invoiced' reverted back on original Purchase Order](../../../changes/bcapps/13344.md) (code change): "Copy Document on a Purchase Credit Memo Quantity Received and Quantity Invoiced reverted back"
 - [#13358 [main] bug 656582 Add Maintenance Code field on purchase order subpage and purchase invoice subpage](../../../changes/bcapps/13358.md) (code change): "Maintenance Code field added to the Purchase Order Subform"
 - [#13396 [main] Purchase invoice fails with "quantity larger than item ledger entry" after partial invoicing of multiple receipts with non-base UoM and Qty. Rounding Precision = 1](../../../changes/bcapps/13396.md) (code change): "Purchase invoice fails with quantity larger than item ledger entry after partial invoicing"
@@ -676,7 +677,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14138 [MAIN] Fix undo of final subcontracting operation after earlier operation undo (Bug 653934)](../../../changes/bcapps/14138.md) (code change): "Fixed a bug where undoing the final subcontracting operation on a posted purchase receipt"
 - [#14225 [Master]-Purchase Credit Memo – "Get Return Shipment Lines" fails for Non-Inventory items with "corrective credit memo can only reverse the original posted invoice" error (regression from Bug 636861)](../../../changes/bcapps/14225.md) (code change): "Get Return Shipment Lines fails for Non-Inventory items with corrective credit memo error"
 - [#14429 [29.x]-Purchase Credit Memo – "Get Return Shipment Lines" fails for Non-Inventory items with "corrective credit memo can only reverse the original posted invoice" error (regression from Bug 636861)](../../../changes/bcapps/14429.md) (code change): "Get Return Shipment Lines on purchase credit memos works again for non-inventory items"
-- [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../../../changes/bcapps/14613.md) (code change): "Fixed purchase invoice posting when matched to only some lines of a purchase order"
+- [#14608 [main] Purchase Line allows reservation of a Non-Inventory item (Reserve = Never) against a Prod. Order Component, leaving an orphan reservation entry that blocks Purchase Order posting](../../../changes/bcapps/14608.md) (code change): "Purchase line reservation validation now prevents reservations of non-inventory items"
 - [#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy](../../../changes/bcapps/14771.md) (code change): "Purchase Invoice Statistics now shows tax jurisdictions when it is first opened"
 - [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../../../changes/bcapps/14879.md) (code change): "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
 - [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/14903.md) (code change): "Fixed incorrect recalculation of unit cost (LCY) when VAT amount is adjusted"
@@ -697,11 +698,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9985 [Master]-For an Item of 'Type' Service or Non-Inventory we allow you to increase the Quantity of the Corrective Credit Memo which then if posted updates the Purchase Order with a negative Received and Invoiced values](../../../changes/bcapps/9985.md) (code change): "Fixes corrective credit memos from posted purchase invoices with Service or Non-Inventory lines"
 - [Sorting by Type and Line No. in Sales and Purchase Postings](../../../posts/duiliotacconi-com/1667.md) (community post): "sales and purchase posting process lines ordered by Type and then Line No."
 - [Create Purchase Quotes for Contacts in Business Central](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6099911235084496190--4c366f79d5.md) (community post): "Creating purchase quotes in Business Central now allows selecting contacts"
-- [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "Create Purchase Orders action on sales orders eliminates the need to manually navigate"
 - [Dynamics 365 Business Central – Month End Accruals for GRNI Purchase Orders and Unposted Purchase Invoices](../../../posts/thedynamicsexplorer-com/10122.md) (community post): "accrue for unposted purchase invoices and goods received not invoiced"
 - [Dynamics 365 Business Central – How to default a General Ledger account onto a Purchase Invoice using “Recurring Purchase Lines”](../../../posts/thedynamicsexplorer-com/36954.md) (community post): "Recurring Purchase Lines automatically default General Ledger accounts and other details onto purchase invoices"
-- [Dynamics 365 Business Central – How to use the “Recurring Requisition Worksheet” for Recurring Purchase Orders](../../../posts/thedynamicsexplorer-com/7097.md) (community post): "Recurring Requisition Worksheet retains lines after generating purchase orders for reuse"
 - [Dynamics 365 Business Central: Use a default quantity of 1 for all types on documents – Customization](../../../posts/yzhums-com/66212.md) (community post): "default quantity of 1 is currently limited to Item type"
+- [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../posts/yzhums-com/67269.md) (community post): "Serial or lot numbers can be assigned automatically using predefined number series; purchasing"
 - [Dynamics 365 Business Central: How to check whether External Document No./Vendor Invoice No. are unique or duplicated – Customization](../../../posts/yzhums-com/69444.md) (community post): "validate whether External Document No. and Vendor Invoice No. are unique or duplicated"
 - [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "automatically populating extended texts on sales and purchase documents when enabled"
 - [Business Central 2026 release wave 1 (BC28): Create purchase quotes for contacts (without a vendor)](../../../posts/yzhums-com/71008.md) (community post): "you can create purchase quotes for contacts without requiring a vendor"
@@ -712,7 +712,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages"
 - [Business Central 2026 release wave 1 (BC28): Use self-billed invoices](../../../posts/yzhums-com/71666.md) (community post): "self-billed invoices, allowing buyers to generate invoices on behalf of suppliers"
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../posts/yzhums-com/76268.md) (community post): "vendor-specific number series for self-billed purchase invoices"
-- [Allow Over Receipts of Products](../../../videos/8C9JmtHdExM.md) (video): "Over receipt codes; Over receipt code tolerance percentages; Item-level over receipt codes"
+- [Allow Over Receipts of Products](../../../videos/8C9JmtHdExM.md) (video): "over receipt codes; over receipt code tolerance percentages; Item-level over receipt codes"
 - [Introducing: Self-Billing Invoices (2026 release wave 1)](../../../videos/8VRtBLNAOiI.md) (video): "Self-billing; purchase invoice; vendor setup; invoicing process; number series"
 - [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching"
 - [What's Cooking in Business Central: Edit Purchase Order Emails before Sending them to your Supplier](../../../videos/DvZd6y69sWk.md) (video): "Edit purchase order emails before sending them to your Supplier"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.816Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -212,8 +212,8 @@ links:
   localizations: []
   videos:
     - video/dD_2NEs3A40
-    - video/GEuUFcgFZF0
-  posts: []
+  posts:
+    - post/yzhums-com/68852
   guidelines: []
   changes:
     - change/bcapps/13618
@@ -228,8 +228,8 @@ children:
 coverage:
   learn: 20
   code: 33
-  video: 2
-  blog: 0
+  video: 1
+  blog: 1
   guideline: 0
 bc_forms:
   - 36
@@ -324,8 +324,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#13618 [Master]-Serial numbers selected on Assembly Order component lines are deleted when running Calculate Regenerative Plan, without carrying out action messages](../../../changes/bcapps/13618.md) (code change): "Serial numbers on assembly order component lines are no longer unexpectedly deleted"
 - [#13862 [29.X]-Serial numbers selected on Assembly Order component lines are deleted when running Calculate Regenerative Plan, without carrying out action messages.](../../../changes/bcapps/13862.md) (code change): "Serial numbers selected on assembly order component lines are kept when Calculate Regenerative Plan runs"
+- [Dynamics 365 Business Central: Is it possible to change the Variant Code for an item that has already been posted?](../../../posts/yzhums-com/68852.md) (community post): "Item Reclassification Journals cannot change variant codes because variants are treated as distinct items"
 - [What's New: Project Management (2024 release wave 1)](../../../videos/dD_2NEs3A40.md) (video): "Assembly-to-order in projects; Assembly policy setting in projects"
-- [Manufacturing Foundations BOM (2026)](../../../videos/GEuUFcgFZF0.md) (video): "Assembly replenishment; BOM formulas for units of measure; Phantom BOMs"
 
 ## Business Central pages and reports
 

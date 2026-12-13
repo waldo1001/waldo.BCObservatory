@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,7 +204,6 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
-    - video/9zQZHfXK-PQ
     - video/aNRzlbxVPWE
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
@@ -222,11 +221,7 @@ links:
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
-    - post/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af
     - post/kauffmann-nl/8436
-    - post/thinkaboutit-be/8170
-    - post/thinkaboutit-be/8359
-    - post/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c
     - post/yzhums-com/70502
     - post/yzhums-com/74431
   guidelines: []
@@ -265,8 +260,8 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 12
-  blog: 13
+  video: 11
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -356,15 +351,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "create, configure, and register agents programmatically in Business Central using AL"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "compares agents built directly in Business Central with those created in Copilot Studio"
-- [The future of the Web Client](../../../posts/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af.md) (community post): "automation, agents, and small apps take over repetitive and focused work"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code by exporting the agent XML"
-- [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../../../posts/thinkaboutit-be/8170.md) (community post): "Plan is now a proper role that reads workspace context, creates structured implementation plans"
-- [Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric](../../../posts/thinkaboutit-be/8359.md) (community post): "agentic AL development is shifting from code generation to managing development workflows"
-- [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](../../../posts/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c.md) (community post): "AI and agents were the top community topic in every quarter"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
-- [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "AI agents with specification context; Agent framework"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../videos/aNRzlbxVPWE.md) (video): "Getting Started With Agent Testing: How to Write Agent Evals in AL"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Agent development and design; BC AI Resources authentication simplified"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"

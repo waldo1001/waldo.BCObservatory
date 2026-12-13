@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -122,6 +122,7 @@ links:
     - post/thinkaboutit-be/8096
     - post/thinkaboutit-be/8250
     - post/thinkaboutit-be/8442
+    - post/yzhums-com/71775
     - post/yzhums-com/72933
     - post/yzhums-com/76147
     - post/yzhums-com/76205
@@ -141,7 +142,7 @@ coverage:
   learn: 9
   code: 7
   video: 8
-  blog: 15
+  blog: 16
   guideline: 0
 bc_forms:
   - 9650
@@ -204,6 +205,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: It’s Time to Move to the Word Add-in Data Picker](../../../../posts/thinkaboutit-be/8096.md) (community post): "New fields inserted via the XML Mapping pane stopped mapping correctly in August 2026"
 - [Business Central 29: Introducing Composite Document Layouts](../../../../posts/thinkaboutit-be/8250.md) (community post): "Composite layouts separate concerns: Body Layout, Theme, and Header/Footer Layout"
 - [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../../posts/thinkaboutit-be/8442.md) (community post): "Edit Layout on a standard Word layout can fail with an UnsupportedExternalContentFields error"
+- [Business Central 2026 release wave 1 (BC28): Modernizing analytical reports for inventory](../../../../posts/yzhums-com/71775.md) (community post): "RDL layout is replaced with Excel and Word layouts"
 - [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../../posts/yzhums-com/72933.md) (community post): "Layout Status control approval stages: Draft, Pending Approval, Approved"
 - [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../posts/yzhums-com/76147.md) (community post): "New composable layouts feature allows applying report themes to Word layouts"
 - [Business Central 2026 release wave 2 (BC29): Report layout subtype on Word layouts](../../../../posts/yzhums-com/76205.md) (community post): "Word layout report design introduces a new Subtype property"

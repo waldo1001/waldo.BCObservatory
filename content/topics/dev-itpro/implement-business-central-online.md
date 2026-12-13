@@ -6,12 +6,12 @@ summary: "Implementing Business Central online: planning guides for the implemen
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-13T01:08:50.447Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -334,7 +334,7 @@ narrative: generated
 
 > Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration, plus a subtopic on migrating on-premises data to the cloud. It answers how to plan and run an implementation, scope processes, and choose a migration path.
 
-Path: Implement Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Implement Business Central online · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

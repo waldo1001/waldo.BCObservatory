@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.701Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -363,9 +363,9 @@ links:
     - topic/business-central/business-functionality/manufacturing/manufacturing-analytics/obsolete-reports-will-be-removed
   localizations: []
   videos:
-    - video/6NuJOL8DEqA
     - video/HvgGcTnYo9g
-  posts: []
+  posts:
+    - post/yzhums-com/65052
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -380,8 +380,8 @@ children:
 coverage:
   learn: 48
   code: 52
-  video: 2
-  blog: 0
+  video: 1
+  blog: 1
   guideline: 0
 bc_forms:
   - 5802
@@ -480,7 +480,7 @@ The page on viewing load on work and machine centers explains load versus capaci
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's New: Manufacturing Analytics (Updated Power BI App) Electronic Documents(2025 release wave 1)](../../../../videos/6NuJOL8DEqA.md) (video): "manufacturing analytics; updated reports; work center load; expected capacity"
+- [Business Central 2025 wave 1 (BC26.2): Use enhanced analytics for manufacturing (updated Power BI app)](../../../../posts/yzhums-com/65052.md) (community post): "New manufacturing Power BI reports cover work center statistics, machine center statistics, production order lists"
 - [Bartek Ingredients Inc.](../../../../videos/HvgGcTnYo9g.md) (video): "Production reporting and analytics; Workflow automation for order processing; AI-assisted demand planning"
 
 ## Business Central pages and reports

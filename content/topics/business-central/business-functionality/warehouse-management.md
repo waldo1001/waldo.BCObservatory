@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:25.040Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -273,6 +273,7 @@ links:
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610
     - post/olofsimren-com/3981
+    - post/yzhums-com/75164
   guidelines: []
   changes:
     - change/bcapps/10277
@@ -298,7 +299,7 @@ coverage:
   learn: 26
   code: 52
   video: 5
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 15
@@ -410,11 +411,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9333 [Main]-Bin content Block Movement does not prevent outbound posting for negative adjustments and sales orders](../../../changes/bcapps/9333.md) (code change): "Warehouse management logic updated to enforce bin content block rules consistently"
 - [Direct transfers from warehouse-enabled locations in Business Central 2026 wave 2](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610.md) (community post): "Direct transfers now support outbound warehouse handling at the source location"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "warehouse receipts, picks, counts, and transfers directly from tablets"
+- [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish Positive and Negative Adjustments from Item Journals versus Physical Inventory Journals"
 - [What's New: Warehouse Management (2023 release wave 2)](../../../videos/8KMcu4B_eTk.md) (video): "put-away templates; bin policy; warehouse configuration; picking by ranking"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../videos/QdWPlIV3Avk.md) (video): "Warehouse integration for subcontracting; Warehouse receipt for subcontracting operations"
 - [What's New: Concurrency in Warehousing (2024 release wave 1)](../../../videos/QfOgUCXg94o.md) (video): "Concurrency in Warehousing (2024 release wave 1)"
 - [What's New: Project Management Receive Project Items with Receipts or Put-Aways(2025 release wave 1)](../../../videos/sVlPlmok5U8.md) (video): "warehouse receipt; put-away; project purchases; warehouse processes"
-- [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "Warehouse Putaway for Production Output; Automatic Putaway Document Generation"
+- [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "Warehouse Putaway for Production Output; Automatic Putaway Document Generation; Putaway Creation"
 
 ## Business Central pages and reports
 

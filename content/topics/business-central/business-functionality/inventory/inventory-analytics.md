@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:50.007Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -369,7 +369,8 @@ links:
   localizations: []
   videos:
     - video/qCqe8uw8Od4
-  posts: []
+  posts:
+    - post/yzhums-com/71758
   guidelines: []
   changes:
     - change/bcapps/13801
@@ -388,7 +389,7 @@ coverage:
   learn: 56
   code: 56
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 516
@@ -494,7 +495,8 @@ For direct work in the client, the ad-hoc analysis page explains how to use Data
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13801 [29.x][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combination - Copy](../../../../changes/bcapps/13801.md) (code change): "Excel (data only) export now gives one aggregated row per Item/Customer combination"
-- [What's New: Enhanced Inventory Analytics (2026 release wave 1)](../../../../videos/qCqe8uw8Od4.md) (video): "abc analysis; inventory analytics; power bi reports"
+- [Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)](../../../../posts/yzhums-com/71758.md) (community post): "inventory values, sales growth rates, gross margins, and return rates"
+- [What's New: Enhanced Inventory Analytics (2026 release wave 1)](../../../../videos/qCqe8uw8Od4.md) (video): "abc analysis; inventory analytics; power bi reports; excel layouts; modernization"
 
 ## Business Central pages and reports
 

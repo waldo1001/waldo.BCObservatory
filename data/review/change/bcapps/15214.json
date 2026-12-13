@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15214",
+  "input_hash": "ad67813071b0039a68b8afda889c248d4c3f31360c88777d162210aec2978131",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:36.240Z",
+  "issues": [
+    "Key point 5 calls the Set document status to Approved response 'new', which the description does not say; it says existing configurations must be updated separately to use it instead of Release the document.",
+    "Summary, flags and change kind are supported."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022688,
+    "changes_in_call": 6
+  }
+}

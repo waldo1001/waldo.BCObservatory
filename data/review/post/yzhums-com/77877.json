@@ -1,0 +1,28 @@
+{
+  "item_id": "blog/yzhums-com/77877",
+  "input_hash": "8d680066ee74fd06cb80323ac363e925aaf9d4e4c641ab42b43f4f2556aeb709",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:12.125Z",
+  "issues": [
+    "The post does not say BC29 CU02 adds environment management. The admin center line is only a link label for the cloud entry, but the page presents it as a new feature.",
+    "The feature 'production and sandbox environment management' is not supported as a CU02 change, so it is dropped.",
+    "Quote 1 does appear in the post, but its explanation states the same false feature claim, so it is dropped.",
+    "The original summary leaves out that BC26 and older are marked end of life and that Fixed Lifecycle Policy dates are listed.",
+    "The version numbers, build numbers, the 29.x support end date and the partner resource links are correct."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "dropped 1 quote(s)",
+    "dropped 1 feature(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.065912,
+    "posts_in_call": 1
+  }
+}

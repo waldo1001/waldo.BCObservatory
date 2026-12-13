@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -479,6 +479,7 @@ links:
     - video/PIWxU93eCT4
   posts:
     - post/duiliotacconi-com/1667
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3905080819923012785--801fc3ed97
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-56-understand-missing-fields-in-copy-documents--e98f782aea
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-70-email-scenario-attachment--514b5a1c4e
@@ -501,6 +502,7 @@ links:
     - post/yzhums-com/75073
   guidelines: []
   changes:
+    - change/bcapps/10005
     - change/bcapps/10083
     - change/bcapps/10123
     - change/bcapps/10128
@@ -515,6 +517,7 @@ links:
     - change/bcapps/10902
     - change/bcapps/11023
     - change/bcapps/11157
+    - change/bcapps/11256
     - change/bcapps/11304
     - change/bcapps/11562
     - change/bcapps/11667
@@ -567,7 +570,7 @@ coverage:
   learn: 133
   code: 138
   video: 6
-  blog: 21
+  blog: 22
   guideline: 0
 bc_forms:
   - 7
@@ -801,6 +804,7 @@ Two subtopics go deeper. Sales analytics compares the ways to analyze sales data
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../changes/bcapps/10005.md) (code change): "reversible quantities and already-reversed lines in Sales"
 - [#10083 [main]- Negative Shipped and Invoiced Quantities appear on Sales Order Lines after using the Copy Document from a Sales Credit Memo.](../../../changes/bcapps/10083.md) (code change): "Negative Shipped and Invoiced Quantities appear on Sales Order Lines"
 - [#10123 [Extensibility Request] issue 30401: add credit memo sales line filter event](../../../changes/bcapps/10123.md) (code change): "add credit memo sales line filter event. An integration event OnUpdateSalesDocumentOnBeforeFindSetCreditMemoSalesLine"
 - [#10128 [Extensibility Request] issue 30357: add prepayment credit memo confirmation event](../../../changes/bcapps/10128.md) (code change): "add prepayment credit memo confirmation event. A handled event is added to the prepayment credit memo posting"
@@ -815,6 +819,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10902 [Extensibility Request] issue 30424: add prepayment update event](../../../changes/bcapps/10902.md) (code change): "Handled integration event added to allow extensions to control prepayment amount updates"
 - [#11023 BE's PEPPOL "escompte" compensation](../../../changes/bcapps/11023.md) (code change): "Belgian PEPPOL invoices and credit memos keep the payment discount AllowanceCharge"
 - [#11157 [main] Bug 647991 Assembly-to-Order Item Incorrectly Blocks Shipment of Unrelated Sales Order Line](../../../changes/bcapps/11157.md) (code change): "Assemble-to-Order sales lines from incorrectly blocking the shipment of unrelated"
+- [#11256 [main] Add setup option to restore Sales and Purchase Order quantities when posting returns](../../../changes/bcapps/11256.md) (code change): "control whether credit memo and invoice-correction operations restore quantities on originating sales"
 - [#11304 [Master]-Validation of the "No." field on the sales order additionally re-validates the Unit of Measure Code](../../../changes/bcapps/11304.md) (code change): "Validation of the item number field on sales lines now prevents duplicate production"
 - [#11562 [Main] [ALL-E] Sales Line Discount % accepts 5 decimal places through Configuration Package import but rejects manual entry beyond 2 decimal places.Initial Commit](../../../changes/bcapps/11562.md) (code change): "Sales Line Discount % field now consistently accepts the same number of decimal places"
 - [#11667 Fix quantity fields on Sales Return Order Archive](../../../changes/bcapps/11667.md) (code change): "Sales Return Order Archive pages now display return-receipt quantities instead of shipment"
@@ -856,6 +861,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9960 [Extensibility Request] issue 30396: expose sales document lookup](../../../changes/bcapps/9960.md) (code change): "The lookup procedure in the Copy Sales Document report is now public"
 - [#9984 [Main] Error with unposted prepayment amounts on Order](../../../changes/bcapps/9984.md) (code change): "unposted prepayment amounts on sales and purchase orders"
 - [Sorting by Type and Line No. in Sales and Purchase Postings](../../../posts/duiliotacconi-com/1667.md) (community post): "sales and purchase posting process lines ordered by Type and then Line No."
+- [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "drop shipment lines are now visible and included in order planning calculations"
 - [How to Email Posted Sales Shipments and Return Receipts in Business Central 2026 Wave 1.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3905080819923012785--801fc3ed97.md) (community post): "email delivery, PDF generation, and attachment management for Posted Sales Shipments"
 - [BC Friday Tips #56 Understand Missing Fields in Copy Documents](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-56-understand-missing-fields-in-copy-documents--e98f782aea.md) (community post): "Shipping Agent Code and Shipping Agent Service Code exist on both Sales Order fields"
 - [BC Friday Tips #70 Email Scenario Attachment](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-70-email-scenario-attachment--514b5a1c4e.md) (community post): "default attachments that are automatically sent with every email"

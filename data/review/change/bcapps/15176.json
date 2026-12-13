@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15176",
+  "input_hash": "f85ffd492bdfba5e40efb583c8a42141065571151224dfc086e3d643997ad898",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-13T01:07:37.298Z",
+  "issues": [
+    "Summary and key points match the description: tax code check, VAT totals for documents without VAT entries, own G/L accounts, asset valuations and item resets.",
+    "It leaves out the section-dependent checks, but nothing it says is wrong."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025607,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:57.224Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -196,15 +196,13 @@ links:
   topics:
     - topic/business-central/business-functionality/set-up-business-central
   localizations: []
-  videos:
-    - video/zt9_HEmPKNg
+  videos: []
   posts:
     - post/yzhums-com/67657
     - post/yzhums-com/71239
   guidelines: []
   changes:
     - change/bcapps/10343
-    - change/bcapps/10364
     - change/bcapps/10369
     - change/bcapps/10565
     - change/bcapps/10899
@@ -212,6 +210,7 @@ links:
     - change/bcapps/12098
     - change/bcapps/12370
     - change/bcapps/12986
+    - change/bcapps/14811
     - change/bcapps/9067
     - change/bcapps/9122
     - change/bcapps/9123
@@ -229,7 +228,7 @@ children: []
 coverage:
   learn: 13
   code: 67
-  video: 1
+  video: 0
   blog: 2
   guideline: 0
 bc_forms:
@@ -361,24 +360,23 @@ Start with "Configure manufacturing processes" for the overall sequence. Then se
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10343 [Subcontracting] Bug 641241: Notify to install Subcontracting app in Subcontracting Worksheet](../../../../changes/bcapps/10343.md) (code change): "when they access the obsolete Subcontracting Worksheet page, with options to"
-- [#10364 Create released production orders from planning worksheet](../../../../changes/bcapps/10364.md) (code change): "creating released production orders directly instead of creating firm planned orders"
 - [#10369 Bug 640428: Fix Production BOM Comment Line TableRelation filters](../../../../changes/bcapps/10369.md) (code change): "to properly filter by version. The Version Code field now shows all"
-- [#10565 Add default manufacturing version number series](../../../../changes/bcapps/10565.md) (code change): "Manufacturing Setup now supports optional default number series for production BOM"
+- [#10565 Add default manufacturing version number series](../../../../changes/bcapps/10565.md) (code change): "Manufacturing Setup now supports optional default number series for production BOM and routing versions"
 - [#10899 [Extensibility Request] issue 30433: expose consolidated calendar entry before insert](../../../../changes/bcapps/10899.md) (code change): "new integration event exposes consolidated work center calendar entries and their source data"
 - [#12084 Bug 652154: [Subcontracting] Add feature uptake telemetry](../../../../changes/bcapps/12084.md) (code change): "Tracks setup completion via assisted setup, work center assignment"
 - [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
 - [#12370 Guard removed Manufacturing Setup fields with CLEANSCHEMA30 preprocessor](../../../../changes/bcapps/12370.md) (code change): "Manufacturing Setup fields marked as removed in version 30.0"
 - [#12986 Fix Work Center field persistence when auto-save is disabled](../../../../changes/bcapps/12986.md) (code change): "Validation of Subcontractor No. now saves the record before refreshing the page"
-- [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "Production Definition Wizard is introduced as a guided multi-step interface for configuring Bill of Materials and Routing"
+- [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../../changes/bcapps/14811.md) (code change): "queue time was set and manual scheduling was enabled"
+- [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "New wizard pages and configuration fields added to Manufacturing Setup"
 - [#9122 Bug 641488: Add "Calendar Entries Available Until" FlowField to Work/Machine Center](../../../../changes/bcapps/9122.md) (code change): "new FlowField called Calendar Entries Available Until has been added to Work Center and Machine Center"
 - [#9123 Bug 641489: Show Next/Previous Operation No. on routing lines when Type = Parallel](../../../../changes/bcapps/9123.md) (code change): "Next Operation No. and Previous Operation No. fields on routing lines"
 - [#9177 [master] - Calculate Calendar reports missing from Work/Machine Center Cards and missing filter fields on request pages](../../../../changes/bcapps/9177.md) (code change): "Calculate Calendar reports are now accessible from Work Center and Machine Center Cards"
 - [#9277 Add PRODUCED item template to Contoso Coffee manufacturing demo data](../../../../changes/bcapps/9277.md) (code change): "PRODUCED item template with manufacturing-specific settings like replenishment system, manufacturing policy"
 - [#9787 [Subcontracting] Added actionable notification when a vendor does not have a subcontracting location code](../../../../changes/bcapps/9787.md) (code change): "enabling early detection of missing configuration before downstream"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Added assisted setup guide for initial app configuration"
-- [Business Central 2025 wave 2 (BC27): Configure the default calculation for the Calculate Consumption report (Default Consumption Calculation Based on)](../../../../posts/yzhums-com/67657.md) (community post): "Default Consumption Calculation Based on field in Manufacturing Setup"
+- [Business Central 2025 wave 2 (BC27): Configure the default calculation for the Calculate Consumption report (Default Consumption Calculation Based on)](../../../../posts/yzhums-com/67657.md) (community post): "Manufacturing Setup now has a Default Consumption Calculation Based on field"
 - [Business Central 2026 release wave 1 (BC28): Add the Description 2 field to various pages to gain more insight (planning, routing, production order creation, and related processes)](../../../../posts/yzhums-com/71239.md) (community post): "Description 2 is added at table level and supported across planning, routing, production order creation"
-- [Manufacturing Foundations Capacities (2026)](../../../../videos/zt9_HEmPKNg.md) (video): "work centers; machine centers; shop calendar; work shifts; production scheduling"
 
 ## Business Central pages and reports
 

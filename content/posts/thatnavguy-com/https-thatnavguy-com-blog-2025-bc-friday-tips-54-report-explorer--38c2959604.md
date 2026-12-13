@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:58:32.040Z"
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-13T00:16:24.893Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -80,7 +80,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-12T00:50:45.242Z"
+  probed_at: "2026-12-13T01:03:01.714Z"
 ---
 
 # BC Friday Tips #54 Report Explorer

@@ -6,15 +6,15 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "ZUGFeRD export now includes document attachments as additional referenced documents, bringing it to feature parity with XRechnung export and ensuring attached files are preserved in the resulting PDF.",
+  "summary": "The ZUGFeRD export of posted sales and service invoices and credit memos now embeds supported document attachments as AdditionalReferencedDocument (BG-24) elements, as XRechnung already did. MIME detection moved to a shared helper, and both formats now skip .xls and .ots files.",
   "key_points": [
-    "Document attachments embedded in ZUGFeRD XML output as ram:AdditionalReferencedDocument elements",
-    "Supported file types include PDF, PNG, CSV, ODS based on MIME type validation",
-    "MIME detection logic moved to shared helper codeunit to consolidate between export formats",
-    "New integration event OnInsertAttachmentOnAfterSetFilters allows filtering attachments",
-    "Covers both sales/service documents and direct API calls via InsertSupplyChainTradeTransaction"
+    "Supported attachments are written as ram:AdditionalReferencedDocument after the order references, with TypeCode 916 and Base64 content",
+    "Attachments with an unsupported MIME type are skipped; .ods is now exported, and .xls and .ots are skipped in both formats",
+    "MIME detection moved into codeunit 11038 E-Document DE Helper",
+    "New event OnInsertAttachmentOnAfterSetFilters on codeunit 13917 lets partners filter attachments",
+    "Service documents read their attachments from the service tables; direct InsertSupplyChainTradeTransaction calls fall back to the header table"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

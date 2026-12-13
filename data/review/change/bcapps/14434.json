@@ -1,0 +1,26 @@
+{
+  "item_id": "change/bcapps-prs/14434",
+  "input_hash": "edba322048265bbe1e2ebdf11394cad5a5da38fc815bf7861a87629afbeedd0d",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:36.075Z",
+  "issues": [
+    "The PR is labelled as a bug and fixes issue #13804, so the change kind is fix, not feature.",
+    "A key point called the direct InsertSupplyChainTradeTransaction call an 'API call'. The PR only says the export falls back to the header table in that case.",
+    "The page left out that .xls and .ots are now skipped in both the XRechnung and ZUGFeRD exports.",
+    "Breaking stays false. Subscribers to OnAfterInsertApplicableHeaderTradeAgreement must now insert elements like ContractReferencedDocument before the attachments, but the PR describes this as a compatibility risk, not a break."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.038151,
+    "changes_in_call": 3
+  }
+}

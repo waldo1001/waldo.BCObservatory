@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.753Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -305,13 +305,13 @@ links:
   topics:
     - topic/business-central/business-functionality/inventory/inventory-analytics
   localizations: []
-  videos: []
+  videos:
+    - video/qCqe8uw8Od4
   posts:
     - post/yzhums-com/71775
     - post/yzhums-com/74176
   guidelines: []
   changes:
-    - change/bcapps/10663
     - change/bcapps/11205
     - change/bcapps/12579
     - change/bcapps/13607
@@ -331,7 +331,7 @@ children: []
 coverage:
   learn: 31
   code: 32
-  video: 0
+  video: 1
   blog: 2
   guideline: 0
 bc_forms:
@@ -437,7 +437,6 @@ Start with the overview page, then go to the report that matches your question. 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10663 [Main]-Stock card report shows incorrect received quantity](../../../../../changes/bcapps/10663.md) (code change): "Stock Card report now correctly shows received quantities and costs"
 - [#11205 Inventory internal new body layouts and obsolete current](../../../../../changes/bcapps/11205.md) (code change): "Four inventory reports receive new WordBody layouts with cleaner internal designs"
 - [#12579 [master] Item Age Composition by Quantity and Value report issue](../../../../../changes/bcapps/12579.md) (code change): "Item Age Composition report now displays correct header values"
 - [#13607 [Main][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combinationInitial commit](../../../../../changes/bcapps/13607.md) (code change): "Report 713 now correctly exports aggregated rows per Item/Customer combination"
@@ -447,7 +446,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9774 [Extensibility Request] issue 30378: add OnItemVariantOnAfterGetRecordOnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9774.md) (code change): "Item Sales Statistics report when "Only Items with Sales" and "Breakdown By Variant" are both enabled"
 - [#9777 [Extensibility Request] issue 30377: add OnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9777.md) (code change): "Item Sales Statistics report now exposes an integration event that allows extensions to override the skip decision"
 - [Business Central 2026 release wave 1 (BC28): Modernizing analytical reports for inventory](../../../../../posts/yzhums-com/71775.md) (community post): "modernizing inventory reports by replacing RDL layouts with Excel and Word formats"
-- [Business Central 2026 release wave 1 (BC28): Item – ABC Analysis (Standard report)](../../../../../posts/yzhums-com/74176.md) (community post): "classifies inventory items into A, B, and C categories based on sales value"
+- [Business Central 2026 release wave 1 (BC28): Item – ABC Analysis (Standard report)](../../../../../posts/yzhums-com/74176.md) (community post): "Item - ABC Analysis standard report classifies inventory items into A, B, and C categories"
+- [What's New: Enhanced Inventory Analytics (2026 release wave 1)](../../../../../videos/qCqe8uw8Od4.md) (video): "ABC Analysis in Power BI; ABC Analysis Excel Layout; Inventory Report Subtotals"
 
 ## Business Central pages and reports
 

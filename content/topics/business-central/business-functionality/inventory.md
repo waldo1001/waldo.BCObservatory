@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -435,17 +435,17 @@ links:
     - post/duiliotacconi-com/1457
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73
     - post/olofsimren-com/3585
-    - post/yzhums-com/68852
     - post/yzhums-com/70554
-    - post/yzhums-com/70952
-    - post/yzhums-com/70986
+    - post/yzhums-com/73895
+    - post/yzhums-com/74106
     - post/yzhums-com/74476
     - post/yzhums-com/74523
     - post/yzhums-com/75131
-    - post/yzhums-com/75164
   guidelines: []
   changes:
-    - change/bcapps/10150
+    - change/bcapps/10876
+    - change/bcapps/10903
+    - change/bcapps/10988
     - change/bcapps/13552
     - change/bcapps/13855
     - change/bcapps/13898
@@ -475,7 +475,7 @@ coverage:
   learn: 75
   code: 101
   video: 4
-  blog: 11
+  blog: 9
   guideline: 0
 bc_forms:
   - 30
@@ -653,7 +653,9 @@ Start with "Managing inventory" for the overall picture and "Create item cards f
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10150 [Bug 617189] Clarify strict expiration posting tooltip](../../../changes/bcapps/10150.md) (code change): "Strict Expiration Posting in Item Tracking Code now clarifies that it uses"
+- [#10876 [29.x]When Intrastat line is added manually the "Intrastat Country/Region Code" is not automatically populated after adding the "Country/Region Code"](../../../changes/bcapps/10876.md) (code change): "Intrastat Country/Region Code is not automatically populated after adding the Country/Region Code"
+- [#10903 [Extensibility Request] issue 30442: allow filtering item units during weight updates](../../../changes/bcapps/10903.md) (code change): "Extensions can now filter item units of measure during weight recalculation"
+- [#10988 [Event Request] Codeunit 730 "Copy Item": Add price-specific before event](../../../changes/bcapps/10988.md) (code change): "New event OnBeforeCopyItemPriceListLines2 fires before copying price list lines"
 - [#13552 [Main]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with "You cannot select more than 0 units"](../../../changes/bcapps/13552.md) (code change): "second partial shipment fails with You cannot select more than 0 units"
 - [#13855 [Main][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13855.md) (code change): "Fixed decimal item attribute lookup to correctly distinguish between blank and zero values"
 - [#13898 [29.x][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13898.md) (code change): "Decimal item attributes now correctly handle entering 0 after clearing a value to blank"
@@ -675,14 +677,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "Define Item Attributes for Item Variants"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central, such as reorder points"
-- [Dynamics 365 Business Central: Is it possible to change the Variant Code for an item that has already been posted?](../../../posts/yzhums-com/68852.md) (community post): "Changing a variant code for an already-posted item in Business Central"
 - [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "Extended text allows you to expand descriptions for items, stock-keeping units, general ledger accounts"
-- [Business Central 2026 release wave 1 (BC28): Add pictures to item variants to differentiate product options](../../../posts/yzhums-com/70952.md) (community post): "Users can store images for item variants directly in the Item Variant"
-- [Business Central 2026 release wave 1 (BC28): Define item attributes for item variants](../../../posts/yzhums-com/70986.md) (community post): "Item variants can now have attribute values assigned at the variant level"
-- [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../../../posts/yzhums-com/74476.md) (community post): "Item Attributes Factbox is a standard list part included on Item Card"
-- [Dynamics 365 Business Central Blog Series: Item Attributes](../../../posts/yzhums-com/74523.md) (community post): "item attributes; factbox; page customization; item variants"
-- [Dynamics 365 Business Central: Displaying Sales/Purchase Order No. in Item Ledger Entries (Source Order No. and Source Description)](../../../posts/yzhums-com/75131.md) (community post): "show the sales or purchase order behind an item ledger entry"
-- [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish between positive and negative adjustments created from Item Journals"
+- [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../posts/yzhums-com/73895.md) (community post): "Item Reclassification Journal to merge lot numbers by updating"
+- [Dynamics 365 Business Central: How to create a new item from a picture/image (Out-of-the-Box)](../../../posts/yzhums-com/74106.md) (community post): "New from picture action, found under the arrow next to New on the Items page"
+- [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../../../posts/yzhums-com/74476.md) (community post): "Item attributes allow businesses to assign and search items"
+- [Dynamics 365 Business Central Blog Series: Item Attributes](../../../posts/yzhums-com/74523.md) (community post): "item attributes in Business Central, including how to display them"
+- [Dynamics 365 Business Central: Displaying Sales/Purchase Order No. in Item Ledger Entries (Source Order No. and Source Description)](../../../posts/yzhums-com/75131.md) (community post): "Source Order No. and Source Description fields that allow users to display"
 - [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../videos/198d9piIoE0.md) (video): "Reservation Worksheet and Fulfillment Suggestions"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "stock out warning; inventory management; sales order entry"

@@ -6,12 +6,12 @@
   "systems_joined": [
     "inventory"
   ],
-  "summary": "Fixed a race condition in concurrent inventory posting where uncommitted reads could retrieve stale data, causing incorrect remaining quantity updates in item ledger entries.",
+  "summary": "Item Jnl.-Post Line no longer uses a ReadUncommitted read that could pick up a dirty record during concurrent inventory posting. That read had caused wrong remaining quantity updates on item ledger entries.",
   "key_points": [
-    "Addresses incorrect remaining quantities in item ledger entries under concurrent posting conditions",
-    "Resolves race condition caused by using ReadUncommitted isolation level",
-    "Applied across all localization layers (W1, CH, ES, IT, RU, APAC)",
-    "No logic changes; existing tests continue to pass"
+    "Fixes wrong remaining quantities on item ledger entries when inventory is posted at the same time by several sessions",
+    "Drops the ReadUncommitted read that could return uncommitted (dirty) data",
+    "Same one-line change in the W1, APAC, CH, ES, IT and RU layers",
+    "Author states no logic changed and existing tests should pass"
   ],
   "change_kind": "fix",
   "behavior_change": true,

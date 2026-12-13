@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-10-29T21:38:16.952Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -125,13 +125,14 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
+    - post/olofsimren-com/3779
     - post/thedynamicsexplorer-com/7097
-    - post/yzhums-com/71039
   guidelines: []
   changes:
     - change/bcapps/10030
-    - change/bcapps/10166
+    - change/bcapps/10364
     - change/bcapps/11522
     - change/bcapps/11994
     - change/bcapps/12098
@@ -147,7 +148,7 @@ coverage:
   learn: 9
   code: 26
   video: 0
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 291
@@ -232,16 +233,17 @@ Supporting pages explain behavior that affects results. "Planning With or Withou
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10030 [main]planning worksheet requires second runof calculate regenerative plan](../../../changes/bcapps/10030.md) (code change): "Calculate Regenerative Plan twice for SKU-only multi-level BOM structures"
-- [#10166 [Extensibility Request] issue 29643: enable split transfer demand profiles](../../../changes/bcapps/10166.md) (code change): "preserving distinct cable and cut-length requirements instead of aggregating quantities"
-- [#11522 [main] [Order Planning] Production copy allows Req. worksheet templates that cannot create production orders](../../../changes/bcapps/11522.md) (code change): "Production order copying in Order Planning now restricts the destination to nonrecurring Planning-type worksheets only"
-- [#11994 [Master]- [Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/11994.md) (code change): "Copying production planning lines to a requisition worksheet through the Carry Out Action Msg."
+- [#10030 [main]planning worksheet requires second runof calculate regenerative plan](../../../changes/bcapps/10030.md) (code change): "planning worksheet requires second run of calculate regenerative plan"
+- [#10364 Create released production orders from planning worksheet](../../../changes/bcapps/10364.md) (code change): "Create released production orders from planning worksheet"
+- [#11522 [main] [Order Planning] Production copy allows Req. worksheet templates that cannot create production orders](../../../changes/bcapps/11522.md) (code change): "Production order copying in Order Planning now restricts the destination"
+- [#11994 [Master]- [Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/11994.md) (code change): "Copying production planning lines to a requisition worksheet through the Carry Out Action"
 - [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
 - [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
 - [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../changes/bcapps/9538.md) (code change): "Requisition Worksheet batch after viewing a different batch"
-- [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "drop shipment lines are now visible and included in order planning calculations"
-- [Dynamics 365 Business Central – How to use the “Recurring Requisition Worksheet” for Recurring Purchase Orders](../../../posts/thedynamicsexplorer-com/7097.md) (community post): "Recurring Requisition Worksheet automates repeated purchases of the same items by preserving worksheet lines"
-- [Business Central 2026 release wave 1 (BC28): Include approvals for requisition worksheets and item journals in your workflows (New standard workflows)](../../../posts/yzhums-com/71039.md) (community post): "Requisition and planning worksheets can be sent for batch-level approval"
+- [Approval Workflows for Item Journals and Requisition Worksheets](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "requisition worksheets, and planning worksheets can require approval before converting lines"
+- [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "Create Purchase Orders action on sales orders; drop shipment lines in order planning calculations"
+- [Approval Workflows in Planning Worksheet](../../../posts/olofsimren-com/3779.md) (community post): "planners carry out planning suggestions and addresses compliance requirements"
+- [Dynamics 365 Business Central – How to use the “Recurring Requisition Worksheet” for Recurring Purchase Orders](../../../posts/thedynamicsexplorer-com/7097.md) (community post): "Recurring Requisition Worksheet automates repeated purchases of the same items"
 
 ## Business Central pages and reports
 

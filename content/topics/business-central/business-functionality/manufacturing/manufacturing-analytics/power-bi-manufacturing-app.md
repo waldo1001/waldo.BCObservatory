@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.835Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -305,8 +305,8 @@ The reports fall into groups. Load and capacity: Work Center Load, Machine Cente
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central 2025 wave 1 (BC26.2): Use enhanced analytics for manufacturing (updated Power BI app)](../../../../../posts/yzhums-com/65052.md) (community post): "significantly improved Power BI analytics for manufacturing with new and updated reports"
-- [What's New: Manufacturing Analytics (Updated Power BI App) Electronic Documents(2025 release wave 1)](../../../../../videos/6NuJOL8DEqA.md) (video): "Manufacturing Power BI App Update; Current Utilization Report Deprecation"
+- [Business Central 2025 wave 1 (BC26.2): Use enhanced analytics for manufacturing (updated Power BI app)](../../../../../posts/yzhums-com/65052.md) (community post): "significantly improved Power BI analytics for manufacturing, with new and updated reports"
+- [What's New: Manufacturing Analytics (Updated Power BI App) Electronic Documents(2025 release wave 1)](../../../../../videos/6NuJOL8DEqA.md) (video): "manufacturing analytics; updated reports; work center load; expected capacity"
 - [What's New: Manufacturing Analytics (2025 release wave 2)](../../../../../videos/JT4ownMbotw.md) (video): "PowerBI app for manufacturing; Excel layouts for manufacturing reports"
 
 ## Business Central pages and reports

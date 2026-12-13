@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14726",
+  "input_hash": "7e82038bd00745b8667961505ec7e56eb720a7561cf274609ddf35907bb62425",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:36.240Z",
+  "issues": [
+    "breaking was true, but the PR only adds a Boolean field that defaults to false and an internal enum, and the description says nothing breaks for extensions; corrected to false."
+  ],
+  "applied": [
+    "breaking false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022688,
+    "changes_in_call": 6
+  }
+}

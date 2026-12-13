@@ -7,13 +7,13 @@
     "copilot",
     "administration"
   ],
-  "summary": "Migrated agent quota checks and consumption tracking from V1 to AI Monetization V2 pipeline while maintaining backward compatibility, introducing V2 consumption reporting and a new Agent AI Consumption page.",
+  "summary": "Agent quota checks, notifications and consumption reads now use AI Monetization V2 when the platform has activated it for the tenant. Otherwise they fall back to the existing V1 code. Copilot Quota gains IsV2ConsumptionActive and CanAgentConsume, and a new page 4302 Agent AI Consumption shows V2 consumption entries for agent tasks.",
   "key_points": [
-    "New IsV2ConsumptionActive() method determines which quota pipeline to use per tenant",
-    "Agent quota checks now use V2 when active, with clear errors for non-agent users",
-    "New page 4302 Agent AI Consumption displays AI consumption log entries filtered by company and user permissions",
-    "Quota notifications updated to use V2 metrics and handle unlimited credit scenarios (-1)",
-    "V1 APIs retained as deprecated for backward compatibility with dependent apps"
+    "New public IsV2ConsumptionActive() and CanAgentConsume() in Copilot Quota; CanConsume() checks V2 first",
+    "Quota notifications use V2 when it is active, which fixes a false 'AI quota used up' notification, and they show no percentage when there is no credit limit (-1)",
+    "New page 4302 Agent AI Consumption, filtered to agent tasks in the current company and to agents the user can use",
+    "V1 code and the public API are kept behind #if not CLEAN30 so dependent apps still compile",
+    "The instruction editor's View consumption data action now passes the correct record"
   ],
   "change_kind": "feature",
   "behavior_change": true,

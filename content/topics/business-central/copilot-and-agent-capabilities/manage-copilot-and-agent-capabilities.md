@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,6 +84,7 @@ links:
     - post/yzhums-com/72431
     - post/yzhums-com/74703
     - post/yzhums-com/76396
+    - post/yzhums-com/77838
   guidelines: []
   changes:
     - change/bcapps/11997
@@ -105,7 +106,7 @@ coverage:
   learn: 5
   code: 3
   video: 2
-  blog: 12
+  blog: 13
   guideline: 0
 bc_forms:
   - 7771
@@ -173,6 +174,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to monitor User AI Consumption Data within BC (Agent consumption overview)](../../../posts/yzhums-com/72431.md) (community post): "track Copilot Credit consumption directly within the application"
 - [Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies](../../../posts/yzhums-com/74703.md) (community post): "controls for managing Copilot and agent data movement across Azure geographies"
 - [Dynamics 365 Business Central: How to turn off feedback on AI-generated content](../../../posts/yzhums-com/76396.md) (community post): "Administrators can disable Copilot feedback controls in Business Central"
+- [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](../../../posts/yzhums-com/77838.md) (community post): "Item substitution suggestions with Copilot are no longer available"
 - [What's New: Marketing Text Suggestions (2023 release wave 2)](../../../videos/KpQS7c6YGRo.md) (video): "Feature management; setup configuration; Feature Toggle in Feature Management"
 - [Business Central Gets a New Microsoft Copilot Chat Experience](../../../videos/mhfjycxWTyY.md) (video): "Copilot and Agent Capabilities Settings Page; Conversational Interaction Model; Agent Store Integration"
 

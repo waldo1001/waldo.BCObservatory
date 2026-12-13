@@ -12,7 +12,7 @@ review:
   at: "2026-12-05T01:04:18.789Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -427,7 +427,6 @@ links:
     - topic/business-central/business-functionality/manufacturing/subcontracting
   localizations: []
   videos:
-    - video/DHODFt_jVO4
     - video/GEuUFcgFZF0
     - video/giNi8WtCX_s
     - video/oIoH3gxc0uk
@@ -438,8 +437,8 @@ links:
     - video/tzX0qB9tiBs
     - video/vnaySMIKnp8
     - video/xqFpiqmXjk0
+    - video/zt9_HEmPKNg
   posts:
-    - post/duiliotacconi-com/2149
     - post/olofsimren-com/3545
     - post/olofsimren-com/3981
     - post/yzhums-com/63708
@@ -458,6 +457,7 @@ links:
     - change/bcapps/10879
     - change/bcapps/11665
     - change/bcapps/12059
+    - change/bcapps/12066
     - change/bcapps/12068
     - change/bcapps/12161
     - change/bcapps/12520
@@ -470,9 +470,12 @@ links:
     - change/bcapps/13724
     - change/bcapps/14014
     - change/bcapps/14111
+    - change/bcapps/14811
+    - change/bcapps/9067
     - change/bcapps/9075
     - change/bcapps/9087
     - change/bcapps/9214
+    - change/bcapps/9580
     - change/bcapps/9660
     - change/bcapps/9670
     - change/bcapps/9803
@@ -489,7 +492,7 @@ coverage:
   learn: 63
   code: 109
   video: 11
-  blog: 9
+  blog: 8
   guideline: 0
 bc_forms:
   - 50
@@ -668,6 +671,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10879 [Main]Reopening and re-finishing production order reposts backward-flushed routing capacityInitial commit](../../../changes/bcapps/10879.md) (code change): "Production order reopening and re-finishing now correctly handles backward-flushed routing capacity"
 - [#11665 Bug 649580: [Subcontracting] Transfer Shipment report is missing subcontractor and manufacturing references](../../../changes/bcapps/11665.md) (code change): "Subcontracting app now adds a report extension and selectable layout"
 - [#12059 [Master]-Reverse Production Entry fails when production output is posted using a non-base Unit of Measure.](../../../changes/bcapps/12059.md) (code change): "Reversing a production entry no longer fails when the production output"
+- [#12066 Bugs/remove asm inv mfg clean27 tags for wave2 2026](../../../changes/bcapps/12066.md) (code change): "Removes the obsolete code that was kept under CLEAN27 conditional compilation in assembly, inventory, manufacturing and planning"
 - [#12068 Bug 651757: [Repair Item] [Manufacturing] Warehouse Pick is not generated for Make-to-Order subassembly after registered put-away](../../../changes/bcapps/12068.md) (code change): "Warehouse Pick is not generated for Make-to-Order subassembly after registered put-away"
 - [#12161 [MAIN]-FIX-Bug 652365](../../../changes/bcapps/12161.md) (code change): "production order refresh failing when a component base quantity is smaller than its rounding precision"
 - [#12520 [29.X]-Reverse Production Entry fails when production output is posted using a non-base Unit of Measure](../../../changes/bcapps/12520.md) (code change): "Reverse Production Entry now correctly handles production output posted using non-base units"
@@ -676,37 +680,39 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12664 Fix production journal page ID validation](../../../changes/bcapps/12664.md) (code change): "Production journal page ID validation now explicitly passes the page ID parameter"
 - [#12783 [29.x] Subcontractor Price ignores Run Time when creating purchase cost for time-based subcontracting operations](../../../changes/bcapps/12783.md) (code change): "multiplies the subcontractor price by the operation time factor and rounds to the unit-amount precision"
 - [#13669 [Master]-Reverse Production Entry fails when production output is posted using a non-base Unit of Measure. - Copy](../../../changes/bcapps/13669.md) (code change): "Fixed reversal of production orders when output posted with non-base unit of measure"
-- [#13704 [Subcontracting] Add quantity-ready-to-start tracking for production routing operations](../../../changes/bcapps/13704.md) (code change): "New read-only Quantity Ready to Start field on production routing lines"
+- [#13704 [Subcontracting] Add quantity-ready-to-start tracking for production routing operations](../../../changes/bcapps/13704.md) (code change): "Production order routing operations now track quantity ready to start"
 - [#13724 Bug 651757: Allow warehouse pick for MTO subassembly after registered put-away](../../../changes/bcapps/13724.md) (code change): "Warehouse pick selection for make-to-order subassemblies now allows higher-level"
 - [#14014 Bug 648872: [UX][Manufacturing] Many actions are enabled on an empty "Released Produciton Orders" page resulting in errors when clicked](../../../changes/bcapps/14014.md) (code change): "Actions on the Released Production Orders page are now disabled when the page opens"
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../changes/bcapps/14111.md) (code change): "New FactBox displays nine order-level indicators for subcontracting orders"
+- [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../changes/bcapps/14811.md) (code change): "Changing Starting Date-Time on a Prod. Order Routing line"
+- [#9067 Production Definition Wizard - Implementation](../../../changes/bcapps/9067.md) (code change): "Production Definition Wizard is introduced as a guided multi-step interface for configuring"
 - [#9075 Bug 598820: Item Availability by Event from Prod. Order ignores demand after Due Date](../../../changes/bcapps/9075.md) (code change): "Item Availability by Event from Prod. Order ignores demand after Due Date"
 - [#9087 Bug 641331: Copy Production Order Document lookup shows the current document](../../../changes/bcapps/9087.md) (code change): "Copy Production Order Document report now excludes the current production order from the document lookup"
 - [#9214 WorkCenter/MachineCenter: add Capacity Shown In to Calendar and Load pages](../../../changes/bcapps/9214.md) (code change): "Work Center and Machine Center Calendar and Load pages now include Capacity"
+- [#9580 636017 Move Manufacturing report action tooltips to report objects](../../../changes/bcapps/9580.md) (code change): "Manufacturing report action tooltips are moved from page actions to report objects"
 - [#9660 [Master]-Act Consumption Qty field in Component of a Firm Planned Order has amounts that point to a Released Production Order that has the same Document No if the component is the same](../../../changes/bcapps/9660.md) (code change): "Act. Consumption Qty shown for components of a firm planned production order"
 - [#9670 [Main] - Posting from Released production order affects Firm planned production order with same ID.](../../../changes/bcapps/9670.md) (code change): "Posting from Released production order affects Firm planned production order"
 - [#9803 [master] Variant Code mandatory should not allow to refresh the production order with no variant code](../../../changes/bcapps/9803.md) (code change): "Variant Code mandatory should not allow to refresh the production order"
 - [#9967 [Main]-Production BOM Version certification does not check Variant Mandatory on lines](../../../changes/bcapps/9967.md) (code change): "Production BOM Version certification now validates that variant codes are populated"
-- [Partial Record vs NST Caching : the strange case of Calculate Low Level Code](../../../posts/duiliotacconi-com/2149.md) (community post): "demonstrates how adding SetLoadFields to the Production BOM Version record"
-- [Reopen Finished Production Orders](../../../posts/olofsimren-com/3545.md) (community post): "Reopen Finished Production Orders. Business Central now allows users to reopen finished production orders"
+- [Reopen Finished Production Orders](../../../posts/olofsimren-com/3545.md) (community post): "reopen finished production orders, converting them back to released status"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "enables real-time data capture directly on shop floors and in warehouses"
-- [Business Central 2025 wave 1 (BC26): Experience improved usability in manufacturing](../../../posts/yzhums-com/63708.md) (community post): "improved usability in manufacturing with bulk status changes for production orders"
+- [Business Central 2025 wave 1 (BC26): Experience improved usability in manufacturing](../../../posts/yzhums-com/63708.md) (community post): "bulk status changes for production orders, new fields and FactBoxes"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../posts/yzhums-com/65570.md) (community post): "printing barcodes from production orders work without customization"
 - [Business Central 2026 release wave 1 (BC28): Add the Description 2 field to various pages to gain more insight (planning, routing, production order creation, and related processes)](../../../posts/yzhums-com/71239.md) (community post): "Description 2 field is now available for personalization on multiple pages in Business Central 2026"
-- [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../posts/yzhums-com/72006.md) (community post): "BC28 (2026 wave 1) improves manufacturing usability by enhancing serial-tracked item handling"
+- [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../posts/yzhums-com/72006.md) (community post): "improves manufacturing usability by enhancing serial-tracked item handling in output journals"
 - [Dynamics 365 Business Central: How to quickly create Production Orders from Sales Orders](../../../posts/yzhums-com/74091.md) (community post): "Production orders can be created directly from sales orders in Business Central"
 - [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../../../posts/yzhums-com/74172.md) (community post): "pass values from Sales Order to Production Order by subscribing to events"
-- [What's New in Manufacturing: Costing (2025 release wave 1)](../../../videos/DHODFt_jVO4.md) (video): "Production bill of material and routing on stock keeping unit; Standard cost per stock keeping unit"
-- [Manufacturing Foundations BOM (2026)](../../../videos/GEuUFcgFZF0.md) (video): "bill of materials; production order; assembly; replenishment; components; bom versions"
-- [What's New in Manufacturing: Streamline Product Design (2025 release wave 1)](../../../videos/giNi8WtCX_s.md) (video): "production bom; document attachments; bom versions; version comparison"
-- [Execution & Control Flushing Methods (2026)](../../../videos/oIoH3gxc0uk.md) (video): "flushing methods; production orders; material consumption"
+- [Manufacturing Foundations BOM (2026)](../../../videos/GEuUFcgFZF0.md) (video): "bill of materials; bom; production order; assembly; replenishment; components"
+- [What's New in Manufacturing: Streamline Product Design (2025 release wave 1)](../../../videos/giNi8WtCX_s.md) (video): "production bom; document attachments; bom versions; version comparison; subassembly display; bulk editing; version certification"
+- [Execution & Control Flushing Methods (2026)](../../../videos/oIoH3gxc0uk.md) (video): "flushing methods; production orders; material consumption; routing link codes; forward flushing; backward flushing"
 - [Manufacturing Fundamentals Routing (2026)](../../../videos/Pt8LrNv_Lgc.md) (video): "routing; production order; serial operations; parallel operations; operational times"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../videos/QdWPlIV3Avk.md) (video): "production orders; routing; work in progress items"
 - [What's New in Manufacturing: Order Processing (2025 release wave 1)](../../../videos/SdQVQLNXVS0.md) (video): "production order; usability; bulk status change; attachments; scheduling; safety lead time"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Routing Status Change Notification"
-- [What's New in Manufacturing: Reverse Production Order Transactions (2025 release wave 1)](../../../videos/tzX0qB9tiBs.md) (video): "reverse production order transactions; production order reopening"
-- [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "warehouse putaway; production output; directed putaway and pick"
+- [What's New in Manufacturing: Reverse Production Order Transactions (2025 release wave 1)](../../../videos/tzX0qB9tiBs.md) (video): "reverse production order transactions; production order reopening; output reversal; consumption reversal"
+- [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "warehouse putaway; production output; directed putaway and pick; flushing methods; over-picking"
 - [Manufacturing Foundations Production Orders (2026)](../../../videos/xqFpiqmXjk0.md) (video): "production orders; bill of materials; routing; capacity planning"
+- [Manufacturing Foundations Capacities (2026)](../../../videos/zt9_HEmPKNg.md) (video): "work centers; machine centers; shop calendar; work shifts; production scheduling"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:33.535Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -151,17 +151,16 @@ links:
     - video/N30HebR5nJk
     - video/w0okH0v0VvY
   posts:
+    - post/olofsimren-com/3545
     - post/thedynamicsexplorer-com/10326
     - post/thedynamicsexplorer-com/37371
-    - post/yzhums-com/72006
   guidelines: []
   changes:
-    - change/bcapps/10094
     - change/bcapps/10220
-    - change/bcapps/10298
     - change/bcapps/10575
+    - change/bcapps/11135
+    - change/bcapps/11144
     - change/bcapps/11309
-    - change/bcapps/11714
     - change/bcapps/11906
     - change/bcapps/12153
     - change/bcapps/12868
@@ -260,12 +259,11 @@ Start with "Managing inventory costs" and "About unit cost calculation" to learn
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10094 [Main]- Standard-cost purchase receipts use Direct Unit Cost instead of Standard Cost when cumulative expected-cost rounding is enabled](../../../../changes/bcapps/10094.md) (code change): "preventing inventory overstatement and ensuring purchase variance is properly recognized"
 - [#10220 [main] Calculate Inventory - Add check to skip report processing if Warehouse Entry table is empty](../../../../changes/bcapps/10220.md) (code change): "Calculate Inventory report now skips its per-iteration Warehouse Entry processing"
-- [#10298 [main]A WIP Balance is presented incorrectly on the “Production Order – WIP” Report 5802 after Finishing Production Order Without Output Item Ledger Entry posted with new Manufacturing Setup option for no Output required.](../../../../changes/bcapps/10298.md) (code change): "WIP Balance is presented incorrectly on the Production Order – WIP"
-- [#10575 Calculate Inventory: scope Default Dimension reads by source table](../../../../changes/bcapps/10575.md) (code change): "Calculate Inventory now scopes Default Dimension reads by source table"
-- [#11309 [29.X]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11309.md) (code change): "Post Inventory Cost to G/L' report now handles dimension text longer than 250"
-- [#11714 [Main]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment.](../../../../changes/bcapps/11714.md) (code change): "Cost adjustment for assembly items now uses unit-amount rounding precision"
+- [#10575 Calculate Inventory: scope Default Dimension reads by source table](../../../../changes/bcapps/10575.md) (code change): "prevent dimensions from unrelated locations bleeding into journal lines when item numbers and location codes collide"
+- [#11135 Fix dimensions not populated by "Get Order Lines" on Purchase Invoices](../../../../changes/bcapps/11135.md) (code change): "Get Order Lines now copies dimension sets from order lines"
+- [#11144 [Master]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11144.md) (code change): "Post Inventory Cost to G/L no longer fails when the concatenated dimension text is longer"
+- [#11309 [29.X]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11309.md) (code change): "Post Inventory Cost to G/L report now handles dimension text longer than"
 - [#11906 [Main]-Incident 51000001968459: Issue while creating any import purchase invoice](../../../../changes/bcapps/11906.md) (code change): "Custom Duty is now included in inventory cost for import invoices"
 - [#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/12153.md) (code change): "Post Inventory Cost to G/L failures on standard cost items after production order reopening"
 - [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "rounding precision issue in the Adjust Cost process that was creating unexpected variance"
@@ -279,12 +277,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Cost Adjustment and Item Card pages now show a single"
 - [#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line](../../../../changes/bcapps/9467.md) (code change): "reuse the standard General Ledger posting logic for inventory variances"
 - [#9531 [Master]- Report 152 "Calculate Low Level Code" terminates with error: "Cannot add instance as another with key %1 has already been added." after upgrade to v28.1](../../../../changes/bcapps/9531.md) (code change): "Report 152 "Calculate Low Level Code" terminates with error"
+- [Reopen Finished Production Orders](../../../../posts/olofsimren-com/3545.md) (community post): "work in progress; inventory adjustment"
 - [Dynamics 365 Business Central – How to post a Sales Credit for an Item without affecting Inventory using an Item Charge](../../../../posts/thedynamicsexplorer-com/10326.md) (community post): "using an Item Charge linked to the original sales shipment"
-- [Dynamics 365 Business Central – Some Considerations when Changing Standard Cost on an Item Card](../../../../posts/thedynamicsexplorer-com/37371.md) (community post): "Changing standard cost directly on an item card has two critical side effects"
-- [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../../posts/yzhums-com/72006.md) (community post): "Capacity and overhead postings use the Inventory Posting Setup for the production location"
-- [What's New: Cost Adjustment (2025 release wave 1)](../../../../videos/8IOEXgk7q5I.md) (video): "cost adjustment; inventory valuation; high-volume items"
+- [Dynamics 365 Business Central – Some Considerations when Changing Standard Cost on an Item Card](../../../../posts/thedynamicsexplorer-com/37371.md) (community post): "standard cost on an item card; stock keeping units; cost adjustment; inventory valuation"
+- [What's New: Cost Adjustment (2025 release wave 1)](../../../../videos/8IOEXgk7q5I.md) (video): "cost adjustment; inventory valuation; high-volume items; iterative adjustment"
 - [Execution & Control Cost Control (2026)](../../../../videos/N30HebR5nJk.md) (video): "Costing methods; Cost shares on item card; BOM cost share distribution report"
-- [What's New: Cost Adjustment (2024 release wave 1)](../../../../videos/w0okH0v0VvY.md) (video): "Inventory Cost Adjustment Tool; Cost Adjustment Logging Options; Item Batches"
+- [What's New: Cost Adjustment (2024 release wave 1)](../../../../videos/w0okH0v0VvY.md) (video): "cost adjustment; inventory valuation; cost monitoring; item batches"
 
 ## Business Central pages and reports
 

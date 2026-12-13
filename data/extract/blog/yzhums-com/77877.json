@@ -5,13 +5,13 @@
   "source": "yzhums-com",
   "published_at": "2026-12-12T06:34:32.000Z",
   "words": 764,
-  "summary": "December 2026 cumulative updates are released for Business Central across multiple versions. BC29 CU02 includes cloud environment management enhancements, with BC28 CU08 and BC27 CU14 also available. The post provides version lifecycles, support dates, and guidance for partners to access release information and community resources.",
+  "summary": "The December 2026 cumulative updates for Business Central are out: BC29 CU02 (29.2), BC28 CU08 (28.8) and BC27 CU14 (27.14), each listed with application and platform build numbers. The cloud entry points to the admin center page on managing production and sandbox environments. The post also lists on-premises lifecycle dates under the Modern and Fixed policies, marks BC26 and older as end of life, and links partner resources.",
   "key_points": [
-    "BC29 CU02 released for W1 29.2 with cloud and on-premises options featuring production and sandbox environment management",
-    "BC28 CU08 and BC27 CU14 cumulative updates also released",
-    "2026 release wave 2 (version 29.x) supported until April 5, 2028",
-    "On-premises follows Modern Lifecycle Policy with specific support dates per release wave",
-    "Partners directed to YouTube videos, release plans, PowerPoint decks, and Viva Engage communities for training and engagement"
+    "BC29 CU02 is version 29.2, with platform and application build numbers given for cloud and on-premises",
+    "BC28 CU08 (28.8) and BC27 CU14 (27.14) were released at the same time",
+    "Under the Modern Lifecycle Policy, version 29.x on-premises is supported from Sep 30, 2026 to Apr 5, 2028; BC26 and older are end of life",
+    "Fixed Lifecycle Policy dates are listed for versions 13 and 14",
+    "Partners are pointed to what's new videos, the release plan, a customer PowerPoint deck, Office Hours and Viva Engage communities"
   ],
   "systems": [
     "administration",
@@ -27,7 +27,6 @@
   ],
   "objects": [],
   "features": [
-    "production and sandbox environment management",
     "cumulative updates"
   ],
   "versions": [
@@ -39,12 +38,7 @@
     "2025 release wave 2"
   ],
   "language": "en",
-  "quotes": [
-    {
-      "text": "Managing Production and Sandbox Environments in the Admin Center",
-      "why_it_matters": "Key feature in BC29 CU02 for cloud deployments that improves operational control"
-    }
-  ],
+  "quotes": [],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {

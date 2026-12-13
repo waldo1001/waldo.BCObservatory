@@ -8,11 +8,10 @@
   ],
   "summary": "Lot-for-Lot planning no longer incorrectly splits accumulated supply across multiple requisition lines when dampener period and safety stock are both enabled.",
   "key_points": [
-    "Fixes incorrect line splitting in Lot-for-Lot accumulation mode under combined dampener and safety stock conditions",
-    "Requisition line consolidation logic corrected to maintain proper grouping",
-    "Test coverage added to verify correct behavior across planning scenarios",
-    "Affects inventory profile offsetting calculations during MPS/MRP runs",
-    "Preserves correct behavior when either dampener or safety stock is used alone"
+    "Fixes Lot-for-Lot accumulation splitting supply into multiple requisition lines when Dampener Period and Safety Stock are both enabled",
+    "Change is in the Inventory Profile Offsetting codeunit",
+    "A regression test is added to SCM Planning tests",
+    "Backported to the 29.x release branch"
   ],
   "change_kind": "fix",
   "behavior_change": true,

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.867Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -174,7 +174,6 @@ links:
     - topic/business-central/business-functionality/manufacturing/manufacturing-analytics
   localizations: []
   videos:
-    - video/6NuJOL8DEqA
     - video/9X-IWRkI2GM
     - video/JT4ownMbotw
   posts: []
@@ -193,7 +192,7 @@ children: []
 coverage:
   learn: 16
   code: 20
-  video: 3
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -270,8 +269,7 @@ Start with Production Reports and Analytics for orientation, then open the page 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#9079 Bug 631472: Cost Shares Breakdown (WIP) does not filter by Item](../../../../../changes/bcapps/9079.md) (code change): "Cost Shares Breakdown report now correctly filters capacity ledger entries by the selected item"
-- [#9580 636017 Move Manufacturing report action tooltips to report objects](../../../../../changes/bcapps/9580.md) (code change): "Manufacturing report action tooltips are moved from page actions to report objects"
-- [What's New: Manufacturing Analytics (Updated Power BI App) Electronic Documents(2025 release wave 1)](../../../../../videos/6NuJOL8DEqA.md) (video): "Work Center Load Report; Expected Capacity Need Report; Finished Production Order Breakdown Report"
+- [#9580 636017 Move Manufacturing report action tooltips to report objects](../../../../../changes/bcapps/9580.md) (code change): "ToolTips for 7 Manufacturing reports now live on the report objects"
 - [What's New: Manufacturing Analytics (New and Updated Reports) (2025 release wave 1)](../../../../../videos/9X-IWRkI2GM.md) (video): "Production Order VIP Report; Production Cost Shares Report; Work/Machine Center Load Report"
 - [What's New: Manufacturing Analytics (2025 release wave 2)](../../../../../videos/JT4ownMbotw.md) (video): "Manufacturing reports with modernized layouts; Manufacturing analytics landing page"
 

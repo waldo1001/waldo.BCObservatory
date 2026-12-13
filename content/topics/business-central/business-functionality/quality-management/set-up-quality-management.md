@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.121Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,9 +70,9 @@ links:
   topics:
     - topic/business-central/business-functionality/quality-management
   localizations: []
-  videos:
-    - video/m8-7-JKq4dc
-  posts: []
+  videos: []
+  posts:
+    - post/olofsimren-com/3696
   guidelines: []
   changes:
     - change/bcapps/12291
@@ -89,8 +89,8 @@ children: []
 coverage:
   learn: 5
   code: 5
-  video: 1
-  blog: 0
+  video: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 20400
@@ -141,7 +141,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12322 [QM] Destination bin code is now visible and usable for the user](../../../../changes/bcapps/12322.md) (code change): "destination bin code is now visible and usable for the user"
 - [#13104 update tests and enable them](../../../../changes/bcapps/13104.md) (code change): "Quality Result Condition Mgmt. and the Qlty. Inspection Result table is also revised"
 - [#13429 [Quality Management] Receiving setup guide: don't offer the warehouse receipt Create trigger](../../../../changes/bcapps/13429.md) (code change): "The Receiving setup guide now prevents creating Quality Management rules with unsupported warehouse receipt triggers"
-- [Introducing: Quality Management (2026 release wave 1)](../../../../videos/m8-7-JKq4dc.md) (video): "configuration; quality templates; sampling; evaluation sequence"
+- [Quality Management in Business Central Version 28](../../../../posts/olofsimren-com/3696.md) (community post): "Inspection templates hold user-defined test codes with value types"
 
 ## Business Central pages and reports
 

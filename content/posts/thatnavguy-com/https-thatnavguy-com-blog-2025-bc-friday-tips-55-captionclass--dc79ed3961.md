@@ -19,7 +19,7 @@ review:
   at: "2026-10-08T01:58:21.791Z"
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-13T00:16:24.893Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -92,7 +92,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-12T00:50:42.556Z"
+  probed_at: "2026-12-13T01:02:59.458Z"
 ---
 
 # BC Friday Tips #55 CaptionClass

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.120Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -135,7 +135,7 @@ Start with the app reports page to see how the reports fit together. Then open t
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10285 [Extensibility Request] issue 29642: add Inventory Valuation events](../../../../../changes/bcapps/10285.md) (code change): "Inventory Valuation report 10139 now exposes two integration events to let extensions skip items"
+- [#10285 [Extensibility Request] issue 29642: add Inventory Valuation events](../../../../../changes/bcapps/10285.md) (code change): "Inventory Valuation report 10139 now exposes two integration events"
 
 ## Business Central pages and reports
 

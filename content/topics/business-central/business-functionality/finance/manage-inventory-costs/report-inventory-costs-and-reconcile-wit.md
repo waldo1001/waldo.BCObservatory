@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:49.452Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -68,7 +68,8 @@ links:
   topics:
     - topic/business-central/business-functionality/finance/manage-inventory-costs
   localizations: []
-  videos: []
+  videos:
+    - video/8IOEXgk7q5I
   posts: []
   guidelines: []
 learn_toc_path:
@@ -82,7 +83,7 @@ children: []
 coverage:
   learn: 5
   code: 3
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -126,6 +127,12 @@ To start, read "Reconcile inventory costs with the general ledger" for the core 
 - [Schedule jobs for adjusting & reconciling inventory cost](https://learn.microsoft.com/dynamics365/business-central/finance-adjust-reconcile-inventory-cost-job-queue): Learn how you can use the job queue to move the tasks for adjusting inventory cost or reconciling it with the general ledger to the background. For example, if your company runs many tasks or processes many transactions.
   - In the observatory: [Codeunit 2846 "Post Inventory Cost to G/L"](../../../../../objects/codeunit/2846.md), [Report 795 "Adjust Cost - Item Entries"](../../../../../objects/report/795.md)
 - [Work with inventory periods](https://learn.microsoft.com/dynamics365/business-central/finance-how-to-work-with-inventory-periods): You can control the timeframe in which people can post changes to inventory by defining inventory periods.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [What's New: Cost Adjustment (2025 release wave 1)](../../../../../videos/8IOEXgk7q5I.md) (video): "inventory valuation; cost adjustment tracer; item by item commit"
 
 ## Business Central pages and reports
 

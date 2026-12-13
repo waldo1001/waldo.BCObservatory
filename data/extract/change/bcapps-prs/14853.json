@@ -8,11 +8,11 @@
   ],
   "summary": "Report 400 now converts applied refunds to the payment's currency before subtracting from the total, ensuring the final amount correctly reflects mixed-currency transactions.",
   "key_points": [
-    "Refund amounts are now converted to the payment currency using the payment's posted currency factor before subtraction",
-    "Same-currency refunds work as before; foreign currency refunds are now properly converted",
-    "LCY payments use the refund's posted LCY amount; foreign currency payments convert using the payment's currency factor",
-    "Conversion uses only posted values without reading exchange rate tables",
-    "Tests verify correct totals for LCY-to-FCY, FCY-to-LCY, and same-currency scenarios"
+    "Applied refunds are now subtracted from the total in the payment's currency, not the refund's",
+    "Same-currency refunds are subtracted as before",
+    "LCY payments subtract the refund's posted LCY amount",
+    "Foreign currency payments convert the refund's LCY amount with the payment's stored currency factor and round to that currency's precision",
+    "Only posted values are used; the exchange rate table is not read"
   ],
   "change_kind": "fix",
   "behavior_change": true,

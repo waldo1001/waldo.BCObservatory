@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-12-07T00:55:30.305Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -315,16 +315,16 @@ links:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030
     - post/yzhums-com/68956
     - post/yzhums-com/71463
-    - post/yzhums-com/75245
     - post/yzhums-com/76268
   guidelines: []
   changes:
-    - change/bcapps/10005
     - change/bcapps/10011
     - change/bcapps/10368
+    - change/bcapps/10528
     - change/bcapps/10611
-    - change/bcapps/10700
     - change/bcapps/11095
+    - change/bcapps/11256
+    - change/bcapps/11339
     - change/bcapps/12532
     - change/bcapps/12762
     - change/bcapps/13112
@@ -334,6 +334,7 @@ links:
     - change/bcapps/13479
     - change/bcapps/13613
     - change/bcapps/13676
+    - change/bcapps/14613
     - change/bcapps/14687
     - change/bcapps/14780
     - change/bcapps/14903
@@ -352,7 +353,7 @@ coverage:
   learn: 25
   code: 94
   video: 3
-  blog: 5
+  blog: 4
   guideline: 0
 bc_forms:
   - 6
@@ -528,12 +529,13 @@ The own pages cover narrower tasks. They include applying or unapplying vendor p
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10005 Improve error messages when there are no quantities to reverse in shipped/received lines in Sales/Purchase/Transfer](../../../../changes/bcapps/10005.md) (code change): "Error messages when reversing shipped or received lines now distinguish between"
 - [#10011 Improve performance when posting credit memos by skipping unnecessary lookups on empty keys](../../../../changes/bcapps/10011.md) (code change): "Credit memo posting now skips unnecessary table lookups when source keys are empty"
 - [#10368 Bug 614967: Skip mismatched TransferFields in posting](../../../../changes/bcapps/10368.md) (code change): "Sales and Purchase posting now skip fields with mismatched types"
+- [#10528 Track receipt on invoice per purchase order line](../../../../changes/bcapps/10528.md) (code change): "vendor-level receipt on invoice setting shown on the Vendor Card"
 - [#10611 [main]- Bug 647007 Copy Document on a Purchase Credit Memo 'Quantity Received', and 'Quantity Invoiced' reverted back on original Purchase Order](../../../../changes/bcapps/10611.md) (code change): "Posting a purchase credit memo created with Copy Document from a posted invoice"
-- [#10700 29.x: PO matching API, E-Documents integration and receipt-on-invoice line tracking](../../../../changes/bcapps/10700.md) (code change): "purchase order matching API to the Base Application, with receipt-on-invoice line tracking"
 - [#11095 [main] Bug 649204 Validation missing for Deferral Code field on Released Purchase documents.](../../../../changes/bcapps/11095.md) (code change): "Deferral Code field on released purchase line documents now validates"
+- [#11256 [main] Add setup option to restore Sales and Purchase Order quantities when posting returns](../../../../changes/bcapps/11256.md) (code change): "control whether credit memo and invoice-correction operations restore quantities on originating purchase orders"
+- [#11339 Prevent order matching for invoice lines created by Get Receipt Lines](../../../../changes/bcapps/11339.md) (code change): "Matched order line functionality now rejects invoice lines created through"
 - [#12532 [Master]-Dispute Status code is not retained in some scenarios within the Vendor/Purchase Side, but works well in Customer/Sales side](../../../../changes/bcapps/12532.md) (code change): "Dispute Status code is not retained in some scenarios within the Vendor"
 - [#12762 [29.X]-Dispute Status code is not retained in some scenarios within the Vendor/Purchase Side, but works well in Customer/Sales side](../../../../changes/bcapps/12762.md) (code change): "Dispute status is now retained when editing vendor ledger entries"
 - [#13112 [Main][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase ReceiptsInitial commit](../../../../changes/bcapps/13112.md) (code change): "canceling a posted purchase invoice could fail or misallocate item charges"
@@ -543,6 +545,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13479 [29.x][ALL-E] Canceling a posted purchase invoice fails or misallocates item charges assigned to posted document types other than Purchase Receipts](../../../../changes/bcapps/13479.md) (code change): "Canceling a posted purchase invoice fails or misallocates item charges"
 - [#13613 [main] Incorrect Additional Currency Base and Additional Currency Amount calculation in VAT/GST Entries when Line Discount is applied on Sales Invoice in the Australian version](../../../../changes/bcapps/13613.md) (code change): "Corrects Additional Currency Base and Additional Currency Amount calculations when line discounts are applied"
 - [#13676 [29.X]-Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13676.md) (code change): "Fixes inconsistent On Hold and document synchronization behaviour tied to the dispute status on vendor ledger entries"
+- [#14613 Receipt on Invoice: posting an invoice matched to only some lines of a purchase order fails](../../../../changes/bcapps/14613.md) (code change): "Fixed purchase invoice posting when matched to only some lines"
 - [#14687 [Main] [All-e]Correct/Cancel on Posted Purchase Invoice fails with "External Document No. must have a value" when Ext. Doc. No. Mandatory and Calc. Inv. Discount are enabled and Credit Memo Nos. and Posted Credit Memo Nos. has the same code](../../../../changes/bcapps/14687.md) (code change): "Correct and Cancel on posted purchase invoice no longer fail with External Document"
 - [#14780 [Performance] In Vendor - Balance to Date report, avoid rescanning the vendor's full application history](../../../../changes/bcapps/14780.md) (code change): "Vendor - Balance to Date report, avoid rescanning the vendor's full application history"
 - [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../../changes/bcapps/14903.md) (code change): "Unit cost (LCY) was being recalculated incorrectly after manual VAT amount adjustments in purchase documents"
@@ -551,7 +554,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Untangling Your Books: Understanding Application of Entries in Business Central](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030.md) (community post): "customer and vendor entries typically require manual or configured auto-apply rules"
 - [Business Central 2025 wave 2 (BC27.1): Use the Account Payable Role Center](../../../../posts/yzhums-com/68956.md) (community post): "new Accounts Payable Administrator Role Center that consolidates purchase documents"
 - [Business Central 2026 release wave 1 (BC28): Calculate withholding taxes for vendors (Withholding Tax)](../../../../posts/yzhums-com/71463.md) (community post): "automatically calculates and withholds taxes from vendor payments"
-- [Business Central 2026 release wave 1 (BC28.4): Speed up processing with Known Senders in Payables Agent](../../../../posts/yzhums-com/75245.md) (community post): "payables agent; email automation; vendor invoices; approval workflow; trust management"
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../../posts/yzhums-com/76268.md) (community post): "Organizations can now define and assign dedicated numbering sequences per vendor"
 - [Introducing Payment Times Analysis in Business Central (2023 release wave 2)](../../../../videos/-SGaVGOkiF0.md) (video): "vendor payments; payment practices; due dates"
 - [What's New: Payables Agent (2026 release wave 1)](../../../../videos/OvI9jaA1mJY.md) (video): "One-to-one invoice and purchase order line matching; Receipt quantity validation"

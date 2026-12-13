@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15082",
+  "input_hash": "d482eb30eccc954478759b30ec4bb9c246cc13a3d217bfb6dd720104d0d82f69",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-13T01:07:36.240Z",
+  "issues": [
+    "Matches the description: a new interest-only column, the interest summary is hidden at zero, fee and rounding lines show their description and amount, and totals are unchanged."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022688,
+    "changes_in_call": 6
+  }
+}

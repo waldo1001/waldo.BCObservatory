@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.961Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -118,6 +118,7 @@ links:
   localizations: []
   videos:
     - video/m8-7-JKq4dc
+    - video/WACQbAEVOJg
   posts:
     - post/olofsimren-com/3696
   guidelines: []
@@ -142,7 +143,7 @@ children:
 coverage:
   learn: 11
   code: 7
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -212,8 +213,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13427 [Quality Management] Confirm before finishing on Create Re-inspection](../../../changes/bcapps/13427.md) (code change): "Quality inspections now ask for confirmation before finishing when creating a re-inspection"
 - [#13560 [QM] Move Inventory: allow destination location for non-directed item](../../../changes/bcapps/13560.md) (code change): "Quality Management Move Inventory report now allows a destination location to be set"
 - [#14219 [QM] Copy template doesn't ignore target description anymore](../../../changes/bcapps/14219.md) (code change): "The Qlty. Inspection Copy Template report (20402) in Quality Management no longer ignores"
-- [Quality Management in Business Central Version 28](../../../posts/olofsimren-com/3696.md) (community post): "Business Central version 28 adds a native Quality Management module for inspecting goods"
-- [Introducing: Quality Management (2026 release wave 1)](../../../videos/m8-7-JKq4dc.md) (video): "quality inspection; item tracking; non-compliant items; test results"
+- [Quality Management in Business Central Version 28](../../../posts/olofsimren-com/3696.md) (community post): "native Quality Management module for inspecting goods at purchase receipt"
+- [Introducing: Quality Management (2026 release wave 1)](../../../videos/m8-7-JKq4dc.md) (video): "quality inspection; item tracking; non-compliant items; test results; automatic triggering; inspection blocking"
+- [What's new in SCM: Overview (2026 release wave 2)](../../../videos/WACQbAEVOJg.md) (video): "quality management; routing; inventory put-away; machine center calendar; in-transit locations"
 
 ## Business Central pages and reports
 

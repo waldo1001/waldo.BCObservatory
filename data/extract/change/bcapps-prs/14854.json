@@ -8,11 +8,11 @@
   ],
   "summary": "Financial report printing now respects the additional reporting currency setting, ensuring printed and PDF exports display the same currency as the overview and Excel export.",
   "key_points": [
-    "Added SetUseAmtsInAddCurr method to report 25 to pass the additional reporting currency setting to the request page",
-    "Financial Report overview's Print action now passes its current currency setting to the report",
-    "Financial Report Mgt Print and SetAccScheduleFilter methods pass the currency setting from the report definition",
-    "Dimension perspective pages now use the same currency as the main report section",
-    "New tests verify the setting overrides saved values and persists across request page changes"
+    "Report 25 gets SetUseAmtsInAddCurr; the value is applied when the request page opens and overrides the last-run value, but the user can still change it",
+    "The overview's Print action and Financial Report Mgt. Print and SetAccScheduleFilter now pass the setting",
+    "Scheduled PDF exports and report packages now use the same currency as Excel",
+    "Dimension perspective pages use the same currency as the main section",
+    "The setting is ignored when no additional reporting currency is set up"
   ],
   "change_kind": "fix",
   "behavior_change": true,

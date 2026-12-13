@@ -8,11 +8,11 @@
   ],
   "summary": "Czech payment order approval workflow now sets status to Approved instead of automatically issuing documents, preventing workflow queue errors when the sender is the sole approver.",
   "key_points": [
-    "Payment order remains in Approved state after workflow completion instead of being issued automatically",
-    "Separates approval from document issuance as distinct operations",
-    "Fixes workflow event queue failure when the sender was the only approver",
-    "Users can manually issue approved payment orders with existing actions",
-    "Existing workflows must be reconfigured to use the new Approved status response"
+    "Workflows created from the updated template set the payment order to Approved instead of issuing it automatically",
+    "Approval and issuing are now separate steps",
+    "Fixes the Workflow Event Queue error when the sender is the only approver",
+    "Approved payment orders are issued manually with the existing actions",
+    "Existing workflows are not migrated; they must be switched to the Set document status to Approved response instead of Release the document"
   ],
   "change_kind": "fix",
   "behavior_change": true,

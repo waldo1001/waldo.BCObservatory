@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.047Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -124,6 +124,7 @@ links:
     - post/thedynamicsexplorer-com/9995
     - post/thinkaboutit-be/7503
     - post/thinkaboutit-be/7537
+    - post/thinkaboutit-be/7635
     - post/yzhums-com/62564
     - post/yzhums-com/65708
     - post/yzhums-com/69961
@@ -139,7 +140,7 @@ coverage:
   learn: 7
   code: 25
   video: 11
-  blog: 9
+  blog: 10
   guideline: 0
 bc_forms:
   - 16
@@ -215,6 +216,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics GP to Business Central – The Arrival of Smartlist Features via “Add Fields from Related Tables in Analysis Mode”](../../../posts/thedynamicsexplorer-com/9995.md) (community post): "Add fields from related tables in Analysis mode after activating it"
 - [How Do I: Analyze List Pages and Data Using Analysis Mode in Business Central](../../../posts/thinkaboutit-be/7503.md) (community post): "Analysis Mode allows users to group, aggregate, and filter list data interactively"
 - [How Do I: Replace Reports with Analysis Mode in Business Central](../../../posts/thinkaboutit-be/7537.md) (community post): "Analysis Mode can replace many traditional reports for data exploration and ad-hoc questions"
+- [Business Central Analytics: The Technology Is Not the Hard Part](../../../posts/thinkaboutit-be/7635.md) (community post): "Data Analysis mode, and APIs enable dashboards and insights, but adoption success"
 - [Business Central 2025 wave 1 (BC26.2): Add fields/columns from related tables in analysis mode (No customization)](../../../posts/yzhums-com/62564.md) (community post): "add fields from related tables directly in analysis mode without customization"
 - [Dynamics 365 Business Central: How to prevent users from adding fields/columns from related tables in analysis mode (Disable/Enable Add Related Fields)](../../../posts/yzhums-com/65708.md) (community post): "Analysis mode allows users to add fields from related tables for advanced data analysis"
 - [Dynamics 365 Business Central: Comparing Years (Year-Over-Year) in Analysis Mode: A Simple 4-Step Guide](../../../posts/yzhums-com/69961.md) (community post): "Analysis Mode allows users to create pivot tables and analysis views on list pages"

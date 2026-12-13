@@ -48,68 +48,128 @@
     "topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis": {
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2404641747766690790@782ee261458b2ea5": {
         "verdict": "keep",
-        "reason": "Covers Analysis Mode grouping, pivoting, permissions and analysis views, which are the core of ad-hoc data analysis.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Explains Analysis Mode grouping, pivoting, permissions and saved views, which is this section's core subject.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/8821@553c34f79da9a9a0": {
         "verdict": "keep",
-        "reason": "Shows Analysis Mode on General Ledger Entries as one way to answer an ad-hoc question about G/L balances.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Uses Analysis Mode, with Copilot, on General Ledger Entries as one of its methods for ad-hoc views of G/L balances.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/thedynamicsexplorer-com/9995@e25fc041ed6ae02d": {
         "verdict": "keep",
-        "reason": "Covers the Analysis Mode feature that adds fields from related tables.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Covers adding fields from related tables in Analysis Mode, a capability of the ad-hoc analysis feature.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/thinkaboutit-be/7503@51905ef72dccbe8f": {
         "verdict": "keep",
         "reason": "A direct how-to on analyzing list data with Analysis Mode.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/thinkaboutit-be/7537@4da3a4a84c326cd9": {
         "verdict": "keep",
-        "reason": "Shows Analysis Mode being used to answer ad-hoc questions in place of reports.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Shows how to answer ad-hoc questions with Analysis Mode instead of running reports.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/thinkaboutit-be/7635@525a68bbf816e150": {
-        "verdict": "drop",
-        "reason": "About adopting analytics in general, mostly Power BI dashboards; Analysis Mode only gets a passing mention.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "verdict": "keep",
+        "reason": "Discusses in-app Data Analysis mode and users exploring their own data, which is relevant to ad-hoc analysis even though the post is broad.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/yzhums-com/62564@5cca5636ef0d95ec": {
         "verdict": "keep",
-        "reason": "Covers adding related-table fields in Analysis Mode.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Covers the related-table fields capability in Analysis Mode.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/yzhums-com/65708@797302b4303e593b": {
         "verdict": "keep",
-        "reason": "Covers controlling the Analysis Mode related-fields feature through feature management and permissions.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Explains how admins control the Analysis Mode related-fields feature through Feature Management and permissions.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/yzhums-com/69961@a7a8f36aaef383e6": {
         "verdict": "keep",
-        "reason": "A step-by-step guide to building a year-over-year pivot in Analysis Mode.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Demonstrates year-over-year pivoting in Analysis Mode.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "post/yzhums-com/71094@c61dae0addbe635d": {
         "verdict": "keep",
-        "reason": "Shows how to package Analysis Mode views into extensions, which extends what the section documents.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "Covers packaging Analysis Mode views in AL extensions, which extends the feature this section documents.",
+        "at": "2026-12-13T01:06:51.563Z",
         "v": 2
       },
       "video/Afv-r-eDt90@0ead36d04fed3c61": {
         "verdict": "keep",
-        "reason": "Demonstrates new Analysis Mode and analysis view capabilities.",
-        "at": "2026-12-12T01:05:54.168Z",
+        "reason": "A video on Analysis Mode and analysis view enhancements, which is this section's subject.",
+        "at": "2026-12-13T01:06:51.563Z",
+        "v": 2
+      },
+      "video/c3paEbmDNmM@977eb0bada063fd8": {
+        "verdict": "keep",
+        "reason": "Shows data analysis on queries and server-side analysis views, which are part of ad-hoc analysis mode.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/Fk6kWTe3f2Y@b13ee15e09cfdf28": {
+        "verdict": "keep",
+        "reason": "Shows how to package and deploy analysis-mode views with AL code, which extends the feature this section documents.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/H7R_m8Ue38g@449e8a31dc28261f": {
+        "verdict": "keep",
+        "reason": "Shows system audit fields becoming available in analysis mode.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/ijaOx9sSfkw@da58eda93ee68030": {
+        "verdict": "keep",
+        "reason": "Shows filtering on totals in analysis mode.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/N7RE_UVeH1c@b9760f5219705065": {
+        "verdict": "keep",
+        "reason": "Shows exporting analysis-mode data to Excel.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
+        "verdict": "keep",
+        "reason": "Mostly about onboarding, but it shows teaching tips on queries in analysis mode and copying and sharing analyses by link, both part of analysis mode.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/qmLVKyHRhNc@6218dffefc76a2dc": {
+        "verdict": "keep",
+        "reason": "Introduces analyzing data on list pages and queries, which is the core of ad-hoc analysis.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/Rh1AFX9A1x4@b21a6b35e3e2a5cb": {
+        "verdict": "keep",
+        "reason": "Covers what's new in analysis mode: columns from related tables and opening the data in Excel.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/SHOAw9GehdI@a90517392cdaefaf": {
+        "verdict": "keep",
+        "reason": "Covers new analysis-mode features: Analysis Assist, pivoting on date hierarchies and server-side loading.",
+        "at": "2026-12-13T01:06:56.106Z",
+        "v": 2
+      },
+      "video/ZpzZ6El8GXY@27e9e7e8a66bdc61": {
+        "verdict": "keep",
+        "reason": "Covers system fields and bookmarking analysis tabs in analysis mode.",
+        "at": "2026-12-13T01:06:56.106Z",
         "v": 2
       }
     },
@@ -2220,130 +2280,130 @@
       }
     },
     "topic/business-central/business-functionality/manufacturing": {
-      "video/GEuUFcgFZF0@d5a016d1740c2cf9": {
+      "video/giNi8WtCX_s@881c9529fcff4be1": {
         "verdict": "keep",
-        "reason": "Covers production BOMs, BOM versions, phantoms and creating production orders, which are core manufacturing setup.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Covers production BOM versions and editing, which are manufacturing master data documented in this section.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "video/giNi8WtCX_s@fe26185ed2ab7fea": {
+      "video/oIoH3gxc0uk@a2adaf411b130be1": {
         "verdict": "keep",
-        "reason": "Covers production BOM enhancements such as versions, comparison and certification, which this section documents.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Explains how flushing methods post component consumption on production orders, which is a core manufacturing topic.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "video/oIoH3gxc0uk@1e1066951bf50db3": {
+      "video/Pt8LrNv_Lgc@1bc452cd2c506258": {
         "verdict": "keep",
-        "reason": "Covers flushing methods for consuming materials on production orders, which this section documents.",
-        "at": "2026-11-30T15:06:00.609Z",
-        "v": 2
-      },
-      "video/Pt8LrNv_Lgc@3065588a2728f3ff": {
-        "verdict": "keep",
-        "reason": "Covers manufacturing routings, routing link codes and lead time on production orders.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Covers manufacturing routings, operations and routing link codes, which this section documents.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
       "video/QdWPlIV3Avk@7622051582348f15": {
         "verdict": "keep",
-        "reason": "Covers manufacturing subcontracting, which is a listed subtopic of this section.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Is about manufacturing subcontracting, an explicit subtopic of this section.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "video/SdQVQLNXVS0@4ffa0dbf27c6e6f4": {
+      "video/SdQVQLNXVS0@0a7e00735adc9271": {
         "verdict": "keep",
-        "reason": "Covers production order processing improvements such as status changes, scheduling and output.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Shows production order processing improvements, which fall under manufacturing.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
       "video/sqjb_gsXqM8@b1ef9ef0494bf80c": {
         "verdict": "keep",
-        "reason": "Broad overview, but it includes manufacturing features such as routing status, manufacturing journals and subcontracting production.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "This overview spans several areas but includes routing, manufacturing journal and subcontracting features from this section.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "video/tzX0qB9tiBs@45d3ec17a7ef538a": {
+      "video/tzX0qB9tiBs@f7b8afe1be24eca6": {
         "verdict": "keep",
-        "reason": "Covers reversing output and consumption on production orders and reopening finished production orders.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Covers reversing output and consumption transactions on production orders, which is manufacturing execution.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "video/vnaySMIKnp8@8c9b7fc9cf513e51": {
+      "video/vnaySMIKnp8@d56357a59029f47a": {
         "verdict": "keep",
-        "reason": "Covers putaway of production output and the pick-plus flushing method, which overlaps warehouse management but is centred on manufacturing.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Covers putaway of production output and the pick plus manual flushing method, both part of manufacturing execution.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "video/xqFpiqmXjk0@4b1ddf9de66d89d1": {
+      "video/xqFpiqmXjk0@1814e5910e383342": {
         "verdict": "keep",
-        "reason": "Covers production order statuses, components, routing and production journal posting.",
-        "at": "2026-11-30T15:06:00.609Z",
+        "reason": "Covers production order basics: statuses, components, routing and the production journal.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "post/olofsimren-com/3545@77b78d050705c847": {
+      "video/zt9_HEmPKNg@4f63355ec6c22248": {
         "verdict": "keep",
-        "reason": "Covers reopening finished production orders and reversing production entries, which is core manufacturing functionality.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Covers work centers, machine centers and shop calendars, which are manufacturing capacities.",
+        "at": "2026-12-13T01:06:46.447Z",
         "v": 2
       },
-      "post/olofsimren-com/3696@fbf81ffd439e5771": {
+      "post/duiliotacconi-com/2149@e92cc2ef5d873b2b": {
         "verdict": "drop",
-        "reason": "Its subject is the Quality Management module, which the sibling Quality management section documents more exactly.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "The lesson is about how SetLoadFields and NST caching work in the platform; the Calculate Low Level Code report is just the example.",
+        "at": "2026-12-13T01:06:51.492Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3545@63e852e6388d470d": {
+        "verdict": "keep",
+        "reason": "Covers reopening finished production orders and reversing production entries, which are manufacturing features.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
       "post/olofsimren-com/3981@10d39ede341f9b6f": {
         "verdict": "keep",
-        "reason": "An AL extension that adds shop-floor capture to production orders: posting output and consumption and starting or stopping operations.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "An AL extension that adds shop floor execution (output, consumption, operations) on top of production orders.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
-      "post/yzhums-com/63708@ed9f15c34b598eb1": {
+      "post/yzhums-com/63708@c232697b7434a5cd": {
         "verdict": "keep",
-        "reason": "Covers manufacturing usability improvements to production orders, routings and standard cost.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Covers manufacturing usability improvements to production orders, routings and the standard cost worksheet.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
       "post/yzhums-com/65570@4962fa05a7c06465": {
         "verdict": "keep",
         "reason": "Part of the series covers printing barcodes from production orders, a manufacturing feature.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
       "post/yzhums-com/71239@baa4637c20739138": {
         "verdict": "keep",
-        "reason": "Adds the Description 2 field to manufacturing pages such as Production BOM Lines, Routing Lines and Prod. Order Components.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Adds the Description 2 field to production BOM, routing and production order pages.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
-      "post/yzhums-com/72006@35b5d17b79026dfe": {
+      "post/yzhums-com/72006@a252814cdbbccaaa": {
         "verdict": "keep",
-        "reason": "Covers output journal item tracking, WIP posting and BOM/routing certification notifications in manufacturing.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Covers manufacturing changes: output journal item tracking, WIP posting by location, and warnings for non-certified BOMs and routings.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
       "post/yzhums-com/74091@fbfc95b1f88a1f72": {
         "verdict": "keep",
-        "reason": "Explains creating production orders from sales orders, which manufacturing documents.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Shows how to create production orders from sales orders, which the manufacturing docs cover.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
       "post/yzhums-com/74172@68298266e334ae55": {
         "verdict": "keep",
-        "reason": "AL extension technique that extends the documented process of creating production orders from sales orders.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Shows how to extend production order creation from sales orders using AL events.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
       "video/6d6iajwQQ-c@c4d52d490b24e69f": {
         "verdict": "drop",
-        "reason": "Its subject is sustainability emissions tracking, which the sibling Sustainability management section documents more exactly.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Its subject is emissions and value chain tracking, which the Sustainability management section covers more exactly.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       },
-      "video/DHODFt_jVO4@dac811e342c1b98b": {
+      "video/GEuUFcgFZF0@93c3a93e34d56c15": {
         "verdict": "keep",
-        "reason": "Covers manufacturing costing: production BOM and routing on SKUs, standard cost calculation and subcontracting.",
-        "at": "2026-11-30T15:06:00.648Z",
+        "reason": "Covers production BOMs, BOM versions, phantom BOMs and creating production orders, all core manufacturing topics.",
+        "at": "2026-12-13T01:06:51.492Z",
         "v": 2
       }
     },
@@ -10788,136 +10848,208 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview": {
-      "video/MNwTt06ZxwY@84b9b76fb70d705a": {
-        "verdict": "keep",
-        "reason": "Covers building agents in AL with the agent template, factory and metadata interfaces, and agent testing, which is exactly what this section documents.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/moPzf04Mwlc@4c8411058bdb3ae6": {
-        "verdict": "keep",
-        "reason": "Shows how to design agents (creation, instructions and permissions), which falls within designing agents.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/nbGw2g3KMXI@1f8248e7d1171cca": {
-        "verdict": "keep",
-        "reason": "Covers AL agent development, including the agent factory codeunit, capability registration and the AL agent project template.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/nMiLzdfidos@8494b174a0fd749e": {
-        "verdict": "drop",
-        "reason": "A general AL language release overview whose Copilot and MCP tooling belongs to the sibling sections on developer tools and MCP, not to coding agents.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/nPF84Ufkn4k@dee0569db1149362": {
-        "verdict": "keep",
-        "reason": "Explains the agent runtime, memory, prompts and task logs, which matter when designing agents built on the Agent SDK.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/V4zCPAsYi_Y@49f1df97bbf72b54": {
-        "verdict": "keep",
-        "reason": "Covers testing AL agents with the AI test toolkit and data-driven tests, which is part of coding agents.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/Vq9Nk6_uxmQ@97460974cdffe870": {
-        "verdict": "keep",
-        "reason": "Discusses building custom agents: instructions, profiles, permissions and the Agent SDK.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/WFAZLsUTk20@b5038b1844a7c226": {
-        "verdict": "keep",
-        "reason": "Covers managing and downloading agent instruction history, which is part of designing agents.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/WjF_sESaIPo@1172f3f72a2ca043": {
-        "verdict": "drop",
-        "reason": "A customer automation story with no evidence that it covers designing or coding agents in AL.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
-      "video/XhO4oFmoh1M@4efa73cab4ca9081": {
-        "verdict": "drop",
-        "reason": "Introduces the ready-made Sales Order Agent feature rather than how to design or code agents.",
-        "at": "2026-12-12T01:05:43.420Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/3097@3427df6d2cab4147": {
         "verdict": "keep",
-        "reason": "Step-by-step guide to building a custom agent in AL with IAgentFactory, IAgentMetadata and AgentTaskBuilder.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Walks through building a custom agent in AL using IAgentFactory, IAgentMetadata and AgentTaskBuilder.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3348@93518233eee6d850": {
         "verdict": "keep",
-        "reason": "Shows how to restrict a coded agent's access with profiles, page customizations and permission sets in AL.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Shows in AL code how to limit what an agent can see and do with profiles and permission sets, which is part of designing agents.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3388@e3f629c1c1435ebe": {
         "verdict": "drop",
-        "reason": "Tradeshow schedule about general AI extensions, telemetry and OData, not about coding agents.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "A tradeshow schedule with no material on designing or coding agents.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/bertverbeek-nl/1219@9a6a47bd468ac69d": {
         "verdict": "keep",
-        "reason": "Explains the custom agent architecture, the Agent Task Builder and the message codeunits used when coding agents.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Explains how custom agents work, including starting tasks with Agent Task Builder and handling agent messages in code.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/bertverbeek-nl/1237@d5c6960170d66c40": {
         "verdict": "keep",
-        "reason": "Covers writing agent instructions, an essential part of designing Business Central agents.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Covers writing agent instructions, which is a core part of designing agents.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/bertverbeek-nl/1272@5592e82161ab5c60": {
         "verdict": "keep",
-        "reason": "Shows how to create and register agents from AL code with the agent interfaces, setup pages and KPIs.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Covers creating and registering agents from AL code with the agent interfaces, setup pages and KPI pages.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/bertverbeek-nl/1290@867814ab677e6775": {
         "verdict": "keep",
-        "reason": "Compares coded Business Central agents with Copilot Studio agents to help readers choose an approach.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Discusses what agents built in Business Central with AL can and can't do, and compares them with Copilot Studio agents.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/demiliani-com/13470@a1d813e0c76fec27": {
         "verdict": "drop",
-        "reason": "About MCP servers through Logic Apps, which the sibling MCP section covers.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "About MCP servers built with Azure Logic Apps; the sibling MCP section covers this better.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/demiliani-com/13611@e3c49892fed21054": {
         "verdict": "drop",
-        "reason": "About Azure OpenAI's Responses API and System.AI, not about coding agents in AL.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "About Azure OpenAI APIs and the System.AI wrapper, which fits the sibling Copilot developer tools section rather than coding agents.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/demiliani-com/15935@735dd0b78a9535c1": {
         "verdict": "drop",
-        "reason": "About Copilot data residency and the data movement setting for admins, not agent design or coding.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "About Copilot data residency and the data movement setting, not designing or coding agents.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
         "verdict": "drop",
-        "reason": "Builds an external agent on Azure services rather than a Business Central agent coded in AL.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "Describes agents running on Azure services outside Business Central, not agents coded in AL.",
+        "at": "2026-12-13T01:06:49.550Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@2bac2ed8b7066060": {
         "verdict": "drop",
-        "reason": "About AI model integrity and fraud controls in general, not about designing or coding agents.",
-        "at": "2026-12-12T01:05:44.041Z",
+        "reason": "About AI model tampering and fraud controls in general, not about designing or coding agents.",
+        "at": "2026-12-13T01:06:49.550Z",
+        "v": 2
+      },
+      "post/freddysblog/https://freddysblog.com/2026/12/09/the-future-of-the-web-client@a23f79b751cafaf3": {
+        "verdict": "drop",
+        "reason": "An opinion piece predicting the Web Client's future that mentions agents only in passing, not how to design or code them.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "post/kauffmann-nl/8436@dcacce7d8104b983": {
+        "verdict": "keep",
+        "reason": "Explains the Agent Design Experience and how to turn a designed agent into AL code using the Agent template.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8170@9bc92d049fc1a4e7": {
+        "verdict": "drop",
+        "reason": "About custom agents for VS Code Copilot Chat, a coding assistant, not Business Central agents built in AL.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8359@9f29599dde1118ff": {
+        "verdict": "drop",
+        "reason": "A conference recap about AI-assisted AL coding, Cowork and Fabric, not about designing or coding Business Central agents.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
+        "verdict": "drop",
+        "reason": "A community statistics roundup that only counts agent posts.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "post/yzhums-com/70502@b1933ebc38f1f0fb": {
+        "verdict": "keep",
+        "reason": "Walks through the BC27.4 agent designer for building custom agents, including profiles, permissions and instructions.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "post/yzhums-com/74431@5bbbce420cd34472": {
+        "verdict": "keep",
+        "reason": "Covers choosing the AI model for custom agents, a configuration step for the agents this section documents.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "video/1IIlArcHpOY@44a0785f08cf471c": {
+        "verdict": "keep",
+        "reason": "Covers writing agent instructions, a core part of designing agents.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "video/9zQZHfXK-PQ@b7f21fd4306dffe6": {
+        "verdict": "drop",
+        "reason": "About using GitHub Copilot agents to automate documentation, not about building Business Central agents.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "video/aNRzlbxVPWE@0ab49bedecf20d11": {
+        "verdict": "keep",
+        "reason": "Shows how to write evals in AL to test coded agents.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "video/juUBVPfIp8A@ed926b5b90885a6d": {
+        "verdict": "keep",
+        "reason": "The AI Development Toolkit video covers agent development and design and the agent library.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "video/jWqjDTbqjeE@dfa05d51d925a8ea": {
+        "verdict": "keep",
+        "reason": "Introduces envisioning, designing and coding Business Central agents with the designer and the toolkit.",
+        "at": "2026-12-13T01:06:49.868Z",
+        "v": 2
+      },
+      "video/MNwTt06ZxwY@84b9b76fb70d705a": {
+        "verdict": "keep",
+        "reason": "Covers building agents in AL: the AL project template, factory and metadata interfaces, and agent testing.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/moPzf04Mwlc@4c8411058bdb3ae6": {
+        "verdict": "keep",
+        "reason": "Shows how to design an agent with the creation wizard, including instructions and permissions, which is part of designing agents.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/nbGw2g3KMXI@1f8248e7d1171cca": {
+        "verdict": "keep",
+        "reason": "Walks through building custom agents, including the AL factory codeunit, task builder and project template.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/nMiLzdfidos@8494b174a0fd749e": {
+        "verdict": "drop",
+        "reason": "About AL language updates and Copilot/MCP developer tools, which the sibling sections cover, not designing agents.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/nPF84Ufkn4k@dee0569db1149362": {
+        "verdict": "keep",
+        "reason": "Explains how the agent runtime works (instructions, memory, testing), which is useful background for anyone designing agents.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/V4zCPAsYi_Y@49f1df97bbf72b54": {
+        "verdict": "keep",
+        "reason": "Shows how to set up tests for agents built in AL, using the AI test toolkit and YAML data.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/Vq9Nk6_uxmQ@97460974cdffe870": {
+        "verdict": "keep",
+        "reason": "About building custom agents: instructions, profiles, permissions and the Agent SDK.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/WFAZLsUTk20@b5038b1844a7c226": {
+        "verdict": "keep",
+        "reason": "Covers the instruction history feature used while writing and refining agent instructions.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/WjF_sESaIPo@1172f3f72a2ca043": {
+        "verdict": "drop",
+        "reason": "A customer story about using a manifest agent; it doesn't cover how agents are designed or coded.",
+        "at": "2026-12-13T01:06:52.498Z",
+        "v": 2
+      },
+      "video/XhO4oFmoh1M@4efa73cab4ca9081": {
+        "verdict": "drop",
+        "reason": "About using and configuring the ready-made Sales Order Agent, not building agents.",
+        "at": "2026-12-13T01:06:52.498Z",
         "v": 2
       }
     },

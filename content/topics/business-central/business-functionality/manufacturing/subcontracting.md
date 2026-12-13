@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -72,8 +72,10 @@ links:
     - topic/business-central/business-functionality/manufacturing
   localizations: []
   videos:
+    - video/DHODFt_jVO4
     - video/nb_a42dmSqE
     - video/QdWPlIV3Avk
+    - video/WACQbAEVOJg
   posts: []
   guidelines: []
   changes:
@@ -119,10 +121,14 @@ links:
     - change/bcapps/14111
     - change/bcapps/14122
     - change/bcapps/14502
+    - change/bcapps/14510
     - change/bcapps/14539
     - change/bcapps/14645
     - change/bcapps/14844
     - change/bcapps/14847
+    - change/bcapps/14897
+    - change/bcapps/14918
+    - change/bcapps/14991
     - change/bcapps/8747
     - change/bcapps/8750
     - change/bcapps/8752
@@ -156,7 +162,7 @@ children: []
 coverage:
   learn: 5
   code: 6
-  video: 2
+  video: 4
   blog: 0
   guideline: 0
 bc_forms:
@@ -219,7 +225,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10206 Bug 646576: Preserve manually changed component Flushing Method on subcontracting transfers](../../../../changes/bcapps/10206.md) (code change): "Production order components in subcontracting transfers no longer lose their manually set Flushing Method"
 - [#10208 [Subcontracting] Detect subcontracting purchase/transfer orders in legacy data check](../../../../changes/bcapps/10208.md) (code change): "legacy data check for subcontracting now detects production-order-linked purchase and transfer orders"
 - [#10277 Slice 554749: Inventory put-away/pick support for subcontracting purchase lines and WIP item transfers](../../../../changes/bcapps/10277.md) (code change): "Enables warehouse put-away/pick operations for subcontracting purchase orders"
-- [#10278 Subcontracting Operation Notes](../../../../changes/bcapps/10278.md) (code change): "Subcontracting operations now support dedicated comments at the standard task"
+- [#10278 Subcontracting Operation Notes](../../../../changes/bcapps/10278.md) (code change): "Subcontracting operations now support dedicated comments at the standard task, routing line"
 - [#10343 [Subcontracting] Bug 641241: Notify to install Subcontracting app in Subcontracting Worksheet](../../../../changes/bcapps/10343.md) (code change): "A notification now prompts users on SaaS to install the Subcontracting app"
 - [#10423 Bug 620761: Move subconracting tests from base app to subcontracting app](../../../../changes/bcapps/10423.md) (code change): "Subcontracting-specific SCM and manufacturing tests moved from the base app"
 - [#10483 [Subcontracting] Bug 647210 & 647791: Enable IT migration in production and keep Legacy Subcontracting on when app install is declined](../../../../changes/bcapps/10483.md) (code change): "Legacy Subcontracting to Subcontracting app migration now works in production environments"
@@ -251,15 +257,19 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13293 [29.X]-WIP transfer warehouse shipment incorrectly requires Bin Code](../../../../changes/bcapps/13293.md) (code change): "WIP transfer in Subcontracting no longer incorrectly requires a Bin Code"
 - [#13566 [Subcontracting] Bug 648843: Align feature-handler references with CLEAN28](../../../../changes/bcapps/13566.md) (code change): "Subcontracting app and its test are aligned with the handler's CLEAN28"
 - [#13641 Bug 647022: [Subcontracting] Use alternative worksheet names and migrate the legacy page](../../../../changes/bcapps/13641.md) (code change): "Subcontracting initialization now preserves existing customer templates"
-- [#13704 [Subcontracting] Add quantity-ready-to-start tracking for production routing operations](../../../../changes/bcapps/13704.md) (code change): "Production order routing operations now track quantity ready to start"
+- [#13704 [Subcontracting] Add quantity-ready-to-start tracking for production routing operations](../../../../changes/bcapps/13704.md) (code change): "Add quantity-ready-to-start tracking for production routing operations"
 - [#14014 Bug 648872: [UX][Manufacturing] Many actions are enabled on an empty "Released Produciton Orders" page resulting in errors when clicked](../../../../changes/bcapps/14014.md) (code change): "Test coverage includes initial empty and non-empty page states plus subcontracting extension actions"
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../../changes/bcapps/14111.md) (code change): "Subcontracting Summary FactBox was added to the Released Production Order Card showing nine order-level indicators"
 - [#14122 [Subcontracting] Refresh the transfer order lines without saving in SetIsSubcontracting](../../../../changes/bcapps/14122.md) (code change): "SetIsSubcontracting on the Subc. Trans. Order Sub. page extension now calls CurrPage.Update"
 - [#14502 [main][Subcontracting] Create Return includes components and WIP from unrelated purchase orders](../../../../changes/bcapps/14502.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order"
+- [#14510 [master][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor](../../../../changes/bcapps/14510.md) (code change): "Cannot delete an unposted receipt invoice while WIP remains"
 - [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../../../../changes/bcapps/14539.md) (code change): "Fixes a subcontracting issue where posting an onward WIP shipment"
 - [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../../../../changes/bcapps/14645.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order number"
 - [#14844 Subcontracting: Skip subcontracting price calculation for routing lines without a work center](../../../../changes/bcapps/14844.md) (code change): "Subcontracting price calculation now skips routing lines without a work center"
 - [#14847 Subcontracting: Don't offer WIP transfer receipt lines for item charges](../../../../changes/bcapps/14847.md) (code change): "Item Charge Assignment in subcontracting no longer offers WIP transfer receipt lines"
+- [#14897 Subcontracting: Report component synchronization problems for every purchase order](../../../../changes/bcapps/14897.md) (code change): "component synchronization notifications now receive unique IDs"
+- [#14918 [MAIN]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists](../../../../changes/bcapps/14918.md) (code change): "Create Return reports nothing to return when an open return order exists"
+- [#14991 [29.x]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists](../../../../changes/bcapps/14991.md) (code change): "Create Return previously reported nothing to return if an open return order already existed"
 - [#8747 [Subcontracting] Disable "WIP Item Transfer" for Machine Center](../../../../changes/bcapps/8747.md) (code change): "Transfer WIP Item field on routing lines is now restricted"
 - [#8750 [Bug Fix] #638688: Suppress availability warning for Transfer WIP Item lines](../../../../changes/bcapps/8750.md) (code change): "WIP items are intermediate goods managed by subcontracting"
 - [#8752 [Bug Fix] #638531: Disable Open TO from PO actions on non-subcontracting lines](../../../../changes/bcapps/8752.md) (code change): "Open TO from PO actions on subcontracting purchase order lines"
@@ -283,8 +293,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9797 Bug 641388: Fix WIP transfer remainder over-creation when open line quantity is reduced](../../../../changes/bcapps/9797.md) (code change): "Fix WIP transfer remainder over-creation when open line quantity is reduced"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Subcontracting app now includes a three-step assisted setup wizard"
 - [#9892 [main] Bug 644283: Renumber Subcontracting app object ids as it clashes with partner range](../../../../changes/bcapps/9892.md) (code change): "Subcontracting app object IDs renumbered to avoid clashing"
+- [What's New in Manufacturing: Costing (2025 release wave 1)](../../../../videos/DHODFt_jVO4.md) (video): "subcontracting. Shows: Production bill of material and routing on stock keeping unit"
 - [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "New global subcontracting app; Italian subcontracting migration app"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../../videos/QdWPlIV3Avk.md) (video): "Subcontracting extension; Component supply method; Vendor location tracking"
+- [What's new in SCM: Overview (2026 release wave 2)](../../../../videos/WACQbAEVOJg.md) (video): "subcontracting; production orders; planning worksheet; direct transfers; transfer routes"
 
 ## Business Central pages and reports
 

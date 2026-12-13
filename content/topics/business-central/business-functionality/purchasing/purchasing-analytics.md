@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.713Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-13T01:08:56.623Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -362,6 +362,7 @@ links:
   posts:
     - post/yzhums-com/68975
     - post/yzhums-com/71493
+    - post/yzhums-com/74176
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -377,7 +378,7 @@ coverage:
   learn: 43
   code: 48
   video: 0
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 29
@@ -473,6 +474,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Business Central 2025 wave 2 (BC27.1): Demo analytics with new enhanced demo data](../../../../posts/yzhums-com/68975.md) (community post): "Significantly increases volume of demo documents for sales and purchases"
 - [Business Central 2026 release wave 1 (BC28): Enhanced demo data for sales, purchasing, and fixed assets analytics](../../../../posts/yzhums-com/71493.md) (community post): "Purchasing enhancements add a new purchasing department dimension and purchaser"
+- [Business Central 2026 release wave 1 (BC28): Item – ABC Analysis (Standard report)](../../../../posts/yzhums-com/74176.md) (community post): "help prioritize stock management and purchasing decisions"
 
 ## Business Central pages and reports
 

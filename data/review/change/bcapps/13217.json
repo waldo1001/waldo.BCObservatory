@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/13217",
+  "input_hash": "12f28271af9f831510cf9b48568ef4d6cfeb3ee6b77d1e6a7d673559c66adc55",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-13T01:07:36.240Z",
+  "issues": [
+    "All points are supported by the description: the BaseApp pages redirect to the new pages, the FR pages redirect back when the feature is disabled, two page extensions are removed, and tests cover twelve combinations."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022688,
+    "changes_in_call": 6
+  }
+}

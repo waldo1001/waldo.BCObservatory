@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016215
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-13T01:08:47.881Z",
+    "verdict": "approve",
+    "issues": [
+      "Last key point partly repeats the first: Microsoft Fabric is named in both. Folding webhooks into the first point would tighten the list.",
+      "The overview opens with 'This section covers...'. That doesn't break the 'no This hub' rule, but starting with the subject would read better.",
+      "Calling the integration overview page 'the best starting point' is an editorial judgment. It's reasonable, since that page is a business-level overview of the available integrations."
+    ],
+    "input_hash": "bda02c313619b480238daef3ecea5b0a8dfa56a126749cb0946bcf918f375abf",
+    "cost_usd": 0.043004
   }
 }

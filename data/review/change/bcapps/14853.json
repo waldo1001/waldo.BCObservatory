@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14853",
+  "input_hash": "14290f0ac8d28dad7191ab45e0faa540896d1fad58e0039d82b0b0b5b116e3c0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-13T01:07:37.298Z",
+  "issues": [
+    "Key point 1 says every conversion uses the payment's currency factor. That is only true for foreign currency payments; LCY payments subtract the refund's posted LCY amount."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025607,
+    "changes_in_call": 6
+  }
+}

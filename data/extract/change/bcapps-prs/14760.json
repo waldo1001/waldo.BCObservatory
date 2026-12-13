@@ -6,7 +6,7 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "The duplicate detection for expenses and report lines now skips blank receipt numbers and zero credit card feed numbers, while posted report lines are compared using the configured date-formula window ending on the expense date instead of today.",
+  "summary": "Duplicate detection for expenses and report lines is now skipped when the receipt number is blank and the credit card feed number is zero. Card-linked entries are still checked. Posted report lines are compared within the configured date-formula window ending on the expense date instead of today.",
   "key_points": [
     "Blank receipt numbers no longer trigger duplicate violations when credit card feed number is zero",
     "Posted report line comparisons use expense date as window end instead of today's date",
