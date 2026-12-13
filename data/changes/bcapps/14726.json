@@ -1,0 +1,148 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14726,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14726",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-10T16:11:18Z",
+  "merge_commit_sha": "4ccd88004c6b191bceac72ab5d27c12cd0e3d009",
+  "author": "DavidHolusa",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug 661276 - EET Entry Card page editability",
+  "body_hash": "52953be5c6eb8c91930903d3e9d41ca22031d75f641967627341d8fc341b9624",
+  "fixes_issues": [],
+  "work_items": [
+    661276
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Codeunits/EETManagementCZL.Codeunit.al",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Codeunits/EETServiceManagementCZL.Codeunit.al",
+      "status": "modified",
+      "additions": 67,
+      "deletions": 16,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Enums/EETServiceErrorCZL.Enum.al",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETEntryCardCZL.Page.al",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETSimpleRegistrationCZL.Page.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Tables/EETEntryCZL.Table.al",
+      "status": "modified",
+      "additions": 47,
+      "deletions": 2,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 199,
+    "deletions": 20,
+    "al": 6
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Codeunits/EETManagementCZL.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/31118",
+        "type": "codeunit",
+        "id": 31118,
+        "name": "EET Management CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "codeunit/31118-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Codeunits/EETServiceManagementCZL.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/31116",
+        "type": "codeunit",
+        "id": 31116,
+        "name": "EET Service Management CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "codeunit/31116-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETEntryCardCZL.Page.al",
+        "status": "modified",
+        "key": "page/31146",
+        "type": "page",
+        "id": 31146,
+        "name": "EET Entry Card CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "page/31146-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETSimpleRegistrationCZL.Page.al",
+        "status": "modified",
+        "key": "page/31137",
+        "type": "page",
+        "id": 31137,
+        "name": "EET Simple Registration CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "page/31137-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Tables/EETEntryCZL.Table.al",
+        "status": "modified",
+        "key": "table/31128",
+        "type": "table",
+        "id": 31128,
+        "name": "EET Entry CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "table/31128-cz"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Enums/EETServiceErrorCZL.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "CoreLocalizationPack"
+  ]
+}

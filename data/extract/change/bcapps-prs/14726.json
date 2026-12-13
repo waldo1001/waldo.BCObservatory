@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14726",
+  "number": 14726,
+  "title": "[main] bug 661276 - EET Entry Card page editability",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "EET Entry Card now allows users to correct specific fields on entries in Created or Failure status when corrections are enabled, with local validation failures preventing failed send attempt increments and service error handling improved.",
+  "key_points": [
+    "Six fields become editable on EET Entry Card for entries in Created or Failure status with Correction Allowed flag enabled",
+    "New Boolean field Correction Allowed tracks whether entries can be corrected; new entries default to true, existing to false",
+    "Local validation failures set Failure status and enable corrections without incrementing Failed Send Attempts",
+    "Service error handling accepts unsigned responses while maintaining acknowledgement certificate checks",
+    "Card refreshes after verification and cancellation operations"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Allow users to correct selected fields on the EET Entry Card and resend entries that failed because of correctable errors.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004666,
+    "changes_in_call": 1
+  }
+}

@@ -6,14 +6,39 @@
   "title": "[main] bug 661276 - EET Entry Card page editability",
   "url": "https://github.com/microsoft/BCApps/pull/14726",
   "published_at": "2026-12-10T16:11:18Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-13T00:17:48.744Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 6,
+      "objects": 5,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:57.373Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004666
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:57.668Z",
+      "objects": 5,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:57.678Z",
+      "path": "content/changes/bcapps/14726.md"
     }
   },
   "input_hash": "4ccd88004c6b191bceac72ab5d27c12cd0e3d009:c1",
-  "attempts": 2,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14726,
@@ -29,6 +54,7 @@
     "community_contribution": false,
     "title_key": "bug 661276 eet entry card page editability"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-12T04:19:33.993Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ca289c3a91449af2e26ddc5765754a0b08d305f2ab812a6be73e95a9441d5541"
 }
