@@ -6,14 +6,39 @@
   "title": "Report 400: convert applied refunds into the payment currency for the total",
   "url": "https://github.com/microsoft/BCApps/pull/14853",
   "published_at": "2026-12-11T12:04:24Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-13T00:17:14.262Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:23.208Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004601
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:23.427Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:23.435Z",
+      "path": "content/changes/bcapps/14853.md"
     }
   },
   "input_hash": "38e9feecc9778cdb0295c349e05063ef6a09d7be:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14853,
@@ -30,6 +55,7 @@
     "community_contribution": false,
     "title_key": "report 400 convert applied refunds into the payment currency for the total"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-12T02:18:09.317Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "20cb57f47da43f84cba841ddd98b121ec3fcf2458b70a4659d4e1df183531be7"
 }

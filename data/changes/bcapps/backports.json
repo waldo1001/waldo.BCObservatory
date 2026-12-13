@@ -1727,6 +1727,15 @@
       "title_key": "bug 662604 29 x irs forms propagate replaces a partially liable invoice s reporting amount with the full invoice amount"
     }
   ],
+  "15226": [
+    {
+      "number": 15309,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-12T18:03:15Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15309",
+      "title_key": "expense agent lost receipt under the no receipt limit and payment changes on manual expense report lines 15226"
+    }
+  ],
   "unmatched": [
     {
       "number": 10674,

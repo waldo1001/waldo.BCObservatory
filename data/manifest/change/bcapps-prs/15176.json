@@ -6,14 +6,39 @@
   "title": "SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections",
   "url": "https://github.com/microsoft/BCApps/pull/15176",
   "published_at": "2026-12-11T17:21:12Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-13T00:16:49.874Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:00.298Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004907
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:00.520Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:00.530Z",
+      "path": "content/changes/bcapps/15176.md"
     }
   },
   "input_hash": "0453ccf926078985476c2be781163a9f6c9a6500:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15176,
@@ -30,6 +55,7 @@
     "community_contribution": false,
     "title_key": "saf t blank tax codes vat totals line accounts products asset valuations 2 1 checks of exported sections"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-12T02:16:32.802Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2058c3b0fc32ddb9da9313b142361b6e11291993226db8d6c313b78779f64d71"
 }

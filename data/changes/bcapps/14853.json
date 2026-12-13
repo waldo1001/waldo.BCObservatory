@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14853,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14853",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-11T12:04:24Z",
+  "merge_commit_sha": "38e9feecc9778cdb0295c349e05063ef6a09d7be",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Report 400: convert applied refunds into the payment currency for the total",
+  "body_hash": "9386fe216a52bfd96dbeff95410498d8b2d4b20c073a9a376f999c4a19690337",
+  "fixes_issues": [],
+  "work_items": [
+    651788
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Purchases/Reports/RemittanceAdviceEntries.Report.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Report/RemittanceREPCheckUT.Codeunit.al",
+      "status": "modified",
+      "additions": 174,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 194,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Purchases/Reports/RemittanceAdviceEntries.Report.al",
+        "status": "modified",
+        "key": "report/400",
+        "type": "report",
+        "id": 400,
+        "name": "Remittance Advice - Entries",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/400"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "purchasing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

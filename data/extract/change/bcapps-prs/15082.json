@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15082",
+  "number": 15082,
+  "title": "[main] bug 663112 - Fix interest and rounding amounts in the Czech Reminder report",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Czech reminder report now correctly separates interest amounts from fees and rounding adjustments, displaying each with appropriate line details in the report layout.",
+  "key_points": [
+    "Interest summary now excludes additional fees and rounding lines from its calculation",
+    "Interest summary is hidden when the total interest amount is zero",
+    "Additional fees and rounding lines display with their description and amount",
+    "Dataset adds a dedicated interest-only column for accurate summary calculation",
+    "Overall total and amounts-including-VAT calculation remain unchanged"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Fix the calculation and presentation of interest, additional fees, and rounding amounts in report 31182 Reminder CZL",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00348,
+    "changes_in_call": 6
+  }
+}

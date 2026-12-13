@@ -1,0 +1,115 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15176,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15176",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-11T17:21:12Z",
+  "merge_commit_sha": "0453ccf926078985476c2be781163a9f6c9a6500",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections",
+  "body_hash": "499a5bc961fa8d391a243018d865bc21cf5a378c8819f8a84671a873453ab6ec",
+  "fixes_issues": [],
+  "work_items": [
+    663758
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GenerateFileSAFT.Codeunit.al",
+      "status": "modified",
+      "additions": 76,
+      "deletions": 33,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/app/src/SAFTDataMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAF-T/test/src/SAFTTests.Codeunit.al",
+      "status": "modified",
+      "additions": 187,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/app/src/DataCheckSAFTDK.Codeunit.al",
+      "status": "modified",
+      "additions": 96,
+      "deletions": 39,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/SAFTModificationDK/test/src/SAFTModificationDKTests.Codeunit.al",
+      "status": "modified",
+      "additions": 544,
+      "deletions": 6,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 914,
+    "deletions": 78,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GenerateFileSAFT.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5289",
+        "type": "codeunit",
+        "id": 5289,
+        "name": "Generate File SAF-T",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5289"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/SAFTDataMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5280",
+        "type": "codeunit",
+        "id": 5280,
+        "name": "SAF-T Data Mgt.",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "codeunit/5280"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/DataCheckSAFTDK.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13697",
+        "type": "codeunit",
+        "id": 13697,
+        "name": "Data Check SAF-T DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "codeunit/13697"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "SAF-T",
+    "SAFTModificationDK"
+  ]
+}

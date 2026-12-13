@@ -6,7 +6,7 @@
   "title": "[Bug][DE] ZUGFeRD export does not include document attachments (BG-24), unlike XRechnung",
   "url": "https://github.com/microsoft/BCApps/pull/14434",
   "published_at": "2026-12-10T10:45:11Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
@@ -18,6 +18,23 @@
       "al": 3,
       "objects": 3,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:04.058Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004366
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:04.565Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:04.580Z",
+      "path": "content/changes/bcapps/14434.md"
     }
   },
   "input_hash": "629715895124da48af911cdbd1e4e453e18d19c6:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "a1d98c7d8b5de650a404e5e9a77d7eb48dad7f40a28023427416f86257dcd075"
+  "output_hash": "3aa03c875000a8e8819ce8549a2358f167022589f080254cccb0b0e4d8ae5e4e"
 }

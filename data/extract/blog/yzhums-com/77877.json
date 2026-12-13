@@ -1,0 +1,56 @@
+{
+  "item_id": "blog/yzhums-com/77877",
+  "url": "https://yzhums.com/77877/",
+  "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-12T06:34:32.000Z",
+  "words": 764,
+  "summary": "December 2026 cumulative updates are released for Business Central across multiple versions. BC29 CU02 includes cloud environment management enhancements, with BC28 CU08 and BC27 CU14 also available. The post provides version lifecycles, support dates, and guidance for partners to access release information and community resources.",
+  "key_points": [
+    "BC29 CU02 released for W1 29.2 with cloud and on-premises options featuring production and sandbox environment management",
+    "BC28 CU08 and BC27 CU14 cumulative updates also released",
+    "2026 release wave 2 (version 29.x) supported until April 5, 2028",
+    "On-premises follows Modern Lifecycle Policy with specific support dates per release wave",
+    "Partners directed to YouTube videos, release plans, PowerPoint decks, and Viva Engage communities for training and engagement"
+  ],
+  "systems": [
+    "administration",
+    "platform"
+  ],
+  "topics": [
+    "cumulative update",
+    "release management",
+    "cloud environments",
+    "on-premises",
+    "version lifecycle",
+    "partner resources"
+  ],
+  "objects": [],
+  "features": [
+    "production and sandbox environment management",
+    "cumulative updates"
+  ],
+  "versions": [
+    "29.2",
+    "28.8",
+    "27.14",
+    "2026 release wave 2",
+    "2026 release wave 1",
+    "2025 release wave 2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Managing Production and Sandbox Environments in the Admin Center",
+      "why_it_matters": "Key feature in BC29 CU02 for cloud deployments that improves operational control"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006362,
+    "posts_in_call": 1
+  }
+}

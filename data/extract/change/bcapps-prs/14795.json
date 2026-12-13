@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14795",
+  "number": 14795,
+  "title": "[AI Monetization 2.0] Migrate agent quota checks and consumption to AI consumption V2",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot",
+    "administration"
+  ],
+  "summary": "Migrated agent quota checks and consumption tracking from V1 to AI Monetization V2 pipeline while maintaining backward compatibility, introducing V2 consumption reporting and a new Agent AI Consumption page.",
+  "key_points": [
+    "New IsV2ConsumptionActive() method determines which quota pipeline to use per tenant",
+    "Agent quota checks now use V2 when active, with clear errors for non-agent users",
+    "New page 4302 Agent AI Consumption displays AI consumption log entries filtered by company and user permissions",
+    "Quota notifications updated to use V2 metrics and handle unlimited credit scenarios (-1)",
+    "V1 APIs retained as deprecated for backward compatibility with dependent apps"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Every check calls V2 first and uses only V2 when V2 is active.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004366,
+    "changes_in_call": 4
+  }
+}

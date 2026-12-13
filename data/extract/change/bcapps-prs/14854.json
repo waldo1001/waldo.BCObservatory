@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14854",
+  "number": 14854,
+  "title": "Financial Reports: Print uses the additional reporting currency setting",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Financial report printing now respects the additional reporting currency setting, ensuring printed and PDF exports display the same currency as the overview and Excel export.",
+  "key_points": [
+    "Added SetUseAmtsInAddCurr method to report 25 to pass the additional reporting currency setting to the request page",
+    "Financial Report overview's Print action now passes its current currency setting to the report",
+    "Financial Report Mgt Print and SetAccScheduleFilter methods pass the currency setting from the report definition",
+    "Dimension perspective pages now use the same currency as the main report section",
+    "New tests verify the setting overrides saved values and persists across request page changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "reporting"
+  ],
+  "quote": "Financial Report overview and its Excel export follow the Show Amounts in Add. Reporting Currency setting, but Print/PDF did not.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004568,
+    "changes_in_call": 1
+  }
+}

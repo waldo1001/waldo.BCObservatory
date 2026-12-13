@@ -6,7 +6,7 @@
   "title": "[Main]Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project",
   "url": "https://github.com/microsoft/BCApps/pull/14065",
   "published_at": "2026-12-10T05:34:41Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
@@ -18,6 +18,23 @@
       "al": 14,
       "objects": 14,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:04.060Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004366
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:05.086Z",
+      "objects": 14,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:05.110Z",
+      "path": "content/changes/bcapps/14065.md"
     }
   },
   "input_hash": "a398a9e3b89bebdc35f6a471fd76de84328560bb:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1bc3a1a8085217e8466d0cf5160d636332675c590674fba76ebd21faa524cada"
+  "output_hash": "4974d6a527dd95d95a5b5f6770f98665f2210439e5391795f3227f66a1f00f98"
 }

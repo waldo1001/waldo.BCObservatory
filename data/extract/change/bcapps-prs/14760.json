@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14760",
+  "number": 14760,
+  "title": "[Main] - Bug 660523: [Expense Agent] Duplicate detection treats a blank receipt number as a match",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The duplicate detection for expenses and report lines now skips blank receipt numbers and zero credit card feed numbers, while posted report lines are compared using the configured date-formula window ending on the expense date instead of today.",
+  "key_points": [
+    "Blank receipt numbers no longer trigger duplicate violations when credit card feed number is zero",
+    "Posted report line comparisons use expense date as window end instead of today's date",
+    "Card-linked entries continue to be checked even with blank receipt numbers",
+    "Date-formula defaults to exact expense date when blank",
+    "Regression tests added for blank receipts, card/manual matching, and expense-date window"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Skip duplicate detection for expenses and report lines when the receipt number is blank and the credit card feed number is zero.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004184,
+    "changes_in_call": 1
+  }
+}

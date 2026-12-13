@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15214",
+  "number": 15214,
+  "title": "[main] bug 663903 - Fix Payment Order Approval Workflow Steps",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Czech payment order approval workflow now sets status to Approved instead of automatically issuing documents, preventing workflow queue errors when the sender is the sole approver.",
+  "key_points": [
+    "Payment order remains in Approved state after workflow completion instead of being issued automatically",
+    "Separates approval from document issuance as distinct operations",
+    "Fixes workflow event queue failure when the sender was the only approver",
+    "Users can manually issue approved payment orders with existing actions",
+    "Existing workflows must be reconfigured to use the new Approved status response"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "purchasing"
+  ],
+  "quote": "set the payment order status to Approved instead of issuing the document automatically after approval",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00348,
+    "changes_in_call": 6
+  }
+}

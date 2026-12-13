@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14434",
+  "number": 14434,
+  "title": "[Bug][DE] ZUGFeRD export does not include document attachments (BG-24), unlike XRechnung",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "ZUGFeRD export now includes document attachments as additional referenced documents, bringing it to feature parity with XRechnung export and ensuring attached files are preserved in the resulting PDF.",
+  "key_points": [
+    "Document attachments embedded in ZUGFeRD XML output as ram:AdditionalReferencedDocument elements",
+    "Supported file types include PDF, PNG, CSV, ODS based on MIME type validation",
+    "MIME detection logic moved to shared helper codeunit to consolidate between export formats",
+    "New integration event OnInsertAttachmentOnAfterSetFilters allows filtering attachments",
+    "Covers both sales/service documents and direct API calls via InsertSupplyChainTradeTransaction"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004366,
+    "changes_in_call": 4
+  }
+}

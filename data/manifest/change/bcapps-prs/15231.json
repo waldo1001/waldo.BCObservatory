@@ -6,7 +6,7 @@
   "title": "Bug 663934: [IcM] Race condition issue in concurrent inventory posting",
   "url": "https://github.com/microsoft/BCApps/pull/15231",
   "published_at": "2026-12-11T14:13:27Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
@@ -18,6 +18,23 @@
       "al": 6,
       "objects": 2,
       "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:04.056Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004366
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:04.563Z",
+      "objects": 2,
+      "unjoined": 4,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:04.579Z",
+      "path": "content/changes/bcapps/15231.md"
     }
   },
   "input_hash": "05674df980958f529d41eecf4a85f94a5f960597:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "16eb2dcf33ab2bfa88767169e6f197abbc552e04bc25c9b2e3222d122ed9163a"
+  "output_hash": "5dc1a692016d011b505a15e5c66c88e6165d2f4dcbaafeb027a05294de3efb8a"
 }

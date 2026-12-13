@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14128",
+  "number": 14128,
+  "title": "[Main] - Bug 640772: Expense Agent: If the accountant wants to change some simple things like dimensions or accounts to post to, the entire approval flow has to be redone",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense report accountants can now modify dimensions and accounts without restarting the entire approval flow. Changes are tracked in a change log, allowing edited reports to skip redundant approvals.",
+  "key_points": [
+    "New change log table and API track modifications to expense report dimensions and accounts",
+    "Modified expense reports maintain approval state instead of reverting to initial status",
+    "Change log page displays all modifications for transparency",
+    "Permissions updated to allow change log access within existing expense management roles",
+    "Expense Agent can now offer simple edits without resetting the approval workflow"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00348,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14421",
+  "number": 14421,
+  "title": "[29x]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled- #14243",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Lot-for-Lot planning no longer incorrectly splits accumulated supply across multiple requisition lines when dampener period and safety stock are both enabled.",
+  "key_points": [
+    "Fixes incorrect line splitting in Lot-for-Lot accumulation mode under combined dampener and safety stock conditions",
+    "Requisition line consolidation logic corrected to maintain proper grouping",
+    "Test coverage added to verify correct behavior across planning scenarios",
+    "Affects inventory profile offsetting calculations during MPS/MRP runs",
+    "Preserves correct behavior when either dampener or safety stock is used alone"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00348,
+    "changes_in_call": 6
+  }
+}

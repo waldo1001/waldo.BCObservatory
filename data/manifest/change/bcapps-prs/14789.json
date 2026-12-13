@@ -6,7 +6,7 @@
   "title": "[Shopify] Import restocking and return-shipping fees",
   "url": "https://github.com/microsoft/BCApps/pull/14789",
   "published_at": "2026-12-10T12:22:40Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
@@ -18,6 +18,23 @@
       "al": 7,
       "objects": 7,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:08.310Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.00348
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:09.787Z",
+      "objects": 7,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:09.807Z",
+      "path": "content/changes/bcapps/14789.md"
     }
   },
   "input_hash": "426cb81e81fc9503f6e1b79f70b65bd6b0386ede:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4143340e6f838f3fd781ac166771f27292fce303c34fee93ef813ca75e0711fd"
+  "output_hash": "fbe1b59c1f2cd9e404f3ff3c3b4871f7c585262254e1a73866b973b78a83cc3f"
 }

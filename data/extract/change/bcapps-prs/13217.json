@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13217",
+  "number": 13217,
+  "title": "[FR] Redirect payment management pages based on feature state",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "French payment management pages now redirect based on feature state, allowing users with legacy bookmarks to reach the correct implementation without feature-switch errors.",
+  "key_points": [
+    "BaseApp pages redirect to PaymentManagementFR pages when feature is enabled",
+    "PaymentManagementFR pages redirect back to legacy pages when feature is disabled",
+    "Removes two redundant page extensions from the app",
+    "No compile-time dependency between BaseApp and PaymentManagementFR",
+    "Regression tests cover all twelve page, link, and feature-state combinations"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Opening either legacy or FR Payment Management entry links should select the implementation matching the Payment feature state",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00348,
+    "changes_in_call": 6
+  }
+}

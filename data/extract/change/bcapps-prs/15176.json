@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15176",
+  "number": 15176,
+  "title": "SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "SAF-T export now handles blank tax codes by validating them before export, corrects VAT totals for documents without VAT entries, ensures G/L account lines export with their own accounts, and fixes asset valuation calculations and item property resets.",
+  "key_points": [
+    "Mandatory tax codes in SAF-T 2.1 are now validated; VAT posting setups without sales or purchase tax codes are reported by the data check",
+    "Documents without VAT entries now export correct VAT rates and amounts matching line tax information instead of zero values",
+    "G/L account lines always export with their own account rather than inheriting from other lines with same posting groups",
+    "Asset valuations now correctly calculate disposals, depreciations, and book values per depreciation book instead of filtering only purchases",
+    "Item properties like valuation method and barcodes are reset between items to prevent carryover from previous items"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "reporting"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004907,
+    "changes_in_call": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14789",
+  "number": 14789,
+  "title": "[Shopify] Import restocking and return-shipping fees",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify return refunds now import restocking and return-shipping fees as negative G/L lines, ensuring exchange credit memos include the full financial picture of the return.",
+  "key_points": [
+    "Restocking and return-shipping fees are imported in both local and original order currencies",
+    "Fees appear as separate negative G/L account lines using the existing Refund Account",
+    "Full fee amounts are deducted upfront on the first BC refund document created for each return",
+    "Fees are not prorated across multiple refunds from the same return",
+    "New staging fields and return-lookup index added; existing returns require sync to populate fields"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "integration"
+  ],
+  "quote": "Import the actual restocking and return-shipping amounts in both currencies and add separate negative G/L lines",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00348,
+    "changes_in_call": 6
+  }
+}

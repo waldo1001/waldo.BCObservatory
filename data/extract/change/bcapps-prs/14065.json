@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14065",
+  "number": 14065,
+  "title": "[Main]Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Resolved decimal range error occurring when reducing Direct Unit Cost on purchase lines linked to foreign-currency projects by correcting unit cost calculation logic.",
+  "key_points": [
+    "Fixes decimal overflow error in purchase line cost calculations for foreign-currency projects",
+    "Applied to 14 localization layers across the Purchase Line table",
+    "Includes new test coverage for job consumption purchase scenarios",
+    "Addresses specific scenario of reducing direct unit cost on project-linked purchases"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "projects"
+  ],
+  "quote": "Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004366,
+    "changes_in_call": 4
+  }
+}

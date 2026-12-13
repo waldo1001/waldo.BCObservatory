@@ -6,7 +6,7 @@
   "title": "[Main] - Bug 640772: Expense Agent: If the accountant wants to change some simple things like dimensions or accounts to post to, the entire approval flow has to be redone",
   "url": "https://github.com/microsoft/BCApps/pull/14128",
   "published_at": "2026-12-11T14:17:08Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
@@ -18,6 +18,23 @@
       "al": 21,
       "objects": 17,
       "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:08.306Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.00348
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:09.027Z",
+      "objects": 17,
+      "unjoined": 4,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:09.054Z",
+      "path": "content/changes/bcapps/14128.md"
     }
   },
   "input_hash": "7e39481ac82d881ee3f375e5fbb629c8cf8ee69d:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "13631d551a6fcaec99874c18eb34f01d39fbfaaa2c4d9712450b022f91667cdc"
+  "output_hash": "5edd22b8177d93ad774c8d2f33cb815a8bae7152f932527cac2733d200e88dae"
 }

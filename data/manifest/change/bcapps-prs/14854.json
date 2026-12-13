@@ -6,14 +6,39 @@
   "title": "Financial Reports: Print uses the additional reporting currency setting",
   "url": "https://github.com/microsoft/BCApps/pull/14854",
   "published_at": "2026-12-11T12:04:24Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
+    },
+    "fetched": {
+      "at": "2026-12-13T00:17:18.344Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-13T00:17:25.659Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004568
+    },
+    "linked": {
+      "at": "2026-12-13T00:17:25.870Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-13T00:17:31.765Z",
+      "path": "content/changes/bcapps/14854.md"
     }
   },
   "input_hash": "7bef8ec8e88cbcc768d00b77dd8e894ba7db7aea:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14854,
@@ -30,6 +55,7 @@
     "community_contribution": false,
     "title_key": "financial reports print uses the additional reporting currency setting"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-12T02:18:10.360Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4ead0a45d0284f61db2fce79ef809d34379bb286ccd1f8e01bce9c8fc1e7e80c"
 }

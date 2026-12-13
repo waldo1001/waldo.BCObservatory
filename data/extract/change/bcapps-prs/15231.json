@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15231",
+  "number": 15231,
+  "title": "Bug 663934: [IcM] Race condition issue in concurrent inventory posting",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Fixed a race condition in concurrent inventory posting where uncommitted reads could retrieve stale data, causing incorrect remaining quantity updates in item ledger entries.",
+  "key_points": [
+    "Addresses incorrect remaining quantities in item ledger entries under concurrent posting conditions",
+    "Resolves race condition caused by using ReadUncommitted isolation level",
+    "Applied across all localization layers (W1, CH, ES, IT, RU, APAC)",
+    "No logic changes; existing tests continue to pass"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004366,
+    "changes_in_call": 4
+  }
+}
