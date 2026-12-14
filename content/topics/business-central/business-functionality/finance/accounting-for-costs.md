@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.004Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -142,7 +142,6 @@ links:
   posts: []
   guidelines: []
   changes:
-    - change/bcapps/11153
     - change/bcapps/11710
     - change/bcapps/11907
     - change/bcapps/12201
@@ -151,6 +150,7 @@ links:
     - change/bcapps/13787
     - change/bcapps/14423
     - change/bcapps/14579
+    - change/bcapps/14755
     - change/bcapps/14774
     - change/bcapps/9545
     - change/bcapps/9943
@@ -255,7 +255,6 @@ The pages follow the working order. Start with "About cost accounting", the over
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11153 Bug 649312: [29.x] Backport expense request report layout and dataclassification on userid field](../../../../changes/bcapps/11153.md) (code change): "Spend Request Document report and its Word layout updated as a backport"
 - [#11710 [29.x]-Not enough inventory available at vendor location for this order](../../../../changes/bcapps/11710.md) (code change): "Component consumption was being posted twice during subcontracting receipt"
 - [#11907 [29.x]-Incident 51000001968459: Issue while creating any import purchase invoice](../../../../changes/bcapps/11907.md) (code change): "Custom Duty now correctly included in Inventory and Direct Cost Applied entries"
 - [#12201 [29.X]- Incorrect project ledger costs when non-deductible VAT is posted to a foreign-currency project](../../../../changes/bcapps/12201.md) (code change): "Incorrect project ledger costs when non-deductible VAT is posted"
@@ -264,6 +263,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13787 [Main]error in allocation account function](../../../../changes/bcapps/13787.md) (code change): "error in the allocation account function, by changing Purchase Alloc. Acc. Mgt"
 - [#14423 Bug 659561: Make FI depreciation posting buffer temporary](../../../../changes/bcapps/14423.md) (code change): "FI depreciation posting buffer table is now marked as temporary"
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14579.md) (code change): "allocation account entries calculated incorrect non-deductible VAT amounts"
+- [#14755 [Main] [All-e][BCApps Uptake][ES] Four allocation-account prices-including-VAT tests calculate unexpected amounts](../../../../changes/bcapps/14755.md) (code change): "Purchase allocation-account handling in the ES layer now uses the VAT-exclusive purchase line amount"
 - [#14774 [29x]Track failed BCApps validation](../../../../changes/bcapps/14774.md) (code change): "Purchase Alloc. Acc. Mgt. codeunit for purchase allocation accounts"
 - [#9545 636017 Move Cost Accounting report action tooltips to report objects](../../../../changes/bcapps/9545.md) (code change): "Report action tooltips for Cost Accounting reports are moved from page actions to report objects"
 - [#9943 [Master]-Purchase invoice in USD with deferral shows 0 "Amount LCY" in Deferral Schedule View"](../../../../changes/bcapps/9943.md) (code change): "Purchase invoices in a foreign currency with deferrals"

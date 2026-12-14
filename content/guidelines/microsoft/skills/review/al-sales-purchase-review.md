@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:15:19.223Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7cfb768a6c7732d8a459b3ba1a1bd8cabdb6d02d
@@ -37,6 +37,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/312
     - change/bcquality/296
   related:
@@ -393,6 +394,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../../../../changes/bcquality/312.md), 2026-12-10
 - [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
 

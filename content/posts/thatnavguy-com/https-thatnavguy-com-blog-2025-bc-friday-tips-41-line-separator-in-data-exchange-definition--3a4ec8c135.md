@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:59:59.823Z"
   flags: []
 generated:
-  at: "2026-11-13T00:13:31.718Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -90,7 +90,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-13T00:55:37.550Z"
+  probed_at: "2026-12-14T00:39:18.214Z"
 ---
 
 # BC Friday Tips #41 Line Separator in Data Exchange Definition

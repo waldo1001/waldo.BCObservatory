@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:27:20.637Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -225,7 +225,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13334 [Main] Fix #656831: Use location state for ISD purchase credit memo posting](../../../../changes/bcapps/13334.md) (code change): "location state for ISD purchase credit memo posting"
 - [#13458 [Master]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13458.md) (code change): "When entries are applied across different posting groups Allow Multiple Posting Groups"
 - [#13778 []Main[ALL-E] Dimensions of components are incorrectly populated when creating Production Order through Order Planning](../../../../changes/bcapps/13778.md) (code change): "Component dimensions in Order Planning now follow Production Order source code and dimension-priority rules"
-- [Understanding Dimension Set Id in AL for Business Central](../../../../posts/aardvarklabs-blog/3120.md) (community post): "Dimension Set ID deduplicates dimension combinations to reduce data storage"
+- [Understanding Dimension Set Id in AL for Business Central](../../../../posts/aardvarklabs-blog/3120.md) (community post): "Dimension Set ID is a Business Central concept that deduplicates dimension combinations"
 - [Dynamics GP to Business Central – How to Control your General Ledger Code and Dimension Combinations using Allowed Values Filter](../../../../posts/thedynamicsexplorer-com/9227.md) (community post): "Allowed Values Filter on the GL Account card restricts which dimension values can be posted"
 - [Dynamics 365 Business Central Blog Series: Work with dimensions](../../../../posts/yzhums-com/69639.md) (community post): "covers dimensions in Dynamics 365 Business Central, including how to add shortcut dimensions"
 - [Comparing Subaccount Segments and Dimension Setup between Dynamics SL and Dynamics 365 Business](../../../../videos/4EnvGMwbuBY.md) (video): "Subaccount segments; dimensions; dimension values; flex key"

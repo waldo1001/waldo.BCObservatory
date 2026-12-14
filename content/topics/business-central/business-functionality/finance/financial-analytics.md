@@ -12,7 +12,7 @@ review:
   at: "2026-11-19T01:01:23.346Z"
   flags: []
 generated:
-  at: "2026-11-19T01:01:35.036Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -507,6 +507,9 @@ links:
   changes:
     - change/bcapps/10604
     - change/bcapps/11848
+    - change/bcapps/14854
+    - change/bcapps/14996
+    - change/bcapps/15116
 learn_toc_path:
   - Business functionality
   - Finance
@@ -752,6 +755,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10604 [Main]-export/import of a report definition fails if the statuses in the originating company do not exist in the destination company](../../../../changes/bcapps/10604.md) (code change): "Financial report and row definitions now import successfully between companies"
 - [#11848 [main] Report 11564, Foreign Currency Layout: foreign currency opening balance is not included](../../../../changes/bcapps/11848.md) (code change): "Report 11564 now correctly includes foreign currency opening balances"
+- [#14854 Financial Reports: Print uses the additional reporting currency setting](../../../../changes/bcapps/14854.md) (code change): "Financial report printing now respects the additional reporting currency setting"
+- [#14996 [Financial Reports] Trial Balance by Period (Excel) should respect Global Dimension filters and Hide Lines with Zero Values](../../../../changes/bcapps/14996.md) (code change): "Trial Balance by Period (Excel) now respects Global Dimension filters and correctly hides lines with zero net change"
+- [#15116 [MAIN]-Bug 662786 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../changes/bcapps/15116.md) (code change): "posting refreshes analysis views set to Update on Posting"
 - [Business Central 2025 wave 2 (BC27): Deferral reporting enhancements (Replacing RDL layouts with Word and Excel formats and adding three new list pages)](../../../../posts/yzhums-com/68328.md) (community post): "deferral reporting by replacing RDL layouts with Word and Excel formats for three summary reports"
 - [Dynamics 365 Business Central: Comparing Years (Year-Over-Year) in Analysis Mode: A Simple 4-Step Guide](../../../../posts/yzhums-com/69961.md) (community post): "Year-over-year analysis compares current year data against same periods in previous years"
 - [What's Cooking in Business Central: Excel Reports that Become Generally Available](../../../../videos/z7UTBiCNOo8.md) (video): "Finance Analytics Documentation; Alternative Analysis Methods Documentation"

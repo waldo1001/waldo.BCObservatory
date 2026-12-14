@@ -1,24 +1,27 @@
 {
   "week": "2026-W50",
-  "input_hash": "4c60e071794c770fe4a3ccee56524e2c4605283c556cddb78c51bb86f355aed9",
-  "text": "Most of the week's 80 merged pull requests are behaviour-changing fixes. In inventory and costing, #15231 removes a ReadUncommitted read in Item Jnl.-Post Line that could give wrong remaining quantities under concurrent posting, #15115 makes deleting items with unadjusted cost reliable, and #14677 fixes backdated standard cost revaluation. Planning and warehouse fixes include #14421, #14701 and #14994. In electronic documents, #13733 and #13737 add the original invoice reference (BT-25) to XRechnung and ZUGFeRD credit memos, #14434 embeds attachments in ZUGFeRD exports, and #15041 stops item names being cut to 40 characters. SAF-T work covers Danish format 2.1 in #14860, export fixes in #15176 and a Norwegian downport in #14826. The Expense Agent had many changes, including interim approvers in #14409, accountant edits without a new approval flow in #14128, and the setting deprecation in #14915. AI quota checks move to AI Monetization V2 in #14795 and #14723. #14818 turns off IC Partner indexes for tenants without partners, and #15137 limits index changes to SaaS. Czech localization saw fixes in #15214, #15082 and #14660. For AL-Go, #2503 skips warning comparison when no baseline build exists, and #2500 raises the default BCQuality content to v1.11.",
+  "input_hash": "5631c2d83115cb72475a6a793bcfb04c4c67ec9f743e0438e2b1e10eb085fed4",
+  "text": "Most of the week's 80 merged pull requests were fixes, and none were marked breaking. Posting and inventory saw the sharpest changes: #15231 removes a ReadUncommitted read in Item Jnl.-Post Line that could corrupt remaining quantities under concurrent posting, #14644 corrects the posting group on prepayment deduction lines, and #14065 fixes a decimal range error on purchase lines. Planning and warehouse fixes include #14421, #14701 and #14994. Tax and e-document work centres on SAF-T, with #14860 adding Danish format 2.1, #14826 backporting Norwegian 1.4 to 29.x and #15176 correcting exports. XRechnung and ZUGFeRD credit memos gain the original invoice reference through #13733 and #13737, ZUGFeRD now embeds document attachments as XRechnung already did through #14434, and XRechnung exports the full item name through #15041. Czech localization changes arrive in #15214, #15082, #14726 and #14681. The Expense Agent had the most feature work, including interim approvers in #14409 and accountant changes without a new approval in #14128. AI consumption moves to V2 in #14795 and #14723, and #15100 renames the Chat capability to Microsoft Copilot behind a feature gate. #14818 and #15137 limit IC Partner index changes. AL-Go #2503, #2483 and #2273 improve pipeline behavior, and BCQuality landed #314 and #316.",
   "changes": 80,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.08365199999999999,
-  "at": "2026-12-13T00:16:24.893Z",
+  "cost_usd": 0.083572,
+  "at": "2026-12-14T00:16:23.065Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-13T01:08:00.056Z",
-    "verdict": "approve",
+    "at": "2026-12-14T00:43:21.410Z",
+    "verdict": "fix",
     "issues": [
-      "#15041 is specific to the XRechnung export; the paragraph leaves the format implicit, which is acceptable given the electronic documents context.",
-      "#14723 is the Sales Order Agent checking AI quota with Daybreak and moving billing views to the shared page when V2 is active; grouping it with #14795 under the AI Monetization V2 move is a fair summary.",
-      "#14994 is an item tracking fix on consumption journals with warehouse picks; listing it under planning and warehouse is reasonable."
+      "#14434 adds document attachments (BG-24) only to the ZUGFeRD export. XRechnung already had them, so saying both formats gain attachments is wrong.",
+      "#15041 stops item names being cut short only in the XRechnung export, not in ZUGFeRD.",
+      "#13733 and #13737 add the original invoice reference only to credit memos. I added that detail to make it precise.",
+      "Everything else checks out against the list: the 80 count, the fix majority, no breaking flags, and each cited pull request."
     ],
-    "input_hash": "4c60e071794c770fe4a3ccee56524e2c4605283c556cddb78c51bb86f355aed9",
-    "cost_usd": 0.19322,
-    "applied": [],
+    "input_hash": "5631c2d83115cb72475a6a793bcfb04c4c67ec9f743e0438e2b1e10eb085fed4",
+    "cost_usd": 0.21030800000000002,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }

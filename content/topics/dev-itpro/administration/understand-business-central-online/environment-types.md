@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,6 +84,7 @@ links:
     - video/_6bYqpKzL8s
     - video/42adOzECiA0
   posts:
+    - post/aardvarklabs-blog/4257
     - post/yzhums-com/74594
   guidelines: []
 learn_toc_path:
@@ -98,7 +99,7 @@ coverage:
   learn: 7
   code: 2
   video: 2
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 2500
@@ -170,6 +171,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Business Central’s New Match Production Configuration Feature Explained](../../../../posts/aardvarklabs-blog/4257.md) (community post): "sandbox environments temporarily adopt the same database performance characteristics"
 - [Dynamics 365 Business Central Cloud: Production vs. Sandbox Environments – Key Differences](../../../../posts/yzhums-com/74594.md) (community post): "Production environments are deployed on dedicated Azure performance tiers"
 - [Upgrade Business Central Sandbox to Preview Version](../../../../videos/_6bYqpKzL8s.md) (video): "Update existing sandbox to preview version"
 - [What's New: Upgrade to Preview (2025 release wave 2)](../../../../videos/42adOzECiA0.md) (video): "Upgrade to Preview sandbox environment admin center version management"

@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e5f1efa04ef60cd439d8858c75806d04ee532488
@@ -36,6 +36,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/296
   related:
     - to: object/table/7000
@@ -301,6 +302,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md), 2026-12-08
 
 ---

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-14T00:44:19.285Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -350,13 +350,13 @@ narrative: generated
 
 > The AL programming language section covers language fundamentals for Business Central extensions: statements, methods, error handling, labels, access modifiers and XML comments. It also covers variables and types, object types, preprocessor directives and code analysis. It answers how to write, structure and extend AL code.
 
-Path: [Development](../development.md) > The AL programming language · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > The AL programming language · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section documents AL, the language used to build Business Central extensions. The hub's own pages cover the core constructs: simple and control statements, methods, complex return types, labels, access modifiers, error handling and XML comments. "Programming in AL" gives the general fundamentals, including variable declarations, triggers and code reuse.
 
-Subtopics go deeper. Variables, types, and operators covers declaration, scoping, system variables such as Rec and CurrPage, operator precedence and type conversion. Objects describes each AL object type and how to extend it. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is a further subtopic, but no summary of it was provided.
+Subtopics go deeper. Variables, types, and operators covers declaration, scoping, system variables such as Rec and CurrPage, operator precedence and type conversion. Objects describes each AL object type and how to extend it. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is a further subtopic.
 
 Start with "Programming in AL" for the basics, then move to the statements and methods pages. Use the Objects subtopic when working on a specific object type. The AL development environment reference overview and the FAQ help with object, property and trigger lookups and with tooling questions.
 

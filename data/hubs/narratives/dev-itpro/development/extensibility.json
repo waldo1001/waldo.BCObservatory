@@ -2,11 +2,11 @@
   "hub_id": "topic/dev-itpro/development/extensibility",
   "input_hash": "88c86da826e60aa611dabc676e88027e04bc826e0788b53b6ee93766afce9016",
   "summary": "Extensibility in Business Central AL development: extending tables, pages, reports, enums, permission sets and code flows, using events, building client add-ins, embedding Power BI, working with System Application modules, and requesting missing extensibility points. It answers how to extend base behavior without changing base code.",
-  "overview": "Extensibility covers the ways an AL developer adds to Business Central without modifying base code. The overview page introduces what can be extended: tables, pages, reports, code flows, enumerations, application areas and the security model. It gives examples such as item charges, pricing, data archiving and document sharing. The extension objects page then details the object types, including table, page, report, permission set and profile extensions, and extensible enums (runtime 14.0).\n\nThe subtopics split the work by technique. Extending AL objects covers syntax and keywords. Using events covers publishing, raising and subscribing, isolated events, the Event Recorder, and workflow events. Extending the base application is the largest subtopic at 15 pages. Developing client add-ins covers performance and styling, and Embedding Power BI covers reports in Business Central pages and data connections.\n\nIf the extension point you need is missing, the Extensibility requests subtopic explains how to request or contribute it through the BCApps repository. The Get started with modules page covers the requirements for working with System Application modules. A good starting point is the overview, then Extending AL objects and Using events.",
+  "overview": "Extensibility covers the ways an AL developer adds to Business Central without modifying base code. The overview page introduces what can be extended: tables, pages, reports, code flows, enumerations, application areas and the security model. It gives examples such as item charges, pricing, data archiving and document sharing. The extension objects page then details the object types, including table, page, report, permission set and profile extensions and extensible enums. That page references runtime 14.0.\n\nThe subtopics split the work by technique. Extending AL objects covers syntax and keywords. Using events covers publishing, raising and subscribing, isolated events, the Event Recorder, and workflow events. Extending the base application is the largest subtopic at 15 pages. Developing client add-ins covers performance and styling, and Embedding Power BI covers reports in Business Central pages and data connections.\n\nIf the extension point you need is missing, the Extensibility requests subtopic explains how to request or contribute it through the BCApps repository. The Get started with modules page covers the requirements for working with System Application modules. A good starting point is the overview, then Extending AL objects and Using events.",
   "key_points": [
     "Extensible areas: tables, pages, reports, code flows, enumerations, application areas and the security model.",
     "Extension objects add fields, actions, layouts and properties to existing tables, pages, reports, enums and permission sets; profile extensions are included, and the page cites runtime 14.0.",
-    "Events are the main way to change behavior: event types, publishing, raising, subscribing, isolated events, and discovery with the Event Recorder.",
+    "Events let you extend application behavior: event types, publishing, raising, subscribing, isolated events, and discovery with the Event Recorder.",
     "Other event topics: deprecating external business events, UI notifications, and custom workflow events and responses.",
     "Extensibility requests go through the BCApps repository, for events, public APIs and enums, including IsHandled events.",
     "Client add-in guidance covers performance when calling AL triggers and handling payloads, plus CSS colors, fonts and text sizes to match the Business Central look.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014983
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-14T00:44:19.733Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview ties runtime 14.0 to extensible enums. The source only lists runtime 14.0 as a version for the Extension Objects Overview page as a whole, not for enums. Reworded so the version belongs to the page.",
+      "Key point 3 says events are 'the main way' to change behavior. The Using events summary only says events are one way to extend application behavior. Softened the wording.",
+      "Extending the base application has no summary, so the narrative correctly says only how many pages it has. That is fine, but it means agents get no detail on its contents."
+    ],
+    "input_hash": "88c86da826e60aa611dabc676e88027e04bc826e0788b53b6ee93766afce9016",
+    "cost_usd": 0.056176000000000004
   }
 }

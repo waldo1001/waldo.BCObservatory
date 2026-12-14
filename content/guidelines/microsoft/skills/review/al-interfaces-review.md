@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:00.576Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 119165f11682909b05081ba7bdadf26983883be3
@@ -36,6 +36,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/195
     - change/bcquality/57
     - change/bcquality/179
@@ -217,6 +218,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#195 Add foundational AL developer knowledge](../../../../changes/bcquality/195.md), 2026-09-21
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md), 2026-09-21
 - [#179 Add bounded knowledge retrieval](../../../../changes/bcquality/179.md), 2026-09-11

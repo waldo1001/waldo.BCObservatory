@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.893Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -244,6 +244,8 @@ links:
     - change/bcapps/14481
     - change/bcapps/14507
     - change/bcapps/14579
+    - change/bcapps/15116
+    - change/bcapps/15176
     - change/bcapps/9089
     - change/bcapps/9260
     - change/bcapps/9340
@@ -416,6 +418,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14481 [Main] Generate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14481.md) (code change): "generating lines from allocation account lines produced incorrect non-deductible VAT amounts"
 - [#14507 [29.x]-All VAT Entries are gone through without filters with "Set G/L Account No." function.](../../../../changes/bcapps/14507.md) (code change): "Set G/L Account No. action on the VAT Entries page now correctly processes"
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14579.md) (code change): "non-deductible VAT amounts when Prices Including VAT is enabled"
+- [#15116 [MAIN]-Bug 662786 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../changes/bcapps/15116.md) (code change): "Calculate and Post VAT Settlement report now updates analysis views set to Update on Posting"
+- [#15176 SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections](../../../../changes/bcapps/15176.md) (code change): "VAT totals for documents without VAT entries, ensures G/L account lines export with their own accounts"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "ES Excluded from Calculation functionality is merged into W1"
 - [#9260 Bug 637507: [master] [Report 743 VAT Reconciliation Report] Incorrect VAT Base and Amount when using Non-Deductible VAT](../../../../changes/bcapps/9260.md) (code change): "VAT Reconciliation Report now includes a configurable option to report either the total VAT amount"
 - [#9340 [main][Gen. Jnl.-Post Line]` Add var NextVATEntryNo to OnAfterGLFinishPosting in Code](../../../../changes/bcapps/9340.md) (code change): "OnAfterGLFinishPosting now exposes NextVATEntryNo as a var parameter"

@@ -1,0 +1,372 @@
+{
+  "video_id": "eM4RyUT6DjE",
+  "item_id": "video/yt-hougaard/eM4RyUT6DjE",
+  "title": "Introducing Magic Notes for Business Central",
+  "duration_s": 915,
+  "systems": [
+    "sales",
+    "crm",
+    "reporting"
+  ],
+  "topics": [
+    "notes",
+    "mentions",
+    "links",
+    "formatting",
+    "markdown",
+    "calculations",
+    "ai-tagging",
+    "templates",
+    "search",
+    "extensibility"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction and use case overview",
+      "t_start": 0,
+      "t_end": 54.5
+    },
+    {
+      "title": "Notes flowing across quote to order to invoice",
+      "t_start": 54.5,
+      "t_end": 145.1
+    },
+    {
+      "title": "Note formatting and basic editing",
+      "t_start": 145.1,
+      "t_end": 261.3
+    },
+    {
+      "title": "Advanced features: mentions, links, and commands",
+      "t_start": 261.3,
+      "t_end": 500.5
+    },
+    {
+      "title": "Calculations and real-time formula evaluation",
+      "t_start": 500.5,
+      "t_end": 612
+    },
+    {
+      "title": "AI-powered tagging and integration with other apps",
+      "t_start": 612,
+      "t_end": 711.5
+    },
+    {
+      "title": "Templates and global note search",
+      "t_start": 711.5,
+      "t_end": 802.1
+    },
+    {
+      "title": "Extensibility and availability",
+      "t_start": 802.1,
+      "t_end": 915
+    }
+  ],
+  "features": [
+    {
+      "name": "Magic Notes app",
+      "description": "An app that adds a note box throughout Business Central allowing users to write formatted notes on various documents, customers, and entities with cross-document awareness.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1.1,
+      "t_end": 911.8,
+      "is_demoed": true,
+      "caveats": [
+        "available in sandbox for free trial",
+        "production requires purchase"
+      ],
+      "tags": [
+        "notes",
+        "app",
+        "app-source",
+        "formatting"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "Note flow awareness",
+      "description": "Magic Notes automatically tracks notes across related documents, such as carrying notes from a quote to an order and then to a posted invoice.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 93.4,
+      "t_end": 162.1,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "flow-awareness",
+        "document-tracking",
+        "quote-to-order"
+      ],
+      "system": "sales"
+    },
+    {
+      "name": "Rich text formatting",
+      "description": "Notes support bold, italic, strikethrough, markdown syntax, headers, bullet lists, numbered lists, block quotes, and horizontal separators.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 179.1,
+      "t_end": 337.7,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "formatting",
+        "markdown",
+        "rich-text",
+        "keyboard-shortcuts"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "Mention people with @ sign",
+      "description": "Users can type the @ sign to mention people, which creates a link and shows related contacts, salespeople, and users from the system.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 65.1,
+      "t_end": 418.1,
+      "is_demoed": true,
+      "caveats": [
+        "mentions are discovered through customer contacts, salespeople, and internal users"
+      ],
+      "tags": [
+        "mentions",
+        "people",
+        "links",
+        "contacts"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Reference entities with # hashtag",
+      "description": "Users can use the hashtag symbol to reference Business Central entities and documents, creating links that maintain bidirectional awareness.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 432.3,
+      "t_end": 468.1,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "entity-links",
+        "hashtag",
+        "references"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "Slash command access",
+      "description": "Users can type a slash to access commands that show contacts, salespeople, and open documents for quick reference within notes.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 471.3,
+      "t_end": 526.7,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "commands",
+        "slash-command",
+        "quick-access"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "In-note calculations",
+      "description": "Users can type an equal sign to perform calculations and reference Business Central record fields using dot notation, with results updating in real time.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 538.1,
+      "t_end": 612,
+      "is_demoed": true,
+      "caveats": [
+        "formulas are evaluated dynamically",
+        "supports record field access via dot notation"
+      ],
+      "tags": [
+        "calculations",
+        "formulas",
+        "real-time",
+        "field-access"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "AI-powered tagging",
+      "description": "An optional AI level beyond generic tagging that can automatically detect and tag content related to specific domains like CRM within notes.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 648.9,
+      "t_end": 700,
+      "is_demoed": false,
+      "caveats": [
+        "requires opt-in",
+        "depends on external app configuration"
+      ],
+      "tags": [
+        "ai",
+        "tagging",
+        "automation"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Integration with Better CRM app",
+      "description": "The Better CRM app uses Magic Notes AI functionality to detect CRM-related content in notes and automatically update the CRM system.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 675.1,
+      "t_end": 711.5,
+      "is_demoed": false,
+      "caveats": [
+        "requires the Better CRM app"
+      ],
+      "tags": [
+        "crm",
+        "integration",
+        "third-party",
+        "ai"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Note templates",
+      "description": "Users can create and save note templates with standard content and checklists that can be reused when creating new notes on entities.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 725.2,
+      "t_end": 802.1,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "templates",
+        "reusable",
+        "standardization"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "Global note search",
+      "description": "Users can search across all notes in the system using the search function, filtering by content and location, with ability to jump to referenced documents.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 802.1,
+      "t_end": 862.1,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "search",
+        "global-search",
+        "discovery"
+      ],
+      "system": "reporting"
+    },
+    {
+      "name": "App extensibility with locators",
+      "description": "Developers can extend Magic Notes to any custom table or entity by adding locators that specify how to extract relevant information from notes.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 867.7,
+      "t_end": 895.9,
+      "is_demoed": false,
+      "caveats": [
+        "requires developer implementation",
+        "requires locator configuration"
+      ],
+      "tags": [
+        "extensibility",
+        "custom-tables",
+        "developer",
+        "locators"
+      ],
+      "system": "development"
+    }
+  ],
+  "objects": [],
+  "presenters": [
+    {
+      "name": "Erik",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 1.1,
+      "text": "Magic The magic apps are a series of of apps that just adds a little bit of magic to to your daily work in",
+      "why_it_matters": "Establishes the purpose of the Magic Notes app as adding utility to daily workflows",
+      "check": "exact"
+    },
+    {
+      "t": 104.8,
+      "text": "Magic Notes knows how things are flowing inside Business Central. They know that, hang on, we we were on a quote, now we're an",
+      "why_it_matters": "Demonstrates the key differentiator of Magic Notes - understanding document relationships and carrying notes across the workflow",
+      "check": "exact"
+    },
+    {
+      "t": 221.6,
+      "text": "you have a nice way of uh actually just typing text instead of raw text. You can you can format it to look very",
+      "why_it_matters": "Explains the formatting capabilities that make notes more readable and professional",
+      "check": "exact"
+    },
+    {
+      "t": 538.1,
+      "text": "So we can hit a uh an equal. An equal means that now we can do calculations.",
+      "why_it_matters": "Shows how in-note calculations are started with the equal sign.",
+      "check": "exact"
+    },
+    {
+      "t": 675.1,
+      "text": "There's an extra level if if you allow it to use AI where it can it can it can look at many different things",
+      "why_it_matters": "Indicates the optional AI-powered tagging layer that enables third-party apps to automatically extract information",
+      "check": "exact"
+    },
+    {
+      "t": 685.5,
+      "text": "better CRM app uh which has instructions to locate anything that is CRM related in notes",
+      "why_it_matters": "Shows another app using Magic Notes AI tagging to update CRM data.",
+      "check": "exact"
+    },
+    {
+      "t": 895.9,
+      "text": "This app is available in the App Source. You can try it out for free in a sandbox. Everything works in the sandbox",
+      "why_it_matters": "Confirms the app is released and available, with free sandbox access for trials before production purchase",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [],
+  "checks": {
+    "quotes_kept": 6,
+    "quotes_dropped": 0,
+    "evidence_verified": 0,
+    "evidence_unverified": 12
+  },
+  "windows": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.028076999999999998
+    }
+  ]
+}

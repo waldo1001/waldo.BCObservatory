@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:18.356Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0bf66e6367513b503dc27c8d84875ac6cb244817
@@ -44,6 +44,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/275
     - change/bcquality/174
     - change/bcquality/153
@@ -105,6 +106,7 @@ See sample: [`boolean-operators-do-not-short-circuit.bad.al`](https://github.com
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call](../../../../changes/bcquality/275.md), 2026-11-18
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md), 2026-09-09
 - [#153 Promote knowledge for Microsoft-owned review skills](../../../../changes/bcquality/153.md), 2026-09-03

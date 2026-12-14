@@ -2,7 +2,7 @@
 id: source/yt-hougaard
 type: source
 title: Erik Hougaard
-summary: "Erik Hougaard (MVP): 26 videos in the knowledge base, 2026-09-21 to 2026-12-07, mostly about development, reporting, administration."
+summary: "Erik Hougaard (MVP): 27 videos in the knowledge base, 2026-09-21 to 2026-12-13, mostly about development, reporting, sales."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T00:12:59.335Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c33f863261d54ba519fd3e21639fcd4ef09189c812a7e3b35fa38187f266822c
+  input_hash: 0a72197d832d9c4def356e7b71a56314a3584a0cce4d562f330550203820e924
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
@@ -61,6 +61,7 @@ links:
     - video/CBRjbRd7uLM
     - video/gGgIx5EOXTE
     - video/FzsedSHN6iA
+    - video/eM4RyUT6DjE
   posts: []
   guidelines: []
 source_id: yt-hougaard
@@ -69,16 +70,16 @@ url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
 author: Erik Hougaard
 mvp: true
 full_text: false
-item_count: 26
+item_count: 27
 footprint:
   systems:
     - id: development
       weight: 10
     - id: reporting
       weight: 10
-    - id: administration
-      weight: 2
     - id: sales
+      weight: 3
+    - id: administration
       weight: 2
     - id: finance
       weight: 1
@@ -138,12 +139,12 @@ footprint:
     - id: feature/573336
       weight: 1
 first_item: "2026-09-21"
-last_item: "2026-12-07"
+last_item: "2026-12-13"
 ---
 
 # Erik Hougaard
 
-> Erik Hougaard (MVP): 26 videos in the knowledge base, 2026-09-21 to 2026-12-07, mostly about development, reporting, administration.
+> Erik Hougaard (MVP): 27 videos in the knowledge base, 2026-09-21 to 2026-12-13, mostly about development, reporting, sales.
 
 [https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw](https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw) · channel · tier community
 
@@ -153,8 +154,8 @@ last_item: "2026-12-07"
 |---|---|---|
 | development (10) | advanced spreadsheets (6) | page Customer (2) |
 | reporting (10) | al development (4) | table Customer (2) |
-| administration (2) | data visualization (4) | table customer ledger entries (2) |
-| sales (2) | live data (4) | table customer table (2) |
+| sales (3) | data visualization (4) | table customer ledger entries (2) |
+| administration (2) | live data (4) | table customer table (2) |
 | finance (1) | ai agent (3) | codeunit A_FirePistol (1) |
 | integration (1) | excel integration (3) | codeunit Azure blob storage code units (1) |
 |  | slicers (3) | codeunit caption code unit (1) |
@@ -169,7 +170,7 @@ last_item: "2026-12-07"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************** 14
-- 2026-Q4: ************ 12
+- 2026-Q4: ************* 13
 
 ## Roadmap features it demonstrates
 
@@ -179,6 +180,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [Introducing Magic Notes for Business Central](../videos/eM4RyUT6DjE.md) (2026-12-13)
 - [What happens if you install all the apps in Business Central?](../videos/FzsedSHN6iA.md) (2026-12-07)
 - [How I reduced my on-prem pipeline from 138 to 17 builds of Business Central](../videos/gGgIx5EOXTE.md) (2026-11-30)
 - [Building the World's Best ControlAddIn for AL code in Business Central](../videos/CBRjbRd7uLM.md) (2026-11-23)
@@ -198,6 +200,5 @@ Items per quarter, oldest first:
 - [Add a live Chart of your Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/iqyfWujhfnE.md) (2026-09-21)
 - [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../videos/eDi32pS8eMo.md) (2026-09-21)
 - [Edit Sales Orders in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/crDXSPsoIQ8.md) (2026-09-21)
-- [Make your KPIs look sharp and dazzling in Business Central (Advanced Spreadsheets and Reporting)](../videos/cV_5MGGdGtQ.md) (2026-09-21)
 
 Source: videos of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

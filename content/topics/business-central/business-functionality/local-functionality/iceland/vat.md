@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:58.682Z"
   flags: []
 generated:
-  at: "2026-10-28T11:04:14.111Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,6 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/11849
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -91,5 +93,11 @@ Start with the document printing page if your question is about how invoices, cr
 
 - [Print VAT Summary Information on Documents in Iceland](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Iceland/how-to-print-vat-summary-information-on-documents): Learn how to show VAT summary information on supported purchase and blanket sales order reports with the Icelandic IS Core app in Business Central.
 - [Special Data Output and Reports for the Icelandic Tax Authority](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Iceland/special-data-output-and-reports-for-the-tax-authority): Learn how to prepare Icelandic tax reporting data in Business Central by mapping IRS numbers to posting accounts and reviewing account balances.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#11849 [Master] - Slice 611452: [AT][IC][RegF] Enable Danish SAF-T to be used in Austria and Iceland](../../../../../changes/bcapps/11849.md) (code change): "Enable Danish SAF-T to be used in Austria and Iceland"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

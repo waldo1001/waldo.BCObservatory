@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 997f4dcd7ce6c25e005adb3c3e83916cf50ce974
@@ -40,6 +40,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/298
     - change/bcquality/233
     - change/bcquality/228
@@ -305,6 +306,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
 - [#233 knowledge(web-services): describe API objects intended for MCP tools](../../../../changes/bcquality/233.md), 2026-11-04
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md), 2026-10-20

@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T00:59:05.861Z"
+  at: "2026-12-14T00:35:56.580Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3d0e9e3c306c8ac7727b8273872419b1b4fd4a9759bcd4c271c4d18c0a8a32fc
+  input_hash: 33b36578dbf6392e04558d3b3475396952cd6e830b9e58613d1e32b7e0b15cab
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/US/IRSForms/app/src/Interface/IRS1099IRISTransmission.Interface.al
@@ -40,6 +40,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15106
 object_type: interface
 object_id: null
 name: IRS 1099 IRIS Transmission
@@ -85,6 +87,10 @@ An object of the [US localization](../../localizations/us.md), not part of W1.
 - `CheckReplacementTransmission(var Transmission: Record "Transmission IRIS")`: Checks if the replacement transmission is ready to be submitted to the IRS.
 - `CheckCorrectionTransmission(var Transmission: Record "Transmission IRIS")`: Checks if the correction transmission is ready to be submitted to the IRS.
 - `CheckDataToReport(var Transmission: Record "Transmission IRIS")`: Checks if the data that is submitted to the IRS is correct and complete according to IRIS documentation.
+
+## Recent changes
+
+- 2026-12-10 [#15106 Fix IRS 1099 filing recovery, reporting amounts and vendor overview](../../changes/bcapps/15106.md) (main, BC30, fix)
 
 ## Across versions
 

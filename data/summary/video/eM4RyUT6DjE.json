@@ -1,0 +1,28 @@
+{
+  "video_id": "eM4RyUT6DjE",
+  "item_id": "video/yt-hougaard/eM4RyUT6DjE",
+  "summary": "Magic Notes is an AppSource app that adds formatted notes across Business Central. Notes follow documents from quote to order to posted invoice and support @ mentions, # references, / commands, = calculations on record fields, checklists, templates, optional AI tagging and global search. Erik demos it in a sandbox.",
+  "overview": "Erik Hougaard introduces Magic Notes, an app that adds a note box throughout Business Central. Notes support formatting and markdown, and they stay aware of related documents. A note written on a quote carries through to the order and the posted invoice.\n\nThe video shows mentions, links, slash commands, calculations that update in real time, templates and global note search. It also covers an optional AI tagging level, the Better CRM app that uses it, and how developers can extend notes to custom tables with locators. The app can be tried free in a sandbox, and production use requires purchase.",
+  "key_points": [
+    "Notes carry across related documents, for example from quote to order to posted invoice.",
+    "Formatting covers bold, italic, strikethrough, markdown, headers, bullet and numbered lists, block quotes and separators.",
+    "Type @ to mention contacts, salespeople and users. Type # to reference entities and documents with bidirectional links. Type / for commands that show contacts, salespeople and open documents.",
+    "Type = to calculate or read record fields with dot notation. Results update in real time.",
+    "AI tagging is optional and requires opt-in. The Better CRM app uses it to detect CRM content in notes and update the CRM.",
+    "Templates can be saved and reused. Global search finds notes by content and location and can jump to the referenced document.",
+    "Developers can extend notes to custom tables by adding locators. The app is on AppSource, free to try in a sandbox, and production requires purchase."
+  ],
+  "audience": [
+    "functional consultant",
+    "developer",
+    "end user",
+    "decision maker"
+  ],
+  "extraction_hash": "7b00b126322b49ba6b97b95947c6f61cd7c2c55557b3676252ce6cb30afcca2e",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.01933
+  }
+}

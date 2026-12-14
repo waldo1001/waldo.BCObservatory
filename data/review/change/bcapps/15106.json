@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15106",
+  "input_hash": "ada681a32dd669b73159e638f4bcc8c4129861939877d82009ed4d3b7e85f9e2",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-14T00:42:51.791Z",
+  "issues": [
+    "Summary and key points match the description: filing recovery reconciliation, preserving amounts when vendor setup is propagated, vendor overview improvements and automatic calculation.",
+    "Key points leave out the vendor overview filtering, but nothing in them is wrong.",
+    "Flags are reasonable: a fix with a behaviour change and no breaking change."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.049024,
+    "changes_in_call": 2
+  }
+}

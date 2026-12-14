@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.732Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -365,7 +365,6 @@ links:
     - video/bHXEbtsx0JY
     - video/i-MTLNYwA9o
     - video/JBGuaqk5nXk
-    - video/JoGW2xlIq0I
     - video/kD8kX14VVZE
     - video/lqVWc-Yuots
     - video/MaMwHvimNTY
@@ -396,7 +395,7 @@ children:
 coverage:
   learn: 37
   code: 64
-  video: 16
+  video: 15
   blog: 0
   guideline: 0
 bc_forms:
@@ -527,7 +526,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Sustainability Copilot (2025 release wave 2)](../../../videos/bHXEbtsx0JY.md) (video): "Calculate CO2 in Sustainability Journal; Emission Factor Lookup"
 - [What's New in Sustainability: Track Your Energy Consumption (2025 release wave 2)](../../../videos/i-MTLNYwA9o.md) (video): "Track Your Energy Consumption emissions reporting energy sources kilowatt hours"
 - [What's New: Copilot for Sustainability (2025 release wave 1)](../../../videos/JBGuaqk5nXk.md) (video): "Calculate CO2 copilot action; Emission factor file uploads"
-- [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../videos/JoGW2xlIq0I.md) (video): "emissions tracking; sustainability setup; Sustainability Value Entry"
 - [What's New in Sustainability: Reporting for CBAM and EPR](../../../videos/kD8kX14VVZE.md) (video): "Reporting for CBAM and EPR carbon pricing emissions tracking compliance reporting"
 - [What's New: Sustainability (2026 release wave 1)](../../../videos/lqVWc-Yuots.md) (video): "ESG-reporting carbon-footprint sustainability-apis csrd-compliance carbon-costing item-tracking value-chain"
 - [What's New: Water and Waste Management (2025 release wave 1)](../../../videos/MaMwHvimNTY.md) (video): "Water and waste management; sustainability ledger; emissions tracking"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -72,10 +72,10 @@ links:
     - topic/dev-itpro/integration/integrating-business-central-with-office
     - topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-teams/tabs
   localizations: []
-  videos:
-    - video/_OClSlushOU
+  videos: []
   posts:
     - post/yzhums-com/70836
+    - post/yzhums-com/72611
   guidelines: []
 learn_toc_path:
   - Integration
@@ -88,8 +88,8 @@ children:
 coverage:
   learn: 6
   code: 0
-  video: 1
-  blog: 1
+  video: 0
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 046db4ac1675927d209c40e73faacdc542a406d6ea64db390f462ed3136a9f27
@@ -138,6 +138,6 @@ Two pages support the work. The session and environment page shows how to use AL
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: Set up access to Business Central with Microsoft 365 licenses within BC (Not in Admin Center)](../../../../posts/yzhums-com/70836.md) (community post): "Microsoft 365 licensed users can view Business Central data in Teams without a Business Central license"
-- [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../../videos/_OClSlushOU.md) (video): "Business Central records in Teams chat links; Sales order modification"
+- [Business Central 2026 release wave 1 (BC28): Copy contacts from BC to Microsoft 365 (Outlook & Teams)](../../../../posts/yzhums-com/72611.md) (community post): "copy contacts from BC to Microsoft 365 Outlook and Teams"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

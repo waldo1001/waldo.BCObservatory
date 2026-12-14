@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:11.251Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8ab044ab40bdee59a62b4204ca408bc933ec14df
@@ -47,6 +47,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/273
     - change/bcquality/225
     - change/bcquality/216
@@ -261,6 +262,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../changes/bcquality/273.md), 2026-11-13
 - [#225 Performance and style knowledge: compute Role Center headlines in the background; build client links with GetUrl](../../../../changes/bcquality/225.md), 2026-10-19
 - [#216 knowledge(style): a new procedure that changes the page's current record should take it as var Record](../../../../changes/bcquality/216.md), 2026-10-05

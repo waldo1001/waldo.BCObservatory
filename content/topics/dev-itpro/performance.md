@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -84,6 +84,7 @@ links:
     - video/snVsG69X-kw
     - video/XcQFvNnKpxk
   posts:
+    - post/aardvarklabs-blog/4257
     - post/demiliani-com/13096
     - post/demiliani-com/13254
     - post/demiliani-com/13369
@@ -97,8 +98,6 @@ links:
   guidelines: []
   changes:
     - change/al-go/2444
-    - change/bcapps/13952
-    - change/bcapps/13953
 learn_toc_path:
   - Performance
 toc_file: dev-itpro/TOC.md
@@ -108,7 +107,7 @@ coverage:
   learn: 7
   code: 0
   video: 3
-  blog: 10
+  blog: 11
   guideline: 0
 bc_forms: []
 member_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -138,8 +137,7 @@ Path: Performance · tier official · system platform · no narrative yet
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#2444 Implement retry logic for GitHub App token requests to handle transient errors](../../changes/al-go/2444.md) (code change): "Implement retry logic for GitHub App token requests to handle transient errors"
-- [#13952 Add key on Email Message Attachment Data to speed up email deletion](../../changes/bcapps/13952.md) (code change): "database key is added on the Data field to significantly improve performance"
-- [#13953 Add key on Email Message Attachment Data to speed up email deletion (backport to releases/29.x)](../../changes/bcapps/13953.md) (code change): "Speeds up email deletion on large tenants"
+- [Business Central’s New Match Production Configuration Feature Explained](../../posts/aardvarklabs-blog/4257.md) (community post): "enabling more realistic performance testing and load validation"
 - [Dynamics 365 Business Central UI performance: what about the browser and the local machine?](../../posts/demiliani-com/13096.md) (community post): "Business Central UI performance depends on network latency, browser capabilities, and local machine hardware"
 - [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "Understanding wait categories helps identify performance bottlenecks like CPU pressure, lock contention, or I/O delays"
 - [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../posts/demiliani-com/13369.md) (community post): "These metrics help diagnose whether slow page performance is caused by client infrastructure issues"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:22.410Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,6 +56,8 @@ links:
     - post/yzhums-com/61561
     - post/yzhums-com/63736
   guidelines: []
+  changes:
+    - change/bcquality/198
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -104,10 +106,11 @@ Start with the creation page if you need to define a field, then read the two ov
 - [FlowFields overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-flowfields): Learn how FlowFields in Business Central enhance performance by dynamically calculating data at runtime. Discover types, examples, and optimization tips.
 - [FlowFilters overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-flowfilter-overview): Learn about how FlowFilters in Business Central sum and filter data.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "FlowField versus stored totals"
 - [FlowFields with same filters and table in a single OUTER APPLY](../../../../../posts/duiliotacconi-com/1894.md) (community post): "FlowFields that use the same table and the same filters into one OUTER APPLY"
 - [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "FlowFields in Business Central are not stored in the database and must be calculated explicitly"
 - [Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)](../../../../../posts/yzhums-com/61561.md) (community post): "FlowFields defined with CalcFormula show totals"

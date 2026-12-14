@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:30.889Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ba7e6ecccc4251d1b718d9c31890291180305c41
@@ -43,6 +43,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/177
     - change/bcquality/179
     - change/bcquality/172
@@ -241,6 +242,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#177 Add retention policy knowledge to the privacy domain](../../../../changes/bcquality/177.md), 2026-10-05
 - [#179 Add bounded knowledge retrieval](../../../../changes/bcquality/179.md), 2026-09-11
 - [#172 Support standalone runners and complete app-folder reviews](../../../../changes/bcquality/172.md), 2026-09-09

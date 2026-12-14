@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,7 +91,6 @@ links:
   localizations: []
   videos:
     - video/KYsrBoHVA70
-    - video/W2yhU8eXT5w
   posts: []
   guidelines: []
 learn_toc_path:
@@ -105,7 +104,7 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -155,6 +154,5 @@ Start with the overview and strategy pages to decide on an approach. Then read t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities (2023)](../../../../../videos/KYsrBoHVA70.md) (video): "Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities"
-- [What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)](../../../../../videos/W2yhU8eXT5w.md) (video): "Worksheet pages on mobile phones; Native barcode scanning on SaaS; Camera barcode scanning"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-10-06T14:23:56.689Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -304,7 +304,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Value Chain Automation with Production Orders (2025 release wave 1)](../../../../videos/6d6iajwQQ-c.md) (video): "value chain tracking; sustainability value entries; production orders; emissions"
 - [What's New: Value Chain Automation with Transfer Orders (2025 release wave 1)](../../../../videos/bnqxycPzbeI.md) (video): "Value Chain Automation with Transfer Orders; value chain; sustainability value entries"
 - [Dynamics 365 Business Central 2025 Release Wave 1 Release Highlights](../../../../videos/D2KPQEbO40Q.md) (video): "Scope 3 emissions; carbon dioxide; sustainability reporting; Scope 3 Value Chain"
-- [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../../videos/JoGW2xlIq0I.md) (video): "Value Chain Automation with Assembly Orders; value chain automation; scope 3 emissions"
+- [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../../videos/JoGW2xlIq0I.md) (video): "value chain automation; scope 3 emissions; carbon equivalent; sustainability value entry"
 - [What's New in Sustainability: Value Chain with Item Charges (2025 release wave 2)](../../../../videos/lcy36b9GS38.md) (video): "Value Chain with Item Charges scope three emissions carbon footprint value chain automation"
 - [What's New in Sustainability: Value Chain in Projects (2025 release wave 2)](../../../../videos/Sc8eGyMkBTA.md) (video): "Value Chain Automation in Projects; Scope Three Coverage via Value Chain"
 

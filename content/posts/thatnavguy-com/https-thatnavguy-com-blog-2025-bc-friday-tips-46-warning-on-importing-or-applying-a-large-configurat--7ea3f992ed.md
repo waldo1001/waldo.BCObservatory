@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:59:23.060Z"
   flags: []
 generated:
-  at: "2026-11-13T00:13:31.718Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -85,7 +85,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-13T00:55:28.606Z"
+  probed_at: "2026-12-14T00:39:10.678Z"
 ---
 
 # BC Friday Tips #46 Warning on Importing or Applying a Large Configuration Package

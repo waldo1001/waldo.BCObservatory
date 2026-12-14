@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:21:14.810Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2b92bb8230655c04c062129244beaf8abf247743
@@ -38,6 +38,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/179
     - change/bcquality/172
     - change/bcquality/108
@@ -205,6 +206,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#179 Add bounded knowledge retrieval](../../../../changes/bcquality/179.md), 2026-09-11
 - [#172 Support standalone runners and complete app-folder reviews](../../../../changes/bcquality/172.md), 2026-09-09
 - [#108 Complete AL review knowledge readiness](../../../../changes/bcquality/108.md), 2026-07-15

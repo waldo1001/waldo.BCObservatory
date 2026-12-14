@@ -1,0 +1,646 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 314,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/314",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-10T13:03:12Z",
+  "merge_commit_sha": "caa0c5638310709f993d1da9c107960c30e2414c",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Measure and improve how agents discover knowledge (ADO 663696)",
+  "body_hash": "c74e11d33bbedcd9bda5fe07c6ff369f336e8365e36592514d69eb281eae9da7",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": ".github/workflows/review-fixtures.yml",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "community/skills/review/al-agents-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "community/skills/review/al-copilot-review.md",
+      "status": "modified",
+      "additions": 87,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "docs/customizing-bcquality.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "evaluation/README.md",
+      "status": "modified",
+      "additions": 128,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "evaluation/discovery/questions.json",
+      "status": "added",
+      "additions": 275,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/manufacturing/carry-production-order-fields-to-output-and-consumption-journal-lines.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/warehouse/warehouse-requests-decide-which-source-documents-reach-warehouse-documents.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/warehouse/warehouse-shipment-and-receipt-posting-commits-per-source-document.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/xmlport/xmlport-run-import-argument-must-match-direction.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/knowledge/al-knowledge.md",
+      "status": "modified",
+      "additions": 49,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-appsource-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-breaking-changes-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-data-modeling-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-e-documents-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-error-handling-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-events-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-finance-extensions-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-finance-review.md",
+      "status": "modified",
+      "additions": 87,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-interfaces-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-inventory-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-manufacturing-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-performance-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-pricing-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-privacy-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-projects-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-query-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-reporting-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-sales-purchase-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-scm-review.md",
+      "status": "modified",
+      "additions": 87,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-security-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-service-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-shopify-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-style-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-subscription-billing-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-telemetry-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-testing-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-ui-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-upgrade-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-warehouse-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-web-services-review.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-xmlport-review.md",
+      "status": "modified",
+      "additions": 83,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "schemas/discovery-trace.schema.json",
+      "status": "added",
+      "additions": 414,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "tools/Discovery-Trace.ps1",
+      "status": "added",
+      "additions": 123,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "tools/Get-KnowledgeArticles.ps1",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 1,
+      "class": "build"
+    },
+    {
+      "path": "tools/Measure-KnowledgeDiscovery.ps1",
+      "status": "added",
+      "additions": 1029,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "tools/Review-FixtureRanking.ps1",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "tools/Search-Knowledge.ps1",
+      "status": "modified",
+      "additions": 140,
+      "deletions": 4,
+      "class": "build"
+    },
+    {
+      "path": "tools/Test-KnowledgeDiscovery.ps1",
+      "status": "added",
+      "additions": 346,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "tools/Test-KnowledgeRetrieval.ps1",
+      "status": "modified",
+      "additions": 243,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "tools/Test-ReviewContract.ps1",
+      "status": "modified",
+      "additions": 94,
+      "deletions": 1,
+      "class": "build"
+    },
+    {
+      "path": "tools/Test-ReviewFixtures.ps1",
+      "status": "modified",
+      "additions": 46,
+      "deletions": 45,
+      "class": "build"
+    },
+    {
+      "path": "tools/Validate-FindingsReport.ps1",
+      "status": "modified",
+      "additions": 41,
+      "deletions": 4,
+      "class": "build"
+    }
+  ],
+  "totals": {
+    "files": 57,
+    "additions": 4794,
+    "deletions": 84,
+    "al": 42
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "community/skills/review/al-agents-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "community/skills/review/al-copilot-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/manufacturing/carry-production-order-fields-to-output-and-consumption-journal-lines.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/performance/boolean-operators-do-not-short-circuit.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/scm/transfer-item-tracking-through-source-reservation-codeunits.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/subscription-billing/carry-usage-data-values-to-contract-invoices-through-usage-data-billing.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/warehouse/warehouse-requests-decide-which-source-documents-reach-warehouse-documents.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/warehouse/warehouse-shipment-and-receipt-posting-commits-per-source-document.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/xmlport/xmlport-run-import-argument-must-match-direction.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/knowledge/al-knowledge.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-appsource-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-breaking-changes-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-data-modeling-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-e-documents-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-error-handling-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-events-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-finance-extensions-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-finance-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-interfaces-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-inventory-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-manufacturing-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-performance-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-pricing-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-privacy-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-projects-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-query-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-reporting-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-sales-purchase-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-scm-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-security-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-service-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-shopify-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-style-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-subscription-billing-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-telemetry-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-testing-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-ui-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-upgrade-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-warehouse-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-web-services-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-xmlport-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

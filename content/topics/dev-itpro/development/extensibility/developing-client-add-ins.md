@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:59.414Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,6 +43,7 @@ links:
   localizations: []
   videos:
     - video/CBRjbRd7uLM
+    - video/W2yhU8eXT5w
   posts:
     - post/aardvarklabs-blog/3680
     - post/jpearson-blog/1583
@@ -61,7 +62,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 1
+  video: 2
   blog: 6
   guideline: 0
 bc_forms: []
@@ -109,5 +110,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)](../../../../posts/yzhums-com/75073.md) (community post): "Control add-in objects can load the public signature pad JavaScript library"
 - [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](../../../../posts/yzhums-com/75704.md) (community post): "Control Add-in uses JavaScript and CSS for responsive web client rendering"
 - [Building the World's Best ControlAddIn for AL code in Business Central](../../../../videos/CBRjbRd7uLM.md) (video): "Building the World's Best ControlAddIn for AL code in Business Central"
+- [What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)](../../../../videos/W2yhU8eXT5w.md) (video): "Control Addin; control add-in API for barcode scanning; Location provider via control add-in"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

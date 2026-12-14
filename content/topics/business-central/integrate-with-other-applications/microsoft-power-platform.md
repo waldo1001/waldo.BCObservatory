@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.895Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -142,6 +142,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/13905
 learn_toc_path:
   - Integrate with other applications
   - Microsoft Power Platform
@@ -201,6 +203,12 @@ A separate page covers Power Pages on virtual tables (preview), which lets unlic
 
 - [Integrate with Microsoft Power Platform](https://learn.microsoft.com/dynamics365/business-central/powerplatform-integration-overview): Learn how to integrate Business Central with the Microsoft Power Platform
 - [Power Pages on virtual tables](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/power-pages-on-virtual-tables-overview): How-to description
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#13905 Exclude WorkIQ feature key from demo data feature enablement](../../../changes/bcapps/13905.md) (code change): "WorkIQ added to the existing ExcludeNewFeature lists in demo data"
 
 ## Business Central pages and reports
 

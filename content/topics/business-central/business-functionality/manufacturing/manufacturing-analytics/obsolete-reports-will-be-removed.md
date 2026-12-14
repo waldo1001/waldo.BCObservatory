@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.959Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -127,8 +127,6 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes:
-    - change/bcapps/13965
 learn_toc_path:
   - Business functionality
   - Manufacturing
@@ -197,12 +195,6 @@ Start with the page for the report you are using and check whether it names a re
 - [Work Center List Report in Business Central](https://learn.microsoft.com/dynamics365/business-central/reports/report-99000759): Get a list of work center setup in your company, which can help you manage and schedule production activities efficiently.
 - [Work Center Load Report in Business Central](https://learn.microsoft.com/dynamics365/business-central/reports/report-99000783): Analyze the load on a work center over specified periods, comparing allocated production order time with effective capacity in Business Central.
 - [Work Center Load/Bar Report in Business Central](https://learn.microsoft.com/dynamics365/business-central/reports/report-99000785): Get a list of work centers that are overloaded according to the plan, with bars showing the load compared with effective capacity in Business Central.
-
-## Videos, posts and code changes
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [#13965 Bug 658846: [29.x]Partner feedback: Mark "Custom Report Layouts" page caption with '(Obsoleted)' and also add a notification OnOpen](../../../../../changes/bcapps/13965.md) (code change): "Custom Report Layouts page caption now includes an '(Obsoleted)' marker"
 
 ## Business Central pages and reports
 

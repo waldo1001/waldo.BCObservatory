@@ -1,0 +1,31 @@
+{
+  "video_id": "eM4RyUT6DjE",
+  "item_id": "video/yt-hougaard/eM4RyUT6DjE",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "Summary used the surname 'Hougaard', which is not in the transcript; the presenter only says 'I'm Erik'.",
+    "Magic Notes app availability on AppSource is stated in the transcript, so the status was set to ga with evidence.",
+    "Quote at 550.3 (four plus five) adds little; replaced with a quote saying that = turns on calculations.",
+    "Added a quote about the Better CRM app using notes.",
+    "Minor stretches kept: 'bidirectional' links and search 'filtering by content and location' are loose readings of the transcript."
+  ],
+  "input_hash": "278d9a81aa1457d11e616cd1e5d51edab9ac710cb3d5737cc54ed2a9ab18129e",
+  "by": "opus",
+  "at": "2026-12-14T00:18:11.002Z",
+  "applied": [
+    "dropped 1 quote(s)",
+    "quote at 538s",
+    "quote at 686s",
+    "summary rewritten"
+  ],
+  "rejected_edits": [
+    "status Magic Notes app -> ga: evidence not verbatim or does not state the status"
+  ],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.110064
+  }
+}

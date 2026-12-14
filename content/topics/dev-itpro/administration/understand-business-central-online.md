@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -158,6 +158,7 @@ links:
     - video/-uAvdZAWWwI
     - video/9PWBpwv4LhQ
     - video/n9HaH2dZUaU
+    - video/qTZ3g75n9lk
     - video/qwEnuR0vgYo
   posts:
     - post/demiliani-com/12734
@@ -178,7 +179,7 @@ children:
 coverage:
   learn: 16
   code: 7
-  video: 4
+  video: 5
   blog: 7
   guideline: 0
 bc_forms:
@@ -300,6 +301,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers between Entra tenants; Transfer scheduling; Pending transfer cancellation"
 - [What's New: Resource Governance for Business Central Online (2023 release wave 2)](../../../videos/9PWBpwv4LhQ.md) (video): "What's New: Resource Governance for Business Central Online"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
+- [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../../videos/qTZ3g75n9lk.md) (video): "cloud infrastructure; azure regions; data centers; availability zones; security"
 - [Business Central 29.0 Is GA: New Environment](../../../videos/qwEnuR0vgYo.md) (video): "Version 29.0 General Availability; Environment Creation Wizard; Localization Selection in Environment Setup"
 
 ## Business Central pages and reports

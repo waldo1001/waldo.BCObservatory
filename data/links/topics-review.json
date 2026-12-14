@@ -565,34 +565,58 @@
       }
     },
     "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work": {
-      "post/thinkaboutit-be/7503@7fadb61334b26540": {
+      "post/thinkaboutit-be/7537@4da3a4a84c326cd9": {
         "verdict": "drop",
-        "reason": "Analysis Mode is documented more exactly by the sibling 'Ad-hoc data analysis' section.",
-        "at": "2026-11-30T15:05:37.706Z",
+        "reason": "Analysis Mode on list pages is documented more exactly by the sibling Ad-hoc data analysis section.",
+        "at": "2026-12-14T00:42:26.244Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7537@226b250e383f3a23": {
-        "verdict": "drop",
-        "reason": "Its subject is using Analysis Mode instead of reports, which the sibling 'Ad-hoc data analysis' section documents.",
-        "at": "2026-11-30T15:05:37.706Z",
-        "v": 2
-      },
-      "post/yzhums-com/76763@364a862f2a91ff4e": {
+      "post/yzhums-com/69812@a779d449d46471c8": {
         "verdict": "keep",
-        "reason": "Copying a report layout on the Report Layouts page is part of managing report layouts in daily report use.",
-        "at": "2026-11-30T15:05:37.706Z",
+        "reason": "Opening Excel-layout report output in Excel for the web is part of running and viewing reports day to day.",
+        "at": "2026-12-14T00:42:26.244Z",
+        "v": 2
+      },
+      "post/yzhums-com/72933@aa0c90d14bf3ae5d": {
+        "verdict": "keep",
+        "reason": "Layout status decides which layouts users can pick on report request pages, which ties into managing report layouts.",
+        "at": "2026-12-14T00:42:26.244Z",
+        "v": 2
+      },
+      "post/yzhums-com/76763@a33ffb0a0554ffe3": {
+        "verdict": "keep",
+        "reason": "Copying a layout on the Report Layouts page is part of the report layout management covered in this section.",
+        "at": "2026-12-14T00:42:26.244Z",
         "v": 2
       },
       "video/1QuV_vkbNVU@ce1e13fa9f797eda": {
         "verdict": "drop",
-        "reason": "It covers a separate spreadsheet tool, not running or using Business Central reports.",
-        "at": "2026-11-30T15:05:37.706Z",
+        "reason": "Spreadsheets for Business Central is a separate feature, not running or using reports.",
+        "at": "2026-12-14T00:42:26.244Z",
+        "v": 2
+      },
+      "video/F_pssS0FtUc@84ca3bd20d9a156f": {
+        "verdict": "drop",
+        "reason": "Telemetry and usage analytics for go-lives are not about using reports in daily work.",
+        "at": "2026-12-14T00:42:26.244Z",
+        "v": 2
+      },
+      "video/fy96_jdL1PQ@a2022fbdd193eb3d": {
+        "verdict": "keep",
+        "reason": "A broad reporting overview that includes report objects with multiple Word, Excel and RDLC layouts, which this section covers.",
+        "at": "2026-12-14T00:42:26.244Z",
+        "v": 2
+      },
+      "video/yXz3ZlSioWQ@9108fb3336e23fbf": {
+        "verdict": "keep",
+        "reason": "Report Explorer, opening reports and teaching tips on request pages are about finding and running reports day to day.",
+        "at": "2026-12-14T00:42:26.244Z",
         "v": 2
       },
       "video/z7UTBiCNOo8@4dd7107140d29097": {
-        "verdict": "keep",
-        "reason": "Using and customizing Excel layouts for reports, with slicer filtering, relates to working with reports in daily use.",
-        "at": "2026-11-30T15:05:37.706Z",
+        "verdict": "drop",
+        "reason": "Built-in Excel reports such as the trial balance are documented more exactly by the sibling Built-in reports section.",
+        "at": "2026-12-14T00:42:26.244Z",
         "v": 2
       }
     },
@@ -669,76 +693,64 @@
       }
     },
     "topic/business-central/business-functionality/design-details/design-details-item-tracking": {
-      "post/yzhums-com/67269@145a4d16c80564d1": {
+      "post/yzhums-com/67269@fc8078987236e21d": {
         "verdict": "keep",
-        "reason": "Covers Item Tracking Code options that create lot/serial information cards on posting, which is core item tracking behavior.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "Covers Item Tracking Code options that create Lot/Serial No. Information cards on posting, which is core item tracking.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "post/yzhums-com/68786@4249c818f56e828a": {
+      "post/yzhums-com/68786@820f0e177335a345": {
         "verdict": "keep",
-        "reason": "Covers recording extra information against serial and lot numbers through the item tracking information and comments pages.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "Covers recording comments on lot/serial number information, part of item tracking.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "post/yzhums-com/72006@35b5d17b79026dfe": {
+      "post/yzhums-com/70952@3c2af3af86435339": {
+        "verdict": "drop",
+        "reason": "About pictures on item variants, which has nothing to do with item tracking.",
+        "at": "2026-12-14T00:42:24.033Z",
+        "v": 2
+      },
+      "post/yzhums-com/70986@125813a14ec64d7b": {
+        "verdict": "drop",
+        "reason": "About item attributes on variants, which the item tracking section doesn't document.",
+        "at": "2026-12-14T00:42:24.033Z",
+        "v": 2
+      },
+      "post/yzhums-com/72006@a252814cdbbccaaa": {
         "verdict": "keep",
-        "reason": "Part of it explains how output journal lines follow serial vs. lot tracking, which is item tracking behavior.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "Includes how Explode Routing in the output journal now follows serial and lot tracking.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "post/yzhums-com/73895@136bf0dcdd6f0ea1": {
+      "post/yzhums-com/73895@03f8ef2c37c974be": {
         "verdict": "keep",
-        "reason": "Shows changing lot numbers through Item Tracking Lines in the reclassification journal, which is an item tracking process.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "Shows merging lot numbers through item tracking lines in the reclassification journal.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "post/yzhums-com/74476@1d1d9d3ffd383e7c": {
+      "post/yzhums-com/74458@fadc02975a8f6af1": {
         "verdict": "drop",
-        "reason": "Item attributes are a different capability from item tracking.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "About filtering item ledger entries by item attributes, not item tracking.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "post/yzhums-com/74523@1f23e2ab4b6c37bf": {
+      "video/8KMcu4B_eTk@2c04019702a3ac72": {
         "verdict": "drop",
-        "reason": "A blog series on item attributes, which this section does not document.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "Warehouse release overview that fits the sibling Warehouse management section better; item tracking is only a passing mention.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "post/yzhums-com/75131@8ddeff9a666235ee": {
+      "video/W2yhU8eXT5w@d8da6a4b90e511e1": {
         "verdict": "drop",
-        "reason": "About showing source order numbers on item ledger entries, not about serial or lot tracking.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "About mobile barcode scanning; item tracking appears only as a keyword.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       },
-      "video/8KMcu4B_eTk@d4251ec52f9ff6eb": {
-        "verdict": "drop",
-        "reason": "The video is about warehouse features, which the sibling warehouse management section documents more exactly.",
-        "at": "2026-10-26T08:17:29.516Z",
-        "v": 2
-      },
-      "video/m8-7-JKq4dc@0deb938e5b31e3ee": {
-        "verdict": "drop",
-        "reason": "The subject is the Quality Management extension; item tracking appears only in passing.",
-        "at": "2026-10-26T08:17:29.516Z",
-        "v": 2
-      },
-      "video/SdQVQLNXVS0@4ffa0dbf27c6e6f4": {
+      "video/WZUQ9X26MLo@79977fe47fc7f306": {
         "verdict": "keep",
-        "reason": "Includes item tracking in consumption and output journals and labels for tracked items.",
-        "at": "2026-10-26T08:17:29.516Z",
-        "v": 2
-      },
-      "video/t_UXxbvgnHY@6afb8f6da4dacc39": {
-        "verdict": "drop",
-        "reason": "The subject is sustainability emissions reporting, not item tracking itself.",
-        "at": "2026-10-26T08:17:29.516Z",
-        "v": 2
-      },
-      "video/WZUQ9X26MLo@6ce42687346d50c7": {
-        "verdict": "drop",
-        "reason": "The subject is EUDR compliance certificates; lot numbers only carry the data.",
-        "at": "2026-10-26T08:17:29.516Z",
+        "reason": "Captures certificate information on lot numbers, which builds on lot tracking.",
+        "at": "2026-12-14T00:42:24.033Z",
         "v": 2
       }
     },
@@ -4258,130 +4270,142 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities": {
-      "post/yzhums-com/72431@0716f0974515befc": {
-        "verdict": "keep",
-        "reason": "Tracking Copilot Credit use by agents is part of managing and billing for agent capabilities.",
-        "at": "2026-11-30T15:02:15.117Z",
-        "v": 2
-      },
       "post/yzhums-com/72479@02eba93b69c53691": {
         "verdict": "drop",
-        "reason": "It covers the screen where users work through agent tasks, not the admin settings for Copilot and agents.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "Covers the user-facing agent task pane, not turning Copilot or agent capabilities on or off.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
-      "post/yzhums-com/74703@c6d5319c6c290bd9": {
+      "post/yzhums-com/74703@e605aa60f847478e": {
         "verdict": "keep",
-        "reason": "It covers the Allow data movement toggle on the Copilot & agent capabilities page, which this section documents.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "Covers the Allow data movement toggle on the Copilot & agent capabilities page, which this section manages.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
-      "post/yzhums-com/76396@23907852aa00c892": {
+      "post/yzhums-com/76396@278b9f8319299bc7": {
         "verdict": "keep",
-        "reason": "Turning off Copilot feedback is a tenant-wide admin control for managing Copilot.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "An admin setting that turns off feedback across all Copilot features is part of managing Copilot capabilities.",
+        "at": "2026-12-14T00:42:26.848Z",
+        "v": 2
+      },
+      "post/yzhums-com/77838@60bb2109aae42257": {
+        "verdict": "drop",
+        "reason": "About removing one Copilot feature (item substitution suggestions), not about managing capabilities.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
       "video/DRUr4byy8xQ@81a3569571d6c192": {
-        "verdict": "drop",
-        "reason": "It covers permissions and profiles for the Sales Order Agent, which the sibling Sales Order Agent section documents more exactly.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "verdict": "keep",
+        "reason": "Agent permissions, profiles and user management are admin controls over agent capabilities.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
       "video/jWqjDTbqjeE@dfa05d51d925a8ea": {
         "verdict": "drop",
-        "reason": "It's about designing and coding agents as a developer, not managing Copilot and agent capabilities.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "Mainly about designing and coding custom agents, which is development work this section doesn't document.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
       "video/K0i5rvqPC_o@71a11cb21a798abe": {
         "verdict": "drop",
-        "reason": "It's about troubleshooting agent decisions with task logs, not managing or turning capabilities on and off.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "About troubleshooting agent decisions through logs, not about managing which capabilities are on.",
+        "at": "2026-12-14T00:42:26.848Z",
+        "v": 2
+      },
+      "video/KpQS7c6YGRo@559e033ee853bdfe": {
+        "verdict": "drop",
+        "reason": "The sibling Marketing text suggestions section covers its main subject more exactly.",
+        "at": "2026-12-14T00:42:26.848Z",
+        "v": 2
+      },
+      "video/mhfjycxWTyY@1585c20a53667211": {
+        "verdict": "drop",
+        "reason": "Mainly about the Copilot chat experience, which the sibling Microsoft Copilot in Business Central section covers more exactly.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
       "video/QK-Qsh_6YL4@ed6871416decfdc8": {
         "verdict": "drop",
-        "reason": "It shows a partner's Copilot time sheet feature, which this section doesn't document.",
-        "at": "2026-11-30T15:02:15.117Z",
-        "v": 2
-      },
-      "video/UQmuMPRlHek@f50622f55e72bec0": {
-        "verdict": "keep",
-        "reason": "It covers the Copilot & AI capabilities page, turning features off, and data movement controls for admins.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "About a partner's Copilot time sheet feature, not about managing Business Central Copilot capabilities.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
       "video/YIeE63Kn8sI@163466e106c76575": {
         "verdict": "drop",
-        "reason": "It's general AI strategy and governance advice, not Business Central's Copilot management settings.",
-        "at": "2026-11-30T15:02:15.117Z",
+        "reason": "General AI strategy discussion with nothing specific to this section's admin settings.",
+        "at": "2026-12-14T00:42:26.848Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3496@01c0b5525fc6887d": {
         "verdict": "drop",
-        "reason": "About Copilot Cowork skills for general AI workflows, which isn't a Business Central capability this section covers.",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "About Microsoft 365 Copilot Cowork skills, not managing Business Central Copilot and agent capabilities.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/bertverbeek-nl/1252@b989cad413af288d": {
         "verdict": "keep",
-        "reason": "Covers controlling what agents can do through permissions and role centers, which is part of managing agent capabilities (borderline: much of it is AL page design).",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Covers controlling agent permissions and access, part of administering agent capabilities.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/bertverbeek-nl/1263@1201628b7c2136ae": {
         "verdict": "keep",
-        "reason": "Covers the Agent Consumption page and task logs for monitoring agent usage and credits, which is part of managing agents.",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Covers the Agent Consumption page and task log used to monitor and manage agents.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/demiliani-com/13755@68d072628dc32235": {
         "verdict": "keep",
-        "reason": "Covers a new setting on the Agents page for viewing and choosing each agent's AI model, an admin-level agent setting (borderline: model choice may not be in this section).",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Covers the new model setting on the Agents page and deploying custom agents, which are agent management topics.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
-      "post/demiliani-com/15935@c0d6ceb9dcbef380": {
-        "verdict": "keep",
-        "reason": "Explains the Allow data movement toggle and data geography, a setting managed for Copilot capabilities.",
-        "at": "2026-11-30T15:02:15.250Z",
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@b50dc0a1d78761fa": {
+        "verdict": "drop",
+        "reason": "Mainly about the unified Copilot chat, which the sibling Microsoft Copilot in Business Central section documents more exactly.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/@c086f5655add328f": {
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/@e98345bf3aaf6816": {
         "verdict": "keep",
-        "reason": "Shows turning off Agents on the Copilot & agent capabilities page.",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Shows deactivating Agents on the Copilot & agent capabilities page.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2025/12/ask-ai-about-dynamics-licensing.html@ccd469fb4452222b": {
         "verdict": "keep",
-        "reason": "Explains Copilot Credits and licensing for the Business Central agents, which relates to managing agent billing (borderline: mostly licensing).",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Explains Copilot Credits consumption billing for Business Central agents, which relates to managing agent billing.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
-      "post/yzhums-com/67462@7326f70831dc1c68": {
+      "post/yzhums-com/67462@337b0a449417e100": {
         "verdict": "keep",
-        "reason": "Describes the Billing Type column on the Copilot and agent capabilities page.",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Describes the Billing Type column on the Copilot and Agent Capabilities page.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/yzhums-com/68482@75dc3fca129f91e9": {
         "verdict": "keep",
-        "reason": "Shows turning off individual agents on the Copilot & agent capabilities page.",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Shows deactivating individual agent capabilities on the Copilot & agent capabilities page.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/yzhums-com/68484@ddc49eebdc467d51": {
         "verdict": "keep",
-        "reason": "Discusses consumption-based billing for agent capabilities, which this section's billing management covers.",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Covers consumption-based billing for agent capabilities, a documented part of managing them.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       },
       "post/yzhums-com/69256@4777dcfd0e38a86b": {
         "verdict": "keep",
-        "reason": "About Copilot Credits that agent capabilities use, related to managing consumption billing (borderline: it's a promotional offer).",
-        "at": "2026-11-30T15:02:15.250Z",
+        "reason": "Discusses Copilot Credits consumption for agents, which ties to agent billing management.",
+        "at": "2026-12-14T00:42:27.565Z",
+        "v": 2
+      },
+      "post/yzhums-com/72431@d19197eb30054f24": {
+        "verdict": "keep",
+        "reason": "Shows monitoring agent Copilot Credit consumption inside Business Central.",
+        "at": "2026-12-14T00:42:27.565Z",
         "v": 2
       }
     },
@@ -10190,232 +10214,76 @@
       }
     },
     "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance": {
-      "post/yzhums-com/67343@7027216cf77fe532": {
-        "verdict": "keep",
-        "reason": "Truncate is a bulk-deletion AL method chosen for performance, which fits efficient data operations in AL.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "post/yzhums-com/67858@ed0f1e719cd33311": {
-        "verdict": "keep",
-        "reason": "Lock timeout control relates to the locking and concurrency guidance in performance best practices.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "post/yzhums-com/68433@6e68daa71d4442ce": {
-        "verdict": "keep",
-        "reason": "Sequential GUIDs as table keys are an indexing and key performance practice.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "post/yzhums-com/75894@c50d0013e86efb5d": {
-        "verdict": "keep",
-        "reason": "It covers SIFT indexes and their effect on FlowField performance, which the performance guidance discusses.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "post/yzhums-com/76505@6e1c6c974afc8aa6": {
-        "verdict": "keep",
-        "reason": "Table extension storage and SQL join costs are a performance consideration for AL developers.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/-_TaZY2Clh0@6b525aa32a908ea5": {
-        "verdict": "keep",
-        "reason": "It covers locking, deadlocks and concurrency patterns, which are central to AL performance best practices.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/1xdpUmeun-s@c66bef90fa3dbacc": {
-        "verdict": "keep",
-        "reason": "It covers AL performance features such as SetLoadFields, read isolation and set-based operations.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/JI5KlMxrtoA@725f5f44ac0d5e00": {
-        "verdict": "drop",
-        "reason": "It is mainly a general code-quality and security review; performance is only a minor part, and the sibling AL code section fits better.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/lpwDSdEJrIQ@f360533255881e9e": {
-        "verdict": "keep",
-        "reason": "It directly covers how to write fast AL code: indexing, SetLoadFields, FlowFields and caching.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/M1S2_bgLd3Q@f03840388c935358": {
-        "verdict": "keep",
-        "reason": "It demonstrates performance-related AL methods: sequential GUIDs, lock timeout duration, Truncate and FlowField optimization.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/qABlX4AL3GM@01f215acc09ce160": {
-        "verdict": "keep",
-        "reason": "It discusses the performance of table extension storage and partial loading with SetLoadFields.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
-      "video/tDcT_51ktqo@5ecc09f858ecc505": {
-        "verdict": "drop",
-        "reason": "It covers platform release changes such as error info, secret text, permissions and startup speed, which are not AL performance best practices.",
-        "at": "2026-12-09T01:02:54.342Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/3761@7733486ca7304468": {
         "verdict": "keep",
-        "reason": "Index tuning with missing-index data and Performance Profiler benchmarking is core AL performance practice.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Covers index design in AL table extensions and benchmarking with the Performance Profiler, both developer performance practices.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3983@585d5428f4b157ad": {
         "verdict": "keep",
-        "reason": "Explains how table extension storage affects joins and indexing performance, a developer performance concern.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Explains how table extension storage affects performance and stresses careful index and field design.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
-      "post/demiliani-com/12267@642524c944ede625": {
+      "post/aardvarklabs-blog/4100@2cce2e8d125fee5b": {
         "verdict": "keep",
-        "reason": "Rec.Truncate is an efficient bulk-deletion AL method relevant to performance best practices.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Shows how the new IsDirty method avoids unnecessary Modify calls, a performance-minded coding practice.",
+        "at": "2026-12-14T00:42:35.718Z",
+        "v": 2
+      },
+      "post/demiliani-com/11962@ef4961a0f7a7cbc0": {
+        "verdict": "keep",
+        "reason": "Shows how to cut API response size and transfer time, a performance practice for integrations.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/demiliani-com/12820@972b623726b3a6d7": {
         "verdict": "drop",
-        "reason": "About SQL Server 2025 infrastructure features for on-premises, not AL development performance practices.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "About SQL Server 2025 editions and infrastructure features for on-premises installs, not developer performance best practices.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/demiliani-com/12836@2bd891adb769240b": {
         "verdict": "keep",
-        "reason": "Sequential GUIDs as keys to reduce index fragmentation is an AL performance practice.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Recommends sequential GUIDs as primary keys to reduce index fragmentation, a direct developer performance practice.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/demiliani-com/13961@b9d9efbda9c0db38": {
-        "verdict": "keep",
-        "reason": "Discusses background session patterns and async alternatives, which relate to performance guidance on running work in parallel.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "verdict": "drop",
+        "reason": "Mainly about session management design and why Codeunit 490 doesn't suit multi-tenant SaaS, not performance guidance.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
-      "post/demiliani-com/14031@a830c37bb0a2c55c": {
+      "post/demiliani-com/14031@15193a1bf4b7c112": {
         "verdict": "keep",
-        "reason": "ReadIsolation and NST caching effects on read performance are covered by developer performance guidance.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Explains how ReadIsolation levels affect use of the server record cache and read performance in AL.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
-      "post/demiliani-com/15968@e13c63565651d8a5": {
+      "post/duiliotacconi-com/1850@6c28aa6cd73e9727": {
         "verdict": "keep",
-        "reason": "Query isolation levels and locking trade-offs relate to performance and locking guidance.",
-        "at": "2026-12-09T01:02:54.787Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1786@e25ea505a847995c": {
-        "verdict": "keep",
-        "reason": "CreateSequentialGuid reduces index fragmentation, an AL performance technique.",
-        "at": "2026-12-09T01:02:54.787Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1850@5319a3fbdedfa6f6": {
-        "verdict": "keep",
-        "reason": "Benchmarks Truncate vs DeleteAll for efficient data deletion in AL.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Covers when Rec.Truncate is faster than DeleteAll, a performance choice in AL code.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/duiliotacconi-com/1894@7020a12de27e2234": {
         "verdict": "keep",
-        "reason": "FlowField SQL generation optimization relates to FlowField/SIFT performance guidance.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Explains how FlowFields are turned into SQL and how that affects query performance, with telemetry to check the effect.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/duiliotacconi-com/2149@e92cc2ef5d873b2b": {
         "verdict": "keep",
-        "reason": "Partial records (SetLoadFields) and caching interplay is directly part of AL performance best practices.",
-        "at": "2026-12-09T01:02:54.787Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-483274250682537951@a737a5c6bfd2e804": {
-        "verdict": "keep",
-        "reason": "Index design across base and extension fields with write cost trade-offs is a performance practice.",
-        "at": "2026-12-09T01:02:54.787Z",
+        "reason": "Shows when partial records (SetLoadFields) hurt performance because they bypass the server cache, with guidance on when to use them.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@0691b2fdbf9bff6e": {
         "verdict": "keep",
-        "reason": "Discusses the read-versus-write performance trade-off of SIFT indexes, which ties to the guidance on designing performant tables.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
-        "verdict": "drop",
-        "reason": "About a unit test runner tool, which belongs to the Testing sibling, not runtime performance practices.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-background-processing-make-it-feel-fast/@b89e069c8563df52": {
-        "verdict": "keep",
-        "reason": "Covers page background tasks, StartSession, TaskScheduler and job queue as performance practices for keeping the UI responsive.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/@73e98ae4e0ccea95": {
-        "verdict": "keep",
-        "reason": "Discusses how RunTrigger and set-based operations like ModifyAll affect performance in AL code.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/optimizing-bc-code-history-range-requests/@753e3ff0abee5cb3": {
-        "verdict": "drop",
-        "reason": "About optimizing a GitHub download pipeline, not Business Central application performance.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@490d610814c5fb61": {
-        "verdict": "keep",
-        "reason": "Explains index, SIFT and covering-index design for table performance, a core developer performance practice.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/unittestswithoutbaseapp/@e9c7bf37964f4cb3": {
-        "verdict": "drop",
-        "reason": "About test pipeline structure and container startup time, not application performance practices.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@8a1ff565ddaaf4f2": {
-        "verdict": "keep",
-        "reason": "DataAccessIntent ReadOnly to use the replica database is a documented developer performance practice.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/progress-dialog-making-business-central-responsive/@9cac88350174e835": {
-        "verdict": "drop",
-        "reason": "About writing user feedback messages in Progress Dialogs, not about making code faster.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
-        "verdict": "drop",
-        "reason": "About an Admin Center feature for configuring sandboxes, not developer performance practices.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/waldo-be/317845@491d234240c181f4": {
-        "verdict": "drop",
-        "reason": "About a custom telemetry monitoring app; its subject is telemetry tooling rather than performance coding practices.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/waldo-be/318212@942a3bf0912b7120": {
-        "verdict": "keep",
-        "reason": "Covers analyzing missing indexes so developers can add the right keys, a performance practice for table design.",
-        "at": "2026-12-09T01:02:56.347Z",
-        "v": 2
-      },
-      "post/yzhums-com/61561@533910f872bc5d81": {
-        "verdict": "keep",
-        "reason": "Compares loops, CalcSums, queries and FlowFields for totals, with their performance characteristics, which relates to efficient data access.",
-        "at": "2026-12-09T01:02:56.347Z",
+        "reason": "Discusses SIFT index trade-offs between faster reads and slower writes, which relate to performance-aware data model design.",
+        "at": "2026-12-14T00:42:35.718Z",
         "v": 2
       }
     },
@@ -12371,88 +12239,100 @@
       }
     },
     "topic/dev-itpro/integration/integrating-with-shopify": {
-      "video/3tmaVpPTQLw@b7e25b47b50e4453": {
-        "verdict": "keep",
-        "reason": "Covers B2B, order editing and synchronization features of the Shopify Connector this section documents.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
-      "video/5Qfc7r618OM@f75d75c668c6ad4f": {
-        "verdict": "keep",
-        "reason": "Covers the Shopify Connector's skipped records page and logging mode for troubleshooting exports.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
-      "video/6vHJQggN4F4@dc8f50f212b17a49": {
-        "verdict": "keep",
-        "reason": "Covers syncing product variants, attributes, collections and images through the Shopify Connector.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
-      "video/AR2FiD64wbw@5724391108a22413": {
-        "verdict": "keep",
-        "reason": "Summarizes the 2024 wave 2 Shopify Connector features: metafields, translations, pricing and invoice sync.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
-      "video/cuez5kIanKo@9bb1de8e26c727a1": {
-        "verdict": "keep",
-        "reason": "Shows how to activate sales channels for product export in the Shopify Connector.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
-      "video/e5Dr3jzCLM8@97ceb8510ea4d10a": {
-        "verdict": "keep",
-        "reason": "Introduces the Shopify integration with Business Central, including inventory sync and order fulfillment.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
-      "video/gy_6QnFpiEw@3612a7cf465326fc": {
-        "verdict": "keep",
-        "reason": "Covers market-based price synchronization and catalogs in the Shopify Connector.",
-        "at": "2026-11-30T15:06:59.320Z",
-        "v": 2
-      },
       "video/h5PQI4I4b7c@c2411e0859eb8407": {
         "verdict": "keep",
-        "reason": "Covers metafield synchronization and mapping in the Shopify Connector.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Covers Shopify Connector metafield synchronization and its extensibility model, which is part of the Shopify integration.",
+        "at": "2026-12-14T00:42:17.634Z",
         "v": 2
       },
       "video/inuqqx12yJ8@5a4c50c4f0bfb0b1": {
         "verdict": "keep",
-        "reason": "Covers how Shopify POS orders sync into Business Central through the connector.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Shows how Shopify POS orders are synchronized with Business Central through the Shopify Connector.",
+        "at": "2026-12-14T00:42:17.634Z",
         "v": 2
       },
-      "video/lClKXB8xXIE@982d676e6406f450": {
+      "video/lClKXB8xXIE@6134be3e06c5a76a": {
         "verdict": "keep",
-        "reason": "Covers logging, troubleshooting and order synchronization for the Shopify integration.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Covers troubleshooting, logging and API versioning for the Shopify integration.",
+        "at": "2026-12-14T00:42:17.634Z",
         "v": 2
       },
       "video/NMO822Jf_4E@f3ffd3123422651d": {
         "verdict": "keep",
-        "reason": "Covers how the Shopify Connector handles presentment currencies when processing orders.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Covers how presentment currencies are handled when Shopify orders and prices sync with Business Central.",
+        "at": "2026-12-14T00:42:17.634Z",
         "v": 2
       },
-      "video/p-pwG6f5srY@a40f36a07f860bd2": {
+      "video/p-pwG6f5srY@39f03e0739f5e757": {
         "verdict": "keep",
-        "reason": "Details the 2024 wave 2 Shopify Connector features, including product sync, pricing and payment reconciliation.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Walks through new Shopify Connector integration features such as product, invoice and payment synchronization.",
+        "at": "2026-12-14T00:42:17.634Z",
+        "v": 2
+      },
+      "video/StIVhsnOHWY@c4419048b69c0c28": {
+        "verdict": "keep",
+        "reason": "Shows how to troubleshoot Shopify Connector synchronization, which is part of the Shopify integration.",
+        "at": "2026-12-14T00:42:17.634Z",
         "v": 2
       },
       "video/VjYMhjjc3uw@4ff4b045d8ad390f": {
         "verdict": "keep",
-        "reason": "Covers Shopify B2B companies, their locations and how they map to customers in Business Central.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Covers syncing Shopify B2B companies and their locations with Business Central customers.",
+        "at": "2026-12-14T00:42:17.634Z",
         "v": 2
       },
-      "video/YSDfDjrMUb0@a662c19382da2ba6": {
+      "video/YSDfDjrMUb0@f6a9f8797ba1d649": {
         "verdict": "keep",
-        "reason": "Gives an overview of the 2026 wave 2 Shopify Connector features: product sync, B2B and returns.",
-        "at": "2026-11-30T15:06:59.320Z",
+        "reason": "Gives an overview of new Shopify Connector integration capabilities, with no sibling section that covers Shopify more closely.",
+        "at": "2026-12-14T00:42:17.634Z",
+        "v": 2
+      },
+      "video/5Qfc7r618OM@1237fe54afe2e56c": {
+        "verdict": "keep",
+        "reason": "Covers the Shopify connector's skipped records page and logging mode for troubleshooting sync.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/6vHJQggN4F4@47c0aa75ee509748": {
+        "verdict": "keep",
+        "reason": "Demonstrates product information sync features of the Shopify connector.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/AR2FiD64wbw@a7100b6688511108": {
+        "verdict": "keep",
+        "reason": "Overview of Shopify connector features such as metafields, catalogs, shipping and payment reconciliation.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/ayXdXFyFEjY@e6bee460b3f2ae50": {
+        "verdict": "keep",
+        "reason": "Shows Copilot marketing text being published through the Shopify connector; the main subject is Copilot but the Shopify part is related.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/B-pxLlb-UN0@b002b54912247c1c": {
+        "verdict": "keep",
+        "reason": "Overview of Shopify connector updates including variants, collections, prices and fulfillment.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/cuez5kIanKo@9bb1de8e26c727a1": {
+        "verdict": "keep",
+        "reason": "Shows how to activate sales channels for product export in the Shopify connector.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/e5Dr3jzCLM8@9372d1614fd57388": {
+        "verdict": "keep",
+        "reason": "Introduces the Shopify integration with Business Central, including inventory and order sync.",
+        "at": "2026-12-14T00:42:21.285Z",
+        "v": 2
+      },
+      "video/gy_6QnFpiEw@3612a7cf465326fc": {
+        "verdict": "keep",
+        "reason": "Covers market catalog price sync in the Shopify connector.",
+        "at": "2026-12-14T00:42:21.285Z",
         "v": 2
       }
     },

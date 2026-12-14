@@ -1,17 +1,17 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 31208,
+  "pages": 31212,
   "shards": [
     {
-      "file": "pages-hubs-8086dd8f0e0a.json",
-      "count": 1593,
-      "sha256": "8086dd8f0e0ad56f57e7f25915e90a1e5a1f1ca42d6c03bc68addce5a9b5bae9",
+      "file": "pages-hubs-f62ccbd9c61f.json",
+      "count": 1594,
+      "sha256": "f62ccbd9c61fb5f62814822ffbc6ebae860241d9897ef09ebc7fa0c1bb76b8a1",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-fd1817cb8c61.json",
-      "count": 3643,
-      "sha256": "fd1817cb8c61dc4b57f3cf3a7fc004e522aa5293fb20bf895be7f7eb6c09052f",
+      "file": "pages-media-b3e4add73dea.json",
+      "count": 3646,
+      "sha256": "b3e4add73dea652a286d7d53dfab938884aba9aef1c8fcaeeff1942e51b0395a",
       "kind": "media"
     },
     {
@@ -39,8 +39,8 @@
   },
   "by_type": {
     "app": 98,
-    "change": 1810,
-    "digest": 13,
+    "change": 1812,
+    "digest": 14,
     "feature": 135,
     "guideline": 609,
     "hotfix": 3,
@@ -50,6 +50,6 @@
     "release": 64,
     "source": 41,
     "topic": 608,
-    "video": 635
+    "video": 636
   }
 }

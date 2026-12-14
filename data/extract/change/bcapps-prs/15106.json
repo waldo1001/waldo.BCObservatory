@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15106",
+  "number": 15106,
+  "title": "Fix IRS 1099 filing recovery, reporting amounts and vendor overview",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "IRS 1099 filing recovery now correctly reconciles transmitted documents, vendor setup propagation preserves existing reporting amounts, and the vendor overview page gains enhanced filtering and reporting details with configurable export columns.",
+  "key_points": [
+    "Filing recovery logic restores accepted filings only after confirming correction was not received, preventing sync issues between transmissions and form documents",
+    "Vendor setup propagation no longer overwrites partial, manual, or intentional zero reporting amounts",
+    "Vendor overview page improves reporting-year drilldown amounts and adds personalizable vendor and company export columns",
+    "Calculation logic runs automatically on page opening and after selector changes without requiring a separate Calculate action",
+    "Extensive test coverage added for filing recovery, transmission attempts, vendor overview filtering, and amount preservation scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "IRIS filing recovery can leave transmissions and form documents out of sync. Propagating vendor setup can overwrite partially liable or manually adjusted reporting amounts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00562,
+    "changes_in_call": 1
+  }
+}

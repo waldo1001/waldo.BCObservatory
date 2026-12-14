@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:09:01.077Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -322,8 +322,6 @@ links:
     - post/yzhums-com/63887
     - post/yzhums-com/77153
   guidelines: []
-  changes:
-    - change/bcapps/9869
 learn_toc_path:
   - Business Central on-premises
   - Upgrade
@@ -391,11 +389,10 @@ Start with the supported upgrade paths page to find whether your source version 
 - [Supported upgrade paths to Business Central on-premises](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-paths): Provides an overview of the different upgrade paths for Business Central on-premises across versions.
 - [Upgrading to Dynamics 365 Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-to-business-central): Learn how to upgrade to Dynamics 365 Business Central with this comprehensive guide. Covers online and on-premises deployment options.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#9869 Fix MS Doc for parameter TagCompanyName of method SetSkippedUpgrade(...)](../../../changes/bcapps/9869.md) (code change): "SetSkippedUpgrade method in the Upgrade Tag codeunit"
 - [Dynamics 365 Business Central license keys: what changes from version 28.](../../../posts/demiliani-com/17470.md) (community post): "requiring administrators to download a refreshed license file before each version upgrade"
 - [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "Organizations should verify implementation readiness and compatibility with customizations before upgrading"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (May, 2025)](../../../posts/yzhums-com/63887.md) (community post): "cumulative updates released in May 2025 for Business Central versions BC26, BC25, BC24, and BC23"

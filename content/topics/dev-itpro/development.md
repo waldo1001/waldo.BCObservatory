@@ -12,7 +12,7 @@ review:
   at: "2026-12-10T01:08:24.583Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -418,6 +418,7 @@ links:
     - change/bcapps/9600
     - change/bcapps/9605
     - change/bcapps/9650
+    - change/bcapps/9839
     - change/bcapps/9876
     - change/bcquality/87
 learn_toc_path:
@@ -596,6 +597,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9600 Uptake sift disable enable support](../../changes/bcapps/9600.md) (code change): "Index management pages now support viewing and disabling SIFT indexes on relevant tables"
 - [#9605 [Quality Management] UI actions to restore default shipped source configurations](../../changes/bcapps/9605.md) (code change): "Quality Management adds UI actions to restore, reset, or recreate default source configurations"
 - [#9650 [Master] -Revert Changes- 'Greater Than' Withholding Tax Calculation Rule is not applied correctly in Withholding Tax Posting Setup.](../../changes/bcapps/9650.md) (code change): "Reverts the earlier change from PR 9515 to how the 'Greater Than' withholding tax calculation"
+- [#9839 [main] feature 623913 - EET 2.0](../../changes/bcapps/9839.md) (code change): "Verifies response certificate validity and subject against specification requirements"
 - [#9876 [Subscription Billing] Rename progress tracker](../../changes/bcapps/9876.md) (code change): "Codeunit 8035 renamed from 'Progress Tracker' to 'Sub. Billing Progress Tracker'"
 - [#87 Fix knowledge corpus integrity issues](../../changes/bcquality/87.md) (code change): "Dead knowledge and sample references in skill documentation were replaced with canonical current articles"
 - [Building the AL Exploration Tool I Always Wanted](../../posts/aardvarklabs-blog/4177.md) (community post): "A developer shares how they built a VS Code extension for exploring AL codebases visually"

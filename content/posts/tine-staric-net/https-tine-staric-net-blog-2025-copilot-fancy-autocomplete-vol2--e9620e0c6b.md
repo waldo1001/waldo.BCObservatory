@@ -20,7 +20,7 @@ review:
   at: "2026-10-08T01:59:32.898Z"
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -65,7 +65,7 @@ preview:
   image_h: null
   site_name: Tech Adventures in Business Central | AL Development & AI Solutions
   favicon: https://tine.staric.net/favicon.ico
-  probed_at: "2026-11-12T00:50:45.084Z"
+  probed_at: "2026-12-14T00:39:06.467Z"
 ---
 
 # Copilot is just a fancy autocomplete (vol.2)

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.770Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -331,7 +331,6 @@ links:
     - post/yzhums-com/67740
   guidelines: []
   changes:
-    - change/bcapps/11730
     - change/bcapps/9912
 learn_toc_path:
   - Business functionality
@@ -518,7 +517,6 @@ This section covers the accounting configuration in Business Central. It has no 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11730 Bug 649042: [Expense Agent] It would be nice if default data setup included number series for users, reports, etc.](../../../../changes/bcapps/11730.md) (code change): "Number series for spend requests added to demo data setup"
 - [#9912 Restore the IRS Forms assisted setup registration removed by the CLEAN25 sweep](../../../../changes/bcapps/9912.md) (code change): "IRS Forms setup wizard registration that was accidentally removed"
 - [Business Central 2025 wave 2 (BC27): Use alternative posting groups for employees](../../../../posts/yzhums-com/67740.md) (community post): "Allow Multiple Posting Groups toggle on the Human Resources Setup page"
 - [How to Use Posting Groups in Business Central (2025)](../../../../videos/4IumfDNN8GU.md) (video): "How to Use Posting Groups in Business Central"

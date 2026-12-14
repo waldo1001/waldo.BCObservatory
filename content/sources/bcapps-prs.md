@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1619 code changes in the knowledge base, 2026-07-07 to 2026-12-11, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1620 code changes in the knowledge base, 2026-07-07 to 2026-12-11, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T00:16:24.893Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8e62d5422e3ea8363969ba6aa5640d1c15dc411e3a3af879a1565647e698006e
+  input_hash: b686dd026270a6ac05eaef3ec8182e38e621812fe59619756816cede76c15cd7
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1638,6 +1638,7 @@ links:
     - change/bcapps/14849
     - change/bcapps/14726
     - change/bcapps/14734
+    - change/bcapps/15106
     - change/bcapps/14936
     - change/bcapps/14723
     - change/bcapps/15082
@@ -1660,13 +1661,13 @@ url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1619
+item_count: 1620
 footprint:
   systems:
     - id: development
       weight: 674
     - id: finance
-      weight: 619
+      weight: 621
     - id: integration
       weight: 481
     - id: inventory
@@ -1677,11 +1678,11 @@ footprint:
       weight: 284
   topics:
     - id: bc30
-      weight: 1460
+      weight: 1461
     - id: main
-      weight: 1460
+      weight: 1461
     - id: fix
-      weight: 1021
+      weight: 1022
     - id: feature
       weight: 444
     - id: bc29
@@ -1728,7 +1729,7 @@ last_item: "2026-12-11"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1619 code changes in the knowledge base, 2026-07-07 to 2026-12-11, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1620 code changes in the knowledge base, 2026-07-07 to 2026-12-11, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1736,9 +1737,9 @@ last_item: "2026-12-11"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (674) | bc30 (1460) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (619) | main (1460) | page Expense Agent Setup Wizard (31) |
-| integration (481) | fix (1021) | table Expense Report Header (26) |
+| development (674) | bc30 (1461) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (621) | main (1461) | page Expense Agent Setup Wizard (31) |
+| integration (481) | fix (1022) | table Expense Report Header (26) |
 | inventory (318) | feature (444) | table Expense Report Line (26) |
 | sales (289) | bc29 (159) | permissionset Expense Management - Objects (24) |
 | copilot (284) | releases/29.x (159) | table Expense Agent Setup (24) |
@@ -1754,7 +1755,7 @@ last_item: "2026-12-11"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 737
+- 2026-Q4: **************************************** 738
 
 ## Most recent
 
@@ -1774,9 +1775,9 @@ Items per quarter, oldest first:
 - [#15082 [main] bug 663112 - Fix interest and rounding amounts in the Czech Reminder report](../changes/bcapps/15082.md) (2026-12-11)
 - [#14723 Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views](../changes/bcapps/14723.md) (2026-12-10)
 - [#14936 [MCP] Simplify Copilot credit billing messaging](../changes/bcapps/14936.md) (2026-12-10)
+- [#15106 Fix IRS 1099 filing recovery, reporting amounts and vendor overview](../changes/bcapps/15106.md) (2026-12-10)
 - [#14734 [Expense Agent] Expose itemization support and refine validation](../changes/bcapps/14734.md) (2026-12-10)
 - [#14726 [main] bug 661276 - EET Entry Card page editability](../changes/bcapps/14726.md) (2026-12-10)
 - [#14849 Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled](../changes/bcapps/14849.md) (2026-12-10)
-- [#15161 Add GPT-6 chat deployment getters to System Application](../changes/bcapps/15161.md) (2026-12-10)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

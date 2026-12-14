@@ -2,7 +2,7 @@
   "hub_id": "topic/dev-itpro/development/the-al-programming-language",
   "input_hash": "ea8a5da79062bf5220d965b829e75c1e09a954fc29a92f3c3555e80be1af3ed2",
   "summary": "The AL programming language section covers language fundamentals for Business Central extensions: statements, methods, error handling, labels, access modifiers and XML comments. It also covers variables and types, object types, preprocessor directives and code analysis. It answers how to write, structure and extend AL code.",
-  "overview": "This section documents AL, the language used to build Business Central extensions. The hub's own pages cover the core constructs: simple and control statements, methods, complex return types, labels, access modifiers, error handling and XML comments. \"Programming in AL\" gives the general fundamentals, including variable declarations, triggers and code reuse.\n\nSubtopics go deeper. Variables, types, and operators covers declaration, scoping, system variables such as Rec and CurrPage, operator precedence and type conversion. Objects describes each AL object type and how to extend it. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is a further subtopic, but no summary of it was provided.\n\nStart with \"Programming in AL\" for the basics, then move to the statements and methods pages. Use the Objects subtopic when working on a specific object type. The AL development environment reference overview and the FAQ help with object, property and trigger lookups and with tooling questions.",
+  "overview": "This section documents AL, the language used to build Business Central extensions. The hub's own pages cover the core constructs: simple and control statements, methods, complex return types, labels, access modifiers, error handling and XML comments. \"Programming in AL\" gives the general fundamentals, including variable declarations, triggers and code reuse.\n\nSubtopics go deeper. Variables, types, and operators covers declaration, scoping, system variables such as Rec and CurrPage, operator precedence and type conversion. Objects describes each AL object type and how to extend it. Preprocessor directives covers conditional compilation, regions and pragmas. Code analysis is a further subtopic.\n\nStart with \"Programming in AL\" for the basics, then move to the statements and methods pages. Use the Objects subtopic when working on a specific object type. The AL development environment reference overview and the FAQ help with object, property and trigger lookups and with tooling questions.",
   "key_points": [
     "Control statements: if-then-else, case, for, foreach, while and repeat-until.",
     "Simple statements: assignment (including compound assignment operators), method statements and AssertError for tests.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.0313572
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-14T00:44:19.285Z",
+    "verdict": "fix",
+    "issues": [
+      "Overview sentence 'Code analysis is a further subtopic, but no summary of it was provided' is a note about how the narrative was written, not useful to agents. Rewrote it as a neutral mention, since the inputs give no detail about that subtopic.",
+      "All other claims (statements, methods, complex types, access modifiers, error handling, labels, XML comments, subtopic scopes, reference overview and FAQ) are supported by the source summaries."
+    ],
+    "input_hash": "ea8a5da79062bf5220d965b829e75c1e09a954fc29a92f3c3555e80be1af3ed2",
+    "cost_usd": 0.058492
   }
 }

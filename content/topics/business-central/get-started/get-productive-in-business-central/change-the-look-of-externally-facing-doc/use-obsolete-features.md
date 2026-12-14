@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.179Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,6 +63,8 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/12610
+    - change/bcapps/12624
     - change/bcapps/12772
     - change/bcapps/13959
     - change/bcapps/13965
@@ -120,9 +122,11 @@ This section holds four pages describing the legacy way of working with custom r
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12772 Bug 654042: [DocumentReporting] Exporting Word layout themes uses the wrong file extension](../../../../../changes/bcapps/12772.md) (code change): "Word theme layouts are now exported with the dotx file extension"
+- [#12610 [Report Filename Manager] New app for configurable report output file names - Slice 651696 [vendor work]](../../../../../changes/bcapps/12610.md) (code change): "New app for configurable report output file names"
+- [#12624 Align styling in Document Report Experience themes, HF designs and bodies](../../../../../changes/bcapps/12624.md) (code change): "Styling of Word report themes, header/footer designs"
+- [#12772 Bug 654042: [DocumentReporting] Exporting Word layout themes uses the wrong file extension](../../../../../changes/bcapps/12772.md) (code change): "Word theme layouts are exported with the dotx file extension"
 - [#13959 Bug 654031: Partner feedback: Mark "Custom Report Layouts" page caption with '(Obsoleted)' and also add a notification OnOpen](../../../../../changes/bcapps/13959.md) (code change): "marking its caption with '(Obsoleted)' and displaying a notification"
-- [#13965 Bug 658846: [29.x]Partner feedback: Mark "Custom Report Layouts" page caption with '(Obsoleted)' and also add a notification OnOpen](../../../../../changes/bcapps/13965.md) (code change): "Mark "Custom Report Layouts" page caption with '(Obsoleted)'"
+- [#13965 Bug 658846: [29.x]Partner feedback: Mark "Custom Report Layouts" page caption with '(Obsoleted)' and also add a notification OnOpen](../../../../../changes/bcapps/13965.md) (code change): "Custom Report Layouts page caption now includes an '(Obsoleted)' marker"
 
 ## Business Central pages and reports
 

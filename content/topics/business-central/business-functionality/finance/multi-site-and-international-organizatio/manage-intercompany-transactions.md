@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:56.651Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -109,6 +109,9 @@ links:
     - video/QGG0dW6HqSg
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/14818
+    - change/bcapps/15137
 learn_toc_path:
   - Business functionality
   - Finance
@@ -202,11 +205,13 @@ Start with the setup page. It covers the synchronization partner, the shared int
 - [Set up intercompany transaction posting](https://learn.microsoft.com/dynamics365/business-central/intercompany-how-setup): Learn how to set up an intercompany partnership.
   - In the observatory: [Page 101 "General Journal Templates"](../../../../../objects/page/101.md), [Page 17 "G/L Account Card"](../../../../../objects/page/17.md), [Page 21 "Customer Card"](../../../../../objects/page/21.md), [Page 26 "Vendor Card"](../../../../../objects/page/26.md)
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's New: Cross Environment Intercompany Posting and Approval for IC General Journals (2023)](../../../../../videos/QGG0dW6HqSg.md) (video): "cross environment intercompany posting; intercompany partner setup"
+- [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes on G/L Entry, Customer and Vendor"
+- [#15137 Bug 663627: [InterCompany] Unblock BCApps uptake - only change IC Partner Code indexes on SaaS infrastructure](../../../../../changes/bcapps/15137.md) (code change): "IC Partner Code index operations outside SaaS environments"
+- [What's New: Cross Environment Intercompany Posting and Approval for IC General Journals (2023)](../../../../../videos/QGG0dW6HqSg.md) (video): "Cross environment intercompany posting; Intercompany partner setup"
 
 ## Business Central pages and reports
 

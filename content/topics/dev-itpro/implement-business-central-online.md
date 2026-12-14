@@ -2,20 +2,20 @@
 id: topic/dev-itpro/implement-business-central-online
 type: topic
 title: Implement Business Central online
-summary: "Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration, plus a subtopic on migrating on-premises data to the cloud. It answers how to plan and run an implementation, scope processes, and choose a migration path."
+summary: "Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration of on-premises data. It answers how to plan and scope a project, which process areas to configure, and which migration path to use."
 tier: official
 language: en
 review:
   state: reviewed
   by: opus
-  at: "2026-12-13T01:08:50.447Z"
+  at: "2026-12-14T00:44:17.021Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 039b7702fc6824cea145f1c17b588a8b8f93a22742dfa8a654854de02e6fe5b1
+  input_hash: fdb3803b40dd8f220cdffdd8a08a03fbd633adc0664bb28e265870d26e7aa7c7
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -332,27 +332,27 @@ narrative: generated
 
 # Implement Business Central online
 
-> Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration, plus a subtopic on migrating on-premises data to the cloud. It answers how to plan and run an implementation, scope processes, and choose a migration path.
+> Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration of on-premises data. It answers how to plan and scope a project, which process areas to configure, and which migration path to use.
 
 Path: Implement Business Central online · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers the work of taking a Business Central online implementation from planning to go-live. Three guide pages set the frame: the Implementation Lifecycle Guide, the Business Process Planning Guide, and the Implementation and Migration Guide.
+This section covers the work of taking Business Central online from planning to go-live. Three guides sit at the top level: an implementation lifecycle guide built on the Success by Design framework, a business process planning guide, and an implementation and migration guide that ties planning, data migration, testing and go-live preparation together.
 
-The Lifecycle Guide uses the Success by Design framework, with the stages Discover, Initiate, Implement, Prepare, and Operate. The Business Process Planning Guide maps Dynamics 365 catalog processes to Business Central areas such as finance, purchasing, sales, inventory, manufacturing, projects, and service. It helps you define scope, acceptance criteria, and gaps. The Implementation and Migration Guide ties planning, data migration, testing, and go-live preparation to business process setup and admin tasks.
+The lifecycle guide is the best starting point for the overall journey. It runs through the stages Discover, Initiate, Implement, Prepare and Operate. The process planning guide helps you decide scope. It maps Dynamics 365 catalog processes to functional areas such as finance, purchasing, sales, inventory, manufacturing, projects and service management, and it helps you define acceptance criteria. The implementation and migration guide links to business process setup and administrative tasks.
 
-For moving existing data, the Migrate to Business Central online subtopic (47 pages) covers the supported source systems, how the cloud migration tool is set up and run, custom SQL migrations, and troubleshooting. A sensible order is to start with the lifecycle guide, then process planning, then the migration pages once you know your source system.
+The subtopic Migrate to Business Central online (47 pages) goes deeper on moving on-premises data. It covers the supported source systems, custom SQL migrations, how the cloud migration tool is set up and run, an FAQ, and troubleshooting. Use it once you have chosen a migration path during planning.
 
 ## Key points
 
-- The Implementation Lifecycle Guide follows Success by Design: Discover, Initiate, Implement, Prepare, Operate.
-- The Business Process Planning Guide maps Dynamics 365 catalog processes to Business Central functionality areas.
-- Process planning supports scope definition, acceptance criteria, gap analysis, and end-to-end scenarios.
-- The Implementation and Migration Guide covers environment planning, user permissions, testing strategy, and go-live preparation.
-- Migration subtopic supports source systems: Business Central, Dynamics NAV, GP, SL, and C5.
-- Migration pages include custom SQL migrations, an FAQ, and troubleshooting for common replication problems.
-- Use the migration pages to choose a migration path and to set up and run the cloud migration tool.
+- The Implementation Lifecycle Guide uses the Success by Design framework with the stages Discover, Initiate, Implement, Prepare and Operate.
+- The Business Process Planning Guide maps Dynamics 365 catalog processes to Business Central areas: finance, purchasing, sales, inventory, manufacturing, projects and service management.
+- The process planning guide supports scope and acceptance criteria definition, gap analysis, end-to-end scenarios and data migration planning.
+- The Implementation and Migration Guide covers environment planning, user permissions, testing strategy and go-live preparation.
+- Supported migration sources are Business Central, Dynamics NAV, GP, SL and C5, and custom SQL migrations are also covered.
+- The migration subtopic explains how the cloud migration tool is set up and run, and it includes an FAQ and troubleshooting for common problems.
+- Start with the lifecycle guide for the overall plan, then use the process planning guide for scope and the migration subtopic for data moves.
 
 ## Subtopics
 

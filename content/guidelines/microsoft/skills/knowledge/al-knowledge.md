@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:59.784Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9f72e93c2fbbd1751e2c6f9d53ef38adfc836bdd
@@ -36,6 +36,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/260
     - change/bcquality/222
 repo_path: microsoft/skills/knowledge/al-knowledge.md
@@ -169,6 +170,7 @@ self-attestation; the consumer still validates the returned response.
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#260 Fix al-knowledge follow-ups and document the skill](../../../../changes/bcquality/260.md), 2026-11-04
 - [#222 Add cited knowledge consultation skill for Business Central](../../../../changes/bcquality/222.md), 2026-10-30
 

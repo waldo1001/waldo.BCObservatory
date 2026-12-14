@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.850Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -159,6 +159,7 @@ links:
     - topic/business-central/business-functionality/sustainability-management/sustainability-analytics/power-bi-sustainability-app
   localizations: []
   videos:
+    - video/JoGW2xlIq0I
     - video/NYG4pOtW-Xw
   posts: []
   guidelines: []
@@ -176,7 +177,7 @@ children:
 coverage:
   learn: 17
   code: 9
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -236,6 +237,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10311 [Master] - Slice 640778: [Sustainability] Sustainability Entries should be more easy to find like other entries across BC](../../../../changes/bcapps/10311.md) (code change): "Sustainability entries can now be found more easily through a Find"
 - [#12053 Remove-Sustainability-CLEAN27-tags-for-Wave2-2026](../../../../changes/bcapps/12053.md) (code change): "Removes code marked for cleanup in Sustainability Power BI embedded pages"
+- [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../../videos/JoGW2xlIq0I.md) (video): "Sustainability Ledger Entry; Sustainability Value Entry on Sales Invoice"
 - [What's New in Sustainability (2024 release wave 2)](../../../../videos/NYG4pOtW-Xw.md) (video): "Sustainability Manager Role Center; Sustainability Scorecards and Goals"
 
 ## Business Central pages and reports

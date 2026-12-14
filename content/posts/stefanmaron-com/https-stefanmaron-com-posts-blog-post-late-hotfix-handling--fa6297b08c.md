@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:59:04.367Z"
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -98,7 +98,7 @@ preview:
   image_h: null
   site_name: Stefan Maron
   favicon: https://stefanmaron.com/icons/favicon-32x32.png
-  probed_at: "2026-11-12T00:50:44.305Z"
+  probed_at: "2026-12-14T00:39:03.549Z"
 ---
 
 # MSDyn365BC.Sandbox.Code.History - Late Hotfix Handling

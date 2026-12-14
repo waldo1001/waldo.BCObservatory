@@ -6,14 +6,39 @@
   "title": "Fix IRS 1099 filing recovery, reporting amounts and vendor overview",
   "url": "https://github.com/microsoft/BCApps/pull/15106",
   "published_at": "2026-12-10T19:20:19Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-11T00:15:48.880Z"
+    },
+    "fetched": {
+      "at": "2026-12-14T00:16:48.460Z",
+      "change_class": "code",
+      "files": 32,
+      "al": 29,
+      "objects": 25,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-14T00:16:56.616Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00562
+    },
+    "linked": {
+      "at": "2026-12-14T00:16:56.886Z",
+      "objects": 25,
+      "unjoined": 4,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-14T00:16:57.048Z",
+      "path": "content/changes/bcapps/15106.md"
     }
   },
   "input_hash": "24600978a59571c514878a267f079f5b5547ac4b:c1",
-  "attempts": 3,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15106,
@@ -29,6 +54,12 @@
     "community_contribution": false,
     "title_key": "fix irs 1099 filing recovery reporting amounts and vendor overview"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-13T08:17:50.418Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "118b251bcf63a135c62eeed59b4a7aa210e6e91da353a43c317cedf592543142",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-14T00:42:51.791Z"
+  }
 }

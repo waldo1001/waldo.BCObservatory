@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -121,6 +121,7 @@ links:
     - post/yzhums-com/72288
   guidelines: []
   changes:
+    - change/bcapps/14738
     - change/bcquality/138
     - change/bcquality/152
     - change/bcquality/228
@@ -192,6 +193,7 @@ The Notifications page is also here. It describes nonintrusive messages in the w
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#14738 [Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion](../../../../changes/bcapps/14738.md) (code change): "Approve, Reject, and Delegate events in Vendor Bank Account Approval Workflow"
 - [#138 knowledge(style): event subscribers bind by parameter name, so a shorter list is not a mismatch](../../../../changes/bcquality/138.md) (code change): "AL binds event subscribers to publishers by parameter name, not by position"
 - [#152 knowledge(events): ChangeCompany leaves triggers and trigger-event subscribers running in the calling company](../../../../changes/bcquality/152.md) (code change): "ChangeCompany does not move trigger execution context to the target company"
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Isolated events are only isolated outside a write transaction"

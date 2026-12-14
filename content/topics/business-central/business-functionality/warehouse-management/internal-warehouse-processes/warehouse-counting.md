@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:27:45.452Z"
   flags: []
 generated:
-  at: "2026-11-28T01:08:05.989Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,9 +49,13 @@ links:
   topics:
     - topic/business-central/business-functionality/warehouse-management/internal-warehouse-processes
   localizations: []
-  videos: []
+  videos:
+    - video/8KMcu4B_eTk
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/13201
+    - change/bcapps/14701
 learn_toc_path:
   - Business functionality
   - Warehouse management
@@ -63,7 +67,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -102,5 +106,13 @@ Start with "Count and adjust inventory" for the document-based process, or "Coun
   - In the observatory: [Page 392 "Phys. Inventory Journal"](../../../../../objects/page/392.md), [Page 5875 "Physical Inventory Order"](../../../../../objects/page/5875.md)
 - [Design Details - Integration with Inventory](https://learn.microsoft.com/dynamics365/business-central/design-details-integration-with-inventory): The Warehouse Management and the Inventory application area interact with one another in physical inventory and in inventory or warehouse adjustment.
   - In the observatory: [Page 392 "Phys. Inventory Journal"](../../../../../objects/page/392.md), [Page 40 "Item Journal"](../../../../../objects/page/40.md)
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../../../changes/bcapps/13201.md) (code change): "retention policy deletion; CheckLocation validation error when retention engine deletes headers"
+- [#14701 [29x] Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin-](../../../../../changes/bcapps/14701.md) (code change): "basic warehouse locations; shipment bins; picked quantities; Subsequent picks no longer fail with 'Nothing to handle'"
+- [What's New: Warehouse Management (2023 release wave 2)](../../../../../videos/8KMcu4B_eTk.md) (video): "Nothing to Handle Error Summary Report; Pickable Quantity Analysis"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

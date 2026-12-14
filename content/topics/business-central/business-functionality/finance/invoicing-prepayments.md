@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:18.409Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -69,7 +69,8 @@ links:
     - topic/business-central/business-functionality/finance
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/65768
   guidelines: []
   changes:
     - change/bcapps/10061
@@ -87,7 +88,7 @@ coverage:
   learn: 4
   code: 11
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 42
@@ -147,6 +148,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10944 [main] bug 643971 - Enhance vendor and customer checks in advance letters and update blocked status validation](../../../../changes/bcapps/10944.md) (code change): "Advance letter creation now validates blocked customer and vendor status"
 - [#9416 [ALAppExtensions #30313]codeunit 441 "Prepayment Mgt." OnBeforeReleaseSalesDocument](../../../../changes/bcapps/9416.md) (code change): "OnBeforeUpdatePendingPrepaymentSales and OnAfterUpdatePendingPrepaymentSales events"
 - [#9719 [main] bug 643971 - Implement checks for blocked customers and vendors in advance letters](../../../../changes/bcapps/9719.md) (code change): "validate that customers and vendors are not blocked or privacy-blocked, preventing creation and posting"
+- [Dynamics 365 Business Central: A simple Date Formula testing tool](../../../../posts/yzhums-com/65768.md) (community post): "Date Formula testing tool for Dynamics 365 Business Central helps developers test due date calculation"
 
 ## Business Central pages and reports
 

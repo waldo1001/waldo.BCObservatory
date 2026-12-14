@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:18:10.092Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c4234e9c5a64535b8e5c6bfa88225172d09429c3
@@ -37,6 +37,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/156
     - change/bcquality/179
     - change/bcquality/178
@@ -228,6 +229,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#156 18 AL/BC patterns: style, data-modeling, web-services, appsource, breaking-changes, performance, testing](../../../../changes/bcquality/156.md), 2026-09-29
 - [#179 Add bounded knowledge retrieval](../../../../changes/bcquality/179.md), 2026-09-11
 - [#178 Separate deterministic analyzer rules from BCQuality](../../../../changes/bcquality/178.md), 2026-09-11

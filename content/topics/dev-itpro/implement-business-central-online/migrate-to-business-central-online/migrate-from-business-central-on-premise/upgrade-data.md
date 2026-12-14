@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -47,6 +47,8 @@ links:
   changes:
     - change/bcapps/11733
     - change/bcapps/12307
+    - change/bcapps/12907
+    - change/bcapps/12939
 learn_toc_path:
   - Implement Business Central online
   - Migrate to Business Central online
@@ -119,5 +121,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11733 Fix external storage migration for unsafe attachment filenames](../../../../../changes/bcapps/11733.md) (code change): "Attachments with unsafe filenames now migrate to external storage"
 - [#12307 Make UpgradeDefaultDimensions ParentId backfill set-based (via DataTransfer)](../../../../../changes/bcapps/12307.md) (code change): "significantly reducing upgrade runtime on large tables"
+- [#12907 Fix direct transfer upgrade without Inventory Setup](../../../../../changes/bcapps/12907.md) (code change): "Direct transfer order upgrade now handles missing Inventory Setup"
+- [#12939 Bug 654493: [29.x] ICM 51000002285173: Fix direct transfer upgrade](../../../../../changes/bcapps/12939.md) (code change): "Skip Inventory Setup access when no direct transfer orders need migration"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

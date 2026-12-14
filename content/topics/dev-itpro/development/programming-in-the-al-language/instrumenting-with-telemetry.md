@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.034Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -101,6 +101,11 @@ links:
     - change/al-go/2392
     - change/al-go/2395
     - change/bcapps/12432
+    - change/bcapps/14812
+    - change/bcapps/15016
+    - change/bcapps/9086
+    - change/bcapps/9094
+    - change/bcapps/9949
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -173,6 +178,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2392 AL-Go Telemetry Enhancements: repository fork and hosting information](../../../../changes/al-go/2392.md) (code change): "AL-Go telemetry now captures whether a repository is a fork and its GitHub hosting type"
 - [#2395 Prevent workflow telemetry failures from failing the workflow](../../../../changes/al-go/2395.md) (code change): "WorkflowPostProcess telemetry failures no longer cause the entire workflow to fail"
 - [#12432 [AB#647643] Retain remote files and safely retire verified local references](../../../../changes/bcapps/12432.md) (code change): "Removes unused deletion telemetry and updates the README configuration guidance"
+- [#14812 Fix report filename pattern identity metadata (AB#661303)](../../../../changes/bcapps/14812.md) (code change): "identity metadata with DataCaptionFields and FieldGroups to provide descriptive display"
+- [#15016 [Report Filename Manager] Invite layout editors to try filename patterns](../../../../changes/bcapps/15016.md) (code change): "Report Filename Manager invites layout editors to try the feature"
+- [#9086 Bug 641085: Document Check factbox does not update live on Purchase Invoice/Cr.Memo/Return Order](../../../../changes/bcapps/9086.md) (code change): "Document Check factbox now refreshes immediately when editing purchase"
+- [#9094 Add shared CompanyMetadata data source for report layouts](../../../../changes/bcapps/9094.md) (code change): "shared CompanyMetadata data source is now available for report layouts"
+- [#9949 [Bug 645022] UI improvements for report themes and header/footers (composite layout)](../../../../changes/bcapps/9949.md) (code change): "Telemetry no longer includes the raw user-entered layout description"
 - [Copilot Quota and AI consumption in Business Central.](../../../../posts/demiliani-com/17710.md) (community post): "telemetry signals 0000LT4 and RT0055 track consumption"
 - [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../../posts/waldo-be/317845.md) (community post): "extends Business Central's built-in telemetry capabilities by adding custom events"
 - [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../videos/b54ehH4AlFA.md) (video): "Financial Report Creation Telemetry; Row Definition Telemetry; Column Definition Telemetry"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.097Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,8 @@ links:
   posts:
     - post/yzhums-com/69067
   guidelines: []
+  changes:
+    - change/bcquality/207
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -138,10 +140,11 @@ Start with "Role Center Design in Business Central" for the concepts and the par
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#207 2 AL/BC UI patterns: client-expression in-list (AL0573) and Role Center AccessByPermission](../../../../../changes/bcquality/207.md) (code change): "using AccessByPermission for permission gating on Role Centers"
 - [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../../../posts/yzhums-com/69067.md) (community post): "Customize the Role Center. Index page for a yzhums series on customizing"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -101,6 +101,7 @@ links:
     - change/bcapps/10630
     - change/bcapps/11055
     - change/bcapps/11056
+    - change/bcquality/299
 learn_toc_path:
   - Business functionality
   - Finance
@@ -188,6 +189,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10630 Extend OnBeforeCheckBankAcc to skip specific bank reversal checks](../../../../changes/bcapps/10630.md) (code change): "skip specific bank reversal checks when reversing bank account ledger entries"
 - [#11055 Allow bank rec. duplicated transactions surfaced in UI](../../../../changes/bcapps/11055.md) (code change): "Bank reconciliation now exposes UI controls to allow users to process duplicate transactions"
 - [#11056 29.x: Allow bank rec. duplicated transactions surfaced in UI](../../../../changes/bcapps/11056.md) (code change): "Bank Acc. Reconciliation and Payment Reconciliation Journal pages now expose an existing option to allow duplicated transactions"
+- [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md) (code change): "Covers cash receipt and bank reconciliation line field mapping to ledger entries"
 - [Simplify Bank Reconciliation with Copilot in Dynamics 365 Business Central (2024)](../../../../videos/4Te11l2BxmQ.md) (video): "bank reconciliation; copilot; transaction matching; gl account suggestions"
 
 ## Business Central pages and reports

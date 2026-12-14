@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -168,7 +168,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14485 [Job Queue] Apply Job Timeout to tasks re-created by the dispatcher](../../../../changes/bcapps/14485.md) (code change): "Job Queue entries are now terminated according to their configured Job Timeout"
 - [#14499 Job Queue: resume interrupted finalization on task retry](../../../../changes/bcapps/14499.md) (code change): "Job Queue: resume interrupted finalization on task retry"
 - [#9820 Use ReadCommitted isolation for CalcFields in Job Queue Entry GetXmlContent](../../../../changes/bcapps/9820.md) (code change): "Job Queue Entry GetXmlContent method now uses ReadCommitted isolation when reading"
-- [#148 Add Job Queue reliability and scheduling guidance](../../../../changes/bcquality/148.md) (code change): "Require external side effects in Job Queue handlers to be idempotent"
+- [#148 Add Job Queue reliability and scheduling guidance](../../../../changes/bcquality/148.md) (code change): "Job Queue reliability and scheduling guidance. Six new performance guidance articles"
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../changes/bcquality/237.md) (code change): "Deleting a Job Queue Entry can lose business state"
 - [Background Page Tasks in Business Central Explained](../../../../posts/aardvarklabs-blog/3837.md) (community post): "Background page tasks enable pages to automatically refresh themselves or trigger actions"
 - [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../posts/demiliani-com/13961.md) (community post): "Codeunit 490 (Parallel Session Management) is an on-premises job scheduler that fans work across multiple sessions"

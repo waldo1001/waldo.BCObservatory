@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:34.651Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -129,7 +129,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [September 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-09-september-2026-cumulative-updates-for-dynamics-365-business-central--f7d4d25920.md) (community post): "September 2026 cumulative updates are available for Dynamics 365 Business Central across multiple release waves"
 - [(2025 DEC) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/13195.md) (community post): "Update 27.2 released for v27. Update 26.8 released for v26"
 - [Quick Tip: Get Ready: Upcoming Mandatory Features in Business Central Release Wave 27.0](../../../../posts/thinkaboutit-be/7073.md) (community post): "Release Wave 27.0 of Dynamics 365 Business Central introduces mandatory features"
-- [Quick Tip: Public preview for Business Central 2025 release wave 2 is available.](../../../../posts/thinkaboutit-be/7109.md) (community post): "Business Central version 27 is available in public preview for testing"
+- [Quick Tip: Public preview for Business Central 2025 release wave 2 is available.](../../../../posts/thinkaboutit-be/7109.md) (community post): "Business Central version 27 is available as a preview sandbox"
 - [Quick Tip: Business Central Update 27.5 Released and Version 28 Preview Sandboxes Available](../../../../posts/thinkaboutit-be/7650.md) (community post): "Business Central update 27.5 was released as the latest monthly update"
 - [General Available: Dynamics 365 Business Central 2025 release wave 2 (BC27)](../../../../posts/yzhums-com/67988.md) (community post): "Business Central 2025 release wave 2 (BC27) is now generally available for cloud and on-premises deployments"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2025)](../../../../posts/yzhums-com/68239.md) (community post): "Business Central 2025 release wave 2 (BC27) is now generally available with platform version 27.0.39966.0"

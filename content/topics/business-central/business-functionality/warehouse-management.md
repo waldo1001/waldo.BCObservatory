@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:25.040Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -270,6 +270,7 @@ links:
     - video/QfOgUCXg94o
     - video/sVlPlmok5U8
     - video/vnaySMIKnp8
+    - video/W2yhU8eXT5w
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610
     - post/olofsimren-com/3981
@@ -283,7 +284,7 @@ links:
     - change/bcapps/13201
     - change/bcapps/13331
     - change/bcapps/14508
-    - change/bcapps/8905
+    - change/bcapps/14701
     - change/bcapps/9224
     - change/bcapps/9333
 learn_toc_path:
@@ -298,7 +299,7 @@ children:
 coverage:
   learn: 26
   code: 52
-  video: 5
+  video: 6
   blog: 3
   guideline: 0
 bc_forms:
@@ -403,13 +404,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11157 [main] Bug 647991 Assembly-to-Order Item Incorrectly Blocks Shipment of Unrelated Sales Order Line](../../../changes/bcapps/11157.md) (code change): "Posting inventory picks for non-ATO lines no longer fails due to pending warehouse"
 - [#12293 Remove CLEAN27 from Warehouse](../../../changes/bcapps/12293.md) (code change): "Removes code guarded by CLEAN27 from warehouse codeunits"
 - [#12541 Preserve transfer line UOM when toggling Direct Transfer](../../../changes/bcapps/12541.md) (code change): "Preserve transfer line UOM when toggling Direct Transfer"
-- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../changes/bcapps/13201.md) (code change): "Retention policy now works correctly with posted inventory documents"
+- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../changes/bcapps/13201.md) (code change): "Bin Mandatory must be equal to 'No' in Location; Posted Invt. Pick Header and Posted Invt. Put-away Header"
 - [#13331 [Main]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/13331.md) (code change): "Fixed lot quantity calculation in FEFO picking to respect unit of measure constraints"
 - [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/14508.md) (code change): "preventing incorrect line splitting and shipment shortages"
-- [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../changes/bcapps/8905.md) (code change): "Reservation entries for project job planning lines now get the same source reference"
+- [#14701 [29x] Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin-](../../../changes/bcapps/14701.md) (code change): "Warehouse pick fails with Nothing to handle when an earlier unshipped pick uses a non-default shipment bin"
 - [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Whse.-Source - Create Document. The description does not say what each fix does"
 - [#9333 [Main]-Bin content Block Movement does not prevent outbound posting for negative adjustments and sales orders](../../../changes/bcapps/9333.md) (code change): "Warehouse management logic updated to enforce bin content block rules consistently"
-- [Direct transfers from warehouse-enabled locations in Business Central 2026 wave 2](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610.md) (community post): "Direct transfers now support outbound warehouse handling at the source location"
+- [Direct transfers from warehouse-enabled locations in Business Central 2026 wave 2](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610.md) (community post): "Direct transfers from warehouse-enabled locations; outbound warehouse handling; bin management"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "warehouse receipts, picks, counts, and transfers directly from tablets"
 - [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish Positive and Negative Adjustments from Item Journals versus Physical Inventory Journals"
 - [What's New: Warehouse Management (2023 release wave 2)](../../../videos/8KMcu4B_eTk.md) (video): "put-away templates; bin policy; warehouse configuration; picking by ranking"
@@ -417,6 +418,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Concurrency in Warehousing (2024 release wave 1)](../../../videos/QfOgUCXg94o.md) (video): "Concurrency in Warehousing (2024 release wave 1)"
 - [What's New: Project Management Receive Project Items with Receipts or Put-Aways(2025 release wave 1)](../../../videos/sVlPlmok5U8.md) (video): "warehouse receipt; put-away; project purchases; warehouse processes"
 - [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "Warehouse Putaway for Production Output; Automatic Putaway Document Generation; Putaway Creation"
+- [What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)](../../../videos/W2yhU8eXT5w.md) (video): "barcode scanning; mobile app; warehouse pick; continuous scanning"
 
 ## Business Central pages and reports
 

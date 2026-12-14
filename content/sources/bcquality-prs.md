@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 138 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 139 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:15:19.223Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2a84b0ce224cf0ee9fcc5448d6f3126a1e2c846ea85a3eb4bf58dd7bed9174f0
+  input_hash: a3abdc9b27596081564ac12f88430db16c73ec10222f56e3930e25607d4d768b
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -172,6 +172,7 @@ links:
     - change/bcquality/310
     - change/bcquality/311
     - change/bcquality/312
+    - change/bcquality/314
     - change/bcquality/316
 source_id: bcquality-prs
 kind: github-pr
@@ -179,15 +180,15 @@ url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 138
+item_count: 139
 footprint:
   systems:
     - id: development
-      weight: 245
+      weight: 247
     - id: platform
       weight: 30
     - id: copilot
-      weight: 17
+      weight: 18
     - id: integration
       weight: 11
     - id: administration
@@ -196,9 +197,9 @@ footprint:
       weight: 7
   topics:
     - id: main
-      weight: 138
+      weight: 139
     - id: feature
-      weight: 81
+      weight: 82
     - id: fix
       weight: 32
     - id: other
@@ -213,7 +214,7 @@ last_item: "2026-12-10"
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 138 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 139 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -221,9 +222,9 @@ last_item: "2026-12-10"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (245) | main (138) |  |
-| platform (30) | feature (81) |  |
-| copilot (17) | fix (32) |  |
+| development (247) | main (139) |  |
+| platform (30) | feature (82) |  |
+| copilot (18) | fix (32) |  |
 | integration (11) | other (18) |  |
 | administration (9) | refactor (7) |  |
 | reporting (7) |  |  |
@@ -233,11 +234,12 @@ last_item: "2026-12-10"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 61
+- 2026-Q4: **************************************** 62
 
 ## Most recent
 
 - [#316 Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)](../changes/bcquality/316.md) (2026-12-10)
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../changes/bcquality/314.md) (2026-12-10)
 - [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../changes/bcquality/312.md) (2026-12-10)
 - [#311 Restore filename labels for inherent-permissions samples](../changes/bcquality/311.md) (2026-12-08)
 - [#310 Correct inherent permissions least-privilege guidance](../changes/bcquality/310.md) (2026-12-08)
@@ -256,6 +258,5 @@ Items per quarter, oldest first:
 - [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../changes/bcquality/276.md) (2026-11-19)
 - [#280 knowledge(testing): ExpectedError must identify the intended error](../changes/bcquality/280.md) (2026-11-19)
 - [#281 fix: align READ domain examples and the event parameter addition article](../changes/bcquality/281.md) (2026-11-19)
-- [#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call](../changes/bcquality/275.md) (2026-11-18)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

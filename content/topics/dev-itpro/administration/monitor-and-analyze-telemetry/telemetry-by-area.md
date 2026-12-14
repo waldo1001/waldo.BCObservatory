@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:57.135Z"
   flags: []
 generated:
-  at: "2026-12-06T00:55:02.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -370,6 +370,8 @@ links:
     - video/IAacWsvav1E
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/13904
 learn_toc_path:
   - Administration
   - Monitor and analyze telemetry
@@ -844,10 +846,11 @@ Start with "Business Central Telemetry Area Overview" to see how events map to t
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#13904 [29.X]-Unposted Purchase Return Orders and Credit Memos should be added to the Find Entries.](../../../../changes/bcapps/13904.md) (code change): "Find Entries now lists unposted purchase return orders and credit memos"
 - [What's New: Enhanced Index Management (2026 release wave 1)](../../../../videos/IAacWsvav1E.md) (video): "Index Lifecycle Telemetry Events"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

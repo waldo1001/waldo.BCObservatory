@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,11 +102,8 @@ links:
   posts:
     - post/yzhums-com/67269
     - post/yzhums-com/68786
-    - post/yzhums-com/70952
-    - post/yzhums-com/70986
     - post/yzhums-com/72006
     - post/yzhums-com/73895
-    - post/yzhums-com/74458
   guidelines: []
   changes:
     - change/bcapps/10150
@@ -126,6 +123,7 @@ links:
     - change/bcapps/14240
     - change/bcapps/14281
     - change/bcapps/14506
+    - change/bcapps/8905
     - change/bcapps/9465
     - change/bcapps/9466
     - change/bcapps/9651
@@ -144,7 +142,7 @@ coverage:
   learn: 9
   code: 0
   video: 1
-  blog: 7
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 888b74b93d1eeef22093ba36d001ab2c7bf2b77c2a4111f3091c847717c8cf31
@@ -216,6 +214,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14240 [Main]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14240.md) (code change): "lot-tracked items with Strict Expiration Posting enabled"
 - [#14281 Fix manufacturing enum fallback in item journals](../../../../changes/bcapps/14281.md) (code change): "item tracking validation, recurring journal selection"
 - [#14506 [29.x]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14506.md) (code change): "inventory picks for lot-tracked items with Strict Expiration Posting enabled"
+- [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../../changes/bcapps/8905.md) (code change): "source reference on reservation entries created from Job Planning Line"
 - [#9465 [Extensibility Request] issue 30350: add OnBeforeTestFirstApplyItemLedgerEntryTracking event](../../../../changes/bcapps/9465.md) (code change): "A new integration event OnBeforeTestFirstApplyItemLedgerEntryTracking was added to codeunit 22 so extensions can validate item tracking"
 - [#9466 [Extensibility Request] issue 30351: extend OnCheckExpirationDateOnBeforeAssignExpirationDate event](../../../../changes/bcapps/9466.md) (code change): "extend OnCheckExpirationDateOnBeforeAssignExpirationDate event"
 - [#9651 [Extensibility Request] issue 30352: add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot](../../../../changes/bcapps/9651.md) (code change): "add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot"
@@ -225,11 +224,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9982 [Main] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order levelInitial Commit](../../../../changes/bcapps/9982.md) (code change): "item tracking validation for assigned lot numbers was evaluated at the warehouse pick level"
 - [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../../posts/yzhums-com/67269.md) (community post): "automatically create Lot/Serial No. Information card on posting; item tracking; lot numbers; serial numbers"
 - [Dynamics 365 Business Central: How to record extra serial or lot number information (Item Tracking Comments)](../../../../posts/yzhums-com/68786.md) (community post): "Recording extra information for serial or lot numbers using the Item Tracking Comments feature"
-- [Business Central 2026 release wave 1 (BC28): Add pictures to item variants to differentiate product options](../../../../posts/yzhums-com/70952.md) (community post): "Users can store images for item variants directly in the Item Variant Card"
-- [Business Central 2026 release wave 1 (BC28): Define item attributes for item variants](../../../../posts/yzhums-com/70986.md) (community post): "Item variants can now have attribute values assigned at the variant level"
 - [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../../posts/yzhums-com/72006.md) (community post): "serial-tracked items get one line with quantity 1 per serial number"
 - [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../../posts/yzhums-com/73895.md) (community post): "merging multiple inventory lot numbers into one lot in Business Central"
-- [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../../../../posts/yzhums-com/74458.md) (community post): "extend the Item Ledger Entries page to include filtering by item attributes"
 - [What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)](../../../../videos/WZUQ9X26MLo.md) (video): "EUDR item marking on item card; Lot number certificate information"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

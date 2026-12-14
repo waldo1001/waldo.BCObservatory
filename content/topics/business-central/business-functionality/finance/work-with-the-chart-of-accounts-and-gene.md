@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,6 +204,7 @@ links:
     - post/yzhums-com/66675
     - post/yzhums-com/67275
     - post/yzhums-com/71645
+    - post/yzhums-com/77601
   guidelines: []
   changes:
     - change/bcapps/10184
@@ -220,6 +221,10 @@ links:
     - change/bcapps/13488
     - change/bcapps/14364
     - change/bcapps/14574
+    - change/bcapps/14970
+    - change/bcapps/15098
+    - change/bcapps/15176
+    - change/bcapps/8959
     - change/bcapps/9071
     - change/bcapps/9339
     - change/bcapps/9343
@@ -227,6 +232,7 @@ links:
     - change/bcapps/9421
     - change/bcapps/9455
     - change/bcapps/9570
+    - change/bcapps/9587
     - change/bcquality/57
 learn_toc_path:
   - Business functionality
@@ -239,7 +245,7 @@ coverage:
   learn: 12
   code: 59
   video: 11
-  blog: 11
+  blog: 12
   guideline: 0
 bc_forms:
   - 1
@@ -365,6 +371,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13488 [29.X]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13488.md) (code change): "G/L entries moving amounts between receivables accounts use correct ACY values"
 - [#14364 [main] Align G/L Register Posting Date with released schema](../../../../changes/bcapps/14364.md) (code change): "The G/L Register table schema in W1 is updated to match"
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../../../../changes/bcapps/14574.md) (code change): "unbalanced G/L account when a payment used a different vendor posting group"
+- [#14970 Align NL G/L Account omit-description field ID with W1](../../../../changes/bcapps/14970.md) (code change): "The NL localization of table 15 'G/L Account' now uses field ID 70"
+- [#15098 Update declared permissions on Review G/L Entries pages](../../../../changes/bcapps/15098.md) (code change): "Review General Ledger Entries pages now declare only the permissions they need"
+- [#15176 SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections](../../../../changes/bcapps/15176.md) (code change): "G/L account lines always export with their own account rather than inheriting from other lines"
+- [#8959 Deliverable 638799: Spend Requests in Base App](../../../../changes/bcapps/8959.md) (code change): "General journal lines and purchase documents can reference a spend request number"
 - [#9071 Merged from [28.x]The transaction cannot be completed because it will cause inconsistencies in the G/L Entry table"](../../../../changes/bcapps/9071.md) (code change): "inconsistencies in the G/L Entry table in codeunit Gen. Jnl.-Post Line"
 - [#9339 [master][Gen. Jnl.-Post Line]` Add var NextEntryNo, var NextVATEntryNo, and var NextTransactionNo to OnAfterInitGLRegister in StartPosting](../../../../changes/bcapps/9339.md) (code change): "OnAfterInitGLRegister in StartPosting gains var NextEntryNo, NextVATEntryNo"
 - [#9343 [master][Event Request] Request at table 98 "General Ledger Setup",](../../../../changes/bcapps/9343.md) (code change): "New events were added to table 98 General Ledger Setup"
@@ -372,6 +382,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9421 [Event Request] codeunit 367 "CheckManagement": add OnFinancialVoidCh…](../../../../changes/bcapps/9421.md) (code change): "balance-account posting logic in financial void check operations"
 - [#9455 Update permissions for G/L Transaction table](../../../../changes/bcapps/9455.md) (code change): "Access to the G/L Transaction table is added across Base Application"
 - [#9570 [Master]-Rounding Differences in ARAP with Deferrals and Non-Deductible VAT](../../../../changes/bcapps/9570.md) (code change): "Changes the core posting logic in codeunit 12"
+- [#9587 Concurrent posting for General Ledger entries](../../../../changes/bcapps/9587.md) (code change): "Modifies Gen. Jnl.-Post Line, Gen. Jnl.-Post Batch and Gen. Jnl.-Post Reverse"
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md) (code change): "posting ledger entries, dimension sets, applying entries, due dates, reversals, journal balance"
 - [Oops, I Did It Again: Reversing G/L Transactions in Business Central](../../../../posts/miljan-rs/908.md) (community post): "three methods to reverse General Ledger transactions in Business Central"
 - [BC Friday Tips #38 Keep Description](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-38-keep-description--56fbbccc2b.md) (community post): "Keep Description field preserves the description text when switching between account types"
@@ -384,6 +395,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: “There is nothing to post because the journal does not contain a quantity or amount” when posting Recurring Journals](../../../../posts/yzhums-com/66675.md) (community post): "Recurring journals allow posting of fixed and variable amounts for repetitive transactions"
 - [Dynamics 365 Business Central: Require users to enter a more detailed description when posting a journal line of type G/L Account (Omit Default Descr. in Jnl.)](../../../../posts/yzhums-com/67275.md) (community post): "Journal descriptions carry over to G/L entries, so better descriptions improve the audit trail"
 - [Dynamics 365 Business Central: How to copy (synchronize) the Incoming Document to all Gen. Journal Lines](../../../../posts/yzhums-com/71645.md) (community post): "Incoming documents in BC can be attached to general journal lines but are limited"
+- [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../../../../posts/yzhums-com/77601.md) (community post): "controls how credit memos are recorded in the general ledger"
 - [Working with Amount Fields](../../../../videos/1ugAYeEZLaU.md) (video): "amount fields; debit and credit; general ledger"
 - [What's New: Fixed and Variable G/L Allocations (2023 release wave 2)](../../../../videos/BZF4MrVfvfY.md) (video): "Fixed and Variable G/L Allocations"
 - [Comparing Correcting and Reversing Entries Between Dynamics GP and Dynamics Business Central (2024)](../../../../videos/fIktVTGZkjE.md) (video): "correcting entries; reversing entries; journal entries; dimensions; general ledger; posting"

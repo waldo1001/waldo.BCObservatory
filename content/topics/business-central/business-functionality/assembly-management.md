@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.816Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -212,6 +212,7 @@ links:
   localizations: []
   videos:
     - video/dD_2NEs3A40
+    - video/JoGW2xlIq0I
   posts:
     - post/yzhums-com/68852
   guidelines: []
@@ -228,7 +229,7 @@ children:
 coverage:
   learn: 20
   code: 33
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -326,6 +327,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13862 [29.X]-Serial numbers selected on Assembly Order component lines are deleted when running Calculate Regenerative Plan, without carrying out action messages.](../../../changes/bcapps/13862.md) (code change): "Serial numbers selected on assembly order component lines are kept when Calculate Regenerative Plan runs"
 - [Dynamics 365 Business Central: Is it possible to change the Variant Code for an item that has already been posted?](../../../posts/yzhums-com/68852.md) (community post): "Item Reclassification Journals cannot change variant codes because variants are treated as distinct items"
 - [What's New: Project Management (2024 release wave 1)](../../../videos/dD_2NEs3A40.md) (video): "Assembly-to-order in projects; Assembly policy setting in projects"
+- [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../videos/JoGW2xlIq0I.md) (video): "assembly orders; emissions tracking; Assembly Order Emissions Calculation"
 
 ## Business Central pages and reports
 

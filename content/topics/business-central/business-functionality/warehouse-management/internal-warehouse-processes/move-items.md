@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:52.381Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -71,7 +71,8 @@ links:
     - topic/business-central/business-functionality/warehouse-management/internal-warehouse-processes
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610
   guidelines: []
   changes:
     - change/bcapps/10072
@@ -91,7 +92,7 @@ coverage:
   learn: 4
   code: 13
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 393
@@ -154,6 +155,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10924 [main] Bug 648630 Movement Worksheet Creates Incorrect Warehouse Movement for FEFO Lot-Tracked Items](../../../../../changes/bcapps/10924.md) (code change): "Movement Worksheet Creates Incorrect Warehouse Movement for FEFO"
 - [#12541 Preserve transfer line UOM when toggling Direct Transfer](../../../../../changes/bcapps/12541.md) (code change): "UOM and converted quantity are retained during Direct Transfer toggle"
 - [#9264 [master] Bin Capacity Policy "Prohibit More Than Max. Cap." fails and allows more than the maximum Capacity, when you split lines on Inventory Movement](../../../../../changes/bcapps/9264.md) (code change): "Bin Capacity Policy 'Prohibit More Than Max. Cap.' was incorrectly allowing overflow"
+- [Direct transfers from warehouse-enabled locations in Business Central 2026 wave 2](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610.md) (community post): "Direct transfers now support outbound warehouse handling; Posting method can be set per transfer route"
 
 ## Business Central pages and reports
 

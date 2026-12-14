@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:17:59.095Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a233e54e3256f964deca760b3925db229d67f226
@@ -42,6 +42,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/277
 repo_path: microsoft/knowledge/xmlport/xmlport-run-import-argument-must-match-direction.md
 layer: microsoft
@@ -97,6 +98,7 @@ See sample: [`xmlport-run-import-argument-must-match-direction.bad.al`](https://
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#277 knowledge: translations, assisted setup, API queries, and a new xmlport domain](../../../../changes/bcquality/277.md), 2026-11-19
 
 ---

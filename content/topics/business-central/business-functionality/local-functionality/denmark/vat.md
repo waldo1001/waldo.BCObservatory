@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:32.608Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,12 +49,12 @@ links:
   topics:
     - topic/business-central/business-functionality/local-functionality/denmark
   localizations: []
-  videos:
-    - video/hcu7T3qLdDA
+  videos: []
   posts: []
   guidelines: []
   changes:
     - change/bcapps/12943
+    - change/bcapps/14860
     - change/bcapps/9543
 learn_toc_path:
   - Business functionality
@@ -67,7 +67,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 1
+  video: 0
   blog: 0
   guideline: 0
 bc_forms:
@@ -113,8 +113,8 @@ The pages are independent, so start with the one that matches your task. For EU 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#12943 DK VAT Return Periods regression fix for frequency-aware parsing](../../../../../changes/bcapps/12943.md) (code change): "The Danish VAT Return Periods parser now correctly handles the official SKAT API XML structure"
+- [#14860 [DK] Support SAF-T Financial format version 2.1](../../../../../changes/bcapps/14860.md) (code change): "Adds Danish SAF-T Financial format 2.1 export to the SAF-T Modification DK app"
 - [#9543 Support VAT return reporting frequencies in Denmark](../../../../../changes/bcapps/9543.md) (code change): "Danish electronic VAT declaration now reads SKAT VAT return periods with their reporting"
-- [What's New: The Danish Bookkeeping Act (2024 release wave 1)](../../../../../videos/hcu7T3qLdDA.md) (video): "The Danish Bookkeeping Act; SAF-T; certification; audit file export; vat reporting"
 
 ## Business Central pages and reports
 

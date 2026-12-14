@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -113,6 +113,8 @@ links:
   changes:
     - change/bcapps/13952
     - change/bcapps/13953
+    - change/bcapps/14818
+    - change/bcquality/198
     - change/bcquality/226
 learn_toc_path:
   - Development
@@ -175,7 +177,9 @@ Start with the SIFT and NCCI overview pages to understand the two approaches. Th
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13952 Add key on Email Message Attachment Data to speed up email deletion](../../../../../changes/bcapps/13952.md) (code change): "Adds an index on the Data media field to avoid full table scans"
-- [#13953 Add key on Email Message Attachment Data to speed up email deletion (backport to releases/29.x)](../../../../../changes/bcapps/13953.md) (code change): "A database key was added to the Data field of the Email Message Attachment table"
+- [#13953 Add key on Email Message Attachment Data to speed up email deletion (backport to releases/29.x)](../../../../../changes/bcapps/13953.md) (code change): "Adds a key on the Data (Media) field of the Email Message Attachment table"
+- [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes when the IC Partner table is empty"
+- [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "workload-based and overlapping indexes, buffered inserts, aggregate-before-write"
 - [#226 Performance knowledge: justify low-selectivity fields in key columns](../../../../../changes/bcquality/226.md) (code change): "low-selectivity fields in table keys requiring evidence such as filtered reads"
 - [Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates](../../../../../posts/aardvarklabs-blog/4056.md) (community post): "administrators to manage indexes and SIFT keys directly through the Index Management page"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs provide significant performance advantages over random GUIDs"

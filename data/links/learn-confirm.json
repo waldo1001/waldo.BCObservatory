@@ -13576,6 +13576,161 @@
         }
       ]
     },
+    "change/bcapps/15101": {
+      "kind": "change",
+      "hash": "da67c04c9ef3f46da692bee97c8aec5d36779fa091a26f73445a87413dcff2e6",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/security/Setting-Database-Owner-and-Security-Administration-Permissions",
+          "reason": "Documents permissions management, related to removing PA-adhoc permission set assignment"
+        }
+      ]
+    },
+    "change/bcapps/15105": {
+      "kind": "change",
+      "hash": "242f5f7eb646b51d4ee30889b263db5e888bc5d344c0742c62f6003e02796f08",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
+          "reason": "Documents Expense Agent functionality including receipt handling and expense report processing"
+        }
+      ]
+    },
+    "change/bcapps/15106": {
+      "kind": "change",
+      "hash": "7cb6fa3e115ea82296c647e4dad57dc2d2aa8fc13d9f607a040d2f15a2b7a99e",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-report",
+          "reason": "Documents IRS 1099 forms reporting, submission, and vendor overview for US businesses"
+        }
+      ]
+    },
+    "change/bcapps/15115": {
+      "kind": "change",
+      "hash": "6d5713ae17218ba4632b357ce8850ed098c08db4636fc9b519ac5ab7fcaed5be",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-average-cost",
+          "reason": "Documents average cost calculation and item cost adjustments affecting deletion operations"
+        }
+      ]
+    },
+    "change/bcapps/15116": {
+      "kind": "change",
+      "hash": "0843309773c45c5447a735d9633fbf73441d3a6d5ef3ed81de7e72f77538408f",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-20",
+          "reason": "Documents Calculate and Post VAT Settlement report functionality and posting behavior"
+        }
+      ]
+    },
+    "change/bcapps/15137": {
+      "kind": "change",
+      "hash": "383d4c4cc5d0d5722be85a3f65db042c42692031d79d30f74767ef3f61a8bd54",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deleted-objects-25w1",
+          "reason": "Documents performance improvements through object optimizations, including table changes in base app"
+        }
+      ]
+    },
+    "change/bcapps/15140": {
+      "kind": "change",
+      "hash": "3ab1c1a227a60246b3a6a0d4ef36e11fd5827df4e4173874d10e96da7f8839b1",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-business-skills",
+          "reason": "Documents Business Skills customization guide for describing business processes to Copilot"
+        }
+      ]
+    },
+    "change/bcapps/15145": {
+      "kind": "change",
+      "hash": "f6a100af85b00a92fb108f8896edf6ac0431a629ffc778e7d7c4902a2a924619",
+      "at": "2026-12-14T00:42:06.591Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-overview",
+          "reason": "Documents Processes Agent (PA) V2 implementation and task execution in AL code"
+        }
+      ]
+    },
+    "change/bcapps/15161": {
+      "kind": "change",
+      "hash": "d73e492e0bcd9c47819e146250220433248e3657e340763c7b56b5f88290f944",
+      "at": "2026-12-14T00:42:07.565Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources",
+          "reason": "Documents Business Central AI resources and supported LLMs including GPT-6 chat deployments"
+        }
+      ]
+    },
+    "change/bcapps/15176": {
+      "kind": "change",
+      "hash": "81ef16aafdf25b4fbd88f282ab98c8bcb5d7b2af5cb1f955711d53ca0438f383",
+      "at": "2026-12-14T00:42:07.565Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Norway/ui-extensions-setup-and-generate-saf-t-files-no",
+          "reason": "Documents SAF-T file export setup and mapping including chart of accounts and VAT setup"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
+          "reason": "Documents SAF-T audit file export format compliance for Danish localization"
+        }
+      ]
+    },
+    "change/bcapps/15214": {
+      "kind": "change",
+      "hash": "6362a4b240bf180aae3e3ef895e710cd9795515eecaa60945f02d5c0d05342c3",
+      "at": "2026-12-14T00:42:07.565Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-set-up-workflows",
+          "reason": "Documents approval workflow setup and configuration for business process automation"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-use-workflows",
+          "reason": "Documents approval workflow usage including sequential approvals for sensitive transactions"
+        }
+      ]
+    },
+    "change/bcapps/15226": {
+      "kind": "change",
+      "hash": "ea6d7c487cebe42cd78aed760fbdf457d0a7885f8e282eeec197582e69dc4225",
+      "at": "2026-12-14T00:42:07.565Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
+          "reason": "Documents Expense Agent functionality for receipt processing and expense report handling"
+        }
+      ]
+    },
+    "change/bcapps/15231": {
+      "kind": "change",
+      "hash": "ef0f4c1a4539ec467b0ed069e3e672584090bdd2ad6462b43ec4f64998fa07c2",
+      "at": "2026-12-14T00:42:07.565Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-general-journal-post-line-overview",
+          "reason": "Documents Item Journal posting architecture and concurrent posting operations"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-setup-general",
+          "reason": "Documents inventory setup including concurrent posting features for inventory transactions"
+        }
+      ]
+    },
     "change/bcapps/5833": {
       "kind": "change",
       "hash": "9174c78b72b811b1eb60a7dd851f6c85ca9335445b45b25e5a7a2648aeb53d5c",
@@ -13584,16 +13739,16 @@
     },
     "change/bcapps/6857": {
       "kind": "change",
-      "hash": "56ea18db3ef60b062b0e22d51079d358e9714be5f9cc9837b91997be585ae3e2",
-      "at": "2026-12-05T01:01:45.806Z",
+      "hash": "6ece6c1a97ad12ad9fb9b80d824c74f1cfa170f66e799ba58803e3cf3c8d820e",
+      "at": "2026-12-14T00:42:07.565Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance",
-          "reason": "Documents SIFT index performance, design, and maintenance considerations for aggregate queries."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-technology",
+          "reason": "Documents SIFT index technology and performance optimization for aggregate queries"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-technology",
-          "reason": "Documents SumIndexField Technology (SIFT) for fast aggregate calculations in large tables."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sift-performance",
+          "reason": "Documents SIFT index performance maintenance and design considerations for indexes"
         }
       ]
     },
@@ -13755,12 +13910,12 @@
     },
     "change/bcapps/8577": {
       "kind": "change",
-      "hash": "fd4fd554704d702f37e21c3262eb490d0048c592e65aeeba1ae57216f7494bdb",
-      "at": "2026-11-30T14:56:48.918Z",
+      "hash": "0694863c14756f18a861832a64778944a4e42f51002d275d2b8c53b4dcd3ebcd",
+      "at": "2026-12-14T00:42:07.565Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Documents Shopify item and variant synchronization between Business Central and Shopify that this fix improves"
+          "reason": "Documents item and product variant synchronization with Shopify"
         }
       ]
     },
@@ -13816,12 +13971,16 @@
     },
     "change/bcapps/8713": {
       "kind": "change",
-      "hash": "e70d8339b6bd34afc9075d92fbe9e99624a985e119b916dd038f0970bf4a67ba",
-      "at": "2026-11-30T14:56:48.918Z",
+      "hash": "3864b00c74d2f3bd69e49b54603ab7937921070b8c130794fd480d95ba4b4e4b",
+      "at": "2026-12-14T00:42:07.565Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
-          "reason": "Documents Shopify Connector product synchronization and bidirectional data flow that exposed procedures enable"
+          "reason": "Documents Shopify Connector product synchronization and integration overview"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/walkthrough-setting-up-and-using-shopify",
+          "reason": "Documents Shopify Connector setup and product synchronization procedures"
         }
       ]
     },
@@ -13908,8 +14067,8 @@
     },
     "change/bcapps/8771": {
       "kind": "change",
-      "hash": "c6a69f4c46672be3ba7429fcc6406f1f2f27e01202568be0cfe5de9ceee63caf",
-      "at": "2026-11-30T14:56:48.074Z",
+      "hash": "f8c92802e8fce64ace5ff010d7ee94bd9a3ad517298479e702d416b753b0e01c",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": []
     },
     "change/bcapps/8871": {
@@ -13925,12 +14084,12 @@
     },
     "change/bcapps/8874": {
       "kind": "change",
-      "hash": "a8123e917c77697fad53c1138d0ce4bc555b50b5317c6acc4587b72f49d69f7b",
-      "at": "2026-11-30T14:56:48.074Z",
+      "hash": "2fd2a687b10bb69b14c85e4b0979fa30fa9e8818baeab97f2639d53992eff603",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-about-item-types",
-          "reason": "Service Line quantity rounding for Item-type service lines relates to understanding item types"
+          "reason": "Documents item types (Inventory, Non-Inventory, Service) and their features, relevant to Item-type service lines."
         }
       ]
     },
@@ -14059,12 +14218,12 @@
     },
     "change/bcapps/8967": {
       "kind": "change",
-      "hash": "5cce80becdd5cd038d4a2b2304a97d0ff42cccc2c440b113afa4d8a83fbe7f41",
-      "at": "2026-12-06T00:53:14.909Z",
+      "hash": "5c40dd73a27488903c1a19fbd69b848b2bf118f0a5832bd30a2f423f06a9d690",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-development-toolkit-permissions",
-          "reason": "Documents agent permissions and access control configuration."
+          "reason": "Documents agent permissions and access controls relevant to archiving agents in Business Central."
         }
       ]
     },
@@ -14096,12 +14255,12 @@
     },
     "change/bcapps/9014": {
       "kind": "change",
-      "hash": "bdde1a79140846d82b88343843e26dcb74e1abfbf9178a5511b1e1b1c47facfc",
-      "at": "2026-11-30T14:56:48.081Z",
+      "hash": "f61b9dba1b7522bfebc426623ff66d763f41d948657fd79e3cc33cf10a8d31c1",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-to-set-up-a-document-exchange-service",
-          "reason": "Documents document exchange service setup, relevant to E-Document data exchange implementation"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-access-modifiers",
+          "reason": "Explains access modifiers in AL, directly relevant to removing Access = Internal from E-Doc codeunit."
         }
       ]
     },
@@ -14319,12 +14478,12 @@
     },
     "change/bcapps/9083": {
       "kind": "change",
-      "hash": "78bb020871b12b3e57ad7491f619f0270eefa8a20a09fd2c7f668109fad13b22",
-      "at": "2026-11-30T14:56:49.126Z",
+      "hash": "dac187beef23371a15f32962edd2e517e94dcb0d680d4f422f3793367bce3364",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-prices-and-discounts",
-          "reason": "Documents setup of sales prices and discounts including customer-level pricing configuration."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations",
+          "reason": "Documents extending price calculations in Business Central, relevant to project journal task-level pricing logic."
         }
       ]
     },
@@ -14400,12 +14559,12 @@
     },
     "change/bcapps/9094": {
       "kind": "change",
-      "hash": "e3cae888c85ccea638b9645e4ada2efbc0ee4b7e419996a0b54b3bfe392c5162",
-      "at": "2026-11-30T14:56:49.824Z",
+      "hash": "5e784e58a72f5a552989eeba9033137a04b174217cd86fae95c629912e10761c",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-howto-rdl-report-layout",
-          "reason": "Documents report layout design and data sources for reports using CompanyMetadata."
+          "reason": "Explains report layout design and data sources, relevant to adding CompanyMetadata data source for report layouts."
         }
       ]
     },
@@ -14555,12 +14714,12 @@
     },
     "change/bcapps/9127": {
       "kind": "change",
-      "hash": "a921fbbd46600c6e7cdddb1689e9e866f2e892e9100c25173a7c97105ccd2dc4",
-      "at": "2026-11-30T14:56:53.787Z",
+      "hash": "a3c147a7b4cff1c46c71512cf6b5e09781e9e241bca059723f1267d693bfd284",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/admin-how-to-set-up-a-dynamics-crm-connection",
-          "reason": "Dataverse cloud endpoints and connection setup enable cross-system data integration with sovereign cloud support."
+          "reason": "Documents Dataverse connection setup including cloud endpoints configuration for sovereign clouds."
         }
       ]
     },
@@ -14577,16 +14736,12 @@
     },
     "change/bcapps/9130": {
       "kind": "change",
-      "hash": "566ab5879d97bb06722dcca95bc8c31e7d45725a944db3fb954b9a49d8edbeb5",
-      "at": "2026-10-24T00:27:25.924Z",
+      "hash": "f48dc81e5a3a1eeba389735f350be363de0ef81f5c01a49200155210292054a8",
+      "at": "2026-12-14T00:42:06.841Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/subcontracting-component-supply-methods",
-          "reason": "Explains component supply methods in subcontracting and vendor-supplied components."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-events-example",
-          "reason": "Documents events and event subscribers for component communication in Business Central."
+          "reason": "Documents component supply methods in subcontracting including vendor-supplied components approach."
         }
       ]
     },
@@ -14614,12 +14769,16 @@
     },
     "change/bcapps/9139": {
       "kind": "change",
-      "hash": "6ebc86c0665686713fbd0c96efd9a4b4144e9cc528a6b6db4182a1b12d873065",
-      "at": "2026-12-06T00:53:14.909Z",
+      "hash": "b9fcdbb09e7cfcecc254a213d0e0fc16f4e2e6c0f76635177a5d87471c9175c6",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Documents Payables Agent setup and permission configuration."
+          "reason": "Documents Payables Agent setup, configuration, and user access permissions for processing invoices."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissions-on-database-objects",
+          "reason": "Documents how to assign permissions to objects, relevant to fixing permission errors."
         }
       ]
     },
@@ -14754,12 +14913,16 @@
     },
     "change/bcapps/9188": {
       "kind": "change",
-      "hash": "1286b062bb22dc3d0723f69a5d12be2a8a28ddea6d3ff2b98a4b2d5c5ff727f4",
-      "at": "2026-10-28T10:51:57.795Z",
+      "hash": "92649448289967b8de0cad8405c9f1479442eacc8fe0752473be1bc6da84af6b",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/walkthrough-setting-up-and-using-shopify",
-          "reason": "Shopify connector customer creation and order import from Shopify"
+          "reason": "Documents Shopify Connector setup and customer management during order processing."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central",
+          "reason": "Documents Shopify integration with Business Central including customer record import and synchronization."
         }
       ]
     },
@@ -14859,16 +15022,16 @@
     },
     "change/bcapps/9206": {
       "kind": "change",
-      "hash": "7122e50111d4e6b7e609dac6655c34bc2c8e5518f36e715df4d4180071aee615",
-      "at": "2026-11-30T14:56:56.816Z",
+      "hash": "4919e00cd9e55156830627a7d076d073ef843eab5f2a3e8bc91ef81c090bfaa2",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-build-capability-in-al",
-          "reason": "Explains how to build Copilot capability in AL with Azure OpenAI, relevant to privacy policy changes for BizChat Copilot"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-checklist-i-privacypolicy-termsofuse",
+          "reason": "Documents privacy policy and license agreement requirements for Business Central apps."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/readiness/readiness-checklist-i-privacypolicy-termsofuse",
-          "reason": "Documents privacy policy and license agreement requirements for Business Central apps including Copilot features"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-build-capability-in-al",
+          "reason": "Documents building Copilot capabilities in AL, relevant to BizChat privacy policy changes."
         }
       ]
     },
@@ -14900,12 +15063,16 @@
     },
     "change/bcapps/9212": {
       "kind": "change",
-      "hash": "ec63563064f7a3ea5566171b81d23e223363a76cd6c89804bf65e718b34e7743",
-      "at": "2026-11-30T14:56:56.816Z",
+      "hash": "ff6096577683b8a5725fe68a694266e9e6ae666879158b9b930c748c3576fe51",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-track-inventory-costs",
-          "reason": "Documents tracking and managing item cost adjustments including export/import functionality"
+          "reason": "Documents tracking item cost adjustments, relevant to Cost Adjustment Overview page changes."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/cside/cside-import-objects",
+          "reason": "Documents export and import of application objects, matching the item data action changes."
         }
       ]
     },
@@ -14926,12 +15093,12 @@
     },
     "change/bcapps/9217": {
       "kind": "change",
-      "hash": "8b8a09833f9303986179cb422c57326eaca721fe1117c034d04ef9d7f20121c1",
-      "at": "2026-11-30T14:56:56.816Z",
+      "hash": "1ecb317bfc48478bfaa7743f94f57334484cacc52ff8c239559faf4e3e7ff624",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/UBB/masterdata/service-commitments",
-          "reason": "Documents subscription billing lines and their attachment to sales and purchase lines"
+          "reason": "Documents subscription billing lines and usage-based billing fields in Sales and Purchase lines."
         }
       ]
     },
@@ -14952,9 +15119,14 @@
     },
     "change/bcapps/9221": {
       "kind": "change",
-      "hash": "9d1a8b6068d76822c7bd7f0a5f9094f64a1206a359e12f45dab9ad73eb13caf7",
-      "at": "2026-12-06T00:53:14.909Z",
-      "picks": []
+      "hash": "b102562cac17013dd176a40b4a93479906ee0321eaf1f63760d6837400ee44c0",
+      "at": "2026-12-14T00:42:08.310Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v2.0/api/dynamics_graph_reference",
+          "reason": "Documents Microsoft Graph API reference for Business Central, relevant to Shopify GraphQL API updates."
+        }
+      ]
     },
     "change/bcapps/9222": {
       "kind": "change",
@@ -14973,16 +15145,16 @@
     },
     "change/bcapps/9224": {
       "kind": "change",
-      "hash": "3bc844a22f06fee730f1954655aa68389b5308cb479949c12705d8fc649f8ad6",
-      "at": "2026-12-06T00:53:14.909Z",
+      "hash": "7ac82084b62fa24a8d179472a250da42be06a601b6c44dc3801611a20e035fcf",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-create-production-orders",
-          "reason": "Documents creating production orders and managing production workflow."
+          "reason": "Documents production order creation and management, relevant to production order copy functionality."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/SRB/sales/price-calculation",
-          "reason": "Documents sales price calculation methods and pricing logic."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations",
+          "reason": "Documents sales price calculation extensions in Business Central using interfaces and events."
         }
       ]
     },
@@ -15134,12 +15306,12 @@
     },
     "change/bcapps/9281": {
       "kind": "change",
-      "hash": "5e5b8a20c8642529bd044c95c9780a00439eff366aa7b612052b53a7c9b7dad9",
-      "at": "2026-10-24T00:27:31.983Z",
+      "hash": "c374a89f0cf5f20efd913e9756a92da96d32ebf60b0ac8079614f10cc3147e5a",
+      "at": "2026-12-14T00:42:08.310Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-isolated-storage",
-          "reason": "Documents Isolated Storage with data access methods including read operations and isolation features"
+          "reason": "Documents Isolated Storage providing data storage with extension isolation for secure key-value storage."
         }
       ]
     },
@@ -15167,12 +15339,16 @@
     },
     "change/bcapps/9293": {
       "kind": "change",
-      "hash": "5f8bc873f441abcf548db963a4cdfac080ca938e5e85aba53b8b9669ab705441",
-      "at": "2026-10-28T10:52:00.880Z",
+      "hash": "9be23bcf67d0e8b51b1f779fbff934045c01cbaca80ecfdf67f4ac82346fbc84",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/UBB/processing-usage-data/imports-processing",
-          "reason": "Documents usage data import and processing for billing, the feature affected by the currency mismatch error handling bug."
+          "reason": "Documents usage data import and processing including error handling in billing workflows."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/UBB/welcome",
+          "reason": "Covers subscription usage data processing and invoice creation in usage-based billing."
         }
       ]
     },
@@ -15200,12 +15376,16 @@
     },
     "change/bcapps/9307": {
       "kind": "change",
-      "hash": "ac5225f933a76cc26b5092acdcdfb1e8565e9f3b35e04a2a2bab12558247f43a",
-      "at": "2026-12-06T00:53:15.645Z",
+      "hash": "de3aeaa1aa02ba8a1318d742a4931385216ea8633dd6b32a65b769b9b2ce9da7",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-search-data",
+          "reason": "Documents search results page and searching for data in Business Central."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-event-types",
-          "reason": "Documents events system enabling code communication, relevant to event subscription in search results page."
+          "reason": "Covers event subscription mechanism which the page uses for search functionality."
         }
       ]
     },
@@ -15278,12 +15458,12 @@
     },
     "change/bcapps/9317": {
       "kind": "change",
-      "hash": "21cf951d94f6afc0e8df7d1841cc680f9349c0f5ada2532a470f2f02cc641731",
-      "at": "2026-10-24T00:27:32.339Z",
+      "hash": "059c356c9001c0c8fbcac02ac6032d4e6dd4192407e36da4a94f3fa04c927277",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-adding-menus-to-navigation-pane",
-          "reason": "Documents adding menus and navigation to role center pages"
+          "reason": "Documents adding navigation items to role center areas including menu additions."
         }
       ]
     },
@@ -15306,9 +15486,14 @@
     },
     "change/bcapps/9321": {
       "kind": "change",
-      "hash": "615fce6db5a549a72d9d99b0abdd7d1159315cedf5ca5d977d71e78f4660f792",
-      "at": "2026-10-24T00:27:33.479Z",
-      "picks": []
+      "hash": "3dfa8abaeb4bc2ccfc15bfaa334d311d19e444199bd52391431ab9d4a67c0e97",
+      "at": "2026-12-14T00:42:07.473Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-object-overview",
+          "reason": "Covers extending base application objects including enums like product status."
+        }
+      ]
     },
     "change/bcapps/9322": {
       "kind": "change",
@@ -15334,12 +15519,12 @@
     },
     "change/bcapps/9327": {
       "kind": "change",
-      "hash": "fbf70679e9eaf678911afa57d0e1a478db5eb6f0b45a97021d579c2b7ae8421e",
-      "at": "2026-10-24T00:27:33.479Z",
+      "hash": "537b9eed0f87363c138d55d3f417f1d74cffaeabb3c0b7ea5494893a311acdfb",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/get-started",
-          "reason": "Documents Shopify Connector setup including authentication and connection configuration."
+          "reason": "Documents Shopify Connector setup and authentication including access token management."
         }
       ]
     },
@@ -15497,12 +15682,16 @@
     },
     "change/bcapps/9357": {
       "kind": "change",
-      "hash": "bc9e9f0147e9181b114f40464cf59f6face42a8fb680563405e27348e7c19b4a",
-      "at": "2026-12-06T00:53:15.645Z",
+      "hash": "eea355348f0568e08369753fc299f74757538d75e70366f59a208aaeb9b3d0b5",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-prices",
+          "reason": "Covers price synchronization in Shopify including compare-at pricing scenarios."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Documents Shopify Variants and product data synchronization including pricing customization."
+          "reason": "Documents Shopify variants synchronization and personalization field configuration."
         }
       ]
     },
@@ -15519,12 +15708,12 @@
     },
     "change/bcapps/9360": {
       "kind": "change",
-      "hash": "c3541e1b8bcb4ea2769ebd0a6ebddeb04329e4f07f22d34cacfb714eceadfc37",
-      "at": "2026-11-30T14:56:59.910Z",
+      "hash": "0729f45191366cd507b8477363ef2d6618fe76a03034dcb2884396c21e59f281",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types",
-          "reason": "Documents serializing .NET framework types for client-server communication relevant to SFTP client hardening."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-email",
+          "reason": "Covers extending system modules and implementing custom connectors and interfaces."
         }
       ]
     },
@@ -15621,16 +15810,16 @@
     },
     "change/bcapps/9398": {
       "kind": "change",
-      "hash": "3ae209ef24076a264eab35600f3141e3fcecc7933c4d7c6f8cee1b62e822f25b",
-      "at": "2026-10-30T08:05:12.529Z",
+      "hash": "ec63325613de4967cac261234c55f86ce8bbfdf25f10912a00f878c60555f9b8",
+      "at": "2026-12-14T00:42:07.473Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-assembly-order-posting",
-          "reason": "Design details of assembly order posting explains cost adjustments and how assembly output posts, directly related to this fix."
+          "reason": "Documents assembly order posting and cost amount calculation in value entries."
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-valuation",
-          "reason": "Inventory valuation design details explain Cost Amount calculations in value entries that this fix corrects."
+          "reason": "Covers inventory valuation and cost amount calculations from value entries."
         }
       ]
     },

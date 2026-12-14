@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcquality-prs/314",
+  "number": 314,
+  "title": "Measure and improve how agents discover knowledge (ADO 663696)",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "BCQuality adds optional measurement of how agents discover knowledge articles, fixes routing and validation issues found through measurement, and clarifies eight knowledge articles that reviewers had misapplied.",
+  "key_points": [
+    "New opt-in BCQUALITY_DISCOVERY_TRACE setting records catalog rows, requested and delivered paths and failures, without bodies or absolute paths and without changing helper output.",
+    "Measurement tool classifies every missed article as filtered, not surfaced, not selected, request failed, not delivered, opened but not cited, or not covered.",
+    "Fixes include JSON examples for 18 review leaves, self-validation before returning, a complete domain directory, warnings for unknown domains and documented helper parameters.",
+    "Eight knowledge articles were clarified after reviewers cited them against compliant samples.",
+    "Invalid outputs fell from 10.7% to 1.1%; expected citations rose to 97.8% for fixtures, 96.5% for design questions and 100% for knowledge questions."
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "copilot"
+  ],
+  "quote": "Nothing recorded which rows an agent saw, which articles it opened, or which it cited.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.010021,
+    "changes_in_call": 1
+  }
+}

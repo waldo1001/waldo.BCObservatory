@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,6 +67,7 @@ links:
     - topic/business-central/development-and-administration
   localizations: []
   videos:
+    - video/Ry9QvV6D7lg
     - video/y8WfOiJYDPs
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b
@@ -80,7 +81,7 @@ children: []
 coverage:
   learn: 5
   code: 1
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -171,6 +172,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "NAV to Business Central migration is two sequential projects: upgrade first through version 14 and 25"
+- [Dynamics GP Cloud Migration - Moving to Business Central](../../../videos/Ry9QvV6D7lg.md) (video): "gp migration; cloud migration; data migration; configuration pages"
 - [#BCTalent Stories: GraVoc](../../../videos/y8WfOiJYDPs.md) (video): "migration; gp to bc transition; cross-skill program; consultant training"
 
 ## Business Central pages and reports

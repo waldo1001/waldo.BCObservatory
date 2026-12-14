@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:46.153Z"
   flags: []
 generated:
-  at: "2026-10-28T11:04:14.111Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -94,6 +94,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11629
+    - change/bcapps/14826
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -190,6 +191,7 @@ Start with the VAT codes page, since the journal and reporting pages depend on t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11629 Fix Norwegian SAF-T 1.30 export issues](../../../../../changes/bcapps/11629.md) (code change): "Norwegian SAF-T 1.30 export now correctly reports header versions"
+- [#14826 Downport Saf-T for No to 29.x](../../../../../changes/bcapps/14826.md) (code change): "Norwegian SAF-T export functionality for version 1.4 is backported to BC29"
 
 ## Business Central pages and reports
 

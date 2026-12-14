@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -321,6 +321,7 @@ links:
     - change/bcapps/12927
     - change/bcquality/117
     - change/bcquality/160
+    - change/bcquality/207
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -432,6 +433,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12927 Add AboutTitle and AboutText to Workflow Categories page](../../../../../changes/bcapps/12927.md) (code change): "Added AboutTitle and AboutText properties to Workflow Categories page"
 - [#117 tooltip: PR review flags genuinely-missing tooltips instead of deferring to AA0218](../../../../../changes/bcquality/117.md) (code change): "PR review now independently flags genuinely missing tooltips on page fields"
 - [#160 Clarify page field caption and tooltip inheritance](../../../../../changes/bcquality/160.md) (code change): "bound page fields inherit Caption and, from BC24 runtime 13.0, ToolTip"
+- [#207 2 AL/BC UI patterns: client-expression in-list (AL0573) and Role Center AccessByPermission](../../../../../changes/bcquality/207.md) (code change): "in-list set-membership tests in client expressions such as Visible or Enabled"
 - [Effortless Layout Editing in Business Central](../../../../../posts/aardvarklabs-blog/1756.md) (community post): "Pressing F6 in VS Code starts Business Central in Designer Mode"
 - [Understanding User Control Host in Business Central](../../../../../posts/aardvarklabs-blog/2063.md) (community post): "User Control Host is a simplified page type that requires no source table"
 - [Integrating Analysis Views in Business Central Extensions](../../../../../posts/aardvarklabs-blog/2936.md) (community post): "AL runtime 17.0 adds an analysisviews section to pages and page extensions"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.992Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -113,7 +113,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/10979
-    - change/bcquality/207
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -176,7 +175,6 @@ Two release-specific pages complete the area: the modern action bar became the d
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10979 [Master] Promote Excise Taxes action on Item card](../../../../../changes/bcapps/10979.md) (code change): "Excise Taxes action is now more prominent on the Item Card"
-- [#207 2 AL/BC UI patterns: client-expression in-list (AL0573) and Role Center AccessByPermission](../../../../../changes/bcquality/207.md) (code change): "in-list set-membership tests in client expressions such as Visible or Enabled on actions"
 - [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../../../../../posts/yzhums-com/56521.md) (community post): "hide or disable the New, Edit and Delete actions"
 - [Business Central 2025 wave 1 (BC26): Running objects in actions defaults to UI descriptors on target object](../../../../../posts/yzhums-com/62513.md) (community post): "Running objects in actions defaults to UI descriptors on target object"
 - [Dynamics 365 Business Central: Overview of all available action (button) icons/images](../../../../../posts/yzhums-com/64155.md) (community post): "Icons are added to actions using the Image property in AL code"

@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:19:14.423Z"
+  at: "2026-12-14T00:16:23.065Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: b86254aef8a450760a73803eebca1b857b238c71
@@ -44,6 +44,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/314
     - change/bcquality/249
     - change/bcquality/226
     - change/bcquality/225
@@ -310,6 +311,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#249 Route guard-dependent and/or conditions to the short-circuit article](../../../../changes/bcquality/249.md), 2026-10-20
 - [#226 Performance knowledge: justify low-selectivity fields in key columns](../../../../changes/bcquality/226.md), 2026-10-20
 - [#225 Performance and style knowledge: compute Role Center headlines in the background; build client links with GetUrl](../../../../changes/bcquality/225.md), 2026-10-19

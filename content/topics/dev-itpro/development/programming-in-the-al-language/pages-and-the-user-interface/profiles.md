@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.200Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,8 +63,6 @@ links:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72
     - post/yzhums-com/68731
   guidelines: []
-  changes:
-    - change/bcquality/207
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -117,11 +115,10 @@ If you prefer not to write AL, the client-based page explains how to create prof
 - [Using the Client to Create Profiles](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-design-profiles-using-client): Learn how to create, export, modify, and import Business Central profiles and page customizations by using the client and Visual Studio Code.
   - In the observatory: [Page 22 "Customer List"](../../../../../objects/page/22.md), [Page 9022 "Business Manager Role Center"](../../../../../objects/page/9022.md)
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#207 2 AL/BC UI patterns: client-expression in-list (AL0573) and Role Center AccessByPermission](../../../../../changes/bcquality/207.md) (code change): "AccessByPermission for permission gating on Role Centers"
 - [Step-by-Step Guide to Page Customizations for Business Central in AL](../../../../../posts/aardvarklabs-blog/2523.md) (community post): "Page customizations in Business Central allow developers to tailor page layouts; profile object"
 - [Business Central v29: Use System Audit Fields in Analysis Mode and Profiles](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72.md) (community post): "System audit fields like System Created At now accessible in Analysis Mode and Profiles"
 - [Dynamics 365 Business Central: How to get current Profile (Role) info (Profile ID, Display Name, Source, Role Center ID, etc.) via AL](../../../../../posts/yzhums-com/68731.md) (community post): "retrieve current user profile information including Profile ID"

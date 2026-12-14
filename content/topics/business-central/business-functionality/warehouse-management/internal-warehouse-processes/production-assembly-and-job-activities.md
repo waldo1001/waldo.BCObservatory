@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:05.521Z"
   flags: []
 generated:
-  at: "2026-10-30T01:11:59.976Z"
+  at: "2026-12-14T00:44:21.067Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13211
+    - change/bcapps/8905
 learn_toc_path:
   - Business functionality
   - Warehouse management
@@ -122,5 +123,6 @@ The pick pages cover component flushing and over-picking. The put-away page cove
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13211 Copy time sheet skips deleted work types and absence reasons](../../../../../changes/bcapps/13211.md) (code change): "Time sheet copying now handles deleted work types and absence reasons gracefully"
+- [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../../../changes/bcapps/8905.md) (code change): "Reservation entries for project job planning lines now get the same source reference"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.
