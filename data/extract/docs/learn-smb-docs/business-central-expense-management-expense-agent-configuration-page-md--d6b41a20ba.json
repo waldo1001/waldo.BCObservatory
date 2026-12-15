@@ -2,19 +2,21 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-configuration-page.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
   "title": "Set Up Expense Agent in Business Central",
-  "blob": "f5d30c7231b5109c593cfe73b195bffeb67b844a",
-  "summary": "Configure and activate Expense Agent through guided assisted setup to automate expense tracking, processing, and approval workflows. Use this page to set up receipt submission channels, accounting defaults, rules, policy compliance, and communication settings.",
+  "blob": "0e9db9355078d25cd39ffb5bea3bfe9cac23311e",
+  "summary": "Expense Agent automates expense tracking, processing, and approval workflows in Business Central through guided assisted setup. Configure submission channels, accounting defaults, policies, and AI-assisted compliance evaluation before activation.",
   "systems": [
     "copilot",
-    "finance"
+    "finance",
+    "integration"
   ],
   "topics": [
     "expense agent",
-    "setup",
-    "automation",
-    "receipt processing",
+    "assisted setup",
+    "expense management",
     "approval workflows",
-    "configuration"
+    "policy compliance",
+    "receipt processing",
+    "email submission"
   ],
   "objects": [
     {
@@ -36,21 +38,21 @@
     {
       "type": "page",
       "name": "Agent User Settings"
+    },
+    {
+      "type": "page",
+      "name": "Select users that can manage or interact with the Agent"
     }
   ],
   "features": [
-    "guided assisted setup",
-    "receipt submission channels",
-    "email submission",
-    "web app submission",
-    "accounting defaults",
-    "expense rules",
-    "policy evaluation",
-    "notification settings",
-    "project tracking",
-    "mileage rates",
-    "per diem calculation",
-    "permission management"
+    "expense submission via email",
+    "expense submission via web app",
+    "automated expense report creation",
+    "receipt upload",
+    "AI-assisted policy evaluation",
+    "approval workflows",
+    "mileage tracking",
+    "per diem calculation"
   ],
   "versions": [],
   "parts": 1,
@@ -59,7 +61,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.010803,
+      "cost_usd": 0.011281,
       "pages_in_call": 1
     }
   ]

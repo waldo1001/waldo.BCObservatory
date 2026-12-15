@@ -1,0 +1,63 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2501,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2501",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-14T12:31:12Z",
+  "merge_commit_sha": "53fde3337c05526680b783a4a55371d53d93ec5a",
+  "author": "mazhelez",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
+  "body_hash": "8c34d83c81af2701dadd12ec4c806b2e5808aca07e4078a042f6c1856da30555",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/DetermineBuildProject/DetermineBuildProject.ps1",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "Tests/DetermineBuildProject.Action.Test.ps1",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 16,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/DetermineBuildProject/DetermineBuildProject.ps1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

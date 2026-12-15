@@ -1,0 +1,55 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12706,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12706",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-14T12:33:37Z",
+  "merge_commit_sha": "3f6cc1cda124efc983d35cf9ea588fefb36c94a2",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate CH layer file",
+  "body_hash": "f1069d78dcf5608a8d13bf87c5869cde0066f4b983d4d9386572d49e96e0ee36",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/CH/BaseApp/Finance/GeneralLedger/Journal/GenJnlCheckLine.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1774,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 0,
+    "deletions": 1774,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/CH/BaseApp/Finance/GeneralLedger/Journal/GenJnlCheckLine.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

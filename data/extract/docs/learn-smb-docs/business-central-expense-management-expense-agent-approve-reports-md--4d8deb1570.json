@@ -2,29 +2,33 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
   "title": "Approve Expense Reports and Travel Requests",
-  "blob": "b398367d0e7fecbe6ebf70339e52d5ad925576f2",
-  "summary": "Approvers review and approve submitted expense reports and travel requests in Expense Agent, with options to approve or send back with comments. The page covers interim approval workflows, compliance warnings, and how to manage approval history.",
+  "blob": "dc82be72b5a906ecb1e0cb31e25f8438f6d70cff",
+  "summary": "Expense Agent approval workflow for reviewing and approving employee expense reports and travel requests. Use this to understand how approvers review compliance, handle lost-receipt declarations, approve reports with policy issues, send reports back for corrections, and decide on travel requests.",
   "systems": [
     "copilot",
+    "hr",
     "integration"
   ],
   "topics": [
-    "expense reports",
-    "travel requests",
+    "expense management",
     "approval workflow",
+    "travel requests",
     "compliance",
-    "interim approval",
-    "expense agent"
+    "policy",
+    "receipts",
+    "expense reports"
   ],
   "objects": [],
   "features": [
-    "Approve expense reports",
-    "Send back reports with comments",
-    "Review compliance warnings",
-    "Interim approval workflow",
-    "Travel request approval",
-    "Approval history",
-    "Policy issue review"
+    "approval queue",
+    "compliance warnings",
+    "lost-receipt declarations",
+    "interim approval",
+    "policy flags",
+    "travel requests",
+    "per diem",
+    "approval history",
+    "send back with comments"
   ],
   "versions": [],
   "parts": 1,
@@ -33,7 +37,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00456,
+      "cost_usd": 0.004835,
       "pages_in_call": 1
     }
   ]

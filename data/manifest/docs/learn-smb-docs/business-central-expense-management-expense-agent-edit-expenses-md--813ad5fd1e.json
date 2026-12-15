@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:17.291Z",
-      "blob": "356e709115c20a2e4400c5186d090b8256d2dbd0",
-      "words": 585,
+      "at": "2026-12-15T00:18:04.770Z",
+      "blob": "d5e85bffe371c6c386d0664d1b35d79a39fb6313",
+      "words": 703,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T12:47:52.976Z",
+      "at": "2026-12-15T00:18:12.271Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.016282
+      "cost_usd": 0.003971
     },
     "summarized": {
-      "at": "2026-10-06T12:47:52.990Z",
+      "at": "2026-12-15T00:18:12.272Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T12:47:52.991Z",
+      "at": "2026-12-15T00:18:12.273Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T12:47:52.991Z",
+      "at": "2026-12-15T00:18:12.274Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-agent-edit-expenses.md",
     "description": "Review and edit expense details in Expense Agent after AI receipt scanning or manual entry. Update the vendor, amount, category, and other fields.",
-    "ms_date": "2026-10-02",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 585,
+    "words": 703,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3bf868ee6277b4e654700e0daf30d9d4877006d919199f3c523f226515767976"
+  "output_hash": "16d8aa1a996476222973cd6c1e0755fde4faeefb068404a489f08e034c9c9ee7"
 }

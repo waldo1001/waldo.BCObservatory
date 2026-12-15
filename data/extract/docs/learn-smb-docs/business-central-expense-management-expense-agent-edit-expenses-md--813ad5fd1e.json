@@ -2,28 +2,31 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-edit-expenses.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
   "title": "Review and Edit Expenses in Expense Agent",
-  "blob": "356e709115c20a2e4400c5186d090b8256d2dbd0",
-  "summary": "Expense Agent lets users review, edit, and manage expense details including merchant, amount, date, category, and payment method before submission to ensure accuracy and compliance with company policy.",
+  "blob": "d5e85bffe371c6c386d0664d1b35d79a39fb6313",
+  "summary": "Review and edit expense details captured by Expense Agent before submission, including merchant, amount, date, category, and payment method. Resolve AI flagging issues and understand receipt requirements.",
   "systems": [
-    "copilot"
+    "copilot",
+    "integration",
+    "platform"
   ],
   "topics": [
     "expense management",
+    "expense agent",
     "receipt processing",
-    "expense categorization",
     "policy compliance",
-    "expense reports",
-    "ai processing"
+    "expense categorization",
+    "expense reports"
   ],
   "objects": [],
   "features": [
-    "Edit expense details",
-    "Categorize expenses",
+    "Edit expense fields",
+    "Categorization for reporting",
+    "Receipt proof review",
     "Delete expenses",
     "View expense details",
     "Resolve AI-flagged issues",
-    "VAT display",
-    "Project tracking"
+    "VAT handling",
+    "Project allocation"
   ],
   "versions": [],
   "parts": 1,
@@ -32,7 +35,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.016282,
+      "cost_usd": 0.003971,
       "pages_in_call": 1
     }
   ]

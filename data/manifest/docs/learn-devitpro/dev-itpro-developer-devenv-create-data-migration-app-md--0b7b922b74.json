@@ -3,14 +3,39 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "devenv create data migration app",
+  "title": "Create a Data Migration App Using Facades",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app",
   "published_at": "2026-12-14T12:27:08.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:17:35.037Z",
+      "blob": "3e8b3dd6340852cbe35cb9bf08ffb6ae28a5c76c",
+      "words": 1230,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:17:45.789Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 5,
+      "cost_usd": 0.005438
+    },
+    "summarized": {
+      "at": "2026-12-15T00:17:45.790Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-15T00:17:45.792Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-15T00:17:45.794Z",
+      "page": false
     }
   },
   "input_hash": "3e8b3dd6340852cbe35cb9bf08ffb6ae28a5c76c",
@@ -18,6 +43,30 @@
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
-    "path": "dev-itpro/developer/devenv-create-data-migration-app.md"
-  }
+    "path": "dev-itpro/developer/devenv-create-data-migration-app.md",
+    "description": "Learn how to create a Business Central data migration app using facades, staging tables, and events, with C5 and QuickBooks source examples.",
+    "ms_date": "2026-12-14",
+    "ms_topic": "how-to",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 1230,
+    "identifiers": [
+      "OnRegisterDataMigrator",
+      "RegisterDataMigrator",
+      "OnDataImport",
+      "OnSelectDataToApply",
+      "OnApplySelectedData",
+      "InsertRecord",
+      "OnMigrateCustomer",
+      "CreateCustomerIfNeeded",
+      "OnMigrateCustomerDimensions",
+      "OnMigrateCustomerPostingGroups",
+      "OnMigrateCustomerTransactions"
+    ],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "107e5c1cd1f503d7f7dc69ad7132c82746e540cb5079c6412c6cc77f6f53c8ef"
 }

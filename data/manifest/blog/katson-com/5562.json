@@ -7,7 +7,7 @@
   "url": "https://katson.com/copilots-agents-bc-4-trust-but-test/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=copilots-agents-bc-4-trust-but-test",
   "published_at": "2026-12-14T10:08:19.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
@@ -16,6 +16,24 @@
       "at": "2026-12-15T00:17:09.305Z",
       "path": "vault:posts/katson-com/5562.md",
       "words": 1415
+    },
+    "extracted": {
+      "at": "2026-12-15T00:17:23.627Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.007528
+    },
+    "summarized": {
+      "at": "2026-12-15T00:17:23.629Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-15T00:17:23.630Z"
+    },
+    "published": {
+      "at": "2026-12-15T00:17:23.641Z",
+      "path": "content/posts/katson-com/5562.md"
     }
   },
   "input_hash": null,
@@ -23,5 +41,5 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "add1414f18be164bd572e4b4d626d3d390bc5f316d27ab9d813a70816a34da39"
+  "output_hash": "f9badd7ca09ec27ea9aa87069724f3520edb9696c19733bd1fc7f1524a8cc08a"
 }

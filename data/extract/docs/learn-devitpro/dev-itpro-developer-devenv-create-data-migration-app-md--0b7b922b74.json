@@ -1,0 +1,65 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-create-data-migration-app.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app",
+  "title": "Create a Data Migration App Using Facades",
+  "blob": "3e8b3dd6340852cbe35cb9bf08ffb6ae28a5c76c",
+  "summary": "Create a data migration app that imports data from external systems using migration facades and the framework's event-driven architecture. Use this guide to register a migrator, map staged records through entity facades, and handle source format conversion while reusing Business Central's record processing.",
+  "systems": [
+    "integration",
+    "development",
+    "administration"
+  ],
+  "topics": [
+    "data migration",
+    "facades",
+    "codeunits",
+    "event subscribers",
+    "app development",
+    "staging tables",
+    "migration registration",
+    "record mapping"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Data Migration Facade"
+    },
+    {
+      "type": "codeunit",
+      "name": "Customer Data Migration Facade"
+    },
+    {
+      "type": "codeunit",
+      "name": "Data Migration Status Facade"
+    },
+    {
+      "type": "table",
+      "name": "Data Migration Entity"
+    },
+    {
+      "type": "table",
+      "name": "Data Migrator Registration"
+    }
+  ],
+  "features": [
+    "migration registration",
+    "source data staging",
+    "entity selection",
+    "record mapping",
+    "status initialization",
+    "error tracking",
+    "retry flow",
+    "facade operations"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.005438,
+      "pages_in_call": 1
+    }
+  ]
+}

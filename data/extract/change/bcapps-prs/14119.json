@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14119",
+  "number": 14119,
+  "title": "[DE] Do not require Sell-to E-Mail for ZUGFeRD and XRechnung, resolve BT-49 like the export",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "ZUGFeRD and XRechnung exports no longer require a Sell-to E-Mail field. The validation now checks the buyer electronic address (BT-49) instead, using the same resolution logic as the exports.",
+  "key_points": [
+    "Removed mandatory Sell-to E-Mail check for ZUGFeRD and XRechnung formats while keeping it for PEPPOL BIS 3.0 DE",
+    "Unified buyer email and electronic address resolution between validation and export using consistent report selection logic",
+    "Added support for multiple BT-49 schemes (email, Leitweg-ID, GLN) with extensibility via OnAfterGetBuyerElectronicAddress event",
+    "ZUGFeRD now validates BT-10 (buyer reference) consistently like XRechnung instead of only when mandatory flag is set",
+    "Exports now pass the actual source document to validation checks for consistent table context"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "ZUGFeRD and XRechnung documents could not be released or posted when the document's Sell-to E-Mail was blank.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005695,
+    "changes_in_call": 1
+  }
+}

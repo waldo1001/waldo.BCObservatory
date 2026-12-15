@@ -2,20 +2,22 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/set-up-standard-company-configuration-packages.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages",
   "title": "Set Up Company Configuration Packages",
-  "blob": "4f9285b746fbadeacaa4215ec4ae29afecccd7e7",
-  "summary": "Set up company configuration packages as reusable templates for deployment to speed up implementation of standard company setups for resellers.",
+  "blob": "fc88415a8b5366fc1bd023f67439bc52d8813d81",
+  "summary": "Configuration packages allow resellers to reuse tested setup data when implementing new Business Central companies, streamlining deployment for multiple customers with similar requirements.",
   "systems": [
     "administration",
-    "development",
-    "platform"
+    "integration",
+    "development"
   ],
   "topics": [
     "configuration packages",
     "setup",
     "implementation",
+    "data migration",
     "reseller",
-    "migration",
-    "configuration templates"
+    "configuration templates",
+    "company setup",
+    "best practices"
   ],
   "objects": [
     {
@@ -45,25 +47,89 @@
     {
       "type": "page",
       "name": "Configuration Templates"
+    },
+    {
+      "type": "table",
+      "name": "No. Series"
+    },
+    {
+      "type": "table",
+      "name": "No. Series Line"
+    },
+    {
+      "type": "table",
+      "name": "General Ledger Setup"
+    },
+    {
+      "type": "table",
+      "name": "General Posting Setup"
+    },
+    {
+      "type": "table",
+      "name": "VAT Posting Setup"
+    },
+    {
+      "type": "table",
+      "name": "Inventory Posting Setup"
+    },
+    {
+      "type": "table",
+      "name": "Purchases and Payables Setup"
+    },
+    {
+      "type": "table",
+      "name": "Sales and Receivables Setup"
+    },
+    {
+      "type": "table",
+      "name": "Warehouse Setup"
+    },
+    {
+      "type": "table",
+      "name": "Inventory Setup"
+    },
+    {
+      "type": "table",
+      "name": "Manufacturing Setup"
+    },
+    {
+      "type": "table",
+      "name": "Fixed Asset Setup"
+    },
+    {
+      "type": "table",
+      "name": "Marketing Setup"
+    },
+    {
+      "type": "table",
+      "name": "Service Setup"
+    },
+    {
+      "type": "table",
+      "name": "Field"
     }
   ],
   "features": [
-    "configuration package creation",
+    "configuration packages",
     "configuration templates",
     "configuration worksheet",
-    "master data import",
-    "configuration questionnaire",
-    "rapidstart file export"
+    "configuration questionnaires",
+    "field validation",
+    "BLOB field encoding",
+    "schema compatibility",
+    "permissions management"
   ],
-  "versions": [],
+  "versions": [
+    "25.3"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004206,
-      "pages_in_call": 8
+      "cost_usd": 0.013467,
+      "pages_in_call": 1
     }
   ]
 }

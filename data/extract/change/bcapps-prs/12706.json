@@ -1,0 +1,29 @@
+{
+  "item_id": "change/bcapps-prs/12706",
+  "number": 12706,
+  "title": "Remove duplicate CH layer file",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "A redundant CH layer file for the GenJnlCheckLine codeunit was removed because its content was compiler-token equivalent to the W1 version, reducing maintenance overhead.",
+  "key_points": [
+    "Removed duplicate GenJnlCheckLine.Codeunit.al file from CH layer",
+    "CH materialized view inherits W1 sources after removal",
+    "Reduces maintenance burden and prevents layer drift",
+    "No functional impact as CH version was identical to W1 version"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "The CH layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003288,
+    "changes_in_call": 1
+  }
+}

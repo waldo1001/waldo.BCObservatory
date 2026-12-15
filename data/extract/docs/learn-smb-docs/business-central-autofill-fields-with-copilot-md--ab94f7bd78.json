@@ -2,30 +2,30 @@
   "item_id": "docs/learn-smb-docs/business-central/autofill-fields-with-copilot.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/autofill-fields-with-copilot",
   "title": "Autofill fields with Copilot (preview)",
-  "blob": "e77f36675148e43d86d6804ba1fc810eb618213e",
-  "summary": "Autofill fields with Copilot helps users automatically fill in blank editable fields on card and document pages by suggesting values based on page context, clipboard content, or web search. Users can accept or discard suggestions individually before saving.",
+  "blob": "c3a8f1f2b1e3ab0bba8add5c157055b837019e17",
+  "summary": "Autofill fields with Copilot helps you automatically fill blank editable fields on card and document pages using AI suggestions based on page context, business data, or copied clipboard text that you can accept or discard.",
   "systems": [
     "copilot",
     "platform"
   ],
   "topics": [
-    "copilot",
     "autofill",
-    "field suggestions",
-    "data entry",
+    "copilot",
+    "ai",
+    "suggestions",
+    "field values",
     "clipboard",
-    "web search",
-    "ai assistance"
+    "web search"
   ],
   "objects": [],
   "features": [
-    "Copilot icon field suggestions",
+    "Autofill using Copilot icon",
     "Auto paste from clipboard",
-    "web search suggestions",
-    "suggestion review and management",
-    "keyboard shortcuts",
-    "clipboard access control",
-    "FastTab support"
+    "Web search integration",
+    "Suggestion review and management",
+    "Conditional field support",
+    "FastTab support",
+    "Keyboard shortcuts"
   ],
   "versions": [
     "update 26.4"
@@ -36,7 +36,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.009781,
+      "cost_usd": 0.009987,
       "pages_in_call": 1
     }
   ]

@@ -1,0 +1,29 @@
+{
+  "item_id": "change/al-go-prs/2501",
+  "number": 2501,
+  "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "Fixed incremental builds for root projects (`.`) in single-project repositories by mapping them to the repository name when looking up baseline artifacts, ensuring skipped projects can now reuse cached builds.",
+  "key_points": [
+    "Root project (`.`) artifacts are now looked up using the repository name, matching how they are uploaded",
+    "Incremental builds no longer unnecessarily rebuild root projects when baseline artifacts exist",
+    "Added unit test to verify root project artifact lookup works correctly",
+    "Addresses inconsistency between artifact upload naming and artifact lookup in single-project repositories"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003549,
+    "changes_in_call": 1
+  }
+}

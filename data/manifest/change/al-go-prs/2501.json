@@ -6,10 +6,35 @@
   "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
   "url": "https://github.com/microsoft/AL-Go/pull/2501",
   "published_at": "2026-12-14T12:31:12Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:18:05.955Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-15T00:18:11.682Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003549
+    },
+    "linked": {
+      "at": "2026-12-15T00:18:11.685Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-15T00:18:11.694Z",
+      "path": "content/changes/al-go/2501.md"
     }
   },
   "input_hash": "53fde3337c05526680b783a4a55371d53d93ec5a:c1",
@@ -26,5 +51,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "fix incremental builds not reusing baseline artifacts for root project"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "15256d5eb1f6cd56523f913321845cdbdd655343354f456acc1a359d825d14d5"
 }

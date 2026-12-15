@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/autofill-fields-with-copilot",
   "published_at": "2026-12-14T12:19:02.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-12T00:16:51.512Z",
-      "blob": "e77f36675148e43d86d6804ba1fc810eb618213e",
-      "words": 1759,
+      "at": "2026-12-15T00:17:39.286Z",
+      "blob": "c3a8f1f2b1e3ab0bba8add5c157055b837019e17",
+      "words": 1769,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-12T00:17:01.232Z",
+      "at": "2026-12-15T00:17:51.057Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.009781
+      "cost_usd": 0.009987
     },
     "summarized": {
-      "at": "2026-12-12T00:17:01.233Z",
+      "at": "2026-12-15T00:17:51.058Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-12T00:17:01.233Z",
+      "at": "2026-12-15T00:17:51.060Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-12T00:17:01.234Z",
+      "at": "2026-12-15T00:17:51.061Z",
       "page": false
     }
   },
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1759,
+    "words": 1769,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c7e50c9070e18968bf2bbeabf4cce769bcb2be3d8e5183581c6ac4ba7cd168e8"
+  "output_hash": "ff54695453bd693621ea6bf3bbf9d57b7c6b112b29af9df1430a070d34ae352c"
 }

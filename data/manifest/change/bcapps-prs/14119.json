@@ -6,10 +6,35 @@
   "title": "[DE] Do not require Sell-to E-Mail for ZUGFeRD and XRechnung, resolve BT-49 like the export",
   "url": "https://github.com/microsoft/BCApps/pull/14119",
   "published_at": "2026-12-14T14:02:00Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:17:55.515Z",
+      "change_class": "code",
+      "files": 11,
+      "al": 7,
+      "objects": 7,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:18:03.266Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005695
+    },
+    "linked": {
+      "at": "2026-12-15T00:18:03.481Z",
+      "objects": 7,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-15T00:18:03.491Z",
+      "path": "content/changes/bcapps/14119.md"
     }
   },
   "input_hash": "358b451a50941f25c75828f45f5d1f67e25cfbcf:c1",
@@ -31,5 +56,8 @@
     ],
     "community_contribution": true,
     "title_key": "de do not require sell to e mail for zugferd and xrechnung resolve bt 49 like the export"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5cea8e0c91796f936cda84bd6536b0f6d4c93f05b3986d654d14f4f3f6f46b40"
 }

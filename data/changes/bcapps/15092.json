@@ -1,0 +1,127 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15092,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15092",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-14T12:23:14Z",
+  "merge_commit_sha": "c937c6577348fd11c49fefab684b3da358126d64",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines",
+  "body_hash": "3eb2db8e1e84c90525a31222c8c44e207647855405b25d1f59e3cbba93358c9a",
+  "fixes_issues": [],
+  "work_items": [
+    662070
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/IN/Tests/SCM/SCMTransfers.Codeunit.al",
+      "status": "modified",
+      "additions": 109,
+      "deletions": 17,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM/SCMTransfers.Codeunit.al",
+      "status": "modified",
+      "additions": 109,
+      "deletions": 17,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 234,
+    "deletions": 34,
+    "al": 4
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/IT/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+        "status": "modified",
+        "key": "table/5741",
+        "type": "table",
+        "id": 5741,
+        "name": "Transfer Line",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "table/5741"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+        "status": "modified",
+        "key": "table/5741",
+        "type": "table",
+        "id": 5741,
+        "name": "Transfer Line",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "table/5741"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+        "status": "modified",
+        "key": "table/5741",
+        "type": "table",
+        "id": 5741,
+        "name": "Transfer Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/5741"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Transfer/TransferLine.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

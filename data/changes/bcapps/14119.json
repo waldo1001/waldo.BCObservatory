@@ -1,0 +1,212 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14119,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14119",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-14T14:02:00Z",
+  "merge_commit_sha": "358b451a50941f25c75828f45f5d1f67e25cfbcf",
+  "author": "pri-kise",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "Approved",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "[DE] Do not require Sell-to E-Mail for ZUGFeRD and XRechnung, resolve BT-49 like the export",
+  "body_hash": "a05b5c4d6170030b84f267203d28db5ec62fbee68a3fd710ac92168c29aad3c8",
+  "fixes_issues": [
+    14116
+  ],
+  "work_items": [
+    663881
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/EDocumentDEHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 270,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+      "status": "modified",
+      "additions": 41,
+      "deletions": 13,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/XRechnungFormat.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+      "status": "modified",
+      "additions": 21,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ZUGFeRDFormat.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/EDocDEBuyerAddrHandler.Codeunit.al",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/EDocumentDETests.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/XRechnungXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 294,
+      "deletions": 4,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/ZUGFeRDXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 162,
+      "deletions": 4,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/PEPPOLDE/app/src/PEPPOL30DEContext.Codeunit.al",
+      "status": "modified",
+      "additions": 67,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/PEPPOLDE/app/src/PEPPOL30DESalesValidation.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 11,
+    "additions": 916,
+    "deletions": 44,
+    "al": 7
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/EDocumentDEHelper.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/11038",
+        "type": "codeunit",
+        "id": 11038,
+        "name": "E-Document DE Helper",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/11038-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13916",
+        "type": "codeunit",
+        "id": 13916,
+        "name": "Export XRechnung Document",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13916-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/XRechnungFormat.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13914",
+        "type": "codeunit",
+        "id": 13914,
+        "name": "XRechnung Format",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13914-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13917",
+        "type": "codeunit",
+        "id": 13917,
+        "name": "Export ZUGFeRD Document",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13917-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ZUGFeRDFormat.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13920",
+        "type": "codeunit",
+        "id": 13920,
+        "name": "ZUGFeRD Format",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13920-de"
+      },
+      {
+        "path": "src/Apps/DE/PEPPOLDE/app/src/PEPPOL30DEContext.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/37404",
+        "type": "codeunit",
+        "id": 37404,
+        "name": "PEPPOL30 DE Context",
+        "app": "PEPPOLDE",
+        "cc": "de",
+        "page": "codeunit/37404-de"
+      },
+      {
+        "path": "src/Apps/DE/PEPPOLDE/app/src/PEPPOL30DESalesValidation.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/37400",
+        "type": "codeunit",
+        "id": 37400,
+        "name": "PEPPOL30 DE Sales Validation",
+        "app": "PEPPOLDE",
+        "cc": "de",
+        "page": "codeunit/37400-de"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "EDocumentDE",
+    "PEPPOLDE"
+  ],
+  "issues": [
+    {
+      "number": 14116,
+      "title": "[Bug][DE] XRechnung and ZUGFeRD require the Sell-to E-Mail, although the buyer e-mail is optional and XRechnung only needs a buyer electronic address",
+      "state": "closed"
+    }
+  ]
+}

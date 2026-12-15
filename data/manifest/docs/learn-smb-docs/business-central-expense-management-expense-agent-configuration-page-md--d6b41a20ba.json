@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:17:50.954Z",
-      "blob": "f5d30c7231b5109c593cfe73b195bffeb67b844a",
-      "words": 1841,
+      "at": "2026-12-15T00:17:52.828Z",
+      "blob": "0e9db9355078d25cd39ffb5bea3bfe9cac23311e",
+      "words": 1883,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:18:05.430Z",
+      "at": "2026-12-15T00:18:02.170Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 5,
-      "cost_usd": 0.010803
+      "objects": 6,
+      "cost_usd": 0.011281
     },
     "summarized": {
-      "at": "2026-11-10T00:18:05.431Z",
+      "at": "2026-12-15T00:18:02.171Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:05.431Z",
+      "at": "2026-12-15T00:18:02.172Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:05.431Z",
+      "at": "2026-12-15T00:18:02.173Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-agent-configuration-page.md",
     "description": "Learn how to set up Expense Agent to automate expense tracking, processing, policy evaluation, and approval workflows in Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1841,
+    "words": 1883,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6baf3c1f594ad6b43cbc453c2fb575a311f7337851ab71b4c1a4087846bcd042"
+  "output_hash": "5d10f6c876c245dd5baf4cce98c4204707aebddca28c3c7c74d98ba4b38ea9a9"
 }

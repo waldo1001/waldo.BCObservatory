@@ -1,0 +1,62 @@
+{
+  "item_id": "blog/katson-com/5562",
+  "url": "https://katson.com/copilots-agents-bc-4-trust-but-test/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=copilots-agents-bc-4-trust-but-test",
+  "title": "Copilots & Agents for BC #4: Trust, but Test",
+  "source": "katson-com",
+  "published_at": "2026-12-14T10:08:19.000Z",
+  "words": 1415,
+  "summary": "Testing copilots in Business Central requires a different approach than traditional AL code testing because LLM outputs are probabilistic rather than deterministic. The post explains how to use the Evaluation toolkit (renamed from AI Test Toolkit in release wave 1 2026) to measure copilot performance through datasets and accuracy scores, combining deterministic AL checks with LLM-as-a-judge scoring from Microsoft Foundry.",
+  "key_points": [
+    "AI testing differs from traditional AL testing because identical inputs may produce different outputs; tests measure accuracy rates across datasets rather than exact matches",
+    "The Evaluation engine runs test codeunits against datasets, checking deterministic rules (like text length, field population) on LLM-generated answers to produce accuracy scores",
+    "Use deterministic AL checks for practical validations, scoring 0.0-1.0 for partial success, and Microsoft Foundry's LLM-as-a-judge for evaluating relevance, groundedness, fluency and safety",
+    "Evals enable iterative prompt improvement by measuring accuracy before and after changes, avoiding blind guesses that break other cases",
+    "Each evaluation run consumes Copilot credits (Business Central AI resources) or Azure tokens, so extensive dataset testing should not run on every commit"
+  ],
+  "systems": [
+    "copilot",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "ai testing",
+    "copilots",
+    "agents",
+    "evaluation",
+    "prompt engineering",
+    "quality assurance",
+    "probabilistic outputs"
+  ],
+  "objects": [],
+  "features": [
+    "Evaluation toolkit",
+    "AI Test Toolkit",
+    "LLM-as-a-judge",
+    "Microsoft Foundry",
+    "Dataset-driven testing",
+    "Accuracy scoring",
+    "Prompt iteration"
+  ],
+  "versions": [
+    "2026 release wave 1"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "With an LLM inside your business logic, you leave the deterministic world. Welcome to the probabilistic one.",
+      "why_it_matters": "Explains the fundamental shift in testing philosophy needed when incorporating AI into business logic"
+    },
+    {
+      "text": "Deterministic tests check your code, while AI evals test how well your copilot performs on different inputs.",
+      "why_it_matters": "Clarifies the distinction between traditional testing and AI evaluation methodologies"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007528,
+    "posts_in_call": 1
+  }
+}
