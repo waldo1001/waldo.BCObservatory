@@ -1,9 +1,9 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/upgrade/upgrading-cumulative-update-v29.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update-v29",
-  "title": "Install a Business Central 2026 release wave 2 (version 29) Update",
-  "blob": "f2554aa210e32ac7b1c176abda79fda31262f7af",
-  "summary": "How to install a Business Central 2026 release wave 2 (version 29) cumulative update on-premises, covering platform conversion, extension publishing, database synchronization, and data upgrade for both single-tenant and multitenant deployments.",
+  "title": "Install a Business Central Version 29 Update",
+  "blob": "e2477a8b03283d668f3317ae04d46f1b41651dc9",
+  "summary": "Install a Business Central Version 29 update on-premises by converting databases to the new platform, publishing new extension versions, and synchronizing tenant databases. Use this guide to perform platform-only or application upgrades.",
   "systems": [
     "administration",
     "platform",
@@ -12,12 +12,16 @@
   "topics": [
     "upgrade",
     "installation",
-    "database conversion",
+    "version 29",
     "extension management",
-    "platform update",
-    "multitenant deployment"
+    "database conversion",
+    "multitenant"
   ],
   "objects": [
+    {
+      "type": "table",
+      "name": "System tables"
+    },
     {
       "type": "other",
       "name": "Microsoft_System Application.app"
@@ -33,25 +37,21 @@
     {
       "type": "other",
       "name": "Microsoft_Application.app"
-    },
-    {
-      "type": "other",
-      "name": "Microsoft__Exclude_ReportLayouts.app"
     }
   ],
   "features": [
-    "platform upgrade",
-    "application upgrade",
-    "database conversion",
-    "extension publishing",
-    "extension synchronization",
-    "data upgrade",
-    "license import",
-    "control add-ins upgrade"
+    "Platform upgrade",
+    "Application upgrade",
+    "Extension publishing",
+    "Database synchronization",
+    "Data upgrade",
+    "License import",
+    "Control add-in upgrade",
+    "Multitenant deployment"
   ],
   "versions": [
-    "2026 release wave 2",
-    "version 29"
+    "version 29",
+    "2026 release wave 2"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -59,7 +59,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.019512,
+      "cost_usd": 0.019387,
       "pages_in_call": 1
     }
   ]

@@ -2,18 +2,20 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-travel-requisitions.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-travel-requisitions",
   "title": "Manage Travel Requests in Business Central",
-  "blob": "baf463f6d97b99cc1bc9592ea4d6e5e957ef70d4",
-  "summary": "Travel requests help organizations review planned travel before employees incur expenses by recording purpose, travelers, dates, estimated costs, and travel policy acknowledgment. After approval, requests can be linked to expense reports to compare actual spending with expected amounts.",
+  "blob": "26e2a41f04fb37c584558311e3fd5e476d1688d0",
+  "summary": "Travel requests help organizations review planned travel before employees incur expenses, recording purpose, travelers, dates, estimated costs, and policy acknowledgment. Create and approve travel requests, link them to expense reports, and compare actual spending against expected amounts.",
   "systems": [
-    "finance"
+    "finance",
+    "hr",
+    "administration"
   ],
   "topics": [
     "travel requests",
     "expense management",
-    "employee expenses",
-    "approval workflow",
-    "cost estimation",
-    "per diem"
+    "travel approval",
+    "per diem",
+    "expense reports",
+    "cost estimation"
   ],
   "objects": [
     {
@@ -42,14 +44,14 @@
     }
   ],
   "features": [
-    "Travel request creation and management",
-    "Traveler and expense user tracking",
-    "Cost estimation by category or lump sum",
+    "Travel request creation and submission",
     "Travel policy acknowledgment",
-    "Per diem calculation",
-    "Request status workflow",
-    "Travel request linking to expense reports",
-    "Posted spending review and comparison"
+    "Per diem and mileage allowances",
+    "Estimated cost lines",
+    "Travel request approval workflow",
+    "Link requests to expense reports",
+    "Posted spending review",
+    "Travel request closure"
   ],
   "versions": [],
   "parts": 1,
@@ -58,7 +60,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004992,
+      "cost_usd": 0.005849,
       "pages_in_call": 1
     }
   ]

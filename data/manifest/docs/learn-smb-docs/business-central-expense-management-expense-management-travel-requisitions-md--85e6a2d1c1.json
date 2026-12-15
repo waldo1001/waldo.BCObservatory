@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-travel-requisitions",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:45.667Z",
-      "blob": "baf463f6d97b99cc1bc9592ea4d6e5e957ef70d4",
-      "words": 1037,
+      "at": "2026-12-15T00:21:26.097Z",
+      "blob": "26e2a41f04fb37c584558311e3fd5e476d1688d0",
+      "words": 1259,
       "forms": 4
     },
     "extracted": {
-      "at": "2026-11-10T00:19:10.605Z",
+      "at": "2026-12-15T00:21:33.204Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 6,
-      "cost_usd": 0.004992
+      "cost_usd": 0.005849
     },
     "summarized": {
-      "at": "2026-11-10T00:19:10.606Z",
+      "at": "2026-12-15T00:21:33.206Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:19:10.606Z",
+      "at": "2026-12-15T00:21:33.209Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:19:10.607Z",
+      "at": "2026-12-15T00:21:33.212Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-travel-requisitions.md",
     "description": "Learn how to create, submit, track, and close travel requests, estimate travel costs, and link approved requests to expense reports in Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-11-19",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -71,11 +71,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1037,
+    "words": 1259,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6668cf8a5117d17dfcffd81404407dc70e2fcc09bcf440c5d53294a802e7f449"
+  "output_hash": "815a0196d9737abc187230bbd417b5ba7c26ad1b5e33931124fb7c47a0849706"
 }

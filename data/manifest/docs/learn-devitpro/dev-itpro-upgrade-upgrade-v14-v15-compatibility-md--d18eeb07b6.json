@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility",
   "published_at": "2026-12-14T08:42:03.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-07T00:23:55.643Z",
-      "blob": "48c3c724a852b9e5d5520b02e5b41547b44121ad",
-      "words": 1791,
+      "at": "2026-12-15T00:21:32.564Z",
+      "blob": "20883961486fa4c7f53f22e703471101ef687d67",
+      "words": 1793,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-07T00:24:11.669Z",
+      "at": "2026-12-15T00:21:42.684Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.045158
+      "cost_usd": 0.044686
     },
     "summarized": {
-      "at": "2026-11-07T00:24:11.674Z",
+      "at": "2026-12-15T00:21:42.685Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-07T00:24:11.675Z",
+      "at": "2026-12-15T00:21:42.686Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-07T00:24:11.675Z",
+      "at": "2026-12-15T00:21:42.687Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/upgrade/upgrade-v14-v15-compatibility.md",
     "description": "Provides an overview of the Business Central versions and their compatibility",
-    "ms_date": "2026-11-06",
+    "ms_date": "2026-12-09",
     "ms_topic": "upgrade-and-migration-article",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1791,
+    "words": 1793,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "be3affb767fe8936738d8f7fe1e1353e9683c6fa6267fb37b3932c726fe42fc6"
+  "output_hash": "9b4454fc83690f09e0176e650d8ef8073b56be784c0e4b6ded20fc6ec970c4d3"
 }

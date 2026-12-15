@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/overview",
   "published_at": "2026-12-14T08:37:26.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:25:15.930Z",
-      "blob": "dd60b565a9e359f758f87e05737a035efa11ade8",
-      "words": 378,
+      "at": "2026-12-15T00:21:33.139Z",
+      "blob": "53604d49a83c3603e23656e46b04b595248d4bb1",
+      "words": 393,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-19T00:25:19.881Z",
+      "at": "2026-12-15T00:21:42.677Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003489
+      "cost_usd": 0.0035
     },
     "summarized": {
-      "at": "2026-11-19T00:25:19.882Z",
+      "at": "2026-12-15T00:21:42.678Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:25:19.882Z",
+      "at": "2026-12-15T00:21:42.679Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:25:19.883Z",
+      "at": "2026-12-15T00:21:42.680Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/whatsnew/overview.md",
     "description": "This article points to articles that describe the new and changed features in updates to Dynamics 365 Business Central online.",
-    "ms_date": "2026-11-06",
+    "ms_date": "2026-11-18",
     "ms_topic": "whats-new",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 378,
+    "words": 393,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5d2d2c2b838edf79ea4a2bcfcc7f1cf84d36df235651529a379db02bff2bac18"
+  "output_hash": "843e4b2858a31e88ca54a3b0660d86d8df0cac66a87469045fcd8dccecb8e2a7"
 }

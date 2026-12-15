@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-29",
   "published_at": "2026-12-14T08:42:03.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-07T00:23:52.309Z",
-      "blob": "5487f94ad983b9a6dd1cfd67db75bb4177864818",
-      "words": 364,
+      "at": "2026-12-15T00:21:32.318Z",
+      "blob": "6d523502a341242fbdbfb26894d61c0169f80710",
+      "words": 373,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-07T00:24:04.832Z",
+      "at": "2026-12-15T00:21:36.983Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00344
+      "cost_usd": 0.003768
     },
     "summarized": {
-      "at": "2026-11-07T00:24:04.832Z",
+      "at": "2026-12-15T00:21:42.649Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-07T00:24:04.833Z",
+      "at": "2026-12-15T00:21:42.650Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-07T00:24:04.833Z",
+      "at": "2026-12-15T00:21:42.652Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/deployment/update-versions-29.md",
     "description": "Learn about the updates for Dynamics 365 Business Central 2026 release wave 2 on-premises deployments.",
-    "ms_date": "2026-11-06",
+    "ms_date": "2026-12-09",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 364,
+    "words": 373,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "242fc8e6a6261b327ab35f122475ead20ed5dffc145c7642dcf9dcd2f8615d3e"
+  "output_hash": "65502b51008353ac85e8c2ddcf8524c5a4ff5ffde26e9cfdb0f608690895cdb0"
 }

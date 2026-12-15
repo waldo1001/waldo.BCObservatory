@@ -2,8 +2,8 @@
   "item_id": "docs/learn-devitpro/dev-itpro/deployment/update-versions-29.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-29",
   "title": "Dynamics 365 Business Central on-premises 2026 release wave 2 updates",
-  "blob": "5487f94ad983b9a6dd1cfd67db75bb4177864818",
-  "summary": "Lists hotfixes and regulatory features released for Business Central 2026 release wave 2 (version 29) on-premises, with guidance on applying updates to keep solutions current.",
+  "blob": "6d523502a341242fbdbfb26894d61c0169f80710",
+  "summary": "Dynamics 365 Business Central on-premises 2026 release wave 2 updates provides information about the latest hotfixes and regulatory features for version 29, including update 29.2 (December 2026) and update 29.1 (November 2026).",
   "systems": [
     "administration",
     "platform"
@@ -12,8 +12,9 @@
     "updates",
     "hotfixes",
     "on-premises",
-    "deployment",
-    "release wave 2"
+    "release wave 2",
+    "version 29",
+    "regulatory features"
   ],
   "objects": [],
   "features": [
@@ -25,7 +26,8 @@
   "versions": [
     "2026 release wave 2",
     "version 29",
-    "Update 29.1"
+    "update 29.2",
+    "update 29.1"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -33,7 +35,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00344,
+      "cost_usd": 0.003768,
       "pages_in_call": 1
     }
   ]

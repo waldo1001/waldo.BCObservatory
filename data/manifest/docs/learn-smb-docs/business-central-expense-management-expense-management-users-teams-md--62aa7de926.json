@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:42.725Z",
-      "blob": "a4f8ed68c573fd242aed09c844c47838abbc6fee",
-      "words": 608,
-      "forms": 4
+      "at": "2026-12-15T00:21:26.111Z",
+      "blob": "23e5bb3fa3b545679048b636a5da19ad8f8a0f07",
+      "words": 1228,
+      "forms": 6
     },
     "extracted": {
-      "at": "2026-11-10T00:19:07.541Z",
+      "at": "2026-12-15T00:21:33.052Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 6,
-      "cost_usd": 0.004349
+      "objects": 8,
+      "cost_usd": 0.005992
     },
     "summarized": {
-      "at": "2026-11-10T00:19:07.542Z",
+      "at": "2026-12-15T00:21:33.054Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:19:07.543Z",
+      "at": "2026-12-15T00:21:33.055Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:19:07.543Z",
+      "at": "2026-12-15T00:21:33.057Z",
       "page": false
     }
   },
@@ -45,12 +45,17 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-users-teams.md",
     "description": "Learn how to create expense users, link them to employees, and organize them into teams for expense management in Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-11-19",
     "ms_topic": "how-to",
     "search_form": [
       {
         "raw": "6939",
         "id": 6939,
+        "kind": null
+      },
+      {
+        "raw": "6948",
+        "id": 6948,
         "kind": null
       },
       {
@@ -67,15 +72,20 @@
         "raw": "6990",
         "id": 6990,
         "kind": null
+      },
+      {
+        "raw": "7140",
+        "id": 7140,
+        "kind": null
       }
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 608,
+    "words": 1228,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "aaebd18e4b50f954d2b4dc6aa4dc671796c66af9479a3f45c43d12eb6e4d6560"
+  "output_hash": "362bb04e47e8e0d51941c4253f558e82f479f9c71c17b1ebd4233de162ca440c"
 }

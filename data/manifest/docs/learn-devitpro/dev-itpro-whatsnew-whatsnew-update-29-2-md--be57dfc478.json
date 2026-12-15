@@ -3,14 +3,39 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "whatsnew update 29 2",
+  "title": "What's New or Changed in Business Central Update 29.2",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-2",
   "published_at": "2026-12-14T08:37:26.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:21:33.346Z",
+      "blob": "7a486396c3e0f2ac90815a32b606d28fee75da12",
+      "words": 753,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:21:42.661Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 0,
+      "cost_usd": 0.005375
+    },
+    "summarized": {
+      "at": "2026-12-15T00:21:42.663Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-15T00:21:42.664Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-15T00:21:42.665Z",
+      "page": false
     }
   },
   "input_hash": "7a486396c3e0f2ac90815a32b606d28fee75da12",
@@ -18,6 +43,18 @@
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
-    "path": "dev-itpro/whatsnew/whatsnew-update-29-2.md"
-  }
+    "path": "dev-itpro/whatsnew/whatsnew-update-29-2.md",
+    "description": "Get an overview of new and changed capabilities in the 29.2 update of Business Central online, which is part of 2026 release wave 2.",
+    "ms_date": "2026-12-11",
+    "ms_topic": "whats-new",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 753,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9dd9027e646187684deb3759bddc2f3228a2cdf4057a72b564fdffab8231c8d3"
 }

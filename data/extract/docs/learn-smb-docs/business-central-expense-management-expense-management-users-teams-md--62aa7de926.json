@@ -2,18 +2,19 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-users-teams.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
   "title": "Set Up Expense Users and Teams",
-  "blob": "a4f8ed68c573fd242aed09c844c47838abbc6fee",
-  "summary": "Set up expense users and teams in Business Central by linking employees to expense users, assigning posting groups, organizing users into teams, and configuring approvers for expense reports.",
+  "blob": "23e5bb3fa3b545679048b636a5da19ad8f8a0f07",
+  "summary": "Set up expense users and teams by linking employees to expense records, assigning approvers, and organizing users into teams for expense reporting and management in Dynamics 365 Business Central.",
   "systems": [
     "finance",
-    "administration",
-    "copilot"
+    "hr",
+    "administration"
   ],
   "topics": [
     "expense management",
     "user setup",
-    "teams",
-    "approvals",
+    "approval workflow",
+    "expense approvers",
+    "expense teams",
     "employee posting groups"
   ],
   "objects": [
@@ -27,7 +28,11 @@
     },
     {
       "type": "page",
-      "name": "Expense Teams"
+      "name": "Employee Card"
+    },
+    {
+      "type": "page",
+      "name": "Expense Management Setup"
     },
     {
       "type": "page",
@@ -39,18 +44,22 @@
     },
     {
       "type": "page",
-      "name": "User Card"
+      "name": "Expense Teams"
+    },
+    {
+      "type": "report",
+      "name": "Delegate Expense Approval Request"
     }
   ],
   "features": [
-    "Expense user creation",
-    "Microsoft Entra ID import",
-    "Employee posting groups",
-    "Expense approvers",
-    "Team manager assignment",
-    "Expense approval workflow",
-    "Interim approver support",
-    "Approval relationships"
+    "Create expense users",
+    "Import expense users from Microsoft Entra ID",
+    "Create employees for expense users",
+    "Set up expense approvers",
+    "Set approval limits",
+    "Set up alternate approvers",
+    "Organize expense users into teams",
+    "Team manager assignment"
   ],
   "versions": [],
   "parts": 1,
@@ -59,7 +68,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004349,
+      "cost_usd": 0.005992,
       "pages_in_call": 1
     }
   ]

@@ -2,27 +2,29 @@
   "item_id": "docs/learn-devitpro/dev-itpro/upgrade/upgrade-v14-v15-compatibility.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility",
   "title": "Business Central Upgrade Compatibility Matrix",
-  "blob": "48c3c724a852b9e5d5520b02e5b41547b44121ad",
-  "summary": "Business Central upgrade compatibility matrix specifies minimum compatible update versions for upgrading between major releases and their minor updates, from version 14 through 28+. Use this to determine compatible upgrade paths before upgrading on-premises or migrating to the cloud.",
+  "blob": "20883961486fa4c7f53f22e703471101ef687d67",
+  "summary": "Business Central upgrade compatibility matrix provides supported upgrade paths between major versions (14-29) and their minor updates, including restrictions like version 24 or earlier cannot upgrade directly to version 26 or later.",
   "systems": [
-    "administration"
+    "administration",
+    "platform"
   ],
   "topics": [
-    "upgrade",
-    "compatibility",
+    "upgrade paths",
+    "version compatibility",
     "on-premises",
-    "cloud migration",
-    "version management",
     "minor updates",
-    "release paths"
+    "supported releases"
   ],
   "objects": [],
   "features": [
-    "upgrade path validation",
-    "version compatibility tables",
-    "on-premises downloads",
-    "minor update tracking",
-    "multi-version upgrade support"
+    "upgrade compatibility",
+    "version 28 compatibility",
+    "version 27 compatibility",
+    "version 26 compatibility",
+    "version 25 compatibility",
+    "version 24 compatibility",
+    "version 23 compatibility",
+    "version 22 compatibility"
   ],
   "versions": [
     "version 14",
@@ -42,7 +44,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.045158,
+      "cost_usd": 0.044686,
       "pages_in_call": 1
     }
   ]

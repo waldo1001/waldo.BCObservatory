@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/faqs-expense-agent",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:46.950Z",
-      "blob": "08ec5f18a9a4c8b508ac41fec7464c3a03b76c9b",
-      "words": 1468,
+      "at": "2026-12-15T00:21:26.128Z",
+      "blob": "f9a2abf3def7d79ab821deae4510701b20da4cca",
+      "words": 1464,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:19:10.609Z",
+      "at": "2026-12-15T00:21:26.217Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00521
+      "cost_usd": 0
     },
     "summarized": {
-      "at": "2026-11-10T00:19:10.609Z",
+      "at": "2026-12-15T00:21:26.219Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:19:10.610Z",
+      "at": "2026-12-15T00:21:26.220Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:19:10.610Z",
+      "at": "2026-12-15T00:21:26.221Z",
       "page": false
     }
   },
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1468,
+    "words": 1464,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1cb359e44ea559053dd95eb1ecabe8d91bce85e6ae9be55fe0aed1abb2074f69"
+  "output_hash": "2f5aa1e75b98143b2941fa01e12b4c85168e20f812425ae5781726ee859d740b"
 }

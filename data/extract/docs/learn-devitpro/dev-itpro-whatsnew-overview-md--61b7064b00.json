@@ -2,36 +2,35 @@
   "item_id": "docs/learn-devitpro/dev-itpro/whatsnew/overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/overview",
   "title": "What's New or Changed in Business Central",
-  "blob": "dd60b565a9e359f758f87e05737a035efa11ade8",
-  "summary": "Overview of released and upcoming capabilities in Dynamics 365 Business Central, with information on the six-month release cycle, minor monthly updates, and the move to the Microsoft Copilot Roadmap for feature planning.",
+  "blob": "53604d49a83c3603e23656e46b04b595248d4bb1",
+  "summary": "Overview of new, changed, and planned capabilities in Dynamics 365 Business Central across major and minor updates. Use this to understand current and upcoming features and plan adoption.",
   "systems": [
     "platform",
     "administration"
   ],
   "topics": [
-    "release cycle",
-    "new features",
+    "release notes",
     "updates",
     "roadmap",
-    "minor updates",
-    "version management"
+    "capabilities",
+    "version history"
   ],
   "objects": [],
   "features": [
-    "Microsoft Copilot Roadmap",
     "six-month release cycle",
     "monthly minor updates",
     "regulatory updates",
-    "feature tracking",
-    "rollout progress"
+    "critical improvements",
+    "Microsoft Copilot Roadmap integration",
+    "update management"
   ],
   "versions": [
     "2026 release wave 2",
     "2026 release wave 1",
-    "29.1",
-    "29.0",
-    "28.5",
-    "28.4"
+    "version 29.2",
+    "version 29.1",
+    "version 29.0",
+    "version 28.5"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -39,7 +38,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003489,
+      "cost_usd": 0.0035,
       "pages_in_call": 1
     }
   ]

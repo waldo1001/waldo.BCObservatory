@@ -1,0 +1,47 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-29-2.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-2",
+  "title": "What's New or Changed in Business Central Update 29.2",
+  "blob": "7a486396c3e0f2ac90815a32b606d28fee75da12",
+  "summary": "Update 29.2 introduces new features including Auto paste for Copilot-assisted form filling, Expense Agent enhancements for cost management, SAF-T audit file format support for Austria and Iceland, and approvals for fixed asset journals.",
+  "systems": [
+    "copilot",
+    "finance",
+    "projects"
+  ],
+  "topics": [
+    "update 29.2",
+    "copilot",
+    "auto paste",
+    "expense agent",
+    "saf-t",
+    "fixed assets",
+    "approvals"
+  ],
+  "objects": [],
+  "features": [
+    "Auto paste",
+    "Expense Agent",
+    "SAF-T audit file format",
+    "Fixed asset journal approvals",
+    "Interim approver",
+    "Mileage calculation",
+    "VAT reporting",
+    "Credit card feeds"
+  ],
+  "versions": [
+    "2026 release wave 2",
+    "update 29.2",
+    "version 30"
+  ],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.005375,
+      "pages_in_call": 1
+    }
+  ]
+}

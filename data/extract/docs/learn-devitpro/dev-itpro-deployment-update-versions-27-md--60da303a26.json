@@ -2,11 +2,11 @@
   "item_id": "docs/learn-devitpro/dev-itpro/deployment/update-versions-27.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-27",
   "title": "Dynamics 365 Business Central On-premises 2025 Release wave 2 Updates",
-  "blob": "340986de244af8529e700171d3e30b3686673102",
-  "summary": "Available updates for Dynamics 365 Business Central on-premises 2025 release wave 2, including hotfixes and regulatory features to keep solutions current.",
+  "blob": "c24eca0f0698a7cdc54664b08b838d5f65107eb2",
+  "summary": "On-premises deployment updates for Business Central 2025 release wave 2 (version 24), including hotfixes and regulatory features across multiple build versions from November 2025 through December 2026.",
   "systems": [
-    "platform",
-    "administration"
+    "administration",
+    "platform"
   ],
   "topics": [
     "on-premises",
@@ -14,18 +14,19 @@
     "hotfixes",
     "deployment",
     "release wave 2",
-    "version 27"
+    "version 24"
   ],
   "objects": [],
   "features": [
-    "hotfixes for all regions",
+    "hotfixes",
     "regulatory features",
+    "cumulative updates",
     "local version support"
   ],
   "versions": [
     "2025 release wave 2",
-    "version 27",
-    "version 24"
+    "version 24",
+    "version 27"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -33,7 +34,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004057,
+      "cost_usd": 0.004265,
       "pages_in_call": 1
     }
   ]

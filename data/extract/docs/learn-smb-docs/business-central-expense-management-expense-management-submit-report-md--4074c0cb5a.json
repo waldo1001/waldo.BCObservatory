@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-submit-report.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-submit-report",
   "title": "Create and Submit Expense Reports",
-  "blob": "04c5a264411872441998cc6eace7163297a4e15c",
-  "summary": "Creating and submitting expense reports in Business Central groups related employee expenses into a single document for approval and reimbursement posting to the general ledger.",
+  "blob": "ed7448ec6bc18b18b9663ef3cadb7973d7b1b627",
+  "summary": "Create and submit expense reports in Dynamics 365 Business Central by grouping related expenses into a single document for approval and posting to the general ledger. This page explains how to create reports, add expenses, review rule violations, link travel requests, release reports, and submit for approval.",
   "systems": [
     "finance",
     "hr",
@@ -13,9 +13,9 @@
     "expense management",
     "expense reports",
     "approval workflow",
-    "expense rules",
-    "travel requests",
-    "reimbursement"
+    "expense submission",
+    "reimbursement",
+    "policy compliance"
   ],
   "objects": [
     {
@@ -29,15 +29,27 @@
     {
       "type": "page",
       "name": "Expense Agent Setup"
+    },
+    {
+      "type": "report",
+      "name": "Expense Report Details"
+    },
+    {
+      "type": "report",
+      "name": "Expense Report Summary Page"
+    },
+    {
+      "type": "report",
+      "name": "Expense Report Cover Page"
     }
   ],
   "features": [
     "Create expense reports",
     "Add expenses to reports",
-    "Release reports",
-    "Submit for approval",
     "Review rule violations",
     "Link travel requests",
+    "Release reports",
+    "Submit for approval",
     "Anti-corruption attestation",
     "Print expense reports"
   ],
@@ -48,7 +60,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005119,
+      "cost_usd": 0.005785,
       "pages_in_call": 1
     }
   ]
