@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/12706",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Remove duplicate CH layer file",
+  "url": "https://github.com/microsoft/BCApps/pull/12706",
+  "published_at": "2026-12-14T12:33:37Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "3f6cc1cda124efc983d35cf9ea588fefb36c94a2:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12706,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "3f6cc1cda124efc983d35cf9ea588fefb36c94a2",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "remove duplicate ch layer file"
+  }
+}

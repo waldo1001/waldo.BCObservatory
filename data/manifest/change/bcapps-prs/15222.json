@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15222",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Nemhandel] Isolate notification tests from other Role Center features",
+  "url": "https://github.com/microsoft/BCApps/pull/15222",
+  "published_at": "2026-12-14T09:44:52Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "84ee4893f5b1539063db5053d86e5e43709edbf9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15222,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "84ee4893f5b1539063db5053d86e5e43709edbf9",
+    "author": "gggdttt",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "nemhandel isolate notification tests from other role center features"
+  }
+}

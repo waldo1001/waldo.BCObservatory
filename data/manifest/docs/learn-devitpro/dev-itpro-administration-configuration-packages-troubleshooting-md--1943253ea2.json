@@ -1,0 +1,67 @@
+{
+  "id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md",
+  "pillar": "docs",
+  "source": "learn-devitpro",
+  "tier": "official",
+  "title": "Troubleshoot Business Central Configuration Packages",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting",
+  "published_at": "2026-12-14T14:43:57.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:17:02.816Z",
+      "blob": "0204f1a42feb38655fac390bf23b30898b82d5f6",
+      "words": 1129,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:17:14.874Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 2,
+      "cost_usd": 0.009401
+    },
+    "summarized": {
+      "at": "2026-12-15T00:17:14.875Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-15T00:17:14.877Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-15T00:17:20.991Z",
+      "page": false
+    }
+  },
+  "input_hash": "0204f1a42feb38655fac390bf23b30898b82d5f6",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+    "path": "dev-itpro/administration/configuration-packages-troubleshooting.md",
+    "description": "Diagnose configuration package errors by stage, fix workbook and validation issues, and use telemetry to investigate slow imports and apply operations.",
+    "ms_date": "2026-12-14",
+    "ms_topic": "troubleshooting",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 1129,
+    "identifiers": [
+      "alExecutionTimeInMs",
+      "alFileSizeInBytes",
+      "alRecordCount",
+      "alFieldCount",
+      "alErrorCount",
+      "alExecutionId"
+    ],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6c02ab1836106269bf79bd2fb788087dc60601880fd258b508c44d3599a5487a"
+}

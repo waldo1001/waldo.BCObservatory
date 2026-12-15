@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-hougaard/4dCUyKyoWn8",
+  "pillar": "video",
+  "source": "yt-hougaard",
+  "tier": "community",
+  "title": "Running Business Central with 400+ Apps Installed!",
+  "url": "https://www.youtube.com/watch?v=4dCUyKyoWn8",
+  "published_at": "2026-12-14T11:00:13.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:16:46.984Z",
+      "captions": "auto:en-orig",
+      "duration_s": 1732
+    },
+    "captioned": {
+      "at": "2026-12-15T00:16:56.239Z",
+      "path": "vault:captions/community/yt-hougaard/4dCUyKyoWn8.vtt",
+      "vtt_sha256": "d2aaf092a328df97c5554ef5d4c6447c0582fcd89a70b5668200b9dc3f5ad1b1",
+      "segments": 145,
+      "words": 3225,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "duration_s": 1732,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d2aaf092a328df97c5554ef5d4c6447c0582fcd89a70b5668200b9dc3f5ad1b1"
+}

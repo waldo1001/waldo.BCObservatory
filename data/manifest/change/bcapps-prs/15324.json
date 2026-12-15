@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15324",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 664868: [29.x][IcM] Race condition issue in concurrent inventory posting",
+  "url": "https://github.com/microsoft/BCApps/pull/15324",
+  "published_at": "2026-12-14T18:38:39Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:16:52.048Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 6,
+      "objects": 2,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-15T00:16:58.584Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003614
+    },
+    "linked": {
+      "at": "2026-12-15T00:16:58.852Z",
+      "objects": 2,
+      "unjoined": 4,
+      "commit": "ffd1a82d646948e08c0d67193da8b722dd71c126"
+    },
+    "published": {
+      "at": "2026-12-15T00:16:58.860Z",
+      "path": "content/changes/bcapps/15324.md"
+    }
+  },
+  "input_hash": "123083d9467cd52f0997c45ac9b7188ff8f5ba88:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15324,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "123083d9467cd52f0997c45ac9b7188ff8f5ba88",
+    "author": "BardurKnudsen",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 664868 29 x icm race condition issue in concurrent inventory posting"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c805e3640af2ac47385a355efea09065a8fb56c2f4adf11fe485040e9ee146b7"
+}

@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Apply Company Configuration Packages",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages",
-  "published_at": "2025-05-06T19:26:01.000Z",
+  "published_at": "2026-12-14T14:43:57.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,39 +13,39 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:40.657Z",
-      "blob": "098afa7295760ab7f5954afdc7f05d5b0f6ac7b9",
-      "words": 1585,
+      "at": "2026-12-15T00:16:35.845Z",
+      "blob": "08f56434ea17669ea62e34b4b5c712a9f87d4dbb",
+      "words": 1757,
       "forms": 10
     },
     "extracted": {
-      "at": "2026-10-06T19:39:14.534Z",
+      "at": "2026-12-15T00:16:42.880Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 7,
-      "cost_usd": 0.00343
+      "cost_usd": 0.010916
     },
     "summarized": {
-      "at": "2026-10-06T19:39:16.353Z",
+      "at": "2026-12-15T00:16:42.882Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:39:16.354Z",
+      "at": "2026-12-15T00:16:42.883Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:39:16.355Z",
+      "at": "2026-12-15T00:16:42.884Z",
       "page": false
     }
   },
-  "input_hash": "098afa7295760ab7f5954afdc7f05d5b0f6ac7b9",
+  "input_hash": "08f56434ea17669ea62e34b4b5c712a9f87d4dbb",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/apply-company-configuration-packages.md",
-    "description": "Streamline your implementation process by using configuration packages with standard settings and to migrate customer data.",
-    "ms_date": "2022-04-07",
+    "description": "Apply configuration packages to set up a new Business Central company, validate imported customer data, resolve errors, and verify the resulting business records.",
+    "ms_date": "2026-12-14",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -101,11 +101,11 @@
     ],
     "keywords": [],
     "ai_usage": null,
-    "words": 1585,
+    "words": 1757,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "82a3b3115581ef7fea35af59bac48c0984d9cc979f06642b823ad25bb2268b53"
+  "output_hash": "3f0a75aed4ea1edb4caf67b25f874418042351b5324893b1031b50b81d06d653"
 }

@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14720",
+  "number": 14720,
+  "title": "[MCP][Agent] Show agent descriptions in configuration and selection",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development",
+    "copilot"
+  ],
+  "summary": "Agent descriptions are now displayed in read-only columns on MCP configuration pages for Available Agents list and Select Agents lookup, allowing users to distinguish between agents with similar names before selection.",
+  "key_points": [
+    "New read-only Description column shown in MCP configuration's Available Agents and Select Agents pages",
+    "Descriptions retrieved through shared Agent.GetDescription SDK method that respects caller use and company access",
+    "Missing or inaccessible agents return empty text; descriptions not persisted to configuration",
+    "Pages only load descriptions for agents with local users to avoid issues in environments where Agent service is unavailable",
+    "Five new test cases validate distinct descriptions, edits, null agents, and company access scenarios"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004486,
+    "changes_in_call": 1
+  }
+}

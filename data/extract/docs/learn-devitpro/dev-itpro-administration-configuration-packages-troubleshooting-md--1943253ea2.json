@@ -1,0 +1,53 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting",
+  "title": "Troubleshoot Business Central Configuration Packages",
+  "blob": "0204f1a42feb38655fac390bf23b30898b82d5f6",
+  "summary": "Configuration package troubleshooting guides identifying issues during definition, export, workbook editing, import, validation, and apply stages. Use in sandbox environments to diagnose and resolve data loading problems while protecting business data integrity.",
+  "systems": [
+    "administration",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "configuration packages",
+    "troubleshooting",
+    "data import",
+    "validation",
+    "telemetry",
+    "excel workbooks"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Configuration Package"
+    },
+    {
+      "type": "page",
+      "name": "Package Data"
+    }
+  ],
+  "features": [
+    "Get Related Tables",
+    "Direct Read permissions",
+    "Direct Insert and Direct Modify permissions",
+    "Package validation",
+    "Apply Package",
+    "Apply Data",
+    "Delete Table Records Before Processing",
+    "Configuration-package telemetry"
+  ],
+  "versions": [
+    "version 17.2 and later"
+  ],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.009401,
+      "pages_in_call": 1
+    }
+  ]
+}

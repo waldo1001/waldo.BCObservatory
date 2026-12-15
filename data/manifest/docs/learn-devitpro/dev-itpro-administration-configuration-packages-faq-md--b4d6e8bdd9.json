@@ -1,0 +1,60 @@
+{
+  "id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-faq.md",
+  "pillar": "docs",
+  "source": "learn-devitpro",
+  "tier": "official",
+  "title": "Configuration Package FAQ for Business Central",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq",
+  "published_at": "2026-12-14T14:43:57.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:16:42.965Z",
+      "blob": "3dabdd642142b544d1901728a3772ad94a06f7e1",
+      "words": 879,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:16:50.460Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 2,
+      "cost_usd": 0.004563
+    },
+    "summarized": {
+      "at": "2026-12-15T00:16:50.461Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-15T00:16:50.462Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-15T00:16:50.463Z",
+      "page": false
+    }
+  },
+  "input_hash": "3dabdd642142b544d1901728a3772ad94a06f7e1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+    "path": "dev-itpro/administration/configuration-packages-faq.md",
+    "description": "Find answers about configuration package imports, validation, permissions, dependencies, Excel workbooks, and performance when you set up a new company.",
+    "ms_date": "2026-12-14",
+    "ms_topic": "faq",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 879,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a3ec8a7b04bb489d743c8c38e8cc7113f8fb4ad2d9c35e90d70935d63d64d184"
+}

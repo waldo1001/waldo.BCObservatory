@@ -1,0 +1,60 @@
+{
+  "id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
+  "pillar": "docs",
+  "source": "learn-devitpro",
+  "tier": "official",
+  "title": "Configuration Package Best Practices",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices",
+  "published_at": "2026-12-14T14:43:57.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:16:35.870Z",
+      "blob": "a77a5faa81eebf3aefc24752888d5959c7c77ed5",
+      "words": 1721,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:16:42.895Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 3,
+      "cost_usd": 0.010187
+    },
+    "summarized": {
+      "at": "2026-12-15T00:16:42.897Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-15T00:16:42.898Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-15T00:16:42.899Z",
+      "page": false
+    }
+  },
+  "input_hash": "a77a5faa81eebf3aefc24752888d5959c7c77ed5",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+    "path": "dev-itpro/administration/configuration-packages-best-practices.md",
+    "description": "Choose configuration package settings, plan table dependencies, and test imports to configure new Business Central companies reliably and manage performance.",
+    "ms_date": "2026-12-14",
+    "ms_topic": "best-practice",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 1721,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0dcbff13e6e8fb01e6dedcb0435a93768faa32932df1e7cac3e74d2de37edc7c"
+}

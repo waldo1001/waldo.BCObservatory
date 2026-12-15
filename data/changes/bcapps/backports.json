@@ -3598,6 +3598,20 @@
       "merged_at": "2026-12-11T16:17:39Z",
       "url": "https://github.com/microsoft/BCApps/pull/14190",
       "title_key": "bug 659575 expense agent if the accountant wants to change some simple things like dimensions or accounts to post to the entire approval flow has to be redone"
+    },
+    {
+      "number": 15132,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-14T12:47:08Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15132",
+      "title_key": "add repository scope to disabled tests"
+    },
+    {
+      "number": 14792,
+      "base": "main",
+      "merged_at": "2026-12-14T13:19:02Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14792",
+      "title_key": "bug 632233 soa pioneer no visibility about cc if received email contained cc they will be present in the outgoing mail as well but user is not aware"
     }
   ]
 }

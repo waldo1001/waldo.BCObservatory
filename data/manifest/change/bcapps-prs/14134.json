@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14134",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Master]-Cancel Posted Sales Credit Memo requires \"Sales Line Disc. Account\" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-",
+  "url": "https://github.com/microsoft/BCApps/pull/14134",
+  "published_at": "2026-12-14T12:18:31Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "a78e8a4c30494711f3af28188bd088f137ca2f61:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14134,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a78e8a4c30494711f3af28188bd088f137ca2f61",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "master cancel posted sales credit memo requires sales line disc account in general posting setup even when discount posting no discounts and the document has no discounts"
+  }
+}

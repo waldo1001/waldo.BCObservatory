@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14905",
+  "number": 14905,
+  "title": "[master] A modal dialog is open in another window error when creating a Production Order",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed an error that occurred when creating a Production Order due to a modal dialog being open in another window. The fix adjusts how dialog modality is handled in Sales Order pages across multiple localizations.",
+  "key_points": [
+    "Resolves modal dialog conflict when initiating Production Order creation",
+    "Updates Sales Order page behavior across all localization layers",
+    "Affects both Sales Order and Sales Order List pages",
+    "Includes test updates to verify the fix works correctly"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "sales"
+  ],
+  "quote": "A modal dialog is open in another window error when creating a Production Order",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003842,
+    "changes_in_call": 1
+  }
+}

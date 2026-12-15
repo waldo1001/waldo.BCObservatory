@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/14905",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[master] A modal dialog is open in another window error when creating a Production Order",
+  "url": "https://github.com/microsoft/BCApps/pull/14905",
+  "published_at": "2026-12-14T22:22:25Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:16:37.423Z",
+      "change_class": "code",
+      "files": 18,
+      "al": 14,
+      "objects": 5,
+      "unjoined": 9
+    },
+    "extracted": {
+      "at": "2026-12-15T00:16:42.437Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003842
+    },
+    "linked": {
+      "at": "2026-12-15T00:16:42.712Z",
+      "objects": 5,
+      "unjoined": 9,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-15T00:16:42.868Z",
+      "path": "content/changes/bcapps/14905.md"
+    }
+  },
+  "input_hash": "682bad9fa4986752c9477a19ac9ae78729dd0745:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14905,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "682bad9fa4986752c9477a19ac9ae78729dd0745",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "master a modal dialog is open in another window error when creating a production order"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e9faf11ee3488f742fe323d3fcc282f970af29f85d5ab2530838e1a751dbbcff"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-faq.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq",
+  "title": "Configuration Package FAQ for Business Central",
+  "blob": "3dabdd642142b544d1901728a3772ad94a06f7e1",
+  "summary": "Configuration packages FAQ covers how to import and apply data for first-time company setup in Business Central, addressing common questions about Excel vs .rapidstart files, permissions, dependencies, and best practices for avoiding data issues.",
+  "systems": [
+    "administration",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "configuration packages",
+    "data import",
+    "company setup",
+    "excel",
+    "rapidstart",
+    "package data",
+    "permissions",
+    "validation"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "Default Dimension"
+    },
+    {
+      "type": "table",
+      "name": "Dimension Value"
+    }
+  ],
+  "features": [
+    "Package Data review",
+    "Apply Package",
+    "Apply Data",
+    "Database Data",
+    "Edit in Excel",
+    "Get Related Tables",
+    "Dimensions as Columns",
+    "Delete Table Records Before Processing"
+  ],
+  "versions": [
+    "25.3"
+  ],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004563,
+      "pages_in_call": 1
+    }
+  ]
+}

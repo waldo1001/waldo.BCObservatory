@@ -1,0 +1,58 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices",
+  "title": "Configuration Package Best Practices",
+  "blob": "a77a5faa81eebf3aefc24752888d5959c7c77ed5",
+  "summary": "Configuration Package Best Practices provides guidance on designing, testing, and applying configuration packages for initial company setup and data migration in Business Central, emphasizing small reusable packages, proper field validation, related table sequencing, and performance planning.",
+  "systems": [
+    "administration",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "configuration packages",
+    "data import",
+    "company setup",
+    "migration",
+    "field validation",
+    "performance",
+    "package design"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Configuration Package"
+    },
+    {
+      "type": "page",
+      "name": "Configuration Worksheet"
+    },
+    {
+      "type": "page",
+      "name": "Config. Package Fields"
+    }
+  ],
+  "features": [
+    "package design and structure",
+    "field validation and processing order",
+    "related table dependencies",
+    "data template defaults",
+    "dimensions as columns",
+    "delayed insert",
+    "configuration package telemetry",
+    "Edit in Excel integration"
+  ],
+  "versions": [
+    "17.2"
+  ],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.010187,
+      "pages_in_call": 1
+    }
+  ]
+}

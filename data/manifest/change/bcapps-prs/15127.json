@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/15127",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[W1][Event Request] Codeunit 1313 \"Correct Posted Purch. Invoice\" - OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice",
+  "url": "https://github.com/microsoft/BCApps/pull/15127",
+  "published_at": "2026-12-14T11:07:51Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "519dae856169571cfd01164261288ca5daaad068:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15127,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "519dae856169571cfd01164261288ca5daaad068",
+    "author": "PierreGlicinski",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "w1 event request codeunit 1313 correct posted purch invoice onbeforeupdatepurchaseorderlinesfromcancelledinvoice"
+  }
+}

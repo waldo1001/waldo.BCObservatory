@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15324",
+  "number": 15324,
+  "title": "Bug 664868: [29.x][IcM] Race condition issue in concurrent inventory posting",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Codeunit 22 Item Jnl.-Post Line addresses a race condition in concurrent inventory posting where ReadUncommitted isolation could cause incorrect remaining quantity updates in item ledger entries.",
+  "key_points": [
+    "ReadUncommitted isolation level caused dirty reads of records during concurrent inventory posting",
+    "Race condition resulted in item ledger entries being updated with incorrect remaining quantities",
+    "Fix applied across all localization layers (W1, APAC, CH, ES, IT, RU)",
+    "Resolves issue affecting inventory transaction consistency"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "warehouse"
+  ],
+  "quote": "In special circumstances, we actually get to read a 'dirty' record when we use ReadUncommitted.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003614,
+    "changes_in_call": 1
+  }
+}

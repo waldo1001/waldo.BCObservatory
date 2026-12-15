@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14119",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[DE] Do not require Sell-to E-Mail for ZUGFeRD and XRechnung, resolve BT-49 like the export",
+  "url": "https://github.com/microsoft/BCApps/pull/14119",
+  "published_at": "2026-12-14T14:02:00Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "358b451a50941f25c75828f45f5d1f67e25cfbcf:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14119,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "358b451a50941f25c75828f45f5d1f67e25cfbcf",
+    "author": "pri-kise",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "Approved",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "de do not require sell to e mail for zugferd and xrechnung resolve bt 49 like the export"
+  }
+}

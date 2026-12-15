@@ -1,0 +1,30 @@
+{
+  "id": "change/al-go-prs/2501",
+  "pillar": "change",
+  "source": "al-go-prs",
+  "tier": "official",
+  "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
+  "url": "https://github.com/microsoft/AL-Go/pull/2501",
+  "published_at": "2026-12-14T12:31:12Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "53fde3337c05526680b783a4a55371d53d93ec5a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 2501,
+    "repo": "microsoft/AL-Go",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "53fde3337c05526680b783a4a55371d53d93ec5a",
+    "author": "mazhelez",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "fix incremental builds not reusing baseline artifacts for root project"
+  }
+}

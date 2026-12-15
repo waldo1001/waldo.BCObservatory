@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15092",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines",
+  "url": "https://github.com/microsoft/BCApps/pull/15092",
+  "published_at": "2026-12-14T12:23:14Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-15T00:16:07.874Z"
+    }
+  },
+  "input_hash": "c937c6577348fd11c49fefab684b3da358126d64:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15092,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c937c6577348fd11c49fefab684b3da358126d64",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "inventory reject off precision qty to ship and qty to receive on transfer lines"
+  }
+}

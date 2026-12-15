@@ -2,17 +2,21 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages",
   "title": "Apply Company Configuration Packages",
-  "blob": "098afa7295760ab7f5954afdc7f05d5b0f6ac7b9",
-  "summary": "Apply Company Configuration Packages guides partners through using configuration packages and questionnaires to set up new customers and migrate their data into Business Central online or on-premises.",
+  "blob": "08f56434ea17669ea62e34b4b5c712a9f87d4dbb",
+  "summary": "Apply configuration packages to set up new companies with best practices, copy data between companies, and migrate customer data using Excel or RapidStart files. Use this when onboarding customers or setting up multiple companies with shared master data.",
   "systems": [
     "administration",
-    "integration"
+    "integration",
+    "platform"
   ],
   "topics": [
     "configuration packages",
+    "company setup",
     "data migration",
+    "data import",
+    "questionnaires",
     "customer onboarding",
-    "configuration questionnaires"
+    "sandbox setup"
   ],
   "objects": [
     {
@@ -46,11 +50,13 @@
   ],
   "features": [
     "configuration packages",
-    "configuration questionnaires",
     "data import from Excel",
-    "mapping tables and fields",
-    "journal creation",
-    "opening balance posting"
+    "data import from RapidStart files",
+    "table and field mapping",
+    "configuration questionnaires",
+    "configuration templates",
+    "package validation",
+    "copy company data"
   ],
   "versions": [],
   "parts": 1,
@@ -59,8 +65,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00343,
-      "pages_in_call": 8
+      "cost_usd": 0.010916,
+      "pages_in_call": 1
     }
   ]
 }

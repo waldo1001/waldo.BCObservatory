@@ -1,0 +1,272 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14905,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14905",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-14T22:22:25Z",
+  "merge_commit_sha": "682bad9fa4986752c9477a19ac9ae78729dd0745",
+  "author": "neeleshsinghal",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[master] A modal dialog is open in another window error when creating a Production Order",
+  "body_hash": "511494d9b4a5c56dc8cdec5000aa04ad0514fcb74c07b21ffe9fa06b4df25b44",
+  "fixes_issues": [],
+  "work_items": [
+    662244
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/BE/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/Document/SalesOrderList.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NL/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/Document/SalesOrderList.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Sales/Document/SalesOrderList.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Document/SalesOrder.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Document/SalesOrderList.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Manufacturing/SCMPlanningAndManufacturing.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Manufacturing/SCMProductionOrders.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Manufacturing/SCMProductionOrdersII.Codeunit.al",
+      "status": "modified",
+      "additions": 98,
+      "deletions": 34,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Planning/SCMPlanningUT.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 4,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 18,
+    "additions": 118,
+    "deletions": 55,
+    "al": 14
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/IT/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "key": "page/42",
+        "type": "page",
+        "id": 42,
+        "name": "Sales Order",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "page/42"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "key": "page/42",
+        "type": "page",
+        "id": 42,
+        "name": "Sales Order",
+        "app": "Base Application",
+        "cc": "no",
+        "page": "page/42"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Sales/Document/SalesOrderList.Page.al",
+        "status": "modified",
+        "key": "page/9305",
+        "type": "page",
+        "id": 9305,
+        "name": "Sales Order List",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "page/9305"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "key": "page/42",
+        "type": "page",
+        "id": 42,
+        "name": "Sales Order",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/42"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Document/SalesOrderList.Page.al",
+        "status": "modified",
+        "key": "page/9305",
+        "type": "page",
+        "id": 9305,
+        "name": "Sales Order List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/9305"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/BE/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Sales/Document/SalesOrderList.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NL/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Sales/Document/SalesOrderList.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Sales/Document/SalesOrder.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

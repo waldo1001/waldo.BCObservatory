@@ -1,29 +1,42 @@
 {
   "open": [
     {
-      "number": 2502,
-      "title": "Normalize warning paths using per-build repository roots",
-      "url": "https://github.com/microsoft/AL-Go/pull/2502",
+      "number": 2484,
+      "title": "Spike: opt-in merge-queue baselines for PR validation",
+      "url": "https://github.com/microsoft/AL-Go/pull/2484",
       "base": "main",
       "major": null,
       "author": "aholstrup1",
       "labels": [],
-      "draft": false,
-      "created_at": "2026-12-10T12:56:22Z",
-      "updated_at": "2026-12-13T18:39:10Z",
+      "draft": true,
+      "created_at": "2026-12-02T08:26:40Z",
+      "updated_at": "2026-12-14T18:15:28Z",
       "community_contribution": false
     },
     {
-      "number": 2501,
-      "title": "Fix incremental builds not reusing baseline artifacts for root project (.)",
-      "url": "https://github.com/microsoft/AL-Go/pull/2501",
+      "number": 2505,
+      "title": "Make release note links portable across repositories",
+      "url": "https://github.com/microsoft/AL-Go/pull/2505",
       "base": "main",
       "major": null,
-      "author": "mazhelez",
+      "author": "ChrisBlankDe",
       "labels": [],
       "draft": false,
-      "created_at": "2026-12-09T16:14:29Z",
-      "updated_at": "2026-12-11T10:00:14Z",
+      "created_at": "2026-12-14T08:54:23Z",
+      "updated_at": "2026-12-14T16:30:59Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2449,
+      "title": "Optional builds for PR validation",
+      "url": "https://github.com/microsoft/AL-Go/pull/2449",
+      "base": "main",
+      "major": null,
+      "author": "ChrisBlankDe",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-11-10T16:21:10Z",
+      "updated_at": "2026-12-14T08:51:42Z",
       "community_contribution": false
     },
     {
@@ -40,19 +53,6 @@
       "community_contribution": false
     },
     {
-      "number": 2449,
-      "title": "Optional builds for PR validation",
-      "url": "https://github.com/microsoft/AL-Go/pull/2449",
-      "base": "main",
-      "major": null,
-      "author": "ChrisBlankDe",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-11-10T16:21:10Z",
-      "updated_at": "2026-12-09T21:29:16Z",
-      "community_contribution": false
-    },
-    {
       "number": 2467,
       "title": "Support repository custom properties in conditional settings",
       "url": "https://github.com/microsoft/AL-Go/pull/2467",
@@ -63,19 +63,6 @@
       "draft": false,
       "created_at": "2026-11-19T12:18:52Z",
       "updated_at": "2026-12-09T14:12:53Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2484,
-      "title": "Spike: opt-in merge-queue baselines for PR validation",
-      "url": "https://github.com/microsoft/AL-Go/pull/2484",
-      "base": "main",
-      "major": null,
-      "author": "aholstrup1",
-      "labels": [],
-      "draft": true,
-      "created_at": "2026-12-02T08:26:40Z",
-      "updated_at": "2026-12-09T14:00:07Z",
       "community_contribution": false
     },
     {
@@ -370,6 +357,7 @@
       "title": "[Bug]: Test app depending only on \"Application Test Library\" is not detected as test app and installTestLibraries is not derived",
       "url": "https://github.com/microsoft/AL-Go/issues/2480",
       "labels": [
+        "In Preview",
         "bug"
       ],
       "author": "PSchwamborn-AINO",
@@ -399,6 +387,7 @@
       "title": "[Bug]: Incremental builds never reuse baseline artifacts for single-project repos (project \".\")",
       "url": "https://github.com/microsoft/AL-Go/issues/2455",
       "labels": [
+        "Fix Ready",
         "bug"
       ],
       "author": "Bordersen",
@@ -432,32 +421,12 @@
       "number": 2445,
       "title": "BuildReferenceDocumentation release loop ignores artifactUrl input",
       "url": "https://github.com/microsoft/AL-Go/issues/2445",
-      "labels": [],
+      "labels": [
+        "Need more info"
+      ],
       "author": "soarkit",
       "created_at": "2026-11-09T09:55:04Z",
       "comments": 1
-    },
-    {
-      "number": 2438,
-      "title": "[Bug]: Create Release with appVersion \"latest\" picks older artifacts because the artifacts API is not sorted by creation time",
-      "url": "https://github.com/microsoft/AL-Go/issues/2438",
-      "labels": [
-        "bug"
-      ],
-      "author": "margomez480",
-      "created_at": "2026-11-04T15:55:13Z",
-      "comments": 0
-    },
-    {
-      "number": 2437,
-      "title": "[Bug]: Create Release Workflow is looking for artifacts for a Test Project",
-      "url": "https://github.com/microsoft/AL-Go/issues/2437",
-      "labels": [
-        "bug"
-      ],
-      "author": "Mkublbock",
-      "created_at": "2026-11-04T10:06:15Z",
-      "comments": 0
     },
     {
       "number": 2419,
@@ -479,17 +448,6 @@
       "author": "thomari",
       "created_at": "2026-10-22T11:57:33Z",
       "comments": 0
-    },
-    {
-      "number": 2373,
-      "title": "[Bug]: Incremental PR build reuses an older baseline app than the previous release",
-      "url": "https://github.com/microsoft/AL-Go/issues/2373",
-      "labels": [
-        "bug"
-      ],
-      "author": "frottke",
-      "created_at": "2026-09-17T10:56:07Z",
-      "comments": 1
     },
     {
       "number": 2354,

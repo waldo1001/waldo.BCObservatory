@@ -1,0 +1,60 @@
+{
+  "item_id": "blog/dvlprlife-com/https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/",
+  "url": "https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/",
+  "title": "December 2026 Cumulative Updates for Dynamics 365 Business Central",
+  "source": "dvlprlife-com",
+  "published_at": "2026-12-14T13:52:44.000Z",
+  "words": 139,
+  "summary": "Cumulative updates for Dynamics 365 Business Central are available in December 2026. Organizations using on-premises versions should verify compatibility with their customizations before applying the updates to versions 29.2, 28.8, or 27.14, with online customers being automatically upgraded.",
+  "key_points": [
+    "Three cumulative updates released for on-premises: version 29.2 (Wave 2 2026), 28.8 (Wave 1 2026), and 27.14 (Wave 2 2025)",
+    "Online customers will be automatically upgraded to version 29.2 and notified by email",
+    "Organizations should confirm readiness and work with Microsoft Partners to assess compatibility with custom modifications before upgrading",
+    "Reviewing the cumulative updates archive is recommended for information on older updates"
+  ],
+  "systems": [
+    "platform",
+    "administration"
+  ],
+  "topics": [
+    "updates",
+    "cumulative updates",
+    "on-premises",
+    "online",
+    "version upgrade",
+    "compatibility"
+  ],
+  "objects": [],
+  "features": [
+    "cumulative updates",
+    "automatic upgrade",
+    "version management"
+  ],
+  "versions": [
+    "29.2",
+    "28.8",
+    "27.14",
+    "2026 Release Wave 2",
+    "2026 Release Wave 1",
+    "2025 Release Wave 2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Before applying the updates, you should confirm that your implementation is ready for the upgrade and ensure compatibility with your modifications.",
+      "why_it_matters": "This guidance helps organizations avoid issues by preparing their systems and customizations before applying updates"
+    },
+    {
+      "text": "Online customers will automatically be upgraded to version 29.2 over the coming days/weeks and should receive an email notification when upgraded.",
+      "why_it_matters": "Clarifies the automatic upgrade process for SaaS customers and sets expectations for when updates occur"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004754,
+    "posts_in_call": 1
+  }
+}
