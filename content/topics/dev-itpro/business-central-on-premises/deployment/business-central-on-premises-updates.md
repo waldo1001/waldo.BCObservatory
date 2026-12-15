@@ -2,20 +2,20 @@
 id: topic/dev-itpro/business-central-on-premises/deployment/business-central-on-premises-updates
 type: topic
 title: Business Central on-premises updates
-summary: Business Central on-premises updates lists the cumulative updates, hotfixes and regulatory features released per release wave, from 2025 release wave 1 to 2026 release wave 1, plus an archive of versions that no longer get updates. It answers which build or update applies to a given version and what the latest update is.
+summary: "Business Central on-premises update pages for current release waves: 2025 release wave 1, 2025 release wave 2 and 2026 release wave 1. They answer which cumulative updates, hotfixes and regulatory features were released, with build numbers. An archive covers versions 13 to 25."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.879Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 9c1fd32b000dc100ee69b97b2cb5d1cae35d0a0b86d12f418a877feaa45880ee
+  input_hash: e2c1f74d2cd8f168b647f261dabbfad2312bdfee7c9a4c4d8d6ec347bf7ab247
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-13
@@ -62,14 +62,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-27
     title: Dynamics 365 Business Central On-premises 2025 Release wave 2 Updates
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-28
     title: Dynamics 365 Business Central on-premises 2026 release wave 1 updates
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -164,27 +164,27 @@ narrative: generated
 
 # Business Central on-premises updates
 
-> Business Central on-premises updates lists the cumulative updates, hotfixes and regulatory features released per release wave, from 2025 release wave 1 to 2026 release wave 1, plus an archive of versions that no longer get updates. It answers which build or update applies to a given version and what the latest update is.
+> Business Central on-premises update pages for current release waves: 2025 release wave 1, 2025 release wave 2 and 2026 release wave 1. They answer which cumulative updates, hotfixes and regulatory features were released, with build numbers. An archive covers versions 13 to 25.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central on-premises updates · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central on-premises updates · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is the reference for keeping Business Central on-premises deployments current. Each release wave has its own page that lists the updates released during that wave, including hotfixes and regulatory features for supported regions and local versions.
+This section lists the cumulative updates for Business Central on-premises, with one page per release wave. Each page tracks the builds released for that wave, including hotfixes and regulatory features, and supports local versions for multiple countries.
 
-The current pages cover 2025 release wave 1 (version 26, updates 26.1 through 26.18, with build numbers and support article references), 2025 release wave 2 (version 27) and 2026 release wave 1. The 2026 release wave 1 page advises installing the latest available update so a deployment has all fixes and regulatory compliance features. Older versions are in the "Versions no longer updated" subtopic, an archive of 13 pages from version 13 (October 2018) to version 25 (2024 release wave 2).
+Current pages cover 2025 release wave 1 (version 26.1 through 26.18), 2025 release wave 2 and 2026 release wave 1 (version 28). The 2025 release wave 1 page includes build numbers and support article references. Start with the page for the wave you run to find the latest cumulative update for your deployment.
 
-Start with the page for the release wave that matches your version to find the newest update. Use the archive when you need to know which updates existed for an older version and when they were released.
+Older versions are in the "Versions no longer updated" subtopic. It archives 13 pages, from version 13 (October 2018) to version 25 (2024 release wave 2). Use it to check what was released for a version that no longer gets updates.
 
 ## Key points
 
-- Each release wave has a page listing its on-premises updates, including hotfixes and regulatory features.
-- 2025 release wave 1 lists cumulative updates from version 26.1 through 26.18 with build numbers and support article references.
-- 2025 release wave 2 covers version 27 updates for all regions and local versions.
-- 2026 release wave 1 updates cover hotfixes and regulatory features released throughout the wave; install the latest available update.
-- The summaries of the 2025 release wave 2 and 2026 release wave 1 pages list version numbers that look inconsistent (version 24 appears on both), so check the page itself.
-- The archive 'Versions no longer updated' has 13 pages, from version 13 (October 2018) to version 25 (2024 release wave 2).
-- The archive shows which cumulative updates, hotfixes and regulatory features were released for each older version, and when.
+- 2025 release wave 1 page lists cumulative updates from version 26.1 through 26.18 with build numbers and support article references.
+- 2025 release wave 2 page covers hotfixes and regulatory features across builds from November 2025 through December 2026.
+- 2026 release wave 1 (version 28) page covers on-premises cumulative updates, hotfixes and regulatory features.
+- Pages mention local version support, so updates cover multiple countries.
+- The summaries give version labels for the 2025 release wave 2 and 2026 release wave 1 pages that are inconsistent. Check the page itself before relying on them.
+- The archive subtopic has 13 pages for versions that no longer receive updates, from version 13 (October 2018) to version 25 (2024 release wave 2).
+- Use these pages to find which cumulative update or hotfix to apply and when it was released.
 
 ## Subtopics
 

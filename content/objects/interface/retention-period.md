@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T00:59:05.861Z"
+  at: "2026-12-15T00:50:52.796Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3a0fbd2f47d74fb9c709048f95e8d57336c9993c6a7f97d058e76e05e3ed5e87
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/System%20Application/App/Retention%20Policy/src/Retention%20Period/RetentionPeriod.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/System%20Application/App/Retention%20Policy/src/Retention%20Period/RetentionPeriod.Interface.al
     title: src/System Application/App/Retention Policy/src/Retention Period/RetentionPeriod.Interface.al (releases/29.x)
     date: null
-    commit: ffd1a82d646948e08c0d67193da8b722dd71c126
+    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Retention Period" in System Application (System.DataAdministration). 5 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.DataAdministration · BC23-30 · [source at ffd1a82d](https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/System%20Application/App/Retention%20Policy/src/Retention%20Period/RetentionPeriod.Interface.al) · facts from BC29
+System Application · System.DataAdministration · BC23-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/System%20Application/App/Retention%20Policy/src/Retention%20Period/RetentionPeriod.Interface.al) · facts from BC29
 
 ## Procedures
 

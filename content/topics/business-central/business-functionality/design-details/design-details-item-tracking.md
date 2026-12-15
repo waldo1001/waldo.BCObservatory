@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -203,7 +203,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10624 [MAIN]-Bug 647352 Issue with lot no assignment after posting a transfer order](../../../../changes/bcapps/10624.md) (code change): "Transfer shipments for tracked items now correctly consume the matching lot or serial number"
 - [#10716 [Main] [ALL-E] "Item tracking is defined for item 1000 in the Requisition Line. You must delete the existing item tracking before modifying or deleting the Requisition line" err when creating a Purchase Order from a Sales Order including DROP Shipment Bug 643358](../../../../changes/bcapps/10716.md) (code change): "item tracking error raised for the requisition line when a purchase order is created from a sales order"
 - [#10934 [29.x][REPAIR] [ALL-E] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order level](../../../../changes/bcapps/10934.md) (code change): "Item tracking validation when lot numbers are assigned concerns the warehouse pick level"
-- [#11156 Allow controlled changes to item tracking codes](../../../../changes/bcapps/11156.md) (code change): "Item Tracking Code can be changed on items with posting history when inventory is zero"
+- [#11156 Allow controlled changes to item tracking codes](../../../../changes/bcapps/11156.md) (code change): "Item tracking codes can now be changed after posting history exists, provided the item is in a safe state"
 - [#12542 [Main]Incorrect Calculation of Remaining Prod. Order Comp.](../../../../changes/bcapps/12542.md) (code change): "Incorrect calculation of remaining production order component quantities"
 - [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "Disabled item tracking for reversing capacity ledger entries that have zero output quantity"
 - [#13056 [QM] Tracking specification quantity now is used properly](../../../../changes/bcapps/13056.md) (code change): "tracking specification quantity now is used properly"

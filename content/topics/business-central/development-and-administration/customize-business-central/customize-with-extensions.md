@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -294,7 +294,8 @@ links:
   topics:
     - topic/business-central/development-and-administration/customize-business-central
   localizations: []
-  videos: []
+  videos:
+    - video/4dCUyKyoWn8
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
     - post/yzhums-com/65781
@@ -312,7 +313,7 @@ children: []
 coverage:
   learn: 26
   code: 61
-  video: 0
+  video: 1
   blog: 2
   guideline: 0
 bc_forms:
@@ -504,6 +505,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
 - [Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps](../../../../posts/yzhums-com/65781.md) (community post): "Copilot can now answer questions about ISV add-on apps installed in Business Central"
+- [Running Business Central with 400+ Apps Installed!](../../../../videos/4dCUyKyoWn8.md) (video): "table extensions; app conflicts; compilation cache; field visibility"
 
 ## Business Central pages and reports
 

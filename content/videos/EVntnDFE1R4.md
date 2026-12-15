@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:12:58.282Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-15T00:56:01.681Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -161,7 +161,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/573365
   topics: []
   localizations: []
   videos: []
@@ -286,10 +287,12 @@ features:
     verified: true
     status_source: video
   - name: Assisted setup for Dataverse virtual tables
-    status: unclear
+    status: ga
     t: 1125
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573365"
   - name: Power Pages integration with Business Central
     status: preview
     t: 1182
@@ -412,11 +415,13 @@ It also covers connector changes, including the V2 action deprecation and a high
 | Canvas apps for Business Central | status not stated | [17:24](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1044s) |  |
 | Sample apps and canvas app guidance | status not stated | [18:04](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1084s) |  |
 | Dataverse virtual tables for Business Central | announced | [18:24](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1104s) | "this technology virtual tables for business Central uh is going to be generally available later this year" ([19:25](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1165s)) |
-| Assisted setup for Dataverse virtual tables | status not stated | [18:45](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1125s) |  |
+| Assisted setup for Dataverse virtual tables | generally available (roadmap [Map new Dataverse fields in Business Central](../features/573365.md)) | [18:45](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1125s) |  |
 | Power Pages integration with Business Central | preview | [19:42](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1182s) | "in later in this year we will um deliver a preview version of our integration" ([19:42](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1182s)) |
 | Power BI embed experience improvements | status not stated | [21:00](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1260s) |  |
 | Power BI scorecard support in Business Central | status not stated | [21:20](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1280s) |  |
 | Data sync technology for Dataverse | status not stated | [22:14](https://www.youtube.com/watch?v=EVntnDFE1R4&t=1334s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

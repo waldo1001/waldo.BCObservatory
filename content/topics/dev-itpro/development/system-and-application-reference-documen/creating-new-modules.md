@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/system-and-application-reference-documen/creating-new-modules
 type: topic
 title: Creating new modules
-summary: Creating new modules covers how to create, change, and contribute System Application modules in the BCApps repository. It answers questions on environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, tests, and the pull request workflow.
+summary: Creating new modules covers how to build, change and contribute modules in the Business Central System Application through the BCApps repository. It answers questions about environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, data migration apps and the pull request workflow.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.099Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: e9ac02ee63658772856b4f1860b3690dc15fe5e0a27ccd03b38648669753f192
+  input_hash: 816de1fd525e435787449cbd45ee34bed367155c4b2de9165d8342badedcd4ae
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-change-a-module
@@ -29,6 +29,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-a-wrapper-module
     title: Create a .NET Wrapper Module
     date: "2025-06-16"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app
+    title: Create a Data Migration App Using Facades
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null
@@ -64,6 +71,7 @@ links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-change-a-module
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-a-wrapper-module
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-new-module
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-getting-started
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-blueprint
@@ -84,40 +92,39 @@ toc_file: dev-itpro/TOC.md
 parent: topic/dev-itpro/development/system-and-application-reference-documen
 children: []
 coverage:
-  learn: 6
+  learn: 7
   code: 0
   video: 0
   blog: 0
   guideline: 0
 bc_forms: []
-member_hash: 9da9fa73f3b863c712773b9a58bcaf88d0fb61344c88f828c8af5205b5387781
+member_hash: 11a86dd917b7904172314446f1ce8b3bb1eb6033da64b5cf86c59d3a5c6f6915
 narrative: generated
 ---
 
 # Creating new modules
 
-> Creating new modules covers how to create, change, and contribute System Application modules in the BCApps repository. It answers questions on environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, tests, and the pull request workflow.
+> Creating new modules covers how to build, change and contribute modules in the Business Central System Application through the BCApps repository. It answers questions about environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, data migration apps and the pull request workflow.
 
-Path: [Development](../../development.md) > [System and application reference documentation](../system-and-application-reference-documen.md) > Creating new modules · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [System and application reference documentation](../system-and-application-reference-documen.md) > Creating new modules · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for developers who want to add or modify a module in the Business Central System Application through the BCApps repository. It walks through the full path: requirements, local environment, module design, implementation, tests, and contribution.
+This section is for developers who want to add or modify modules in the System Application. It starts with general requirements and getting-started steps (AL development, Git, environment setup), then moves to setting up a local environment with GitHub, Docker, BcContainerHelper and Visual Studio Code.
 
-Start with "Get started with modules" for requirements (AL development, Git) and an entry point to creating or modifying modules. Then follow "Set up an environment for developing a module", which uses GitHub, Docker, BcContainerHelper, and Visual Studio Code. "Module Architecture in the System Application" gives the design rules for API design, packaging, dependencies, object accessibility, and testing.
+The architecture page gives design recommendations for API design, packaging, dependencies, object accessibility and testing. The task pages build on it: create a new module (app.json, facade and implementation codeunits, tests, pull request), change an existing module, create a .NET wrapper module (Regex is the example), and create a data migration app using facades.
 
-For the actual work, use "Create a new module in the System Application" for a new module (app.json, facade and implementation codeunits, tests, pull request) or "Change a System Application module" for existing ones. "Create a .NET Wrapper Module" covers exposing .NET functionality in AL, with the Regex module as the example.
+Start with "Get started with modules", then set up the environment and read the architecture page before following the create or change guides.
 
 ## Key points
 
-- Modules are developed and contributed in the BCApps repository using Git and pull requests.
-- Development environment uses GitHub, Docker, BcContainerHelper, and Visual Studio Code.
-- A new module needs a module structure with an app.json file, a public facade codeunit, and an implementation codeunit.
-- Tests are added alongside the module; the new-module guide follows a test-driven approach.
-- Architecture guidance covers the Internal access modifier, Access property for table fields, SingleInstance, Extensible, and internalsVisibleTo configuration.
-- Changing an existing module means updating the implementation, exposing functionality through the public API, and adding tests.
-- .NET wrapper modules use codeunits and temporary tables, with facade, argument-table, and constructor handling patterns.
-- The new-module guide references version 17.0.0.0.
+- Get started with modules lists the requirements: AL development, Git, environment setup, and contribution guidelines.
+- Environment setup uses the BCApps repository from GitHub, a Docker container, BcContainerHelper and Visual Studio Code.
+- Architecture guidance covers public facade design, the internal access modifier, the Access property for table fields, SingleInstance, Extensible and internalsVisibleTo configuration.
+- Creating a new module involves an app.json file, a facade codeunit, an implementation codeunit, tests and a GitHub pull request (version 17.0.0.0 is mentioned).
+- Changing a module means updating the implementation, exposing functionality through the public API, adding tests, and following the Git and pull request workflow.
+- A .NET wrapper module exposes .NET functionality in AL using codeunits and temporary tables, with the facade and argument-table patterns, and Regex as the example.
+- A data migration app registers a migrator, stages source data, maps records through entity facades, and tracks status and errors using the framework's event-driven design.
 
 ## Learn pages
 
@@ -125,6 +132,8 @@ For the actual work, use "Create a new module in the System Application" for a n
   - In the observatory: [Codeunit 4110 "Base64 Convert"](../../../../objects/codeunit/4110.md), [Codeunit 4111 "Base64 Convert Impl."](../../../../objects/codeunit/4111.md)
 - [Create a .NET Wrapper Module](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-a-wrapper-module): This article provides a description of how to contribute a .NET wrapper module.
   - In the observatory: [Codeunit 3960 "Regex"](../../../../objects/codeunit/3960.md), [Codeunit 3961 "Regex Impl."](../../../../objects/codeunit/3961.md), [Table 3965 "Matches"](../../../../objects/table/3965.md), [Table 3966 "Regex Options"](../../../../objects/table/3966.md)
+- [Create a Data Migration App Using Facades](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app): Learn how to create a Business Central data migration app using facades, staging tables, and events, with C5 and QuickBooks source examples.
+  - In the observatory: [Codeunit 6100 "Data Migration Facade"](../../../../objects/codeunit/6100.md), [Codeunit 6101 "Data Migration Status Facade"](../../../../objects/codeunit/6101.md), [Codeunit 6112 "Customer Data Migration Facade"](../../../../objects/codeunit/6112.md), [Table 1800 "Data Migrator Registration"](../../../../objects/table/1800.md), [Table 1801 "Data Migration Entity"](../../../../objects/table/1801.md)
 - [Create a new module in the System Application](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-new-module): Learn how to create a new module in the System Application.
   - In the observatory: [Codeunit 1483 "XmlWriter"](../../../../objects/codeunit/1483.md)
 - [Get started with modules](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-getting-started): Provides an overview of what you need to work with modules in the System Application.

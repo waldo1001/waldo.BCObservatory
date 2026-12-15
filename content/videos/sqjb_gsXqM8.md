@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:49:33.012Z"
   flags: []
 generated:
-  at: "2026-10-26T05:40:07.940Z"
+  at: "2026-12-15T00:56:01.681Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -119,6 +119,11 @@ links:
       title: Manufacturing Foundations Capacities (2026)
       label: possibly related
       why: both name Table 5405 "Production Order"
+      by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages
+      title: Set Up Company Configuration Packages
+      label: possibly related
+      why: names Table 5813 "Inventory Posting Setup"
       by: code
 video_id: sqjb_gsXqM8
 channel: yt-microsoft
@@ -358,5 +363,6 @@ No source states these links: they share an object, a model read them, or a pers
 - [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../posts/yzhums-com/74172.md) — possibly related: both name Table 5405 "Production Order"
 - [Manufacturing Foundations BOM (2026)](../videos/GEuUFcgFZF0.md) — possibly related: both name Table 5405 "Production Order"
 - [Manufacturing Foundations Capacities (2026)](../videos/zt9_HEmPKNg.md) — possibly related: both name Table 5405 "Production Order"
+- [Set Up Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages) — possibly related: names Table 5813 "Inventory Posting Setup"
 
 Presenters (as heard): Unknown speaker.

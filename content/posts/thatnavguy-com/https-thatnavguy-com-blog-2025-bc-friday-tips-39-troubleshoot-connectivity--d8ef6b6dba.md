@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T02:00:07.614Z"
   flags: []
 generated:
-  at: "2026-11-13T00:13:31.718Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -73,7 +73,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-13T00:55:38.838Z"
+  probed_at: "2026-12-15T00:54:24.614Z"
 ---
 
 # BC Friday Tips #39 Troubleshoot Connectivity

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -223,7 +223,6 @@ links:
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-10-24-bc-word-layout-mcp-formatting-and-templates--6e7f748c9c
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81
     - post/miljan-rs/698
-    - post/nataliekarolak-com/4179
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-67-reset-page-number-in-rdlc--4fc41d0f62
     - post/thedynamicsexplorer-com/9051
     - post/thinkaboutit-be/7181
@@ -259,7 +258,7 @@ coverage:
   learn: 22
   code: 6
   video: 4
-  blog: 31
+  blog: 30
   guideline: 0
 bc_forms:
   - 21
@@ -341,7 +340,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Word Layout MCP (Part 5): Format layouts and reuse a Word design](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-10-24-bc-word-layout-mcp-formatting-and-templates--6e7f748c9c.md) (community post): "Word layout formatting tools allow changing text and cell styles"
 - [BC Word Layout MCP 2.1.0: What changes when you print with a report theme?](../../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81.md) (community post): "BC Word Layout MCP 2.1.0 adds support for report themes in Word layouts"
 - [Conditional Page Breaks in Word Layouts for Business Central Reports](../../../../../posts/miljan-rs/698.md) (community post): "Word layouts for Business Central Reports conditional page breaks Word layouts don't offer"
-- [Docs: What’s new in BC 29 for developers and admins](../../../../../posts/nataliekarolak-com/4179.md) (community post): "Composite Word layouts with header/footer and theme parts"
 - [BC Friday Tips #67 Reset Page Number in RDLC](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-67-reset-page-number-in-rdlc--4fc41d0f62.md) (community post): "ResetPageNumber property in RDLC reports restarts page numbering"
 - [Dynamics GP to Business Central – How to easily convert your GP word templates to BC word layouts](../../../../../posts/thedynamicsexplorer-com/9051.md) (community post): "Edit in Word by replacing GP fields with BC fields from the XML data"
 - [Quick Tip: Deep Dive into Report Objects and Layouts @BC TechDays 2025](../../../../../posts/thinkaboutit-be/7181.md) (community post): "Select layout types based on purpose: Word for documents and email, RDLC"

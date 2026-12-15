@@ -77,22 +77,18 @@
     },
     "change/bcapps/10017": {
       "kind": "change",
-      "hash": "f5b91cee21e28a80922193d40e7d617f4e999e67801ee96ebbbad44db88fefa5",
-      "at": "2026-11-17T00:57:04.919Z",
+      "hash": "980373cdfc8688b2b2d43b2a79010a179332bb129c6ad4c053b8b95fbde76895",
+      "at": "2026-12-15T00:57:53.023Z",
       "picks": []
     },
     "change/bcapps/10020": {
       "kind": "change",
-      "hash": "a34543947b6caca2f35f80cb48eef0b3c1c51e8170e79b6e6b2b42e8cb485973",
-      "at": "2026-11-17T00:57:04.919Z",
+      "hash": "115dc47db302a54729f41de0e323f8a4d3e7e6b4fe5ef89633d9de8c4505cb5c",
+      "at": "2026-12-15T00:57:53.023Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
-          "reason": "Documents expense rules and policies that validate expense report line requirements."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
-          "reason": "Documents Expense Agent mileage expense creation and receipt handling."
+          "reason": "Mileage expense rules and receipt requirements are configured in expense rules and policies setup."
         }
       ]
     },
@@ -142,16 +138,16 @@
     },
     "change/bcapps/10031": {
       "kind": "change",
-      "hash": "e07d61ca674c279c2819574ffaa919cf693fcb005b3adc7a4b68bfafc6e84ae7",
-      "at": "2026-11-10T00:53:57.682Z",
+      "hash": "7f7f5d70565ff54b1883232b2a65064dc7b6c08262c785ed9f4da3b692a443b9",
+      "at": "2026-12-15T00:57:53.023Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-policy-compliance",
-          "reason": "Documents AI-assisted policy evaluation and compliance checking in Expense Agent."
+          "reason": "AI-assisted policy evaluation backend implements policy compliance checking in Expense Agent."
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
-          "reason": "Covers overall expense management framework and report submission workflow."
+          "reason": "Comprehensive expense management overview covering agent functionality, policies, and approval workflows."
         }
       ]
     },
@@ -234,9 +230,14 @@
     },
     "change/bcapps/10049": {
       "kind": "change",
-      "hash": "a7f381c990f3e1d94b751ef8b260463cc6bf8b1c6dc5160037a97d133c9f8efa",
-      "at": "2026-10-24T00:25:40.668Z",
-      "picks": []
+      "hash": "0fb11613a99957a3fb8b6eb6e4668c6567bf83491a265c8cec9daac11d86f03e",
+      "at": "2026-12-15T00:57:53.023Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-travel-requisitions",
+          "reason": "Spend Request objects relate to travel request functionality in expense management."
+        }
+      ]
     },
     "change/bcapps/10050": {
       "kind": "change",
@@ -251,12 +252,12 @@
     },
     "change/bcapps/10051": {
       "kind": "change",
-      "hash": "12f1e546ef44ebb2db9740bc50d512622431391f90b72bcacd414a2681c1a059",
-      "at": "2026-12-02T01:05:01.207Z",
+      "hash": "a218f40e27b3f4541e77c05f5cf4efd6d474fd841054e61e377bd9aecfb14c6c",
+      "at": "2026-12-15T00:57:53.023Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/year-how-post-year-end-close-entry",
-          "reason": "Documents sustainability posting process and ledger entry generation mechanisms"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "Sustainability ledger entry posting preview relates to posting preview functionality for documents."
         }
       ]
     },
@@ -417,14 +418,9 @@
     },
     "change/bcapps/10084": {
       "kind": "change",
-      "hash": "1fcd87dedd31df3563fa528cd406265982900216473ed88befd237281ec652ce",
-      "at": "2026-10-28T10:51:15.935Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "Payables Agent overview covers agent updates to purchase invoice data and due dates."
-        }
-      ]
+      "hash": "06f2d668321dcefbda7fde619412c7b71ef598059bd1e343fba916837dc1eb0f",
+      "at": "2026-12-15T00:57:53.023Z",
+      "picks": []
     },
     "change/bcapps/10086": {
       "kind": "change",
@@ -517,12 +513,12 @@
     },
     "change/bcapps/10098": {
       "kind": "change",
-      "hash": "124ed1ecca1ba3d3473afc6aa417a4c9737b5ffe2a1081cadcc4d8d7677de4b1",
-      "at": "2026-12-11T01:05:28.349Z",
+      "hash": "33c589110cc65f07f385f4055cd0b0b57ecc056ed41437b7ca1d96fc3934e1ff",
+      "at": "2026-12-15T00:57:53.023Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-general-journal-post-line-overview",
-          "reason": "Documents Codeunit 12 Gen. Jnl.-Post Line posting architecture affected by VAT tests"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "VAT posting in expense agent relates to VAT reclaim verification during expense report posting."
         }
       ]
     },
@@ -700,12 +696,16 @@
     },
     "change/bcapps/10143": {
       "kind": "change",
-      "hash": "afa0cc084e82fd66f47e6dcdad6036a66540cf40897af59bb2d1e4e074e2ac53",
-      "at": "2026-12-05T01:01:44.152Z",
+      "hash": "cea8e690113a1e67b9e36228064d827a94451e0b5eca445321f26df86fba8449",
+      "at": "2026-12-15T00:57:53.023Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-use-ocr-pdf-images-files",
-          "reason": "Documents OCR extraction of PDF invoices, the extraction process this fix handles."
+          "reason": "PDF extraction from vendor documents is part of OCR and electronic document processing."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "E-document extraction handles PDF documents from vendors in Payables Agent processing."
         }
       ]
     },
@@ -748,16 +748,16 @@
     },
     "change/bcapps/10155": {
       "kind": "change",
-      "hash": "bc256da0f33486f4872cc3362d77255bafe53193995290fbf515f000202e91a0",
-      "at": "2026-11-25T01:04:01.476Z",
+      "hash": "e44f32f753ba8d8d1f377005f47f7d0c5cad1574d99d8b34d7e241f1c5f78017",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-setup",
-          "reason": "Covers setup of expense management features including expense locations and rules configuration"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
+          "reason": "Configures per diem and mileage allowances for travel expense reimbursement based on locations."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
-          "reason": "Covers configuration of per diem and mileage allowances for travel expenses"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
+          "reason": "Overview of Expense Management in Business Central including per diem and policy compliance."
         }
       ]
     },
@@ -800,12 +800,12 @@
     },
     "change/bcapps/10162": {
       "kind": "change",
-      "hash": "d24c4356c155c0200394e3cb0ecd2c8c98d77b289f32eaa314447a296bce1384",
-      "at": "2026-11-11T00:56:07.865Z",
+      "hash": "943710affd530b5944a7898ba024a3ef719a285df4c6212f30ff5e39853b9158",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-6102",
-          "reason": "E-document import pipeline generates preview reports from e-document data."
+          "reason": "E-document import pipeline processes e-document data for purchase invoices."
         }
       ]
     },
@@ -1284,16 +1284,12 @@
     },
     "change/bcapps/10255": {
       "kind": "change",
-      "hash": "858ef6c8e689fa3c718248d8bc9de78a048c6c271d8d8d18a0d656e90ca07a71",
-      "at": "2026-11-10T00:53:58.028Z",
+      "hash": "f8e6594696575a251564dc0c2d6cc83122f88edca3ddd16c9fc4bb08eace50eb",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
-          "reason": "Expense management overview covering activity tracking and approval workflows."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-expense-reports",
-          "reason": "Covers expense report submission and history tracking for activity logging."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "Posting expense reports to general ledger after approval and tracking activity history."
         }
       ]
     },
@@ -1521,16 +1517,12 @@
     },
     "change/bcapps/10303": {
       "kind": "change",
-      "hash": "ab5703ca2660af9056466620656e7620ac2c8faae3e65436823b69c5aed4d740",
-      "at": "2026-11-19T00:56:03.486Z",
+      "hash": "8e63afb328c5dc9e03cdb30f79489dad71f7364bf1278e92011ef12ca4de67dc",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/France/finance-sales-invoice-specifics",
-          "reason": "Documents French-specific customer invoicing including SIREN numbers, directly relevant to bug affecting SIREN field"
-        },
-        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/marketing-interactions",
-          "reason": "Documents contact interaction management and linked contact-customer relationships"
+          "reason": "Managing interactions and linked contact records with common fields."
         }
       ]
     },
@@ -1573,16 +1565,12 @@
     },
     "change/bcapps/10312": {
       "kind": "change",
-      "hash": "0726f640ad57eb7303055ce1ddb6fb4d4b1335352cf18867d07890448e6d0f78",
-      "at": "2026-11-10T00:53:58.028Z",
+      "hash": "d3091473ac1470cfce161911343e24c8a89127ab3865246a87f803cfedcf8b0e",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
-          "reason": "Covers posting expense reports and VAT reclaim handling."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-expense-reports",
-          "reason": "Covers expense report submission and management relevant to VAT specification."
+          "reason": "VAT specification tracked when posting expense reports to general ledger."
         }
       ]
     },
@@ -1687,31 +1675,23 @@
     },
     "change/bcapps/10346": {
       "kind": "change",
-      "hash": "027b140c9abbffdd84f06f6f69185eeaf02d3ffa505c7e8a7ace9a1bcb004d2b",
-      "at": "2026-11-17T00:57:05.362Z",
+      "hash": "dd76759e273d4b72be64884536f08283e4035291eb546c70e87b7ce740d52d1d",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-permissions-on-database-objects",
-          "reason": "Describes how to assign permissions to objects including permission sets and indirect permissions."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-development-toolkit-permissions",
-          "reason": "Documents agent permissions and how agents use permission intersection, directly relevant to Expense Agent permission fixes."
+          "reason": "Permission sets control indirect access to activity log objects in expense management."
         }
       ]
     },
     "change/bcapps/10347": {
       "kind": "change",
-      "hash": "432894df14cb04dc190d73dba2f48829cec8fdb9b0c36b8d44a2f15bfc168976",
-      "at": "2026-10-24T00:25:57.107Z",
+      "hash": "c1da54e95177cddeeeff52471df710d999e936ebf16706a87abebadd5cb80da7",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/SRB/working-with-contracts/contract-deferrals",
-          "reason": "Subscription contract deferrals explains deferral calculation for vendor contracts being fixed."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/SRB/working-with-contracts/contract-deferrals-per-contract-line",
-          "reason": "Deferrals per contract line describes contract deferral functionality affected by the billing period bug."
+          "reason": "Vendor contract deferrals calculation based on billing periods within calendar months."
         }
       ]
     },
@@ -1750,12 +1730,12 @@
     },
     "change/bcapps/10359": {
       "kind": "change",
-      "hash": "f85897f5339460c5a71ad21ff45d9cef05f02de7cd482c37a6ca8cef700b6771",
-      "at": "2026-11-17T00:57:05.362Z",
+      "hash": "689169a24427994d0fa4d343faf84fe100ffc8d556053afb7bb14983ac9bcdff",
+      "at": "2026-12-15T00:57:52.548Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-format-field-data",
-          "reason": "Explains field formatting metadata including AutoFormatType and AutoFormatExpression for displaying amounts."
+          "reason": "Field formatting metadata controls display of amounts in activity log entries."
         }
       ]
     },
@@ -1772,12 +1752,12 @@
     },
     "change/bcapps/10364": {
       "kind": "change",
-      "hash": "69f871b8b50252cd0a9cf610a771b0a42668d91184e7fa4fd470baf6cca6d5cc",
-      "at": "2026-10-24T00:26:00.080Z",
+      "hash": "4223d260fc487602c3250be4580e202758cfa931e1349d53ba525410c7a9366e",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-run-mps-and-mrp",
-          "reason": "Covers planning worksheet and creating production orders from planning actions, matching the change to carry out action messages."
+          "reason": "Documents running MRP/MPS to generate replenishment orders and suggested supply order changes from planning."
         }
       ]
     },
@@ -1860,12 +1840,12 @@
     },
     "change/bcapps/10382": {
       "kind": "change",
-      "hash": "4967cb6d1752aadbbf3d1989ffbdf2e1b7ee5aeb8f1e7908ce0271ff8a221e1e",
-      "at": "2026-11-11T00:56:07.217Z",
+      "hash": "34d30975ba9d7fce8f3cd8669c912cc0ae492d883f8c568a055a68e2588268e9",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
-          "reason": "Controls approval workflow access permissions for expense report recall history management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approval-flows",
+          "reason": "Documents expense report approval flows, statuses, and administrative access control in approval processes."
         }
       ]
     },
@@ -1897,12 +1877,16 @@
     },
     "change/bcapps/10404": {
       "kind": "change",
-      "hash": "81d154b6a5197383531d95435a0a8e828e72768f4be21d730dfad43e8eed7c4e",
-      "at": "2026-11-10T00:53:57.430Z",
+      "hash": "9af0261dc6255ac397c4517f57471b156852e1cab5be6f53253dd4f65d54c1ed",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-oncustomdocumentmerger-event",
-          "reason": "Documents custom report layouts and rendering, relevant to spend request report layout changes."
+          "reason": "Documents custom document merger event for report rendering with dataset and layout parameters."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-oncustomdocumentmergerex-event",
+          "reason": "Documents OnCustomDocumentMergerEx event for custom report rendering with enhanced parameters."
         }
       ]
     },
@@ -2167,9 +2151,14 @@
     },
     "change/bcapps/10451": {
       "kind": "change",
-      "hash": "e47ac0203c526f16f1fcec6666637628cb89943fd24269950531a0b2dd732917",
-      "at": "2026-11-10T00:53:57.430Z",
-      "picks": []
+      "hash": "64dd6795d2260a3d9ef7ad62228fa80b603b6c06a9fbe1c5b3f6068087225364",
+      "at": "2026-12-15T00:57:53.195Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-expense-reports",
+          "reason": "Documents expense report submission, grouping expenses, and posting of expense report lines."
+        }
+      ]
     },
     "change/bcapps/10459": {
       "kind": "change",
@@ -2216,12 +2205,12 @@
     },
     "change/bcapps/10467": {
       "kind": "change",
-      "hash": "156169321c3e8545002a5a551e4e6aa4e940c5d54a8f066fe5f135f97f0c562b",
-      "at": "2026-11-18T00:56:00.947Z",
+      "hash": "9ddbd0e8a1a5aea7b5d2dd713f2dd7cc085156380f20bad9f04390019a00a200",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
-          "reason": "Documents Shopify sales order synchronization and refund processing in Business Central."
+          "reason": "Documents Shopify sales order synchronization, refunds processing, and order import mapping."
         }
       ]
     },
@@ -2412,12 +2401,12 @@
     },
     "change/bcapps/10513": {
       "kind": "change",
-      "hash": "05d0e64293491c163113d032efb6ee9c25892ebc221b429ff51b494c76aaa81d",
-      "at": "2026-12-10T01:05:02.858Z",
+      "hash": "10162fa6652dd7f39d4cfe133df56deda2d4547ddf8069ef079a66fbe11c7a1f",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-invoice-jobs",
-          "reason": "Documents project sales invoices and posting processes that this extensibility change targets"
+          "reason": "Documents creating project sales invoices and posting sales invoices from project planning lines."
         }
       ]
     },
@@ -2466,12 +2455,12 @@
     },
     "change/bcapps/10519": {
       "kind": "change",
-      "hash": "25823a453b9eff5e0124bb0632b2109a96757427636e2d4a78404547031d5dc8",
-      "at": "2026-12-11T01:05:28.349Z",
+      "hash": "eb2f978c2da810e68585e3630592928b6ab97ecae8c91d2cea395a07546d7920",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/enable-ai",
-          "reason": "Documents agent capability activation that the SOA Setup page controls"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-tasks",
+          "reason": "Documents creating and managing agent tasks programmatically through AL code and page actions."
         }
       ]
     },
@@ -2514,27 +2503,27 @@
     },
     "change/bcapps/10526": {
       "kind": "change",
-      "hash": "0fa62516c088d1cca23674e8e40408bda0d43c5fed2e8257efc2f39291148a1e",
-      "at": "2026-11-10T00:53:58.032Z",
+      "hash": "2aeed617c1def1e746a513365a34994044d3d81227dab8744072a4418ae071dc",
+      "at": "2026-12-15T00:57:53.195Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
-          "reason": "Documents matching purchase invoice drafts to purchase orders, the core feature implemented by the PO Matching module."
+          "reason": "Documents matching purchase invoice drafts to purchase orders with validation and agent proposal features."
         }
       ]
     },
     "change/bcapps/10528": {
       "kind": "change",
-      "hash": "6fecf47e69e7e745e01640223ae51bef7efa49eab54bc73c93cf419ac2a9e109",
-      "at": "2026-12-12T01:05:26.774Z",
+      "hash": "5db612656e18ba54c4e060c20e55b24987042b2a85fcc58546f18235a5d1263a",
+      "at": "2026-12-15T00:57:53.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/purchasing-how-to-combine-receipts",
-          "reason": "Documents Receipt on Invoice feature for consolidating purchase receipts into invoices per line"
+          "reason": "Combines purchase receipts or PO lines on a single invoice with receipt on invoice functionality"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-to-track-document-lines",
-          "reason": "Documents tracking of related documents including receipts and invoices on purchase order lines"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
+          "reason": "Matches purchase invoice drafts to purchase orders, tracking receipt requirements and compatibility"
         }
       ]
     },
@@ -2561,27 +2550,31 @@
     },
     "change/bcapps/10542": {
       "kind": "change",
-      "hash": "7471dc6a6bc2a6061e9329af36caf9fd4a810dca5cdc36f541e201329b25ec97",
-      "at": "2026-11-11T00:56:06.808Z",
+      "hash": "759a217bae52567e99fd049ec5d69c116d0aeebb8ad1510659af362bc3cffd8f",
+      "at": "2026-12-15T00:57:53.629Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approval-flows",
+          "reason": "Documents expense report approval flows and statuses including interim approval scenarios"
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
-          "reason": "Expense Agent interim approval scenario for approvers reviewing and approving expense reports"
+          "reason": "Covers expense agent approval workflow for reviewing and approving expense reports"
         }
       ]
     },
     "change/bcapps/10543": {
       "kind": "change",
-      "hash": "f0d2d4d6beaefbc1abc100ae9b7d23d1a6af05c936f61d27e38a1acaecb73d94",
-      "at": "2026-12-12T01:05:26.774Z",
+      "hash": "1e683ec50ea4c3cedbfccb98b635e6e93cfa934c2a61e788d3ceb40017d229ee",
+      "at": "2026-12-15T00:57:53.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1302",
-          "reason": "Documents Standard Sales Pro Forma Invoice report with item details for customs purposes"
+          "reason": "Standard Sales Pro Forma Invoice report for printing sales order invoices"
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1303",
-          "reason": "Documents Standard Sales Draft Invoice report for preview before posting"
+          "reason": "Standard Sales Draft Invoice report creates draft invoice preview before posting"
         }
       ]
     },
@@ -2613,12 +2606,12 @@
     },
     "change/bcapps/10558": {
       "kind": "change",
-      "hash": "4cbb2597fea7afb78c4a49f4845f2eb029ad34909443e4048150576aafda6d5a",
-      "at": "2026-11-19T00:56:02.498Z",
+      "hash": "f5ffa5539fe29aeab147b7d639d814cb4de80950b9699afd3fb58aa3e8fc3fc3",
+      "at": "2026-12-15T00:57:53.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/vat-registration-no-intrastat",
-          "reason": "Documents Intrastat country/region code configuration and automatic population for intrastat lines"
+          "reason": "VAT Registration and Intrastat country/region code configuration for localized reports"
         }
       ]
     },
@@ -2630,29 +2623,20 @@
     },
     "change/bcapps/10561": {
       "kind": "change",
-      "hash": "4c7aa57d4f16f50ce54c1bbf7717dff0282a7c55583aa9042dc728d23295d52d",
-      "at": "2026-11-10T00:53:58.032Z",
+      "hash": "d55f4f3295814f5f7543925daf1c7c97ed7808d648241be43c831ccb29feda8e",
+      "at": "2026-12-15T00:57:53.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-mileage-rate-setup",
-          "reason": "Documents mileage rate setup for expense reimbursement calculation by vehicle type."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
-          "reason": "Documents per diem and mileage allowance configuration including vehicle-specific rates."
+          "reason": "Mileage Rate Setup page defines mileage reimbursement rates by vehicle type"
         }
       ]
     },
     "change/bcapps/10564": {
       "kind": "change",
-      "hash": "b2d10b1e459e1cd0eda163a126a5dc8561b323af60c684e21429da414e77e833",
-      "at": "2026-11-10T00:53:58.032Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
-          "reason": "Documents how to review and edit expense details including payment method assignment."
-        }
-      ]
+      "hash": "af97b9ca002dc76ce46a31fa6eb5314278c2145a229e894e1d95d776eb4695c4",
+      "at": "2026-12-15T00:57:53.629Z",
+      "picks": []
     },
     "change/bcapps/10565": {
       "kind": "change",
@@ -2704,12 +2688,16 @@
     },
     "change/bcapps/10570": {
       "kind": "change",
-      "hash": "43c3ffb7d80f11d86bbd173204b7e8a55eaa01db4f7aeb6f3fb7b1e78e7850bc",
-      "at": "2026-11-10T00:53:58.032Z",
+      "hash": "7fd3f5275f4aca3c92c5e83339710045c968383dea5b91a2ec0b72228b3e54e0",
+      "at": "2026-12-15T00:57:53.629Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
-          "reason": "Documents Expense Agent automation for expense processing and approval workflows."
+          "reason": "Expense Agent adds approval conversations to expense reports for review workflow"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approval-flows",
+          "reason": "Expense report approval flows and statuses during expense agent processing"
         }
       ]
     },
@@ -2732,9 +2720,14 @@
     },
     "change/bcapps/10575": {
       "kind": "change",
-      "hash": "b0b02ba1ef33fe8947a1091d3cdcdf601dd08872d8cd2bd5597ae24d493bc1c7",
-      "at": "2026-11-18T00:55:59.601Z",
-      "picks": []
+      "hash": "d6bda93f80e3aa8c12c36bbb9eeb90f81fb40defc337166287128aa5d1850376",
+      "at": "2026-12-15T00:57:53.629Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-dimensions",
+          "reason": "Work with dimensions to track data, including default dimensions in inventory calculations"
+        }
+      ]
     },
     "change/bcapps/10578": {
       "kind": "change",
@@ -2779,12 +2772,12 @@
     },
     "change/bcapps/10603": {
       "kind": "change",
-      "hash": "680860c22ba7dc75215279fd4a1630c94d9c0ffccfc03be819e6474988ac8ae7",
-      "at": "2026-11-13T00:58:27.199Z",
+      "hash": "b4b8ea1a57748c516755d59521e8b75bead8068d0b83c82ec3ce9eb6d603cf08",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-policy-compliance",
-          "reason": "Documents Expense Agent policy compliance that permission enables"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-define-granular-permissions",
+          "reason": "Defines granular permissions, including execute access levels for objects in permission sets."
         }
       ]
     },
@@ -2849,12 +2842,12 @@
     },
     "change/bcapps/10614": {
       "kind": "change",
-      "hash": "ca3962eba53d015ce9f4a478cbe8973faa7b2858e6286ff9e5ce5733f3f54e71",
-      "at": "2026-11-18T00:55:59.601Z",
+      "hash": "6ed23fa577feaed4e0c0903d154a95ca1e883ff6b09e5d2fdacf69c8bedb304c",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
-          "reason": "Documents expense management overview including expense submission and approval workflows."
+          "reason": "Covers expense report submission and tracking in Expense Management overview."
         }
       ]
     },
@@ -2919,27 +2912,27 @@
     },
     "change/bcapps/10637": {
       "kind": "change",
-      "hash": "3d770d83e3f210ad866bbaf8ec34bbd8a2ba86d310d3578d4df591a819afea28",
-      "at": "2026-12-08T01:03:11.524Z",
+      "hash": "9e2834e6bd72e8cd4be9ae24edd86a6053ae8fd4e18cf4f43dd448a24ecec754",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
-          "reason": "Change consolidates expense category setup and rules across multiple country demo data."
+          "reason": "Documents setup of expense categories and groups that demo data consolidation configures."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-submit-report",
-          "reason": "Change affects expense report posting functionality across multiple country implementations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "Covers posting expense reports to general ledger via posting codeunit."
         }
       ]
     },
     "change/bcapps/10638": {
       "kind": "change",
-      "hash": "4fe5fee07a815f5296e1a1973a8f68633b481f2c029ffe4ec63e2cf56816e1f3",
-      "at": "2026-11-10T00:53:57.936Z",
+      "hash": "acce799b7a15d285432988daa997443f5f2a77eeb28955970d2bf5ad5d445309",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
-          "reason": "Documents setting up expense users and linking to employees, directly relevant to the change."
+          "reason": "Documents set up of expense users and their link to employee records."
         }
       ]
     },
@@ -3209,12 +3202,12 @@
     },
     "change/bcapps/10807": {
       "kind": "change",
-      "hash": "b41cda3e7fcb07191cb076b8eb160ea98048a6a3ab181061037fd1a977033411",
-      "at": "2026-11-10T00:53:57.936Z",
+      "hash": "d8a5c1ff45dc38bbfa5e1ce1603d25a5c73ce9179b41c85fe006503b8bb51104",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
-          "reason": "Documents setting up expense users and employee linkage, directly relevant to the change."
+          "reason": "Documents set up of expense users and their link to employee records."
         }
       ]
     },
@@ -3248,38 +3241,38 @@
     },
     "change/bcapps/10825": {
       "kind": "change",
-      "hash": "1aa91e593d2a4b049b449a53f4e0e2280ea9767571c2b4e6598fb1e404cdb2ea",
-      "at": "2026-11-10T00:53:57.936Z",
+      "hash": "3bcf4d941a02407bce50f0ae762655f155b3cdc7ad763fb915a5733487da30bf",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
-          "reason": "Documents configuring Expense Agent setup including approval workflow settings."
+          "reason": "Documents Expense Agent setup configuration including approval workflow settings."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approval-flows",
+          "reason": "Explains expense report approval workflow states and status changes."
         }
       ]
     },
     "change/bcapps/10826": {
       "kind": "change",
-      "hash": "43f08b3b19841b2c0803bf7b300dbe6e400d9c455f8969651b40b0d20d35f096",
-      "at": "2026-12-08T01:03:10.198Z",
+      "hash": "cd24e9e4d79130a737cde23a1f6a850d1b2ebce14d5420020bcdf644e4de9c82",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
-          "reason": "Documents expense categories and rules used by the Expense Rule Validation codeunit."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
+          "reason": "Rules and guidelines for AL code validation, relevant to validation tracking."
         }
       ]
     },
     "change/bcapps/10828": {
       "kind": "change",
-      "hash": "d4caef40c9945f68b11dfce6060cbe0825d9a872c6d61b6c636405ed4959feaf",
-      "at": "2026-12-02T01:05:02.643Z",
+      "hash": "a821e6db258cf36b19d62f7bc3f8c5014a92ff9e4ec4b258704519d3043f88d3",
+      "at": "2026-12-15T00:57:52.991Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/ui-how-add-link-to-record",
-          "reason": "Documents attachment management via FactBox refresh and attachment-related operations."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-store-document-attachments-externally",
-          "reason": "Documents external file storage for attachments, relevant to remote attachment checks."
+          "reason": "Covers attachment management and display in FactBox, including performance optimization."
         }
       ]
     },
@@ -39545,17 +39538,6 @@
         }
       ]
     },
-    "object/page/6948": {
-      "kind": "object",
-      "hash": "38c9e588f78fa4ef9f149cf2f899d65ba26994fd00390f6a8a9fbba15e6fc857",
-      "at": "2026-11-30T14:59:35.987Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests",
-          "reason": "Documents creation and submission of travel requests including traveler details and estimated costs."
-        }
-      ]
-    },
     "object/page/6950": {
       "kind": "object",
       "hash": "7ac9fde1a8a8ef5864d15994b94cbc3ff10ef9e7c98146a33927b77712c80dec",
@@ -40346,21 +40328,6 @@
         }
       ]
     },
-    "object/page/7140": {
-      "kind": "object",
-      "hash": "1ce5c5856b75f1d0afa9a0d83eeacf85e41ce6a445d5b992a3487bb6ca967559",
-      "at": "2026-11-30T14:59:35.996Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
-          "reason": "Documents approval workflows for expense reports including alternate approvers management"
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approve-reports",
-          "reason": "Covers how managers assign interim approvers to expense reports"
-        }
-      ]
-    },
     "object/page/7141": {
       "kind": "object",
       "hash": "35e8aaddd4cb915c81b57e8f7f4b9a8301e331f8d0d0742974a1ddcbf6b8c197",
@@ -40589,17 +40556,6 @@
         }
       ]
     },
-    "object/page/7431": {
-      "kind": "object",
-      "hash": "2fe266f72017b9f102cf8eac7c59b397cc6ea65b1b4149fbbe2a7ce643f27c42",
-      "at": "2026-11-30T14:59:44.801Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
-          "reason": "Setup includes configuring corporate card provider details and connections"
-        }
-      ]
-    },
     "object/page/7432": {
       "kind": "object",
       "hash": "805ac89a73ae075c4ae54cf975fbe72f38ceaa851b1ca46ffab3b2606f38b507",
@@ -40623,17 +40579,6 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
           "reason": "Setup configures receipt and transaction processing channels and rules"
-        }
-      ]
-    },
-    "object/page/7434": {
-      "kind": "object",
-      "hash": "f6955ca18e7b7c61529c4c983e89a1b539cbd803f5cdd0cd510f1638de566b97",
-      "at": "2026-11-30T14:59:44.801Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
-          "reason": "Setup covers configuring corporate card providers and their connections"
         }
       ]
     },
@@ -40675,17 +40620,6 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-policy-compliance",
           "reason": "Merchant rules enforce policy compliance by categorizing and validating corporate card transactions."
-        }
-      ]
-    },
-    "object/page/7438": {
-      "kind": "object",
-      "hash": "c97877da53f66f8bf5d9ae72c5336312b556854c02d2d3d55a82c636976f82f2",
-      "at": "2026-11-30T14:59:44.972Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview",
-          "reason": "Dashboard displays corporate card data and expense management features within Expense Agent."
         }
       ]
     },
@@ -40733,17 +40667,6 @@
         }
       ]
     },
-    "object/page/7443": {
-      "kind": "object",
-      "hash": "1b8ad659d5b90709d3437c96426b8c7a7662fd07fbeb4d60040f27934cf635b4",
-      "at": "2026-11-30T14:59:44.972Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview",
-          "reason": "Statements list displays corporate card transactions processed through Expense Agent."
-        }
-      ]
-    },
     "object/page/7444": {
       "kind": "object",
       "hash": "ec008b9f8dfb7f9c9afb006a1152b4ec13b5fb5f779d33b584b80434162f1cee",
@@ -40774,17 +40697,6 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
           "reason": "Corporate card transactions processed and categorized by Expense Agent"
-        }
-      ]
-    },
-    "object/page/7447": {
-      "kind": "object",
-      "hash": "880bf040d0d0bf60756f1ab8fb2a6f10b9e0af4d7c587d2022d2385d8b4d799c",
-      "at": "2026-11-30T14:59:42.612Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
-          "reason": "Corporate card settlement configuration during Expense Agent setup"
         }
       ]
     },
@@ -49805,29 +49717,6 @@
         }
       ]
     },
-    "object/report/6950": {
-      "kind": "object",
-      "hash": "240cfef88150bc37616628de91a1d511f2eb3bd0b6d320286d0471d2f2c7b60b",
-      "at": "2026-11-30T15:00:40.881Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
-          "reason": "Documents reviewing and editing expense details in Expense Agent reports"
-        }
-      ]
-    },
-    "object/report/6951": {
-      "kind": "object",
-      "hash": "5a93f8b3fad70c56f99821aed0374cb127bfacda95c6d5034d7c1f6bb17924e8",
-      "at": "2026-11-30T15:00:40.881Z",
-      "picks": []
-    },
-    "object/report/6952": {
-      "kind": "object",
-      "hash": "612a13601c1660571da71bd620e08b50f3a048367746db658ddedba3c54edd55",
-      "at": "2026-11-30T15:00:40.881Z",
-      "picks": []
-    },
     "object/report/6953": {
       "kind": "object",
       "hash": "2671d8d8154ef1b273b0664a7dc4912c7a52ec7044b2b69c4b4144e0b58f5889",
@@ -52508,17 +52397,6 @@
         }
       ]
     },
-    "object/table/352": {
-      "kind": "object",
-      "hash": "7cfa38f73428d470010bf496b362e0eaa018548cc0939f0932b668e4373de898",
-      "at": "2026-10-24T00:33:32.936Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-essential-al-methods",
-          "reason": "Default Dimension table used with essential AL methods like SetRange for filtering records."
-        }
-      ]
-    },
     "object/table/362": {
       "kind": "object",
       "hash": "ae8fe8112fbdf553a113b3dfea5f2f7873508a62230b06164eb5a05d1440f6da",
@@ -53523,12 +53401,6 @@
         }
       ]
     },
-    "object/table/5769": {
-      "kind": "object",
-      "hash": "9dcf63d391a33471d6d613e4e9387f9f11160d1031fa556e09ee2570b720b758",
-      "at": "2026-10-24T00:33:42.097Z",
-      "picks": []
-    },
     "object/table/5811": {
       "kind": "object",
       "hash": "47cf5aaff016c810213036af8c704c7ba79ef4437a235799ab04a6fb92e3fe50",
@@ -53537,17 +53409,6 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-costing",
           "reason": "Post Value Entry to G/L implements inventory costing and value posting processes."
-        }
-      ]
-    },
-    "object/table/5813": {
-      "kind": "object",
-      "hash": "913f61924e85488032dd4f46eb5f33bef9317af497d3379a1a06990d4b851922",
-      "at": "2026-11-30T15:01:04.431Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-posting",
-          "reason": "Inventory Posting Setup configures the accounts for inventory value posting."
         }
       ]
     },

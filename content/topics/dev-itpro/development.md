@@ -12,7 +12,7 @@ review:
   at: "2026-12-10T01:08:24.583Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -437,7 +437,7 @@ children:
   - topic/dev-itpro/development/extension-lifecycle
   - topic/dev-itpro/development/troubleshooting
 coverage:
-  learn: 522
+  learn: 523
   code: 78
   video: 0
   blog: 6
@@ -532,7 +532,7 @@ bc_forms:
   - 149007
   - 149008
   - 149009
-member_hash: 1e6959d47796de886a779c02518507d540a9fcd6b51f0868aaac9366f0a51a7b
+member_hash: c9f42b00e405a08de661dd2ae8c035a7d42dab537324e4885ff67505c862e40b
 narrative: generated
 ---
 
@@ -567,7 +567,7 @@ New developers should start with Get started, then Development environment. Move
 - [Development environment](development/development-environment.md) (54 pages)
 - [Programming in the AL language](development/programming-in-the-al-language.md) (340 pages)
 - [The AL programming language](development/the-al-programming-language.md) (45 pages)
-- [System and application reference documentation](development/system-and-application-reference-documen.md) (7 pages)
+- [System and application reference documentation](development/system-and-application-reference-documen.md) (8 pages)
 - [Data analytics and reporting](development/data-analytics-and-reporting.md) (7 pages)
 - [Extensibility](development/extensibility.md) (42 pages)
 - [Rules, guidelines, and best practices](development/rules-guidelines-and-best-practices.md) (18 pages)
@@ -591,7 +591,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10927 [Change Log] Preserve SystemId for unloaded record modifications](../../changes/bcapps/10927.md) (code change): "Change Log Management now preserves the SystemId from persisted"
 - [#11002 [Master] - Slice 626305: [Excise Tax][VENDOR] Improving Excise Duty Calculation](../../changes/bcapps/11002.md) (code change): "Excise duty calculation now supports specific-per-unit, ad valorem"
 - [#12187 Restore parent table relations for Comment Line configuration imports](../../changes/bcapps/12187.md) (code change): "table extension with twelve conditional table relations restores Comment Line"
-- [#13759 [Layers, Apps] Remove CLEAN27 obsolete code](../../changes/bcapps/13759.md) (code change): "Obsolete code guarded by CLEAN27 preprocessor tags is removed from"
+- [#13759 [Layers, Apps] Remove CLEAN27 obsolete code](../../changes/bcapps/13759.md) (code change): "Obsolete code guarded by CLEAN27 preprocessor tags is removed"
 - [#8745 Bug 640098: Make Table Information Cache refresh resilient to duplicate table numbers](../../changes/bcapps/8745.md) (code change): "Table Information Cache refresh now aggregates metrics when duplicate table numbers are encountered"
 - [#9351 [master]Subscription Billing: O(N²) contract-renewal detection in Sales-Post subscribers slows posting (~28% of batch CPU)](../../changes/bcapps/9351.md) (code change): "Contract renewal detection in the Sales-Post subscribers was reworked"
 - [#9600 Uptake sift disable enable support](../../changes/bcapps/9600.md) (code change): "Index management pages now support viewing and disabling SIFT indexes on relevant tables"

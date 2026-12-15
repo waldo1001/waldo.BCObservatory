@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/administration/prepare-business-central",
-  "input_hash": "4c571ce3de39cc872b31a78361e31a1f58e1fd56774e659b37ed797a67e60e1e",
-  "summary": "Preparing Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and Feature Management. It answers questions on how to set up a new company, deploy add-ins and extensions, and handle upgrades and features that became mandatory.",
-  "overview": "This section gathers the tasks needed to get a Business Central environment ready for use. It starts with an overview of setup tasks (assisted setup guides, company configuration, number series, base calendars, email, mobile app and integration with Microsoft products). Read that page first to see the whole workflow.\n\nCompany setup is covered by two pages on configuration packages. One explains how to build reusable packages and templates for standard setups. The other explains how to apply packages and questionnaires to set up new customers and import data, online or on-premises.\n\nOther pages cover deployment. They include the Excel add-in (deployment and network preparation), the Outlook add-ins (Contact Insights and Document Links), per-tenant extensions, Marketplace app upgrades, conflict resolution during extension upgrades, app key vaults, and the Recommended Apps extension. Two pages cover Feature Management: enabling upcoming features early, and the list of optional features that became mandatory from 2023 release wave 1 to 2026 release wave 2.",
+  "input_hash": "c1be47c7638506071d0636e44515234e3272299385f636d85f77ca43171f9477",
+  "summary": "Prepare Business Central covers the tasks for setting up and deploying Business Central: configuration packages, the Excel and Outlook add-ins, feature management, per-tenant extensions, Marketplace app handling and key vaults. It answers questions on first-time company setup, data migration, deployment options and extension upgrades.",
+  "overview": "This section groups the setup and deployment work done when onboarding a customer or preparing an environment. A central part is configuration packages: one page explains how to set them up, one how to apply them, and others give best practices, an FAQ and troubleshooting. They are used to load setup data and migrate data using Excel or RapidStart files.\n\nOther pages cover deploying client add-ins and the environment around them. The Excel add-in has deployment and network-preparation pages. The Outlook add-ins (Contact Insights and Document Links) have their own deployment page. Further pages cover app key vaults for Marketplace apps, the Recommended Apps extension for partners, and the lists of features that were optional and are now mandatory.\n\nExtension lifecycle is covered by three pages: deploying a per-tenant extension, upgrading Marketplace apps in production, and upgrading per-tenant extensions that conflict with other extensions. To start, read \"Overview of tasks to set up Business Central\" for the full setup workflow. Then go to the page for your task, such as configuration packages or add-in deployment.",
   "key_points": [
-    "Configuration packages and questionnaires let partners set up new customers and import data (for example from Excel), map tables and fields, create journals and post opening balances.",
-    "The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually for individual users. A separate page covers the network endpoints it needs.",
-    "The Outlook add-ins (Contact Insights and Document Links) have deployment methods for online, on-premises and individual users.",
-    "Per-tenant extension .app files are uploaded and scheduled for installation through the Admin Center or the Extension Management page. Apps must meet uniqueness and version requirements.",
-    "Upgrading Marketplace apps in production uses an uninstall and reinstall workflow, with attention to dependencies and data retention.",
-    "Per-tenant extensions that conflict with others on object or field names must be fixed by uninstalling, removing the conflicting elements and reinstalling to avoid schema errors.",
-    "Feature Management lets administrators enable upcoming features early on sandbox and production, using Try it out, scheduled data updates and dependency checks. Some features are irreversible.",
-    "App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and permissions, and supports multiple key vaults."
+    "Configuration packages let resellers reuse tested setup data for new companies, copy data between companies and migrate data via Excel or RapidStart files.",
+    "Best practices for packages: keep them small and reusable, validate fields, sequence related tables, and plan for performance. The pages also cover Apply Package, Apply Data and Get Related Tables.",
+    "Troubleshooting covers each stage (definition, export, workbook editing, import, validation, apply) and mentions Direct Read, Direct Insert and Direct Modify permissions. It advises working in a sandbox.",
+    "The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually. Network endpoints must be configured for it.",
+    "The Outlook add-ins (Contact Insights, Document Links) can be deployed centrally, automatically or per user.",
+    "Feature Management lets administrators enable upcoming features early on sandbox and production. A separate page lists optional features that became mandatory from 2023 wave 1 to 2026 wave 2.",
+    "Per-tenant extensions are uploaded and scheduled for installation through the Admin Center or the Extension Management page. App uniqueness and version rules apply.",
+    "Upgrading Marketplace apps in production means uninstalling and reinstalling them, with attention to dependencies and data retention. App key vaults give Marketplace apps access to Azure Key Vault secrets."
   ],
-  "members_used": 13,
+  "members_used": 16,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-12T01:08:24.934Z",
+  "at": "2026-12-15T01:01:09.730Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.021297
+    "cost_usd": 0.023733
   }
 }

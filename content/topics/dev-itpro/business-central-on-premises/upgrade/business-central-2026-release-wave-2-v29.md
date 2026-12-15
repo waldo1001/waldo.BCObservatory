@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29
 type: topic
 title: Business Central 2026 release wave 2 (v29)
-summary: "Upgrading Business Central on-premises to 2026 release wave 2 (version 29): upgrade overview, pre-upgrade considerations for v26 and later, the step-by-step upgrade from versions 25-28, and installing a cumulative update. It answers questions about upgrade paths, steps, and risks."
+summary: Upgrading on-premises Business Central to 2026 release wave 2 (version 29). It covers upgrade paths from versions 25 to 28, pre-upgrade considerations for v26 and later, and the steps to install a v29 update or run a full upgrade. It answers questions on what to check first and how to run the upgrade.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.193Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: c6133c054d6763d55107f984dfd1be65aea7c3ed3cca9ef2a62faca9e4a7bbdd
+  input_hash: 45d35850512f1380748c0382dce9ef16d0f0997962005905c5a5a25e89619587
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-considerations-v26
@@ -27,7 +27,7 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update-v29
-    title: Install a Business Central 2026 release wave 2 (version 29) Update
+    title: Install a Business Central Version 29 Update
     date: "2026-11-02"
     commit: null
     t: null
@@ -62,7 +62,6 @@ links:
   posts:
     - post/duiliotacconi-com/2238
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f
     - post/yzhums-com/75896
     - post/yzhums-com/76495
@@ -80,7 +79,7 @@ coverage:
   learn: 4
   code: 0
   video: 1
-  blog: 8
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: bb19bc24266d3770671d62d35bcd52382bc7b9188b90751e4908b857e79e74cb
@@ -89,31 +88,33 @@ narrative: generated
 
 # Business Central 2026 release wave 2 (v29)
 
-> Upgrading Business Central on-premises to 2026 release wave 2 (version 29): upgrade overview, pre-upgrade considerations for v26 and later, the step-by-step upgrade from versions 25-28, and installing a cumulative update. It answers questions about upgrade paths, steps, and risks.
+> Upgrading on-premises Business Central to 2026 release wave 2 (version 29). It covers upgrade paths from versions 25 to 28, pre-upgrade considerations for v26 and later, and the steps to install a v29 update or run a full upgrade. It answers questions on what to check first and how to run the upgrade.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Business Central 2026 release wave 2 (v29) · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Business Central 2026 release wave 2 (v29) · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the on-premises upgrade to Business Central 2026 release wave 2 (version 29). It has four pages: an overview of upgrade paths and new, changed and deprecated features; a considerations page to read before upgrading; a full upgrade guide; and a guide for installing cumulative updates.
+This section is the on-premises upgrade guidance for Business Central 2026 release wave 2 (v29). It has four pages and no subtopics. They cover the overview, the pre-upgrade checks, the full upgrade procedure and the update installation.
 
-Start with the overview to confirm your source version has a supported path. Then read the considerations page for changes that can affect your environment. After that, follow the upgrade guide for a move from version 25, 26, 27 or 28 to 29. Use the cumulative update page for updates within version 29.
+Start with the overview page. It describes the upgrade paths from several source versions, new and changed platform and application features, and deprecated features. Next, read the considerations page. It covers deprecated or redesigned functionality, deleted objects, schema changes in the Subscription Billing extension, the performance impact of installed extensions, and deployment changes introduced in v23.
+
+For the work itself, use the upgrade guide to move from version 25, 26, 27 or 28 to version 29. It covers database conversion, extension publishing, tenant mounting and synchronization, data upgrade, permission set migration and license import. The install-an-update page covers platform-only updates and application upgrades for v29.
 
 ## Key points
 
-- Upgrade to version 29 is documented from versions 25, 26, 27 and 28.
-- The upgrade guide covers application database conversion, extension publishing and synchronization, tenant mounting and synchronization, and data upgrade.
-- Post-upgrade tasks include permission set migration and license import.
-- Pre-upgrade considerations for v26-v29 cover deprecated or redesigned functionality and the performance impact of installed extensions.
-- Schema changes in the Subscription Billing extension (v25 to v26 and later) may need force sync for schema migration.
-- Deployment changes from v23 include server port 7085 and SPN delegation configuration.
-- Microsoft recommends moving to AL-based permissions.
-- Cumulative update installation covers platform conversion, extension publishing, database synchronization and data upgrade for single-tenant and multitenant setups.
+- Supported source versions for the full upgrade to v29 are 25, 26, 27 and 28.
+- The upgrade steps include application database conversion, publishing extensions, mounting and synchronizing tenants, running the data upgrade, and importing the license.
+- Permission set migration is part of the upgrade, and the considerations page recommends moving to AL-based permissions.
+- The v29 update guide covers both platform-only updates and application upgrades.
+- Pre-upgrade considerations for v26 to v29 include deprecated or redesigned functionality and the performance impact of installed extensions.
+- The Subscription Billing extension has schema changes between v25 and v26 and later. The considerations page mentions force sync for schema migration.
+- Deleted objects (v24 and earlier) are covered in the pre-upgrade checks.
+- Deployment changes from v23 are covered: server port 7085 and SPN delegation configuration.
 
 ## Learn pages
 
 - [Considerations before upgrading to Business Central version 26 and later](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-considerations-v26): This article provides tips and considerations to prepare a solution when you're planning to upgrade to Business Central 2025 release wave 1 and later.
-- [Install a Business Central 2026 release wave 2 (version 29) Update](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update-v29): This article describes the tasks required for getting the monthly version 29 update applied to your Dynamics 365 Business Central on-premises.
+- [Install a Business Central Version 29 Update](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update-v29): This article describes the tasks required for getting the monthly version 29 update applied to your Dynamics 365 Business Central on-premises.
 - [Upgrade to Business Central 2026 release wave 2 (version 29)](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-unmodified-application-to-v29): Describes how to upgrade an unmodified Business Central version 25 and later to version 29
 - [Upgrading to Dynamics 365 Business Central 2026 release wave 2](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-overview-v29): Provides an overview of Business Central 2026 release wave 2 upgrade process.
 
@@ -123,7 +124,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../../../posts/duiliotacconi-com/2238.md) (community post): "Dynamics 365 Business Central 2026 Wave 2 online upgrades take significantly longer"
 - [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "Business Central 2026 Wave 2 release with version 29.0 for online customers"
-- [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "In version 29, with runtime 18.0 or later, an existing Integer table field can be changed to BigInteger"
 - [How to Install Microsoft Dynamics 365 Business Central 29 On-Premises](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f.md) (community post): "Business Central 29 (2026 release wave 2) on-premises in a test or demonstration"
 - [Business Central 2026 release wave 2 (BC29): New system flow fields (SystemCreatedByUserName, SystemCreatedByFullName, SystemModifiedByUserName, and SystemModifiedByFullName)](../../../../posts/yzhums-com/75896.md) (community post): "Business Central 2026 release wave 2 (BC29) introduces four new system FlowFields"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2026)](../../../../posts/yzhums-com/76495.md) (community post): "Cumulative Update October 2026 for Dynamics 365 Business Central release wave 2 version 29.0 is now available"

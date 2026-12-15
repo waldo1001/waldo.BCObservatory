@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:27.211Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -80,6 +80,8 @@ links:
     - post/demiliani-com/15968
     - post/duiliotacconi-com/1425
     - post/yzhums-com/67623
+    - post/yzhums-com/71365
+    - post/yzhums-com/76233
   guidelines: []
   changes:
     - change/bcapps/11847
@@ -96,7 +98,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 5
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: 3379cd754f86203aa303a146696436a67af354ae6edb858e850701c69ce460a8
@@ -164,6 +166,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Using Semantic Search from AL](../../../../../posts/demiliani-com/13931.md) (community post): "semantic search converts text into numerical embeddings that capture meaning"
 - [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../../../../../posts/demiliani-com/15968.md) (community post): "AL query objects now support the ReadState property to control transaction isolation levels"
 - [Optimized Locking feature vs Dynamics 365 Business Central](../../../../../posts/duiliotacconi-com/1425.md) (community post): "Tri-state locking and ReadIsolation in BC apply only to in-transaction single reads"
-- [Business Central 2025 wave 2 (BC27): RecordRef – Get/Search field by name (New overloads)](../../../../../posts/yzhums-com/67623.md) (community post): "new overloads to RecordRef Field and FieldExist methods"
+- [Business Central 2025 wave 2 (BC27): RecordRef – Get/Search field by name (New overloads)](../../../../../posts/yzhums-com/67623.md) (community post): "new overloads to RecordRef Field and FieldExist methods that enable searching"
+- [Business Central 2026 release wave 1 (BC28): AL developers can use semantic search on data and metadata](../../../../../posts/yzhums-com/71365.md) (community post): "AL developers can use semantic search on data and metadata"
+- [Business Central 2026 release wave 2 (BC29): Control transaction isolation for queries and isolated storage (Query ReadState supports ReadCommitted)](../../../../../posts/yzhums-com/76233.md) (community post): "AL queries set ReadState to ReadCommitted so they read only committed data"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

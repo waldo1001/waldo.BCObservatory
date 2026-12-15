@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -100,13 +100,13 @@ links:
   videos:
     - video/1x3QyBX3swg
     - video/bVPFIhkvZEA
+    - video/lH2Z4xfdhmY
     - video/Sh3ySQSTw-o
   posts:
     - post/aardvarklabs-blog/4056
     - post/demiliani-com/12836
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
     - post/yzhums-com/76518
   guidelines: []
@@ -127,8 +127,8 @@ children: []
 coverage:
   learn: 9
   code: 0
-  video: 3
-  blog: 7
+  video: 4
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 35d16713950930e7d6df2a51e27b0d618b69b36f632ac1361932d9d0e629cddb
@@ -185,11 +185,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs provide significant performance advantages over random GUIDs"
 - [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "table extension keys to span both base table and extension fields in a single index"
 - [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "SIFT indexes maintain pre-calculated aggregate information using SQL indexed views"
-- [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "cross-table indexes, can improve query performance"
 - [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "table indexes in Business Central: clustered and non-clustered indexes, covering indexes"
 - [Business Central 2026 release wave 2 (BC29): AL developers can turn indexes on/off in AL code](../../../../../posts/yzhums-com/76518.md) (community post): "AL developers can now programmatically enable and disable database indexes"
 - [Microsoft presents: Index management](../../../../../videos/1x3QyBX3swg.md) (video): "Index management; sql server indexes; storage optimization; index usage statistics"
 - [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "Turn SIFT Indexes on or off from Business Central client"
+- [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"
 - [What's new: Server and Database (2026 release wave 2)](../../../../../videos/Sh3ySQSTw-o.md) (video): "Runtime-controlled index enablement; Cross-table indexes"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

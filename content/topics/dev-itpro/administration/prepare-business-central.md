@@ -2,7 +2,7 @@
 id: topic/dev-itpro/administration/prepare-business-central
 type: topic
 title: Prepare Business Central
-summary: "Preparing Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and Feature Management. It answers questions on how to set up a new company, deploy add-ins and extensions, and handle upgrades and features that became mandatory."
+summary: "Prepare Business Central covers the tasks for setting up and deploying Business Central: configuration packages, the Excel and Outlook add-ins, feature management, per-tenant extensions, Marketplace app handling and key vaults. It answers questions on first-time company setup, data migration, deployment options and extension upgrades."
 tier: official
 language: en
 system: administration
@@ -12,16 +12,30 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4c571ce3de39cc872b31a78361e31a1f58e1fd56774e659b37ed797a67e60e1e
+  input_hash: c1be47c7638506071d0636e44515234e3272299385f636d85f77ca43171f9477
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
     title: Apply Company Configuration Packages
-    date: "2022-04-07"
+    date: "2026-12-14"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices
+    title: Configuration Package Best Practices
+    date: "2026-12-14"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq
+    title: Configuration Package FAQ for Business Central
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null
@@ -91,7 +105,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages
     title: Set Up Company Configuration Packages
-    date: "2025-12-10"
+    date: "2026-12-14"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting
+    title: Troubleshoot Business Central Configuration Packages
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null
@@ -112,6 +133,8 @@ evidence:
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq
     - https://learn.microsoft.com/dynamics365/business-central/admin-deploy-excel-addin
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management
@@ -122,6 +145,7 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/recommend-apps
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict
   objects:
@@ -157,7 +181,7 @@ toc_file: dev-itpro/TOC.md
 parent: topic/dev-itpro/administration
 children: []
 coverage:
-  learn: 13
+  learn: 16
   code: 13
   video: 2
   blog: 3
@@ -176,44 +200,65 @@ bc_forms:
   - 8615
   - 8620
   - 8632
-member_hash: 6419c775f2b66201983c15914269167cccc44501b51d6357caad0e1614044643
+member_hash: 1ecb89820d9aa68f58979e9ff3a6545f3f61fe95be4cad0b9f4666edbf5ccf16
 narrative: generated
 ---
 
 # Prepare Business Central
 
-> Preparing Business Central covers setup and deployment tasks for administrators and partners: configuration packages, Excel and Outlook add-ins, per-tenant extensions, Marketplace apps, app key vaults, and Feature Management. It answers questions on how to set up a new company, deploy add-ins and extensions, and handle upgrades and features that became mandatory.
+> Prepare Business Central covers the tasks for setting up and deploying Business Central: configuration packages, the Excel and Outlook add-ins, feature management, per-tenant extensions, Marketplace app handling and key vaults. It answers questions on first-time company setup, data migration, deployment options and extension upgrades.
 
 Path: [Administration](../administration.md) > Prepare Business Central · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section gathers the tasks needed to get a Business Central environment ready for use. It starts with an overview of setup tasks (assisted setup guides, company configuration, number series, base calendars, email, mobile app and integration with Microsoft products). Read that page first to see the whole workflow.
+This section groups the setup and deployment work done when onboarding a customer or preparing an environment. A central part is configuration packages: one page explains how to set them up, one how to apply them, and others give best practices, an FAQ and troubleshooting. They are used to load setup data and migrate data using Excel or RapidStart files.
 
-Company setup is covered by two pages on configuration packages. One explains how to build reusable packages and templates for standard setups. The other explains how to apply packages and questionnaires to set up new customers and import data, online or on-premises.
+Other pages cover deploying client add-ins and the environment around them. The Excel add-in has deployment and network-preparation pages. The Outlook add-ins (Contact Insights and Document Links) have their own deployment page. Further pages cover app key vaults for Marketplace apps, the Recommended Apps extension for partners, and the lists of features that were optional and are now mandatory.
 
-Other pages cover deployment. They include the Excel add-in (deployment and network preparation), the Outlook add-ins (Contact Insights and Document Links), per-tenant extensions, Marketplace app upgrades, conflict resolution during extension upgrades, app key vaults, and the Recommended Apps extension. Two pages cover Feature Management: enabling upcoming features early, and the list of optional features that became mandatory from 2023 release wave 1 to 2026 release wave 2.
+Extension lifecycle is covered by three pages: deploying a per-tenant extension, upgrading Marketplace apps in production, and upgrading per-tenant extensions that conflict with other extensions. To start, read "Overview of tasks to set up Business Central" for the full setup workflow. Then go to the page for your task, such as configuration packages or add-in deployment.
 
 ## Key points
 
-- Configuration packages and questionnaires let partners set up new customers and import data (for example from Excel), map tables and fields, create journals and post opening balances.
-- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually for individual users. A separate page covers the network endpoints it needs.
-- The Outlook add-ins (Contact Insights and Document Links) have deployment methods for online, on-premises and individual users.
-- Per-tenant extension .app files are uploaded and scheduled for installation through the Admin Center or the Extension Management page. Apps must meet uniqueness and version requirements.
-- Upgrading Marketplace apps in production uses an uninstall and reinstall workflow, with attention to dependencies and data retention.
-- Per-tenant extensions that conflict with others on object or field names must be fixed by uninstalling, removing the conflicting elements and reinstalling to avoid schema errors.
-- Feature Management lets administrators enable upcoming features early on sandbox and production, using Try it out, scheduled data updates and dependency checks. Some features are irreversible.
-- App key vaults let Marketplace apps read secrets from Azure Key Vaults. This needs the ISV key vault Reader application and permissions, and supports multiple key vaults.
+- Configuration packages let resellers reuse tested setup data for new companies, copy data between companies and migrate data via Excel or RapidStart files.
+- Best practices for packages: keep them small and reusable, validate fields, sequence related tables, and plan for performance. The pages also cover Apply Package, Apply Data and Get Related Tables.
+- Troubleshooting covers each stage (definition, export, workbook editing, import, validation, apply) and mentions Direct Read, Direct Insert and Direct Modify permissions. It advises working in a sandbox.
+- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually. Network endpoints must be configured for it.
+- The Outlook add-ins (Contact Insights, Document Links) can be deployed centrally, automatically or per user.
+- Feature Management lets administrators enable upcoming features early on sandbox and production. A separate page lists optional features that became mandatory from 2023 wave 1 to 2026 wave 2.
+- Per-tenant extensions are uploaded and scheduled for installation through the Admin Center or the Extension Management page. App uniqueness and version rules apply.
+- Upgrading Marketplace apps in production means uninstalling and reinstalling them, with attention to dependencies and data retention. App key vaults give Marketplace apps access to Azure Key Vault secrets.
 
 ## Learn pages
 
-- [Apply Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages): Streamline your implementation process by using configuration packages with standard settings and to migrate customer data.
-  - Prerequisite: Set up a company in a sandbox first so users can practice before using production.
-  - Step: Validate configuration questionnaire by checking that text strings are not in date fields and reviewing regional format consistency.
-  - Step: Import customer data from Excel or rapidstart file using Configuration Worksheet or Configuration Package page.
-  - Limit: Configuration packages are not for production companies already in use; use XMLport for large data imports in production instead.
-  - Mapping can be set for individual fields or derived from related table primary keys, with direct field mapping taking priority.
+- [Apply Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages): Apply configuration packages to set up a new Business Central company, validate imported customer data, resolve errors, and verify the resulting business records.
+  - Apply configuration packages to empty companies to set up according to best practices and customer requirements.
+  - Set up new companies first in a sandbox so users can practice before production use.
+  - Copy commonly used values between companies in the same tenant using the Configuration Worksheet.
+  - Import data from Excel workbooks exported from Configuration Packages or from .rapidstart files.
+  - Importing loads records into staging data; applying writes the data to destination business tables.
+  - Limit: Do not use configuration packages for companies already in production; use XMLports instead for large data imports.
+  - Step: Validate Package and check the No. of Package Errors field before applying data.
+  - Step: Verify imported records on their normal application pages after apply to check dimensions, defaults, and dependent records.
   - In the observatory: [Page 8611 "Config. Question Area"](../../../objects/page/8611.md), [Page 8626 "Config. Package Records"](../../../objects/page/8626.md)
+- [Configuration Package Best Practices](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices): Choose configuration package settings, plan table dependencies, and test imports to configure new Business Central companies reliably and manage performance.
+  - Create separate packages for functional areas or migration phases to make them easier to test and reuse.
+  - Include only primary key fields and fields normally entered manually; excluding unnecessary fields reduces data preparation.
+  - Process fields in sequence required by their validation logic; validation can populate or change other fields.
+  - Load prerequisite data like posting groups and payment terms before records that refer to them.
+  - Split larger loads by functional area while preserving dependencies to manage performance.
+  - Limit: Configuration packages are for first-time setup only; large imports can impact performance and block other users.
+  - Status: Configuration-package telemetry available from version 17.2 onward when Application Insights enabled.
+  - In the observatory: [Page 8624 "Config. Package Fields"](../../../objects/page/8624.md)
+- [Configuration Package FAQ for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq): Find answers about configuration package imports, validation, permissions, dependencies, Excel workbooks, and performance when you set up a new company.
+  - Importing loads records into package staging data; applying writes staged data to business tables.
+  - Start with an Excel workbook exported from the target package and preserve its mapped columns.
+  - Include Default Dimension and Dimension Value tables before selecting Dimensions as Columns option.
+  - Permissions: Exporting user needs Direct Read permissions; importing user needs Direct Insert and Direct Modify permissions for tables.
+  - Limit: Do not import posted customer, vendor, or item ledger entries; use journal lines instead.
+  - Get Related Tables action does not add conditionally related or filtered tables; add required tables manually.
+  - Status: Starting with version 25.3, predefined setup and evaluation packages replaced by Contoso Coffee demo data app.
+  - In the observatory: [Table 349 "Dimension Value"](../../../objects/table/349.md), [Table 352 "Default Dimension"](../../../objects/table/352.md)
 - [Deploy the Business Central Add-in for Excel](https://learn.microsoft.com/dynamics365/business-central/admin-deploy-excel-addin): Learn how to deploy the Business Central Excel add-in centrally, install it for yourself, configure connections, and troubleshoot editing data.
   - In the observatory: [Page 21 "Customer Card"](../../../objects/page/21.md), [Page 22 "Customer List"](../../../objects/page/22.md), [Page 301 "Ship-to Address List"](../../../objects/page/301.md), [Page 42 "Sales Order"](../../../objects/page/42.md), [Page 48 "Sales Orders"](../../../objects/page/48.md), [Table 18 "Customer"](../../../objects/table/18.md)
 - [Deploying a tenant customization](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization): Overview of how you deploy an .app package with a tenant customization to Dynamics 365 Business Central.
@@ -264,15 +309,21 @@ Other pages cover deployment. They include the Excel add-in (deployment and netw
   - Key vault URLs in app.json must belong to same Microsoft Entra tenant as the key vault itself.
   - Limit: Link between Marketplace app and key vault registered on submission and cannot be removed as breaking change; access cannot be deregistered once established.
 - [Set Up Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages): Streamline your implementation process by turning a set of company types you use with most customers into company configuration packages available for reuse.
-  - Configuration packages contain setup data for a company that can be reused when creating new companies.
-  - Limit: Tables with posted entries like customer, vendor, and item ledger entries cannot be imported into configuration packages.
-  - Permissions: Export requires Direct Read permissions; import requires Direct Insert and Direct Modify permissions for all included tables.
-  - Limit: Both databases must have the same schema with identical table structure, primary keys, and field data types for successful import.
-  - Limit: Special characters like percent, ampersand, and angle brackets in field names can cause XML processor to remove them and create duplicate names.
-  - BLOB fields use base64 encoding by default; manual conversion required before export if using different encoding.
-  - Configuration questionnaires gather setup information from customers by converting setup table fields into formatted questions.
-  - Configuration templates provide default settings for master data import like customers, vendors, contacts, or items.
-  - In the observatory: [Page 8611 "Config. Question Area"](../../../objects/page/8611.md), [Page 8624 "Config. Package Fields"](../../../objects/page/8624.md)
+  - Create configuration packages containing setup data from a configured company for reuse with new companies.
+  - Use configuration templates to set default values automatically for imported master data like customers and vendors.
+  - Limit: Cannot import data to tables containing posted entries like customer, vendor, and item ledger entries.
+  - Permissions: Users exporting packages need Direct Read permissions; users importing need Direct Insert and Direct Modify permissions.
+  - Both source and target databases must have the same schema with identical table structure, primary keys, and field data types.
+  - BLOB fields use base64 encoding by default; convert text to base64 before Excel export if editing is needed.
+  - Status: Starting version 25.3, Create New Company uses Contoso Coffee demo data app instead of predefined packages.
+  - In the observatory: [Page 8611 "Config. Question Area"](../../../objects/page/8611.md), [Page 8624 "Config. Package Fields"](../../../objects/page/8624.md), [Table 252 "General Posting Setup"](../../../objects/table/252.md), [Table 308 "No. Series"](../../../objects/table/308.md), [Table 309 "No. Series Line"](../../../objects/table/309.md), [Table 313 "Inventory Setup"](../../../objects/table/313.md)
+- [Troubleshoot Business Central Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting): Diagnose configuration package errors by stage, fix workbook and validation issues, and use telemetry to investigate slow imports and apply operations.
+  - Check package definition and export for missing related tables, missing fields in target environment, and permission errors.
+  - Do not move, change, or delete mapped columns in Excel workbooks; export a fresh workbook from the target package.
+  - Open Package Data to inspect staged records; import success does not mean business records appear.
+  - Compare source values with Excel cell types and regional settings to verify dates, decimals, and identifiers.
+  - Limit: Delete Table Records Before Processing removes existing table records before package data; not for selective deletion.
+  - Status: Configuration-package telemetry events available version 17.2 and later for export, import, and apply stages.
 - [Upgrading Marketplace Apps in Production](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod): Review options for updating Marketplace apps installed in Business Central production environments and find the administration center guidance.
 - [Upgrading Per-Tenant Extensions that conflicts with other extensions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict): This article describes how to upgrade a Per-Tenant Extension that contains table or a table field that conflicts with another extension in Dynamics 365 Business Central.
   - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md)

@@ -1,0 +1,47 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices",
+  "title": "Configuration Package Best Practices",
+  "blob": "a77a5faa81eebf3aefc24752888d5959c7c77ed5",
+  "rule": 1,
+  "prompt_version": 1,
+  "facts": [
+    {
+      "kind": "fact",
+      "text": "Create separate packages for functional areas or migration phases to make them easier to test and reuse."
+    },
+    {
+      "kind": "fact",
+      "text": "Include only primary key fields and fields normally entered manually; excluding unnecessary fields reduces data preparation."
+    },
+    {
+      "kind": "fact",
+      "text": "Process fields in sequence required by their validation logic; validation can populate or change other fields."
+    },
+    {
+      "kind": "fact",
+      "text": "Load prerequisite data like posting groups and payment terms before records that refer to them."
+    },
+    {
+      "kind": "fact",
+      "text": "Split larger loads by functional area while preserving dependencies to manage performance."
+    },
+    {
+      "kind": "limit",
+      "text": "Configuration packages are for first-time setup only; large imports can impact performance and block other users."
+    },
+    {
+      "kind": "status",
+      "text": "Configuration-package telemetry available from version 17.2 onward when Application Insights enabled."
+    }
+  ],
+  "dropped": 0,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.007134,
+      "pages_in_call": 5
+    }
+  ]
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,7 +139,9 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273
     - post/yzhums-com/56521
+    - post/yzhums-com/65762
     - post/yzhums-com/65999
     - post/yzhums-com/69809
   guidelines: []
@@ -160,7 +162,7 @@ coverage:
   learn: 14
   code: 0
   video: 0
-  blog: 3
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: f33e0b05969bd241cd9a1772129a10fa1fed0a52c873f9fef18f928c6cfd523a
@@ -233,8 +235,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Reporting - Edit permission set now grants necessary permissions for non-SUPER users"
 - [#8947 [Permissions] Add Where-Used and Permissions Overview navigation actions](../../../../../changes/bcapps/8947.md) (code change): "Permission Sets list gains Where-Used and Permissions Overview actions"
 - [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "A new event subscriber codeunit enables programmatic opening of the permission set"
-- [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../../../../../posts/yzhums-com/56521.md) (community post): "using permission sets to exclude Insert, Modify, and Delete permissions"
+- [BC Friday Tips #37 Inherent Permissions](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273.md) (community post): "Improves security by granting access to code rather than to individual users"
+- [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../../../../../posts/yzhums-com/56521.md) (community post): "New, Edit (Edit List) and Delete are not defined in AL code; they map to Insert, Modify and Delete permissions"
+- [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../../../../../posts/yzhums-com/65762.md) (community post): "Record.WritePermission() method in AL to check whether a user has write permissions"
 - [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../../posts/yzhums-com/65999.md) (community post): "The Remove Obsolete Permissions action on the Permission Sets page automatically removes deprecated permissions"
-- [Dynamics 365 Business Central: Make sure to generate the permission set file before installing your extension](../../../../../posts/yzhums-com/69809.md) (community post): "Permission set files must be generated for AL extensions so non-Super users"
+- [Dynamics 365 Business Central: Make sure to generate the permission set file before installing your extension](../../../../../posts/yzhums-com/69809.md) (community post): "Permission set files must be generated for AL extensions so non-Super"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

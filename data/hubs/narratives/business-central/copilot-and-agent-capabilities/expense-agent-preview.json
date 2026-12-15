@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-  "input_hash": "f617c0707a7e84bcbc15400d53ebecdaac0b8283a62c53c450c2f7e6e379649c",
-  "summary": "Expense Agent (preview) is an AI-powered agent in Business Central for capturing receipts, managing expenses, building expense reports, and handling travel requests and approvals. The section answers questions about setup, daily use for submitters and approvers, and the mobile app.",
-  "overview": "Expense Agent (preview) automates expense tracking in Business Central. It scans receipts with AI, creates and categorizes expenses, groups them into reports, and checks them against policy before submission. The overview subtopic explains what the agent does, how it handles emailed receipts, and how compliance rules are evaluated.\n\nThe pages follow the expense lifecycle. An administrator starts with the guided assisted setup, which covers receipt submission channels (email and web app), accounting defaults, expense rules, policy compliance, and communication settings. Users then upload receipts or create mileage expenses, review and edit the details, and create and submit expense reports. Travel requests can be submitted before a trip to get approval. Approvers use a separate page to approve or send back reports and travel requests.\n\nStart with the overview subtopic to understand the agent, then read the setup page. Submitters can continue with receipts and mileage, expense review, and report pages. The mobile app page covers use on iOS and Android.",
+  "input_hash": "890f1188aab1717936a71940cb5a73807264c8636d4c56f494546193d88f66ac",
+  "summary": "Expense Agent (preview) in Business Central is an AI-powered app for capturing receipts, creating expenses, building and submitting expense reports and travel requests, and approving them. This section answers setup, daily-use, approval and mobile app questions.",
+  "overview": "Expense Agent automates expense tracking, processing and approval in Business Central. Administrators configure it through guided assisted setup, where they choose submission channels (email or web app), accounting defaults, policies and AI-assisted compliance evaluation before activation. The overview subtopic explains what the agent does, how it processes emails and how policy compliance is evaluated for submitters and approvers.\n\nThe other pages follow the life of an expense. Users upload receipts, which the agent scans with AI to extract details and add expenses to draft reports. They can then review and edit expenses, group them into reports, optionally check policies and submit. Travel requests let users get approval for a trip before spending, and approved requests lead to linked expense reports. Approvers use a separate page for reviewing reports and travel requests.\n\nStart with the overview and the setup page if you are configuring the agent. End users can begin with receipt upload, then move on to reviewing expenses and submitting reports. The mobile app page covers the same tasks on iOS and Android.",
   "key_points": [
-    "Setup is done through guided assisted setup: receipt submission channels (email, web app), accounting defaults, expense rules, policy compliance, and communication settings.",
-    "AI scans receipt images and extracts merchant, amount, date, and category; VAT is captured and tracked.",
-    "Mileage expenses are created from trip details with automatic distance calculation and currency conversion.",
-    "Users can edit, categorize, and delete expenses and resolve AI-flagged issues before submission.",
-    "Expense reports can be created automatically or organized manually, with expenses moved between reports and a history timeline; policy is evaluated before submission.",
-    "Travel requests cover traveler details, per diem allowances, and estimated expenses, and support receipt matching.",
-    "Approvers can approve or send back reports and travel requests with comments, review compliance warnings, use interim approval workflows, and see approval history.",
-    "The mobile app for iOS and Android supports camera capture with edge detection, multipage scanning, offline use, and travel request planning."
+    "Setup uses guided assisted setup: submission channels (email, web app), accounting defaults, policies and AI-assisted policy evaluation are configured before activation.",
+    "Receipts are scanned with AI to extract merchant and transaction date, assign a category, convert currency and identify VAT reclaim, then added to draft reports.",
+    "Mileage expenses can be created, and users can make declarations when a receipt is lost.",
+    "Expenses can be edited (merchant, amount, date, category, payment method) or deleted, and AI-flagged issues can be resolved before submission.",
+    "Reports are created automatically from expense dates. Users can rename them, add or move expenses, and optionally check policies before submitting.",
+    "Travel requests cover travelers, estimated costs and per diem. They can be edited as drafts or revised when returned, and approval produces linked expense reports.",
+    "Approvers review compliance warnings and lost-receipt declarations, and can approve reports with policy issues, send them back for corrections, or decide on travel requests.",
+    "The mobile app (preview, iOS and Android) offers live edge detection, multi-page scanning, photo and PDF upload, offline support, report submission and approvals."
   ],
   "members_used": 7,
   "subtopics_used": 1,
   "prompt_version": 1,
-  "at": "2026-11-10T00:57:03.351Z",
+  "at": "2026-12-15T01:01:09.062Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.015491000000000001
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.975Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the mobile app page also lists mileage expense calculation and submitting reports for approval, which the mobile key point leaves out. This is optional to add.",
-      "Minor: the overview says approvers use 'a separate page', which describes how the docs are organised rather than the product. It is harmless."
-    ],
-    "input_hash": "f617c0707a7e84bcbc15400d53ebecdaac0b8283a62c53c450c2f7e6e379649c",
-    "cost_usd": null
+    "cost_usd": 0.016475
   }
 }

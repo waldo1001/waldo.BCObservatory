@@ -8,10 +8,9 @@
   ],
   "summary": "Canceling posted sales credit memos no longer requires a sales line discount account to be configured when discount posting is disabled and the document contains no discounts.",
   "key_points": [
-    "Remove unnecessary validation for sales line discount account during credit memo cancellation",
-    "Validation now only checks for discount account when discount posting is enabled",
-    "Aligns behavior with actual posting requirements when no discounts are present",
-    "Added test coverage for cancellation with discount posting set to no discounts"
+    "Cancelling a posted sales credit memo no longer demands a Sales Line Disc. Account in General Posting Setup when Discount Posting is No Discounts and the document has no discounts",
+    "Change is in codeunit 1339 Cancel Posted Sales Cr. Memo",
+    "Tests added in the W1 and IT Sales Correct Cr. Memo test codeunits"
   ],
   "change_kind": "fix",
   "behavior_change": true,

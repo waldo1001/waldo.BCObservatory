@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -85,7 +85,10 @@ links:
     - video/uxYuoJP-uH8
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504
+    - post/yzhums-com/41471
     - post/yzhums-com/61818
+    - post/yzhums-com/67949
   guidelines: []
   changes:
     - change/bcapps/10067
@@ -105,7 +108,7 @@ coverage:
   learn: 7
   code: 0
   video: 1
-  blog: 2
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 9ebfd0c8a95564cad3895173960c88fe73af3e7b6e4de945b95a59be2bfcd58c
@@ -160,8 +163,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10382 [Expense Agent] Fix administrative recall history access](../../../../changes/bcapps/10382.md) (code change): "Recalls by someone other than the submitter are logged as BC User activity"
 - [#10438 [Master] - Bug 647272: [Expense Agent] Unwanted caption in expense report FactBox](../../../../changes/bcapps/10438.md) (code change): "Expense Report FactBox caption changed to Expense Report"
 - [#9217 [Extensibility][SubscriptionBilling]: Make IsLineAttachedToBillingLine accessible from external apps in Sales Line and Purchase Line](../../../../changes/bcapps/9217.md) (code change): "IsLineAttachedToBillingLine procedure visibility changed from internal to public"
-- [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "table extension fields are stored in the database"
-- [Dynamics 365 Business Central: How to substitute a page for another page via AL](../../../../posts/yzhums-com/61818.md) (community post): "Page substitution in Dynamics 365 Business Central allows developers to redirect"
+- [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "table extension fields are stored in the database, moving from a companion-table"
+- [Business Central 29: How Many Fields Can a Table Really Have?](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504.md) (community post): "stores table-extension fields in the same database table as the base"
+- [Dynamics 365 Business Central: How to check whether the current page/report is standard or customized](../../../../posts/yzhums-com/41471.md) (community post): "Page Inspection (Ctrl+Alt+F1) shows page and report IDs, and its Extensions tab lists extensions"
+- [Dynamics 365 Business Central: How to substitute a page for another page via AL](../../../../posts/yzhums-com/61818.md) (community post): "Page substitution in Dynamics 365 Business Central allows developers to redirect users to a different page"
+- [Business Central 2025 wave 2 (BC27): Editable fields in page customizations](../../../../posts/yzhums-com/67949.md) (community post): "page fields defined in page customizations can be made editable"
 - [Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas](../../../../videos/uxYuoJP-uH8.md) (video): "Extend ApplicationArea with custom areas. application area extension; enable custom area function"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T02:01:14.577Z"
   flags: []
 generated:
-  at: "2026-11-14T00:13:17.671Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -90,7 +90,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-14T00:58:28.308Z"
+  probed_at: "2026-12-15T00:54:41.152Z"
 ---
 
 # BC Friday Tips #29 Gaps in Customer Ledger Entries

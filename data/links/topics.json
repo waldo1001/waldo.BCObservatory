@@ -571,6 +571,20 @@
         }
       ]
     },
+    "change/al-go/2501": {
+      "kind": "change",
+      "key": "change/al-go/2501",
+      "hash": "1b48ef126499d901561266c9d7f9459d751c244fbf79f1399addba2307f9e9f9",
+      "title": "#2501 Fix incremental builds not reusing baseline artifacts for root project (.)",
+      "source": "al-go-prs",
+      "at": "2026-12-15T00:56:35.936Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "incremental builds not reusing baseline artifacts for root project"
+        }
+      ]
+    },
     "change/bcapps/10005": {
       "kind": "change",
       "key": "change/bcapps/10005",
@@ -4304,6 +4318,20 @@
         }
       ]
     },
+    "change/bcapps/10801": {
+      "kind": "change",
+      "key": "change/bcapps/10801",
+      "hash": "f2dd4dd217ba0c638aa1b37ef5db3d2a215bd72ed6372c7f1262f7aa12cffd12",
+      "title": "#10801 [Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page \"Extend Contract",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:37.575Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "SetParameters and SetUsageBasedParameters procedures on the Extend Contract page in Subscription Billing"
+        }
+      ]
+    },
     "change/bcapps/10807": {
       "kind": "change",
       "key": "change/bcapps/10807",
@@ -5553,22 +5581,14 @@
     "change/bcapps/11156": {
       "kind": "change",
       "key": "change/bcapps/11156",
-      "hash": "48772bff963cff33d7e800a6c164a2f8e1b0a5e6768379911c5a6f20f5bc3af1",
+      "hash": "36760610709a04028ed1316bbe20455222497986d9798e0955fb3c1fd57b40d0",
       "title": "#11156 Allow controlled changes to item tracking codes",
       "source": "bcapps-prs",
-      "at": "2026-12-07T00:52:10.575Z",
+      "at": "2026-12-15T00:56:37.575Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Item Tracking Code can be changed on items with posting history when inventory is zero"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
-          "quote": "Item tracking codes can now be changed after posting history exists"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Requires a dedicated permission and asks for confirmation when advanced validation applies"
+          "quote": "Item tracking codes can now be changed after posting history exists, provided the item is in a safe state"
         }
       ]
     },
@@ -6547,14 +6567,14 @@
     "change/bcapps/11483": {
       "kind": "change",
       "key": "change/bcapps/11483",
-      "hash": "8d35a933c99f047949677e5168ebfc6ae07361e3b18ba7bc6d9f992f68b3f167",
+      "hash": "88b732f1f433e4d42da2a344994578341f5411079f233fb2a9dfa1d87e0d78a5",
       "title": "#11483 [E-Documents Core] - Linkage & Traceability",
       "source": "bcapps-prs",
-      "at": "2026-11-27T01:01:29.975Z",
+      "at": "2026-12-15T00:56:35.712Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
-          "quote": "E-Documents module now provides linkage and traceability by adding lookup functions"
+          "quote": "E-Documents module now provides linkage and traceability"
         }
       ]
     },
@@ -9568,14 +9588,14 @@
     "change/bcapps/12494": {
       "kind": "change",
       "key": "change/bcapps/12494",
-      "hash": "6fbb3bfc434f8d641e508231b46edc0f31c71a9c0698519e96497688d00ff36c",
+      "hash": "940fcea2c0c03af705ff785f7dd1bc5f99b36f65cba8affeb637d5700ff89e2c",
       "title": "#12494 [Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos",
       "source": "bcapps-prs",
-      "at": "2026-12-08T01:02:06.142Z",
+      "at": "2026-12-15T00:56:35.712Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/sales/subscription-billing",
-          "quote": "Incorrect deferral amount sign for negative lines in contract invoices and credit memos"
+          "quote": "Fixed deferral amount sign calculation for negative billing lines"
         }
       ]
     },
@@ -10463,14 +10483,14 @@
     "change/bcapps/12813": {
       "kind": "change",
       "key": "change/bcapps/12813",
-      "hash": "d1f2b0f0a7bd28f9ed1f45bf27a2987563fd0b9f1fa1181fba06877706d52627",
+      "hash": "ccb36f4b6542a3efa842522a71860b870d3d85999bc2d145e7d06436e00bafdc",
       "title": "#12813 [GB] Fix reverse charge VAT sales posting",
       "source": "bcapps-prs",
-      "at": "2026-10-21T00:47:34.023Z",
+      "at": "2026-12-15T00:56:35.712Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/local-functionality/united-kingdom/vat",
-          "quote": "GB reverse-charge VAT sales posting now correctly handles zero-quantity lines"
+          "topic": "topic/business-central/business-functionality/finance/working-with-value-added-tax-vat",
+          "quote": "GB reverse-charge VAT sales posting now correctly handles"
         }
       ]
     },
@@ -13325,14 +13345,14 @@
     "change/bcapps/13759": {
       "kind": "change",
       "key": "change/bcapps/13759",
-      "hash": "233017aefdd4a1f1f68b2801d36ddc3bd59ba451b91e1c68e83048be662c659e",
+      "hash": "c922410b0b6cef200bd0c111d88a99770e4812336f51db26ab29299b172c385d",
       "title": "#13759 [Layers, Apps] Remove CLEAN27 obsolete code",
       "source": "bcapps-prs",
-      "at": "2026-11-27T01:01:29.975Z",
+      "at": "2026-12-15T00:56:35.712Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development",
-          "quote": "Obsolete code guarded by CLEAN27 preprocessor tags is removed from"
+          "quote": "Obsolete code guarded by CLEAN27 preprocessor tags is removed"
         }
       ]
     },
@@ -14374,6 +14394,20 @@
         {
           "topic": "topic/business-central/business-functionality/local-functionality/germany/vat",
           "quote": "Total Number of Supplies field in German VAT Report now has correct data type"
+        }
+      ]
+    },
+    "change/bcapps/14134": {
+      "kind": "change",
+      "key": "change/bcapps/14134",
+      "hash": "b3f6c01523ddb360b4e29d1bb5ec1c042477d8de947e8cbe57fc91585fceef9e",
+      "title": "#14134 [Master]-Cancel Posted Sales Credit Memo requires \"Sales Line Disc. Account\" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:35.712Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Canceling posted sales credit memos no longer requires"
         }
       ]
     },
@@ -15836,6 +15870,15 @@
         }
       ]
     },
+    "change/bcapps/14644": {
+      "kind": "change",
+      "key": "change/bcapps/14644",
+      "hash": "7e6638ed46361dd992da3e729e92a5cc84ba143919cbbc83151d8e4fdd224643",
+      "title": "#14644 [29x]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:35.712Z",
+      "matches": []
+    },
     "change/bcapps/14645": {
       "kind": "change",
       "key": "change/bcapps/14645",
@@ -16045,6 +16088,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "clarified that evaluation processing is subject to change"
+        }
+      ]
+    },
+    "change/bcapps/14717": {
+      "kind": "change",
+      "key": "change/bcapps/14717",
+      "hash": "93a612307b82919e8ba42eef7cbb68bee48e4eb51e05c668251e33babd657f4d",
+      "title": "#14717 [29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:35.777Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "Sales Quote for Subscription Billing report layout incorrectly includes"
         }
       ]
     },
@@ -16472,6 +16529,20 @@
         }
       ]
     },
+    "change/bcapps/14849": {
+      "kind": "change",
+      "key": "change/bcapps/14849",
+      "hash": "694f48d47094bc972d9512ab87ae2734f8daa85fb13d60658dd9e5e1377cd771",
+      "title": "#14849 Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:35.777Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Create Reminders Setup filters when one is removed"
+        }
+      ]
+    },
     "change/bcapps/14853": {
       "kind": "change",
       "key": "change/bcapps/14853",
@@ -16605,6 +16676,15 @@
           "quote": "Unit cost (LCY) was being recalculated incorrectly after manual VAT amount adjustments in purchase documents"
         }
       ]
+    },
+    "change/bcapps/14905": {
+      "kind": "change",
+      "key": "change/bcapps/14905",
+      "hash": "2858628722635b0912c42818dd77eb15a0c6a188f6a9aedc07179c8903cbe037",
+      "title": "#14905 [master] A modal dialog is open in another window error when creating a Production Order",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:35.777Z",
+      "matches": []
     },
     "change/bcapps/14915": {
       "kind": "change",
@@ -16771,6 +16851,20 @@
         {
           "topic": "topic/dev-itpro/integration",
           "quote": "XRechnung export no longer truncates item names to 40 characters"
+        }
+      ]
+    },
+    "change/bcapps/15082": {
+      "kind": "change",
+      "key": "change/bcapps/15082",
+      "hash": "eab02f2789fafd3595a4d87e4f4bb1b647a315badc3a3a5c12bd0a28d7e1371c",
+      "title": "#15082 [main] bug 663112 - Fix interest and rounding amounts in the Czech Reminder report",
+      "source": "bcapps-prs",
+      "at": "2026-12-15T00:56:35.777Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/payables-and-receivables",
+          "quote": "Czech reminder report now correctly separates interest amounts from fees"
         }
       ]
     },
@@ -17060,14 +17154,14 @@
     "change/bcapps/8183": {
       "kind": "change",
       "key": "change/bcapps/8183",
-      "hash": "6ea0fd50b05c3cc1dee221cf331a05500d669fed464ec7ea62c32cb65b8e84f6",
+      "hash": "5397bac971b3fd9d5e1bf5c3b5c8b1fd52ae796743b34235e5276c8f475f349d",
       "title": "#8183 Handle failure to manually create E-Document from posted doc with no …",
       "source": "bcapps-prs",
-      "at": "2026-11-27T01:01:31.036Z",
+      "at": "2026-12-15T00:56:35.777Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/mexico/electronic-invoice",
-          "quote": "E-Document creation now correctly reports failure when a posted document cannot be converted"
+          "quote": "E-Document creation now correctly reports failure when a posted document"
         }
       ]
     },
@@ -18055,22 +18149,14 @@
     "change/bcapps/9118": {
       "kind": "change",
       "key": "change/bcapps/9118",
-      "hash": "cb4a4e07cc9d2beaca0fb36411020b083d6f060929ebc710610d45fb5d5e3e57",
+      "hash": "3d9374b36b3a1e5ec6bea17202887954e6522b2801999560fe90a893e6f9fa10",
       "title": "#9118 Bugs/master GitHub event batch 1745",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:29.341Z",
+      "at": "2026-12-15T00:56:35.777Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "planning, availability check and item budget Excel reports"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Item Jnl.-Post Line changed in W1, APAC, CH, ES, IT and RU"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/sales",
-          "quote": "Sales Line and Sales Shipment Line changed in W1 and many localization layers"
+          "topic": "topic/business-central/business-functionality/manufacturing",
+          "quote": "Sales Line, Sales Shipment Line, Item Jnl.-Post Line, Prod. Order Component"
         }
       ]
     },
@@ -18657,22 +18743,22 @@
     "change/bcapps/9224": {
       "kind": "change",
       "key": "change/bcapps/9224",
-      "hash": "68aced4b5fa2cb0b458c920364dff3a62740e29cded4ed62d900be8222b0660e",
+      "hash": "bf193a367a864b73f1b85764ef8ba1f6f006fe23478ff50374389b2dd1b66b84",
       "title": "#9224 [main] GitHub event batch 1746",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:29.341Z",
+      "at": "2026-12-15T00:56:38.748Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/warehouse-management",
-          "quote": "Whse.-Source - Create Document. The description does not say what each fix does"
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Item Jnl.-Post Line codeunit changed in the W1, APAC, CH, ES, IT and RU layers"
         },
         {
           "topic": "topic/business-central/business-functionality/sales",
           "quote": "Copy Sales Document report changed in the W1 and APAC layers"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document reports"
         }
       ]
     },
@@ -22330,18 +22416,18 @@
     "change/bcapps/9947": {
       "kind": "change",
       "key": "change/bcapps/9947",
-      "hash": "1b8eb38d1fcddbb2d82307f132da344081ac85018f417efffb522d4d9c522df9",
+      "hash": "02b5e2e60f351335e7f494d8e0125b8e9f20b2aab40ae0032b2adee33a9e2758",
       "title": "#9947 Allow long localized sales and purchase line type captions",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:25.311Z",
+      "at": "2026-12-15T00:56:38.748Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/sales",
-          "quote": "Sales and purchase document subforms no longer fail when a localized line type caption is longer than 20 characters"
+          "quote": "Sales and purchase document subforms no longer fail when a localized line type caption"
         },
         {
           "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "Sales and purchase document subforms no longer fail when a localized line type caption is longer than 20 characters"
+          "quote": "Added FormatTypeAsText() method returning Text[30] to sales, purchase, and standard line tables"
         }
       ]
     },
@@ -24063,14 +24149,14 @@
     "change/bcquality/253": {
       "kind": "change",
       "key": "change/bcquality/253",
-      "hash": "e61b5fa47896d0d12045e464e54414d2019e7adbf95855532142987898215711",
+      "hash": "fbf946839dc4c5610ce6e2d11b2213b23fd17b18b610029fa45b5d6cea1daca0",
       "title": "#253 knowledge(performance): add trigger-only fields to API pages with AddLoadFields",
       "source": "bcquality-prs",
-      "at": "2026-11-26T01:01:59.700Z",
+      "at": "2026-12-15T00:56:35.936Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "prevent JIT loading failures when accessing unbound fields in OnAfterGetRecord"
+          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "quote": "unbound fields in OnAfterGetRecord on API pages cause per-row JIT"
         }
       ]
     },
@@ -29276,6 +29362,24 @@
         }
       ]
     },
+    "post/dvlprlife-com/https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/": {
+      "kind": "post",
+      "key": "post/dvlprlife-com/https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/",
+      "hash": "d25f3799da555ddd9fca7c2242f933e6768bfad4a2ad82f2c2ec81e7a5a4232b",
+      "title": "December 2026 Cumulative Updates for Dynamics 365 Business Central",
+      "source": "dvlprlife-com",
+      "at": "2026-12-15T00:56:35.936Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
+          "quote": "version 29.2 (Wave 2 2026), 28.8 (Wave 1 2026), and 27.14"
+        },
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27",
+          "quote": "version 29.2 (Wave 2 2026), 28.8 (Wave 1 2026), and 27.14"
+        }
+      ]
+    },
     "post/freddysblog/https://freddysblog.com/2026/08/04/file-storage-in-fkh": {
       "kind": "post",
       "key": "post/freddysblog/https://freddysblog.com/2026/08/04/file-storage-in-fkh",
@@ -31587,6 +31691,24 @@
         ]
       }
     },
+    "post/katson-com/5556": {
+      "kind": "post",
+      "key": "post/katson-com/5556",
+      "hash": "11460e7b730c7b8fb253170784f16d2afc1c26296b1bae0888def4a7d19529d7",
+      "title": "Copilots & Agents for BC #3: The Agenda Won’t Build Itself",
+      "source": "katson-com",
+      "at": "2026-12-15T00:56:43.680Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "build four copilots in Business Central using the AI Development Toolkit"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Tool calling transforms AI from text generator into orchestrator by giving it AL code"
+        }
+      ]
+    },
     "post/kauffmann-nl/8332": {
       "kind": "post",
       "key": "post/kauffmann-nl/8332",
@@ -32486,18 +32608,18 @@
     "post/nataliekarolak-com/3653": {
       "kind": "post",
       "key": "post/nataliekarolak-com/3653",
-      "hash": "8507da6bf1aa32fa719e784613176140a5e9c915016558fe59ce354d33b20a7c",
+      "hash": "c4b661ce5060fb33d223d82f275c30514753ca4ea6c9744e171bfd441c1771c2",
       "title": "Docs: What’s new in BC 27 for developers",
       "source": "nataliekarolak-com",
-      "at": "2026-11-11T00:54:41.805Z",
+      "at": "2026-12-15T00:56:43.680Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language",
-          "quote": "introduces new AL methods, properties, and features for developers"
+          "topic": "topic/dev-itpro/development/the-al-programming-language",
+          "quote": "New AL methods for GUID creation, truncate operations, text manipulation"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
-          "quote": "Enhanced properties including MaskType for sensitive data masking"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
+          "quote": "improved Copilot integration; Summary system part customization for Copilot"
         }
       ]
     },
@@ -32562,18 +32684,18 @@
     "post/nataliekarolak-com/4179": {
       "kind": "post",
       "key": "post/nataliekarolak-com/4179",
-      "hash": "41859792343e7bbe84fdb20e697336c6bd50f44210e61ce86bc759e2fed3b48b",
+      "hash": "a1d07fb5462745d619ee2d6324737afb80cd3025fedb3c7abf984d9261f14a68",
       "title": "Docs: What’s new in BC 29 for developers and admins",
       "source": "nataliekarolak-com",
-      "at": "2026-10-25T18:22:33.521Z",
+      "at": "2026-12-15T00:56:43.680Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces",
-          "quote": "interface default implementations allow adding functionality to published interfaces"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
+          "quote": "reporting improvements with composite layouts and Word add-in support"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Composite Word layouts with header/footer and theme parts"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/interfaces",
+          "quote": "interface default implementations; Default interface methods allow adding functionality"
         }
       ]
     },
@@ -33189,22 +33311,18 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3697577773817687094": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3697577773817687094",
-      "hash": "3568b599018657cc604871d56e56dc0e89dfbf20995c04b7270f2159f0f41beb",
+      "hash": "d4ca6c7267852dfd4411a875335198a88e6a8bd0e8a1c7a13b819594f148e093",
       "title": "How to Migrate Business Central Table Fields from Integer to BigInteger.",
       "source": "sauravdhyani-com",
-      "at": "2026-10-18T00:54:20.876Z",
+      "at": "2026-12-15T00:56:43.680Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Business Central version 29 enables developers to migrate table fields from Integer to BigInteger"
+          "quote": "migrate table fields from Integer to BigInteger without data loss during upgrades"
         },
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "The compiler warns when a BigInteger field is narrowed to Integer"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
-          "quote": "In version 29, with runtime 18.0 or later, an existing Integer table field can be changed to BigInteger"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
+          "quote": "compiler warns when a BigInteger field is narrowed to Integer"
         }
       ]
     },
@@ -33302,11 +33420,16 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4656464818096012006": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4656464818096012006",
-      "hash": "0f97566f08abd436d91465905ceaab1d303ff9b80f8e7efae88a22ace45fc458",
+      "hash": "27512a2bd6737086dd7d0b2bf83cfd1415626d02ef11ad6bcb02bba6fbfe3b4d",
       "title": "AI-Part2: Setup-Vscode-al-copilot-business-central",
       "source": "sauravdhyani-com",
-      "at": "2026-10-07T00:19:52.527Z",
-      "matches": []
+      "at": "2026-12-15T00:56:43.680Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/get-started",
+          "quote": "Setting up Visual Studio Code, the AL Language extension, and GitHub Copilot"
+        }
+      ]
     },
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4662412510469862425": {
       "kind": "post",
@@ -33419,36 +33542,36 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5876765753602227342": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5876765753602227342",
-      "hash": "31834bf4e465fd2d9b304a67a37f11faad3fbaf2af3cacf4092f07ade42a4477",
+      "hash": "80d58bc08135462ce98a29717841b4e7f1fa031b57145021465f0433f94caeed",
       "title": "Business Central 29.0: Major Change to Table Extensions and SQL Storage.",
       "source": "sauravdhyani-com",
-      "at": "2026-10-08T01:51:13.448Z",
+      "at": "2026-12-15T00:56:46.621Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
-          "quote": "table extension fields are stored in the database"
+          "quote": "table extension fields are stored in the database, moving from a companion-table"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "cross-table indexes, can improve query performance"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "can improve query performance, and requires developers to avoid direct SQL"
         }
       ]
     },
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-6265805346314332006": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-6265805346314332006",
-      "hash": "bc99b4bc1bda9f5b6a564b7957047d3affb43ce69f4c0907293905906ac5012f",
+      "hash": "07c192a3cb51ca36161959e2964e46b49cf1b306b828ec0e899f58c8b8e15aa3",
       "title": "Business Central 29: How Many Fields Can a Table Really Have?",
       "source": "sauravdhyani-com",
-      "at": "2026-10-18T00:54:20.876Z",
+      "at": "2026-12-15T00:56:46.621Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "BC 29 changed table-extension storage from companion tables to a single database table"
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
+          "quote": "stores table-extension fields in the same database table as the base"
         },
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "The new BC 29 compiler warning signals when tables approach SQL extensibility limits"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "new BC 29 compiler warning signals when tables approach SQL extensibility"
         }
       ]
     },
@@ -33937,29 +34060,52 @@
     "post/stefanmaron-com/https://stefanmaron.com/posts/al-language-tests-executable-spec/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/al-language-tests-executable-spec/",
-      "hash": "8d5c64fe4d5949180d5b0a578d5f723785ed60146ce5cbc99600d93b9e3b94d6",
+      "hash": "253d7fa4bc1b988f7f49db118c483806e5a96074219e19979db18783f7b50990",
       "title": "AL Language Tests: An Executable Spec for How BC Actually Behaves",
       "source": "stefanmaron-com",
-      "at": "2026-10-07T00:19:57.882Z",
-      "matches": []
+      "at": "2026-12-15T00:56:46.621Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/the-al-programming-language",
+          "quote": "executable specification of AL language behavior by running tests"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-autonomous-agent-weekend/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-autonomous-agent-weekend/",
-      "hash": "ac3ed38509aeaf236d011307913fdbeab84b2fa7ec87b561f2aa1cd94149697d",
+      "hash": "a8a79082076a865d2e2cf88562bb7aebdf9d776b38e5a5a6bda83cebf078219a",
       "title": "AL Runner: A Weekend of Autonomous Agents, a Windows Cross-Check, and 59% of Microsoft's Tests Passing",
       "source": "stefanmaron-com",
-      "at": "2026-10-08T01:51:16.637Z",
-      "matches": []
+      "at": "2026-12-15T00:56:46.621Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "AL Runner shipped v2.11.0 after 351 merged PRs. The companion test"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Microsoft BaseApp tests now passes 59.2%, and a hang was traced"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-coverage-execute-and-a-guard-that-worked/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-coverage-execute-and-a-guard-that-worked/",
-      "hash": "a30a0b5915e81c4ddc3277e4cd644c84c7b3af397460b290968d17528b966632",
+      "hash": "a99ac156f350d0c0657e1f0a21d0198cfa8349e83d5a27227e45ec4c95e11335",
       "title": "AL Runner v2.2 and v2.3: Coverage, Quick Scripts, and a Watch Mode You Can Trust",
       "source": "stefanmaron-com",
-      "at": "2026-10-08T01:51:16.637Z",
-      "matches": []
+      "at": "2026-12-15T00:56:46.621Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "code coverage reporting, a quick-script execute command for testing snippets"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Watch mode now waits until file changes settle instead of a fixed"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/": {
       "kind": "post",
@@ -33991,20 +34137,34 @@
     "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-tests-against-cronus/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-tests-against-cronus/",
-      "hash": "bc9f5610ffe59921a33d6861ca8cf849cbbb95548c10d982d68ebf4eb0f4027e",
+      "hash": "2addd658b4d4416cee2bc003366e82c5098576839010799845f2ca5b8f8ca3f1",
       "title": "AL Runner: Testing Against Real Cronus Data, Debugging Restored, and Mutation-Ready Coverage",
       "source": "stefanmaron-com",
-      "at": "2026-10-08T01:51:16.637Z",
-      "matches": []
+      "at": "2026-12-15T00:56:46.621Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "testing against real Cronus data, debugging restored, and mutation-ready coverage"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "breakpoint debugging via a Debug Adapter Protocol server, per-test coverage for mutation"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-v2-emit-through-bc/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-v2-emit-through-bc/",
-      "hash": "e894c1647d50496b215dc4842578dd26021afbb48ca2cb368969cfbdc7816593",
+      "hash": "6b752bcc4847755a9b7db77f57d6cfc9f5de22d6b68d93e3d892480f7c01d60f",
       "title": "AL Runner v2: What Feedback Told Me v1 Was Missing",
       "source": "stefanmaron-com",
-      "at": "2026-10-07T00:19:57.882Z",
-      "matches": []
+      "at": "2026-12-15T00:56:47.034Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "enables integration testing against real Microsoft and third-party dependencies"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/bc-background-processing-make-it-feel-fast/": {
       "kind": "post",
@@ -34050,11 +34210,16 @@
     "post/stefanmaron-com/https://stefanmaron.com/posts/bc-linux-boot-time-and-al-go-fast-lane/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/bc-linux-boot-time-and-al-go-fast-lane/",
-      "hash": "c5678a63b9dda76c2e1a992908ec2a09ed3627f382fa58e1af3ff029d4a771f6",
+      "hash": "4e873165245b1247971e081c60d9a33a72d00001040c48a31517a46731ae0f53",
       "title": "BC on Linux: A Working Web Client, Faster Boots, Local Dev on Mac and Linux, and a Fast Lane in AL-Go",
       "source": "stefanmaron-com",
-      "at": "2026-10-08T01:51:16.637Z",
-      "matches": []
+      "at": "2026-12-15T00:56:47.034Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "Cold boot time reduced from 209 to 79 seconds"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/bcdb-read-business-central-backups-without-sql-server/": {
       "kind": "post",
@@ -34211,37 +34376,42 @@
     "post/stefanmaron-com/https://stefanmaron.com/posts/introducing-alcops/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/introducing-alcops/",
-      "hash": "11a37512a6fcf0e789bc7b7df1c8e8b482275d532d3326922457b05c65ba8838",
+      "hash": "be3a47fdcdf08d02549c764cfba6339b726c37afe1209bdd56ca681c88f0626f",
       "title": "Introducing ALCops — LinterCop's Next Chapter",
       "source": "stefanmaron-com",
-      "at": "2026-11-27T01:01:37.442Z",
-      "matches": []
+      "at": "2026-12-15T00:56:47.034Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "quote": "splits code analysis into six domain-specific analyzers"
+        }
+      ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-business-central/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-business-central/",
-      "hash": "af08d9ea7e279158dfd67b5cc7c8e6a69469f73f9bbd007202f6ad36a2422c86",
+      "hash": "9026090f68c3d3cd4f598a917a291dade2cf019768dd438d93a7fcdfc256cd53",
       "title": "Introducing the “No Shortcuts” Series: The 100% Correct Way to Develop for Business Central",
       "source": "stefanmaron-com",
-      "at": "2026-10-07T01:56:56.466Z",
+      "at": "2026-12-15T00:56:47.034Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
-          "quote": "Shortcuts in development create technical debt and upgrade problems tomorrow"
+          "quote": "best practices for Business Central AL development that prioritizes maintainability"
         }
       ]
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/",
-      "hash": "73e98ae4e0ccea95d5207a5ad1043634b567d4a5f5445ce6f4747182be5fe0c6",
+      "hash": "43b3cd7bc17d64da8eae0da3b9308f28a7853d5f5bc8673aa9e453acac1a8416",
       "title": "I Can Turn Off My Code. I Can't Turn Off Yours.",
       "source": "stefanmaron-com",
-      "at": "2026-10-08T01:51:16.056Z",
+      "at": "2026-12-15T00:56:47.034Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "developers set RunTrigger to false on Insert, Modify, or DeleteAll, they silently disable all subscribers"
+          "quote": "merging three Modify calls per line into one gave about 20% speedup"
         }
       ]
     },
@@ -34289,10 +34459,10 @@
     "post/stefanmaron-com/https://stefanmaron.com/posts/swappable-claude-profiles-container-mounting-part-3/": {
       "kind": "post",
       "key": "post/stefanmaron-com/https://stefanmaron.com/posts/swappable-claude-profiles-container-mounting-part-3/",
-      "hash": "a53aba80b51ec60ebd7e244d15564b26f8bd415f85b31c6f6d0cc0348b848ca5",
+      "hash": "b7eaed4bdac92f089e9292a98b5e0011a76943fa981f23e053490eee69aac03a",
       "title": "Swappable Claude Profiles: Per-Project Configs via Container Mounting (Part 3)",
       "source": "stefanmaron-com",
-      "at": "2026-10-07T00:19:54.545Z",
+      "at": "2026-12-15T00:56:47.034Z",
       "matches": []
     },
     "post/stefanmaron-com/https://stefanmaron.com/posts/turning-streams-into-blog-posts/": {
@@ -34625,14 +34795,18 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-37-inherent-permissions/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-37-inherent-permissions/",
-      "hash": "0f4e419ce824d0bc4639d72f27cc489ba592fb089cd1605d66d9f6a258896ff2",
+      "hash": "dee15baa0d48debfe8d57efc94ea27678296f77a3b0e7cf5f14ed7e2c0eb89d3",
       "title": "BC Friday Tips #37 Inherent Permissions",
       "source": "thatnavguy-com",
-      "at": "2026-10-07T01:56:57.948Z",
+      "at": "2026-12-15T00:56:43.784Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
           "quote": "Inherent Permissions in AL allow developers to grant temporary access"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "Improves security by granting access to code rather than to individual users"
         }
       ]
     },
@@ -35250,14 +35424,18 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-68-always-use-field-validation/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-68-always-use-field-validation/",
-      "hash": "66733242f68c742e6895d0e8332a9776e93291df0c6b15eb07a8a8c7834abaeb",
+      "hash": "b6b6ec46d1b4c3fff28630a18928ca0349533b707793e82ed0c44674f6358e9c",
       "title": "BC Friday Tips #68 Always Use Field Validation",
       "source": "thatnavguy-com",
-      "at": "2026-11-27T01:01:37.442Z",
+      "at": "2026-12-15T00:56:43.784Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
-          "quote": "Field validation in Business Central extensions ensures all business logic runs and prevents data corruption"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
+          "quote": "Field validation in Business Central extensions ensures all business logic runs"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extensibility/using-events",
+          "quote": "Other apps can subscribe to field validation events in the extension model"
         }
       ]
     },
@@ -35419,10 +35597,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-77-testfield-show-record-action/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-77-testfield-show-record-action/",
-      "hash": "32571bb667184a9a1779eff940d6736c55d32c553cd428d95083fbe7ce581912",
+      "hash": "069343e2dd96f3cd4d5d8c4cfa6a2ea77148f33422fd2999b8325dbd5700d4f2",
       "title": "BC Friday Tips #77 TestField Show Record Action",
       "source": "thatnavguy-com",
-      "at": "2026-10-07T00:19:57.821Z",
+      "at": "2026-12-15T00:56:43.784Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
@@ -35584,10 +35762,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-88-extract-apps-from-docker-container/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-88-extract-apps-from-docker-container/",
-      "hash": "5a33f15b15f778bca711d4f22514c11ec6d5f02dd4d9de855566b10daa1b138c",
+      "hash": "d5444c2dcd5432e9faf26273e0ce78b17c3d390b9a0414d850498aa9cc4aa661",
       "title": "BC Friday Tips #88 Extract Apps from a Docker Container",
       "source": "thatnavguy-com",
-      "at": "2026-11-15T00:44:59.131Z",
+      "at": "2026-12-15T00:56:43.784Z",
       "matches": []
     },
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-prices-incl-vat--prod-posting-group/": {
@@ -35648,22 +35826,18 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/introducing-bc-mission-control/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/introducing-bc-mission-control/",
-      "hash": "3c45444ad7e3d02c1590793973f745cfb9587b8407986a39d2c3377a00a1ed6e",
+      "hash": "02605e6428103ab70a2d27465223ba8ca84867aa79af8cf12ea1f515e569c7d3",
       "title": "Introducing BC Mission Control",
       "source": "thatnavguy-com",
-      "at": "2026-11-27T01:01:38.977Z",
+      "at": "2026-12-15T00:56:43.784Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/automation-api",
           "quote": "Uses Business Central Admin Center and Automation APIs for cloud management"
         },
         {
-          "topic": "topic/dev-itpro/administration/automation-api/extension",
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
           "quote": "extension deployment, and app updates"
-        },
-        {
-          "topic": "topic/dev-itpro/development/development-environment/other-tools",
-          "quote": "web app on your own computer and manages both cloud environments and local Docker"
         }
       ]
     },
@@ -36858,14 +37032,18 @@
     "post/thinkaboutit-be/7846": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7846",
-      "hash": "023615f786a3ac6ba931aefa74a57ef9f9312a7fddee8cac5e048c190c38e25f",
+      "hash": "221c28f5f79407ab6a3b45b4ef662a36813449a74765d7478b0c43750880b115",
       "title": "Quick Tip: CalcFields vs SetAutoCalcFields in AL",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T00:19:58.536Z",
+      "at": "2026-12-15T00:56:43.784Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/flowfields-and-flowfilters",
-          "quote": "FlowFields in Business Central are not stored in the database and must be calculated explicitly"
+          "quote": "FlowFields in Business Central are not stored in the database and must be calculated"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "SetAutoCalcFields is scoped to the record variable, not the table"
         }
       ]
     },
@@ -37710,10 +37888,10 @@
     "post/tine-staric-net/https://tine.staric.net/blog/2026/harness-telemetry/": {
       "kind": "post",
       "key": "post/tine-staric-net/https://tine.staric.net/blog/2026/harness-telemetry/",
-      "hash": "c715ae1bfc5036ecda8bfeb5ddce7bdc2e136ffc0d25917df8227f4ea8414c4a",
+      "hash": "453a5604e554600492b9528cef30ccf0001a4c1610fcbdb6208565d946a08743",
       "title": "\"Dev X used 2k tokens with Opus\" is not telemetry",
       "source": "tine-staric-net",
-      "at": "2026-11-27T01:01:38.977Z",
+      "at": "2026-12-15T00:56:43.662Z",
       "matches": []
     },
     "post/tine-staric-net/https://tine.staric.net/blog/2026/outvoted/": {
@@ -38178,40 +38356,23 @@
     "post/vondervoort-be/130": {
       "kind": "post",
       "key": "post/vondervoort-be/130",
-      "hash": "80f191b9b56f9b87ff4d9398abbb0c80b4518599fe1932b90d9e43bb607bb7cc",
+      "hash": "f5c99748317cab4ab76e705e1d381d622bb8927d7855627178484288f986d809",
       "title": "ALCops: The Next Chapter of LinterCop",
       "source": "vondervoort-be",
-      "at": "2026-10-07T01:11:32.175Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "code analyzer collection for AL that succeeds LinterCop"
-        },
-        {
-          "topic": "topic/dev-itpro/development/get-started/altool",
-          "quote": "provides VS Code extension and AL-Go support for daily AL development"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "AI agent integration (Claude Code, GitHub Copilot), and potential MCP integration"
-        }
-      ]
+      "at": "2026-12-15T00:56:43.662Z",
+      "matches": []
     },
     "post/vondervoort-be/147": {
       "kind": "post",
       "key": "post/vondervoort-be/147",
-      "hash": "99d92e66e963843b275bba53e932b5be1c20b266bd94d60884bdd5a3071b30b3",
+      "hash": "de942227a212ff93edbf11a51b22b03c16084c6ca7f1e80d97a8809935af418a",
       "title": "ALCops: The Story So Far",
       "source": "vondervoort-be",
-      "at": "2026-10-07T00:20:03.809Z",
+      "at": "2026-12-15T00:56:43.662Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "ALCops is a community-driven collection of code analyzers for AL"
-        },
-        {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "ALCops now integrates with AI assistants like Claude, Codex, and Cursor via an MCP server"
+          "quote": "AI assistants like Claude, Codex, and Cursor via an MCP server"
         }
       ]
     },
@@ -38241,11 +38402,16 @@
     "post/vondervoort-be/37": {
       "kind": "post",
       "key": "post/vondervoort-be/37",
-      "hash": "9ff392ac2a7f55ada8c7ca8306f866daa7ec7523af6099b6170062a4de85ccf4",
+      "hash": "8af374c63aa631cd30002bdb86b68e7b6f70a029d7e94195ea9afcd2ec9babda",
       "title": "Directions EMEA 2025",
       "source": "vondervoort-be",
-      "at": "2026-10-08T06:23:28.636Z",
-      "matches": []
+      "at": "2026-12-15T00:56:43.662Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "implementing AI agents in Business Central"
+        }
+      ]
     },
     "post/vondervoort-be/67": {
       "kind": "post",
@@ -38399,18 +38565,14 @@
     "post/waldo-be/318335": {
       "kind": "post",
       "key": "post/waldo-be/318335",
-      "hash": "e08fafce82b87d1358dea34ae7fc80a99d59a27e81e84a42b21130c459db0f5f",
+      "hash": "e0059154d7ccac6c73883a94dee072ffb99e4002b1098fa5e256c31e4f2ae35a",
       "title": "Troubleshooting Series – Ep4 – Event Recorder",
       "source": "waldo-be",
-      "at": "2026-10-07T00:20:03.809Z",
+      "at": "2026-12-15T00:56:43.662Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-guides-tsgs",
-          "quote": "The Event Recorder is a Business Central troubleshooting tool that captures all events during a specific process"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
-          "quote": "Event Recorder captures events in order of execution with event type classification"
+          "topic": "topic/dev-itpro/development/development-environment/code-analysis",
+          "quote": "Event Recorder captures events in order of execution"
         }
       ]
     },
@@ -38682,18 +38844,14 @@
     "post/waldo-be/318755": {
       "kind": "post",
       "key": "post/waldo-be/318755",
-      "hash": "62d8c4b8300aea409241cba88258a06270a8d435b9f39b43f332bfe5dd6f8840",
+      "hash": "67865059eef8f565489f49f3eed84921d7e8694c7281651cd65e244cc65644b9",
       "title": "Agent Maron & waldo: Mission AL Runner",
       "source": "waldo-be",
-      "at": "2026-11-13T00:57:23.118Z",
+      "at": "2026-12-15T00:56:43.662Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "AL code tests outside Business Central using Rust and an in-memory database"
-        },
-        {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "Two AI agents coordinated continuously over one week"
+          "quote": "two AI agents coordinated continuously over one week"
         }
       ]
     },
@@ -39092,10 +39250,10 @@
     "post/yzhums-com/40193": {
       "kind": "post",
       "key": "post/yzhums-com/40193",
-      "hash": "e34f4d073aa0e278a827a6a67841afb86944ce5576db9b47c1bc57f3beac070b",
+      "hash": "a91d495f4580324a4d7981bad5c0de708521ac83159c0507031ec10eb11d575f",
       "title": "Dynamics 365 Business Central: Version Data Type (Major.Minor.Build.Revision)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:18.963Z",
+      "at": "2026-12-15T00:56:45.894Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
@@ -39106,18 +39264,18 @@
     "post/yzhums-com/41471": {
       "kind": "post",
       "key": "post/yzhums-com/41471",
-      "hash": "6e8418b7aba2d775c3709b0e15f8913d55752e898ab048029e6d8e91f2bc1653",
+      "hash": "c7a4cdc68acd9159b7c25f09087b89dd1a9e48ab0eafe2f09fad723588d00361",
       "title": "Dynamics 365 Business Central: How to check whether the current page/report is standard or customized",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:54.804Z",
+      "at": "2026-12-15T00:56:45.894Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler",
-          "quote": "The AL profiler lists active apps and the call tree"
+          "quote": "The AL profiler (VS Code since BC19, in-client since BC20) lists active apps"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "Page Inspection shows page and report IDs"
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
+          "quote": "Page Inspection (Ctrl+Alt+F1) shows page and report IDs, and its Extensions tab lists extensions"
         }
       ]
     },
@@ -39211,18 +39369,18 @@
     "post/yzhums-com/56521": {
       "kind": "post",
       "key": "post/yzhums-com/56521",
-      "hash": "88ce1ef86e4f82f4f803f56ad07b8c8b1e653070aed24ce6fc6316a71bc3a6ae",
+      "hash": "361e3d63038239d9e654db4bfcace6546141f04816b4b0573cb5589ae448456d",
       "title": "Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:54.804Z",
+      "at": "2026-12-15T00:56:45.894Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/actions",
-          "quote": "hide or disable the New, Edit and Delete actions"
+          "quote": "Setting InsertAllowed, ModifyAllowed and DeleteAllowed to false removes the actions"
         },
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "using permission sets to exclude Insert, Modify, and Delete permissions"
+          "quote": "New, Edit (Edit List) and Delete are not defined in AL code; they map to Insert, Modify and Delete permissions"
         }
       ]
     },
@@ -39270,32 +39428,32 @@
     "post/yzhums-com/61561": {
       "kind": "post",
       "key": "post/yzhums-com/61561",
-      "hash": "533910f872bc5d8168f2db608f43222d0f4d5396198342a603185d6fc63a92b9",
+      "hash": "94651a9c71bc096fb0e6697348a218de46260dd0b70e9be3f8a37440b5bdde72",
       "title": "Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:54.804Z",
+      "at": "2026-12-15T00:56:45.894Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/flowfields-and-flowfilters",
-          "quote": "FlowFields defined with CalcFormula show totals"
+          "quote": "FlowFields defined with CalcFormula show totals on pages without extra code"
         },
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "each approach has different use cases and performance characteristics"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
+          "quote": "CalcSums totals a field using current filters, is fastest with matching SumIndexFields keys"
         }
       ]
     },
     "post/yzhums-com/61818": {
       "kind": "post",
       "key": "post/yzhums-com/61818",
-      "hash": "9d02bc3b9ad90dd2038fd61c1adc5b8aea93715e18a3fec111c0938ad9327c6e",
+      "hash": "d7182e60036bf346f06ce2ff5e8f2b13c8882031674cf98b08538cadbc59b736",
       "title": "Dynamics 365 Business Central: How to substitute a page for another page via AL",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:20.524Z",
+      "at": "2026-12-15T00:56:45.894Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
-          "quote": "Page substitution in Dynamics 365 Business Central allows developers to redirect"
+          "quote": "Page substitution in Dynamics 365 Business Central allows developers to redirect users to a different page"
         }
       ]
     },
@@ -39438,13 +39596,13 @@
     "post/yzhums-com/63320": {
       "kind": "post",
       "key": "post/yzhums-com/63320",
-      "hash": "e10d8920c880e840a28675a65870160016a914e6e0cb5966e05f7587e3211417",
+      "hash": "23ca9d5ecb8bdb57425553097d928333eb189479c211cd446081bc77c2aaaa22",
       "title": "Business Central 2025 wave 1 (BC26.2): Implicit conversion between Record and RecordRef",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:19.271Z",
+      "at": "2026-12-15T00:56:45.894Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
           "quote": "Record variables can now be directly assigned to RecordRef with implicit conversion"
         }
       ]
@@ -39488,18 +39646,18 @@
     "post/yzhums-com/63644": {
       "kind": "post",
       "key": "post/yzhums-com/63644",
-      "hash": "bd6456dccce2f10bcddbe1358b1b46b34fdb6c70afadbbf995f82acc0d771383",
+      "hash": "23b8e4835b55536f497fbeab808e8fa9e346454e2af6a233d82506c335425e78",
       "title": "Dynamics 365 Business Central: How to show a warning about low inventory on a sales document (Prohibit users from adding sales lines with low inventory)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.173Z",
+      "at": "2026-12-15T00:56:37.192Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/sales",
-          "quote": "show a warning about low inventory on a sales document when sales document quantities exceed inventory levels"
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "show a warning about low inventory on a sales document"
         },
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Prohibit users from adding sales lines with low inventory by subscribing to the OnShowWarningOnAfterCalculate event"
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "Prohibit users from adding sales lines with low inventory"
         }
       ]
     },
@@ -39569,16 +39727,11 @@
     "post/yzhums-com/63736": {
       "kind": "post",
       "key": "post/yzhums-com/63736",
-      "hash": "4e54344585508975c7bbabb1ed3c51fbdfe2e414dd358bade7520e9f02c44d4d",
+      "hash": "c5dd1c7c02a97e3a35733a7bf1df565c108185a2076683f92f3964583c424ab4",
       "title": "Dynamics 365 Business Central Blog Series: FlowFields",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.125Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/flowfields-and-flowfilters",
-          "quote": "FlowFields support sum, average, exist, count, min, max and lookup calculations"
-        }
-      ]
+      "at": "2026-12-15T00:56:49.069Z",
+      "matches": []
     },
     "post/yzhums-com/63749": {
       "kind": "post",
@@ -39821,10 +39974,10 @@
     "post/yzhums-com/64010": {
       "kind": "post",
       "key": "post/yzhums-com/64010",
-      "hash": "038bf7211c5b0c262c5963a87a3e41253e948b24df69e79c91483bb7e358e4b8",
+      "hash": "44d206ec6c0e4dd0f844b2b419cda6b237d1ca9860a12170ba46db9c1675d5f4",
       "title": "Business Central 2025 wave 2 (BC27): New Business Central Themes for Visual Studio Code (Light or Dark)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.125Z",
+      "at": "2026-12-15T00:56:49.069Z",
       "matches": []
     },
     "post/yzhums-com/64042": {
@@ -39879,28 +40032,28 @@
     "post/yzhums-com/64148": {
       "kind": "post",
       "key": "post/yzhums-com/64148",
-      "hash": "520530c66b5f8e97e73c275d9fcc03f662c68bf44ffa8ea240e315e5f60098b0",
+      "hash": "ba00dc317080577ec6652ca7e8967f5036f677c9dbb8daadd0d1e7737666fb6c",
       "title": "How to connect to Dynamics 365 Business Central On-Premises in VS Code (Use the On-Premises version for customization)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.125Z",
+      "at": "2026-12-15T00:56:49.069Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/development-environment",
-          "quote": "configure VS Code to connect to a Business Central On-Premises environment for AL development"
+          "topic": "topic/dev-itpro/development/development-environment/configure-the-development-environment",
+          "quote": "configure VS Code to connect to a Business Central On-Premises environment"
         }
       ]
     },
     "post/yzhums-com/64155": {
       "kind": "post",
       "key": "post/yzhums-com/64155",
-      "hash": "c6e74ffb075b08243d1c2dc8bed722736dbb1716ac4fd69d96d67d31a264c018",
+      "hash": "364ff96e96c3045e1f8c0bc6dab87679e39fd6fa7bc885102704c9ae6458eae8",
       "title": "Dynamics 365 Business Central: Overview of all available action (button) icons/images",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:20.813Z",
+      "at": "2026-12-15T00:56:49.069Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/actions",
-          "quote": "Icons are added to actions using the Image property in AL code"
+          "quote": "action button icons from the Dynamics 365 Business Central Action icon library"
         }
       ]
     },
@@ -39934,14 +40087,14 @@
     "post/yzhums-com/64277": {
       "kind": "post",
       "key": "post/yzhums-com/64277",
-      "hash": "596d600886ad9237688006f76d298f1966f04ac357fcd75e6bc3b4470f7b97e1",
+      "hash": "0a2a49641e8470b07181944e61a201301404ae280f940fa31fbee7d496841c96",
       "title": "Business Central 2025 wave 1 (BC26): Edit price lists in Excel (New sales pricing experience)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.173Z",
+      "at": "2026-12-15T00:56:37.192Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/sales",
-          "quote": "edit sales price lists directly in Excel using the Edit in Excel action"
+          "quote": "Edit in Excel action now available on Sales Price List page"
         }
       ]
     },
@@ -40066,14 +40219,14 @@
     "post/yzhums-com/64898": {
       "kind": "post",
       "key": "post/yzhums-com/64898",
-      "hash": "a29ea2f59d5be37a04f0a3eb5facba8a81e4e6b62fa9228bc96b9c1b3de95a00",
+      "hash": "b4346fb1d4ecd509a258b0ef5deae8aa1dd05c5c29e6edc430f1c89302e7f78e",
       "title": "Dynamics 365 Business Central: How to insert a record with a specified SystemId in AL",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:42.342Z",
+      "at": "2026-12-15T00:56:49.069Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "insert a record with a specified SystemId in AL using the Insert(Boolean, Boolean) method"
+          "quote": "insert a record with a specified SystemId in AL using the Insert method"
         }
       ]
     },
@@ -40094,11 +40247,16 @@
     "post/yzhums-com/64942": {
       "kind": "post",
       "key": "post/yzhums-com/64942",
-      "hash": "7ed06cc20d7a647cb4bbe7ff52dd9b61c2e72dfde4099c98e23d71e4d97e11aa",
+      "hash": "a60d64c1394b9f7d26116a9c2313a7ee331fc2b876119512c8b1260708b642aa",
       "title": "Dynamics 365 Business Central: How to set a condition on a breakpoint in debugging (Conditional breakpoints)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.110Z",
-      "matches": []
+      "at": "2026-12-15T00:56:49.069Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-al",
+          "quote": "Conditional breakpoints allow developers to pause code execution only when specified"
+        }
+      ]
     },
     "post/yzhums-com/64982": {
       "kind": "post",
@@ -40148,10 +40306,10 @@
     "post/yzhums-com/65156": {
       "kind": "post",
       "key": "post/yzhums-com/65156",
-      "hash": "712ca58d3e8a8b3d6db065af794bf7244f40526e3a731128506e89f488aa007a",
+      "hash": "46ce52650ee46db80a43e539c530519339cb9e4d089b9f32edff31460510a09f",
       "title": "Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:19.913Z",
+      "at": "2026-12-15T00:56:50.598Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/flowfields-and-flowfilters",
@@ -40159,7 +40317,7 @@
         },
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "BlankZero property set to true hides zero values and displays them"
+          "quote": "BlankZero property set to true hides zero values and displays them as blank or dash"
         }
       ]
     },
@@ -40189,48 +40347,39 @@
     "post/yzhums-com/65320": {
       "kind": "post",
       "key": "post/yzhums-com/65320",
-      "hash": "1dc39bd405457bbe23eaece57e536f5e852834a0a8957b8be29bbe1502970f30",
+      "hash": "803863cb09287a93d160b4e6621d6d6ffca23a8558eabb7cf3a3f443cf8b2bd0",
       "title": "Dynamics 365 Business Central: About the size of the value displayed on the card/document page (textbox too small to read?)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.110Z",
+      "at": "2026-12-15T00:56:50.598Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "developers can use the MultiLine property, Rich Text feature, FactBox components, or action-triggered dialogs"
+          "quote": "Text fields in Business Central support up to 2048 characters but may appear truncated on small textbox areas"
         }
       ]
     },
     "post/yzhums-com/65326": {
       "kind": "post",
       "key": "post/yzhums-com/65326",
-      "hash": "48449cb68de280af0325fb7b1dc134573914ae91b2c9c838dea208026b411a2c",
+      "hash": "30eae4ab3e80a9dd0dee56366f226c950d4e3f6afaf286b35e4545e20f43e76f",
       "title": "Dynamics 365 Business Central: How to bulk import marketing text to items – Customization",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.173Z",
+      "at": "2026-12-15T00:56:37.192Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/sales",
-          "quote": "bulk import marketing text for items in Business Central using a custom XMLPORT and CSV file"
-        },
-        {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/importing-and-exporting-data",
-          "quote": "Custom AL code using XMLPORT with CSV format allows bulk import while handling large text values"
+          "quote": "bulk import while handling large text values stored as Blob fields"
         }
       ]
     },
     "post/yzhums-com/65391": {
       "kind": "post",
       "key": "post/yzhums-com/65391",
-      "hash": "0296a808c7a75ce03fb5b4a9c1affcc4770156abb1be12b71569e5abe8d65fe1",
+      "hash": "796b88486730c71df2b7fbd3001a75690be13c0943c9637c16e9894de2ef2d86",
       "title": "Dynamics 365 Business Central: How to set Allow HttpClient Requests for multiple extensions (selected extensions) at the same time",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:42.342Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
-          "quote": "Allow HttpClient Requests must be enabled per extension to allow outbound HTTP calls from AL code"
-        }
-      ]
+      "at": "2026-12-15T00:56:50.598Z",
+      "matches": []
     },
     "post/yzhums-com/65426": {
       "kind": "post",
@@ -40290,14 +40439,18 @@
     "post/yzhums-com/65533": {
       "kind": "post",
       "key": "post/yzhums-com/65533",
-      "hash": "0fcf35290e422b39f4b3ead7425bd286d3f47d8734ed5a66d807ec0229cbf240",
+      "hash": "123a8a72fb99a5e79e987883944c70f4fcc84500a3f8bd9f991cc91d4f8fa57f",
       "title": "Dynamics 365 Business Central: Automatically enable Allow HttpClient Requests after custom extension/app installation",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:42.342Z",
+      "at": "2026-12-15T00:56:50.598Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "automatically enable the Allow HttpClient Requests setting for custom extensions during installation"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
+          "quote": "Apps calling external services through HttpClient need Allow HttpClient Requests enabled in Extension Settings"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "an install codeunit can read the current module info and set the flag on install"
         }
       ]
     },
@@ -40322,10 +40475,10 @@
     "post/yzhums-com/65578": {
       "kind": "post",
       "key": "post/yzhums-com/65578",
-      "hash": "f75adcc0f3a78e57809e53139a6c91e069cdb900aceeda4eafa0222a7878db52",
+      "hash": "492bbf5b7d2c03463a379d9a98bb45d0137711ddb3815a839bfda2eb7185329e",
       "title": "Dynamics 365 Business Central: How to quickly remove white-space characters from the current Text/String (leading, trailing and all) in AL",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.122Z",
+      "at": "2026-12-15T00:56:50.598Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements",
@@ -40387,14 +40540,14 @@
     "post/yzhums-com/65762": {
       "kind": "post",
       "key": "post/yzhums-com/65762",
-      "hash": "756424efda01730d354ce864a601929af038a55ca00155a36ec76c2ece997085",
+      "hash": "06956f29b64d3ecb8196cbe5d29bd17e8bb53a9c99500d8b5f4276c4574a4fbd",
       "title": "Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.122Z",
+      "at": "2026-12-15T00:56:50.598Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
-          "quote": "use the Record.WritePermission() method in AL to check whether a user has write permissions"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "Record.WritePermission() method in AL to check whether a user has write permissions"
         }
       ]
     },
@@ -40505,14 +40658,14 @@
     "post/yzhums-com/66037": {
       "kind": "post",
       "key": "post/yzhums-com/66037",
-      "hash": "ddc150c798b54753bed902b14a4784cd36a9ef398844f0a36b875af67530e9c6",
+      "hash": "ae6202fef1eeb69c1ee29f3058d04f5a2784d703582517816f98721be928cb44",
       "title": "Dynamics 365 Business Central: Can we edit data directly in FactBox?",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.110Z",
+      "at": "2026-12-15T00:56:50.313Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "FactBoxes are read-only display areas on the right side of pages that show related information"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
+          "quote": "FactBoxes cannot be directly edited as they are display-only areas"
         }
       ]
     },
@@ -40601,10 +40754,10 @@
     "post/yzhums-com/66410": {
       "kind": "post",
       "key": "post/yzhums-com/66410",
-      "hash": "cc9d81ad0e84eead4787718c159b1617331cd59455beac19b778857509be35a1",
+      "hash": "50b373dd8a2c1ae30fa22c55b6d5f5ea0da49c5e0999e7980fc2ba00c5a60439",
       "title": "How to open another page instead of Role Center when launching Business Central (Automatically skip the Role Center page)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.175Z",
+      "at": "2026-12-15T00:56:37.192Z",
       "matches": []
     },
     "post/yzhums-com/66461": {
@@ -40651,14 +40804,18 @@
     "post/yzhums-com/66542": {
       "kind": "post",
       "key": "post/yzhums-com/66542",
-      "hash": "1100a7abe65d0ab182f20b5fe9e6b6f1ea826afa6dfc6b153bcd506042f86d79",
+      "hash": "c4c7c95fc1e43c79a7cae371ef54e93cae89e0c284db78b6ea6a31323ae6f2ba",
       "title": "Dynamics 365 Business Central: What does the category (Lists, Tasks, Administration, Archive……) mean when searching from Tell Me? (Usage Category)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.567Z",
+      "at": "2026-12-15T00:56:50.313Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "UsageCategory property in AL determines how pages appear"
+          "quote": "UsageCategory property in AL determines how pages, reports, and queries appear"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
+          "quote": "reports and queries appear when users search via Tell Me in Business Central"
         }
       ]
     },
@@ -40693,10 +40850,10 @@
     "post/yzhums-com/66721": {
       "kind": "post",
       "key": "post/yzhums-com/66721",
-      "hash": "093d75f0b7037f54d23ab49013a7062cb0d91350a46c537e8902b6f170d2febe",
+      "hash": "21ef4a188c70261dc48f52aa4e3a204fa33ede4e58ad7e6e5d5b581ec41a42c2",
       "title": "Dynamics 365 Business Central: How to quickly clear/remove all breakpoints in VS Code",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:25.111Z",
+      "at": "2026-12-15T00:56:50.313Z",
       "matches": []
     },
     "post/yzhums-com/67024": {
@@ -40840,18 +40997,18 @@
     "post/yzhums-com/67343": {
       "kind": "post",
       "key": "post/yzhums-com/67343",
-      "hash": "7027216cf77fe5326876228b7b585d7e2ce44de935bd88d693fbbd1f68980afc",
+      "hash": "e0b4c4c1548d835b5f9e077c53533697fe7f29d24c6be703bdf564feb1845ac1",
       "title": "Business Central 2025 wave 2 (BC27): Truncating table data with new AL method (procedure Truncate)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.567Z",
+      "at": "2026-12-15T00:56:50.313Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "Rec.Truncate AL method for efficiently deleting large volumes"
+          "quote": "new Rec.Truncate AL method for efficiently deleting large volumes of table data"
         },
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "deletes all records in the current filter range far faster"
+          "quote": "improves performance over row-by-row DeleteAll operations by locking the table"
         }
       ]
     },
@@ -40890,10 +41047,10 @@
     "post/yzhums-com/67446": {
       "kind": "post",
       "key": "post/yzhums-com/67446",
-      "hash": "517c594cf6e6d2bc0f12a522bef99ce2b91a30d2acc3cf96f558a07be300d666",
+      "hash": "16624d54a23c82c437d4ccbc06ecd1dc7ea224063c7b11f2a496d29c1f650780",
       "title": "Business Central 2025 wave 2 (BC27): Cancel build and publish from Visual Studio Code",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:25.347Z",
+      "at": "2026-12-15T00:56:50.313Z",
       "matches": []
     },
     "post/yzhums-com/67462": {
@@ -41028,14 +41185,14 @@
     "post/yzhums-com/67623": {
       "kind": "post",
       "key": "post/yzhums-com/67623",
-      "hash": "b3b1e19f2c5713bf44f2b2fbffe6196edd73e09f231ae89a0b0c9675dc861a15",
+      "hash": "e6ebfe7794efcd5b1a4406e97926986fff12045137c3f74564d05aa810bbeac2",
       "title": "Business Central 2025 wave 2 (BC27): RecordRef – Get/Search field by name (New overloads)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:25.347Z",
+      "at": "2026-12-15T00:56:50.313Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
-          "quote": "new overloads to RecordRef Field and FieldExist methods"
+          "quote": "new overloads to RecordRef Field and FieldExist methods that enable searching"
         }
       ]
     },
@@ -41079,14 +41236,14 @@
     "post/yzhums-com/67705": {
       "kind": "post",
       "key": "post/yzhums-com/67705",
-      "hash": "9e2457a499a35d29509b8e09e9f1b8796c3d173e938d29bf4c6bb787d4df65cb",
+      "hash": "cbbce0b4b377dbf0da899393d1d3ff2e2448fb481d2d6d2ca8e64b7eb9c24831",
       "title": "Business Central 2025 wave 2 (BC27): Record and edit easier with enhanced page scripting tool",
       "source": "yzhums-com",
-      "at": "2026-10-28T10:50:07.106Z",
+      "at": "2026-12-15T00:56:52.280Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/testing",
-          "quote": "page scripting tool, including improved script recording and editing"
+          "quote": "page scripting tool, including improved script recording and editing capabilities"
         }
       ]
     },
@@ -41188,14 +41345,18 @@
     "post/yzhums-com/67858": {
       "kind": "post",
       "key": "post/yzhums-com/67858",
-      "hash": "ed0f1e719cd3331113675fc3cfaec69dcaed551c260a414b8cbc00611383a8c5",
+      "hash": "912dd80d0149984f367d2c162f311f98e8cc77225c652629bd1169c5eb221825",
       "title": "Business Central 2025 wave 2 (BC27): Add LockTimeoutDuration allow increasing/lowering lock timeout instead of only disabling/enabling it (New Database.LockTimeoutDuration Method)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:54.494Z",
+      "at": "2026-12-15T00:56:52.280Z",
       "matches": [
         {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
+          "quote": "Database.LockTimeoutDuration method. It gets or sets the lock timeout"
+        },
+        {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "developers can raise or lower the timeout instead of only switching it on"
+          "quote": "developers can raise or lower the timeout instead of only switching it on or off"
         }
       ]
     },
@@ -41225,13 +41386,13 @@
     "post/yzhums-com/67949": {
       "kind": "post",
       "key": "post/yzhums-com/67949",
-      "hash": "e76ffa72c60a94064d43025ed582818b1a80b3d3adeb0815cfa2da3e050e3d07",
+      "hash": "8f15861251852b852407f5683115a726a9fd8dd226f15ad615b8011ed1cf45fe",
       "title": "Business Central 2025 wave 2 (BC27): Editable fields in page customizations",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:54.494Z",
+      "at": "2026-12-15T00:56:52.280Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
           "quote": "page fields defined in page customizations can be made editable"
         }
       ]
@@ -41308,56 +41469,56 @@
     "post/yzhums-com/68077": {
       "kind": "post",
       "key": "post/yzhums-com/68077",
-      "hash": "b2255965ef9dfe1a662f80ddc263364e4e67c45cb55e6df2a862aff663bc73e2",
+      "hash": "ca773d609e8401c53c1fed2764e8bba56f4c221f70f1b5eb362cfdac4e089b44",
       "title": "Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.323Z",
+      "at": "2026-12-15T00:56:52.280Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-          "quote": "Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs"
+          "quote": "ExtendedDataType value called Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs to be displayed"
         }
       ]
     },
     "post/yzhums-com/68082": {
       "kind": "post",
       "key": "post/yzhums-com/68082",
-      "hash": "6559f97d90bffea4401a512b85bdb8d6cb3332a12ffd77ddb716fdd2881c75f4",
+      "hash": "301dffd5beae60d30633c6d8774411d9cabcb2446e4dcc506e0ea3ef6497a39a",
       "title": "Business Central 2025 wave 2 (BC27): TextConst Data Type now have manipulation methods (Contains, ToUpper, Replace, etc.)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.323Z",
+      "at": "2026-12-15T00:56:52.280Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements",
-          "quote": "TextConst data type now supports 20+ string manipulation methods"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
+          "quote": "TextConst data type now supports 20+ string manipulation methods for operations on text constants"
         }
       ]
     },
     "post/yzhums-com/68087": {
       "kind": "post",
       "key": "post/yzhums-com/68087",
-      "hash": "29ba264f28dcd707a7ed96144fd99add44fdf91efa00698b5dc9b71e0869b60d",
+      "hash": "8d34ac2f158c947a9ebf61d40f0b46188721170086931b4f6ff330ecc6bd90b1",
       "title": "Business Central 2025 wave 2 (BC27): New field “AL Namespace” has been added to object metadata record (AllObj, AllObjWithCaption, Page Metadata, Report Metadata, and Codeunit Metadata)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:54.494Z",
+      "at": "2026-12-15T00:56:52.280Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/namespaces-in-al",
-          "quote": "new AL Namespace field in object metadata tables"
+          "quote": "new AL Namespace field in object metadata tables enabling developers to discover and filter namespace information"
         }
       ]
     },
     "post/yzhums-com/68174": {
       "kind": "post",
       "key": "post/yzhums-com/68174",
-      "hash": "84aed9facccf044614e0383ac58f21a621cedbe83df4280c620c68fb3e041641",
+      "hash": "530b813e9a8a0da3fe64ad678f42f9b480139fbba70ffd1f42823588ffa0d7c1",
       "title": "Business Central 2025 wave 2 (BC27): App version in “Copy error details”/”Share details via”",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.323Z",
+      "at": "2026-12-15T00:56:53.788Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "Error dialogs now display the extension version number alongside extension name"
+          "topic": "topic/dev-itpro/development/troubleshooting",
+          "quote": "extension version numbers in error details when users copy or share"
         }
       ]
     },
@@ -41500,14 +41661,18 @@
     "post/yzhums-com/68433": {
       "kind": "post",
       "key": "post/yzhums-com/68433",
-      "hash": "6e68daa71d4442cecad2e29f93f073272a6665ca25029dff48aa87a9aa602923",
+      "hash": "f1fd62ef2d2b997354393c706253a44048b5ae4c116fbea06b125741c40a15c0",
       "title": "Business Central 2025 wave 2 (BC27): Create a new sequential unique GUID (Guid.CreateSequentialGuid Method)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.323Z",
+      "at": "2026-12-15T00:56:53.788Z",
       "matches": [
         {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/data-types",
+          "quote": "Guid.CreateSequentialGuid method which generates sequential unique GUIDs"
+        },
+        {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Sequential GUIDs perform better when used as table keys due to partial sequencing"
+          "quote": "Sequential GUIDs perform better when used as table keys"
         }
       ]
     },
@@ -41688,18 +41853,18 @@
     "post/yzhums-com/68765": {
       "kind": "post",
       "key": "post/yzhums-com/68765",
-      "hash": "0966df8884ab3da67d88748ce94a62211c54c017e01844b93d6a0bb3b179ed1c",
+      "hash": "203e835e6027b1dffa27a93bf646f088900c1ad67c80fe75278b3246be0a5226",
       "title": "Dynamics 365 Business Central Blog Series: Performance Profiler",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.217Z",
+      "at": "2026-12-15T00:56:53.788Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler",
-          "quote": "performance profiling tools in Dynamics 365 Business Central across multiple releases"
+          "quote": "snapshot debugger in BC19 through in-client profiling enhancements"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
-          "quote": "SessionInformation data type in BC26 allows developers to retrieve the current callstack programmatically"
+          "topic": "topic/dev-itpro/performance",
+          "quote": "Profiler Schedules in BC25 enable easier setup of in-client performance profiling"
         }
       ]
     },
@@ -41743,14 +41908,14 @@
     "post/yzhums-com/68854": {
       "kind": "post",
       "key": "post/yzhums-com/68854",
-      "hash": "13d120312bd9eff17ad83f45667ab72b43c2076738774c83b89901bd5f14e967",
+      "hash": "2e86c73460420be90b05841e0b9edaee0d9ef0bcff109dcbfc52fcea8b8537f5",
       "title": "Dynamics 365 Business Central Blog Series: Debugging in AL",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.105Z",
+      "at": "2026-12-15T00:56:53.788Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-al",
-          "quote": "AL debugging techniques in Dynamics 365 Business Central, including snapshot"
+          "quote": "Debugger enhancements include IntelliSense for variables, SQL lock visibility"
         }
       ]
     },
@@ -42003,14 +42168,14 @@
     "post/yzhums-com/69215": {
       "kind": "post",
       "key": "post/yzhums-com/69215",
-      "hash": "fc9a2c2e736cbaf30ed48157d31e149a4050b54bf5015cd875419ed8acf5c6b6",
+      "hash": "e99dbdb30cec74eecb514a64e8dcf6ae019c3248b7d6eb5c942bd31ea31e096f",
       "title": "Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.175Z",
+      "at": "2026-12-15T00:56:37.192Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-receivables",
-          "quote": "Managing credit limits in Business Central involves setting maximum credit"
+          "quote": "Managing credit limits in Business Central involves setting maximum credit amounts"
         }
       ]
     },
@@ -42209,28 +42374,36 @@
     "post/yzhums-com/69722": {
       "kind": "post",
       "key": "post/yzhums-com/69722",
-      "hash": "a542d9a36f7c2d6fab91ce9079122d57b34fb710b3e27703d8d8e2b30ddf8d02",
+      "hash": "e5006e99d5a576064c2de74c599afe91ae88386257c2ecb728af0e20a2e9bb4b",
       "title": "Dynamics 365 Business Central: Quickly check the current filters used on the current page via Page Inspection",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:30.997Z",
+      "at": "2026-12-15T00:56:53.788Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client",
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
           "quote": "Page Inspection in Business Central allows you to quickly view all current filters"
+        },
+        {
+          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-al",
+          "quote": "identify hidden filters and understand their sources via Page Inspection"
         }
       ]
     },
     "post/yzhums-com/69809": {
       "kind": "post",
       "key": "post/yzhums-com/69809",
-      "hash": "e2eb3d7a31d30fdf33b379317c421899b8c417781d9eba6aa811042e3be18b3a",
+      "hash": "6184fe4e44a54ac8fc66178ddeac43228c486837fd36b64fe81b205828375576",
       "title": "Dynamics 365 Business Central: Make sure to generate the permission set file before installing your extension",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:30.997Z",
+      "at": "2026-12-15T00:56:53.788Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "Permission set files must be generated for AL extensions so non-Super users"
+          "quote": "Permission set files must be generated for AL extensions so non-Super"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "production deployments will fail validation if permissions are missing"
         }
       ]
     },
@@ -42364,14 +42537,14 @@
     "post/yzhums-com/69978": {
       "kind": "post",
       "key": "post/yzhums-com/69978",
-      "hash": "a47d8e284213c352246002fcec68051651c60a6d9bf93385754382094b6559ee",
+      "hash": "73b2bdd8b52672a84a70d72c2f3091cdeec17e61aeeca86dc26d8a0642952869",
       "title": "Dynamics 365 Business Central: How to get the Month Name/Text from a date (Two ways)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.217Z",
+      "at": "2026-12-15T00:56:52.213Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/formatting-values",
-          "quote": "Format(date, 0, '<Month Text>') returns the full month name"
+          "quote": "get the month name from a date in AL: Format with the Month"
         }
       ]
     },
@@ -42631,18 +42804,18 @@
     "post/yzhums-com/70554": {
       "kind": "post",
       "key": "post/yzhums-com/70554",
-      "hash": "7dfc81cb4462e63faaf70bc0d2f8a52387bade5a3e04146f6119fc7ec55b8959",
+      "hash": "2df12e376fc2f249d91d66bea266480bedcdd242b72f7980cbcf8fa49afec0a1",
       "title": "Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:46.536Z",
+      "at": "2026-12-15T00:56:37.575Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Extended text allows you to expand descriptions for items, stock-keeping units, general ledger accounts"
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "automatically populating extended texts on sales and purchase documents when enabled"
         },
         {
           "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "automatically populating extended texts on sales and purchase documents when enabled"
+          "quote": "Extended text allows you to expand descriptions for items, stock-keeping units, general ledger accounts, and resources"
         }
       ]
     },
@@ -42657,6 +42830,20 @@
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/namespaces-in-al",
           "quote": "Namespaces organize code into logical groups and prevent naming conflicts"
+        }
+      ]
+    },
+    "post/yzhums-com/70625": {
+      "kind": "post",
+      "key": "post/yzhums-com/70625",
+      "hash": "7104f8d4a8e305dbb3e74b6d58b7c18f8d9e44ed87741f9f2ce6fd4a5f14cb8f",
+      "title": "Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)",
+      "source": "yzhums-com",
+      "at": "2026-12-15T00:56:52.213Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
+          "quote": "IsNormalField method in Codeunit 423 to determine whether a field"
         }
       ]
     },
@@ -42713,11 +42900,16 @@
     "post/yzhums-com/70782": {
       "kind": "post",
       "key": "post/yzhums-com/70782",
-      "hash": "a8509d93c309cdc20233a3b6097c5aa0bd86a153da991915ab06b0da01420d26",
+      "hash": "bba8d266614df94f4cfaf1315b76b9fb7974b3fc98765d26172b9ad0aaf69a18",
       "title": "Business Central 2026 release wave 1 (BC28): Download Symbols from Global NuGet Sources (without any environment)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:53.217Z",
-      "matches": []
+      "at": "2026-12-15T00:56:52.213Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/get-started",
+          "quote": "new AL command to download symbol files directly from Microsoft's"
+        }
+      ]
     },
     "post/yzhums-com/70836": {
       "kind": "post",
@@ -42919,14 +43111,14 @@
     "post/yzhums-com/71137": {
       "kind": "post",
       "key": "post/yzhums-com/71137",
-      "hash": "3215568ca222ff1b99a19322ae67980c8bfe0b41f73e297b23b46a9603498d90",
+      "hash": "fe52e110b11fb66300c979de510110f35633cd4d724d125f704de97fee3baab4",
       "title": "Business Central 2026 release wave 1 (BC28): Send by Email & Standard Document Attachment Factbox for Posted Sales Shipments and Return Receipts",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:00.236Z",
+      "at": "2026-12-15T00:56:37.575Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/sales",
-          "quote": "send posted sales shipments and return receipts by email from Business Central"
+          "quote": "ability to send posted sales shipments and return receipts by email"
         }
       ]
     },
@@ -42979,14 +43171,14 @@
     "post/yzhums-com/71262": {
       "kind": "post",
       "key": "post/yzhums-com/71262",
-      "hash": "e566b55f824c953ca9769673ac879adb66c3760cf2577f65a61dbcca45c351cd",
+      "hash": "de2801dd9b82a522eda4eee6c82d4b4c95d05073fd529bf710633b82da3ae6c0",
       "title": "Business Central 2026 release wave 1 (BC28): Run AL objects and open record references using fully qualified names (Support for namespaces and fully qualified names)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:32.058Z",
+      "at": "2026-12-15T00:56:52.213Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/namespaces-in-al",
-          "quote": "support for namespaces and fully qualified names in AL, allowing developers to run"
+          "quote": "support for namespaces and fully qualified names in AL"
         }
       ]
     },
@@ -43043,11 +43235,16 @@
     "post/yzhums-com/71365": {
       "kind": "post",
       "key": "post/yzhums-com/71365",
-      "hash": "925ff4ff339c6c730740951192aa2bfa6e546b8bc5dcb4f918a4365fcc25146a",
+      "hash": "15e0026d17222f6bebab24316ef30fd0456602564284438ed3d7c7bd2333caea",
       "title": "Business Central 2026 release wave 1 (BC28): AL developers can use semantic search on data and metadata",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:58.870Z",
-      "matches": []
+      "at": "2026-12-15T00:56:52.213Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
+          "quote": "AL developers can use semantic search on data and metadata"
+        }
+      ]
     },
     "post/yzhums-com/71379": {
       "kind": "post",
@@ -43103,18 +43300,18 @@
     "post/yzhums-com/71489": {
       "kind": "post",
       "key": "post/yzhums-com/71489",
-      "hash": "30bede6bfb81030ab8df55c9868aa979fbe9c0d6c2bb322e1202083f720db3de",
+      "hash": "e8ec095e5f8e05c6ad629624925af269be466fed6ea4696bf4574ada790bb3ba",
       "title": "Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:47.488Z",
+      "at": "2026-12-15T00:56:37.575Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "reverse posted drop shipments when neither the sales shipment nor related purchase receipt"
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "reverse posted drop shipments when neither the sales shipment nor related purchase receipt has been invoiced"
         },
         {
-          "topic": "topic/business-central/business-functionality/sales",
-          "quote": "allows undoing a posted sales shipment from a drop shipment via the Undo Shipment action"
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Drop shipments involve vendors shipping items directly to customers"
         }
       ]
     },
@@ -43180,14 +43377,14 @@
     "post/yzhums-com/71582": {
       "kind": "post",
       "key": "post/yzhums-com/71582",
-      "hash": "6dd6b6bf793d4265fcd7c98fb6a526b360819eae64c798c538ca19c311aae7c5",
+      "hash": "d7ab890ea78a57f2000e13b7748c58879eb0f30a148a4461bc4f856b20e2268c",
       "title": "Dynamics 365 Business Central: How to show or hide subform fields based on a value in the main page",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:32.058Z",
+      "at": "2026-12-15T00:56:52.213Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "dynamically show or hide subform fields based on a value in the main page"
+          "quote": "dynamically show or hide subform fields based on a value"
         }
       ]
     },
@@ -43521,10 +43718,10 @@
     "post/yzhums-com/72045": {
       "kind": "post",
       "key": "post/yzhums-com/72045",
-      "hash": "6a3ead5cb00dd33d620ed61164b062bd5c820c974b0dd36dbbaa341d5c80ae01",
+      "hash": "8f7d5c37610ec4e5733ca4e0dbdf99007c39ef7f1d2b8d1d45a9c2a6afaa4d8d",
       "title": "Business Central 2026 release wave 1 (BC28): Run AL tests from Visual Studio Code (Test codeunits and test methods)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.389Z",
+      "at": "2026-12-15T00:56:53.931Z",
       "matches": []
     },
     "post/yzhums-com/72067": {
@@ -43604,14 +43801,14 @@
     "post/yzhums-com/72288": {
       "kind": "post",
       "key": "post/yzhums-com/72288",
-      "hash": "cf607ab97de739e8a935630416b3ab4731eaa4229fe5d98d115f09359081059f",
+      "hash": "518f34ed7e843ba5218cf52c3d6b83f0fe14aa2adaa4d23c85952896870b2e57",
       "title": "Dynamics 365 Business Central: How to display a custom Application Version (e.g., from W1 28.0 to YUN ZHU 28.0)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:58.870Z",
+      "at": "2026-12-15T00:56:53.931Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
-          "quote": "Subscribe to the GetApplicationVersion event in codeunit 2000000001"
+          "topic": "topic/dev-itpro/development/extensibility/using-events",
+          "quote": "Subscribe to the GetApplicationVersion event in codeunit"
         }
       ]
     },
@@ -44437,18 +44634,14 @@
     "post/yzhums-com/74973": {
       "kind": "post",
       "key": "post/yzhums-com/74973",
-      "hash": "b897843190b1655bedf8752d282eeedadf471968a643f9dc4f36dc648eab5953",
+      "hash": "75b7e068c93aba43c57f661808f51f42c0210be89f2c90a1c00d24de547e7c8f",
       "title": "Dynamics 365 Business Central: How to add a setup to the Manual Setup (1875, List) page",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.389Z",
+      "at": "2026-12-15T00:56:53.931Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/using-events",
-          "quote": "Subscribe to the OnRegisterManualSetup event to add new manual setups"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extensibility/extending-the-base-application",
-          "quote": "add a custom setup page to the Manual Setup page in Business Central using the Guided Experience"
+          "quote": "Subscribe to the OnRegisterManualSetup event to add new"
         }
       ]
     },
@@ -44501,18 +44694,14 @@
     "post/yzhums-com/75073": {
       "kind": "post",
       "key": "post/yzhums-com/75073",
-      "hash": "8cf1463c91b41f549f49be5f95dcecad59b180e43820c7b993bfc50a3b9e1ba9",
+      "hash": "fb4b810713767e871a2a8ca7faa260b8fcde0abbb009a2b7a4d8ce33d09cd846",
       "title": "Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:00.236Z",
+      "at": "2026-12-15T00:56:37.575Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
-          "quote": "Control add-in objects can load the public signature pad JavaScript library"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/sales",
-          "quote": "Adding a signature pad to the Sales Order page in Business Central"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
+          "quote": "Adding a signature pad to the Sales Order page in Business Central using control add-in objects"
         }
       ]
     },
@@ -44598,10 +44787,10 @@
     "post/yzhums-com/75265": {
       "kind": "post",
       "key": "post/yzhums-com/75265",
-      "hash": "903e8b86358e73545104692bd50d9ad6d483b538782a943597d4957c431d5ff6",
+      "hash": "287fdc799a9ea17e778f19bb20124b7761f83ec82c54d6696bace112b5d6429e",
       "title": "Dynamics 365 Business Central Blog Series: Query Object Examples & Use Cases",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:58.870Z",
+      "at": "2026-12-15T00:56:53.931Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/using-query-objects",
@@ -44635,14 +44824,14 @@
     "post/yzhums-com/75294": {
       "kind": "post",
       "key": "post/yzhums-com/75294",
-      "hash": "9ac3eba22fa5a9e38c07e30443e3b9d71745c20d4e9f7865944e2530e0c18262",
+      "hash": "1788369d0786f28e7602c2a5d01bc93f624fc9b5e9fcdeda6875a6daa645cc6d",
       "title": "Dynamics 365 Business Central: Create an extensibility request on BCApps (ALAppExtensions is being retired)",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:43.016Z",
+      "at": "2026-12-15T00:56:53.931Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/extensibility-requests",
-          "quote": "extensibility requests including event requests must now be submitted through BCApps"
+          "quote": "extensibility requests including event requests must now be submitted"
         }
       ]
     },
@@ -44717,14 +44906,14 @@
     "post/yzhums-com/75574": {
       "kind": "post",
       "key": "post/yzhums-com/75574",
-      "hash": "955772cb2e4813c4723b2253cd70b92b411b189c2366d2a6758329d613fdf52e",
+      "hash": "53ffa0214f5daa30d7509ca18dbb26aa672384ba25bb5a32e8b426228bcc6ecb",
       "title": "Dynamics 365 Business Central: GetLastErrorCode, GetLastErrorText and GetLastErrorCallStack Methods",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.126Z",
+      "at": "2026-12-15T00:56:53.931Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "GetLastErrorCode retrieves the error classification and is not translated to local language"
+          "quote": "GetLastErrorCode retrieves the error classification and GetLastErrorText"
         }
       ]
     },
@@ -44772,14 +44961,14 @@
     "post/yzhums-com/75704": {
       "kind": "post",
       "key": "post/yzhums-com/75704",
-      "hash": "0b22e25fd627b771fb6ecc35f2e19b48059c56fa9f2078d55846adcef4b80381",
+      "hash": "fa85d8155aa62515eab702c3842ac968ec08b4226c5fa92954d0c6e6262c92e9",
       "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
       "source": "yzhums-com",
-      "at": "2026-12-06T00:52:19.961Z",
+      "at": "2026-12-15T00:56:55.583Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
-          "quote": "Control Add-in uses JavaScript and CSS for responsive web client rendering"
+          "quote": "Building a custom tree navigation menu in Business Central using a Control Add-in"
         }
       ]
     },
@@ -45144,23 +45333,28 @@
     "post/yzhums-com/76233": {
       "kind": "post",
       "key": "post/yzhums-com/76233",
-      "hash": "055aa52103140414c9ab11861f3702f99cb3112e51410d880da98d505425fe76",
+      "hash": "f98ca2ee650e00b6a108a28fcadbe2532b2c3f3c0bbd0f94478e29f151c23adc",
       "title": "Business Central 2026 release wave 2 (BC29): Control transaction isolation for queries and isolated storage (Query ReadState supports ReadCommitted)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:14:58.870Z",
-      "matches": []
+      "at": "2026-12-15T00:56:55.583Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
+          "quote": "AL queries set ReadState to ReadCommitted so they read only committed data"
+        }
+      ]
     },
     "post/yzhums-com/76252": {
       "kind": "post",
       "key": "post/yzhums-com/76252",
-      "hash": "efb8234dba09446512879df9f20db38fb30546efa87d9acfeb140477998efd3a",
+      "hash": "f3c84424e75d49b986af6ef1f4251163a79a7c1648cab91e7156b170d1b9bc87",
       "title": "Business Central 2026 release wave 2 (BC29): Check records for uncommitted changes (Added the IsDirty property to the Record API)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.132Z",
+      "at": "2026-12-15T00:56:55.583Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "IsDirty property to check whether a record instance has uncommitted changes"
+          "quote": "IsDirty property to the Record API allowing developers to check whether a record instance has uncommitted changes"
         }
       ]
     },
@@ -45189,14 +45383,14 @@
     "post/yzhums-com/76319": {
       "kind": "post",
       "key": "post/yzhums-com/76319",
-      "hash": "589e8a3a3e0b23585d02fa2b53a4e89f609b2cf55babb617f46fc60c658efa52",
+      "hash": "71985933f953e8d789df8269cc4fae17936f8d894580ef03f1c832c8d337c6d8",
       "title": "Business Central 2026 release wave 2 (BC29): Use cross-platform report layout paths (forward slashes or backslashes)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.132Z",
+      "at": "2026-12-15T00:56:55.583Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
-          "quote": "Report layout and analysis view paths to use either forward or backward slashes"
+          "quote": "report layout and analysis view paths to use either forward or backward slashes"
         }
       ]
     },
@@ -45257,14 +45451,14 @@
     "post/yzhums-com/76388": {
       "kind": "post",
       "key": "post/yzhums-com/76388",
-      "hash": "f9098350263782fe30f84b0f7bbba18485a33ca37f7f5f4dbd034aeb6303cb02",
+      "hash": "a4034e2292cc5ca544ec09702465ccc4a7ca9e02084314ac075a7202b53d71bc",
       "title": "Business Central 2026 release wave 2 (BC29): Migrate table fields from Integer to BigInteger (Support for BigInteger field migration)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.132Z",
+      "at": "2026-12-15T00:56:55.583Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Migrate table fields from Integer to BigInteger data types with compiler warnings"
+          "quote": "migrating table fields from Integer to BigInteger data types with compiler warnings"
         }
       ]
     },
@@ -45381,14 +45575,14 @@
     "post/yzhums-com/76509": {
       "kind": "post",
       "key": "post/yzhums-com/76509",
-      "hash": "db888ee6c318d47fc6c2481e861b85fbae835cf152c576739ca79fcbc3d73f1d",
+      "hash": "b83a393339425624713a3660102d3f0e40e8b772a15f7cea3a69d70bfff2e5d6",
       "title": "Business Central 2026 release wave 2 (BC29): New “Recent Record” virtual table (2000000174)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:26.132Z",
+      "at": "2026-12-15T00:56:55.583Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
-          "quote": "Recent Record virtual table that tracks records most recently accessed"
+          "quote": "Recent Record virtual table tracks records most recently accessed by the current user"
         }
       ]
     },
@@ -46784,6 +46978,20 @@
         {
           "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
           "quote": "Upgrade to Preview sandbox environment admin center version management"
+        }
+      ]
+    },
+    "video/4dCUyKyoWn8": {
+      "kind": "video",
+      "key": "video/4dCUyKyoWn8",
+      "hash": "679c4d33cf84c2c0c9c37e8355d0dc5fe4ff295c5f3eccca3e4261402ce9fd23",
+      "title": "Running Business Central with 400+ Apps Installed!",
+      "source": "yt-hougaard",
+      "at": "2026-12-15T00:56:35.936Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "table extensions; app conflicts; compilation cache; field visibility"
         }
       ]
     },
@@ -49550,6 +49758,20 @@
         }
       ]
     },
+    "video/eM4RyUT6DjE": {
+      "kind": "video",
+      "key": "video/eM4RyUT6DjE",
+      "hash": "b54031363192d6598bb4dd64018104580d87da6cff43160325bf95c628f466e6",
+      "title": "Introducing Magic Notes for Business Central",
+      "source": "yt-hougaard",
+      "at": "2026-12-15T00:56:37.192Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/relationship-management/manage-interactions",
+          "quote": "Magic Notes for Business Central. Topics: notes; mentions; links; formatting"
+        }
+      ]
+    },
     "video/EpDIrJE0HzA": {
       "kind": "video",
       "key": "video/EpDIrJE0HzA",
@@ -52102,14 +52324,18 @@
     "video/lH2Z4xfdhmY": {
       "kind": "video",
       "key": "video/lH2Z4xfdhmY",
-      "hash": "5161f88bea10978f13f970a14a0fad48f7b8bbcbe943a2b702abef7d6875187a",
+      "hash": "c0f247e0092b24ee703c793b3d45188c266efe78430335ef2244a15c767b9405",
       "title": "What’s New: Data Search Improvements (For Developers) (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-11T01:04:24.684Z",
+      "at": "2026-12-15T00:56:43.680Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
           "quote": "Modern search; full-text search; optimized for text search property"
+        },
+        {
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "quote": "al development; set filter method; double and operator"
         }
       ]
     },

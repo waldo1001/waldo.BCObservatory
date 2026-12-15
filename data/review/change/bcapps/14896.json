@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14896",
+  "input_hash": "1d51d7d6068468a52b35ee912c9c9736243338cd9a74e703194491378cbd1136",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-15T00:59:07.304Z",
+  "issues": [
+    "Key point 1 misdescribes the bug: the unit of measure was not overwritten. The component quantity was copied as a plain number into a line in another unit, which inflated it.",
+    "The page does not say that the same-unit path is unchanged."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027742,
+    "changes_in_call": 5
+  }
+}

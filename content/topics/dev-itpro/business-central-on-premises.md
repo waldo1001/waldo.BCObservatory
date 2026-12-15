@@ -11,7 +11,7 @@ review:
   at: "2026-12-11T01:08:00.847Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,7 +55,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
     title: Business Central Upgrade Compatibility Matrix
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -237,14 +237,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-27
     title: Dynamics 365 Business Central On-premises 2025 Release wave 2 Updates
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-28
     title: Dynamics 365 Business Central on-premises 2026 release wave 1 updates
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null

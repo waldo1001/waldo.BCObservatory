@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.893Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -228,6 +228,7 @@ links:
     - change/bcapps/12119
     - change/bcapps/12141
     - change/bcapps/12474
+    - change/bcapps/12813
     - change/bcapps/12982
     - change/bcapps/13015
     - change/bcapps/13054
@@ -402,6 +403,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12119 Fixing an APAC-specific issue with applying a posted sales credit memo when using unrealized VAT (GST)](../../../../changes/bcapps/12119.md) (code change): "An infinite loop when applying a posted sales credit memo with unrealized VAT (GST)"
 - [#12141 [Master]-Incorrect project ledger costs when non-deductible VAT is posted to a foreign-currency project](../../../../changes/bcapps/12141.md) (code change): "Fixed incorrect project ledger costs when posting non-deductible VAT to a foreign-currency project"
 - [#12474 [Master]-Non-Deductible Reverse-Charge VAT Correction Is Posted to Purchase VAT Account Instead of Payment Discount Account.](../../../../changes/bcapps/12474.md) (code change): "When posting non-deductible reverse-charge VAT corrections with payment discounts"
+- [#12813 [GB] Fix reverse charge VAT sales posting](../../../../changes/bcapps/12813.md) (code change): "GB reverse-charge VAT sales posting now correctly handles"
 - [#12982 [29x][All-e]Since Business Central 28.4, we have observed changed behaviour when the VAT Prod](../../../../changes/bcapps/12982.md) (code change): "VAT Product Posting Group behavior was corrected in Sales Line handling"
 - [#13015 Bug/648925 VAT charged in Sales Invoice with Cash Basis (Unrealized VAT) is not paid on Sales Credit Note applied to that Posted Sales Invoice if we use a similar Cash Basis VAT Prod Posting Group in the Mexican version - regression.](../../../../changes/bcapps/13015.md) (code change): "VAT charged in Sales Invoice with Cash Basis is not paid on Sales Credit Note"
 - [#13054 [FR] Delocalize delayed VAT and SEPA payment-slip integration](../../../../changes/bcapps/13054.md) (code change): "Delayed VAT recognition and percentage validation now run through"

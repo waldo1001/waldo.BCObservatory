@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f1dbba42e33f5c41569e78796ed7b9cff4ba8e48d3dd174c52b959817d225fb
@@ -358,6 +358,7 @@ links:
     - change/bcquality/100
     - change/bcquality/149
     - change/bcquality/233
+    - change/bcquality/253
 learn_toc_path:
   - Integration
   - Web services
@@ -454,6 +455,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#100 Add P0 integration and control add-in runtime guidance](../../../../changes/bcquality/100.md) (code change): "linking API parts on SystemId with Multiplicity set"
 - [#149 knowledge(web-services): under schema 2.0 an API enum field is a contract by member name, under 1.0 by caption](../../../../changes/bcquality/149.md) (code change): "API enum fields are published: under schema 2.0 by member name"
 - [#233 knowledge(web-services): describe API objects intended for MCP tools](../../../../changes/bcquality/233.md) (code change): "API objects intended for MCP tools to describe entities"
+- [#253 knowledge(performance): add trigger-only fields to API pages with AddLoadFields](../../../../changes/bcquality/253.md) (code change): "unbound fields in OnAfterGetRecord on API pages cause per-row JIT"
 - [Step-by-Step Guide to Business Central API Queries](../../../../posts/aardvarklabs-blog/2017.md) (community post): "Query objects configured as APIs in Business Central to expose data"
 - [Using Power Automate for Business Central SFTP](../../../../posts/aardvarklabs-blog/3631.md) (community post): "Build an API page with System ID and ODataKeyFields to enable Power Automate"
 - [Business Central’s New API Overview: A Modern Replacement for Web Services](../../../../posts/aardvarklabs-blog/4082.md) (community post): "API Overview page provides a modern, unified interface to discover all API pages"

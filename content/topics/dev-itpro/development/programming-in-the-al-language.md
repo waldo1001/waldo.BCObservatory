@@ -12,7 +12,7 @@ review:
   at: "2026-12-10T01:08:29.587Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -366,7 +366,6 @@ links:
     - video/TVQ9ydSq6F8
   posts:
     - post/nataliekarolak-com/1855
-    - post/nataliekarolak-com/3653
     - post/nataliekarolak-com/4184
     - post/yzhums-com/70129
     - post/yzhums-com/70325
@@ -403,7 +402,7 @@ coverage:
   learn: 340
   code: 37
   video: 4
-  blog: 6
+  blog: 5
   guideline: 0
 bc_forms:
   - 16
@@ -504,7 +503,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#260 Fix al-knowledge follow-ups and document the skill](../../../changes/bcquality/260.md) (code change): "Extended al-knowledge skill to support JavaScript technology queries for control-add-in"
 - [#298 Add AL guidance for data imports and document integrations](../../../changes/bcquality/298.md) (code change): "Extends AL guidance to cover configuration packages, data attachments, e-document integrations"
 - [Snippet: StrMenu from Enum list](../../../posts/nataliekarolak-com/1855.md) (community post): "AL code snippet that uses StrMenu to let users select from a filtered"
-- [Docs: What’s new in BC 27 for developers](../../../posts/nataliekarolak-com/3653.md) (community post): "introduces new AL methods, properties, and features for developers"
 - [Using Substring to replace CopyStr](../../../posts/nataliekarolak-com/4184.md) (community post): "Using Substring to replace CopyStr for improved code readability"
 - [Dynamics 365 Business Central: How to check if the time zone supports daylight saving time (DST) via AL](../../../posts/yzhums-com/70129.md) (community post): "how to check whether a time zone supports daylight saving time (DST) in Business Central using AL code"
 - [Dynamics 365 Business Central: How to split a string on a fixed character (delimiter or separator) via AL](../../../posts/yzhums-com/70325.md) (community post): "String splitting in AL using the Text.Split method to parse delimited data"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:40.139Z"
   flags: []
 generated:
-  at: "2026-11-17T01:01:17.322Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,6 +84,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15082
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -138,5 +140,11 @@ Start with the page that matches your task. For offsetting balances, read the Co
 - [Czech local functionality - Sales correcting documents [CZ]](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/sales-correcting-documents): Learn about local functionality for handling sales correcting documents, including different types of sales credit memos, in the Czech version of Business Central.
 - [Czech local functionality - Update contacts from ARES](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/how-to-update-contacts-from-ares): Learn how to update contact information in Business Central using ARES, the Czech system for retrieving data on registered economic entities.
 - [Hide rows with zero quantity in document reports in the Czech version](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/hide-rows-with-zero-quantity-in-cz-documents-reports): This article describes how to make document reports clearer by hiding lines with zero quantity in the Czech localization.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#15082 [main] bug 663112 - Fix interest and rounding amounts in the Czech Reminder report](../../../../../changes/bcapps/15082.md) (code change): "Czech reminder report now correctly separates interest amounts from fees"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

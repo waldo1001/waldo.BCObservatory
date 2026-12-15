@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.703Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -354,6 +354,7 @@ links:
     - change/bcapps/10445
     - change/bcapps/10446
     - change/bcapps/10477
+    - change/bcapps/10801
     - change/bcapps/12494
     - change/bcapps/12519
     - change/bcapps/12796
@@ -365,6 +366,7 @@ links:
     - change/bcapps/14451
     - change/bcapps/14575
     - change/bcapps/14676
+    - change/bcapps/14717
 learn_toc_path:
   - Business functionality
   - Sales
@@ -466,7 +468,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10445 [Bug][Subscription Billing] Contract Renewal Quote total ignores the Billing Base Period and shows the base-period amount instead of the renewal-term amount](../../../../changes/bcapps/10445.md) (code change): "Contract Renewal Quote total ignores the Billing Base Period"
 - [#10446 [Bug][Subscription Billing] "Subscription Lines - Overdue" cue counts lines of contracts that already ended](../../../../changes/bcapps/10446.md) (code change): "Fixed the Overdue Subscription Lines cue and page to exclude subscription lines"
 - [#10477 [Bug Fix] #249: Raise populated ErrorInfo for Subscription Billing failures](../../../../changes/bcapps/10477.md) (code change): "Subscription Billing error handlers now raise the fully populated ErrorInfo"
-- [#12494 [Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos](../../../../changes/bcapps/12494.md) (code change): "Incorrect deferral amount sign for negative lines in contract invoices and credit memos"
+- [#10801 [Extensibility Request][Subscription Billing] Remove internal access from SetParameter procedures on page "Extend Contract](../../../../changes/bcapps/10801.md) (code change): "SetParameters and SetUsageBasedParameters procedures on the Extend Contract page in Subscription Billing"
+- [#12494 [Bug][SubscriptionBilling] Incorrect deferral amount sign for negative lines in contract invoices and credit memos](../../../../changes/bcapps/12494.md) (code change): "Fixed deferral amount sign calculation for negative billing lines"
 - [#12519 [29.X]- Create Documents on Recurring Billing ignores the Partner filter and fails when a vendor billing proposal exists- #11637](../../../../changes/bcapps/12519.md) (code change): "subscription billing document creation process now respects the partner filter"
 - [#12796 [29.X]-Subscription Billing: Recurring Billing (Document Per = Contract Partner) Overwrites Contract Currency with Customer Currency Without Amount Conversion.653480 initial commit](../../../../changes/bcapps/12796.md) (code change): "Fixes recurring billing in Subscription Billing with Document Per"
 - [#12857 [master]Incorrect Purchase Credit Memo created when Customer and Vendor Subscription Contracts have the same Contract Number.](../../../../changes/bcapps/12857.md) (code change): "Billing totals now filter by both Subscription Contract No. and Partner type"
@@ -477,6 +480,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14451 [master]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.](../../../../changes/bcapps/14451.md) (code change): "Quote variant lines are no longer counted in subscription totals on the Sales Quote for Subscription Billing"
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../../../../changes/bcapps/14575.md) (code change): "Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount"
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount"
+- [#14717 [29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.](../../../../changes/bcapps/14717.md) (code change): "Sales Quote for Subscription Billing report layout incorrectly includes"
 - [20261012 - Unlocking Subscription Billing in Dynamics 365 Business Central](../../../../videos/5xeATIUFiGg.md) (video): "subscription billing; recurring invoicing; contract management; revenue deferrals"
 - [What's New: Subscription Billing (2024 release wave 2)](../../../../videos/jJxBswIy_Xw.md) (video): "subscription billing; recurring invoicing; service commitments; deferrals; revenue recognition"
 - [Subscription Billing](../../../../videos/ywyaIenKix8.md) (video): "Subscription billing; recurring billing; revenue recognition; usage-based billing"

@@ -25,7 +25,7 @@ review:
   at: "2026-12-15T00:19:47.449Z"
   flags: []
 generated:
-  at: "2026-12-15T00:19:47.518Z"
+  at: "2026-12-15T00:56:01.681Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -80,6 +80,57 @@ links:
   videos: []
   posts: []
   guidelines: []
+  related:
+    - to: post/gerardorenteria-blog/12961
+      title: 🕐 Remember When Lists Could Sort By Any Key? 🔄
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: video/KmuTVkodRXM
+      title: All new goodies about AL Namespace in BC 2025 wave 2
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: video/H7R_m8Ue38g
+      title: "Business Central v29: System Audit Fields Now Available in Analysis Mode"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/63595
+      title: "Dynamics 365 Business Central: Convert Word (.docx) To PDF (.pdf) within BC (No control add-in and APIs)"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/12967
+      title: "Dynamics 365 Business Central: How to add a new menu to the Role Center"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/68731
+      title: "Dynamics 365 Business Central: How to get current Profile (Role) info (Profile ID, Display Name, Source, Role Center ID, etc.) via AL"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/56521
+      title: "Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/67552
+      title: "Dynamics 365 Business Central: How to quickly get User Experience/Experience Tier (Essential or Premium) in AL"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/72040
+      title: "Dynamics 365 Business Central: How to quickly identify the first transaction date and the number of days since the last sale with a customer"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
+    - to: post/yzhums-com/61818
+      title: "Dynamics 365 Business Central: How to substitute a page for another page via AL"
+      label: possibly related
+      why: both name Page 22 "Customer List"
+      by: code
 video_id: 4dCUyKyoWn8
 channel: yt-hougaard
 source_name: Erik Hougaard
@@ -322,5 +373,20 @@ Not found in BC28-30: table "customer table", page "Diesel Setup", page "Materia
 
 - [3:45](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=225s) coming-later: the rumor is that this will be improved in version 30
 - [27:11](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=1631s) other: Learn more link provided for continuous update loop error message, but presenter indicates it is not helpful
+
+## Possibly related
+
+No source states these links: they share an object, a model read them, or a person found the same subject.
+
+- [🕐 Remember When Lists Could Sort By Any Key? 🔄](../posts/gerardorenteria-blog/12961.md) — possibly related: both name Page 22 "Customer List"
+- [All new goodies about AL Namespace in BC 2025 wave 2](../videos/KmuTVkodRXM.md) — possibly related: both name Page 22 "Customer List"
+- [Business Central v29: System Audit Fields Now Available in Analysis Mode](../videos/H7R_m8Ue38g.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: Convert Word (.docx) To PDF (.pdf) within BC (No control add-in and APIs)](../posts/yzhums-com/63595.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to get current Profile (Role) info (Profile ID, Display Name, Source, Role Center ID, etc.) via AL](../posts/yzhums-com/68731.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../posts/yzhums-com/56521.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to quickly get User Experience/Experience Tier (Essential or Premium) in AL](../posts/yzhums-com/67552.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to quickly identify the first transaction date and the number of days since the last sale with a customer](../posts/yzhums-com/72040.md) — possibly related: both name Page 22 "Customer List"
+- [Dynamics 365 Business Central: How to substitute a page for another page via AL](../posts/yzhums-com/61818.md) — possibly related: both name Page 22 "Customer List"
 
 Presenters (as heard): Erik.

@@ -1,38 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2022-release-wave-1",
-  "input_hash": "720d72f756ad10d807027c168758165813ef4018cc44e120d22c320909e4f9cb",
-  "summary": "Business Central 2022 release wave 1 (version 20) upgrade documentation for on-premises installations. It answers questions about upgrade paths from versions 14 to 19, C/AL to AL conversion, moving tables between extensions, permission sets, report changes, and installing version 20 updates.",
-  "overview": "This section covers upgrading to Business Central 2022 release wave 1 (version 20). The entry page, \"Upgrade to Business Central 2022 Wave 1\", outlines the paths: a technical upgrade, or application refactoring to the system application. The compatibility matrix helps you check which upgrade paths and minimum update versions are allowed.",
+  "input_hash": "162ed39dff7ae5ababa8044f9b6920a1727074e0f70368ba0dfbd6646b8d5c5f",
+  "summary": "Upgrade guidance for on-premises Business Central 2022 release wave 1 (version 20). It covers technical upgrades from versions 14 to 19, C/AL to AL conversion, installing a version 20 update, moving tables between extensions, and upgrading permissions and reports. It also covers the compatibility matrix and the India data migration toolkit.",
+  "overview": "This section explains how to get an on-premises Business Central installation to version 20 (2022 release wave 1), or how to apply a cumulative update to it. The entry page, \"Upgrade to Business Central 2022 Wave 1\", describes the paths: a technical upgrade, or application refactoring to the system application.\n\nThe path depends on the source version. Versions 15 to 19 follow a database conversion, extension publishing and recompilation, tenant synchronization and data upgrade, with PowerShell cmdlets. Version 14 needs a C/AL to AL step. Separate pages cover an unmodified C/AL application and a customized one. The customized path uses the Txt2Al tool, DestinationAppsForMigration and migration.json. Supporting pages cover upgrading reports for platform rendering and upgrading permission sets to AL objects.\n\nStart with the entry page and the compatibility matrix to confirm your path. Then use the page for your source version. The table and field migration pages (up and down the dependency graph) apply when you move data between extensions. The India toolkit page covers a separate migration from Dynamics NAV 2016.",
   "key_points": [
-    "Start with \"Upgrade to Business Central 2022 Wave 1\" and the compatibility matrix to confirm the upgrade path.",
-    "Versions 15 to 19 upgrade to version 20 through database conversion, extension publishing and recompilation, tenant synchronization and data upgrade, with PowerShell cmdlets.",
-    "Version 14 upgrades convert C/AL to AL with the Txt2Al tool; unmodified apps replace the C/AL base application with the Microsoft System and Base Application extensions.",
-    "Customized version 14 upgrades use the DestinationAppsForMigration server setting and migration.json for two-phase table migration.",
-    "Moving tables and fields between extensions depends on dependency direction: down the graph uses migration.json, up the graph uses a transition extension in two stages.",
-    "Permission sets become AL objects (Permission Set and Permission Set Extension) instead of legacy data-based permissions.",
-    "Version 20 uses platform rendering for reports, so Word and custom layouts, report events and RDLC need review before upgrading.",
-    "The India Data Migration Toolkit moves Dynamics NAV 2016 India data to Business Central 2021 release wave 2 in two steps, without customizations."
+    "The compatibility matrix lists supported upgrade paths between versions 14 and 29. Version 24 or earlier cannot upgrade directly to version 26 or later.",
+    "Technical upgrade to version 20 is supported from versions 17, 18 and 19. It covers database conversion, extension recompilation, tenant synchronization and data encryption management.",
+    "Versions 15 to 19 have a PowerShell-based upgrade covering database conversion, extension publishing, tenant mounting and synchronization, data upgrade and permission set installation.",
+    "Version 14 upgrades convert C/AL to AL with Txt2Al. The customized path uses DestinationAppsForMigration and migration.json for two-phase table migration. The unmodified path replaces the C/AL base application with the Microsoft System and Base Application extensions.",
+    "Reports from version 20 use platform rendering. Applications with Word and custom report layouts need a migration path, and report events change.",
+    "Permissions move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.",
+    "Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is direct. Moving up needs a two-stage process with a transition extension.",
+    "Installing a version 20 cumulative update covers platform update, application update, extension publishing, database synchronization, license import and control add-ins upgrade."
   ],
   "members_used": 15,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-07T01:05:41.615Z",
+  "at": "2026-12-15T01:00:32.569Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.021974999999999998
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:41.896Z",
-    "verdict": "approve",
-    "issues": [
-      "The India Data Migration Toolkit key point is accurate, but its target is Business Central 2021 release wave 2 (version 19), not version 20. Readers may assume it is a path into version 20.",
-      "The reports key point says Word and custom layouts, report events and RDLC 'need review before upgrading'. This is a reasonable inference from the source (new rendering model, event changes, migration path for Word and custom layouts), but the source does not say it outright.",
-      "The overview is thin. It could mention the separate 'Technical Upgrade to Version 20' page for versions 17 to 19, which covers platform rendering of reports and data encryption management. It is accurate as written."
-    ],
-    "input_hash": "720d72f756ad10d807027c168758165813ef4018cc44e120d22c320909e4f9cb",
-    "cost_usd": null
+    "cost_usd": 0.028446000000000003
   }
 }

@@ -8,11 +8,11 @@
   ],
   "summary": "Purchase lines in subcontracting now preserve their unit of measure when synchronizing with production order components, converting quantities appropriately and rounding up to prevent under-procurement.",
   "key_points": [
-    "Purchase unit of measure is kept instead of overwritten with component quantity",
-    "Component base quantity is converted to purchase unit using the unit's quantity-per conversion factor",
-    "Rounding is applied once at the purchase unit's precision to avoid intermediate rounding errors",
-    "Rounding up ensures the base quantity always covers the requirement",
-    "New regression tests verify correct behavior across different unit conversion scenarios"
+    "Before, the component's remaining quantity was copied as a plain number, inflating purchase lines held in a larger unit such as BOX",
+    "Lines in the component's own unit still get the remaining quantity as before",
+    "For a different unit, the remaining base quantity is divided by the purchase unit's qty per unit of measure",
+    "The result is rounded up once at that unit's rounding precision (0.00001 if none is set), so the requirement is always covered",
+    "Regression tests added in codeunit 139996 Subc. Planning Test"
   ],
   "change_kind": "fix",
   "behavior_change": true,

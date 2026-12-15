@@ -2,20 +2,20 @@
 id: topic/dev-itpro/get-started/sell
 type: topic
 title: Sell
-summary: "The Sell section covers how partners and organizations take Business Central to customers: reselling online, onboarding customers, preparing company configuration packages, customizing the application, and selling apps through Marketplace. It answers questions about partner setup, licensing, onboarding tools, and app commercialization."
+summary: "Sell covers how partners and resellers bring Business Central to customers: becoming an online reseller, onboarding customers, customizing the app, reusing configuration packages, and selling apps through Marketplace. It answers questions about partner enrollment, licensing, onboarding tools, and app commercialization."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.156Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a43597d700b819f806d0f43c04e83d8bf0b674db10e75f69d0362bcb5881c601
+  input_hash: eaf1ffc681ad0e98a1152048220204fa6775073fd01ffbfe380d886e5cc5a98a
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-customizing-overview
@@ -48,7 +48,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages
     title: Set Up Company Configuration Packages
-    date: "2025-12-10"
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null
@@ -101,25 +101,25 @@ narrative: generated
 
 # Sell
 
-> The Sell section covers how partners and organizations take Business Central to customers: reselling online, onboarding customers, preparing company configuration packages, customizing the application, and selling apps through Marketplace. It answers questions about partner setup, licensing, onboarding tools, and app commercialization.
+> Sell covers how partners and resellers bring Business Central to customers: becoming an online reseller, onboarding customers, customizing the app, reusing configuration packages, and selling apps through Marketplace. It answers questions about partner enrollment, licensing, onboarding tools, and app commercialization.
 
-Path: [Get started](../get-started.md) > Sell · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../get-started.md) > Sell · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Sell is aimed mainly at partners who resell Business Central Online or distribute apps. It has five pages and no subtopics. Each page covers one step of the sales and delivery path.
+Sell is aimed at partners who resell, implement, or publish apps for Business Central. The pages follow the partner path: getting set up as a reseller, onboarding and configuring customers, tailoring the product, and distributing apps commercially.
 
-Start with "Get started as a reseller of Business Central Online". It covers partner enrollment, go-to-market, customer onboarding and how licensing differs from on-premises. From there, "Set Up Company Configuration Packages" explains reusable templates that speed up standard company setups. "Onboarding experiences" and "Customize Business Central" describe how to help customers learn the product and tailor it to their roles. "Selling Business Central apps through Marketplace" covers commercial app distribution.
+Start with "Get started as a reseller of Business Central Online". It covers partner enrollment, go-to-market strategy, customer onboarding, and how licensing differs from on-premises. After that, "Onboarding experiences" and "Customize Business Central" describe how to help customers become productive. "Set Up Company Configuration Packages" explains how to reuse tested setup data across customers with similar needs. "Selling Business Central apps through Marketplace" is for publishers who want to sell apps with plans and per-user licensing.
 
 ## Key points
 
-- Reseller guide covers Microsoft Partner Network, Cloud Solution Provider, the indirect reseller model, delegated administrator access and Partner Center.
-- Licensing for the online reseller model differs from on-premises, and the guide explains the differences.
-- Company configuration packages are reusable deployment templates that use configuration templates, a configuration worksheet, master data import, a configuration questionnaire and RapidStart file export.
-- Onboarding tools for partners include a welcome banner, onboarding checklist, teaching tips, in-app tours and signup context.
-- Customization options include Role Center customization, the Experience setting, colored cues, page personalization and app installation.
-- Marketplace app selling involves enabling transactability, defining plans, creating entitlements and managing per-user licensing.
-- Marketplace topics also include side-by-side support, free trials and pricing models; the page references 2023 release wave 2.
+- Reseller setup involves the Microsoft Partner Network, the Cloud Solution Provider program, the indirect reseller model, delegated administrator access, and Partner Center.
+- Licensing for Business Central Online differs from on-premises, and the reseller guide covers these differences.
+- Onboarding tools for customers include a welcome banner, an onboarding checklist, teaching tips, in-app tours, and signup context.
+- Customization options include Role Center customization, experience settings, colored cues, page personalization, and app installation.
+- Configuration packages let resellers reuse tested setup data for new companies. The pages cover configuration templates, the worksheet, questionnaires, field validation, and BLOB field encoding (version 25.3).
+- Selling apps through Marketplace involves enabling transactability, defining plans, creating entitlements, and managing per-user licensing (2023 release wave 2).
+- Marketplace topics also include side-by-side support, free trials, and pricing models.
 
 ## Learn pages
 
@@ -140,15 +140,14 @@ Start with "Get started as a reseller of Business Central Online". It covers par
   - Signup context enables partners to create customer-centric onboarding by passing profile information to Business Central
 - [Selling Business Central apps through Marketplace](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-sell-apps-appsource): Learn how to enable transactability in Marketplace and through CSP for Business Central apps.
 - [Set Up Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages): Streamline your implementation process by turning a set of company types you use with most customers into company configuration packages available for reuse.
-  - Configuration packages contain setup data for a company that can be reused when creating new companies.
-  - Limit: Tables with posted entries like customer, vendor, and item ledger entries cannot be imported into configuration packages.
-  - Permissions: Export requires Direct Read permissions; import requires Direct Insert and Direct Modify permissions for all included tables.
-  - Limit: Both databases must have the same schema with identical table structure, primary keys, and field data types for successful import.
-  - Limit: Special characters like percent, ampersand, and angle brackets in field names can cause XML processor to remove them and create duplicate names.
-  - BLOB fields use base64 encoding by default; manual conversion required before export if using different encoding.
-  - Configuration questionnaires gather setup information from customers by converting setup table fields into formatted questions.
-  - Configuration templates provide default settings for master data import like customers, vendors, contacts, or items.
-  - In the observatory: [Page 8611 "Config. Question Area"](../../../objects/page/8611.md), [Page 8624 "Config. Package Fields"](../../../objects/page/8624.md)
+  - Create configuration packages containing setup data from a configured company for reuse with new companies.
+  - Use configuration templates to set default values automatically for imported master data like customers and vendors.
+  - Limit: Cannot import data to tables containing posted entries like customer, vendor, and item ledger entries.
+  - Permissions: Users exporting packages need Direct Read permissions; users importing need Direct Insert and Direct Modify permissions.
+  - Both source and target databases must have the same schema with identical table structure, primary keys, and field data types.
+  - BLOB fields use base64 encoding by default; convert text to base64 before Excel export if editing is needed.
+  - Status: Starting version 25.3, Create New Company uses Contoso Coffee demo data app instead of predefined packages.
+  - In the observatory: [Page 8611 "Config. Question Area"](../../../objects/page/8611.md), [Page 8624 "Config. Package Fields"](../../../objects/page/8624.md), [Table 252 "General Posting Setup"](../../../objects/table/252.md), [Table 308 "No. Series"](../../../objects/table/308.md), [Table 309 "No. Series Line"](../../../objects/table/309.md), [Table 313 "Inventory Setup"](../../../objects/table/313.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 

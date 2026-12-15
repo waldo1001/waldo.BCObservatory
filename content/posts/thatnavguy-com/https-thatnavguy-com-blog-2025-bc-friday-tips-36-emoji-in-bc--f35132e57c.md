@@ -17,7 +17,7 @@ review:
   at: "2026-10-08T02:00:31.053Z"
   flags: []
 generated:
-  at: "2026-11-14T00:13:17.671Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -62,7 +62,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-14T00:58:15.900Z"
+  probed_at: "2026-12-15T00:54:29.887Z"
 ---
 
 # BC Friday Tips #36 Emoji in BC

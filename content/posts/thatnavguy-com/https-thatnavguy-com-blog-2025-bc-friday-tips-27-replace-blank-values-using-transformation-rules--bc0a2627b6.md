@@ -17,7 +17,7 @@ review:
   at: "2026-10-08T02:01:26.325Z"
   flags: []
 generated:
-  at: "2026-11-14T00:13:17.671Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -88,7 +88,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-14T00:58:31.943Z"
+  probed_at: "2026-12-15T00:54:44.414Z"
 ---
 
 # BC Friday Tips #27 Replace Blank Values using Transformation Rules

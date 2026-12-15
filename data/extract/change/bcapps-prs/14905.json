@@ -6,12 +6,12 @@
   "systems_joined": [
     "sales"
   ],
-  "summary": "Fixed an error that occurred when creating a Production Order due to a modal dialog being open in another window. The fix adjusts how dialog modality is handled in Sales Order pages across multiple localizations.",
+  "summary": "Fixes the 'A modal dialog is open in another window' error that appeared when creating a Production Order. The fix makes small edits to the Sales Order and Sales Order List pages in several localization layers and updates manufacturing and planning tests.",
   "key_points": [
-    "Resolves modal dialog conflict when initiating Production Order creation",
-    "Updates Sales Order page behavior across all localization layers",
-    "Affects both Sales Order and Sales Order List pages",
-    "Includes test updates to verify the fix works correctly"
+    "Fixes the modal dialog error when creating a Production Order",
+    "One-line edits to the Sales Order page in W1 and several country layers",
+    "Sales Order List page changed in W1, NA, NO and RU",
+    "Manufacturing and planning test codeunits updated"
   ],
   "change_kind": "fix",
   "behavior_change": true,

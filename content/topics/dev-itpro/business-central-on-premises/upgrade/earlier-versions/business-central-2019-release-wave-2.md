@@ -2,26 +2,26 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2019-release-wave-2
 type: topic
 title: Business Central 2019 release wave 2
-summary: Business Central 2019 release wave 2 (version 15) on-premises upgrade covers moving from version 14 (Spring 2019), installing version 15 updates, and checking upgrade compatibility. It answers questions about upgrade paths, technical versus unmodified-application upgrades, and cumulative update installation.
+summary: Business Central 2019 release wave 2 (version 15) on-premises upgrade documentation. It covers upgrade paths from version 14, unmodified and technical (C/AL to AL) upgrades, installing version 15 updates, and the upgrade compatibility matrix.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.144Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5bb4b20d80fe309b151423049af7dac66532c4aabde47b35222113b424e25a61
+  input_hash: 911f30b5b52469cf0d100df5e1268dda5c93c4a21805e04ed3300a7fc01e9ade
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
     title: Business Central Upgrade Compatibility Matrix
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -89,26 +89,27 @@ narrative: generated
 
 # Business Central 2019 release wave 2
 
-> Business Central 2019 release wave 2 (version 15) on-premises upgrade covers moving from version 14 (Spring 2019), installing version 15 updates, and checking upgrade compatibility. It answers questions about upgrade paths, technical versus unmodified-application upgrades, and cumulative update installation.
+> Business Central 2019 release wave 2 (version 15) on-premises upgrade documentation. It covers upgrade paths from version 14, unmodified and technical (C/AL to AL) upgrades, installing version 15 updates, and the upgrade compatibility matrix.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2019 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2019 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers upgrading on-premises Business Central from version 14 (Spring 2019) to 2019 release wave 2 (version 15), and keeping version 15 current. The entry page describes the migration strategies: a full uptake of the base and system applications, or a minimal upgrade of a customized application using customization extensions and symbols.
+This section is for administrators moving an on-premises Business Central installation from Spring 2019 (version 14) to 2019 release wave 2 (version 15), and for applying cumulative updates to version 15. It has no subtopics, only five pages.
 
-Two detailed procedures follow. One is for an unmodified application and one is the technical upgrade, which includes C/AL to AL code conversion. A separate page covers installing cumulative updates for version 15.
+Start with "Upgrade to Business Central 2019 Wave 2". It describes the strategies: full uptake of the base and system applications, or a minimal customized application upgrade. From there, choose "Upgrade an unmodified application" if you have no code changes. Choose "Technical Upgrade" if you have customizations that need C/AL to AL code conversion.
 
-Start with the upgrade overview to pick a path. Then follow the matching procedure. Use the compatibility matrix to confirm the minimum update versions required before you begin.
+"Install a version 15 update" covers cumulative updates within version 15. The "Business Central Upgrade Compatibility Matrix" shows which upgrade paths are supported across versions 14 to 29, so use it to plan later upgrades.
 
 ## Key points
 
-- Two upgrade routes from version 14 to version 15: unmodified application upgrade and technical upgrade.
-- Unmodified application upgrade: convert the database to the new platform, publish and synchronize extensions, install system and base applications, and run the data upgrade. It applies to single-tenant and multitenant deployments.
-- Technical upgrade involves C/AL to AL code conversion, database preparation, platform conversion and extension migration. It also covers the task scheduler, encryption management and control add-ins.
-- Installing a version 15 update involves platform upgrade, application update, extension uninstallation, database conversion, server instance configuration and license import.
-- The compatibility matrix lists minimum compatible update versions for upgrades between major releases and their minor updates, from version 14 through 28+.
-- Use the compatibility matrix to validate an upgrade path before upgrading on-premises or migrating to the cloud.
+- Upgrade paths to version 15 start from version 14 (Spring 2019).
+- Strategies include full uptake of base and system applications, or a minimal customized application upgrade.
+- Unmodified application upgrade converts the database to the new platform, publishes and synchronizes extensions, and runs data upgrade for single-tenant and multitenant setups.
+- Technical upgrade covers C/AL to AL code conversion, database preparation, platform conversion, and extension migration, including task scheduler, encryption management, and control add-ins.
+- Installing a version 15 update involves platform conversion, application update, extension uninstallation, server instance configuration, and license import.
+- The compatibility matrix lists supported upgrade paths between versions 14-29 and their minor updates.
+- Per the matrix, version 24 or earlier cannot upgrade directly to version 26 or later.
 
 ## Learn pages
 

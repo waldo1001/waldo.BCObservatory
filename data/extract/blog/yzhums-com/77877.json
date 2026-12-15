@@ -5,12 +5,12 @@
   "source": "yzhums-com",
   "published_at": "2026-12-12T06:34:32.000Z",
   "words": 764,
-  "summary": "December 2026 cumulative updates are released for Business Central across multiple versions. BC29.2 includes production and sandbox environment management in the Admin Center, with BC28.8, BC27.14 also released. The post provides version support timelines, build numbers, and guidance on release resources.",
+  "summary": "The post lists the December 2026 cumulative updates for Business Central: 29.2 (CU02, 2026 wave 2), 28.8 (CU08, 2026 wave 1) and 27.14 (CU14, 2025 wave 2), each with its application and platform build numbers. It also has a lifecycle table showing 29.x supported until Apr 5, 2028, 28.x until Oct 13, 2027 and 27.x until Apr 6, 2027. Links point to release plans, what's-new videos and a PowerPoint deck.",
   "key_points": [
-    "BC29 CU02 released with Admin Center updates for managing production and sandbox environments",
-    "Support timelines show BC29.x versions supported until April 5, 2028",
-    "Multiple versions updated simultaneously: BC29.2, BC28.8, BC27.14",
-    "Resources available including YouTube videos, release plans, and PowerPoint presentations"
+    "BC29 CU02 is version 29.2. On-premises builds are application 29.2.59433 and platform 29.0.59386, and SaaS W1 shows platform 29.0.59471.0",
+    "Updates 28.8 and 27.14 came out in the same December cycle, each with its own build numbers",
+    "Under the Modern Policy, support ends Apr 5, 2028 for 29.x, Oct 13, 2027 for 28.x and Apr 6, 2027 for 27.x. BC26 and earlier are end of life",
+    "The post links to what's-new videos, the release plan, a customer PowerPoint deck and Office Hours"
   ],
   "systems": [
     "administration",
@@ -27,7 +27,6 @@
   ],
   "objects": [],
   "features": [
-    "production and sandbox environment management",
     "admin center"
   ],
   "versions": [
@@ -39,12 +38,7 @@
     "2025 release wave 2"
   ],
   "language": "en",
-  "quotes": [
-    {
-      "text": "Managing Production and Sandbox Environments in the Admin Center",
-      "why_it_matters": "Key new feature in BC29.2 that enables better environment management for cloud deployments"
-    }
-  ],
+  "quotes": [],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {

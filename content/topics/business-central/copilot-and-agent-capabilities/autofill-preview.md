@@ -2,7 +2,7 @@
 id: topic/business-central/copilot-and-agent-capabilities/autofill-preview
 type: topic
 title: Autofill (preview)
-summary: Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. It answers questions about how to use suggestions, clipboard and web search sources, and about responsible AI, limits, data handling and review practices.
+summary: Autofill (preview) in Business Central is a Copilot feature that suggests values for blank editable fields on card and document pages. The section explains how to use it (update 26.4) and answers responsible AI questions about its capabilities, limits, data handling and review practices.
 tier: official
 language: en
 system: copilot
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 8406a11490be61746269d91e2f2beca6a554a13163db5043f73b92c451e15ddd
+  input_hash: d872e37b1a914b89f279a0007488466dac06471d95e685c9a38133d0ff67f1d3
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/autofill-fields-with-copilot
@@ -68,28 +68,28 @@ narrative: generated
 
 # Autofill (preview)
 
-> Autofill (preview) is a Copilot feature in Business Central that suggests values for blank editable fields on card and document pages. It answers questions about how to use suggestions, clipboard and web search sources, and about responsible AI, limits, data handling and review practices.
+> Autofill (preview) in Business Central is a Copilot feature that suggests values for blank editable fields on card and document pages. The section explains how to use it (update 26.4) and answers responsible AI questions about its capabilities, limits, data handling and review practices.
 
 Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Autofill (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Autofill with Copilot fills in blank editable fields on card and document pages. It suggests values based on page context, clipboard content, or web search. Users review each suggestion and can accept or discard it before saving. The pages refer to update 26.4 / version 26.4.
+Autofill with Copilot fills blank editable fields on card and document pages. Suggestions come from page context, business data, or text copied to the clipboard. You can accept or discard each suggestion.
 
-The section has two pages. "Autofill fields with Copilot (preview)" is the how-to page. It covers the Copilot icon on fields, auto paste from clipboard, web search suggestions, managing suggestions, keyboard shortcuts and clipboard access control. "Responsible AI FAQ for Autofill (preview)" explains capabilities, evaluation methodology, limitations, data residency, security and best practices for reviewing suggestions.
+The section has two pages. The usage page covers how to start Autofill with the Copilot icon, how auto paste from clipboard and web search work, and how to review and manage suggestions. It also covers conditional fields and FastTabs. The responsible AI FAQ covers what the feature can do, how it was evaluated, its limitations, data residency, security and content filtering, plus best practices for reviewing suggestions.
 
-Start with the usage page to learn how the feature works. Then read the FAQ before enabling it for users, especially if clipboard access or web search (Bing Search) matters for your data policies.
+Start with the usage page to learn the workflow. Then read the FAQ before enabling the feature for users, especially if web search or clipboard content is involved.
 
 ## Key points
 
-- Autofill suggests values for blank editable fields on card and document pages.
-- Suggestions can come from page context, clipboard content, or web search.
-- Users can accept or discard suggestions individually before saving.
-- Auto paste from clipboard is supported, with clipboard access control.
-- Keyboard shortcuts are available for working with suggestions.
+- Autofill fills blank editable fields on card and document pages using AI suggestions.
+- Suggestions can be based on page context, business data, or copied clipboard text.
+- You can accept or discard suggestions, and manage them after review.
+- Auto paste from the clipboard and web search integration are supported; the FAQ mentions Bing Search.
+- Conditional fields and FastTabs are supported.
 - The feature is in preview and the pages reference update/version 26.4.
-- The Responsible AI FAQ covers evaluation, limitations, data residency, security and content filtering.
-- The FAQ advises reviewing suggestions before saving them.
+- The responsible AI FAQ covers evaluation methodology, limitations, data residency, security and content filtering.
+- Users should review suggestions before accepting them.
 
 ## Learn pages
 

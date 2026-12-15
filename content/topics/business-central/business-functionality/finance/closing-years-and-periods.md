@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.911Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,7 +56,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/finance-prepare-audit-pbc-checklist
     title: Gather information for an audit
-    date: "2026-11-09"
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null

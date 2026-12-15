@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:00:57.473Z"
+  at: "2026-12-15T00:53:21.233Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 84902709caae14af9898ceb006f4f7b74f4078ed3589547ce9f2f28e660eb62b
+  input_hash: b654ffcf9464d47bb86092faaee426509222dbb41d889006259356d986f396b7
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app
@@ -285,7 +285,7 @@ First-party app · folder `src/Apps/W1/ExpenseAgent/app` · namespace `Microsoft
 
 The topic hubs whose Learn pages name this app's pages and reports (a table counts through the pages on it), by the number of the app's objects they document.
 
-- [Set up expense management](../topics/business-central/business-functionality/expense-management-preview/set-up-expense-management.md) (Business functionality > Expense management (preview)): 36 objects
+- [Set up expense management](../topics/business-central/business-functionality/expense-management-preview/set-up-expense-management.md) (Business functionality > Expense management (preview)): 39 objects
 - [Work with expenses in Business Central](../topics/business-central/business-functionality/expense-management-preview/work-with-expenses-in-business-central.md) (Business functionality > Expense management (preview)): 32 objects
 - [Expense management (preview)](../topics/business-central/business-functionality/expense-management-preview.md) (Business functionality): 9 objects
 - [Expense Agent overview](../topics/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview.md) (Copilot and agent capabilities > Expense Agent (preview)): 2 objects

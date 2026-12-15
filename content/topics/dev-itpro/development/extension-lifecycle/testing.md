@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -103,10 +103,14 @@ links:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044
     - post/gerardorenteria-blog/11565
     - post/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620
+    - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-autonomous-agent-weekend--030ecee688
+    - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-coverage-execute-and-a-guard-that-worked--6c4b521103
+    - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971
+    - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-v2-emit-through-bc--e1f81e05ab
     - post/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc
     - post/thinkaboutit-be/8418
-    - post/waldo-be/318755
     - post/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0
+    - post/yzhums-com/65533
   guidelines: []
   changes:
     - change/al-go/2343
@@ -140,7 +144,7 @@ coverage:
   learn: 8
   code: 0
   video: 9
-  blog: 7
+  blog: 11
   guideline: 0
 bc_forms:
   - 149000
@@ -219,10 +223,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [AL EventLens 0.1.6: the handler lens, and a fix that needed fixing](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044.md) (community post): "Handler lens shows test usage counts above handler functions such as MessageHandler, ConfirmHandler and PageHandler"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Testing enhancements enable HTTP request mocking with TestHttpRequestPolicy"
 - [Your Tests All Pass. I Have Bad News.](../../../../posts/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620.md) (community post): "Mutation testing is a technique that validates test quality by intentionally breaking code"
+- [AL Runner: A Weekend of Autonomous Agents, a Windows Cross-Check, and 59% of Microsoft's Tests Passing](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-autonomous-agent-weekend--030ecee688.md) (community post): "Microsoft BaseApp tests now passes 59.2%, and a hang was traced"
+- [AL Runner v2.2 and v2.3: Coverage, Quick Scripts, and a Watch Mode You Can Trust](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-coverage-execute-and-a-guard-that-worked--6c4b521103.md) (community post): "Watch mode now waits until file changes settle instead of a fixed"
+- [AL Runner: Testing Against Real Cronus Data, Debugging Restored, and Mutation-Ready Coverage](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971.md) (community post): "breakpoint debugging via a Debug Adapter Protocol server, per-test coverage for mutation"
+- [AL Runner v2: What Feedback Told Me v1 Was Missing](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-v2-emit-through-bc--e1f81e05ab.md) (community post): "enables integration testing against real Microsoft and third-party dependencies"
 - [Weekly Recap: August 7-14](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc.md) (community post): "AL Runner shipped 85 PRs fixing emulation-to-real-BC divergences in rename propagation"
 - [Business Central 29: What’s New in Page Scripting?](../../../../posts/thinkaboutit-be/8418.md) (community post): "Page Scripting integrates with CI/CD pipelines and complements AL automated tests"
-- [Agent Maron & waldo: Mission AL Runner](../../../../posts/waldo-be/318755.md) (community post): "AL code tests outside Business Central using Rust and an in-memory database"
 - [South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0.md) (community post): "structured approach to using AI for creating and scaling page scripting test automation"
+- [Dynamics 365 Business Central: Automatically enable Allow HttpClient Requests after custom extension/app installation](../../../../posts/yzhums-com/65533.md) (community post): "an install codeunit can read the current module info and set the flag on install"
 - [What's New: Run Page Scripts in CICD Pipelines (2024 release wave 2)](../../../../videos/5GoAzII20L0.md) (video): "Page scripting; automated testing; ci/cd pipelines"
 - [What's Next: AL-Go for GitHub (2025 release wave 1)](../../../../videos/6B6F38AswE8.md) (video): "AL-Go for GitHub security indirect templates nuget testing devops"
 - [Microsoft presents: Tests, dependencies, runners and evals for BC applications](../../../../videos/9CW5mydS9Vs.md) (video): "deterministic testing; propagated dependencies; application test library"

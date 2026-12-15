@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -241,6 +241,7 @@ links:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030
     - post/thedynamicsexplorer-com/10232
     - post/thedynamicsexplorer-com/37202
+    - post/yzhums-com/63644
     - post/yzhums-com/69215
   guidelines: []
   changes:
@@ -254,10 +255,12 @@ links:
     - change/bcapps/13336
     - change/bcapps/13601
     - change/bcapps/13861
+    - change/bcapps/14134
     - change/bcapps/14575
     - change/bcapps/14676
     - change/bcapps/14783
     - change/bcapps/14830
+    - change/bcapps/14849
     - change/bcapps/9089
     - change/bcapps/9195
     - change/bcapps/9282
@@ -275,7 +278,7 @@ coverage:
   learn: 19
   code: 60
   video: 4
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 6
@@ -423,10 +426,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13336 [master] Create Reminders fails with "There is no Reminder Line within the filter" when all overdue entries are On Hold (new communication texts)](../../../../changes/bcapps/13336.md) (code change): "Create Reminders fails with "There is no Reminder Line within the filter" when all overdue entries are On Hold"
 - [#13601 Fixes #8840: Fix TryGetDictionaryValueFromKey in Customer Statistics FactBox](../../../../changes/bcapps/13601.md) (code change): "Fixed TryGetDictionaryValueFromKey method in the Customer Statistics FactBox"
 - [#13861 [Master]- Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13861.md) (code change): "Adds missing dispute status code for on hold and document synchronization"
+- [#14134 [Master]-Cancel Posted Sales Credit Memo requires "Sales Line Disc. Account" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-](../../../../changes/bcapps/14134.md) (code change): "Canceling posted sales credit memos no longer requires"
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../../../../changes/bcapps/14575.md) (code change): "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT"
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
 - [#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history](../../../../changes/bcapps/14783.md) (code change): "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
 - [#14830 Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621](../../../../changes/bcapps/14830.md) (code change): "Customer Ledger Entry FactBox now correctly clears the detailed ledger entries count"
+- [#14849 Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled](../../../../changes/bcapps/14849.md) (code change): "Create Reminders Setup filters when one is removed"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "Customer, vendor, ledger entry and General Ledger Setup tables change"
 - [#9195 Fix Aged Accounts Receivable (Report 120) performance on large ledger history](../../../../changes/bcapps/9195.md) (code change): "Aged Accounts Receivable report (Report 120) now reads only the four columns"
 - [#9282 [Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.](../../../../changes/bcapps/9282.md) (code change): "Contact history descriptions in reminder automation now display the registered reminder number"
@@ -435,7 +440,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Untangling Your Books: Understanding Application of Entries in Business Central](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030.md) (community post): "Application of entries is the process of matching transactions like invoices and payments"
 - [Dynamics 365 Business Central – Three ways to post Sales Ledger Cash Receipts in Business Central](../../../../posts/thedynamicsexplorer-com/10232.md) (community post): "application of cash to invoices"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../../../../posts/thedynamicsexplorer-com/37202.md) (community post): "Payment Tolerance in Business Central can automatically write off small remaining invoice balances"
-- [Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)](../../../../posts/yzhums-com/69215.md) (community post): "Managing credit limits in Business Central involves setting maximum credit"
+- [Dynamics 365 Business Central: How to show a warning about low inventory on a sales document (Prohibit users from adding sales lines with low inventory)](../../../../posts/yzhums-com/63644.md) (community post): "show a warning about low inventory on a sales document"
+- [Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)](../../../../posts/yzhums-com/69215.md) (community post): "Managing credit limits in Business Central involves setting maximum credit amounts"
 - [Comparing Entering Customer Cash Receipts in Dynamics SL to Dynamics 365 Business Central](../../../../videos/6WVsS3j-HTw.md) (video): "Comparing Entering Customer Cash Receipts in Dynamics SL"
 - [Comparing entering Customer Cash Receipts in Dynamics GP to Dynamics 365 Business Central (2024)](../../../../videos/Dkd8_cGzIvc.md) (video): "Cash receipts; customer payments; customer receivables; invoice application"
 - [Comparing Trial Balance and Aging Reports between Dynamics SL and Dynamics 365 Business Central](../../../../videos/O2RPBlr_GiE.md) (video): "aging reports; accounts receivable aging; aged accounts receivable report"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:33.535Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -170,8 +170,8 @@ links:
     - change/bcapps/14638
     - change/bcapps/14803
     - change/bcapps/9005
-    - change/bcapps/9118
     - change/bcapps/9212
+    - change/bcapps/9224
     - change/bcapps/9467
     - change/bcapps/9531
 learn_toc_path:
@@ -273,8 +273,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/14638.md) (code change): "ensures these entries are posted as actual cost with Expected Cost = No"
 - [#14803 [Master]-Adjust Cost - Item Entries fails with "Production Blocked is Output" error when creating a Rounding adjustment for existing output entries](../../../../changes/bcapps/14803.md) (code change): "Adjust Cost - Item Entries fails with Production Blocked is Output error"
 - [#9005 (Bug 641089) Guard Item Ledger/Value Entry No. allocation in Item Jnl.-Post Line with CommitBehavior::Ignore](../../../../changes/bcapps/9005.md) (code change): "Item journal posting now prevents duplicate-key errors in concurrent scenarios"
-- [#9118 Bugs/master GitHub event batch 1745](../../../../changes/bcapps/9118.md) (code change): "Item Jnl.-Post Line changed in W1, APAC, CH, ES, IT and RU"
 - [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Cost Adjustment and Item Card pages now show a single"
+- [#9224 [main] GitHub event batch 1746](../../../../changes/bcapps/9224.md) (code change): "Item Jnl.-Post Line codeunit changed in the W1, APAC, CH, ES, IT and RU layers"
 - [#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line](../../../../changes/bcapps/9467.md) (code change): "reuse the standard General Ledger posting logic for inventory variances"
 - [#9531 [Master]- Report 152 "Calculate Low Level Code" terminates with error: "Cannot add instance as another with key %1 has already been added." after upgrade to v28.1](../../../../changes/bcapps/9531.md) (code change): "Report 152 "Calculate Low Level Code" terminates with error"
 - [Reopen Finished Production Orders](../../../../posts/olofsimren-com/3545.md) (community post): "work in progress; inventory adjustment"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -477,29 +477,28 @@ links:
     - video/fdP1HKBEDjA
     - video/gBB0elWQWM8
     - video/PIWxU93eCT4
+    - video/TSLXzbeyE7Y
   posts:
     - post/duiliotacconi-com/1667
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3905080819923012785--801fc3ed97
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-56-understand-missing-fields-in-copy-documents--e98f782aea
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-70-email-scenario-attachment--514b5a1c4e
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-74-copy-document--70de705561
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-84-item-missing-from-sales-line-lookup--ac89a8fbc6
     - post/thedynamicsexplorer-com/10326
     - post/yzhums-com/63644
     - post/yzhums-com/64277
     - post/yzhums-com/64609
-    - post/yzhums-com/65326
     - post/yzhums-com/66212
     - post/yzhums-com/68428
     - post/yzhums-com/69356
     - post/yzhums-com/70137
+    - post/yzhums-com/70554
     - post/yzhums-com/71137
     - post/yzhums-com/71304
     - post/yzhums-com/71489
     - post/yzhums-com/71648
     - post/yzhums-com/74940
-    - post/yzhums-com/75073
   guidelines: []
   changes:
     - change/bcapps/10005
@@ -542,7 +541,6 @@ links:
     - change/bcapps/14534
     - change/bcapps/8914
     - change/bcapps/9096
-    - change/bcapps/9118
     - change/bcapps/9143
     - change/bcapps/9222
     - change/bcapps/9224
@@ -569,8 +567,8 @@ children:
 coverage:
   learn: 133
   code: 138
-  video: 6
-  blog: 22
+  video: 7
+  blog: 20
   guideline: 0
 bc_forms:
   - 7
@@ -844,7 +842,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14534 Fix Sales FR feature activation data migration](../../../changes/bcapps/14534.md) (code change): "Sales FR feature activation now uses RecordRef-based copying instead of DataTransfer"
 - [#8914 [Master]- Changing Sales Order Line Description on a Sales Order unexpectedly changes the invoice total amounts.Changes](../../../changes/bcapps/8914.md) (code change): "Fixed an issue where editing a sales order line's description would unexpectedly change"
 - [#9096 Align Bill-to Name 2 editability with the other bill-to address fields on sales documents](../../../changes/bcapps/9096.md) (code change): "Bill-to Name 2 field on sales documents is now editable under the same conditions"
-- [#9118 Bugs/master GitHub event batch 1745](../../../changes/bcapps/9118.md) (code change): "Sales Line and Sales Shipment Line changed in W1 and many localization layers"
 - [#9143 Move French sales specifics to the new Sales FR first-party app](../../../changes/bcapps/9143.md) (code change): "French sales-specific functionality including SIREN No. fields and localized sales reports"
 - [#9222 [Main]- When issuing a prepayment invoice with an invoice discount applied, the prepayment amount does not take into account the total amount including tax.](../../../changes/bcapps/9222.md) (code change): "prepayment invoices with invoice discounts applied were not correctly including tax"
 - [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Copy Sales Document report changed in the W1 and APAC layers"
@@ -857,37 +854,36 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9656 [main] - Incorrect Prepayment Invoice Amount for Sales Orders with Invoice Discount, Prices Including VAT and negative non-inventory line.](../../../changes/bcapps/9656.md) (code change): "Fixes incorrect prepayment invoice amounts for sales orders with invoice discounts"
 - [#9688 [main] Hidden breaking change and instability on sales/purchase line insert](../../../changes/bcapps/9688.md) (code change): "Makes the v28 check that blocks inserting sales and purchase lines without an existing header more reliable"
 - [#9937 Fix error when selecting item as the line type in German language](../../../changes/bcapps/9937.md) (code change): "Fixed an error that occurred when selecting an item as the line type in German language"
-- [#9947 Allow long localized sales and purchase line type captions](../../../changes/bcapps/9947.md) (code change): "Sales and purchase document subforms no longer fail when a localized line type caption is longer than 20 characters"
+- [#9947 Allow long localized sales and purchase line type captions](../../../changes/bcapps/9947.md) (code change): "Sales and purchase document subforms no longer fail when a localized line type caption"
 - [#9960 [Extensibility Request] issue 30396: expose sales document lookup](../../../changes/bcapps/9960.md) (code change): "The lookup procedure in the Copy Sales Document report is now public"
 - [#9984 [Main] Error with unposted prepayment amounts on Order](../../../changes/bcapps/9984.md) (code change): "unposted prepayment amounts on sales and purchase orders"
 - [Sorting by Type and Line No. in Sales and Purchase Postings](../../../posts/duiliotacconi-com/1667.md) (community post): "sales and purchase posting process lines ordered by Type and then Line No."
 - [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "drop shipment lines are now visible and included in order planning calculations"
 - [How to Email Posted Sales Shipments and Return Receipts in Business Central 2026 Wave 1.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3905080819923012785--801fc3ed97.md) (community post): "email delivery, PDF generation, and attachment management for Posted Sales Shipments"
 - [BC Friday Tips #56 Understand Missing Fields in Copy Documents](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-56-understand-missing-fields-in-copy-documents--e98f782aea.md) (community post): "Shipping Agent Code and Shipping Agent Service Code exist on both Sales Order fields"
-- [BC Friday Tips #70 Email Scenario Attachment](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-70-email-scenario-attachment--514b5a1c4e.md) (community post): "default attachments that are automatically sent with every email"
 - [BC Friday Tips #74 Copy Document and Custom Field](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-74-copy-document--70de705561.md) (community post): "Custom fields added to Sales tables are automatically included when users copy documents"
 - [BC Friday Tips #84 Why Is Your Item Missing from the Sales Line Lookup?](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-84-item-missing-from-sales-line-lookup--ac89a8fbc6.md) (community post): "item does not appear in the Sales Line item lookup"
 - [Dynamics 365 Business Central – How to post a Sales Credit for an Item without affecting Inventory using an Item Charge](../../../posts/thedynamicsexplorer-com/10326.md) (community post): "post a Sales Credit for an Item without affecting Inventory"
-- [Dynamics 365 Business Central: How to show a warning about low inventory on a sales document (Prohibit users from adding sales lines with low inventory)](../../../posts/yzhums-com/63644.md) (community post): "show a warning about low inventory on a sales document when sales document quantities exceed inventory levels"
-- [Business Central 2025 wave 1 (BC26): Edit price lists in Excel (New sales pricing experience)](../../../posts/yzhums-com/64277.md) (community post): "edit sales price lists directly in Excel using the Edit in Excel action"
+- [Dynamics 365 Business Central: How to show a warning about low inventory on a sales document (Prohibit users from adding sales lines with low inventory)](../../../posts/yzhums-com/63644.md) (community post): "Prohibit users from adding sales lines with low inventory"
+- [Business Central 2025 wave 1 (BC26): Edit price lists in Excel (New sales pricing experience)](../../../posts/yzhums-com/64277.md) (community post): "Edit in Excel action now available on Sales Price List page"
 - [Dynamics 365 Business Central: “Hide Company Bank Account” setup in General Ledger Setup (Update Company Bank Account on posted documents)](../../../posts/yzhums-com/64609.md) (community post): "hides the Company Bank Account Code field from the Posted Sales Inv. - Update page"
-- [Dynamics 365 Business Central: How to bulk import marketing text to items – Customization](../../../posts/yzhums-com/65326.md) (community post): "bulk import marketing text for items in Business Central using a custom XMLPORT and CSV file"
 - [Dynamics 365 Business Central: Use a default quantity of 1 for all types on documents – Customization](../../../posts/yzhums-com/66212.md) (community post): "apply default quantity of 1 to other document line types"
 - [Dynamics 365 Business Central: Check posting date before posting (preview posting) in the sales and purchase documents – Customization](../../../posts/yzhums-com/68428.md) (community post): "checks whether the posting date on a sales or purchase document is in the current month"
 - [Dynamics 365 Business Central: How to automatically archive sales orders via AL (For example, Archive on Order Release)](../../../posts/yzhums-com/69356.md) (community post): "automatically archive sales orders when they are released using AL code"
 - [Dynamics 365 Business Central: Adding comments to Factbox/Report (Displaying Comments in a FactBox/Report)](../../../posts/yzhums-com/70137.md) (community post): "display sales comments in a ListPart page extension and in reports"
-- [Business Central 2026 release wave 1 (BC28): Send by Email & Standard Document Attachment Factbox for Posted Sales Shipments and Return Receipts](../../../posts/yzhums-com/71137.md) (community post): "send posted sales shipments and return receipts by email from Business Central"
+- [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "automatically populating extended texts on sales and purchase documents when enabled"
+- [Business Central 2026 release wave 1 (BC28): Send by Email & Standard Document Attachment Factbox for Posted Sales Shipments and Return Receipts](../../../posts/yzhums-com/71137.md) (community post): "ability to send posted sales shipments and return receipts by email"
 - [Business Central 2026 release wave 1 (BC28): Create purchase orders from drop shipments](../../../posts/yzhums-com/71304.md) (community post): "sales orders marked for drop shipment via the Create Purchase Orders"
-- [Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced](../../../posts/yzhums-com/71489.md) (community post): "allows undoing a posted sales shipment from a drop shipment via the Undo Shipment action"
+- [Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced](../../../posts/yzhums-com/71489.md) (community post): "reverse posted drop shipments when neither the sales shipment nor related purchase receipt has been invoiced"
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Shipment Lines, and Get Service Shipment Lines pages to help users"
 - [Dynamics 365 Business Central: Searches for duplicate external document numbers in sales documents and posted documents (Standard function/procedure)](../../../posts/yzhums-com/74940.md) (community post): "searches for duplicate external document numbers in sales documents and posted documents"
-- [Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)](../../../posts/yzhums-com/75073.md) (community post): "Adding a signature pad to the Sales Order page in Business Central"
 - [Drive Sales with AI-Generated Product Descriptions in Business Central (2024 release wave 1)](../../../videos/ayXdXFyFEjY.md) (video): "Drive Sales with AI-Generated Product Descriptions"
 - [What's New: Drop Shipments (2026 release wave 1)](../../../videos/DJ3LPRxn27g.md) (video): "Drop Shipments; flexible operation sequences; Get Order Lines; Receipt on Invoice"
 - [Comparing Entering Receivables Transactions in Dynamics SL to Dynamics 365 Business Central](../../../videos/fatcqVFrTXI.md) (video): "Sales invoice entry in Business Central"
 - [Comparing entering Receivables Transactions in Dynamics GP to Dynamics 365 Business Central (2024)](../../../videos/fdP1HKBEDjA.md) (video): "Sales invoices document in Business Central"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "Warn Salespeople That a Product Will Soon be Out of Stock"
 - [What's Cooking in Business Central: Edit Sales Price Lists in Excel](../../../videos/PIWxU93eCT4.md) (video): "sales price lists; excel integration; edit prices"
+- [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/TSLXzbeyE7Y.md) (video): "sales data analysis; customer insights; Copilot recommendations for sales"
 
 ## Business Central pages and reports
 

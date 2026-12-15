@@ -1,0 +1,23 @@
+{
+  "week": "2026-W51",
+  "input_hash": "1c902a7002fbee3f9347ff47b88178de9f0fa3cd75d5f85ea615888e5e91eac7",
+  "text": "The most important change this week is in inventory and warehouse posting. #15324 addresses a race condition in concurrent inventory posting in codeunit Item Jnl.-Post Line, where ReadUncommitted isolation could cause wrong remaining quantity updates on item ledger entries. #15092 makes transfer lines reject Qty. to Ship and Qty. to Receive values that do not match the unit of measure's rounding precision, with an error instead of silent rounding during posting. Partners with custom code that sets these fields should check for this. In subcontracting, #14896 keeps the purchase unit of measure when component lines are synchronized, converting quantities and rounding up to avoid under-procurement. Other fixes change behaviour in sales and e-documents. #14134 stops credit memo cancellation from requiring a sales line discount account when discount posting is off and the document has no discounts. #14119 lets ZUGFeRD and XRechnung documents be released and posted without a Sell-to E-Mail, and checks BT-49 and BT-10 instead. #14905 fixes the modal dialog error when creating a Production Order. #14720 shows agent descriptions on MCP configuration pages. #2501 fixes baseline artifact reuse for root projects in AL-Go incremental builds. #15127 adds an integration event to codeunit 1313. #12706 removes a duplicate CH layer file, and #11610 corrects CLEANSCHEMA tags on obsolete tables.",
+  "changes": 11,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.020016,
+  "at": "2026-12-15T00:16:07.874Z",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-15T00:59:27.481Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'credit memo cancellation' for #14134 could say 'posted sales credit memo cancellation' to match the pull request more closely.",
+      "Minor: the partner advice on #15092 is reasonable but should not be read as a breaking change; none of this week's pull requests are flagged breaking."
+    ],
+    "input_hash": "1c902a7002fbee3f9347ff47b88178de9f0fa3cd75d5f85ea615888e5e91eac7",
+    "cost_usd": 0.059716000000000005,
+    "applied": [],
+    "rejected_edits": []
+  }
+}

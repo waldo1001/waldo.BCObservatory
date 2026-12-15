@@ -12,7 +12,7 @@ review:
   at: "2026-12-13T01:08:54.104Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,7 +49,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports
     title: Approve Expense Reports and Travel Requests
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
@@ -112,7 +112,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests
     title: Create and Submit Travel Requests in Expense Agent
-    date: "2026-11-04"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
@@ -126,14 +126,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview
     title: Expense Agent Overview for Business Central
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
     title: Expense Agent Overview in Business Central
-    date: "2026-11-04"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
@@ -273,7 +273,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses
     title: Review and Edit Expenses in Expense Agent
-    date: "2026-10-02"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null

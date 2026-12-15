@@ -1,37 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/development/system-and-application-reference-documen/creating-new-modules",
-  "input_hash": "e9ac02ee63658772856b4f1860b3690dc15fe5e0a27ccd03b38648669753f192",
-  "summary": "Creating new modules covers how to create, change, and contribute System Application modules in the BCApps repository. It answers questions on environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, tests, and the pull request workflow.",
-  "overview": "This section is for developers who want to add or modify a module in the Business Central System Application through the BCApps repository. It walks through the full path: requirements, local environment, module design, implementation, tests, and contribution.\n\nStart with \"Get started with modules\" for requirements (AL development, Git) and an entry point to creating or modifying modules. Then follow \"Set up an environment for developing a module\", which uses GitHub, Docker, BcContainerHelper, and Visual Studio Code. \"Module Architecture in the System Application\" gives the design rules for API design, packaging, dependencies, object accessibility, and testing.\n\nFor the actual work, use \"Create a new module in the System Application\" for a new module (app.json, facade and implementation codeunits, tests, pull request) or \"Change a System Application module\" for existing ones. \"Create a .NET Wrapper Module\" covers exposing .NET functionality in AL, with the Regex module as the example.",
+  "input_hash": "816de1fd525e435787449cbd45ee34bed367155c4b2de9165d8342badedcd4ae",
+  "summary": "Creating new modules covers how to build, change and contribute modules in the Business Central System Application through the BCApps repository. It answers questions about environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, data migration apps and the pull request workflow.",
+  "overview": "This section is for developers who want to add or modify modules in the System Application. It starts with general requirements and getting-started steps (AL development, Git, environment setup), then moves to setting up a local environment with GitHub, Docker, BcContainerHelper and Visual Studio Code.\n\nThe architecture page gives design recommendations for API design, packaging, dependencies, object accessibility and testing. The task pages build on it: create a new module (app.json, facade and implementation codeunits, tests, pull request), change an existing module, create a .NET wrapper module (Regex is the example), and create a data migration app using facades.\n\nStart with \"Get started with modules\", then set up the environment and read the architecture page before following the create or change guides.",
   "key_points": [
-    "Modules are developed and contributed in the BCApps repository using Git and pull requests.",
-    "Development environment uses GitHub, Docker, BcContainerHelper, and Visual Studio Code.",
-    "A new module needs a module structure with an app.json file, a public facade codeunit, and an implementation codeunit.",
-    "Tests are added alongside the module; the new-module guide follows a test-driven approach.",
-    "Architecture guidance covers the Internal access modifier, Access property for table fields, SingleInstance, Extensible, and internalsVisibleTo configuration.",
-    "Changing an existing module means updating the implementation, exposing functionality through the public API, and adding tests.",
-    ".NET wrapper modules use codeunits and temporary tables, with facade, argument-table, and constructor handling patterns.",
-    "The new-module guide references version 17.0.0.0."
+    "Get started with modules lists the requirements: AL development, Git, environment setup, and contribution guidelines.",
+    "Environment setup uses the BCApps repository from GitHub, a Docker container, BcContainerHelper and Visual Studio Code.",
+    "Architecture guidance covers public facade design, the internal access modifier, the Access property for table fields, SingleInstance, Extensible and internalsVisibleTo configuration.",
+    "Creating a new module involves an app.json file, a facade codeunit, an implementation codeunit, tests and a GitHub pull request (version 17.0.0.0 is mentioned).",
+    "Changing a module means updating the implementation, exposing functionality through the public API, adding tests, and following the Git and pull request workflow.",
+    "A .NET wrapper module exposes .NET functionality in AL using codeunits and temporary tables, with the facade and argument-table patterns, and Regex as the example.",
+    "A data migration app registers a migrator, stages source data, maps records through entity facades, and tracks status and errors using the framework's event-driven design."
   ],
-  "members_used": 6,
+  "members_used": 7,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-03T01:01:25.607Z",
+  "at": "2026-12-15T01:00:49.810Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012945
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.099Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 'The new-module guide references version 17.0.0.0' is supported by the page's versions field. However, it is low-value, and the source does not say what the number refers to (likely a version value used in app.json), so it could be misread as a Business Central product version.",
-      "Overview names Visual Studio Code and Git workflow only for the environment setup. The Change page also lists them, but leaving that out is not an error."
-    ],
-    "input_hash": "e9ac02ee63658772856b4f1860b3690dc15fe5e0a27ccd03b38648669753f192",
-    "cost_usd": null
+    "cost_usd": 0.013680999999999999
   }
 }

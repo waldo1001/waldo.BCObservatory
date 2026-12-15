@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T23:05:07.368Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-15T00:56:01.681Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -101,6 +101,11 @@ links:
       title: Power BI Inventory app semantic model
       label: possibly related
       why: names Table 7312 "Warehouse Entry"
+      by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages
+      title: Set Up Company Configuration Packages
+      label: possibly related
+      why: names Table 5769 "Warehouse Setup"
       by: code
     - to: video/pEXl-POet_4
       title: "What's New: Project and Service Management (2024 release wave 1)"
@@ -271,6 +276,7 @@ As heard in the captions. A name that matches one object page by exact type and 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
 - [Power BI Inventory app semantic model](https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-app-semantic-model) — possibly related: names Table 7312 "Warehouse Entry"
+- [Set Up Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages) — possibly related: names Table 5769 "Warehouse Setup"
 - [What's New: Project and Service Management (2024 release wave 1)](../videos/pEXl-POet_4.md) — possibly related: both name Table 7312 "Warehouse Entry"
 
 Presenters (as heard): B Knutsen.

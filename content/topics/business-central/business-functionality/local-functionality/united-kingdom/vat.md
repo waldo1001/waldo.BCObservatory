@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:12.177Z"
   flags: []
 generated:
-  at: "2026-10-28T11:04:14.111Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,7 +74,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/12135
-    - change/bcapps/12813
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -146,7 +145,6 @@ The setup pages cover reverse charge VAT, used to prevent Missing Trader Interco
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#12135 Fix Reverse Charge VAT upgrade migration](../../../../../changes/bcapps/12135.md) (code change): "Reverse Charge VAT upgrade migration to properly transfer legacy values"
-- [#12813 [GB] Fix reverse charge VAT sales posting](../../../../../changes/bcapps/12813.md) (code change): "GB reverse-charge VAT sales posting now correctly handles zero-quantity lines"
 
 ## Business Central pages and reports
 

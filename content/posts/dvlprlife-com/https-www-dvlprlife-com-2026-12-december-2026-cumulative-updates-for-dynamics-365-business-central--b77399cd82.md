@@ -14,16 +14,16 @@ tags:
   - compatibility
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-15T00:58:44.696Z"
   flags: []
 generated:
-  at: "2026-12-15T00:16:46.754Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: dde560351734cfbe278224bf33943f785535a75c4ceebaecdec349cfe8e37801
+  input_hash: e5a649a581dd40cf1cf176022df068dcb7ed082fb6f9c3dd9fe076ff7bbcb9b7
 evidence:
   - kind: blog
     url: https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/
@@ -82,18 +82,18 @@ versions_mentioned:
 preview:
   embeddable: true
   frame_url: null
-  image: null
-  image_alt: null
-  image_w: null
-  image_h: null
-  site_name: null
-  favicon: null
-  probed_at: "2026-12-12T01:02:05.114Z"
+  image: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
+  image_alt: DvlprLife.com
+  image_w: 270
+  image_h: 270
+  site_name: DvlprLife.com
+  favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
+  probed_at: "2026-12-15T00:54:24.610Z"
 ---
 
 # December 2026 Cumulative Updates for Dynamics 365 Business Central
 
-[Read the post](https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/) · DvlprLife (Brad Prendergast) · 2026-12-14 · 139 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/) · DvlprLife (Brad Prendergast) · 2026-12-14 · 139 words · tier community · reviewed (checked by Opus)
 
 > Cumulative updates for Dynamics 365 Business Central are available in December 2026. Organizations using on-premises versions should verify compatibility with their customizations before applying the updates to versions 29.2, 28.8, or 27.14, with online customers being automatically upgraded.
 

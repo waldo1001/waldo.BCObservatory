@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/system-and-application-reference-documen
 type: topic
 title: System and application reference documentation
-summary: System and application reference documentation describes how the Business Central application is split into modular layers, mainly System Application (ERP agnostic) and Business Foundation (ERP related). It answers questions about the layered architecture and how to create or contribute System Application modules in the BCApps repository.
+summary: System and application reference documentation explains how the Business Central application is organized into modular layers and how to contribute modules to the System Application through the BCApps repository. It answers questions about the System Application and Business Foundation layers, module architecture, and the contribution workflow.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.071Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 6b7d5e6e482a5ff28386b57aa661ee839a7079cd345b32c47554cbfc32051f11
+  input_hash: b60b5235561d8e719ec5c6920c8e1a32fc382290a6c14ffee490e8681803d4de
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-change-a-module
@@ -29,6 +29,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-a-wrapper-module
     title: Create a .NET Wrapper Module
     date: "2025-06-16"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app
+    title: Create a Data Migration App Using Facades
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null
@@ -94,43 +101,43 @@ parent: topic/dev-itpro/development
 children:
   - topic/dev-itpro/development/system-and-application-reference-documen/creating-new-modules
 coverage:
-  learn: 7
+  learn: 8
   code: 0
   video: 0
   blog: 4
   guideline: 0
 bc_forms: []
-member_hash: 98ef6732d6681797c8297b386cfded76d205884c7f79b1f257a2ad1cf3d51205
+member_hash: 23ce03a9e370ee7c69829ad0aefed3ab60ddd0fcb05357ae074535a6b105469c
 narrative: generated
 ---
 
 # System and application reference documentation
 
-> System and application reference documentation describes how the Business Central application is split into modular layers, mainly System Application (ERP agnostic) and Business Foundation (ERP related). It answers questions about the layered architecture and how to create or contribute System Application modules in the BCApps repository.
+> System and application reference documentation explains how the Business Central application is organized into modular layers and how to contribute modules to the System Application through the BCApps repository. It answers questions about the System Application and Business Foundation layers, module architecture, and the contribution workflow.
 
-Path: [Development](../development.md) > System and application reference documentation · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../development.md) > System and application reference documentation · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how the Business Central application is organized. The application is being refactored into smaller modular layers to improve code organization and maintainability. The System Application layer holds ERP agnostic functionality, and the Business Foundation layer holds ERP related functionality.
+This section describes the structure of the Business Central application. The application is being refactored into smaller modular layers to improve code organization and maintainability. The System Application layer holds ERP agnostic functionality, and the Business Foundation layer holds ERP related functionality.
 
-The overview page gives the architectural picture and is the place to start. The Creating new modules subtopic (6 pages) builds on it with practical guidance for developers who want to add or change System Application modules in the BCApps repository.
+The section has one overview page and one subtopic. The overview page explains the layering and is the place to start. The subtopic, Creating new modules, is the practical follow-up for developers who want to build, change or contribute modules in the System Application through the BCApps repository.
 
-That subtopic covers environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, tests, and the pull request workflow.
+Creating new modules has seven pages. They cover environment setup, module architecture, facade and implementation codeunits, .NET wrapper modules, data migration apps and the pull request workflow. Read the overview first, then move to the subtopic when you are ready to work in the repository.
 
 ## Key points
 
-- The application is being refactored into smaller modular layers for better code organization and maintainability.
-- System Application contains ERP agnostic functionality.
-- Business Foundation contains ERP related functionality.
-- Start with the Overview of the application page for the layer concepts.
-- Creating new modules explains how to create, change, and contribute System Application modules in the BCApps repository.
-- Module guidance includes facade and implementation codeunits and .NET wrapper modules.
-- The contribution guidance covers environment setup, tests, and the pull request workflow.
+- The application is being refactored into smaller modular layers to improve code organization and maintainability.
+- The System Application layer contains ERP agnostic functionality.
+- The Business Foundation layer contains ERP related functionality.
+- Creating new modules explains how to build, change and contribute modules through the BCApps repository.
+- The subtopic covers environment setup and module architecture.
+- It also covers facade and implementation codeunits, and .NET wrapper modules.
+- It includes data migration apps and the pull request workflow for contributions.
 
 ## Subtopics
 
-- [Creating new modules](system-and-application-reference-documen/creating-new-modules.md) (6 pages)
+- [Creating new modules](system-and-application-reference-documen/creating-new-modules.md) (7 pages)
 
 ## More Learn pages
 

@@ -2,26 +2,26 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2023-release-wave-2
 type: topic
 title: Business Central 2023 release wave 2
-summary: Business Central 2023 release wave 2 (version 23) upgrade documentation for on-premises deployments. It answers questions about upgrade paths from versions 14 through 22, installing a version 23 update, C/AL to AL conversion, moving tables between extensions, and permission set and report changes.
+summary: Upgrade documentation for on-premises Business Central 2023 release wave 2 (version 23). It covers upgrade paths from versions 14 to 22, technical upgrade steps, C/AL to AL conversion, moving tables between extensions, and permission and report changes.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.863Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: c698230e08eb14cb1a968038a09351ed6e55b9539031760c98ab3ebf0d81a88f
+  input_hash: 32bbdcff320c6d15993e91dab3df28197aca4af76520daf29d6baf0bc2c67d35
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
     title: Business Central Upgrade Compatibility Matrix
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -187,26 +187,28 @@ narrative: generated
 
 # Business Central 2023 release wave 2
 
-> Business Central 2023 release wave 2 (version 23) upgrade documentation for on-premises deployments. It answers questions about upgrade paths from versions 14 through 22, installing a version 23 update, C/AL to AL conversion, moving tables between extensions, and permission set and report changes.
+> Upgrade documentation for on-premises Business Central 2023 release wave 2 (version 23). It covers upgrade paths from versions 14 to 22, technical upgrade steps, C/AL to AL conversion, moving tables between extensions, and permission and report changes.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2023 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2023 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects the upgrade guidance for Business Central 2023 release wave 2 (version 23). The entry page, "Upgrade to Business Central 2023 Wave 2", lists upgrade paths, technical upgrade details and deprecated features to review. The general information page adds notes for versions 23, 24 and 25, including cloud migration, deployment changes and report platform updates.
-Technical upgrade pages are split by source version: version 14 (C/AL), version 19, and versions 20-22. A separate page covers upgrading the Microsoft System and Base Application from versions 15-22. For version 14, there are separate guides for unmodified and customized C/AL applications. Customized applications also need C/AL to AL conversion with Txt2Al and table migration between extensions using migration.json.
-Start with the compatibility matrix and the entry page to confirm your path. Then follow the technical upgrade page for your source version. Read the permission set and report upgrade pages if you come from version 18-19 or earlier than version 20. The install-a-version-23-update page covers minor updates on an existing version 23 deployment.
+This section is the upgrade guide for Business Central on-premises 2023 release wave 2 (version 23). The page "Upgrade to Business Central 2023 Wave 2" is the entry point. It lists upgrade paths, technical upgrade details and deprecated features to review first. The compatibility matrix shows which versions can upgrade to which.
+
+The technical upgrade pages depend on the starting version. There are separate pages for upgrading from version 14, from version 19, and from versions 20 to 22. A further page covers upgrading the Microsoft System and Base Application from versions 15 to 22. For version 14 there are two routes: an unmodified C/AL application, and a customized one that needs extensions and table migration. "Install a version 23 update" covers applying a 2023 release wave 2 update to an existing installation.
+
+Supporting pages cover C/AL to AL conversion with Txt2Al, migrating tables and fields between extensions with migration.json (up or down the dependency graph), upgrading permission sets, and upgrading reports. One page covers the India Data Migration Toolkit, which targets a different release (2021 release wave 2). Start with the overview and the compatibility matrix, then follow the page for your source version.
 
 ## Key points
 
-- The compatibility matrix gives minimum compatible update versions for upgrade paths from version 14 through 28+.
-- Technical upgrade guides exist for version 14 to 23, version 19 to 23, and versions 20, 21 or 22 to 23; steps include database conversion, extension recompilation, and tenant synchronization.
-- Version 14 customized C/AL solutions are converted to AL with the Txt2Al tool, which also covers .NET interoperability and test library conversion.
-- Customized version 14 upgrades use a table migration extension, migration.json and the DestinationAppsForMigration server setting, with a two-phase data upgrade.
-- Moving tables and fields between extensions differs by direction: down the dependency graph uses migration.json; up the graph needs a two-stage process with a transition extension.
-- Permission sets move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.
-- Report upgrade guidance for version 20 and later covers platform rendering, event changes, and Word and custom report layouts.
-- Installing a version 23 update on-premises uses PowerShell cmdlets for platform and application update, extension recompilation and license import.
+- The compatibility matrix covers upgrade paths between versions 14 and 29. Version 24 or earlier cannot upgrade directly to version 26 or later.
+- Technical upgrade pages exist for three source ranges: version 14, version 19, and versions 20 to 22. Each covers database conversion, extension recompilation, tenant synchronization and permission set upgrade.
+- A separate page covers upgrading the Microsoft System and Base Application from versions 15 to 22 to version 23. It includes license import and Czech language-specific synchronization guidance.
+- Customized version 14 C/AL applications are upgraded by converting code to AL extensions with Txt2Al. Tables are moved through a table migration extension, and the DestinationAppsForMigration server setting is used. The data upgrade runs in two phases.
+- Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is a direct transfer. Moving up needs a transition extension and a two-stage deployment.
+- Permission sets move from legacy data-based permissions to AL object-based permissions, using Permission Set and Permission Set Extension objects (versions 18 and 19).
+- Report upgrade guidance for version 20 and later covers the new platform rendering model, report event changes, and handling of Word and custom report layouts.
+- Installing a version 23 update on-premises uses PowerShell cmdlets for platform conversion, extension recompilation, and application update.
 
 ## Learn pages
 

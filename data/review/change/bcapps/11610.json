@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/11610",
+  "input_hash": "ca5cb6042e5fb30cbb5d7c9a5279269ee569474511fc51fcc2530f0de5e9a7c9",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-15T00:59:07.304Z",
+  "issues": [
+    "The guard additions, version corrections, boundary fixes and layer list match the description and files.",
+    "behavior_change false is acceptable: these are preprocessor guards with no runtime logic, although the description notes they can change which declarations exist in cleanup builds."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027742,
+    "changes_in_call": 5
+  }
+}

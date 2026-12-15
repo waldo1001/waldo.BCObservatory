@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -435,7 +435,6 @@ links:
     - post/duiliotacconi-com/1457
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73
     - post/olofsimren-com/3585
-    - post/yzhums-com/70554
     - post/yzhums-com/73895
     - post/yzhums-com/74106
     - post/yzhums-com/74476
@@ -475,7 +474,7 @@ coverage:
   learn: 75
   code: 101
   video: 4
-  blog: 9
+  blog: 8
   guideline: 0
 bc_forms:
   - 30
@@ -677,7 +676,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "Define Item Attributes for Item Variants"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central, such as reorder points"
-- [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "Extended text allows you to expand descriptions for items, stock-keeping units, general ledger accounts"
 - [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../posts/yzhums-com/73895.md) (community post): "Item Reclassification Journal to merge lot numbers by updating"
 - [Dynamics 365 Business Central: How to create a new item from a picture/image (Out-of-the-Box)](../../../posts/yzhums-com/74106.md) (community post): "New from picture action, found under the arrow next to New on the Items page"
 - [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../../../posts/yzhums-com/74476.md) (community post): "Item attributes allow businesses to assign and search items"

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T00:59:05.861Z"
+  at: "2026-12-15T00:50:52.796Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: edc6d6d12a9295ec40cd3f83e34ac86a59e5dd6185f3b63341f5b349382fcd6a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/W1/AgentDesignExperience/app/PermissionSets/AgentDesigner.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Apps/W1/AgentDesignExperience/app/PermissionSets/AgentDesigner.Entitlement.al
     title: src/Apps/W1/AgentDesignExperience/app/PermissionSets/AgentDesigner.Entitlement.al (releases/29.x)
     date: null
-    commit: ffd1a82d646948e08c0d67193da8b722dd71c126
+    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Agent Designer" in AgentDesignExperience (System.Agents.Designer). Introduced in BC29, still in BC30.
 
-AgentDesignExperience · System.Agents.Designer · BC29-30 · [source at ffd1a82d](https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Apps/W1/AgentDesignExperience/app/PermissionSets/AgentDesigner.Entitlement.al) · facts from BC29
+AgentDesignExperience · System.Agents.Designer · BC29-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Apps/W1/AgentDesignExperience/app/PermissionSets/AgentDesigner.Entitlement.al) · facts from BC29
 
 ## Across versions
 

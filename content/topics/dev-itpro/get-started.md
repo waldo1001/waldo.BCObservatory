@@ -2,20 +2,20 @@
 id: topic/dev-itpro/get-started
 type: topic
 title: Get started
-summary: Get started is the entry section for Business Central. It covers product orientation (Learn), app development (Develop), selling and onboarding (Sell), frequently asked questions, and help and support. It answers where to begin, what the product does, and how partners build, sell and get support.
+summary: The Get started section of Business Central is an entry point for learning the product, developing and publishing apps, selling to customers as a partner, finding FAQ answers, and getting help. It helps route questions about product orientation, app development, partner selling and common practical issues.
 tier: official
 language: en
 review:
   state: reviewed
   by: opus
-  at: "2026-12-05T01:04:19.774Z"
+  at: "2026-12-15T01:01:33.894Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4cf9a1b687ab46b89ee033d001e04b1aa8c8b0be657cd780dc9d7c645a83f393
+  input_hash: cdfbc7790aab1b9029486e9ad48468b3d0177d7c3cc80a4729a82cd263f19aab
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/appsource
@@ -381,28 +381,27 @@ narrative: generated
 
 # Get started
 
-> Get started is the entry section for Business Central. It covers product orientation (Learn), app development (Develop), selling and onboarding (Sell), frequently asked questions, and help and support. It answers where to begin, what the product does, and how partners build, sell and get support.
+> The Get started section of Business Central is an entry point for learning the product, developing and publishing apps, selling to customers as a partner, finding FAQ answers, and getting help. It helps route questions about product orientation, app development, partner selling and common practical issues.
 
 Path: Get started · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Get started groups the first pages a newcomer to Business Central needs. It has no pages of its own and is organized into five subtopics: Learn, Develop, Sell, Frequently asked questions, and Help and support.
+Get started groups five subtopics: Learn, Develop, Sell, Frequently asked questions, and Help and support. It has no pages of its own, so each subtopic is the place to go for its area.
 
-Learn is the starting point for orientation. It describes supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. Develop is the largest subtopic (36 pages). It covers building, customizing, publishing and maintaining apps, including Marketplace submission. Sell covers how partners and organizations take Business Central to customers, from reselling and onboarding to selling apps.
+Start with Learn for an orientation: supported business functionality, design details for complex features, guided walkthroughs, Contoso Coffee demo data, and partner resources. Developers go to Develop, which is the largest subtopic (36 pages). It covers app components, tenant customization, localization, Marketplace submission and validation, app lifecycle, and embed apps.
 
-The FAQ answers practical questions on AL development, app testing, Marketplace, library apps, cloud migration and the discontinued Windows client. Help and support (10 pages) completes the section; its contents are not described here, so open its pages for support details.
+Partners and resellers use Sell for enrollment, onboarding customers, reusing configuration packages and selling apps through Marketplace. The FAQ collects short how-and-why answers on AL development, app testing, Marketplace updates, library apps, cloud migration and the discontinued Windows client. Help and support (10 pages) is also part of the section, but no summary of its content was available.
 
 ## Key points
 
-- Learn (6 pages) explains what Business Central can do, with guided walkthroughs and Contoso Coffee demo data for practice.
-- Learn also points partners to readiness and community content.
-- Develop (36 pages) covers app components, tenant customization, localization, app lifecycle and embed apps.
-- Develop also covers Marketplace submission and validation, and Microsoft versus partner responsibilities.
-- Sell (5 pages) covers reselling online, onboarding customers, company configuration packages, customizing the application, and selling apps through Marketplace.
-- Sell also addresses partner setup, licensing and onboarding tools.
-- The FAQ (9 pages) covers AL development, app testing, Marketplace updates, library apps, cloud migration and the discontinued Windows client.
-- Help and support (10 pages) is part of the section; its contents are not described here, so open its pages for specifics.
+- Learn (6 pages) covers supported functionality, design details for complex features, walkthroughs, Contoso Coffee demo data and partner readiness and community resources.
+- Develop (36 pages) covers building, customizing, publishing and maintaining apps, including localization and embed apps.
+- Develop also explains Marketplace submission and validation, the app lifecycle, and Microsoft versus partner responsibilities.
+- Sell (5 pages) covers becoming an online reseller, onboarding customers, customizing the app, reusing configuration packages and selling apps through Marketplace.
+- Sell answers questions on partner enrollment, licensing, onboarding tools and app commercialization.
+- The FAQ (9 pages) covers AL development, app testing, Marketplace submission and updates, library apps, cloud migration and the discontinued Windows client.
+- Help and support (10 pages) is part of the section, but its content is not summarized here.
 
 ## Subtopics
 

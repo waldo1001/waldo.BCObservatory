@@ -2,7 +2,7 @@
 id: source/yt-hougaard
 type: source
 title: Erik Hougaard
-summary: "Erik Hougaard (MVP): 27 videos in the knowledge base, 2026-09-21 to 2026-12-13, mostly about development, reporting, sales."
+summary: "Erik Hougaard (MVP): 28 videos in the knowledge base, 2026-09-21 to 2026-12-14, mostly about development, reporting, sales."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:16:23.065Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0a72197d832d9c4def356e7b71a56314a3584a0cce4d562f330550203820e924
+  input_hash: 85e888911390646fc286930a8b298d9755462c5a509ce0cfd73265ec4a852092
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
@@ -62,6 +62,7 @@ links:
     - video/gGgIx5EOXTE
     - video/FzsedSHN6iA
     - video/eM4RyUT6DjE
+    - video/4dCUyKyoWn8
   posts: []
   guidelines: []
 source_id: yt-hougaard
@@ -70,7 +71,7 @@ url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
 author: Erik Hougaard
 mvp: true
 full_text: false
-item_count: 27
+item_count: 28
 footprint:
   systems:
     - id: development
@@ -104,16 +105,16 @@ footprint:
       weight: 3
     - id: advanced spreadsheets and reporting
       weight: 2
-    - id: app installation
+    - id: app conflicts
       weight: 2
   objects:
+    - id: table customer table
+      weight: 3
     - id: page Customer
       weight: 2
     - id: table Customer
       weight: 2
     - id: table customer ledger entries
-      weight: 2
-    - id: table customer table
       weight: 2
     - id: codeunit A_FirePistol
       weight: 1
@@ -139,12 +140,12 @@ footprint:
     - id: feature/573336
       weight: 1
 first_item: "2026-09-21"
-last_item: "2026-12-13"
+last_item: "2026-12-14"
 ---
 
 # Erik Hougaard
 
-> Erik Hougaard (MVP): 27 videos in the knowledge base, 2026-09-21 to 2026-12-13, mostly about development, reporting, sales.
+> Erik Hougaard (MVP): 28 videos in the knowledge base, 2026-09-21 to 2026-12-14, mostly about development, reporting, sales.
 
 [https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw](https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw) · channel · tier community
 
@@ -152,16 +153,16 @@ last_item: "2026-12-13"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (10) | advanced spreadsheets (6) | page Customer (2) |
-| reporting (10) | al development (4) | table Customer (2) |
-| sales (3) | data visualization (4) | table customer ledger entries (2) |
-| administration (2) | live data (4) | table customer table (2) |
+| development (10) | advanced spreadsheets (6) | table customer table (3) |
+| reporting (10) | al development (4) | page Customer (2) |
+| sales (3) | data visualization (4) | table Customer (2) |
+| administration (2) | live data (4) | table customer ledger entries (2) |
 | finance (1) | ai agent (3) | codeunit A_FirePistol (1) |
 | integration (1) | excel integration (3) | codeunit Azure blob storage code units (1) |
 |  | slicers (3) | codeunit caption code unit (1) |
 |  | spreadsheets (3) | codeunit codeunits (1) |
 |  | advanced spreadsheets and reporting (2) | codeunit controller in (1) |
-|  | app installation (2) | codeunit Mermaid diagram codeunits (1) |
+|  | app conflicts (2) | codeunit Mermaid diagram codeunits (1) |
 |  |  | codeunit P underscore damage M object (1) |
 |  |  | codeunit Quake engine (1) |
 
@@ -170,7 +171,7 @@ last_item: "2026-12-13"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************** 14
-- 2026-Q4: ************* 13
+- 2026-Q4: ************** 14
 
 ## Roadmap features it demonstrates
 
@@ -180,6 +181,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [Running Business Central with 400+ Apps Installed!](../videos/4dCUyKyoWn8.md) (2026-12-14)
 - [Introducing Magic Notes for Business Central](../videos/eM4RyUT6DjE.md) (2026-12-13)
 - [What happens if you install all the apps in Business Central?](../videos/FzsedSHN6iA.md) (2026-12-07)
 - [How I reduced my on-prem pipeline from 138 to 17 builds of Business Central](../videos/gGgIx5EOXTE.md) (2026-11-30)
@@ -199,6 +201,5 @@ Items per quarter, oldest first:
 - [Use Page Regions to Present your Reports and Data in Business Central (Advanced Spreadsheets)](../videos/5qWLFUqFsi0.md) (2026-09-21)
 - [Add a live Chart of your Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/iqyfWujhfnE.md) (2026-09-21)
 - [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../videos/eDi32pS8eMo.md) (2026-09-21)
-- [Edit Sales Orders in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/crDXSPsoIQ8.md) (2026-09-21)
 
 Source: videos of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

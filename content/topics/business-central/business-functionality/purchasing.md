@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -692,7 +692,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9729 [MAIN]-The system throws the error while posting a receipt against a Subcontracting Order.](../../../changes/bcapps/9729.md) (code change): "Fixed subcontracting receipt posting to correctly handle multiple item variants"
 - [#9783 [Master] Purchase Return Order Posting Fails for Manually Reserved Lot-Tracked Items with Exact Cost Reversing Mandatory Enabled: "Applies-to Entry must not be filled out when reservations exist in Item Ledger Entry Entry No.='XXX'"](../../../changes/bcapps/9783.md) (code change): "Purchase return order posting now correctly handles manually reserved lot-tracked items"
 - [#9863 [Extensibility Request] issue 29074: expose PurchLineQty in OnSumPurchLines2OnBeforeDivideAmount](../../../changes/bcapps/9863.md) (code change): "The OnSumPurchLines2OnBeforeDivideAmount event now exposes the PurchLineQty parameter"
-- [#9947 Allow long localized sales and purchase line type captions](../../../changes/bcapps/9947.md) (code change): "Sales and purchase document subforms no longer fail when a localized line type caption is longer than 20 characters"
+- [#9947 Allow long localized sales and purchase line type captions](../../../changes/bcapps/9947.md) (code change): "Added FormatTypeAsText() method returning Text[30] to sales, purchase, and standard line tables"
 - [#9954 Restoring undefined action. (Purchase Orders page can't be open in latest `main`)](../../../changes/bcapps/9954.md) (code change): "Purchase Orders page can't be open in latest"
 - [#9962 [Extensibility Request] issue 30383: add purchase line transfer event](../../../changes/bcapps/9962.md) (code change): "add purchase line transfer event"
 - [#9985 [Master]-For an Item of 'Type' Service or Non-Inventory we allow you to increase the Quantity of the Corrective Credit Memo which then if posted updates the Purchase Order with a negative Received and Invoiced values](../../../changes/bcapps/9985.md) (code change): "Fixes corrective credit memos from posted purchase invoices with Service or Non-Inventory lines"
@@ -703,11 +703,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Use a default quantity of 1 for all types on documents – Customization](../../../posts/yzhums-com/66212.md) (community post): "default quantity of 1 is currently limited to Item type"
 - [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../posts/yzhums-com/67269.md) (community post): "Serial or lot numbers can be assigned automatically using predefined number series; purchasing"
 - [Dynamics 365 Business Central: How to check whether External Document No./Vendor Invoice No. are unique or duplicated – Customization](../../../posts/yzhums-com/69444.md) (community post): "validate whether External Document No. and Vendor Invoice No. are unique or duplicated"
-- [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "automatically populating extended texts on sales and purchase documents when enabled"
+- [Dynamics 365 Business Central: Automatically add extended text for items, general ledger accounts, and resources (Automatic Ext. Texts)](../../../posts/yzhums-com/70554.md) (community post): "Extended text allows you to expand descriptions for items, stock-keeping units, general ledger accounts, and resources"
 - [Business Central 2026 release wave 1 (BC28): Create purchase quotes for contacts (without a vendor)](../../../posts/yzhums-com/71008.md) (community post): "you can create purchase quotes for contacts without requiring a vendor"
 - [Business Central 2026 release wave 1 (BC28): Create purchase orders from drop shipments](../../../posts/yzhums-com/71304.md) (community post): "Create purchase orders straight from sales orders marked for drop shipment"
 - [Business Central 2026 release wave 1 (BC28): Match purchase invoices to multiple order and receipt lines (new Get Order Lines action)](../../../posts/yzhums-com/71425.md) (community post): "Match purchase invoices to multiple order and receipt lines"
-- [Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced](../../../posts/yzhums-com/71489.md) (community post): "reverse posted drop shipments when neither the sales shipment nor related purchase receipt"
+- [Business Central 2026 release wave 1 (BC28): Reverse drop shipments when sales and purchase documents aren’t invoiced](../../../posts/yzhums-com/71489.md) (community post): "Drop shipments involve vendors shipping items directly to customers"
 - [Business Central 2026 release wave 1 (BC28): Post purchase invoices for drop shipments independently of related sales invoices](../../../posts/yzhums-com/71605.md) (community post): "post purchase invoices for drop shipments independently of related sales"
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages"
 - [Business Central 2026 release wave 1 (BC28): Use self-billed invoices](../../../posts/yzhums-com/71666.md) (community post): "self-billed invoices, allowing buyers to generate invoices on behalf of suppliers"

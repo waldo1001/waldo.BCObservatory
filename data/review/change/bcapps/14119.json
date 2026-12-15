@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14119",
+  "input_hash": "def005e0021d0b096dc244ac36bf6904df5b1146fde5ab2a7d93cfdc67356281",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-15T00:59:06.752Z",
+  "issues": [
+    "The Sell-to E-Mail check blocked release and posting of documents, not only exports.",
+    "The BT-10 point is wrong. XRechnung previously checked BT-10 only when Buyer Reference Mandatory was set, and now both formats always check it.",
+    "The source document point is misstated. Exports pass the real source document so that OnAfterGetBuyerElectronicAddress sees the same table in the check and in the export."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021709,
+    "changes_in_call": 6
+  }
+}

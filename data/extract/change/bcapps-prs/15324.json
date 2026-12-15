@@ -8,10 +8,10 @@
   ],
   "summary": "Codeunit 22 Item Jnl.-Post Line addresses a race condition in concurrent inventory posting where ReadUncommitted isolation could cause incorrect remaining quantity updates in item ledger entries.",
   "key_points": [
-    "ReadUncommitted isolation level caused dirty reads of records during concurrent inventory posting",
-    "Race condition resulted in item ledger entries being updated with incorrect remaining quantities",
-    "Fix applied across all localization layers (W1, APAC, CH, ES, IT, RU)",
-    "Resolves issue affecting inventory transaction consistency"
+    "Using ReadUncommitted could return dirty records during concurrent inventory posting",
+    "Customer reported item ledger entries with wrongly updated remaining quantity",
+    "One-line change in codeunit 22 Item Jnl.-Post Line",
+    "Applied in the W1, APAC, CH, ES, IT and RU layers"
   ],
   "change_kind": "fix",
   "behavior_change": true,

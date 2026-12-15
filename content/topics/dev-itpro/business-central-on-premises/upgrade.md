@@ -2,26 +2,26 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade
 type: topic
 title: Upgrade
-summary: "Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade and update procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. It answers which path applies from a given source version and which steps to follow."
+summary: "Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade guides from v25 to v29, earlier versions back to v14, and known issues. It answers which route to take from a source version, what to check first, and how to run the upgrade."
 tier: official
 language: en
 system: platform
 review:
   state: reviewed
   by: opus
-  at: "2026-12-02T01:09:01.077Z"
+  at: "2026-12-15T01:01:40.443Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 403b43033a936f61b290e4f03b77b0635ec6dcca795fddc5c6ef4014bea2b146
+  input_hash: 7d38806a8a4cb27bd9c00d5219d8ccc82c0586199fe13c94aa1f4dcd89773649
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
     title: Business Central Upgrade Compatibility Matrix
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -111,7 +111,7 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update-v29
-    title: Install a Business Central 2026 release wave 2 (version 29) Update
+    title: Install a Business Central Version 29 Update
     date: "2026-11-02"
     commit: null
     t: null
@@ -349,28 +349,28 @@ narrative: generated
 
 # Upgrade
 
-> Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade and update procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. It answers which path applies from a given source version and which steps to follow.
+> Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade guides from v25 to v29, earlier versions back to v14, and known issues. It answers which route to take from a source version, what to check first, and how to run the upgrade.
 
 Path: [Business Central on-premises](../business-central-on-premises.md) > Upgrade · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers moving a Business Central on-premises deployment to a newer version. Three pages sit at the top level: an overview of upgrading to Business Central (online or on-premises, including help migration and multitenancy migration), a matrix of supported upgrade paths, and a list of known issues for on-premises installation, upgrade and operations.
+This section covers upgrading Business Central on-premises. It opens with an overview of upgrading to Business Central online or on-premises, including migration scenarios, multitenancy migration and legacy help conversion. A supported upgrade paths page holds the matrix of source versions and routes to each release, direct or indirect.
 
-Release-specific guidance is grouped in one subtopic per release: v29, v28, v27, v26 and v25. Each one covers upgrade paths and step-by-step procedures for upgrading or installing an update. The v26 to v29 subtopics also cover pre-upgrade considerations, and v25 covers report and permission changes. Releases from spring 2019 (v14) to 2024 release wave 1 (v24) are in Earlier versions. Related articles cover converting version 14 C/AL code to AL with Txt2Al and moving tables and fields between extensions with migration.json.
+Each recent release has its own subtopic: 2026 wave 2 (v29), 2026 wave 1 (v28), 2025 wave 2 (v27), 2025 wave 1 (v26) and 2024 wave 2 (v25). Each covers upgrade paths and how to install a version update or run an upgrade. The v26 to v29 guides also cover pre-upgrade considerations. The v28 guide mentions database conversion, extension publishing, sync and data upgrade. The v26 and v27 guides cover upgrading the System and Base Application. The v25 guide adds report and permission changes and application and data upgrade steps.
 
-Start with the supported upgrade paths page to find whether your source version can go directly to the target or needs intermediate versions. Then open the subtopic for the target release, read any pre-upgrade considerations, and follow the upgrade or update steps. Check the known issues page before you begin.
+Older releases (spring 2019 v14 through 2024 wave 1 v24) are under Earlier versions. Related articles cover Txt2Al conversion of version 14 C/AL code to AL, moving tables between extensions with migration.json, and the India Data Migration Toolkit. Start with the paths matrix, then open the guide for your target version. The known issues page covers installation, upgrade and operations problems across versions 23 to 28.
 
 ## Key points
 
-- The supported upgrade paths page lists direct and indirect routes to releases from v14 (Spring 2019) through v29 (2026 wave 2).
-- Direct upgrade from v14 to the latest release is not supported from v26 onwards. v14 must be routed through v25.
-- Upgrading from v14 involves C/AL to AL conversion. The Related articles subtopic covers this with the Txt2Al tool.
-- The v29 subtopic covers upgrade from versions 25-28, pre-upgrade considerations for v26 and later, and installing a cumulative update.
-- The v28 steps include database conversion, extension publishing, sync and data upgrade.
-- The v27 and v26 subtopics cover installing a version update and upgrading the System and Base Application from earlier versions.
-- The v25 subtopic also covers report and permission changes. Earlier versions cover 92 pages from v14 to v24.
-- The known issues page covers PowerShell module failures, evaluation company creation, web server installation, extension sync errors, NavUserPassword authentication and permission sets, across versions 23 to 28.
+- The supported upgrade paths page is a matrix from v14 (Spring 2019) to v29 (2026 wave 2), showing direct and indirect routes through intermediate versions.
+- A direct upgrade from v14 to the latest release is not supported from v26 onwards. v14 must be routed through v25.
+- The v29 guide covers upgrade paths from versions 25 to 28, pre-upgrade considerations for v26 and later, and installing a v29 update or running a full upgrade.
+- The v28 guide covers database conversion, extension publishing, sync and data upgrade.
+- The v27 and v26 guides cover installing a version update and upgrading the System and Base Application from earlier versions.
+- The v25 guide also covers report and permission changes, and has more pages than the other recent releases.
+- The Earlier versions subtopic (92 pages) covers v14 to v24, including technical upgrades, C/AL to AL conversion and compatibility matrices.
+- The known issues page lists problems with the PowerShell admin shell, evaluation company creation, web server components, extension sync, NavUserPassword authentication and permission sets. It names versions from 23 to 28.
 
 ## Subtopics
 

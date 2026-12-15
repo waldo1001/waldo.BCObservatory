@@ -2,20 +2,20 @@
 id: topic/dev-itpro/business-central-on-premises/deployment
 type: topic
 title: Deployment
-summary: "Deployment of Business Central on-premises: planning, component topology, Setup installation, service account provisioning, multitenant databases, security certificates, and lifecycle policy. It answers which components go where, how to install and secure them, and which updates apply."
+summary: "Deployment of Business Central on-premises: planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases, and lifecycle policy. It answers questions on how to plan, install and secure an on-premises environment, with subtopics for topologies, web server, database, mobile app and updates."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-11T01:08:03.389Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: cc7a99aad484c020f256624c536c1547553e50c89cffc88738b9e21e68c7ef82
+  input_hash: 2eab8e55fa94de39dc39a13d91ca1df2835b10743ebd1c3d1a33df06e9ddb36a
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app
@@ -139,14 +139,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-27
     title: Dynamics 365 Business Central On-premises 2025 Release wave 2 Updates
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/update-versions-28
     title: Dynamics 365 Business Central on-premises 2026 release wave 1 updates
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -347,28 +347,28 @@ narrative: generated
 
 # Deployment
 
-> Deployment of Business Central on-premises: planning, component topology, Setup installation, service account provisioning, multitenant databases, security certificates, and lifecycle policy. It answers which components go where, how to install and secure them, and which updates apply.
+> Deployment of Business Central on-premises: planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases, and lifecycle policy. It answers questions on how to plan, install and secure an on-premises environment, with subtopics for topologies, web server, database, mobile app and updates.
 
-Path: [Business Central on-premises](../business-central-on-premises.md) > Deployment · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../business-central-on-premises.md) > Deployment · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how to plan and carry out an on-premises Business Central deployment. The own pages deal with planning decisions (network topology, single-tenant or multitenant, authentication, service account, connection security), the three core components (web server, server, SQL database), and installation with Setup, including the wizard, configuration files and command-line options.
+This section covers how to get Business Central on-premises running. It starts with planning (network topology, single-tenant or multitenant, authentication method, service account, connection security) and with the component and system topology page, which describes the three core components (web server, server, SQL database) plus development tools and additional components.
 
-Further pages cover provisioning the server service account with the needed SQL Server roles, managing application and tenant databases in a multitenant deployment, and using X.509 certificates to secure connections over a WAN. A FAQ explains that the Windows client was discontinued from 2019 release wave 2, and a lifecycle page describes the Modern and Fixed Lifecycle Policy frameworks.
+Installation is done with Setup: download the media, check prerequisites, run the wizard, choose components and ports, and save a configuration file or use command-line options. Supporting pages cover provisioning the server service account with the right SQL Server roles, using X.509 certificates to secure connections over WAN, and creating and mounting application and tenant databases for multitenant deployments.
 
-Subtopics go deeper: system requirements, update lists per release wave, deployment topologies (demo, one, two and three computers), the IIS web server, databases, and the mobile app. Start with Plan for Deployment and Component and System Topology, then pick a topology and follow the Setup page.
+Subtopics go deeper on deployment topologies, the web server on IIS, databases, the mobile app, system requirements and on-premises updates. A good order is: Plan for Deployment, then Component and System Topology, then a topology page that fits your layout, then Install Business Central Using Setup. The lifecycle policy page and the FAQ on the discontinued Windows client help with support and client decisions.
 
 ## Key points
 
-- Three core components: web server, server (application), and SQL database; development tools include the AL environment and PowerShell modules.
-- Plan for Deployment decisions: network topology, single-tenant or multitenant, user authentication, service account, SSL.
-- Install with Setup: download media, check prerequisites, run the wizard, choose components and ports, save a configuration file, or use command-line options. Pages mention v24 to v27.
-- The server service account is a domain user (or Network Service) needing SQL roles such as dbcreator, db_datareader and db_datawriter, plus SPN registration.
-- Multitenant setup: create an application database, configure the server for multitenancy, mount tenant databases, and synchronize extensions.
-- X.509 certificates with chain trust secure server and client connections over WAN, including SSL for web services.
-- The Windows client was discontinued from 2019 release wave 2; alternatives are the web client, Windows 10 desktop app, mobile apps, Excel and Outlook add-in.
-- Topologies covered: demonstration, single-computer, two-computer and three-computer; update lists span 2025 release wave 1 to 2026 release wave 1.
+- Plan for Deployment covers network topology, single-tenant versus multitenant, user authentication, service account and SSL decisions.
+- Core components are the web server, the server and the SQL database. Development tools include the AL environment and PowerShell modules.
+- Install Business Central Using Setup covers the wizard, prerequisites, component selection, port configuration, configuration files and command-line options. Its versions run from v24 to v27.
+- The server service account is a domain user (or Network Service) and needs SQL Server roles such as dbcreator, db_datareader and db_datawriter. SPN registration is also covered.
+- Multitenant setup means creating an application database, configuring the server for multitenancy, mounting tenant databases and synchronizing extensions.
+- X.509 certificates can secure server and client connections over WAN, using chain trust or peer trust, including SSL for web services.
+- The Windows client was discontinued starting with 2019 release wave 2. Alternatives are the web client, Windows 10 desktop app, mobile apps, Excel integration and the Outlook add-in.
+- Lifecycle policy is described under the Modern and Fixed Lifecycle Policy frameworks, including mainstream and extended support.
 
 ## Subtopics
 

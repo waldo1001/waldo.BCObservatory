@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:22.410Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -54,7 +54,7 @@ links:
     - post/duiliotacconi-com/1894
     - post/thinkaboutit-be/7846
     - post/yzhums-com/61561
-    - post/yzhums-com/63736
+    - post/yzhums-com/65156
   guidelines: []
   changes:
     - change/bcquality/198
@@ -112,8 +112,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "FlowField versus stored totals"
 - [FlowFields with same filters and table in a single OUTER APPLY](../../../../../posts/duiliotacconi-com/1894.md) (community post): "FlowFields that use the same table and the same filters into one OUTER APPLY"
-- [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "FlowFields in Business Central are not stored in the database and must be calculated explicitly"
-- [Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)](../../../../../posts/yzhums-com/61561.md) (community post): "FlowFields defined with CalcFormula show totals"
-- [Dynamics 365 Business Central Blog Series: FlowFields](../../../../../posts/yzhums-com/63736.md) (community post): "FlowFields support sum, average, exist, count, min, max and lookup calculations"
+- [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "FlowFields in Business Central are not stored in the database and must be calculated"
+- [Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)](../../../../../posts/yzhums-com/61561.md) (community post): "FlowFields defined with CalcFormula show totals on pages without extra code"
+- [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../../../../posts/yzhums-com/65156.md) (community post): "FlowFields calculate and display results based on CalcFormula"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

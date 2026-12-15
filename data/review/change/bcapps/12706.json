@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/12706",
+  "input_hash": "a0296403e39db751cd444f615ca1d2c72ddb21aba2dbf2dbe8e389231b174f87",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-15T00:59:06.752Z",
+  "issues": [
+    "Everything matches the description of removing a redundant CH file that is compiler-token equivalent to W1."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021709,
+    "changes_in_call": 6
+  }
+}

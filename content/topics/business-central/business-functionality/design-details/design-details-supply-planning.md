@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:00.486Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,9 +107,7 @@ links:
     - change/bcapps/12760
     - change/bcapps/13562
     - change/bcapps/14243
-    - change/bcapps/9118
     - change/bcapps/9196
-    - change/bcapps/9224
     - change/bcapps/9346
     - change/bcapps/9449
     - change/bcapps/9522
@@ -196,9 +194,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12760 [29.X]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../../changes/bcapps/12760.md) (code change): "Order planning calculation no longer stops when it reaches a blocked item"
 - [#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy](../../../../changes/bcapps/13562.md) (code change): "Production order can now be finished when the component consumption"
 - [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../../../../changes/bcapps/14243.md) (code change): "Fixed Lot-for-Lot accumulation in inventory planning to consolidate multiple requisition lines"
-- [#9118 Bugs/master GitHub event batch 1745](../../../../changes/bcapps/9118.md) (code change): "planning, availability check and item budget Excel reports"
 - [#9196 [Master] - What If Impact on Planning and Supply](../../../../changes/bcapps/9196.md) (code change): "supply what-if analysis to analyze the negative impact of supply changes on demand"
-- [#9224 [main] GitHub event batch 1746](../../../../changes/bcapps/9224.md) (code change): "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document"
 - [#9346 [master]-Cannot delete Project Planning Line due to incorrect reservation entries](../../../../changes/bcapps/9346.md) (code change): "Fixes a bug where a Project Planning Line could not be deleted because incorrect reservation entries existed"
 - [#9449 [Extensibility Request] issue 30334: fix OnAfterCarryOutToReqWksh record order](../../../../changes/bcapps/9449.md) (code change): "OnAfterCarryOutToReqWksh integration event now passes the target requisition"
 - [#9522 Issue #9473 OnAfterIncreaseQty](../../../../changes/bcapps/9522.md) (code change): "Adds a new OnAfterIncreaseQty integration event to the Inventory Profile Offsetting codeunit"

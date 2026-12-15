@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T00:16:24.893Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a79415e83750fc3bc0a6db8b8ccb9b65db5f2d6c370ac45b8435718c77a898dd
@@ -486,11 +486,11 @@ footprint:
     - id: customization
       weight: 23
     - id: release wave 2
-      weight: 20
+      weight: 21
     - id: on-premises
       weight: 19
     - id: admin center
-      weight: 17
+      weight: 18
     - id: al language
       weight: 16
     - id: copilot
@@ -540,9 +540,9 @@ last_item: "2026-12-12"
 | platform (208) | bc27 (23) | page Customer Card (10) |
 | sales (92) | bc29 (23) | page Item List (10) |
 | reporting (80) | customization (23) | page Item Card (9) |
-| integration (79) | release wave 2 (20) | page Customer List (8) |
+| integration (79) | release wave 2 (21) | page Customer List (8) |
 |  | on-premises (19) | page Sales Order (8) |
-|  | admin center (17) | table Sales Line (7) |
+|  | admin center (18) | table Sales Line (7) |
 |  | al language (16) | codeunit Temp Blob (6) |
 |  | copilot (16) | page Vendor Card (6) |
 |  |  | codeunit Type Helper (5) |

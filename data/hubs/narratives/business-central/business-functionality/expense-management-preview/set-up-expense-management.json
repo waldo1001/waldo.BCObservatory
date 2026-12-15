@@ -1,38 +1,25 @@
 {
   "hub_id": "topic/business-central/business-functionality/expense-management-preview/set-up-expense-management",
-  "input_hash": "9479a08dfc96c383aa6739ce37506af392399d6356174fb9a4c7aa5978a16a8e",
-  "summary": "Setup of expense management (preview) in Business Central: Expense Agent activation, categories, rules and AI policies, expense users and teams, approvers, mileage rates, and per diem allowances. It answers how to configure each part before employees submit expenses.",
-  "overview": "This section covers the configuration work needed before employees submit expenses. It starts with the Expense Agent, which is activated through guided assisted setup. There you set receipt submission channels (email and web app), accounting defaults, rules, policy compliance and communication settings.\n\nThe other pages cover the supporting data. One page sets up categories, subcategories, groups, locations, rules and AI-evaluated policies, including withholding tax, VAT reclaim and per diem. One covers expense users and teams: linking employees, assigning posting groups, naming team managers and approvers. Two pages cover travel reimbursement: mileage rates by vehicle type, currency and date, and per diem and mileage allowances with their calculation methods.\n\nA good starting point is the general page on setting up expense management in Business Central. It gives the overall picture, including payment methods and posting groups. Then use the Expense Agent page for activation, and the more specific pages for users, categories and policies, and travel allowances.",
+  "input_hash": "de3977a59f04d7ac8c5c483d45adc2af638395de7777881d4c86bb391294e74b",
+  "summary": "Setup of expense management (preview) in Business Central: Expense Agent, categories, rules and policies, expense users and teams, mileage rates, and per diem allowances. It answers questions about configuring each piece so employees can submit and approve expense reports.",
+  "overview": "This section covers the configuration needed before employees can record and submit expenses in Business Central. It has no subtopics. All pages sit at one level and each covers one part of the setup.\n\nStart with \"Set Up Expense Management in Business Central\". It gives the overall flow: Expense Agent, payment methods, posting groups, VAT reclaim and approval workflows. \"Set Up Expense Agent in Business Central\" then covers the guided assisted setup, including submission channels, accounting defaults, policies and AI-assisted compliance evaluation before activation.\n\nThe other pages detail specific areas. Categories, rules and policies classify and validate expenses. Users and teams link employees to expense records and assign approvers. The mileage rate page and the per diem and mileage allowance page define reimbursement rates and calculation rules for travel.",
   "key_points": [
-    "Expense Agent is configured and activated through guided assisted setup, covering receipt channels (email, web app), accounting defaults, rules, policy compliance and communication.",
-    "Expense categories, subcategories, groups, locations and rules classify and validate expenses; policies can use AI evaluation.",
-    "Tax-related setup includes withholding tax configuration and VAT reclaim.",
-    "Payment methods, employee posting groups and expense posting groups are part of the core setup.",
-    "Expense users are linked to employees, can be imported from Microsoft Entra ID, and are organized into teams with managers and approvers for the approval workflow.",
-    "Mileage rates are defined by vehicle type, currency and effective date, with fallback to a standard rate and round-trip distance doubling.",
-    "Rates are selected automatically by date and vehicle.",
-    "Per diem supports full calendar day, 24-hour rolling period and overnight stay methods, with partial day rules and meal reduction percentages."
+    "Expense Agent is set up through guided assisted setup. You configure submission channels, accounting defaults and policies before you activate it.",
+    "Expenses can be submitted by email or through a web app, with receipt upload and automated expense report creation.",
+    "Categories, subcategories and groups classify expenses. They can use posting groups, payment methods, withholding tax and receipt attachment enforcement.",
+    "Rules and policies validate expenses against set conditions, such as merchant requirements, or against natural-language guidelines that AI evaluates.",
+    "Expense users can be created or imported from Microsoft Entra ID, and each is linked to an employee.",
+    "Approvers can be assigned with approval limits and alternate approvers.",
+    "Mileage rates are effective-dated and defined by vehicle type and currency. Changing them can trigger recalculation of open expenses.",
+    "Per diem setup covers calculation methods, partial day rules, meal reductions, rounding precision and currency support, based on location and trip duration."
   ],
   "members_used": 6,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:51.151Z",
+  "at": "2026-12-15T01:00:50.714Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013877
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.074Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point 'Rates are selected automatically by date and vehicle' is thin and could be merged into the mileage rates key point.",
-      "Overview phrase 'per diem and mileage allowances with their calculation methods' is slightly loose: the source describes calculation methods for per diem, plus vehicle-specific rates for mileage.",
-      "Location-based per diem rates, mentioned in the per diem page summary, are not reflected in the key points."
-    ],
-    "input_hash": "9479a08dfc96c383aa6739ce37506af392399d6356174fb9a4c7aa5978a16a8e",
-    "cost_usd": null
+    "cost_usd": 0.013633
   }
 }

@@ -11,7 +11,7 @@ review:
   at: "2026-12-12T01:08:55.830Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -1109,6 +1109,7 @@ links:
     - object/page/6939
     - object/page/6945
     - object/page/6946
+    - object/page/6948
     - object/page/6949
     - object/page/6951
     - object/page/6952
@@ -1150,6 +1151,7 @@ links:
     - object/page/7137
     - object/page/7138
     - object/page/7139
+    - object/page/7140
     - object/page/7177
     - object/page/7189
     - object/page/7190
@@ -1210,6 +1212,11 @@ links:
     - object/page/7401
     - object/page/7414
     - object/page/7416
+    - object/page/7431
+    - object/page/7434
+    - object/page/7438
+    - object/page/7443
+    - object/page/7447
     - object/page/7600
     - object/page/7601
     - object/page/7602
@@ -1934,8 +1941,8 @@ children:
   - topic/business-central/business-functionality/set-up-business-central
   - topic/business-central/business-functionality/design-details
 coverage:
-  learn: 1719
-  code: 1577
+  learn: 1721
+  code: 1584
   video: 0
   blog: 0
   guideline: 0
@@ -2912,6 +2919,7 @@ bc_forms:
   - 6939
   - 6945
   - 6946
+  - 6948
   - 6949
   - 6951
   - 6952
@@ -2953,6 +2961,7 @@ bc_forms:
   - 7137
   - 7138
   - 7139
+  - 7140
   - 7150
   - 7151
   - 7177
@@ -3018,6 +3027,11 @@ bc_forms:
   - 7401
   - 7414
   - 7416
+  - 7431
+  - 7434
+  - 7438
+  - 7443
+  - 7447
   - 7600
   - 7601
   - 7602
@@ -3829,7 +3843,7 @@ bc_forms:
   - 99001560
   - 99001561
   - 99003804
-member_hash: 79ab30898cd9925f1ff9e5bd230ba04171af2590d00fd012fddc3401847506fe
+member_hash: 30238fc924da2271f182c3d855e6fec10ec564bfa4c4795a5489b8cdbb9ce5aa
 narrative: generated
 ---
 
@@ -3873,7 +3887,7 @@ This section groups the functional areas of Business Central. One overview page 
 - [Service management](business-functionality/service-management.md) (56 pages)
 - [Sustainability management](business-functionality/sustainability-management.md) (37 pages)
 - [Online store with Shopify](business-functionality/online-store-with-shopify.md) (17 pages)
-- [Expense management (preview)](business-functionality/expense-management-preview.md) (25 pages)
+- [Expense management (preview)](business-functionality/expense-management-preview.md) (27 pages)
 - [Company hub](business-functionality/company-hub.md) (3 pages)
 - [Local functionality](business-functionality/local-functionality.md) (603 pages)
 - [Set up Business Central](business-functionality/set-up-business-central.md) (165 pages)
@@ -4710,6 +4724,7 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 6939 "Expense Approval Setup"](../../objects/page/6939.md) · on [Table 6932 "Expense Approval Setup"](../../objects/table/6932.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 6945 "Expense Category Card"](../../objects/page/6945.md) · captioned "Expense Category" · on [Table 6921 "Expense Category"](../../objects/table/6921.md) · via [Finance](business-functionality/finance.md)
 - [Page 6946 "Expense Categories"](../../objects/page/6946.md) · on [Table 6921 "Expense Category"](../../objects/table/6921.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
+- [Page 6948 "Import Expense User Request"](../../objects/page/6948.md) · captioned "Import Expense Users" · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 6949 "Expense User"](../../objects/page/6949.md) · on [Table 6923 "Expense User"](../../objects/table/6923.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 6951 "Expense Users"](../../objects/page/6951.md) · on [Table 6923 "Expense User"](../../objects/table/6923.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 6952 "Expense Groups"](../../objects/page/6952.md) · on [Table 6924 "Expense Group"](../../objects/table/6924.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
@@ -4751,6 +4766,7 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 7137 "Travel Request Subform"](../../objects/page/7137.md) · captioned "Lines" · on [Table 6841 "Spend Request Detail"](../../objects/table/6841.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 7138 "Purchase Budget Overview"](../../objects/page/7138.md) · via [Finance](business-functionality/finance.md)
 - [Page 7139 "Sales Budget Overview"](../../objects/page/7139.md) · via [Finance](business-functionality/finance.md)
+- [Page 7140 "Expense Alternate Approvers"](../../objects/page/7140.md) · on [Table 6940 "Expense Alternate Approver"](../../objects/table/6940.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 7177 "Available Credit"](../../objects/page/7177.md) · on [Table 18 "Customer"](../../objects/table/18.md) · via [Sales](business-functionality/sales.md)
 - [Page 7189 "Get Purchase Line Disc."](../../objects/page/7189.md) · on [Table 7014 "Purchase Line Discount"](../../objects/table/7014.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)
 - [Page 7190 "Get Purchase Price"](../../objects/page/7190.md) · on [Table 7012 "Purchase Price"](../../objects/table/7012.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)
@@ -4811,6 +4827,11 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 7401 "Report Selection - Warehouse"](../../objects/page/7401.md) · on [Table 7355 "Report Selection Warehouse"](../../objects/table/7355.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)
 - [Page 7414 "Excise Tax Types"](../../objects/page/7414.md) · on [Table 7412 "Excise Tax Type"](../../objects/table/7412.md) · via [Finance](business-functionality/finance.md)
 - [Page 7416 "Item Excise Taxes"](../../objects/page/7416.md) · captioned "Excise Taxes" · on [Table 7415 "Item Excise Tax"](../../objects/table/7415.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)
+- [Page 7431 "EA Corp Card Cards"](../../objects/page/7431.md) · captioned "Corporate Cards" · on [Table 7421 "EA Corp Card"](../../objects/table/7421.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
+- [Page 7434 "EA Corp Card Providers"](../../objects/page/7434.md) · captioned "Corporate Card Providers" · on [Table 7426 "EA Corp Card Provider"](../../objects/table/7426.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
+- [Page 7438 "EA Corp Card Dashboard"](../../objects/page/7438.md) · captioned "Corporate Card Dashboard" · via [Expense management (preview)](business-functionality/expense-management-preview.md)
+- [Page 7443 "EA Corp Card Statements"](../../objects/page/7443.md) · captioned "Corporate Card Statements" · on [Table 7422 "EA Corp Card Statement"](../../objects/table/7422.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
+- [Page 7447 "EA Corp Card Settlement"](../../objects/page/7447.md) · captioned "Corporate Card Settlement" · on [Table 7430 "EA Corp Card Settlement"](../../objects/table/7430.md) · via [Expense management (preview)](business-functionality/expense-management-preview.md)
 - [Page 7600 "Base Calendar Card"](../../objects/page/7600.md) · on [Table 7600 "Base Calendar"](../../objects/table/7600.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)
 - [Page 7601 "Base Calendar List"](../../objects/page/7601.md) · captioned "Base Calendars" · on [Table 7600 "Base Calendar"](../../objects/table/7600.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)
 - [Page 7602 "Base Calendar Changes"](../../objects/page/7602.md) · on [Table 7601 "Base Calendar Change"](../../objects/table/7601.md) · via [Set up Business Central](business-functionality/set-up-business-central.md)

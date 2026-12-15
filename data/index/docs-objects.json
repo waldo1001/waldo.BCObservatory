@@ -2,11 +2,11 @@
   "inputs": {
     "commits": {
       "28": "796994f4cf91579dd6031228aebf91bbe36ff98c",
-      "29": "ffd1a82d646948e08c0d67193da8b722dd71c126",
+      "29": "123083d9467cd52f0997c45ac9b7188ff8f5ba88",
       "30": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
     },
-    "forms": 1734,
-    "forms_hash": "26b779880e3a6e0da137240a809880fe14065f90e956ef2d1fdf9047189c3e3a"
+    "forms": 1735,
+    "forms_hash": "20f3886ecdc7a20abc4ab288a04f6ee3ffa196f3184d8bc7ad004b57edc2276b"
   },
   "majors": [
     "28",
@@ -15,11 +15,11 @@
   ],
   "commits": {
     "28": "796994f4cf91579dd6031228aebf91bbe36ff98c",
-    "29": "ffd1a82d646948e08c0d67193da8b722dd71c126",
+    "29": "123083d9467cd52f0997c45ac9b7188ff8f5ba88",
     "30": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
   },
-  "docs": 1598,
-  "links": 5348,
+  "docs": 1599,
+  "links": 5356,
   "by_doc": {
     "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md": [
       {
@@ -18265,6 +18265,80 @@
         "obsolete": null
       }
     ],
+    "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md": [
+      {
+        "key": "page/6996",
+        "name": "Expense Agent Setup",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
+        "key": "page/7431",
+        "name": "EA Corp Card Cards",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
+        "key": "page/7434",
+        "name": "EA Corp Card Providers",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
+        "key": "page/7438",
+        "name": "EA Corp Card Dashboard",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
+        "key": "page/7443",
+        "name": "EA Corp Card Statements",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
+        "key": "page/7447",
+        "name": "EA Corp Card Settlement",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      }
+    ],
     "docs/learn-smb-docs/business-central/expense-management/expense-management-create-expenses.md": [
       {
         "key": "page/6974",
@@ -18691,6 +18765,18 @@
         "obsolete": null
       },
       {
+        "key": "page/6948",
+        "name": "Import Expense User Request",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
         "key": "page/6949",
         "name": "Expense User",
         "versions": [
@@ -18717,6 +18803,18 @@
       {
         "key": "page/6990",
         "name": "Expense Teams",
+        "versions": [
+          "29",
+          "30"
+        ],
+        "countries": [
+          "apps"
+        ],
+        "obsolete": null
+      },
+      {
+        "key": "page/7140",
+        "name": "Expense Alternate Approvers",
         "versions": [
           "29",
           "30"
@@ -84996,6 +85094,14 @@
         "via": "ms.search.form"
       }
     ],
+    "page/6948": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-users-teams.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
+        "title": "Set Up Expense Users and Teams",
+        "via": "ms.search.form"
+      }
+    ],
     "page/6949": [
       {
         "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-users-teams.md",
@@ -85161,6 +85267,12 @@
         "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-agent.md",
         "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-agent",
         "title": "How the Expense Agent Processes Emails",
+        "via": "ms.search.form"
+      },
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+        "title": "Manage Corporate Card Accounting and Statements",
         "via": "ms.search.form"
       },
       {
@@ -85387,6 +85499,14 @@
         "id": "docs/learn-smb-docs/business-central/finance-how-create-budgets.md",
         "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-create-budgets",
         "title": "Create G/L budgets",
+        "via": "ms.search.form"
+      }
+    ],
+    "page/7140": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-users-teams.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
+        "title": "Set Up Expense Users and Teams",
         "via": "ms.search.form"
       }
     ],
@@ -86017,6 +86137,46 @@
         "id": "docs/learn-smb-docs/business-central/finance-set-up-excise-tax.md",
         "url": "https://learn.microsoft.com/dynamics365/business-central/finance-set-up-excise-tax",
         "title": "Set up excise tax",
+        "via": "ms.search.form"
+      }
+    ],
+    "page/7431": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+        "title": "Manage Corporate Card Accounting and Statements",
+        "via": "ms.search.form"
+      }
+    ],
+    "page/7434": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+        "title": "Manage Corporate Card Accounting and Statements",
+        "via": "ms.search.form"
+      }
+    ],
+    "page/7438": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+        "title": "Manage Corporate Card Accounting and Statements",
+        "via": "ms.search.form"
+      }
+    ],
+    "page/7443": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+        "title": "Manage Corporate Card Accounting and Statements",
+        "via": "ms.search.form"
+      }
+    ],
+    "page/7447": [
+      {
+        "id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+        "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+        "title": "Manage Corporate Card Accounting and Statements",
         "via": "ms.search.form"
       }
     ],

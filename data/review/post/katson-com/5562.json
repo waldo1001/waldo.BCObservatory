@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/katson-com/5562",
+  "input_hash": "15581874295cc68c01bd1b4a883a63255a9d61790ba52d2166aec0d6fb4d6240",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-15T00:58:44.696Z",
+  "issues": [
+    "The summary and key points correctly cover the post: dataset-based evals, scoring from 0.0 to 1.0, LLM-as-a-judge in Foundry, prompt hill climbing and credit costs.",
+    "Both quotes are verbatim from the post.",
+    "The post calls the tool Evaluation inside the AI Development Toolkit, so 'Evaluation toolkit' is a loose but acceptable label."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.037141,
+    "posts_in_call": 3
+  }
+}

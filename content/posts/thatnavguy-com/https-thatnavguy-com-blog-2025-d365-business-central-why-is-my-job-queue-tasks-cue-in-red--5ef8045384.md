@@ -17,7 +17,7 @@ review:
   at: "2026-10-08T02:01:03.638Z"
   flags: []
 generated:
-  at: "2026-11-14T00:13:17.671Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -91,7 +91,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-14T00:58:25.838Z"
+  probed_at: "2026-12-15T00:54:38.896Z"
 ---
 
 # D365 Business Central: Why is my Job Queue Tasks Cue in Red?

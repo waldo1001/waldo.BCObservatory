@@ -1,0 +1,47 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-faq.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq",
+  "title": "Configuration Package FAQ for Business Central",
+  "blob": "3dabdd642142b544d1901728a3772ad94a06f7e1",
+  "rule": 1,
+  "prompt_version": 1,
+  "facts": [
+    {
+      "kind": "fact",
+      "text": "Importing loads records into package staging data; applying writes staged data to business tables."
+    },
+    {
+      "kind": "fact",
+      "text": "Start with an Excel workbook exported from the target package and preserve its mapped columns."
+    },
+    {
+      "kind": "fact",
+      "text": "Include Default Dimension and Dimension Value tables before selecting Dimensions as Columns option."
+    },
+    {
+      "kind": "permission",
+      "text": "Exporting user needs Direct Read permissions; importing user needs Direct Insert and Direct Modify permissions for tables."
+    },
+    {
+      "kind": "limit",
+      "text": "Do not import posted customer, vendor, or item ledger entries; use journal lines instead."
+    },
+    {
+      "kind": "fact",
+      "text": "Get Related Tables action does not add conditionally related or filtered tables; add required tables manually."
+    },
+    {
+      "kind": "status",
+      "text": "Starting with version 25.3, predefined setup and evaluation packages replaced by Contoso Coffee demo data app."
+    }
+  ],
+  "dropped": 0,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.007134,
+      "pages_in_call": 5
+    }
+  ]
+}

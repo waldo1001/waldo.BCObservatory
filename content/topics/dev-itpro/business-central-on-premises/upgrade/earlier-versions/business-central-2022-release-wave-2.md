@@ -2,26 +2,26 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2022-release-wave-2
 type: topic
 title: Business Central 2022 release wave 2
-summary: Business Central 2022 release wave 2 (version 21) on-premises upgrade documentation covers upgrade paths from versions 14, 15-20, and C/AL solutions, cumulative update installation, and extension table migration. It answers questions on upgrade steps, compatibility, permissions, and reports.
+summary: Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 15-20, 18/19 and 20, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, and the upgrade compatibility matrix.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.851Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 1984ba42aa3c6b7c310b3e2f05397b4e3a9ba613e8b763eaae51ef0bae3f04a6
+  input_hash: f22fe3b21ea77d23873810c53d44e2eb495c5a87ae86f3edbe7812fb5b67e05d
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
     title: Business Central Upgrade Compatibility Matrix
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -186,28 +186,26 @@ narrative: generated
 
 # Business Central 2022 release wave 2
 
-> Business Central 2022 release wave 2 (version 21) on-premises upgrade documentation covers upgrade paths from versions 14, 15-20, and C/AL solutions, cumulative update installation, and extension table migration. It answers questions on upgrade steps, compatibility, permissions, and reports.
+> Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 15-20, 18/19 and 20, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, and the upgrade compatibility matrix.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2022 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2022 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is the upgrade guide for moving on-premises Business Central to version 21 (2022 release wave 2). It starts with a general upgrade page and a considerations page (migration paths, deprecated functionality, permissions model, report platform changes), then splits into technical upgrade paths by source version: from 14, from 18 or 19, and from 20, plus a page for versions 15-20 covering the Microsoft System and Base Application.
-
-For version 14 C/AL solutions, separate pages cover unmodified applications, customized applications moved to the Microsoft Base Application, and C/AL to AL code conversion with Txt2Al. Table and field migration between extensions is documented in pages on moving data down or up the dependency graph, using migration.json.
-
-Start with the upgrade overview and the compatibility matrix to pick a path. Then follow the technical upgrade page for your source version, and read the permission set and report pages if you upgrade from older versions. Use the version 21 update page for cumulative updates.
+This section is the upgrade reference for moving an on-premises Business Central installation to 2022 release wave 2 (version 21). It starts with an overview page that describes the two routes, technical upgrade and application refactoring. A general considerations page lists deprecated functionality, deployment changes, the permissions model and report platform updates.
+The step-by-step pages are split by starting version. Version 20 has its own technical upgrade page, and versions 18 or 19 have another. Version 14 has a technical upgrade page and two application paths: one for unmodified C/AL applications and one for customized C/AL applications moving to the Microsoft System and Base Applications. A separate page covers upgrading Microsoft System and Base Application from versions 15-20.
+Supporting pages cover code conversion with Txt2Al, migrating tables and fields between extensions (up or down the dependency graph), permission sets, and reports. Further pages cover installing a version 21 cumulative update, the India data migration toolkit, and the compatibility matrix. Begin with the overview and the compatibility matrix to find your path, then follow the page for your source version.
 
 ## Key points
 
-- The upgrade overview offers two options: technical upgrade or application refactoring, with version 21 as the target.
-- The compatibility matrix lists minimum compatible update versions for upgrades from version 14 onward.
-- Separate technical upgrade guides exist for source versions 14, 18 or 19, and 20, and one covers versions 15-20 for the System and Base Application.
-- Version 14 C/AL customizations are converted to AL with the Txt2Al tool; the DestinationAppsForMigration server setting and migration.json handle table data migration.
-- Permissions move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.
-- Report upgrade for version 20 and later covers the new rendering model, event changes, and Word and custom layouts.
-- Moving tables and fields down the dependency graph uses migration.json; moving them up needs a two-stage process with a transition extension.
-- Installing a version 21 cumulative update uses PowerShell tasks: platform conversion, database sync, extension repair, data upgrade, license import, and control add-in upgrade.
+- Two upgrade options to version 21: technical upgrade or application refactoring, with separate pages for source versions 14, 15-20, 18/19 and 20.
+- The compatibility matrix lists supported paths between versions 14-29. Version 24 or earlier cannot upgrade directly to version 26 or later.
+- Version 14 C/AL customizations are converted to AL with the Txt2Al tool. The customized path uses the DestinationAppsForMigration server setting and migration.json for table migration.
+- Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is direct, and moving up needs a transition extension and a two-stage deployment.
+- Permissions move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects, as covered for versions 18 and 19.
+- The report platform changes for version 20 and later cover the rendering model, report events, and handling of Word and custom report layouts.
+- Cumulative update installation covers platform conversion, database synchronization, extension repair, data upgrade, license import and control add-in upgrade with PowerShell.
+- The India Data Migration Toolkit supports a two-step migration from Dynamics NAV 2016 India to Business Central 2021 release wave 2. It covers localization data but not customizations.
 
 ## Learn pages
 

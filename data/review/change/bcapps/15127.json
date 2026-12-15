@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15127",
+  "input_hash": "786a47664549cd79d36aa577824c5ef8ad90ddd1db2089957e8d4032faf7c374",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-15T00:59:07.304Z",
+  "issues": [
+    "It is an additive IsHandled event in W1, APAC, ES and IT; nothing changes without subscribers. Saying subscribers can 'modify' the logic is a slight stretch of 'handle', but acceptable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027742,
+    "changes_in_call": 5
+  }
+}

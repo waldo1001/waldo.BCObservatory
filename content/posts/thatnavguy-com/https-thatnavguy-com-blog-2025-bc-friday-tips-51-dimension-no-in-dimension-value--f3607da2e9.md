@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:58:57.907Z"
   flags: []
 generated:
-  at: "2026-12-13T00:16:24.893Z"
+  at: "2026-12-15T00:16:07.874Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -77,6 +77,11 @@ links:
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
+    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq
+      title: Configuration Package FAQ for Business Central
+      label: possibly related
+      why: names Table 349 "Dimension Value"
+      by: code
     - to: video/5zXQ_aIT03s
       title: Control When People Can Post to the General Ledger
       label: possibly related
@@ -101,11 +106,6 @@ links:
       title: Ensure Consistency in Journals With Journal Check
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
-      by: code
-    - to: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify
-      title: Extending Shopify
-      label: possibly related
-      why: names Table 349 "Dimension Value"
       by: code
 post_id: https://thatnavguy.com/blog/2025/bc-friday-tips-51-dimension-no-in-dimension-value/
 source_id: thatnavguy-com
@@ -172,12 +172,12 @@ No source states these links: they share an object, a model read them, or a pers
 - [Business Central 2026 release wave 1 (BC28): Allow Posting From/To DateFormula (A new way to specify posting periods)](../../posts/yzhums-com/71491.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Business Central 2026 release wave 1 (BC28): Show Currency Symbol/Code and Currency Symbol Position](../../posts/yzhums-com/74649.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Comparing Segment and Dimension Setup between Dynamics GP and Dynamics Business Central (2024)](../../videos/V2mfuDh8Kfk.md) — possibly related: both name Page 118 "General Ledger Setup"
+- [Configuration Package FAQ for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq) — possibly related: names Table 349 "Dimension Value"
 - [Control When People Can Post to the General Ledger](../../videos/5zXQ_aIT03s.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Design details - Searching for dimension combinations](https://learn.microsoft.com/dynamics365/business-central/design-details-searching-for-dimension-combinations) — possibly related: names Table 349 "Dimension Value"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../../posts/thedynamicsexplorer-com/37202.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../../posts/yzhums-com/77601.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Ensure Consistency in Journals With Journal Check](../../videos/kuKwjRyNcoE.md) — possibly related: both name Page 118 "General Ledger Setup"
-- [Extending Shopify](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify) — possibly related: names Table 349 "Dimension Value"
 
 ## Context
 

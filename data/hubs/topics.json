@@ -1601,6 +1601,7 @@
         "docs/learn-smb-docs/business-central/expense-management/expense-management-travel-requisitions.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-approve-reports.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-post-reports.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
         "docs/learn-smb-docs/business-central/finance-how-record-reimburse-employee-expenses.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-overview.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-upload-receipts.md",
@@ -1609,9 +1610,10 @@
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-expense-reports.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-travel-requests.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-management-approval-flows.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-agent.md",
-        "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
         "docs/learn-smb-docs/business-central/expense-management/faqs-expense-agent.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-troubleshoot.md",
         "docs/learn-smb-docs/business-central/company-hub.md",
@@ -2407,7 +2409,7 @@
         "docs/learn-smb-docs/business-central/design-details-table-structure.md"
       ],
       "system": null,
-      "member_hash": "79ab30898cd9925f1ff9e5bd230ba04171af2590d00fd012fddc3401847506fe"
+      "member_hash": "30238fc924da2271f182c3d855e6fec10ec564bfa4c4795a5489b8cdbb9ce5aa"
     },
     {
       "id": "topic/business-central/business-functionality/general-business-functionality",
@@ -6407,7 +6409,7 @@
         "topic/business-central/business-functionality/expense-management-preview/set-up-expense-management",
         "topic/business-central/business-functionality/expense-management-preview/work-with-expenses-in-business-central",
         "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-        "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent"
+        "topic/business-central/business-functionality/expense-management-preview/understand-expense-management"
       ],
       "members": [
         "docs/learn-smb-docs/business-central/expense-management/expense-management-overview.md",
@@ -6422,6 +6424,7 @@
         "docs/learn-smb-docs/business-central/expense-management/expense-management-travel-requisitions.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-approve-reports.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-post-reports.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
         "docs/learn-smb-docs/business-central/finance-how-record-reimburse-employee-expenses.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-overview.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-upload-receipts.md",
@@ -6430,14 +6433,15 @@
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-expense-reports.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-travel-requests.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-management-approval-flows.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-agent.md",
-        "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
         "docs/learn-smb-docs/business-central/expense-management/faqs-expense-agent.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent-troubleshoot.md"
       ],
       "system": null,
-      "member_hash": "d04c27c4a8f88ed0b20057de88f00902ac43ee3682b8d40e7c55987d168a7bf3"
+      "member_hash": "579d3a52df7c9577bb59e9ea8785cbaa467a8573a1e964d47fd6142c15623307"
     },
     {
       "id": "topic/business-central/business-functionality/expense-management-preview/set-up-expense-management",
@@ -6476,10 +6480,11 @@
         "docs/learn-smb-docs/business-central/expense-management/expense-management-travel-requisitions.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-approve-reports.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-post-reports.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
         "docs/learn-smb-docs/business-central/finance-how-record-reimburse-employee-expenses.md"
       ],
       "system": null,
-      "member_hash": "69807bf9369c27e230c618df2a097c0fbd89b5917a7da32eceb2fa99d3b02b39"
+      "member_hash": "521bca6d1deadbf0d93a71bdf9b91c98d71b2f3e7c59a5057c6cbf445055019a"
     },
     {
       "id": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
@@ -6504,8 +6509,8 @@
       "member_hash": "78c387cd1c243c7a1fdefff10ea067fe5ac3d94881acba96f697b16bf266904e"
     },
     {
-      "id": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
-      "title": "Understand Expense Agent",
+      "id": "topic/business-central/business-functionality/expense-management-preview/understand-expense-management",
+      "title": "Understand expense management",
       "toc": "business-central/TOC.md",
       "breadcrumb": [
         "Business functionality",
@@ -6514,13 +6519,14 @@
       "parent": "topic/business-central/business-functionality/expense-management-preview",
       "children": [],
       "members": [
+        "docs/learn-smb-docs/business-central/expense-management/expense-management-approval-flows.md",
+        "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-agent.md",
         "docs/learn-smb-docs/business-central/expense-management/expense-management-agent.md",
-        "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
         "docs/learn-smb-docs/business-central/expense-management/faqs-expense-agent.md"
       ],
-      "system": "copilot",
-      "member_hash": "375de4a315699a34de1f7ac5a6fc1bce17c465ddc78f1155b698a1e75923fd09"
+      "system": null,
+      "member_hash": "3ad1a17c24c3ec51631a4da114bbe5cd3608fe9f08ece4c389a20c7144c1a9f3"
     },
     {
       "id": "topic/business-central/business-functionality/company-hub",
@@ -12765,6 +12771,7 @@
       ],
       "members": [
         "docs/learn-devitpro/dev-itpro/whatsnew/overview.md",
+        "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-29-2.md",
         "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-29-1.md",
         "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-29-0.md",
         "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-28-5.md",
@@ -12841,7 +12848,7 @@
         "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-15-2.md"
       ],
       "system": null,
-      "member_hash": "b4fccb96b33a1ef8fe36f37c5f44990a2aceff17cd27679aa9fa43e238feefeb"
+      "member_hash": "da2b5d8fa0a85c209d0c2cb4d6179aec9c92263fcbf1155434456ca8bf142929"
     },
     {
       "id": "topic/dev-itpro/what-s-new-and-planned/updates-for-earlier-major-versions",
@@ -13923,6 +13930,9 @@
         "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
         "docs/learn-devitpro/dev-itpro/administration/set-up-standard-company-configuration-packages.md",
         "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md",
+        "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
+        "docs/learn-devitpro/dev-itpro/administration/configuration-packages-faq.md",
+        "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md",
         "docs/learn-devitpro/dev-itpro/deployment/customer-signup.md",
         "docs/learn-devitpro/dev-itpro/administration/onboarding-experiences.md",
         "docs/learn-devitpro/dev-itpro/administration/onboarding-telemetry.md",
@@ -14088,7 +14098,7 @@
         "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_update.md"
       ],
       "system": "administration",
-      "member_hash": "3a60b4f5a717f5464fd6103a90629c8632e3f8187c3294edfe93c819ea18adcc"
+      "member_hash": "eca856d6b476c748e5fb4c9ebef21d5e5f6d143870e02a21cbf9ba6955c46a09"
     },
     {
       "id": "topic/dev-itpro/administration/understand-business-central-online",
@@ -14282,10 +14292,13 @@
         "docs/learn-devitpro/dev-itpro/upgrade/upgrade-pte-merge-conflict.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
         "docs/learn-devitpro/dev-itpro/administration/set-up-standard-company-configuration-packages.md",
-        "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md"
+        "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md",
+        "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
+        "docs/learn-devitpro/dev-itpro/administration/configuration-packages-faq.md",
+        "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md"
       ],
       "system": "administration",
-      "member_hash": "6419c775f2b66201983c15914269167cccc44501b51d6357caad0e1614044643"
+      "member_hash": "1ecb89820d9aa68f58979e9ff3a6545f3f61fe95be4cad0b9f4666edbf5ccf16"
     },
     {
       "id": "topic/dev-itpro/administration/onboard-your-customers",
@@ -15533,6 +15546,7 @@
         "docs/learn-devitpro/dev-itpro/developer/devenv-set-up-an-environment.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-new-module.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-create-a-wrapper-module.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-create-data-migration-app.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-change-a-module.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-reporting-options-overview.md",
         "docs/learn-smb-docs/business-central/admin-powerbi.md",
@@ -15622,7 +15636,7 @@
         "docs/learn-devitpro/dev-itpro/developer/index.md"
       ],
       "system": "development",
-      "member_hash": "1e6959d47796de886a779c02518507d540a9fcd6b51f0868aaac9366f0a51a7b"
+      "member_hash": "c9f42b00e405a08de661dd2ae8c035a7d42dab537324e4885ff67505c862e40b"
     },
     {
       "id": "topic/dev-itpro/development/get-started",
@@ -17987,10 +18001,11 @@
         "docs/learn-devitpro/dev-itpro/developer/devenv-set-up-an-environment.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-new-module.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-create-a-wrapper-module.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-create-data-migration-app.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-change-a-module.md"
       ],
       "system": "development",
-      "member_hash": "98ef6732d6681797c8297b386cfded76d205884c7f79b1f257a2ad1cf3d51205"
+      "member_hash": "23ce03a9e370ee7c69829ad0aefed3ab60ddd0fcb05357ae074535a6b105469c"
     },
     {
       "id": "topic/dev-itpro/development/system-and-application-reference-documen/creating-new-modules",
@@ -18008,10 +18023,11 @@
         "docs/learn-devitpro/dev-itpro/developer/devenv-set-up-an-environment.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-new-module.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-create-a-wrapper-module.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-create-data-migration-app.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-change-a-module.md"
       ],
       "system": "development",
-      "member_hash": "9da9fa73f3b863c712773b9a58bcaf88d0fb61344c88f828c8af5205b5387781"
+      "member_hash": "11a86dd917b7904172314446f1ce8b3bb1eb6033da64b5cf86c59d3a5c6f6915"
     },
     {
       "id": "topic/dev-itpro/development/data-analytics-and-reporting",

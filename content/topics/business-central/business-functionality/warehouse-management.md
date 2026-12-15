@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:25.040Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -285,7 +285,6 @@ links:
     - change/bcapps/13331
     - change/bcapps/14508
     - change/bcapps/14701
-    - change/bcapps/9224
     - change/bcapps/9333
 learn_toc_path:
   - Business functionality
@@ -408,7 +407,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13331 [Main]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/13331.md) (code change): "Fixed lot quantity calculation in FEFO picking to respect unit of measure constraints"
 - [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/14508.md) (code change): "preventing incorrect line splitting and shipment shortages"
 - [#14701 [29x] Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin-](../../../changes/bcapps/14701.md) (code change): "Warehouse pick fails with Nothing to handle when an earlier unshipped pick uses a non-default shipment bin"
-- [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Whse.-Source - Create Document. The description does not say what each fix does"
 - [#9333 [Main]-Bin content Block Movement does not prevent outbound posting for negative adjustments and sales orders](../../../changes/bcapps/9333.md) (code change): "Warehouse management logic updated to enforce bin content block rules consistently"
 - [Direct transfers from warehouse-enabled locations in Business Central 2026 wave 2](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1366699589934952404--4ab2425610.md) (community post): "Direct transfers from warehouse-enabled locations; outbound warehouse handling; bin management"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "warehouse receipts, picks, counts, and transfers directly from tablets"

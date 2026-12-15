@@ -2,26 +2,26 @@
 id: topic/business-central/copilot-and-agent-capabilities/expense-agent-preview
 type: topic
 title: Expense Agent (preview)
-summary: Expense Agent (preview) is an AI-powered agent in Business Central for capturing receipts, managing expenses, building expense reports, and handling travel requests and approvals. The section answers questions about setup, daily use for submitters and approvers, and the mobile app.
+summary: Expense Agent (preview) in Business Central is an AI-powered app for capturing receipts, creating expenses, building and submitting expense reports and travel requests, and approving them. This section answers setup, daily-use, approval and mobile app questions.
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.975Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: f617c0707a7e84bcbc15400d53ebecdaac0b8283a62c53c450c2f7e6e379649c
+  input_hash: 890f1188aab1717936a71940cb5a73807264c8636d4c56f494546193d88f66ac
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports
     title: Approve Expense Reports and Travel Requests
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
@@ -35,21 +35,21 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests
     title: Create and Submit Travel Requests in Expense Agent
-    date: "2026-11-04"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview
     title: Expense Agent Overview for Business Central
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
     title: Expense Agent Overview in Business Central
-    date: "2026-11-04"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
@@ -63,35 +63,35 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses
     title: Review and Edit Expenses in Expense Agent
-    date: "2026-10-02"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page
     title: Set Up Expense Agent in Business Central
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-policy-compliance
     title: Understand Policy Compliance in Expense Agent
-    date: "2026-10-07"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts
-    title: Upload Receipts and Create Mileage Expenses
-    date: "2026-11-03"
+    title: Upload Receipts and Create Expenses in Expense Agent
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app
     title: Use the Expense Agent Mobile App (preview)
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
@@ -205,28 +205,28 @@ narrative: generated
 
 # Expense Agent (preview)
 
-> Expense Agent (preview) is an AI-powered agent in Business Central for capturing receipts, managing expenses, building expense reports, and handling travel requests and approvals. The section answers questions about setup, daily use for submitters and approvers, and the mobile app.
+> Expense Agent (preview) in Business Central is an AI-powered app for capturing receipts, creating expenses, building and submitting expense reports and travel requests, and approving them. This section answers setup, daily-use, approval and mobile app questions.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Expense Agent (preview) · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Expense Agent (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Expense Agent (preview) automates expense tracking in Business Central. It scans receipts with AI, creates and categorizes expenses, groups them into reports, and checks them against policy before submission. The overview subtopic explains what the agent does, how it handles emailed receipts, and how compliance rules are evaluated.
+Expense Agent automates expense tracking, processing and approval in Business Central. Administrators configure it through guided assisted setup, where they choose submission channels (email or web app), accounting defaults, policies and AI-assisted compliance evaluation before activation. The overview subtopic explains what the agent does, how it processes emails and how policy compliance is evaluated for submitters and approvers.
 
-The pages follow the expense lifecycle. An administrator starts with the guided assisted setup, which covers receipt submission channels (email and web app), accounting defaults, expense rules, policy compliance, and communication settings. Users then upload receipts or create mileage expenses, review and edit the details, and create and submit expense reports. Travel requests can be submitted before a trip to get approval. Approvers use a separate page to approve or send back reports and travel requests.
+The other pages follow the life of an expense. Users upload receipts, which the agent scans with AI to extract details and add expenses to draft reports. They can then review and edit expenses, group them into reports, optionally check policies and submit. Travel requests let users get approval for a trip before spending, and approved requests lead to linked expense reports. Approvers use a separate page for reviewing reports and travel requests.
 
-Start with the overview subtopic to understand the agent, then read the setup page. Submitters can continue with receipts and mileage, expense review, and report pages. The mobile app page covers use on iOS and Android.
+Start with the overview and the setup page if you are configuring the agent. End users can begin with receipt upload, then move on to reviewing expenses and submitting reports. The mobile app page covers the same tasks on iOS and Android.
 
 ## Key points
 
-- Setup is done through guided assisted setup: receipt submission channels (email, web app), accounting defaults, expense rules, policy compliance, and communication settings.
-- AI scans receipt images and extracts merchant, amount, date, and category; VAT is captured and tracked.
-- Mileage expenses are created from trip details with automatic distance calculation and currency conversion.
-- Users can edit, categorize, and delete expenses and resolve AI-flagged issues before submission.
-- Expense reports can be created automatically or organized manually, with expenses moved between reports and a history timeline; policy is evaluated before submission.
-- Travel requests cover traveler details, per diem allowances, and estimated expenses, and support receipt matching.
-- Approvers can approve or send back reports and travel requests with comments, review compliance warnings, use interim approval workflows, and see approval history.
-- The mobile app for iOS and Android supports camera capture with edge detection, multipage scanning, offline use, and travel request planning.
+- Setup uses guided assisted setup: submission channels (email, web app), accounting defaults, policies and AI-assisted policy evaluation are configured before activation.
+- Receipts are scanned with AI to extract merchant and transaction date, assign a category, convert currency and identify VAT reclaim, then added to draft reports.
+- Mileage expenses can be created, and users can make declarations when a receipt is lost.
+- Expenses can be edited (merchant, amount, date, category, payment method) or deleted, and AI-flagged issues can be resolved before submission.
+- Reports are created automatically from expense dates. Users can rename them, add or move expenses, and optionally check policies before submitting.
+- Travel requests cover travelers, estimated costs and per diem. They can be edited as drafts or revised when returned, and approval produces linked expense reports.
+- Approvers review compliance warnings and lost-receipt declarations, and can approve reports with policy issues, send them back for corrections, or decide on travel requests.
+- The mobile app (preview, iOS and Android) offers live edge detection, multi-page scanning, photo and PDF upload, offline support, report submission and approvals.
 
 ## Subtopics
 
@@ -240,7 +240,7 @@ Start with the overview subtopic to understand the agent, then read the setup pa
 - [Review and Edit Expenses in Expense Agent](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses): Review and edit expense details in Expense Agent after AI receipt scanning or manual entry. Update the vendor, amount, category, and other fields.
 - [Set Up Expense Agent in Business Central](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page): Learn how to set up Expense Agent to automate expense tracking, processing, policy evaluation, and approval workflows in Business Central.
   - In the observatory: [Page 4317 "Agent User Settings"](../../../objects/page/4317.md)
-- [Upload Receipts and Create Mileage Expenses](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts): Upload receipts to Expense Agent for AI extraction or create mileage expenses with route-based distance calculation in the web app.
+- [Upload Receipts and Create Expenses in Expense Agent](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts): Upload receipts for AI extraction, create mileage expenses, or record expenses without an original receipt under your organization's policy in Expense Agent.
   - In the observatory: [Page 7128 "Mileage Rate Setup"](../../../objects/page/7128.md)
 - [Use the Expense Agent Mobile App (preview)](https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app): Capture receipts on the go with the Business Central Expenses mobile app for iOS and Android, featuring document scanning and offline support.
   - In the observatory: [Page 7128 "Mileage Rate Setup"](../../../objects/page/7128.md)

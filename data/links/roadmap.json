@@ -33305,6 +33305,15 @@
       "at": "2026-12-13T01:03:33.563Z",
       "matches": []
     },
+    "video/4dCUyKyoWn8": {
+      "kind": "video",
+      "key": "video/4dCUyKyoWn8",
+      "hash": "65236aa13a3ddbde9573af5989009bb449d15c804859729eb7bb97952ec12c1e",
+      "video_id": "4dCUyKyoWn8",
+      "title": "Running Business Central with 400+ Apps Installed!",
+      "at": "2026-12-15T00:55:00.094Z",
+      "matches": []
+    },
     "video/4EnvGMwbuBY": {
       "kind": "video",
       "key": "video/4EnvGMwbuBY",
@@ -35673,17 +35682,17 @@
     "video/D_Lur52IrIg": {
       "kind": "video",
       "key": "video/D_Lur52IrIg",
-      "hash": "1d309b6a70eb87de9dca481b45dce82b44328c20fbec1d9645948752d0e24807",
+      "hash": "53a30169fbe30361892df138c011296d1588aca281d8509c185a130fb47ce530",
       "video_id": "D_Lur52IrIg",
       "title": "What's new in AL and Tools (2026 release wave 2)",
-      "at": "2026-11-20T00:52:52.043Z",
+      "at": "2026-12-15T00:55:03.157Z",
       "matches": [
         {
           "feature": 0,
           "name": "AL MCP (AL Management Control Platform)",
           "t": 43,
           "roadmap_id": "573339",
-          "quote": "AI agents can now search the connected environment to discover which app owns each object"
+          "quote": "search the connected environment to discover which app owns each object"
         },
         {
           "feature": 0,
@@ -35697,7 +35706,7 @@
           "name": "AL language server with project awareness",
           "t": 74,
           "roadmap_id": "573338",
-          "quote": "New project-aware language intelligence delivered over Language Server Protocol"
+          "quote": "language intelligence delivered over Language Server Protocol (LSP), no longer tied to Visual Studio Code"
         },
         {
           "feature": 2,
@@ -35732,7 +35741,7 @@
           "name": "Mixed extension and base field SQL indexes",
           "t": 939,
           "roadmap_id": "573315",
-          "quote": "Ability to create SQL indexes that combine base table fields with extension fields"
+          "quote": "create SQL indexes that combine base table fields with extension fields"
         },
         {
           "feature": 9,
@@ -35753,7 +35762,7 @@
           "name": "Data-driven testing framework",
           "t": 1232,
           "roadmap_id": "573333",
-          "quote": "New test source pattern allowing a single test method to iterate over reusable data rows"
+          "quote": "single test method to iterate over reusable data rows covering multiple scenarios without code duplication"
         },
         {
           "feature": 13,
@@ -35936,10 +35945,10 @@
     "video/D7GxnNiGQ14": {
       "kind": "video",
       "key": "video/D7GxnNiGQ14",
-      "hash": "da631961405a4df9053a545b9faf6ba49638d6e6b8a16e58d8940c2c17566c77",
+      "hash": "25309256ea7560ada18fbc895bd58a9dcfc875ef70b41f91537778d0fd0a5852",
       "video_id": "D7GxnNiGQ14",
       "title": "20260223 - If You Can’t Make It Fast, Make It Feel Fast",
-      "at": "2026-11-19T00:53:13.737Z",
+      "at": "2026-12-15T00:54:59.188Z",
       "matches": []
     },
     "video/d8SZ81uxj_k": {
@@ -35990,10 +35999,10 @@
     "video/DnZJ2iOgIjI": {
       "kind": "video",
       "key": "video/DnZJ2iOgIjI",
-      "hash": "ec40a7e3ddb0e51ae2379b9f087f00978e3f60632bd44a41e95311179dc5b30e",
+      "hash": "0618cc1ce83cde5819c1486f5f99df088cc9c8199eea7dff6a2343a415f412a0",
       "video_id": "DnZJ2iOgIjI",
       "title": "What's New: Customer-Managed Encryption Key & Lockbox (2024 release wave 2)",
-      "at": "2026-11-20T00:52:48.822Z",
+      "at": "2026-12-15T00:54:58.934Z",
       "matches": []
     },
     "video/DpYJOkwKxTY": {
@@ -36008,11 +36017,19 @@
     "video/DRUr4byy8xQ": {
       "kind": "video",
       "key": "video/DRUr4byy8xQ",
-      "hash": "f773b17b3459c8342b73ebc80587012681f704bde1c76786231bbd0239454c24",
+      "hash": "6e08031687934a64813deca72f69da1c2e20e3ba708b9be0cd93b98f84b3c603",
       "video_id": "DRUr4byy8xQ",
       "title": "Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)",
-      "at": "2026-11-20T00:52:50.709Z",
-      "matches": []
+      "at": "2026-12-15T00:54:57.685Z",
+      "matches": [
+        {
+          "feature": 4,
+          "name": "Agent User Management",
+          "t": 157,
+          "roadmap_id": "573370",
+          "quote": "Administrators can grant or revoke the ability to manage agent configuration"
+        }
+      ]
     },
     "video/dSPRY1_f1S0": {
       "kind": "video",
@@ -36250,19 +36267,11 @@
     "video/EpDIrJE0HzA": {
       "kind": "video",
       "key": "video/EpDIrJE0HzA",
-      "hash": "0082858619a6cfc528ac5753e6a3354759052012d3d8831379f7e8430dec815e",
+      "hash": "5089a38895012257c181a726b8e634bfe6805a238ab6254a0f637a4c736e64b5",
       "video_id": "EpDIrJE0HzA",
       "title": "Build an Agent in Microsoft Copilot Studio for Business Central (2025)",
-      "at": "2026-11-20T00:52:55.126Z",
-      "matches": [
-        {
-          "feature": 2,
-          "name": "MCP Configurations page in Business Central",
-          "t": 172,
-          "roadmap_id": "573312",
-          "quote": "MCP Configurations page in Business Central where users can define specific configurations exposing APIs"
-        }
-      ]
+      "at": "2026-12-15T00:55:06.485Z",
+      "matches": []
     },
     "video/eUkx_VCcyoU": {
       "kind": "video",
@@ -36284,127 +36293,72 @@
     "video/EurgqGU1jG0": {
       "kind": "video",
       "key": "video/EurgqGU1jG0",
-      "hash": "57e74b9e3ccf7b82a6265e21be29651f267a9b5ff00d8e57a2c90ded72332525",
+      "hash": "0b4fc6080227f3dda9d1e06a16885978633f138e5bc40d2ece4b49b0b5f4fcbe",
       "video_id": "EurgqGU1jG0",
       "title": "20260504 - Super fast tests covering 100% of your code",
-      "at": "2026-11-20T00:52:56.149Z",
+      "at": "2026-12-15T00:55:08.785Z",
       "matches": [
         {
           "feature": 0,
           "name": "100% code coverage testing pattern",
           "t": 287,
           "roadmap_id": "573333",
-          "quote": "100% code coverage testing pattern. A coding pattern using interfaces"
+          "quote": "100% code coverage testing pattern using interfaces to achieve 100% code coverage"
         },
         {
-          "feature": 2,
-          "name": "Fast automated testing framework",
-          "t": 709,
-          "roadmap_id": "573334",
-          "quote": "Fast automated testing framework. Tests run in milliseconds"
-        },
-        {
-          "feature": 3,
-          "name": "GitHub AL-Go integration with test reporting",
-          "t": 780,
-          "roadmap_id": "573334",
-          "quote": "GitHub AL-Go integration with test reporting. CI-CD pipeline"
-        },
-        {
-          "feature": 16,
-          "name": "Pure functions for testability",
-          "t": 3037,
+          "feature": 4,
+          "name": "Context interfaces pattern",
+          "t": 965,
           "roadmap_id": "573333",
-          "quote": "Pure functions for testability. Writing pure functions that have no side effects"
+          "quote": "Context interfaces pattern using enums to define different implementation contexts"
+        },
+        {
+          "feature": 7,
+          "name": "Test doubles with stubs and spies",
+          "t": 1575,
+          "roadmap_id": "573333",
+          "quote": "Test doubles with stubs and spies for controlling and monitoring system behavior"
+        },
+        {
+          "feature": 8,
+          "name": "Environment stub implementation for testing",
+          "t": 1638,
+          "roadmap_id": "573333",
+          "quote": "Environment stub implementation for testing allowing tests to simulate environments"
         }
       ]
     },
     "video/EVntnDFE1R4": {
       "kind": "video",
       "key": "video/EVntnDFE1R4",
-      "hash": "0405416c66d3c8592e8de7d4ed7cac615bb5cbe3ffe71f48fa3fd1ec8040c877",
+      "hash": "d487df4941020eef1e4894fbbf7b0e82ffc5a8dcb2035a465fa2aab7e5188ede",
       "video_id": "EVntnDFE1R4",
       "title": "What's New: Business Central Integration with Power Platform (2023 release wave 2)",
-      "at": "2026-11-20T00:52:53.974Z",
-      "matches": []
+      "at": "2026-12-15T00:54:58.893Z",
+      "matches": [
+        {
+          "feature": 12,
+          "name": "Assisted setup for Dataverse virtual tables",
+          "t": 1125,
+          "roadmap_id": "573365",
+          "quote": "Simplified setup process in Business Central assisted setup to enable Dataverse virtual tables"
+        }
+      ]
     },
     "video/EwN3xb2q7vE": {
       "kind": "video",
       "key": "video/EwN3xb2q7vE",
-      "hash": "d066304a1f8cc1cbd8081a6f01225f50f3090ad1c5866f1c9f5c1958c7e53502",
+      "hash": "04adb10eb2ea124e23e105b1c84803f5e699f3c8ef564be42f9aafc2026c25d8",
       "video_id": "EwN3xb2q7vE",
       "title": "What's New: Coding Business Central Agents with AI Development Toolkit",
-      "at": "2026-11-20T00:52:58.839Z",
+      "at": "2026-12-15T00:55:12.181Z",
       "matches": [
         {
           "feature": 5,
           "name": "Agent Instances",
           "t": 288,
-          "roadmap_id": "573364",
-          "quote": "Agents are modeled as instances which are also users in Business Central"
-        },
-        {
-          "feature": 5,
-          "name": "Agent Instances",
-          "t": 288,
-          "roadmap_id": "578068",
-          "quote": "Agents are modeled as instances which are also users in Business Central"
-        },
-        {
-          "feature": 11,
-          "name": "Tasks API",
-          "t": 602,
-          "roadmap_id": "573363",
-          "quote": "Automates task creation for agent instances using agent task and builder codeunits"
-        },
-        {
-          "feature": 11,
-          "name": "Tasks API",
-          "t": 602,
-          "roadmap_id": "578068",
-          "quote": "Automates task creation for agent instances using agent task and builder codeunits"
-        },
-        {
-          "feature": 12,
-          "name": "Task and Message Model",
-          "t": 626,
-          "roadmap_id": "573363",
-          "quote": "Tasks are units of work bound to agent instances with input messages providing context"
-        },
-        {
-          "feature": 12,
-          "name": "Task and Message Model",
-          "t": 626,
-          "roadmap_id": "578068",
-          "quote": "Tasks are units of work bound to agent instances with input messages"
-        },
-        {
-          "feature": 19,
-          "name": "Agent Session Events",
-          "t": 836,
-          "roadmap_id": "573366",
-          "quote": "Create events that only fire in agent sessions, allowing code to trigger after agent actions"
-        },
-        {
-          "feature": 0,
-          "name": "Agent Type Definition",
-          "t": 55,
-          "roadmap_id": "578068",
-          "quote": "Agent Type Definition. A blueprint for agents that defines default settings"
-        },
-        {
-          "feature": 1,
-          "name": "Agent Factory Interface",
-          "t": 134,
-          "roadmap_id": "578068",
-          "quote": "Agent Factory Interface. Defines default settings for agents including first time setup page"
-        },
-        {
-          "feature": 2,
-          "name": "Agent Metadata Interface",
-          "t": 167,
-          "roadmap_id": "578068",
-          "quote": "Agent Metadata Interface. Defines runtime behavior of agents including summary page"
+          "roadmap_id": "578065",
+          "quote": "Agent Instances. Agents are modeled as instances which are also users"
         },
         {
           "feature": 6,
@@ -36418,35 +36372,56 @@
           "name": "Programmatic Agent Creation",
           "t": 514,
           "roadmap_id": "578068",
-          "quote": "Agents can be created dynamically through the agent codeunit"
+          "quote": "Programmatic Agent Creation. Agents can be created dynamically through the agent codeunit"
         },
         {
           "feature": 9,
           "name": "Agent Instructions",
           "t": 551,
           "roadmap_id": "578068",
-          "quote": "Instructions can be loaded at any time during agent lifetime"
+          "quote": "Agent Instructions. Instructions can be loaded at any time during agent lifetime"
         },
         {
-          "feature": 13,
-          "name": "Message Attachments",
-          "t": 706,
+          "feature": 10,
+          "name": "Agent KPI Pages",
+          "t": 572,
+          "roadmap_id": "573364",
+          "quote": "Agent KPI Pages. Display important metrics about an agent when users hover over the agent's avatar"
+        },
+        {
+          "feature": 11,
+          "name": "Tasks API",
+          "t": 602,
+          "roadmap_id": "573363",
+          "quote": "Tasks API. Automates task creation for agent instances using agent task and builder codeunits"
+        },
+        {
+          "feature": 12,
+          "name": "Task and Message Model",
+          "t": 626,
           "roadmap_id": "578068",
-          "quote": "Ability to add attachments such as PDF documents to messages"
+          "quote": "Task and Message Model. Tasks are units of work bound to agent instances with input messages"
         },
         {
           "feature": 14,
           "name": "Multi-turn Agent Interactions",
           "t": 740,
           "roadmap_id": "578068",
-          "quote": "Supports continuing discussions with agents through multiple input and output messages"
+          "quote": "Multi-turn Agent Interactions. Supports continuing discussions with agents through multiple input and output messages"
         },
         {
           "feature": 16,
           "name": "Agent Task Triggering",
           "t": 776,
           "roadmap_id": "578068",
-          "quote": "Tasks can be triggered by embedding them in Business Central as page actions"
+          "quote": "Agent Task Triggering. Tasks can be triggered by embedding them in Business Central as page actions"
+        },
+        {
+          "feature": 21,
+          "name": "Exposing Agents via API",
+          "t": 884,
+          "roadmap_id": "578068",
+          "quote": "Exposing Agents via API. Expose agents to other apps by creating public functions in a codeunit"
         }
       ]
     },
@@ -36471,10 +36446,10 @@
     "video/F_pssS0FtUc": {
       "kind": "video",
       "key": "video/F_pssS0FtUc",
-      "hash": "bdc70e4252a465b291a716d644ad377bc9479dd714dc1b437ff53e12fd8ad155",
+      "hash": "2e6e8bbda3bec0aff5562728a007410610f9f8af1e736f3f120ad5c7ec8c598a",
       "video_id": "F_pssS0FtUc",
       "title": "Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data",
-      "at": "2026-11-20T00:53:01.014Z",
+      "at": "2026-12-15T00:55:05.134Z",
       "matches": []
     },
     "video/fatcqVFrTXI": {
@@ -36498,10 +36473,10 @@
     "video/Fczo8KJyqlI": {
       "kind": "video",
       "key": "video/Fczo8KJyqlI",
-      "hash": "aea8065c691efa13995c64383dd3de514453ec0cefc8d9afc0ccfaea9e99f7f6",
+      "hash": "c792d5b122e22ffcc93b725327a731428b7c26e944e6dd0a5fb6843d14d33087",
       "video_id": "Fczo8KJyqlI",
       "title": "What's New: Business Central User Experience and Productivity (2025 release wave 1)",
-      "at": "2026-10-23T23:46:38.393Z",
+      "at": "2026-12-15T00:55:08.328Z",
       "matches": []
     },
     "video/fdP1HKBEDjA": {
@@ -36634,10 +36609,10 @@
     "video/FuY4EBBZf3c": {
       "kind": "video",
       "key": "video/FuY4EBBZf3c",
-      "hash": "818f03316e40e829db972b7c14fbdfd0e35ce0f850312d4d5b4d9588497d1c26",
+      "hash": "46585c348b5a5201186872c481065eb08d34d9b20ee096a95d83e09bef583349",
       "video_id": "FuY4EBBZf3c",
       "title": "Welcome to Business Central 2024 Release Wave 1",
-      "at": "2026-11-20T00:53:02.063Z",
+      "at": "2026-12-15T00:55:11.472Z",
       "matches": []
     },
     "video/fWBehdiuDpE": {
@@ -36745,49 +36720,20 @@
     "video/FzsedSHN6iA": {
       "kind": "video",
       "key": "video/FzsedSHN6iA",
-      "hash": "df3db954434227fca572582953c5d64e57720dabca6d3ad76cdd98478dc5b952",
+      "hash": "7ab4b420a5a338f79b058de280742e0a8a79c0cbc80f52f04ad7ef97b6f8b117",
       "video_id": "FzsedSHN6iA",
       "title": "What happens if you install all the apps in Business Central?",
-      "at": "2026-12-08T01:01:24.371Z",
+      "at": "2026-12-15T00:55:12.428Z",
       "matches": []
     },
     "video/G0avZpiDFtI": {
       "kind": "video",
       "key": "video/G0avZpiDFtI",
-      "hash": "6046aebc307e389fdb3903f462354302808da5fe3a18ce7fe62467b158400ed2",
+      "hash": "aa0ab4d3cb829d04c029f992ce5fe190970b72f099b0279ce42af31fa228d99b",
       "video_id": "G0avZpiDFtI",
       "title": "What's New: Server and Database (2025 release wave 1)",
-      "at": "2026-11-20T00:53:05.814Z",
-      "matches": [
-        {
-          "feature": 11,
-          "name": "PDF Post-Processing in Reports",
-          "t": 601,
-          "roadmap_id": "573326",
-          "quote": "PDF Post-Processing in Reports. New on pre-rendering report trigger allowing appending PDF documents, embedding documents inside PDFs"
-        },
-        {
-          "feature": 12,
-          "name": "Report Metadata in Word Layouts",
-          "t": 678,
-          "roadmap_id": "573328",
-          "quote": "Report Metadata in Word Layouts. Two new types of metadata in XML embedded in word layouts"
-        },
-        {
-          "feature": 14,
-          "name": "Layout Obsolescence Support",
-          "t": 795,
-          "roadmap_id": "573320",
-          "quote": "Layout Obsolescence Support. Ability to obsolete a report layout using obsolete tags in AL or through uploaded layouts"
-        },
-        {
-          "feature": 15,
-          "name": "Report Layouts Page Enhancements",
-          "t": 830,
-          "roadmap_id": "573320",
-          "quote": "Report Layouts Page Enhancements. New properties on report layouts page including show deprecated or obsolete"
-        }
-      ]
+      "at": "2026-12-15T00:55:16.716Z",
+      "matches": []
     },
     "video/gAzmWJg9Z5g": {
       "kind": "video",
@@ -36828,52 +36774,31 @@
     "video/GeT5E_f9A9Q": {
       "kind": "video",
       "key": "video/GeT5E_f9A9Q",
-      "hash": "2874877118cc9d700a50bb2128541e98540ca7edb58483962312af0e5cfe4b4e",
+      "hash": "5d81c87c7ef0d2d98e738f2fc36338f44f0ddebc75c243ac3cb7b056a4e611b4",
       "video_id": "GeT5E_f9A9Q",
       "title": "Introducing MCP Server Configurations for Business Central (Part 2)",
-      "at": "2026-11-21T00:52:03.636Z",
+      "at": "2026-12-15T00:55:18.570Z",
       "matches": [
         {
           "feature": 0,
           "name": "MCP Server Configurations",
           "t": 109,
-          "roadmap_id": "576789",
-          "quote": "create named configurations in Business Central to control what data and functionality is exposed"
+          "roadmap_id": "573312",
+          "quote": "ability to create named configurations in Business Central to control what data and functionality is exposed"
         },
         {
           "feature": 1,
           "name": "Dynamic Tool Mode",
           "t": 170,
-          "roadmap_id": "576789",
-          "quote": "Dynamic Tool Mode allows tools to be discovered on demand using an action search tool"
-        },
-        {
-          "feature": 2,
-          "name": "Discover Additional Objects",
-          "t": 240,
-          "roadmap_id": "576789",
-          "quote": "toggle setting that allows the MCP client to find API pages"
+          "roadmap_id": "573312",
+          "quote": "tools to be discovered on demand using an action search tool"
         },
         {
           "feature": 3,
           "name": "Bound Actions in MCP",
           "t": 308,
-          "roadmap_id": "576789",
-          "quote": "bound action exposed as part of an API page can also be called by the LLM"
-        },
-        {
-          "feature": 4,
-          "name": "MCP Read-Only Default",
-          "t": 84,
-          "roadmap_id": "576789",
-          "quote": "default MCP configuration grants read access only ensuring agents cannot inadvertently change"
-        },
-        {
-          "feature": 5,
-          "name": "MCP Authentication Model",
-          "t": 70,
-          "roadmap_id": "576789",
-          "quote": "MCP uses the same authentication and permission model as APIs"
+          "roadmap_id": "573312",
+          "quote": "method or bound action exposed as part of an API page can also be called by the LLM or agent"
         }
       ]
     },
@@ -36959,10 +36884,10 @@
     "video/Gjs00Wy0HlI": {
       "kind": "video",
       "key": "video/Gjs00Wy0HlI",
-      "hash": "8ea78931c7489ec2300f21b3da3945d06b1a5a10c888db7e652dec6a380df76e",
+      "hash": "063de500b6590ea5d6504a649c1558765a4d0bfc27cdf3a69cdeb943da461405",
       "video_id": "Gjs00Wy0HlI",
       "title": "What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)",
-      "at": "2026-11-21T00:52:02.318Z",
+      "at": "2026-12-15T00:55:17.400Z",
       "matches": []
     },
     "video/GK6hM-nBYZk": {
@@ -37082,10 +37007,10 @@
     "video/Gwgpj1U1wxI": {
       "kind": "video",
       "key": "video/Gwgpj1U1wxI",
-      "hash": "8b6ce3f894fc2b25eddaf652f1da3b5df4c435edc4ddbdafd1949bf916882958",
+      "hash": "e0b620340b11827124495957706aeb152ac2a1a166211f18b1698f80f10dd907",
       "video_id": "Gwgpj1U1wxI",
       "title": "Introduction to Business Central Cloud Migration (2023)",
-      "at": "2026-11-21T00:52:08.712Z",
+      "at": "2026-12-15T00:55:18.830Z",
       "matches": []
     },
     "video/GwrMf1umTFg": {
@@ -37155,23 +37080,30 @@
     "video/H5EuObmeF4o": {
       "kind": "video",
       "key": "video/H5EuObmeF4o",
-      "hash": "81bcc46a2071446e0184f4c4f0be344057ce1d4a92b7d6d03d99f12610882104",
+      "hash": "61f95a0629a0e022fd3f6a8385450f1a1ad2c033f904feeb848a530a80961675",
       "video_id": "H5EuObmeF4o",
       "title": "Everything Coming to Business Central 2025 Wave 2 (You Need to Know This)",
-      "at": "2026-11-21T00:52:14.702Z",
+      "at": "2026-12-15T00:55:25.648Z",
       "matches": [
         {
           "feature": 0,
           "name": "Enhanced sales order agent",
           "t": 288,
           "roadmap_id": "578065",
-          "quote": "Enhanced sales order agent. Enhancements to the existing sales order agent"
+          "quote": "Enhanced sales order agent. Enhancements to the existing sales order agent to capture more sales"
         },
         {
           "feature": 1,
           "name": "MCP server for Business Central",
           "t": 303,
           "roadmap_id": "573312",
+          "quote": "MCP server for Business Central. Connect AI agents to Business Central through MCP server"
+        },
+        {
+          "feature": 1,
+          "name": "MCP server for Business Central",
+          "t": 303,
+          "roadmap_id": "576789",
           "quote": "MCP server for Business Central. Connect AI agents to Business Central through MCP server"
         },
         {
@@ -37194,6 +37126,13 @@
           "t": 575,
           "roadmap_id": "573380",
           "quote": "Match purchase invoices to orders with payables agent. The payables agent will be able to match"
+        },
+        {
+          "feature": 8,
+          "name": "Copilot emissions suggestions in sustainability",
+          "t": 627,
+          "roadmap_id": "573374",
+          "quote": "Copilot emissions suggestions in sustainability. Copilot can suggest gas emissions in sustainability journals"
         },
         {
           "feature": 10,
@@ -37238,6 +37177,13 @@
           "quote": "Accounts payable role center. New accounts payable role center that simplifies workflows"
         },
         {
+          "feature": 30,
+          "name": "Enhanced financial reports",
+          "t": 1553,
+          "roadmap_id": "573323",
+          "quote": "Enhanced financial reports. Enhanced financial reports with demoted fields"
+        },
+        {
           "feature": 36,
           "name": "Quality management extension",
           "t": 1703,
@@ -37248,8 +37194,22 @@
           "feature": 38,
           "name": "Subcontracting capabilities in production",
           "t": 1798,
-          "roadmap_id": "576872",
-          "quote": "Subcontracting capabilities in production. Expand Business Central solution to meet local needs"
+          "roadmap_id": "573353",
+          "quote": "Subcontracting capabilities in production. capabilities that include logistic flows managing"
+        },
+        {
+          "feature": 38,
+          "name": "Subcontracting capabilities in production",
+          "t": 1798,
+          "roadmap_id": "573355",
+          "quote": "Subcontracting capabilities in production. capabilities that include logistic flows managing contractor"
+        },
+        {
+          "feature": 39,
+          "name": "Resizable copilot help panes",
+          "t": 1903,
+          "roadmap_id": "573366",
+          "quote": "Resizable copilot help panes. User can adjust width of copilot help and page scripting panes"
         }
       ]
     },
@@ -37274,24 +37234,31 @@
     "video/H7R_m8Ue38g": {
       "kind": "video",
       "key": "video/H7R_m8Ue38g",
-      "hash": "5a70513562383f9d3328e83198bf3d92bc1320606ac981d641a17500cfcdfc4d",
+      "hash": "5946a88c7673de79ba91831fcd7e6259f352d123e21e6c88b6234dfd66d6c0fa",
       "video_id": "H7R_m8Ue38g",
       "title": "Business Central v29: System Audit Fields Now Available in Analysis Mode",
-      "at": "2026-11-21T00:52:07.701Z",
+      "at": "2026-12-15T00:55:19.013Z",
       "matches": [
         {
-          "feature": 2,
-          "name": "Audit fields in analysis mode",
-          "t": 676,
+          "feature": 0,
+          "name": "System audit fields as flow fields",
+          "t": 312,
           "roadmap_id": "573322",
-          "quote": "System audit fields can now be used directly in analysis mode"
+          "quote": "System audit fields as flow fields that can be added to pages"
         },
         {
           "feature": 1,
           "name": "Audit fields in profile customization",
           "t": 423,
           "roadmap_id": "573322",
-          "quote": "Administrators can now add system audit fields to pages through profile customization"
+          "quote": "system audit fields to pages through profile customization"
+        },
+        {
+          "feature": 2,
+          "name": "Audit fields in analysis mode",
+          "t": 676,
+          "roadmap_id": "573322",
+          "quote": "System audit fields can now be used directly in analysis mode"
         }
       ]
     },
@@ -37622,10 +37589,10 @@
     "video/HSgTJbyi0a4": {
       "kind": "video",
       "key": "video/HSgTJbyi0a4",
-      "hash": "f30d50c66ca75f23f394fac253d1ec828e9d9025d7a41fb308b266ea93c3e25d",
+      "hash": "4bc1b4f5419090d0063dd6e8e2cf7282a4e9dc5fba603a87c3a59d26a15e58b0",
       "video_id": "HSgTJbyi0a4",
       "title": "The Human Aspect of Onboarding",
-      "at": "2026-11-21T00:52:09.963Z",
+      "at": "2026-12-15T00:55:22.511Z",
       "matches": []
     },
     "video/hSJW3LiOBxg": {

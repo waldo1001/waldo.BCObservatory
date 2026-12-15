@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -252,7 +252,9 @@ links:
   videos: []
   posts:
     - post/demiliani-com/12874
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e
     - post/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26
+    - post/yzhums-com/70782
   guidelines: []
   changes:
     - change/al-go/2402
@@ -269,7 +271,7 @@ coverage:
   learn: 29
   code: 0
   video: 0
-  blog: 2
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: f7fa283a2307b38645a0a6a5c070d9f11e217497e54ae695e9ce2e6e3db64c17
@@ -334,6 +336,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#2402 Move Copilot review engine into AL-Go](../../../changes/al-go/2402.md) (code change): "Move Copilot review engine into AL-Go"
 - [“Hacking” Google Antigravity to develop AL extensions for Dynamics 365 Business Central.](../../../posts/demiliani-com/12874.md) (community post): "Google Antigravity is an agentic development platform that can be configured to develop AL extensions"
+- [AI-Part2: Setup-Vscode-al-copilot-business-central](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e.md) (community post): "Setting up Visual Studio Code, the AL Language extension, and GitHub Copilot"
 - [How to Set Up a New Business Central Development Project – The 100% Correct Way](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26.md) (community post): "This guide covers the essential setup steps for creating a new Business Central AL development project"
+- [Business Central 2026 release wave 1 (BC28): Download Symbols from Global NuGet Sources (without any environment)](../../../posts/yzhums-com/70782.md) (community post): "new AL command to download symbol files directly from Microsoft's"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

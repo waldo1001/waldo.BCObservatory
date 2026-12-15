@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,10 +107,12 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a
     - post/waldo-be/317951
     - post/yzhums-com/63559
     - post/yzhums-com/69356
     - post/yzhums-com/72250
+    - post/yzhums-com/72288
     - post/yzhums-com/74172
     - post/yzhums-com/74973
   guidelines: []
@@ -149,7 +151,7 @@ coverage:
   learn: 10
   code: 0
   video: 0
-  blog: 6
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 333d762410d8da9593a67b5f251849371d43d059d2186deb5309f4efe220cfad
@@ -227,11 +229,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../../changes/bcquality/281.md) (code change): "subscribers never break at any position; the only exception is callers"
 - [#289 workflow-library-registration](../../../../changes/bcquality/289.md) (code change): "custom workflow events, responses and table relations should be registered through the workflow library"
 - [#98 Add P0 event and interface compatibility knowledge](../../../../changes/bcquality/98.md) (code change): "Event parameter compatibility rules clarified: local/internal subscribers bind by name"
+- [BC Friday Tips #68 Always Use Field Validation](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a.md) (community post): "Other apps can subscribe to field validation events in the extension model"
 - [Obsoleted and “no longer invoked” events in v26 Business Central](../../../../posts/waldo-be/317951.md) (community post): "82 obsoleted events from the legacy invoice posting system"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "Event subscribers can hook into OnBeforeSaveReportAsPDF and OnBeforeSaveAttachment to modify the standard behavior"
 - [Dynamics 365 Business Central: How to automatically archive sales orders via AL (For example, Archive on Order Release)](../../../../posts/yzhums-com/69356.md) (community post): "subscribing to the release event and calling the ArchiveManagement codeunit"
 - [Dynamics 365 Business Central: How to set Company Badge (System Indicator) via AL Code – Automatically set Company Badge](../../../../posts/yzhums-com/72250.md) (community post): "subscribe to the GetSystemIndicator business event to set company badges programmatically"
+- [Dynamics 365 Business Central: How to display a custom Application Version (e.g., from W1 28.0 to YUN ZHU 28.0)](../../../../posts/yzhums-com/72288.md) (community post): "Subscribe to the GetApplicationVersion event in codeunit"
 - [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../../../../posts/yzhums-com/74172.md) (community post): "Subscribe to standard events without modifying core codeunit logic"
-- [Dynamics 365 Business Central: How to add a setup to the Manual Setup (1875, List) page](../../../../posts/yzhums-com/74973.md) (community post): "Subscribe to the OnRegisterManualSetup event to add new manual setups"
+- [Dynamics 365 Business Central: How to add a setup to the Manual Setup (1875, List) page](../../../../posts/yzhums-com/74973.md) (community post): "Subscribe to the OnRegisterManualSetup event to add new"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

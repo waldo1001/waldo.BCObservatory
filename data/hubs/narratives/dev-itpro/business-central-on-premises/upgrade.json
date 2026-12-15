@@ -1,36 +1,39 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade",
-  "input_hash": "403b43033a936f61b290e4f03b77b0635ec6dcca795fddc5c6ef4014bea2b146",
-  "summary": "Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade and update procedures from version 14 through version 29 (2026 release wave 2), known issues, and C/AL-to-AL and table migration articles. It answers which path applies from a given source version and which steps to follow.",
-  "overview": "This section covers moving a Business Central on-premises deployment to a newer version. Three pages sit at the top level: an overview of upgrading to Business Central (online or on-premises, including help migration and multitenancy migration), a matrix of supported upgrade paths, and a list of known issues for on-premises installation, upgrade and operations.\n\nRelease-specific guidance is grouped in one subtopic per release: v29, v28, v27, v26 and v25. Each one covers upgrade paths and step-by-step procedures for upgrading or installing an update. The v26 to v29 subtopics also cover pre-upgrade considerations, and v25 covers report and permission changes. Releases from spring 2019 (v14) to 2024 release wave 1 (v24) are in Earlier versions. Related articles cover converting version 14 C/AL code to AL with Txt2Al and moving tables and fields between extensions with migration.json.\n\nStart with the supported upgrade paths page to find whether your source version can go directly to the target or needs intermediate versions. Then open the subtopic for the target release, read any pre-upgrade considerations, and follow the upgrade or update steps. Check the known issues page before you begin.",
+  "input_hash": "7d38806a8a4cb27bd9c00d5219d8ccc82c0586199fe13c94aa1f4dcd89773649",
+  "summary": "Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade guides from v25 to v29, earlier versions back to v14, and known issues. It answers which route to take from a source version, what to check first, and how to run the upgrade.",
+  "overview": "This section covers upgrading Business Central on-premises. It opens with an overview of upgrading to Business Central online or on-premises, including migration scenarios, multitenancy migration and legacy help conversion. A supported upgrade paths page holds the matrix of source versions and routes to each release, direct or indirect.\n\nEach recent release has its own subtopic: 2026 wave 2 (v29), 2026 wave 1 (v28), 2025 wave 2 (v27), 2025 wave 1 (v26) and 2024 wave 2 (v25). Each covers upgrade paths and how to install a version update or run an upgrade. The v26 to v29 guides also cover pre-upgrade considerations. The v28 guide mentions database conversion, extension publishing, sync and data upgrade. The v26 and v27 guides cover upgrading the System and Base Application. The v25 guide adds report and permission changes and application and data upgrade steps.\n\nOlder releases (spring 2019 v14 through 2024 wave 1 v24) are under Earlier versions. Related articles cover Txt2Al conversion of version 14 C/AL code to AL, moving tables between extensions with migration.json, and the India Data Migration Toolkit. Start with the paths matrix, then open the guide for your target version. The known issues page covers installation, upgrade and operations problems across versions 23 to 28.",
   "key_points": [
-    "The supported upgrade paths page lists direct and indirect routes to releases from v14 (Spring 2019) through v29 (2026 wave 2).",
-    "Direct upgrade from v14 to the latest release is not supported from v26 onwards. v14 must be routed through v25.",
-    "Upgrading from v14 involves C/AL to AL conversion. The Related articles subtopic covers this with the Txt2Al tool.",
-    "The v29 subtopic covers upgrade from versions 25-28, pre-upgrade considerations for v26 and later, and installing a cumulative update.",
-    "The v28 steps include database conversion, extension publishing, sync and data upgrade.",
-    "The v27 and v26 subtopics cover installing a version update and upgrading the System and Base Application from earlier versions.",
-    "The v25 subtopic also covers report and permission changes. Earlier versions cover 92 pages from v14 to v24.",
-    "The known issues page covers PowerShell module failures, evaluation company creation, web server installation, extension sync errors, NavUserPassword authentication and permission sets, across versions 23 to 28."
+    "The supported upgrade paths page is a matrix from v14 (Spring 2019) to v29 (2026 wave 2), showing direct and indirect routes through intermediate versions.",
+    "A direct upgrade from v14 to the latest release is not supported from v26 onwards. v14 must be routed through v25.",
+    "The v29 guide covers upgrade paths from versions 25 to 28, pre-upgrade considerations for v26 and later, and installing a v29 update or running a full upgrade.",
+    "The v28 guide covers database conversion, extension publishing, sync and data upgrade.",
+    "The v27 and v26 guides cover installing a version update and upgrading the System and Base Application from earlier versions.",
+    "The v25 guide also covers report and permission changes, and has more pages than the other recent releases.",
+    "The Earlier versions subtopic (92 pages) covers v14 to v24, including technical upgrades, C/AL to AL conversion and compatibility matrices.",
+    "The known issues page lists problems with the PowerShell admin shell, evaluation company creation, web server components, extension sync, NavUserPassword authentication and permission sets. It names versions from 23 to 28."
   ],
   "members_used": 3,
   "subtopics_used": 7,
   "prompt_version": 1,
-  "at": "2026-12-01T01:08:32.705Z",
+  "at": "2026-12-15T01:01:15.376Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.017859
+    "cost_usd": 0.017719
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-02T01:09:01.077Z",
+    "at": "2026-12-15T01:01:40.443Z",
     "verdict": "fix",
     "issues": [
-      "Overview overgeneralizes the release subtopics: it says each of v29, v28, v27, v26 and v25 has its own upgrade overview, pre-upgrade considerations and step-by-step procedures. Only the v29 summary mentions an upgrade overview, and the v25 summary does not mention pre-upgrade considerations (it covers upgrade paths, installing an update, report and permission changes, and application and data upgrade steps). The sentence is reworded to match the sources."
+      "Overview says the release guides cover installing a 'minor update'. The sources only say 'version update' or 'v29/v28 update', so 'minor' was added by the writer.",
+      "Overview says all five release guides share one pattern: upgrade paths, pre-upgrade considerations, and upgrading the System and Base Application. The v25 summary does not mention pre-upgrade considerations. Only the v27 and v26 summaries mention the System and Base Application; v29 says 'full upgrade' and v28 lists conversion, publishing, sync and data upgrade. I reworded the paragraph to match each guide.",
+      "Telling readers to check known issues 'before and after upgrading' is not in the sources. I softened it to say the page covers installation, upgrade and operations problems.",
+      "The key points and summary are supported by the sources."
     ],
-    "input_hash": "403b43033a936f61b290e4f03b77b0635ec6dcca795fddc5c6ef4014bea2b146",
-    "cost_usd": 0.067216
+    "input_hash": "7d38806a8a4cb27bd9c00d5219d8ccc82c0586199fe13c94aa1f4dcd89773649",
+    "cost_usd": 0.066148
   }
 }

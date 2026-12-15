@@ -1,35 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2019-release-wave-2",
-  "input_hash": "5bb4b20d80fe309b151423049af7dac66532c4aabde47b35222113b424e25a61",
-  "summary": "Business Central 2019 release wave 2 (version 15) on-premises upgrade covers moving from version 14 (Spring 2019), installing version 15 updates, and checking upgrade compatibility. It answers questions about upgrade paths, technical versus unmodified-application upgrades, and cumulative update installation.",
-  "overview": "This section covers upgrading on-premises Business Central from version 14 (Spring 2019) to 2019 release wave 2 (version 15), and keeping version 15 current. The entry page describes the migration strategies: a full uptake of the base and system applications, or a minimal upgrade of a customized application using customization extensions and symbols.\n\nTwo detailed procedures follow. One is for an unmodified application and one is the technical upgrade, which includes C/AL to AL code conversion. A separate page covers installing cumulative updates for version 15.\n\nStart with the upgrade overview to pick a path. Then follow the matching procedure. Use the compatibility matrix to confirm the minimum update versions required before you begin.",
+  "input_hash": "911f30b5b52469cf0d100df5e1268dda5c93c4a21805e04ed3300a7fc01e9ade",
+  "summary": "Business Central 2019 release wave 2 (version 15) on-premises upgrade documentation. It covers upgrade paths from version 14, unmodified and technical (C/AL to AL) upgrades, installing version 15 updates, and the upgrade compatibility matrix.",
+  "overview": "This section is for administrators moving an on-premises Business Central installation from Spring 2019 (version 14) to 2019 release wave 2 (version 15), and for applying cumulative updates to version 15. It has no subtopics, only five pages.\n\nStart with \"Upgrade to Business Central 2019 Wave 2\". It describes the strategies: full uptake of the base and system applications, or a minimal customized application upgrade. From there, choose \"Upgrade an unmodified application\" if you have no code changes. Choose \"Technical Upgrade\" if you have customizations that need C/AL to AL code conversion.\n\n\"Install a version 15 update\" covers cumulative updates within version 15. The \"Business Central Upgrade Compatibility Matrix\" shows which upgrade paths are supported across versions 14 to 29, so use it to plan later upgrades.",
   "key_points": [
-    "Two upgrade routes from version 14 to version 15: unmodified application upgrade and technical upgrade.",
-    "Unmodified application upgrade: convert the database to the new platform, publish and synchronize extensions, install system and base applications, and run the data upgrade. It applies to single-tenant and multitenant deployments.",
-    "Technical upgrade involves C/AL to AL code conversion, database preparation, platform conversion and extension migration. It also covers the task scheduler, encryption management and control add-ins.",
-    "Installing a version 15 update involves platform upgrade, application update, extension uninstallation, database conversion, server instance configuration and license import.",
-    "The compatibility matrix lists minimum compatible update versions for upgrades between major releases and their minor updates, from version 14 through 28+.",
-    "Use the compatibility matrix to validate an upgrade path before upgrading on-premises or migrating to the cloud."
+    "Upgrade paths to version 15 start from version 14 (Spring 2019).",
+    "Strategies include full uptake of base and system applications, or a minimal customized application upgrade.",
+    "Unmodified application upgrade converts the database to the new platform, publishes and synchronizes extensions, and runs data upgrade for single-tenant and multitenant setups.",
+    "Technical upgrade covers C/AL to AL code conversion, database preparation, platform conversion, and extension migration, including task scheduler, encryption management, and control add-ins.",
+    "Installing a version 15 update involves platform conversion, application update, extension uninstallation, server instance configuration, and license import.",
+    "The compatibility matrix lists supported upgrade paths between versions 14-29 and their minor updates.",
+    "Per the matrix, version 24 or earlier cannot upgrade directly to version 26 or later."
   ],
   "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-07T01:05:49.461Z",
+  "at": "2026-12-15T01:00:39.325Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.014645000000000002
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.144Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the overview ties the minimal customized-application upgrade to customization extensions and symbols. The source lists these as features of the entry page but does not state the link directly. It is a reasonable inference.",
-      "Minor: the summary does not mention the C/AL to AL code conversion in the technical upgrade, but the overview and key points cover it."
-    ],
-    "input_hash": "5bb4b20d80fe309b151423049af7dac66532c4aabde47b35222113b424e25a61",
-    "cost_usd": null
+    "cost_usd": 0.013569
   }
 }

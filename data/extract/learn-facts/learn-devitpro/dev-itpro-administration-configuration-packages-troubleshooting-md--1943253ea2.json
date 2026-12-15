@@ -1,0 +1,43 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting",
+  "title": "Troubleshoot Business Central Configuration Packages",
+  "blob": "0204f1a42feb38655fac390bf23b30898b82d5f6",
+  "rule": 1,
+  "prompt_version": 1,
+  "facts": [
+    {
+      "kind": "fact",
+      "text": "Check package definition and export for missing related tables, missing fields in target environment, and permission errors."
+    },
+    {
+      "kind": "fact",
+      "text": "Do not move, change, or delete mapped columns in Excel workbooks; export a fresh workbook from the target package."
+    },
+    {
+      "kind": "fact",
+      "text": "Open Package Data to inspect staged records; import success does not mean business records appear."
+    },
+    {
+      "kind": "fact",
+      "text": "Compare source values with Excel cell types and regional settings to verify dates, decimals, and identifiers."
+    },
+    {
+      "kind": "limit",
+      "text": "Delete Table Records Before Processing removes existing table records before package data; not for selective deletion."
+    },
+    {
+      "kind": "status",
+      "text": "Configuration-package telemetry events available version 17.2 and later for export, import, and apply stages."
+    }
+  ],
+  "dropped": 0,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.007134,
+      "pages_in_call": 5
+    }
+  ]
+}

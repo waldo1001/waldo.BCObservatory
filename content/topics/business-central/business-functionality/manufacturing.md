@@ -12,7 +12,7 @@ review:
   at: "2026-12-05T01:04:18.789Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -474,6 +474,7 @@ links:
     - change/bcapps/9067
     - change/bcapps/9075
     - change/bcapps/9087
+    - change/bcapps/9118
     - change/bcapps/9214
     - change/bcapps/9580
     - change/bcapps/9660
@@ -688,6 +689,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9067 Production Definition Wizard - Implementation](../../../changes/bcapps/9067.md) (code change): "Production Definition Wizard is introduced as a guided multi-step interface for configuring"
 - [#9075 Bug 598820: Item Availability by Event from Prod. Order ignores demand after Due Date](../../../changes/bcapps/9075.md) (code change): "Item Availability by Event from Prod. Order ignores demand after Due Date"
 - [#9087 Bug 641331: Copy Production Order Document lookup shows the current document](../../../changes/bcapps/9087.md) (code change): "Copy Production Order Document report now excludes the current production order from the document lookup"
+- [#9118 Bugs/master GitHub event batch 1745](../../../changes/bcapps/9118.md) (code change): "Sales Line, Sales Shipment Line, Item Jnl.-Post Line, Prod. Order Component"
 - [#9214 WorkCenter/MachineCenter: add Capacity Shown In to Calendar and Load pages](../../../changes/bcapps/9214.md) (code change): "Work Center and Machine Center Calendar and Load pages now include Capacity"
 - [#9580 636017 Move Manufacturing report action tooltips to report objects](../../../changes/bcapps/9580.md) (code change): "Manufacturing report action tooltips are moved from page actions to report objects"
 - [#9660 [Master]-Act Consumption Qty field in Component of a Firm Planned Order has amounts that point to a Released Production Order that has the same Document No if the component is the same](../../../changes/bcapps/9660.md) (code change): "Act. Consumption Qty shown for components of a firm planned production order"

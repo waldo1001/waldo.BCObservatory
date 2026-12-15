@@ -11,7 +11,7 @@ review:
   at: "2026-11-25T01:06:07.610Z"
   flags: []
 generated:
-  at: "2026-11-25T01:06:09.711Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -302,6 +302,7 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/overview
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-0
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-1
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-2
   objects: []
   features: []
   topics:
@@ -317,13 +318,13 @@ parent: null
 children:
   - topic/dev-itpro/what-s-new-and-planned/updates-for-earlier-major-versions
 coverage:
-  learn: 75
+  learn: 76
   code: 0
   video: 0
   blog: 0
   guideline: 0
 bc_forms: []
-member_hash: b4fccb96b33a1ef8fe36f37c5f44990a2aceff17cd27679aa9fa43e238feefeb
+member_hash: da2b5d8fa0a85c209d0c2cb4d6179aec9c92263fcbf1155434456ca8bf142929
 narrative: generated
 ---
 
@@ -360,5 +361,6 @@ For older versions, use the subtopic "Updates for earlier major versions". It ho
 - [What's New or Changed in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/overview): This article points to articles that describe the new and changed features in updates to Dynamics 365 Business Central online.
 - [What's New or Changed in Business Central 2026 release wave 2 - Update 29.0](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-0): Get an overview of new and changed capabilities in the 29.0 update of Business Central online, which is part of 2026 release wave 2.
 - [What's New or Changed in Business Central 2026 release wave 2 - Update 29.1](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-1): Get an overview of new and changed capabilities in the 29.1 update of Business Central online, which is part of 2026 release wave 2.
+- [What's New or Changed in Business Central Update 29.2](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-2): Get an overview of new and changed capabilities in the 29.2 update of Business Central online, which is part of 2026 release wave 2.
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

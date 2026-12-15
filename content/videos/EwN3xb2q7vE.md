@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:50:59.161Z"
   flags: []
 generated:
-  at: "2026-12-13T01:04:38.648Z"
+  at: "2026-12-15T00:56:01.681Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -83,7 +83,8 @@ links:
   learn: []
   objects: []
   features:
-    - feature/578068
+    - feature/573363
+    - feature/573364
   topics: []
   localizations: []
   videos: []
@@ -172,48 +173,44 @@ features:
     verified: false
     status_source: video
   - name: Agent KPI Pages
-    status: unclear
+    status: ga
     t: 572
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573364"
   - name: Tasks API
-    status: preview
+    status: ga
     t: 602
     verified: false
     status_source: roadmap
     roadmap_ids:
-      - "578068"
+      - "573363"
   - name: Task and Message Model
-    status: preview
+    status: unclear
     t: 626
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578068"
+    status_source: video
   - name: Message Attachments
     status: unclear
     t: 706
     verified: false
     status_source: video
   - name: Multi-turn Agent Interactions
-    status: preview
+    status: unclear
     t: 740
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578068"
+    status_source: video
   - name: External ID for Messages
     status: unclear
     t: 755
     verified: false
     status_source: video
   - name: Agent Task Triggering
-    status: preview
+    status: unclear
     t: 776
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578068"
+    status_source: video
   - name: Agent Task Codeunit Management
     status: unclear
     t: 797
@@ -325,13 +322,13 @@ It then covers agent instances, which are also users in Business Central, and ho
 | Agent Setup Codeunit | status not stated, demoed | [7:12](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=432s) |
 | Programmatic Agent Creation | status not stated, demoed | [8:34](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=514s) |
 | Agent Instructions | status not stated, demoed | [9:11](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=551s) |
-| Agent KPI Pages | status not stated, demoed | [9:32](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=572s) |
-| Tasks API | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [10:02](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=602s) |
-| Task and Message Model | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [10:26](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=626s) |
+| Agent KPI Pages | generally available (roadmap [Show avatars for record creators and modifiers in list](../features/573364.md)), demoed | [9:32](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=572s) |
+| Tasks API | generally available (roadmap [Manage tasks from all agents in dedicated task pane](../features/573363.md)), demoed | [10:02](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=602s) |
+| Task and Message Model | status not stated, demoed | [10:26](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=626s) |
 | Message Attachments | status not stated, demoed | [11:46](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=706s) |
-| Multi-turn Agent Interactions | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [12:20](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=740s) |
+| Multi-turn Agent Interactions | status not stated, demoed | [12:20](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=740s) |
 | External ID for Messages | status not stated, demoed | [12:35](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=755s) |
-| Agent Task Triggering | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [12:56](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=776s) |
+| Agent Task Triggering | status not stated, demoed | [12:56](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=776s) |
 | Agent Task Codeunit Management | status not stated, demoed | [13:17](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=797s) |
 | Task Result Polling | status not stated, demoed | [13:31](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=811s) |
 | Agent Session Events | status not stated, demoed | [13:56](https://www.youtube.com/watch?v=EwN3xb2q7vE&t=836s) |

@@ -2,26 +2,26 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2024-release-wave-1
 type: topic
 title: Business Central 2024 release wave 1
-summary: Business Central 2024 release wave 1 (version 24) on-premises upgrade documentation covers upgrade paths, version 24 update installation, C/AL to AL conversion, moving tables between extensions, permission set and report changes. It answers how to upgrade unmodified or customized C/AL and extension-based applications to version 24.
+summary: Business Central 2024 release wave 1 (version 24) on-premises upgrade guidance. It covers upgrade paths and compatibility, step-by-step upgrades from C/AL and AL versions, C/AL to AL conversion, moving tables between extensions, permission sets, and report changes.
 tier: official
 language: en
 system: platform
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.927Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: c482eb0d4cb36903078bfdac1bb29d2ff39e5c397782428600b32071201a300c
+  input_hash: b592e06eb0da70fa8699fc430798ac01c6872f316ae742b598da2b81f22f9dff
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
     title: Business Central Upgrade Compatibility Matrix
-    date: "2026-11-06"
+    date: "2026-12-09"
     commit: null
     t: null
     quote: null
@@ -162,28 +162,28 @@ narrative: generated
 
 # Business Central 2024 release wave 1
 
-> Business Central 2024 release wave 1 (version 24) on-premises upgrade documentation covers upgrade paths, version 24 update installation, C/AL to AL conversion, moving tables between extensions, permission set and report changes. It answers how to upgrade unmodified or customized C/AL and extension-based applications to version 24.
+> Business Central 2024 release wave 1 (version 24) on-premises upgrade guidance. It covers upgrade paths and compatibility, step-by-step upgrades from C/AL and AL versions, C/AL to AL conversion, moving tables between extensions, permission sets, and report changes.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2024 release wave 1 · tier official · system platform · narrative reviewed (checked by Opus)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2024 release wave 1 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects the on-premises upgrade pages for Business Central 2024 release wave 1 (version 24). It includes general upgrade considerations, the compatibility matrix for minimum update versions, and step-by-step guides for each starting point: unmodified Microsoft System and Base Application from versions 15-23, an unmodified C/AL version 14 application, and a customized version 14 C/AL application moved onto the Microsoft base application.
+This section collects the upgrade material for Business Central on-premises version 24 (2024 release wave 1). It starts with general information and considerations, the upgrade paths page, and the compatibility matrix, which shows supported paths between versions 14 and 29. One restriction is that version 24 or earlier cannot upgrade directly to version 26 or later.
 
-Supporting pages cover the work these paths depend on. Txt2Al converts C/AL code to AL. Two pages explain moving tables and fields between extensions with migration.json, either down or up the dependency graph. Further pages cover moving to AL object-based permission sets, report platform changes, and installing a version 24 minor update. An India Data Migration Toolkit page is also included, but it targets NAV 2016 India to 2021 release wave 2.
+The step-by-step guides depend on your starting point. For an unmodified Microsoft System and Base Application from versions 15-23, use the PowerShell-based upgrade to version 24. For a C/AL version 14 application, there is a guide for an unmodified application and one for a customized application. The customized path uses Txt2Al conversion, table migration extensions, the destinationappsformigration setting and migration.json. A separate page covers installing a version 24 update (platform and application update).
 
-Start with the general information page and the compatibility matrix to confirm your path. Then follow the guide that matches your current version and level of customization. Use the conversion, migration and permission pages as needed for customized solutions.
+Supporting pages cover tasks you may meet along the way. These are C/AL to AL code conversion, moving tables and fields between extensions up or down the dependency graph, upgrading permission sets to AL object-based permissions, and upgrading reports for the version 20 rendering model. The India Data Migration Toolkit page covers a separate path to Business Central 2021 release wave 2. Start with the compatibility matrix and the general considerations page, then pick the guide that matches your source version.
 
 ## Key points
 
-- The compatibility matrix lists minimum compatible update versions for upgrades from version 14 onward, to validate paths before upgrading.
-- Unmodified System and Base Application upgrades from versions 15-23 to 24 use PowerShell tasks: database conversion, license import, extension publishing and synchronization, and data upgrade with the task scheduler.
-- Upgrading an unmodified C/AL version 14 application replaces the C/AL base application with the Microsoft System and Base Application extensions.
-- Customized version 14 C/AL upgrades use Txt2Al, table migration extensions, the destinationappsformigration server setting and migration.json.
-- Moving tables and fields down the dependency graph uses migration.json directly. Moving them up requires a two-stage deployment with a transition extension.
-- Permission sets move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.
-- Report changes from version 20 include a new rendering model, obsoleted events and custom layout upgrades that affect version 24 and later.
-- Version 24 introduces the Business Foundation extension for number series, along with System Application refactoring.
+- The compatibility matrix lists supported upgrade paths between versions 14-29. Version 24 or earlier cannot upgrade directly to version 26 or later.
+- Unmodified Microsoft System and Base Application upgrades from versions 15-23 to 24 use PowerShell tasks. These cover database conversion, license import, extension publishing and synchronization, and data upgrade with the task scheduler.
+- Version 14 C/AL applications can be upgraded to version 24 as unmodified or customized. Customized ones need extensions, table migration, the destinationappsformigration server setting and migration.json.
+- The Txt2Al tool converts customized version 14 C/AL code to AL. The page also covers .NET interoperability and test library conversion.
+- Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is direct, and moving up needs a transition extension and a two-stage deployment.
+- Permission sets move from legacy data-based permissions to AL object-based permissions, using Permission Set and Permission Set Extension objects.
+- Report upgrades cover the version 20 report platform changes: new rendering model, obsoleted events, Word layouts and custom layout upgrades.
+- The 2024 release wave 1 upgrade introduces the Business Foundation extension for number series, along with System Application refactoring.
 
 ## Learn pages
 

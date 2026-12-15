@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T00:59:05.861Z"
+  at: "2026-12-15T00:50:52.796Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4a7e3001d9cf826d60c04fd5c7ca26b7d814527fa77532fdbfb0ca328bb58d5c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Layers/W1/BaseApp/RoleCenters/PresidentSmallBusiness.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/W1/BaseApp/RoleCenters/PresidentSmallBusiness.Profile.al
     title: src/Layers/W1/BaseApp/RoleCenters/PresidentSmallBusiness.Profile.al (releases/29.x)
     date: null
-    commit: ffd1a82d646948e08c0d67193da8b722dd71c126
+    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "PRESIDENT - SMALL BUSINESS" in Base Application (Microsoft.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.RoleCenters · captioned "President - Small Business" · BC23-30 · [source at ffd1a82d](https://github.com/microsoft/BCApps/blob/ffd1a82d646948e08c0d67193da8b722dd71c126/src/Layers/W1/BaseApp/RoleCenters/PresidentSmallBusiness.Profile.al) · facts from BC29
+Base Application · Microsoft.RoleCenters · captioned "President - Small Business" · BC23-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/W1/BaseApp/RoleCenters/PresidentSmallBusiness.Profile.al) · facts from BC29
 
 ## Properties
 

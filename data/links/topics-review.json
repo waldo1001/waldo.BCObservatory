@@ -2899,214 +2899,214 @@
       }
     },
     "topic/business-central/business-functionality/sales": {
-      "post/yzhums-com/65326@48449cb68de280af": {
-        "verdict": "keep",
-        "reason": "Item marketing text is used in sales and customer-facing selling, so it is close enough to the Sales section to keep when in doubt.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/66212@382f4116ce153e4c": {
-        "verdict": "keep",
-        "reason": "It customizes default line quantities on sales documents, which this section documents.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/68428@c44da8ee6d1716d6": {
-        "verdict": "keep",
-        "reason": "It adds a check before posting sales documents, extending sales posting.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/69356@c565a140cb20a251": {
-        "verdict": "keep",
-        "reason": "It automates the sales order archiving that the Sales section documents.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/70137@7549225fc5208ecc": {
-        "verdict": "keep",
-        "reason": "It covers sales document comments and how they are shown in a FactBox and in reports.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/71137@3215568ca222ff1b": {
-        "verdict": "keep",
-        "reason": "It covers sending posted sales shipments and return receipts by email, which are sales documents.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/71304@d5f72bf352306d07": {
-        "verdict": "keep",
-        "reason": "Drop shipments from sales orders are part of the sales process this section documents.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/71489@30bede6bfb81030a": {
-        "verdict": "keep",
-        "reason": "It covers undoing posted sales shipments for drop shipments, a sales correction process.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/71648@56f0ac64fad920dc": {
-        "verdict": "keep",
-        "reason": "It covers Get Shipment Lines for combining sales shipments into one invoice, which this section documents.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/74091@fbfc95b1f88a1f72": {
-        "verdict": "drop",
-        "reason": "Creating production orders from sales orders is documented more exactly in the Manufacturing section beside this one.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/74172@68298266e334ae55": {
-        "verdict": "drop",
-        "reason": "Passing custom fields into production orders is a manufacturing development topic, not a sales feature.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
-      "post/yzhums-com/74940@0a04d2158fa0cf45": {
-        "verdict": "keep",
-        "reason": "It covers checking for duplicate external document numbers on sales documents.",
-        "at": "2026-12-03T01:06:41.980Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/2965@a38109fce595bda0": {
         "verdict": "drop",
-        "reason": "Subject is building AI agents with grounded search; adding samples to sales orders is only the demo example.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "The post is about building AI agents for marketing campaigns; the sales order is only the demo.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3704@03d714dcce8ca13f": {
         "verdict": "drop",
-        "reason": "Subject is a Power Automate/SFTP document-transfer pattern; the sales invoice is just the example file.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "The post is about sending files through business events, Power Automate and SFTP; the sales invoice is only the example.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
       "post/bccaptain-com-au/https://bccaptain.com.au/2026/08/06/bc-word-layout-mcp-first-layout/@99482879dddcf915": {
         "verdict": "drop",
-        "reason": "Subject is an AI tool for designing Word report layouts; the sales quote is only the sample report.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "The post is about designing Word report layouts with an MCP agent; the sales quote is only the example.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
       "post/duiliotacconi-com/1667@446c0b74fa2f32e9": {
         "verdict": "keep",
-        "reason": "Covers how sales document posting processes lines, part of the sales posting this section documents.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It explains a change in the order in which sales document lines are posted, which affects how sales posting behaves.",
+        "at": "2026-12-15T00:58:10.657Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7334878023159275001@10484afbfcbba69c": {
+        "verdict": "keep",
+        "reason": "Drop shipments created from sales orders are part of the sales process.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3905080819923012785@52156de09484cd22": {
         "verdict": "keep",
-        "reason": "Covers emailing posted sales shipments and return receipts, which are sales documents.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It shows how to email posted sales shipments and return receipts, which are sales documents.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-56-understand-missing-fields-in-copy-documents/@3fac2d74cc67c469": {
         "verdict": "keep",
-        "reason": "Explains which sales order fields carry over when copying sales documents.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It explains which fields carry over when copying sales documents.",
+        "at": "2026-12-15T00:58:10.657Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-70-email-scenario-attachment/@7509dcf4a75c22ff": {
+        "verdict": "drop",
+        "reason": "Default attachments on email scenarios are a general email setup topic, not something the Sales section documents.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-74-copy-document/@0309219f187e1607": {
         "verdict": "keep",
-        "reason": "Discusses how the Copy Document feature for sales documents handles custom fields.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It explains how custom fields behave in Copy Document for sales documents, which extends a sales feature.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-84-item-missing-from-sales-line-lookup/@a6b9f52e5b49d7a0": {
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-84-item-missing-from-sales-line-lookup/@b02cf8736a8dd528": {
         "verdict": "keep",
-        "reason": "Troubleshoots item lookup on sales lines using the Sales Blocked setting.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It covers the Sales Blocked field hiding items from sales line lookups, a sales setting.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
-      "post/thedynamicsexplorer-com/10326@0d51c1a7b7e06f52": {
+      "post/thedynamicsexplorer-com/10326@df134b5471593621": {
         "verdict": "keep",
-        "reason": "Explains posting a sales credit memo with an item charge.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It shows how to post a sales credit memo with an item charge, which is about correcting sales documents.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
-      "post/yzhums-com/63644@bd6456dccce2f10b": {
+      "post/yzhums-com/63644@23b8e4835b55536f": {
         "verdict": "keep",
-        "reason": "Covers the stockout warning on sales documents and how to extend it.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "It covers the stockout warning on sales documents, set in Sales & Receivables Setup, and how to extend it.",
+        "at": "2026-12-15T00:58:10.657Z",
         "v": 2
       },
-      "post/yzhums-com/64277@596d600886ad9237": {
+      "post/yzhums-com/64277@0a2a49641e8470b0": {
         "verdict": "keep",
-        "reason": "Covers editing sales price lists in Excel.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "Editing sales price lists in Excel is part of sales pricing, which the Sales section documents.",
+        "at": "2026-12-15T00:58:10.920Z",
         "v": 2
       },
       "post/yzhums-com/64609@8e88925380585b0d": {
         "verdict": "keep",
-        "reason": "Covers updating posted sales invoices, a sales document task.",
-        "at": "2026-12-03T01:06:42.765Z",
+        "reason": "Controls a field on the Posted Sales Inv. - Update page; updating posted sales invoices is part of Sales.",
+        "at": "2026-12-15T00:58:10.920Z",
         "v": 2
       },
-      "post/yzhums-com/75073@8cf1463c91b41f54": {
+      "post/yzhums-com/66212@382f4116ce153e4c": {
         "verdict": "keep",
-        "reason": "Adds customer signature capture to sales orders, which extends the sales documents this section covers.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "Customizes default quantities on the lines of sales documents, which the Sales section documents.",
+        "at": "2026-12-15T00:58:10.920Z",
         "v": 2
       },
-      "video/07G7aC14Y_w@68740331617169f0": {
-        "verdict": "drop",
-        "reason": "An overview of E-Documents and EDI, mostly purchase orders and French e-reporting; E-Documents is documented outside Sales.",
-        "at": "2026-12-03T01:06:43.445Z",
+      "post/yzhums-com/68428@c44da8ee6d1716d6": {
+        "verdict": "keep",
+        "reason": "Adds a check to the posting of sales documents, which the Sales section documents.",
+        "at": "2026-12-15T00:58:10.920Z",
         "v": 2
       },
-      "video/3tmaVpPTQLw@b7e25b47b50e4453": {
+      "post/yzhums-com/69356@c565a140cb20a251": {
+        "verdict": "keep",
+        "reason": "Covers archiving sales orders and extending it with code; archiving sales documents is part of Sales.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/70137@7549225fc5208ecc": {
+        "verdict": "keep",
+        "reason": "Shows sales order comments in a FactBox and in reports; comment transfer is set in Sales & Receivables Setup.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/70554@2df12e376fc2f249": {
+        "verdict": "keep",
+        "reason": "Extended texts fill in automatically on sales documents, which ties to how sales documents work.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/71137@fe52e110b11fb663": {
+        "verdict": "keep",
+        "reason": "New option to send posted sales shipments and return receipts by email.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/71304@d5f72bf352306d07": {
+        "verdict": "keep",
+        "reason": "Drop shipments from sales orders are documented under Sales.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/71489@e8ec095e5f8e05c6": {
+        "verdict": "keep",
+        "reason": "Undoing drop-shipment sales shipments is part of the drop shipment and sales shipment process.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/71648@56f0ac64fad920dc": {
+        "verdict": "keep",
+        "reason": "Combining sales shipments into one invoice with Get Shipment Lines is part of sales invoicing.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/74091@fbfc95b1f88a1f72": {
         "verdict": "drop",
-        "reason": "Shopify Connector B2B features belong to the sibling section Online store with Shopify.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "Making production orders from sales orders is documented more exactly in the Manufacturing section.",
+        "at": "2026-12-15T00:58:10.920Z",
+        "v": 2
+      },
+      "post/yzhums-com/74172@68298266e334ae55": {
+        "verdict": "drop",
+        "reason": "About developer code for creating production orders from sales orders, which the Manufacturing section likely covers more exactly.",
+        "at": "2026-12-15T00:58:11.963Z",
+        "v": 2
+      },
+      "post/yzhums-com/74940@0a04d2158fa0cf45": {
+        "verdict": "keep",
+        "reason": "Covers checks for duplicate external document numbers on sales documents and posted sales documents.",
+        "at": "2026-12-15T00:58:11.963Z",
+        "v": 2
+      },
+      "video/ayXdXFyFEjY@e6bee460b3f2ae50": {
+        "verdict": "keep",
+        "reason": "Shows Copilot writing product descriptions (marketing text) to help sell items, a sales-area feature.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/DJ3LPRxn27g@b41fa844f8240e50": {
         "verdict": "keep",
-        "reason": "Drop shipments are part of sales order processing, which this section documents.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "Drop shipments are a sales feature documented in this section.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/fatcqVFrTXI@5b8350204a49289f": {
         "verdict": "keep",
-        "reason": "Demonstrates entering sales invoices and credit memos in Business Central.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "Shows entering sales invoices and credit memos in Business Central.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/fdP1HKBEDjA@6af3635966f0e3d7": {
         "verdict": "keep",
-        "reason": "Covers sales invoice documents and sales journals for receivables in Business Central.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "Shows sales invoice documents and credit memos in Business Central.",
+        "at": "2026-12-15T00:58:11.963Z",
+        "v": 2
+      },
+      "video/gBB0elWQWM8@78ac2b6a0c61eb27": {
+        "verdict": "keep",
+        "reason": "Shows the stock-out warning on sales order lines, a setting in Sales & Receivables Setup.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/PB2ZG8fM3EE@5e64bc0343800835": {
         "verdict": "drop",
-        "reason": "Copilot autofill is a general data-entry feature, not specific to sales.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "About Copilot autofill on any page, which is not specific to sales.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/PIWxU93eCT4@dd35816b55e7e608": {
         "verdict": "keep",
-        "reason": "Shows editing sales price lists in Excel, which is part of sales pricing.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "Shows editing sales price lists, which this section documents under sales pricing.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/TSLXzbeyE7Y@115b88135d2b7633": {
-        "verdict": "drop",
-        "reason": "Mainly about Copilot Chat in general; the sales analysis is one example of its use.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "verdict": "keep",
+        "reason": "Shows sales data analysis and sales briefs with Copilot, which ties to the Sales analytics subtopic.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       },
       "video/VjYMhjjc3uw@4ff4b045d8ad390f": {
         "verdict": "drop",
-        "reason": "Shopify B2B companies and locations belong to the sibling section Online store with Shopify.",
-        "at": "2026-12-03T01:06:43.445Z",
-        "v": 2
-      },
-      "video/YSDfDjrMUb0@a662c19382da2ba6": {
-        "verdict": "drop",
-        "reason": "A Shopify Connector overview, which the sibling Shopify section documents more exactly.",
-        "at": "2026-12-03T01:06:43.445Z",
+        "reason": "About Shopify B2B syncing, which belongs to the Online store with Shopify section.",
+        "at": "2026-12-15T00:58:11.963Z",
         "v": 2
       }
     },
@@ -9279,148 +9279,76 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages": {
-      "post/yzhums-com/63922@f82561c025c7f668": {
-        "verdict": "keep",
-        "reason": "Explains how to use the Page.SetSelectionFilter page method with temporary source records.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/65156@712ca58d3e8a8b3d": {
-        "verdict": "keep",
-        "reason": "Covers the BlankZero property on page fields, which controls how values appear on pages.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/65320@1dc39bd405457bbe": {
-        "verdict": "keep",
-        "reason": "Shows page design options (MultiLine, FactBoxes, rich content) for showing long text on card and document pages.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/66037@ddc150c798b54753": {
-        "verdict": "keep",
-        "reason": "Discusses FactBoxes on pages and workarounds that use page actions and triggers.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/66542@1100a7abe65d0ab1": {
-        "verdict": "keep",
-        "reason": "Explains the UsageCategory page property, which controls whether and where pages appear in Tell Me.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/67949@e76ffa72c60a9406": {
-        "verdict": "keep",
-        "reason": "Covers making page fields in page customization objects editable.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/71582@6dd6b6bf793d4265": {
-        "verdict": "keep",
-        "reason": "Shows how to control the visibility of fields in a subpage part from the main page.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/74335@90395e2141bb0f69": {
-        "verdict": "keep",
-        "reason": "Shows how to bind the Editable property on a list page field so it changes by row.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/74858@50a8826bda76d3cd": {
-        "verdict": "keep",
-        "reason": "Explains how to toggle the header and footer groups on worksheet-type pages.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/75746@5a6f0c922ee888c6": {
-        "verdict": "drop",
-        "reason": "The subject is the web client file viewer and File.ViewFromStream, not page objects.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "post/yzhums-com/75931@3faedba2b0fa4eee": {
-        "verdict": "keep",
-        "reason": "Covers the new page-level ToolTip and ToolTipML properties.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
-      "video/jqVt0hYDfz0@1a3d446a6506d2f7": {
-        "verdict": "drop",
-        "reason": "About analysis views in data analysis mode, a feature this Pages section does not document.",
-        "at": "2026-11-30T15:02:36.209Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/1756@f40738dc4b314654": {
         "verdict": "keep",
-        "reason": "Designer mode edits page layouts and generates AL page extension code, directly about building pages.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "Designer mode creates page extension code from visual edits to pages, so it is a tool for building the pages and page extensions this section documents.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2063@7dd169d59faeef56": {
         "verdict": "keep",
-        "reason": "Explains the UserControlHost page type, a page type definition this section covers.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "It explains the UserControlHost page type and how it is structured, which is one of the page types.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2936@9dfdf4e4d26c1f71": {
         "verdict": "keep",
-        "reason": "Covers the new analysisviews section in page and page extension objects.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "It covers the new analysisviews section in page and page extension objects, which is part of the page object definition.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
-      "post/demiliani-com/12439@560f52bcca4c1aad": {
+      "post/aardvarklabs-blog/3837@3339f88fce3aa918": {
         "verdict": "keep",
-        "reason": "Explains controlling the Summary system part on Card, Document and ListPlus pages.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "It demonstrates page background tasks and the OnPageBackgroundTaskCompleted trigger, which this section documents.",
+        "at": "2026-12-15T00:58:26.847Z",
+        "v": 2
+      },
+      "post/demiliani-com/12439@cbcbc2474effa44a": {
+        "verdict": "keep",
+        "reason": "It covers controlling the Summary system part on Card, Document and ListPlus pages, which is a page system part.",
+        "at": "2026-12-15T00:58:26.847Z",
+        "v": 2
+      },
+      "post/demiliani-com/12498@bc954d96096f2e7e": {
+        "verdict": "keep",
+        "reason": "MaskType decides how fields appear on card and document pages, so it is about page display behaviour even though it is set on the table field.",
+        "at": "2026-12-15T00:58:26.847Z",
+        "v": 2
+      },
+      "post/demiliani-com/12623@5facd73154d7bb53": {
+        "verdict": "keep",
+        "reason": "It shows PDF previews in CardPart and ListPart FactBox pages, which is related page part behaviour.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/gerardorenteria-blog/12412@36cc1269157ae7d6": {
         "verdict": "drop",
-        "reason": "About a custom navigation history feature; page events are only the implementation detail.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "Its subject is a custom navigation history app, and page events only appear as the way it is built.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/gerardorenteria-blog/12557@55921cda0e26b9f1": {
         "verdict": "drop",
-        "reason": "Subject is a custom data masking solution, not page development.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "Its subject is a custom data masking solution, not how to develop pages.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14993@6ed2f45d6023cabc": {
-        "verdict": "keep",
-        "reason": "Tool that reads page metadata to expose page fields and actions, working with pages directly.",
-        "at": "2026-11-30T15:02:36.329Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8418@382293fedafb7483": {
         "verdict": "drop",
-        "reason": "Page Scripting is a testing tool documented elsewhere, not page object development.",
-        "at": "2026-11-30T15:02:36.329Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2025/10/south-coast-summit-2025-ai-driven-page.html@658f27c8b7a7e0e7": {
-        "verdict": "drop",
-        "reason": "About AI-driven page scripting test automation, not page development.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "It is an end-user tool for looking at page metadata through Page Summary Provider, not about how pages are built.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/yzhums-com/25134@1f71adb282baadf6": {
         "verdict": "keep",
-        "reason": "Demonstrates the page method SetSelectionFilter on pages and subpages.",
-        "at": "2026-11-30T15:02:36.329Z",
-        "v": 2
-      },
-      "post/yzhums-com/41471@6e8418b7aba2d775": {
-        "verdict": "drop",
-        "reason": "About identifying customizations via object ranges, page inspection and profiler, not the page object.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "It explains the Page.SetSelectionFilter method on pages and subpages, which is page programming.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       },
       "post/yzhums-com/57334@e3d343a1462640cd": {
         "verdict": "drop",
-        "reason": "Mainly about table DropDown field groups, a topic documented elsewhere.",
-        "at": "2026-11-30T15:02:36.329Z",
+        "reason": "Its subject is DropDown field groups on tables, which are documented under tables, not pages.",
+        "at": "2026-12-15T00:58:26.847Z",
         "v": 2
       }
     },
@@ -10214,76 +10142,232 @@
       }
     },
     "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance": {
+      "post/waldo-be/318212@942a3bf0912b7120": {
+        "verdict": "keep",
+        "reason": "Covers analysing and adding missing indexes through apps, a core performance practice for developers.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "post/yzhums-com/67343@e0b4c4c1548d835b": {
+        "verdict": "keep",
+        "reason": "The Truncate method speeds up bulk deletes compared with DeleteAll, which is a data-operation performance practice.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "post/yzhums-com/67858@912dd80d0149984f": {
+        "verdict": "keep",
+        "reason": "Lock timeout control relates to the locking behaviour that the performance guidance covers.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "post/yzhums-com/68433@f1fd62ef2d2b9973": {
+        "verdict": "keep",
+        "reason": "Sequential GUIDs perform better as table keys, which ties to the key and index performance guidance.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "post/yzhums-com/75894@c50d0013e86efb5d": {
+        "verdict": "keep",
+        "reason": "Covers turning SIFT indexes on or off; the section discusses how SIFT and keys affect performance.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "post/yzhums-com/76505@6e1c6c974afc8aa6": {
+        "verdict": "keep",
+        "reason": "How table extension data is stored affects the extension performance the section discusses.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "video/-_TaZY2Clh0@6b525aa32a908ea5": {
+        "verdict": "keep",
+        "reason": "Shows locking, concurrency and deadlock-avoidance patterns in AL, which are central to performance practice.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "video/1xdpUmeun-s@45bb85301e74c2d0": {
+        "verdict": "keep",
+        "reason": "Covers AL performance features such as SetLoadFields, read isolation and set-based operations.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "video/bVPFIhkvZEA@955939f0c64219e2": {
+        "verdict": "keep",
+        "reason": "Covers SIFT index management, which the section's discussion of SIFT and keys relates to.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "video/lpwDSdEJrIQ@85a6737aa6287a45": {
+        "verdict": "keep",
+        "reason": "Directly about writing fast AL code: indexing, SetLoadFields, caching and FlowFields.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "video/M1S2_bgLd3Q@f03840388c935358": {
+        "verdict": "keep",
+        "reason": "Shows performance-related AL methods: sequential GUIDs, Truncate, lock timeout and FlowField optimisation.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "video/tDcT_51ktqo@5ecc09f858ecc505": {
+        "verdict": "drop",
+        "reason": "Mostly error handling, secret text and permissions; its performance parts are platform speed-ups, not developer practices.",
+        "at": "2026-12-15T00:58:12.582Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-6265805346314332006@07c192a3cb51ca36": {
+        "verdict": "keep",
+        "reason": "Discusses table-extension storage and SQL record limits, which ties to the table extension design guidance in performance best practices.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
+        "verdict": "drop",
+        "reason": "About a unit-test runner tool, which belongs with Testing rather than runtime performance guidance.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-background-processing-make-it-feel-fast/@b89e069c8563df52": {
+        "verdict": "keep",
+        "reason": "Covers Page Background Tasks, StartSession and TaskScheduler, which are background-processing techniques in the performance guidance.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-linux-boot-time-and-al-go-fast-lane/@4e873165245b1247": {
+        "verdict": "drop",
+        "reason": "About running BC containers on Linux and CI boot times, not AL code performance.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/@43b3cd7bc17d64da": {
+        "verdict": "keep",
+        "reason": "Discusses RunTrigger, bulk ModifyAll/DeleteAll and reducing Modify calls for speed, which are bulk-operation performance practices.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/optimizing-bc-code-history-range-requests/@753e3ff0abee5cb3": {
+        "verdict": "drop",
+        "reason": "About optimizing a GitHub download pipeline, unrelated to BC performance best practices.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@490d610814c5fb61": {
+        "verdict": "keep",
+        "reason": "Explains index, SIFT and covering-index trade-offs, which are core to table performance guidance.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/unittestswithoutbaseapp/@e9c7bf37964f4cb3": {
+        "verdict": "drop",
+        "reason": "About structuring unit tests to avoid base-app dependency in pipelines, which is a testing topic.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@8a1ff565ddaaf4f2": {
+        "verdict": "keep",
+        "reason": "DataAccessIntent ReadOnly with read-scale-out replicas is a documented performance practice.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/progress-dialog-making-business-central-responsive/@9cac88350174e835": {
+        "verdict": "drop",
+        "reason": "About writing progress dialog messages for user experience, not code performance.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7846@221c28f5f79407ab": {
+        "verdict": "keep",
+        "reason": "SetAutoCalcFields vs CalcFields for FlowField efficiency is a documented performance practice.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
+        "verdict": "keep",
+        "reason": "Matching production database configuration in a sandbox supports performance testing of extensions.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
+      "post/waldo-be/317845@491d234240c181f4": {
+        "verdict": "keep",
+        "reason": "Telemetry extension measuring function performance and missing indexes helps monitor what the performance guidance addresses.",
+        "at": "2026-12-15T00:58:12.747Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/3761@7733486ca7304468": {
         "verdict": "keep",
-        "reason": "Covers index design in AL table extensions and benchmarking with the Performance Profiler, both developer performance practices.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Covers designing and benchmarking table indexes in AL, which is core developer performance guidance.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3983@585d5428f4b157ad": {
         "verdict": "keep",
-        "reason": "Explains how table extension storage affects performance and stresses careful index and field design.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Explains how table extension storage affects performance and indexing, which is relevant to performance best practices.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4100@2cce2e8d125fee5b": {
-        "verdict": "keep",
-        "reason": "Shows how the new IsDirty method avoids unnecessary Modify calls, a performance-minded coding practice.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "verdict": "drop",
+        "reason": "The post is about a record-state detection method; performance is only a side benefit.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/demiliani-com/11962@ef4961a0f7a7cbc0": {
         "verdict": "keep",
-        "reason": "Shows how to cut API response size and transfer time, a performance practice for integrations.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Discusses web service/API response performance, which is part of developer performance guidance.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/demiliani-com/12820@972b623726b3a6d7": {
         "verdict": "drop",
-        "reason": "About SQL Server 2025 editions and infrastructure features for on-premises installs, not developer performance best practices.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Covers SQL Server 2025 infrastructure features for on-premises installs, not development performance practices.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/demiliani-com/12836@2bd891adb769240b": {
         "verdict": "keep",
-        "reason": "Recommends sequential GUIDs as primary keys to reduce index fragmentation, a direct developer performance practice.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Sequential GUIDs as primary keys is an AL data-design performance practice backed by benchmarks.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/demiliani-com/13961@b9d9efbda9c0db38": {
         "verdict": "drop",
-        "reason": "Mainly about session management design and why Codeunit 490 doesn't suit multi-tenant SaaS, not performance guidance.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Mainly about why an on-premises session orchestrator doesn't suit multi-tenant SaaS, not performance best practices.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/demiliani-com/14031@15193a1bf4b7c112": {
         "verdict": "keep",
-        "reason": "Explains how ReadIsolation levels affect use of the server record cache and read performance in AL.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "ReadIsolation and the server (NST) record cache directly affect AL data-access performance.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/duiliotacconi-com/1850@6c28aa6cd73e9727": {
         "verdict": "keep",
-        "reason": "Covers when Rec.Truncate is faster than DeleteAll, a performance choice in AL code.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Compares Truncate and DeleteAll performance and gives guidance on when to use each.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/duiliotacconi-com/1894@7020a12de27e2234": {
         "verdict": "keep",
-        "reason": "Explains how FlowFields are turned into SQL and how that affects query performance, with telemetry to check the effect.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Explains how FlowField SQL generation was optimized and how to check its effect in telemetry, which is relevant to developer performance.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/duiliotacconi-com/2149@e92cc2ef5d873b2b": {
         "verdict": "keep",
-        "reason": "Shows when partial records (SetLoadFields) hurt performance because they bypass the server cache, with guidance on when to use them.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Covers using partial records (SetLoadFields) and how they interact with caching, a core performance best practice.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@0691b2fdbf9bff6e": {
         "verdict": "keep",
-        "reason": "Discusses SIFT index trade-offs between faster reads and slower writes, which relate to performance-aware data model design.",
-        "at": "2026-12-14T00:42:35.718Z",
+        "reason": "Explains the read-versus-write trade-off of SIFT indexes, which is relevant to performance design even though the toggle itself is for admins.",
+        "at": "2026-12-15T00:58:14.229Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5876765753602227342@80d58bc08135462c": {
+        "verdict": "keep",
+        "reason": "Discusses how table extension storage affects query performance, indexing and SetLoadFields use.",
+        "at": "2026-12-15T00:58:14.229Z",
         "v": 2
       }
     },

@@ -2,33 +2,33 @@
 id: topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview
 type: topic
 title: Expense Agent overview
-summary: Expense Agent (preview) is an AI-powered agent in Business Central that captures receipts, creates and categorizes expenses, builds expense reports, and checks policy compliance. These pages answer questions about what it does, how it handles emailed receipts, and how compliance rules are evaluated.
+summary: Expense Agent (preview) in Business Central is an AI-powered app for capturing receipts, tracking spending and submitting expense reports. This section answers questions about what it does, how it processes emails, and how policy compliance is evaluated for submitters and approvers.
 tier: official
 language: en
 system: copilot
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.171Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: aed82b436f556a90349768130316487d26a3ddfb24c34b2138dc2500a92fd2dd
+  input_hash: e7968d8de851c06d04feeec2c17c1bd3611c812fce96b50b3a3c76ebadf6cc85
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview
     title: Expense Agent Overview for Business Central
-    date: "2026-11-04"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent
     title: Expense Agent Overview in Business Central
-    date: "2026-11-04"
+    date: "2026-11-19"
     commit: null
     t: null
     quote: null
@@ -42,7 +42,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-policy-compliance
     title: Understand Policy Compliance in Expense Agent
-    date: "2026-10-07"
+    date: "2026-12-03"
     commit: null
     t: null
     quote: null
@@ -123,28 +123,28 @@ narrative: generated
 
 # Expense Agent overview
 
-> Expense Agent (preview) is an AI-powered agent in Business Central that captures receipts, creates and categorizes expenses, builds expense reports, and checks policy compliance. These pages answer questions about what it does, how it handles emailed receipts, and how compliance rules are evaluated.
+> Expense Agent (preview) in Business Central is an AI-powered app for capturing receipts, tracking spending and submitting expense reports. This section answers questions about what it does, how it processes emails, and how policy compliance is evaluated for submitters and approvers.
 
-Path: [Copilot and agent capabilities](../../copilot-and-agent-capabilities.md) > [Expense Agent (preview)](../expense-agent-preview.md) > Expense Agent overview · tier official · system copilot · narrative reviewed (checked by Opus)
+Path: [Copilot and agent capabilities](../../copilot-and-agent-capabilities.md) > [Expense Agent (preview)](../expense-agent-preview.md) > Expense Agent overview · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Expense Agent helps employees manage business expenses in Business Central. It takes in receipts, extracts data, categorizes and itemizes expenses, and creates expense reports for review and approval. Receipts can come in through the web app, mobile, or a shared mailbox. The pages also mention mileage expenses, travel requests, and per diem calculation.
+Expense Agent is an AI-powered agent that automates expense processing in Business Central. It extracts data from receipts, categorizes and itemizes expenses, calculates mileage and per diem, and creates expense reports for review and approval. Employees can submit receipts through a web app, a mobile app or email, and they do not need a Business Central license.
 
-The four pages cover different angles. Two give the general overview of capabilities and channels. One explains how the agent processes emails: it monitors for expense-related messages, creates expenses, assigns them to reports, and sends confirmations and reminders. One explains policy compliance, which combines deterministic Business Central rules with AI-assisted policy evaluation.
+The four pages in this section cover the agent from different angles. Two pages give the general overview of capabilities. One page explains how the agent handles email: it detects expense-related emails, creates expense records, assigns them to reports, and sends confirmations and reminders. The last page explains policy compliance, where deterministic rules and AI-assisted policies work together to evaluate expenses.
 
-Start with the two overview pages to understand the scope, then read the email processing page if you use a shared mailbox, and the policy compliance page if you need to know how non-compliant expenses are flagged.
+Start with the two overview pages to understand the scope and the submission channels. Then read the email processing page if you use email intake, and the policy compliance page if you need to know how expenses are checked and how approvers find compliance results.
 
 ## Key points
 
-- Expense Agent is an AI-powered app/agent for capturing receipts, tracking spending, and submitting expense reports in Business Central.
-- Listed capabilities include receipt scanning, mileage expenses, expense reports, travel requests, and policy compliance.
-- Receipts can be submitted via the web app, mobile, or a shared mailbox, with data extraction, categorization, itemization, and per diem calculation.
-- Email processing detects expense-related emails, creates expense records, assigns them to reports, and sends confirmation and reminder emails.
-- Email processing includes access control.
-- Policy compliance combines deterministic Business Central rules with AI-assisted policy evaluation.
-- Non-compliant expenses are flagged, and policy snapshots appear in the activity timeline.
-- Compliance is evaluated in the background after submission, and submitters can run checks before submitting.
+- Expense Agent is an AI-powered app that helps employees capture receipts, track spending and submit expense reports.
+- Receipts can be submitted via web app, mobile app or email, and submitters need no Business Central license.
+- Capabilities include receipt scanning with AI detection, data extraction, categorization, itemization, per diem and mileage calculation.
+- It also supports expenses without receipts, expense tracking and reporting, and travel request planning.
+- Email processing covers email monitoring, automated expense creation, report assignment, confirmation emails, reminder notifications and access control.
+- Policy compliance combines Expense Management Rules (deterministic) with AI-assisted policy evaluation.
+- Compliance features include policy compliance outcomes, policy snapshot recording, receipt proof requirements and policy-driven itemization.
+- Submitters and approvers can find and act on compliance information, and expense reports go through approval workflows.
 
 ## Learn pages
 

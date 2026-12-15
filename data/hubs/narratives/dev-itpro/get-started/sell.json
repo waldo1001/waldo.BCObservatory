@@ -1,36 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/get-started/sell",
-  "input_hash": "a43597d700b819f806d0f43c04e83d8bf0b674db10e75f69d0362bcb5881c601",
-  "summary": "The Sell section covers how partners and organizations take Business Central to customers: reselling online, onboarding customers, preparing company configuration packages, customizing the application, and selling apps through Marketplace. It answers questions about partner setup, licensing, onboarding tools, and app commercialization.",
-  "overview": "Sell is aimed mainly at partners who resell Business Central Online or distribute apps. It has five pages and no subtopics. Each page covers one step of the sales and delivery path.\n\nStart with \"Get started as a reseller of Business Central Online\". It covers partner enrollment, go-to-market, customer onboarding and how licensing differs from on-premises. From there, \"Set Up Company Configuration Packages\" explains reusable templates that speed up standard company setups. \"Onboarding experiences\" and \"Customize Business Central\" describe how to help customers learn the product and tailor it to their roles. \"Selling Business Central apps through Marketplace\" covers commercial app distribution.",
+  "input_hash": "eaf1ffc681ad0e98a1152048220204fa6775073fd01ffbfe380d886e5cc5a98a",
+  "summary": "Sell covers how partners and resellers bring Business Central to customers: becoming an online reseller, onboarding customers, customizing the app, reusing configuration packages, and selling apps through Marketplace. It answers questions about partner enrollment, licensing, onboarding tools, and app commercialization.",
+  "overview": "Sell is aimed at partners who resell, implement, or publish apps for Business Central. The pages follow the partner path: getting set up as a reseller, onboarding and configuring customers, tailoring the product, and distributing apps commercially.\n\nStart with \"Get started as a reseller of Business Central Online\". It covers partner enrollment, go-to-market strategy, customer onboarding, and how licensing differs from on-premises. After that, \"Onboarding experiences\" and \"Customize Business Central\" describe how to help customers become productive. \"Set Up Company Configuration Packages\" explains how to reuse tested setup data across customers with similar needs. \"Selling Business Central apps through Marketplace\" is for publishers who want to sell apps with plans and per-user licensing.",
   "key_points": [
-    "Reseller guide covers Microsoft Partner Network, Cloud Solution Provider, the indirect reseller model, delegated administrator access and Partner Center.",
-    "Licensing for the online reseller model differs from on-premises, and the guide explains the differences.",
-    "Company configuration packages are reusable deployment templates that use configuration templates, a configuration worksheet, master data import, a configuration questionnaire and RapidStart file export.",
-    "Onboarding tools for partners include a welcome banner, onboarding checklist, teaching tips, in-app tours and signup context.",
-    "Customization options include Role Center customization, the Experience setting, colored cues, page personalization and app installation.",
-    "Marketplace app selling involves enabling transactability, defining plans, creating entitlements and managing per-user licensing.",
-    "Marketplace topics also include side-by-side support, free trials and pricing models; the page references 2023 release wave 2."
+    "Reseller setup involves the Microsoft Partner Network, the Cloud Solution Provider program, the indirect reseller model, delegated administrator access, and Partner Center.",
+    "Licensing for Business Central Online differs from on-premises, and the reseller guide covers these differences.",
+    "Onboarding tools for customers include a welcome banner, an onboarding checklist, teaching tips, in-app tours, and signup context.",
+    "Customization options include Role Center customization, experience settings, colored cues, page personalization, and app installation.",
+    "Configuration packages let resellers reuse tested setup data for new companies. The pages cover configuration templates, the worksheet, questionnaires, field validation, and BLOB field encoding (version 25.3).",
+    "Selling apps through Marketplace involves enabling transactability, defining plans, creating entitlements, and managing per-user licensing (2023 release wave 2).",
+    "Marketplace topics also include side-by-side support, free trials, and pricing models."
   ],
   "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-15T00:50:32.510Z",
+  "at": "2026-12-15T01:01:06.972Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011748999999999999
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.156Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the overview says each page covers one step of the sales and delivery path. The Customize page is written for users and organizations generally, not only as a partner delivery step. This is acceptable framing.",
-      "Minor: 'tailor it to their roles' fits the Role Center and profile customization, but that page also covers experience levels, colored cues and app installation."
-    ],
-    "input_hash": "a43597d700b819f806d0f43c04e83d8bf0b674db10e75f69d0362bcb5881c601",
-    "cost_usd": null
+    "cost_usd": 0.012410999999999998
   }
 }

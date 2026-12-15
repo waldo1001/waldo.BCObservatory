@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/business-central/business-functionality/expense-management-preview/understand-expense-management",
+  "input_hash": "4aef1d2031c788c41ee204f76a04c7ef93610ffe59ff7c318d5d4bd3cbebccc4",
+  "summary": "Expense Agent concepts in Business Central (preview): how the AI agent processes receipts and emails, how expense reports move through approval statuses, how policy compliance is evaluated, and responsible AI details. It answers conceptual questions about what the agent does and how reports are reviewed.",
+  "overview": "Expense Agent is an AI-powered agent that turns receipts into expense reports in Business Central. It extracts receipt data, categorizes and itemizes expenses, calculates per diem and mileage, and prepares reports for human review and approval. Employees can submit receipts through a web app, a mobile app, or email, and they do not need a Business Central license.\n\nThe pages in this section explain the agent from several sides. The overview page is the best starting point. The email page describes how the agent detects expense emails, creates records, assigns them to reports, and sends confirmations and reminders. The approval page covers report statuses and how flows differ between Expense Agent, traditional approval, and no approval. The policy compliance page explains how rules and AI-assisted policies evaluate expenses. The Responsible AI FAQ describes the system's purpose and its human review step.\n\nA practical reading order is: overview, email processing, policy compliance, approval flows and statuses, then the Responsible AI FAQ.",
+  "key_points": [
+    "Expense Agent extracts receipt data, categorizes expenses, itemizes them, and creates expense reports for review and approval.",
+    "Employees submit receipts by web app, mobile app, or email and do not need a Business Central license.",
+    "The agent also supports per diem and mileage calculation.",
+    "Email processing covers monitoring for expense emails, automatic expense creation, report assignment, confirmation emails, reminders, and access control.",
+    "Expense report statuses are Open, Released, Pending Approval, Interim Approved, Approved, and Rejected.",
+    "Status behavior differs between Expense Agent approval, traditional approval workflow, and no-approval setups.",
+    "Approval topics include interim approver assignment, lost-receipt declaration approval, and report release checks.",
+    "Policy compliance combines deterministic Expense Management Rules with AI-assisted policy evaluation, records a policy snapshot, and can require receipt proof or drive itemization."
+  ],
+  "members_used": 5,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-15T01:00:51.306Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.013921000000000001
+  }
+}

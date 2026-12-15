@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:55:05.015Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-15T00:56:01.681Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -81,7 +81,8 @@ links:
   learn: []
   objects:
     - object/page/4315
-  features: []
+  features:
+    - feature/573370
   topics: []
   localizations: []
   videos: []
@@ -146,10 +147,12 @@ features:
     verified: false
     status_source: video
   - name: Agent User Management
-    status: unclear
+    status: ga
     t: 157
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573370"
 objects_mentioned:
   - page agent card
   - other agent log entries
@@ -211,15 +214,15 @@ It walks through the pre-built agent profile and permission set, how to customiz
 
 ## Features
 
-Every feature below: status not stated, demoed.
+| Feature | Status | At |
+|---|---|---|
+| Sales Order Agent | status not stated, demoed | [0:03](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=3s) |
+| Agent Profile Customization | status not stated, demoed | [0:59](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=59s) |
+| Agent Permission Sets | status not stated, demoed | [1:24](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=84s) |
+| Agent Log Entries | status not stated, demoed | [2:01](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=121s) |
+| Agent User Management | generally available (roadmap [Manage agent permissions easier](../features/573370.md)), demoed | [2:37](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=157s) |
 
-| Feature | At |
-|---|---|
-| Sales Order Agent | [0:03](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=3s) |
-| Agent Profile Customization | [0:59](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=59s) |
-| Agent Permission Sets | [1:24](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=84s) |
-| Agent Log Entries | [2:01](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=121s) |
-| Agent User Management | [2:37](https://www.youtube.com/watch?v=DRUr4byy8xQ&t=157s) |
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

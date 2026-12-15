@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -137,6 +137,7 @@ links:
     - change/bcapps/11994
     - change/bcapps/12098
     - change/bcapps/12464
+    - change/bcapps/9224
     - change/bcapps/9538
 learn_toc_path:
   - Business functionality
@@ -239,6 +240,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11994 [Master]- [Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/11994.md) (code change): "Copying production planning lines to a requisition worksheet through the Carry Out Action"
 - [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
 - [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
+- [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document reports"
 - [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../changes/bcapps/9538.md) (code change): "Requisition Worksheet batch after viewing a different batch"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "requisition worksheets, and planning worksheets can require approval before converting lines"
 - [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "Create Purchase Orders action on sales orders; drop shipment lines in order planning calculations"

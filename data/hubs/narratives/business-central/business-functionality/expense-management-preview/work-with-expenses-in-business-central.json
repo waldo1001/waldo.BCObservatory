@@ -1,37 +1,25 @@
 {
   "hub_id": "topic/business-central/business-functionality/expense-management-preview/work-with-expenses-in-business-central",
-  "input_hash": "0f84a5ae32904f4330b821bf4c88dd6f67609d3cbd65b88ade7d8201e510169a",
-  "summary": "Expense management (preview) in Business Central covers the full expense flow: recording expenses, building and submitting expense reports, travel requests, approval, posting to the general ledger, and reimbursing employees. It answers how-to questions for employees, managers, and accountants.",
-  "overview": "This section follows an expense from creation to reimbursement. Employees record individual expenses with amount, date, category, and receipts, and can use itemization, participant tracking, mileage, and per diem. Expenses are then grouped into an expense report, which is released and submitted for approval. Travel requests can be created before the trip to review planned costs and then linked to the report.\n\nManagers and accountants review submitted reports using Expense Agent or approval workflows. They can approve, reject, or assign interim approvers, and they check rule violations and VAT reclaim decisions. Approved reports are posted to the general ledger after a preview, and employees are reimbursed through the Payment Journal.\n\nStart with \"Create and Manage Expenses\" if you are an employee, or \"Review and Approve Expense Reports\" if you approve. Accountants will mainly need the posting and reimbursement pages.",
+  "input_hash": "9aed2e4c41f04955e795f4cc7907aaa9c77b60e148ee4c44dca1004f56b82acc",
+  "summary": "Expense management (preview) in Business Central covers recording expenses, grouping them into expense reports, travel requests, approval, posting, employee reimbursement and corporate card accounting. It answers how-to questions about each step from expense entry to reimbursement.",
+  "overview": "This section describes the expense process end to end. Employees create individual expenses with amount, date, category and receipts, then group them into an expense report. Travel requests can be created and approved before travel, then linked to the report so actual spending can be compared with expected amounts.\n\nSubmitted reports go to managers, who review expense lines, policy violations, receipts and VAT details, then approve, reject or assign interim approvers. Once approved, the report is posted to the general ledger, which creates ledger entries. The employee is then reimbursed through the Payment Journal. A separate page covers corporate card accounting: importing provider statements, matching transactions to expenses, and posting settlements.\n\nStart with \"Create and Manage Expenses\" and \"Create and Submit Expense Reports\" for the employee side. Use \"Review and Approve Expense Reports\" for managers, and the posting and reimbursement pages for finance staff. Corporate card and travel request pages are for those specific scenarios.",
   "key_points": [
-    "Individual expenses capture amount, date, category, and receipts, with itemization, participant tracking, mileage, and per diem support.",
-    "Expense reports group related expenses into one document that is released and submitted for approval; rule violations can be reviewed before submission.",
-    "Travel requests record purpose, travelers, dates, estimated costs (by category or lump sum), and travel policy acknowledgment, and can be linked to expense reports to compare actual and expected spending.",
-    "Approval can run through Expense Agent or approval workflows, with options to approve, reject, or assign interim approvers.",
-    "Accountants validate VAT reclaim decisions before posting.",
-    "Posting offers a preview and produces expense, employee, general ledger, and project ledger entries.",
-    "Reimbursement is made through the Payment Journal against employee accounts, with foreign currency and withholding tax support, payment reconciliation, and reimbursement notifications."
+    "Expenses record amount, date, category and receipts. They also support itemization, participants, mileage and per diem, refundability settings, and project linking.",
+    "If there is no receipt, the employee can make a no-receipt declaration. Reviewers check receipt compliance and lost receipt declarations.",
+    "Expense reports group related expenses. Employees review rule violations, link travel requests, release the report and submit it for approval.",
+    "Travel requests record purpose, travelers, dates, estimated costs and travel policy acknowledgment. They go through an approval workflow and link to expense reports.",
+    "Approvers can approve, reject or assign interim approvers. An Expense Agent approval is also mentioned. Final approval is required before posting.",
+    "Posting an expense report includes VAT reclaim verification and a posting preview. It creates employee, VAT and project ledger entries.",
+    "Reimbursement uses the Payment Journal and supports foreign currency, withholding tax, payment reconciliation and notifications.",
+    "Corporate card accounting covers provider transaction import, statement validation, expense matching, automatic draft creation, settlement posting and reconciliation of card liability accounts."
   ],
-  "members_used": 6,
+  "members_used": 7,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-11-10T00:56:52.122Z",
+  "at": "2026-12-15T01:00:51.200Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013325
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-11-30T15:08:42.081Z",
-    "verdict": "approve",
-    "issues": [
-      "Minor: the overview says reports are posted 'after a preview', which makes the preview sound required. The sources only list preview posting as a feature.",
-      "Minor: key point 2 says rule violations are reviewed 'before submission'. The page lists 'Review rule violations' as a feature but does not say when it happens. Rule violation detection is also listed on the review and approval page.",
-      "Minor: the travel request page says requests are linked to expense reports after approval. The narrative leaves this out, and it also leaves out per diem calculation for travel requests. Neither omission makes the narrative wrong."
-    ],
-    "input_hash": "0f84a5ae32904f4330b821bf4c88dd6f67609d3cbd65b88ade7d8201e510169a",
-    "cost_usd": null
+    "cost_usd": 0.015483
   }
 }

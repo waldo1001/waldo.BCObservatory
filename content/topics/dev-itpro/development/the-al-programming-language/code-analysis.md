@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -84,8 +84,7 @@ links:
     - video/lH2Z4xfdhmY
   posts:
     - post/gerardorenteria-blog/11565
-    - post/vondervoort-be/130
-    - post/vondervoort-be/147
+    - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f
     - post/vondervoort-be/24
   guidelines: []
   changes:
@@ -126,7 +125,7 @@ coverage:
   learn: 7
   code: 0
   video: 1
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -180,9 +179,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../changes/bcquality/273.md) (code change): "Two new code style rules guide developers to use replacement values"
 - [#54 Emit human-readable domain label on review findings](../../../../changes/bcquality/54.md) (code change): "BCQuality review leaves now set an optional human-readable domain label"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Analyzer rule additions validate field classifications (AS0138, AS0139, PTE0026)"
-- [ALCops: The Next Chapter of LinterCop](../../../../posts/vondervoort-be/130.md) (community post): "code analyzer collection for AL that succeeds LinterCop"
-- [ALCops: The Story So Far](../../../../posts/vondervoort-be/147.md) (community post): "ALCops is a community-driven collection of code analyzers for AL"
+- [Introducing ALCops — LinterCop's Next Chapter](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f.md) (community post): "splits code analysis into six domain-specific analyzers"
 - [Rethinking LinterCop: Preparing for the Next Chapter](../../../../posts/vondervoort-be/24.md) (community post): "code analyzer for AL, faces architectural limitations that require fundamental redesign"
-- [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"
+- [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../videos/lH2Z4xfdhmY.md) (video): "al development; set filter method; double and operator"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:14.731Z"
   flags: []
 generated:
-  at: "2026-10-28T11:04:14.111Z"
+  at: "2026-12-15T01:01:40.444Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -65,7 +65,8 @@ links:
   topics:
     - topic/business-central/business-functionality/relationship-management
   localizations: []
-  videos: []
+  videos:
+    - video/eM4RyUT6DjE
   posts: []
   guidelines: []
 learn_toc_path:
@@ -78,7 +79,7 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -122,5 +123,11 @@ Start with "Manage Interactions with Your Contacts" for the overview of template
   - In the observatory: [Page 5075 "Interaction Templates"](../../../../objects/page/5075.md), [Page 5076 "Interaction Log Entries"](../../../../objects/page/5076.md), [Page 5186 "Interaction Template Setup"](../../../../objects/page/5186.md)
 - [Set Up Automatic Recording of Interactions](https://learn.microsoft.com/dynamics365/business-central/marketing-auto-record-interactions): Automatically record interactions with customers and contacts, including sales, purchase, and service documents, emails, and phone calls.
   - In the observatory: [Page 5186 "Interaction Template Setup"](../../../../objects/page/5186.md)
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Introducing Magic Notes for Business Central](../../../../videos/eM4RyUT6DjE.md) (video): "Magic Notes for Business Central. Topics: notes; mentions; links; formatting"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

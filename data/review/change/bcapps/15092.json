@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15092",
+  "input_hash": "64228ad6b33e27a506ff78e020d27de29816daa9dea17c8c965240199a469185",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-15T00:59:07.304Z",
+  "issues": [
+    "Summary, key points and flags match the description: Qty. to Ship and Qty. to Receive now go through RoundAndValidateQty, and posting from warehouse documents is unchanged."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027742,
+    "changes_in_call": 5
+  }
+}
