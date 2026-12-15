@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-setup",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:31.228Z",
-      "blob": "a3349c19eb105dbfd59aaf03f5a529de36e91496",
-      "words": 2451,
+      "at": "2026-12-15T00:21:18.894Z",
+      "blob": "b0aca0067fe001891eaaa7d50cf96b8269fee7d3",
+      "words": 2681,
       "forms": 3
     },
     "extracted": {
-      "at": "2026-11-10T00:18:45.675Z",
+      "at": "2026-12-15T00:21:25.935Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 9,
-      "cost_usd": 0.014398
+      "objects": 12,
+      "cost_usd": 0.015518
     },
     "summarized": {
-      "at": "2026-11-10T00:18:45.676Z",
+      "at": "2026-12-15T00:21:25.937Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:45.677Z",
+      "at": "2026-12-15T00:21:25.939Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:45.678Z",
+      "at": "2026-12-15T00:21:25.941Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-setup.md",
     "description": "Learn how to configure Expense Agent, policies, payment methods, posting groups, VAT reclaim, and approval workflows for expenses in Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -66,11 +66,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2451,
+    "words": 2681,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "98a4bc4c86f8d0d1a2215a96f05dc6026f6957f923f2b089afbeb05f548e1581"
+  "output_hash": "13d421507e20ead64db1f7b5903d2e9cc22c1600c161bd49b993a21acb13f523"
 }

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-create-expenses",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:26.739Z",
-      "blob": "d0a5fc158ccf9678eedc6fa7dd66387a67751201",
-      "words": 1402,
+      "at": "2026-12-15T00:20:51.955Z",
+      "blob": "c8920439ccb9ca948b78f6859ec8b2a217f55b14",
+      "words": 1696,
       "forms": 5
     },
     "extracted": {
-      "at": "2026-11-10T00:18:38.391Z",
+      "at": "2026-12-15T00:21:16.135Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 3,
-      "cost_usd": 0.00533
+      "cost_usd": 0.010721
     },
     "summarized": {
-      "at": "2026-11-10T00:18:38.392Z",
+      "at": "2026-12-15T00:21:16.137Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:38.393Z",
+      "at": "2026-12-15T00:21:16.138Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:38.394Z",
+      "at": "2026-12-15T00:21:16.139Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-create-expenses.md",
     "description": "Learn how to record individual expenses, attach receipts, add itemizations and participants, and track per diem and mileage in Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -76,11 +76,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1402,
+    "words": 1696,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3020aed4cbfc00fb8567332f140fc5c85f8b657ab3a69fc0813d4f6641692648"
+  "output_hash": "7ab895a0e08993d0712b0c192fdadb2daeb6693e8257b081ad016ef9f30a752e"
 }

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.972Z",
-      "blob": "459a847e7d74a9e5ad1fc6ec2dc236692c26713d",
-      "words": 1288,
+      "at": "2026-12-15T00:21:14.978Z",
+      "blob": "5fc3c89a7296f5f18a4579001eb2831093754411",
+      "words": 1875,
       "forms": 3
     },
     "extracted": {
-      "at": "2026-10-06T13:37:45.027Z",
+      "at": "2026-12-15T00:21:25.922Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 3,
-      "cost_usd": 0.009673
+      "cost_usd": 0.011262
     },
     "summarized": {
-      "at": "2026-10-06T13:37:45.029Z",
+      "at": "2026-12-15T00:21:25.923Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:37:45.030Z",
+      "at": "2026-12-15T00:21:25.924Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:37:45.030Z",
+      "at": "2026-12-15T00:21:25.926Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-per-diem-mileage.md",
     "description": "Learn how to configure per diem rates, mileage reimbursement, partial day rules, and meal reductions for expense management in Business Central.",
-    "ms_date": "2026-09-26",
+    "ms_date": "2026-11-19",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -66,11 +66,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1288,
+    "words": 1875,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6ebd03d99dbb55dbbe064ddf8ebb943ec58854cb268dfd764f618d022d9417aa"
+  "output_hash": "52b9063b468edebce1ff30a39c727797f5a1fb9f9ea40fa50638023f5e5eeee1"
 }

@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-per-diem-mileage.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
   "title": "Set Up Per Diem and Mileage Allowances",
-  "blob": "459a847e7d74a9e5ad1fc6ec2dc236692c26713d",
-  "summary": "Configure per diem and mileage allowances for travel expense reimbursement, including location-based rates, calculation methods for full and partial days, meal reductions, and vehicle-specific rates.",
+  "blob": "5fc3c89a7296f5f18a4579001eb2831093754411",
+  "summary": "Configure per diem and mileage allowances for travel expense reimbursement, including rates, calculation methods, meal reductions, and partial day rules based on location, vehicle type, and trip duration.",
   "systems": [
     "hr",
     "finance"
@@ -11,10 +11,11 @@
   "topics": [
     "expense management",
     "per diem",
-    "mileage allowances",
-    "travel reimbursement",
-    "expense rules",
-    "allowance configuration"
+    "mileage",
+    "travel expenses",
+    "allowances",
+    "reimbursement",
+    "calculation methods"
   ],
   "objects": [
     {
@@ -31,14 +32,14 @@
     }
   ],
   "features": [
-    "per diem calculation methods",
-    "full calendar day per diem",
-    "24-hour rolling period per diem",
-    "overnight stay per diem",
-    "partial day rules",
-    "meal reduction percentages",
     "mileage rates by vehicle type",
-    "round trip distance calculation"
+    "per diem calculation methods",
+    "partial day rules",
+    "meal reductions",
+    "rounding precision",
+    "currency support",
+    "location-based rates",
+    "travel request integration"
   ],
   "versions": [],
   "parts": 1,
@@ -47,8 +48,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.009673,
-      "pages_in_call": 4
+      "cost_usd": 0.011262,
+      "pages_in_call": 1
     }
   ]
 }

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-agent",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:14.949Z",
-      "blob": "8cff2f58f059e6b1a9bc36b7b4fee743a7b42e67",
-      "words": 474,
+      "at": "2026-12-15T00:20:24.526Z",
+      "blob": "c2235f176e7bdc187d49a55a6eeaab9ace97bff8",
+      "words": 470,
       "forms": 1
     },
     "extracted": {
-      "at": "2026-11-10T00:18:26.735Z",
+      "at": "2026-12-15T00:20:36.948Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 4,
-      "cost_usd": 0.00356
+      "cost_usd": 0
     },
     "summarized": {
-      "at": "2026-11-10T00:18:26.736Z",
+      "at": "2026-12-15T00:20:36.950Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:26.736Z",
+      "at": "2026-12-15T00:20:36.951Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:26.737Z",
+      "at": "2026-12-15T00:20:36.952Z",
       "page": false
     }
   },
@@ -56,11 +56,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 474,
+    "words": 470,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "e0a4e45be5efbf6b50f55584c6e30ec599c41a22e86ed484869dd89c3389cf48"
+  "output_hash": "9e080c97cda6a4cade416f1e0ff4395fadc3ac716a69f1ac765a3dbe35ee943e"
 }

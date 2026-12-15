@@ -2,39 +2,26 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
   "title": "Expense Agent Overview in Business Central",
-  "blob": "c1d99ceff49651367a708c3363ad4291eb6199a3",
-  "summary": "Expense Agent is an AI-powered agent that automates expense processing in Business Central by capturing receipts, extracting data, categorizing expenses, and creating expense reports for review and approval. Use it to streamline expense submission, itemization, and workflow through web, mobile, and email channels.",
+  "blob": "6a547115d7a7bfa6a832f303e02e31f0172cfcd5",
+  "summary": "Expense Agent is an AI-powered agent that automates expense processing by extracting receipt data, categorizing expenses, and creating expense reports for review and approval in Business Central. Employees submit receipts via web app, mobile app, or email without needing a Business Central license.",
   "systems": [
-    "copilot",
     "finance",
+    "copilot",
     "integration"
   ],
   "topics": [
     "expense management",
-    "ai agent",
     "receipt processing",
+    "ai automation",
     "expense categorization",
-    "expense approval",
     "travel requests",
-    "copilot credits",
-    "automation"
+    "approval workflows",
+    "expense reporting"
   ],
   "objects": [
     {
       "type": "other",
-      "name": "Expense Agent web app"
-    },
-    {
-      "type": "other",
-      "name": "Expense Agent mobile app"
-    },
-    {
-      "type": "other",
-      "name": "Expense"
-    },
-    {
-      "type": "other",
-      "name": "Expense Report"
+      "name": "Expense Agent"
     },
     {
       "type": "other",
@@ -46,7 +33,7 @@
     },
     {
       "type": "other",
-      "name": "Project Ledger Entry"
+      "name": "Expense Report"
     },
     {
       "type": "other",
@@ -55,21 +42,23 @@
     {
       "type": "other",
       "name": "Employee Ledger Entries"
+    },
+    {
+      "type": "other",
+      "name": "Project Ledger Entry"
     }
   ],
   "features": [
-    "receipt intake via web app",
-    "receipt intake via shared mailbox",
+    "receipt intake",
     "data extraction",
     "expense categorization",
     "itemization",
     "per diem calculation",
     "mileage calculation",
-    "expense report grouping",
-    "travel request planning",
     "interim approval",
+    "expense line creation",
     "policy evaluation",
-    "participant tracking"
+    "expense grouping"
   ],
   "versions": [],
   "parts": 1,
@@ -78,7 +67,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.010401,
+      "cost_usd": 0.01007,
       "pages_in_call": 1
     }
   ]

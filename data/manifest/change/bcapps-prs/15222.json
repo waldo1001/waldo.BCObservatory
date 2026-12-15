@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "84ee4893f5b1539063db5053d86e5e43709edbf9:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15222,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "nemhandel isolate notification tests from other role center features"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-15T02:20:25.548Z"
 }

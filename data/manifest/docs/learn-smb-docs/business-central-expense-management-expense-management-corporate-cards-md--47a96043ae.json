@@ -3,14 +3,39 @@
   "pillar": "docs",
   "source": "learn-smb-docs",
   "tier": "official",
-  "title": "expense management corporate cards",
+  "title": "Manage Corporate Card Accounting and Statements",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:20:44.149Z",
+      "blob": "95be3e0ca2f8dc5a6023a1b1ff03675e849aa16b",
+      "words": 1042,
+      "forms": 6
+    },
+    "extracted": {
+      "at": "2026-12-15T00:21:16.121Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 7,
+      "cost_usd": 0.01045
+    },
+    "summarized": {
+      "at": "2026-12-15T00:21:16.123Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-15T00:21:16.124Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-15T00:21:16.125Z",
+      "page": false
     }
   },
   "input_hash": "95be3e0ca2f8dc5a6023a1b1ff03675e849aa16b",
@@ -18,6 +43,49 @@
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
-    "path": "business-central/expense-management/expense-management-corporate-cards.md"
-  }
+    "path": "business-central/expense-management/expense-management-corporate-cards.md",
+    "description": "Set up corporate cards, import and match transactions, validate provider statements, post settlements, and close reconciliations in Business Central.",
+    "ms_date": "2026-11-19",
+    "ms_topic": "how-to",
+    "search_form": [
+      {
+        "raw": "6996",
+        "id": 6996,
+        "kind": null
+      },
+      {
+        "raw": "7431",
+        "id": 7431,
+        "kind": null
+      },
+      {
+        "raw": "7434",
+        "id": 7434,
+        "kind": null
+      },
+      {
+        "raw": "7438",
+        "id": 7438,
+        "kind": null
+      },
+      {
+        "raw": "7443",
+        "id": 7443,
+        "kind": null
+      },
+      {
+        "raw": "7447",
+        "id": 7447,
+        "kind": null
+      }
+    ],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 1042,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "79f4fc705d7127db50e16a120951331cc5ef8adf1b488c4c262c0fb91f5d5000"
 }

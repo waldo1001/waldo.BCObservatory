@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-mileage-rate-setup",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.962Z",
-      "blob": "761e0daada721e5066801793dda481e4b15b8d52",
-      "words": 625,
+      "at": "2026-12-15T00:21:00.634Z",
+      "blob": "f1eb2a939f8e0dd913f084dc146faa33273742ea",
+      "words": 621,
       "forms": 3
     },
     "extracted": {
-      "at": "2026-10-06T13:37:07.419Z",
+      "at": "2026-12-15T00:21:19.629Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 2,
-      "cost_usd": 0.009347
+      "objects": 3,
+      "cost_usd": 0.004066
     },
     "summarized": {
-      "at": "2026-10-06T13:37:07.467Z",
+      "at": "2026-12-15T00:21:25.897Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:37:07.467Z",
+      "at": "2026-12-15T00:21:25.899Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:37:07.467Z",
+      "at": "2026-12-15T00:21:25.900Z",
       "page": false
     }
   },
@@ -66,11 +66,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 625,
+    "words": 621,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "587927a2f771a9cd12468861de5ecc416c4b3daf87d1e8215405406eabd7a90b"
+  "output_hash": "bf7a2aa5d7c0524c64bd74bc38ea35d32502a0321a7b08d5313eac4a331df8fe"
 }

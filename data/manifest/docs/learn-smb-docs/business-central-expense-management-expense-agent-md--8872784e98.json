@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 2
     },
     "extracted": {
-      "at": "2026-11-10T00:18:23.072Z",
+      "at": "2026-12-15T00:20:17.807Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 9,
-      "cost_usd": 0.010401
+      "objects": 7,
+      "cost_usd": 0.01007
     },
     "summarized": {
-      "at": "2026-11-10T00:18:23.072Z",
+      "at": "2026-12-15T00:20:17.808Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:23.073Z",
+      "at": "2026-12-15T00:20:17.809Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:23.073Z",
+      "at": "2026-12-15T00:20:17.810Z",
       "page": false
     }
   },
@@ -67,5 +67,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6a547115d7a7bfa6a832f303e02e31f0172cfcd5"
+  "output_hash": "a3475c0f71c9868346ad27edf7ae49badb9ef32758c6974aeee9f411965831b3"
 }

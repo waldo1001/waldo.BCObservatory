@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:28.274Z",
-      "blob": "820e12dc96a74fa88e956f46a1a31df10169659e",
-      "words": 1208,
+      "at": "2026-12-15T00:21:09.580Z",
+      "blob": "bc9a704086d925cedf3e7de909e7b41b71dba6fe",
+      "words": 1161,
       "forms": 5
     },
     "extracted": {
-      "at": "2026-11-10T00:18:40.211Z",
+      "at": "2026-12-15T00:21:25.909Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004959
+      "cost_usd": 0.004889
     },
     "summarized": {
-      "at": "2026-11-10T00:18:40.211Z",
+      "at": "2026-12-15T00:21:25.910Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:40.212Z",
+      "at": "2026-12-15T00:21:25.912Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:40.212Z",
+      "at": "2026-12-15T00:21:25.913Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-overview.md",
     "description": "Learn about expense management in Business Central, including how to capture expenses, create reports, get approvals, and post to the general ledger.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-11-23",
     "ms_topic": "overview",
     "search_form": [
       {
@@ -76,11 +76,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1208,
+    "words": 1161,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3930f963f83933c6ac9b8d1a40a56f64a47f280584ed64678867566daf902352"
+  "output_hash": "cceb70bb70271aacea4ea0060947b8cddfe53d5a04a2f2f11edf9baf15d6b74b"
 }

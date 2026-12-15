@@ -2,19 +2,21 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-post-reports.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
   "title": "Post Expense Reports in Business Central",
-  "blob": "8484b0866b49eb445a670dae2be7eb23fff8cb99",
-  "summary": "Post approved expense reports to the general ledger by verifying VAT reclaim status, previewing posting entries, and reviewing posted results including employee reimbursement and project allocations.",
+  "blob": "eaa8183a362443e48ff50ecaf8da42a9f460f923",
+  "summary": "Post expense reports to the general ledger to create ledger entries and process employee reimbursements. The page covers approval requirements, VAT reclaim verification, posting preview, posting procedures, and reviewing posted reports and their ledger entries.",
   "systems": [
     "finance",
-    "hr"
+    "hr",
+    "projects"
   ],
   "topics": [
     "expense management",
     "posting",
-    "general ledger",
+    "approval workflows",
     "vat reclaim",
-    "reimbursement",
-    "expense ledger"
+    "employee reimbursement",
+    "ledger entries",
+    "travel requests"
   ],
   "objects": [
     {
@@ -28,17 +30,21 @@
     {
       "type": "page",
       "name": "Expense Ledger Entries"
+    },
+    {
+      "type": "page",
+      "name": "VAT Specification"
     }
   ],
   "features": [
-    "preview posting",
+    "Expense report posting",
     "VAT reclaim verification",
-    "expense ledger entries",
-    "employee ledger entries",
-    "general ledger posting",
-    "project ledger entries",
-    "sales invoice generation",
-    "posted to G/L links"
+    "Posting preview",
+    "Employee ledger entries",
+    "VAT entries",
+    "Project ledger entries",
+    "Withholding tax calculation",
+    "Travel request integration"
   ],
   "versions": [],
   "parts": 1,
@@ -47,8 +53,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.009673,
-      "pages_in_call": 4
+      "cost_usd": 0.005374,
+      "pages_in_call": 1
     }
   ]
 }

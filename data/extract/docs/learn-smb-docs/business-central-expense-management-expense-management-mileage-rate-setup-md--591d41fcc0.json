@@ -2,16 +2,19 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-mileage-rate-setup.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-mileage-rate-setup",
   "title": "Set Up Mileage Rates for Expense Management",
-  "blob": "761e0daada721e5066801793dda481e4b15b8d52",
-  "summary": "Define mileage reimbursement rates by vehicle type, currency, and effective dates for automatic calculation of mileage expenses.",
+  "blob": "f1eb2a939f8e0dd913f084dc146faa33273742ea",
+  "summary": "Mileage Rate Setup page defines effective-dated mileage reimbursement rates by vehicle type and currency for expense management. Use it to configure vehicle types and mileage rates that Business Central applies when calculating mileage expenses.",
   "systems": [
-    "finance"
+    "integration",
+    "administration"
   ],
   "topics": [
+    "expense management",
     "mileage rates",
     "vehicle types",
-    "expense management",
-    "reimbursement"
+    "reimbursement",
+    "currency handling",
+    "expense configuration"
   ],
   "objects": [
     {
@@ -21,15 +24,19 @@
     {
       "type": "page",
       "name": "Vehicle Types"
+    },
+    {
+      "type": "page",
+      "name": "Expense Agent Setup"
     }
   ],
   "features": [
-    "Vehicle type setup",
-    "Effective-dated mileage rates",
-    "Currency-specific rates",
-    "Fallback to standard rate",
-    "Round-trip distance doubling",
-    "Automatic rate selection by date and vehicle"
+    "effective-dated rates",
+    "vehicle type matching",
+    "currency conversion",
+    "rate selection hierarchy",
+    "round trip distance calculation",
+    "open expense recalculation"
   ],
   "versions": [],
   "parts": 1,
@@ -38,8 +45,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.009347,
-      "pages_in_call": 4
+      "cost_usd": 0.004066,
+      "pages_in_call": 1
     }
   ]
 }

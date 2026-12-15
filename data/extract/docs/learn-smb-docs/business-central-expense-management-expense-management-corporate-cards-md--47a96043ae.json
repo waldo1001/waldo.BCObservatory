@@ -1,0 +1,72 @@
+{
+  "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-corporate-cards.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
+  "title": "Manage Corporate Card Accounting and Statements",
+  "blob": "95be3e0ca2f8dc5a6023a1b1ff03675e849aa16b",
+  "summary": "Corporate card accounting in Business Central connects provider transactions to expenses, processes settlements, and reconciles card liability accounts. Use this to manage corporate card providers, import statements, process transactions, validate statements, and post settlements.",
+  "systems": [
+    "finance",
+    "integration",
+    "administration"
+  ],
+  "topics": [
+    "corporate cards",
+    "expense management",
+    "accounting",
+    "bank reconciliation",
+    "settlement",
+    "provider transactions",
+    "cardholder management"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Corporate Card Providers"
+    },
+    {
+      "type": "page",
+      "name": "Corporate Cards"
+    },
+    {
+      "type": "page",
+      "name": "Expense Management Setup"
+    },
+    {
+      "type": "page",
+      "name": "Corporate Card Statements"
+    },
+    {
+      "type": "page",
+      "name": "Corporate Card Transactions"
+    },
+    {
+      "type": "page",
+      "name": "Corporate Card Settlements"
+    },
+    {
+      "type": "page",
+      "name": "Job Queue Entries"
+    }
+  ],
+  "features": [
+    "provider transaction import",
+    "statement validation",
+    "expense matching",
+    "auto draft creation",
+    "settlement posting",
+    "reconciliation",
+    "cardholder assignment",
+    "credit card reimbursement"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.01045,
+      "pages_in_call": 1
+    }
+  ]
+}

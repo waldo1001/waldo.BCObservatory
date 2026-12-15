@@ -1,0 +1,54 @@
+{
+  "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-approval-flows.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-approval-flows",
+  "title": "Expense Report Approval Flows and Statuses",
+  "blob": "0d42d60cbddcf4c4ecad9768bf5f74a2c288052a",
+  "summary": "Expense report approval flows and statuses in Business Central explain the states an expense report passes through (Open, Released, Pending Approval, Interim Approved, Approved, Rejected) and how they differ between Expense Agent, traditional approval, and no-approval configurations.",
+  "systems": [
+    "finance",
+    "hr",
+    "copilot"
+  ],
+  "topics": [
+    "expense management",
+    "approval workflows",
+    "report statuses",
+    "expense reports",
+    "approval configuration"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Expense Report"
+    },
+    {
+      "type": "page",
+      "name": "Manager Expense Report"
+    },
+    {
+      "type": "page",
+      "name": "Expense Management Setup"
+    }
+  ],
+  "features": [
+    "Expense Agent approval",
+    "Traditional approval workflow",
+    "Report status tracking",
+    "Interim approver assignment",
+    "Lost-receipt declaration approval",
+    "Report release checks",
+    "Approval reconsideration",
+    "Status mapping between Business Central and mobile app"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.010542,
+      "pages_in_call": 1
+    }
+  ]
+}

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:24.997Z",
-      "blob": "5ee3490e4a17d6f0656f73aeb5257f47651cd494",
-      "words": 2169,
+      "at": "2026-12-15T00:20:31.040Z",
+      "blob": "25ef444908aa90c5208d910078bcabda67909e32",
+      "words": 2798,
       "forms": 11
     },
     "extracted": {
-      "at": "2026-11-10T00:18:38.381Z",
+      "at": "2026-12-15T00:21:00.646Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 7,
-      "cost_usd": 0.013025
+      "objects": 8,
+      "cost_usd": 0.015308
     },
     "summarized": {
-      "at": "2026-11-10T00:18:38.382Z",
+      "at": "2026-12-15T00:21:00.649Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:38.382Z",
+      "at": "2026-12-15T00:21:00.650Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:38.383Z",
+      "at": "2026-12-15T00:21:00.651Z",
       "page": false
     }
   },
@@ -45,7 +45,7 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-management-categories-rules.md",
     "description": "Learn how to create expense categories, subcategories, groups, rules, and AI-evaluated policies that control employee expenses in Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -106,11 +106,11 @@
     ],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2169,
+    "words": 2798,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1f95a2b7ede8df63afdbdec9a6485bff920167af650f91644435bb76c6a22373"
+  "output_hash": "dccfe13f23f2e4bedd4da115cc3ed96b2aa48ed0b10c4122664e4b128b86ec9d"
 }

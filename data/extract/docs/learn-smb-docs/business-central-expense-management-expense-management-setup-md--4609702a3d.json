@@ -2,21 +2,19 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-setup.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-setup",
   "title": "Set Up Expense Management in Business Central",
-  "blob": "a3349c19eb105dbfd59aaf03f5a529de36e91496",
-  "summary": "Set up expense management features in Business Central including Expense Agent configuration, accounting defaults, expense rules, payment methods, posting groups, and VAT reclaim settings.",
+  "blob": "b0aca0067fe001891eaaa7d50cf96b8269fee7d3",
+  "summary": "Set up expense management in Business Central by configuring Expense Agent, payment methods, posting groups, VAT reclaim, and approval workflows to enable employees to record and submit expense reports.",
   "systems": [
     "finance",
-    "administration",
+    "hr",
     "copilot"
   ],
   "topics": [
     "expense management",
     "setup",
     "expense agent",
-    "ai-assisted",
-    "receipt processing",
-    "approval workflows",
     "posting groups",
+    "approval workflows",
     "vat reclaim"
   ],
   "objects": [
@@ -27,6 +25,10 @@
     {
       "type": "page",
       "name": "Expense Management Setup"
+    },
+    {
+      "type": "page",
+      "name": "Expense Agent Setup"
     },
     {
       "type": "page",
@@ -55,17 +57,25 @@
     {
       "type": "page",
       "name": "Employees"
+    },
+    {
+      "type": "page",
+      "name": "General Ledger Setup"
+    },
+    {
+      "type": "page",
+      "name": "Company Information"
     }
   ],
   "features": [
-    "Expense Agent activation",
-    "Receipt submission via email",
     "AI-assisted policy evaluation",
-    "Payment method configuration",
-    "Employee posting groups",
-    "Expense posting groups",
+    "receipt submission",
+    "Expense Agent activation",
+    "expense rules and controls",
     "VAT reclaim",
-    "Approval workflows"
+    "approval workflows",
+    "payment methods",
+    "posting groups"
   ],
   "versions": [],
   "parts": 1,
@@ -74,7 +84,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.014398,
+      "cost_usd": 0.015518,
       "pages_in_call": 1
     }
   ]

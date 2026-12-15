@@ -2,7 +2,7 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-agent.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-agent",
   "title": "How the Expense Agent Processes Emails",
-  "blob": "8cff2f58f059e6b1a9bc36b7b4fee743a7b42e67",
+  "blob": "c2235f176e7bdc187d49a55a6eeaab9ace97bff8",
   "summary": "Expense Agent automates email processing for expense management by detecting expense-related emails, creating expense records, assigning them to reports, and sending confirmations and reminders to users.",
   "systems": [
     "copilot",
@@ -49,8 +49,8 @@
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
-      "cached": false,
-      "cost_usd": 0.00356,
+      "cached": true,
+      "cost_usd": null,
       "pages_in_call": 1
     }
   ]

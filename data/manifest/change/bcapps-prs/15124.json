@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "ebf2d9cb8cf2ce3b897cf0db94dfd20bae375335:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15124,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "master prevent non inventory purchase lines from reserving against unrelated production components"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-15T02:20:23.392Z"
 }

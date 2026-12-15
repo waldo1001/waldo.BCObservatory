@@ -2,20 +2,20 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-create-expenses.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-create-expenses",
   "title": "Create and Manage Expenses in Business Central",
-  "blob": "d0a5fc158ccf9678eedc6fa7dd66387a67751201",
-  "summary": "Create and manage individual expenses in Business Central by recording amount, date, category, receipts, and supporting details, then add them to expense reports for submission and reimbursement processing.",
+  "blob": "c8920439ccb9ca948b78f6859ec8b2a217f55b14",
+  "summary": "Create and manage individual expenses in Business Central by recording amount, date, category, and supporting details like receipts. The page covers expense entry, attachments, itemization, participants, mileage and per diem tracking, refundability settings, project linking, and release procedures.",
   "systems": [
-    "copilot",
+    "projects",
     "hr",
-    "projects"
+    "copilot"
   ],
   "topics": [
     "expense management",
-    "expense agent",
-    "receipts",
+    "receipt tracking",
+    "reimbursement",
     "mileage",
     "per diem",
-    "reimbursement",
+    "expense reports",
     "project billing"
   ],
   "objects": [
@@ -33,16 +33,18 @@
     }
   ],
   "features": [
-    "expense creation",
-    "receipt attachment",
-    "itemization",
+    "expense creation and modification",
+    "receipt attachment and preview",
+    "no receipt declaration",
+    "itemization breakdown",
     "participant tracking",
-    "mileage expense",
-    "per diem tracking",
-    "project allocation",
-    "reimbursement processing",
-    "customer billing",
-    "expense dimensions"
+    "mileage calculation",
+    "per diem entry",
+    "refundable vs reimbursable tracking",
+    "project and customer billing",
+    "dimension assignment",
+    "expense release",
+    "Expense Agent integration"
   ],
   "versions": [],
   "parts": 1,
@@ -51,7 +53,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00533,
+      "cost_usd": 0.010721,
       "pages_in_call": 1
     }
   ]

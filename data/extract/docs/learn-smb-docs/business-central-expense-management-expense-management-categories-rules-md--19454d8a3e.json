@@ -2,11 +2,10 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-categories-rules.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
   "title": "Set Up Expense Categories, Rules, and Policies",
-  "blob": "5ee3490e4a17d6f0656f73aeb5257f47651cd494",
-  "summary": "Set up expense categories, subcategories, groups, locations, rules, and AI-powered policies to classify and validate employee expenses in Business Central.",
+  "blob": "25ef444908aa90c5208d910078bcabda67909e32",
+  "summary": "Set up expense categories, subcategories, and groups to classify expenses, then create rules and policies to validate expenses against predefined conditions or AI-evaluated natural-language guidelines.",
   "systems": [
     "finance",
-    "hr",
     "copilot"
   ],
   "topics": [
@@ -14,48 +13,53 @@
     "categories",
     "rules",
     "policies",
-    "withholding tax",
-    "vat reclaim"
+    "expense agent",
+    "vat reclaim",
+    "withholding tax"
   ],
   "objects": [
     {
-      "type": "page",
+      "type": "table",
       "name": "Expense Categories"
     },
     {
-      "type": "page",
+      "type": "table",
+      "name": "Expense Subcategories"
+    },
+    {
+      "type": "table",
       "name": "Expense Locations"
     },
     {
-      "type": "page",
+      "type": "table",
       "name": "Expense Groups"
     },
     {
-      "type": "page",
+      "type": "table",
       "name": "Expense Management Rules"
+    },
+    {
+      "type": "table",
+      "name": "Expense Policies"
+    },
+    {
+      "type": "page",
+      "name": "Expense Category Card"
     },
     {
       "type": "page",
       "name": "Expense Rule Card"
-    },
-    {
-      "type": "page",
-      "name": "Expense Agent Setup"
-    },
-    {
-      "type": "page",
-      "name": "Expense Policies"
     }
   ],
   "features": [
     "expense categories and subcategories",
-    "expense rules with conditions",
-    "expense policies with AI evaluation",
+    "posting groups and payment methods",
     "withholding tax configuration",
-    "VAT reclaim setup",
-    "per diem allowances",
-    "merchant requirements",
-    "rule violations tracking"
+    "receipt attachment enforcement",
+    "per diem allowances and locations",
+    "expense rules with merchant requirements",
+    "AI-assisted expense policies",
+    "VAT reclaim defaults"
   ],
   "versions": [],
   "parts": 1,
@@ -64,7 +68,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.013025,
+      "cost_usd": 0.015308,
       "pages_in_call": 1
     }
   ]

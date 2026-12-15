@@ -2,32 +2,33 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-management-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-overview",
   "title": "Expense Management Overview in Business Central",
-  "blob": "820e12dc96a74fa88e956f46a1a31df10169659e",
-  "summary": "Expense management enables employees to submit work-related expenses for reimbursement through manual entry or AI-powered Expense Agent, with support for approval workflows, VAT reclaim, per diem, and mileage allowances.",
+  "blob": "bc9a704086d925cedf3e7de909e7b41b71dba6fe",
+  "summary": "Expense Management in Business Central handles employee expense submission, approval, and posting through either automated Expense Agent or manual entry, supporting travel requests, VAT reclaim, per diem, mileage, and policy compliance.",
   "systems": [
     "finance",
-    "hr"
+    "hr",
+    "copilot"
   ],
   "topics": [
     "expense management",
-    "employee expenses",
     "expense agent",
-    "receipt scanning",
+    "expense reports",
     "approval workflows",
     "vat reclaim",
-    "mileage",
-    "per diem"
+    "travel requests",
+    "per diem",
+    "mileage"
   ],
   "objects": [],
   "features": [
-    "Expense Agent receipt scanning and categorization",
-    "expense report creation and posting",
-    "approval workflows",
+    "Expense Agent automatic data extraction",
+    "Receipt scanning and categorization",
+    "Expense report creation and posting",
+    "Travel request management",
     "VAT calculation and reclaim",
-    "per diem and mileage allowances",
-    "travel requests",
-    "expense rules and policies",
-    "itemization and participants"
+    "Per diem and mileage allowances",
+    "Rule validation and approval workflows",
+    "Policy compliance evaluation"
   ],
   "versions": [],
   "parts": 1,
@@ -36,7 +37,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004959,
+      "cost_usd": 0.004889,
       "pages_in_call": 1
     }
   ]
