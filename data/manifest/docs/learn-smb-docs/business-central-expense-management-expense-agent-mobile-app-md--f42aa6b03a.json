@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:17:52.312Z",
-      "blob": "b6d64272b2a33257e95bc1f03e2feaec03b84d5c",
-      "words": 2459,
+      "at": "2026-12-15T00:18:22.065Z",
+      "blob": "96f0b7dbd8cb1e286458a3cbe41b3fca7c806d7e",
+      "words": 2689,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:18:05.460Z",
+      "at": "2026-12-15T00:18:54.640Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 2,
-      "cost_usd": 0.012365
+      "cost_usd": 0.012992
     },
     "summarized": {
-      "at": "2026-11-10T00:18:05.460Z",
+      "at": "2026-12-15T00:18:54.641Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:05.461Z",
+      "at": "2026-12-15T00:18:54.642Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:05.461Z",
+      "at": "2026-12-15T00:18:54.643Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-agent-mobile-app.md",
     "description": "Capture receipts on the go with the Business Central Expenses mobile app for iOS and Android, featuring document scanning and offline support.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2459,
+    "words": 2689,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "2723b569b535241198ff3cba57d2c6a8730f249d0480326c0c865930b867a36b"
+  "output_hash": "3c5735f091516d2ad57fc0171d2713753503386573c1e510e6b8925bb06dee5a"
 }

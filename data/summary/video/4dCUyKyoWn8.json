@@ -1,0 +1,28 @@
+{
+  "video_id": "4dCUyKyoWn8",
+  "item_id": "video/yt-hougaard/4dCUyKyoWn8",
+  "summary": "Erik Hougaard installs 440+ random AppSource apps in a Business Central sandbox to see what happens. He covers multitenant object sharing and slow app installs, role center pollution, performance with 80+ extensions on customers, extension field limits, 1509 on-after-login event subscriptions, setup errors that block documents, and posting that ends up disabled. He calls it a deliberately unrealistic worst case.",
+  "overview": "Erik Hougaard installs more than 400 apps in one Business Central environment to see what breaks. He explains that multitenant hosting shares compiled objects in memory between tenants with the same apps, so many unique app combinations make the system compute complex object combinations. Installing one more app on top of the 440+ was still running during the demo.\n\nHe then checks the effects. Role centers get cluttered by apps adding content to them. About 80+ apps extend the customer table or card, and performance stays acceptable. Extension fields from many apps did not run into a field limit in his informal test. Sales orders show a 20+ second delay when line information is opened. Login triggers 1509 on-after-login events. Many subscribers sit on database triggers such as on-after-modify-record. Missing setup pages cause unfriendly errors or block purchase orders, and conflicting app requirements can leave posting disabled. He mentions a rumor that part of the performance issue will improve in version 30.",
+  "key_points": [
+    "Business Central multitenancy shares compiled objects in memory between tenants with the same apps. Many unique app combinations make that harder, and installing another app on top of 440+ took a long time.",
+    "Apps that add content to the standard role centers pollute them. Hougaard says apps should create their own roles.",
+    "With 80+ apps extending the customer table or card, performance stayed acceptable. In his informal test, installing many apps did not run out of extension fields.",
+    "After login, 1509 on-after-login events fired. Event subscribers apply to every session, including APIs and background tasks.",
+    "Subscribers on database triggers such as on-after-modify-record have wide impact and need a strong justification.",
+    "Apps with a missing setup page can show an unprotected get error or block purchase orders. Hougaard suggests a friendly setup error, or letting the system work without configuration.",
+    "Hougaard notes that two apps could have conflicting requirements, such as one needing a field blank and another needing a value. In the demo, a continuous update loop error appeared and posting the purchase order ended up disabled."
+  ],
+  "audience": [
+    "developer",
+    "administrator",
+    "partner",
+    "functional consultant"
+  ],
+  "extraction_hash": "1c57c47a54fd5c31baf422cb93116ad181ef935198b70e0eeaacc2162c3e3c5f",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.027856
+  }
+}

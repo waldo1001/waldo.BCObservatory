@@ -6,7 +6,7 @@
   "title": "Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines",
   "url": "https://github.com/microsoft/BCApps/pull/15092",
   "published_at": "2026-12-14T12:23:14Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
@@ -18,6 +18,23 @@
       "al": 4,
       "objects": 3,
       "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-15T00:18:20.389Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004815
+    },
+    "linked": {
+      "at": "2026-12-15T00:18:20.671Z",
+      "objects": 3,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-15T00:18:20.681Z",
+      "path": "content/changes/bcapps/15092.md"
     }
   },
   "input_hash": "c937c6577348fd11c49fefab684b3da358126d64:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ec7cb1cfd362de61c7d56280ab285fbd815be2757efbf450b4e353fdb6c450ae"
+  "output_hash": "6a4c493a47c7bab798a7e5d8159f688f636e53ba8b8fb05c77e1b6bfe1bff64b"
 }

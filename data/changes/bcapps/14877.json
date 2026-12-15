@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14877,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14877",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-14T10:55:29Z",
+  "merge_commit_sha": "a1c3b4ddcc2ace800a1b6764b2dbe27a6f2d6907",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Tests-Dimension: Re-enable Spanish Create Payment test in ERM Suggest Vendor Payment",
+  "body_hash": "f20c7abe56370d86396f48404d87ee9c0ffa9259601d17da466ab347e1c99b0c",
+  "fixes_issues": [],
+  "work_items": [
+    658952
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 6,
+    "additions": 100,
+    "deletions": 25,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

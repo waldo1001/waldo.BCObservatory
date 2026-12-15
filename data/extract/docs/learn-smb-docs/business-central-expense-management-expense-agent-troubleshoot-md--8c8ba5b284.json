@@ -2,38 +2,31 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-troubleshoot.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-troubleshoot",
   "title": "Troubleshoot Expense Agent Issues",
-  "blob": "c04dfc6ca037244ec2cdf287a0375ffec2b9fa59",
-  "summary": "Troubleshoot Expense Agent issues including sign-in, receipt uploads, policy violations, travel requests, and validation failures.",
+  "blob": "f47e7d75acf767aa306ab482bf2af58e81a81c49",
+  "summary": "Troubleshoot common issues with Expense Agent including sign-in problems, receipt upload failures, policy violations, travel requests, and expense report posting. Use this guide when encountering errors or unexpected behavior in Expense Agent functionality.",
   "systems": [
     "copilot",
-    "finance",
     "integration"
   ],
   "topics": [
+    "expense management",
     "expense agent",
     "troubleshooting",
-    "receipt uploads",
+    "travel requests",
+    "receipt upload",
+    "policy compliance",
+    "expense reports"
+  ],
+  "objects": [],
+  "features": [
+    "receipt upload",
+    "expense creation",
     "travel requests",
     "policy compliance",
-    "validation",
-    "ai quota",
-    "setup"
-  ],
-  "objects": [
-    {
-      "type": "table",
-      "name": "EA Scheduler Task"
-    }
-  ],
-  "features": [
-    "Receipt upload and AI detection",
-    "Policy violation checking",
-    "Travel request creation and management",
-    "Per diem calculation",
-    "Expense report posting",
-    "Email processing",
-    "Policy evaluation with AI",
-    "Approval workflow"
+    "per diem calculation",
+    "expense report posting",
+    "malware detection",
+    "AI quota management"
   ],
   "versions": [],
   "parts": 1,
@@ -42,7 +35,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004877,
+      "cost_usd": 0.010159,
       "pages_in_call": 1
     }
   ]

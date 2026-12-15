@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14134",
+  "number": 14134,
+  "title": "[Master]-Cancel Posted Sales Credit Memo requires \"Sales Line Disc. Account\" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Canceling posted sales credit memos no longer requires a sales line discount account to be configured when discount posting is disabled and the document contains no discounts.",
+  "key_points": [
+    "Remove unnecessary validation for sales line discount account during credit memo cancellation",
+    "Validation now only checks for discount account when discount posting is enabled",
+    "Aligns behavior with actual posting requirements when no discounts are present",
+    "Added test coverage for cancellation with discount posting set to no discounts"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003402,
+    "changes_in_call": 1
+  }
+}

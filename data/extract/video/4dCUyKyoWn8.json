@@ -1,0 +1,637 @@
+{
+  "video_id": "4dCUyKyoWn8",
+  "item_id": "video/yt-hougaard/4dCUyKyoWn8",
+  "title": "Running Business Central with 400+ Apps Installed!",
+  "duration_s": 1732,
+  "systems": [
+    "platform",
+    "development",
+    "sales"
+  ],
+  "topics": [
+    "app installations",
+    "multitenant architecture",
+    "performance",
+    "role center pollution",
+    "extension fields",
+    "table extensions",
+    "app conflicts",
+    "compilation cache",
+    "field visibility",
+    "tooltips",
+    "event subscriptions",
+    "database triggers"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction and app installation experiment",
+      "t_start": 0,
+      "t_end": 42.9
+    },
+    {
+      "title": "Multitenant architecture and performance issues explained",
+      "t_start": 42.9,
+      "t_end": 225
+    },
+    {
+      "title": "Demo setup and role center observations",
+      "t_start": 225,
+      "t_end": 282.3
+    },
+    {
+      "title": "Role center pollution and customer list performance",
+      "t_start": 282.3,
+      "t_end": 404.2
+    },
+    {
+      "title": "Customer list and card page performance testing",
+      "t_start": 404.2,
+      "t_end": 567.2
+    },
+    {
+      "title": "Extensions on customer table and page analysis",
+      "t_start": 567.2,
+      "t_end": 744.1
+    },
+    {
+      "title": "Sales header and field extension limits verification",
+      "t_start": 744.1,
+      "t_end": 897.1
+    },
+    {
+      "title": "Field visibility and tooltip quality issues",
+      "t_start": 897.1,
+      "t_end": 1037
+    },
+    {
+      "title": "Sales order setup and performance issues",
+      "t_start": 1037,
+      "t_end": 1175.7
+    },
+    {
+      "title": "Event subscriptions and login performance",
+      "t_start": 1175.7,
+      "t_end": 1306.7
+    },
+    {
+      "title": "Database triggers and event subscriber impact",
+      "t_start": 1306.7,
+      "t_end": 1397.9
+    },
+    {
+      "title": "Purchase order setup and configuration requirements",
+      "t_start": 1397.9,
+      "t_end": 1549.8
+    },
+    {
+      "title": "Incompatible app configurations and posting disruption",
+      "t_start": 1549.8,
+      "t_end": 1699.1
+    },
+    {
+      "title": "Conclusion and environment cleanup",
+      "t_start": 1699.1,
+      "t_end": 1732
+    }
+  ],
+  "features": [
+    {
+      "name": "Multitenant object compilation optimization",
+      "description": "Business Central shares compiled DLL objects in memory across tenants when they have the same apps installed to optimize memory usage. With increasing app diversity, the system must compute complex combinations of app objects across different tenants.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 93.3,
+      "t_end": 225,
+      "is_demoed": true,
+      "caveats": [
+        "performance degrades with many unique app combinations",
+        "worst-case scenario with 440+ apps"
+      ],
+      "tags": [
+        "multitenant",
+        "compilation",
+        "memory",
+        "architecture",
+        "performance"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Role center extensions",
+      "description": "Apps can extend role centers by adding content, notifications, and links directly to the out-of-the-box role centers, which can lead to cluttered and polluted role center pages.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 271.2,
+      "t_end": 349.1,
+      "is_demoed": true,
+      "caveats": [
+        "leads to role center pollution",
+        "apps should create their own roles instead"
+      ],
+      "tags": [
+        "role center",
+        "ui",
+        "extension",
+        "best-practice"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Extension field accumulation in tables",
+      "description": "Multiple apps can add extension fields to the same table. All extension fields are accumulated into the same table, and the presenter tested whether the system runs out of fields with 400+ apps installed.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 744.1,
+      "t_end": 897.1,
+      "is_demoed": true,
+      "caveats": [
+        "not exhaustively tested to actual field limits",
+        "400+ apps is unrealistic workload",
+        "based on specific test conditions"
+      ],
+      "tags": [
+        "extension fields",
+        "table extensions",
+        "limits",
+        "al development",
+        "table capacity"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Page extensions on customer card",
+      "description": "Multiple apps can extend the customer card page and customer table, adding parts and fields. The presenter verified approximately 80+ apps extending either the customer table or customer card page.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 589.9,
+      "t_end": 744.1,
+      "is_demoed": true,
+      "caveats": [
+        "approximately 80+ apps counted",
+        "performance remains acceptable despite many extensions"
+      ],
+      "tags": [
+        "page extensions",
+        "customer card",
+        "ui",
+        "app count"
+      ],
+      "system": "sales"
+    },
+    {
+      "name": "App installation hang and system cache recomputation",
+      "description": "Installing an additional app while already running 400+ apps caused a lengthy installation process. The system must recompute the entire object combination cache when new apps are installed.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 451,
+      "t_end": 475.1,
+      "is_demoed": true,
+      "caveats": [
+        "installation was still ongoing at time of demonstration",
+        "400+ app workload is unrealistic"
+      ],
+      "tags": [
+        "installation",
+        "performance",
+        "cache",
+        "compilation"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Generic field tooltips",
+      "description": "Many extension fields display generic tooltips that simply say 'specifies the value of a field' or 'specifies the values of the field', providing minimal user guidance about what each field means.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 912.3,
+      "t_end": 959.7,
+      "is_demoed": true,
+      "caveats": [
+        "affects multiple apps",
+        "impact on user experience"
+      ],
+      "tags": [
+        "field tooltips",
+        "ux",
+        "user guidance"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Setup page not found handling",
+      "description": "When an app setup page does not exist, the system displays an unprotected get error that is not user friendly. The presenter suggests the app should either provide a setup error message or allow the system to work without configuration.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 966.2,
+      "t_end": 1037,
+      "is_demoed": true,
+      "caveats": [
+        "multiple setup pages affected",
+        "user-hostile error messages"
+      ],
+      "tags": [
+        "setup pages",
+        "error handling",
+        "app configuration"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Single record card auto-insert",
+      "description": "Some apps properly implement setup pages by automatically inserting a record when opening a single entry card, rather than requiring the user to click insert.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1037,
+      "t_end": 1050.4,
+      "is_demoed": true,
+      "caveats": [
+        "only implemented by some apps"
+      ],
+      "tags": [
+        "card page design",
+        "setup ux",
+        "user experience"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Sales order extended information and collapsed lines",
+      "description": "Sales orders with many installed apps display extended information fields from multiple apps. Line information is collapsed by default, and accessing it triggers UI refresh delays of 20+ seconds.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1050.4,
+      "t_end": 1175.7,
+      "is_demoed": true,
+      "caveats": [
+        "significant performance delay",
+        "unexpected database errors observed"
+      ],
+      "tags": [
+        "page performance",
+        "refresh delays",
+        "sales order",
+        "ui responsiveness"
+      ],
+      "system": "sales"
+    },
+    {
+      "name": "Event subscriptions triggered on login",
+      "description": "When logging into Business Central with 400+ apps, 1509 events are triggered after login. These include on-after-login, on-before-company-close, on-company-trigger, on-company-close, and on-company-open events.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1175.7,
+      "t_end": 1306.7,
+      "is_demoed": true,
+      "caveats": [
+        "triggered on every session including APIs and background tasks",
+        "may impact performance if apps are not optimized"
+      ],
+      "tags": [
+        "event subscriptions",
+        "login events",
+        "api calls",
+        "background tasks"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Database trigger event subscribers",
+      "description": "Many app event subscribers are registered for database-level events such as on-after-database-delete and on-after-modify-record. These global database triggers have a wide impact across the system.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1306.7,
+      "t_end": 1362.7,
+      "is_demoed": true,
+      "caveats": [
+        "requires careful design to avoid performance impact",
+        "should have strong justification for use"
+      ],
+      "tags": [
+        "database triggers",
+        "event subscribers",
+        "performance impact"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Missing setup page requirement for purchase orders",
+      "description": "Apps requiring setup, such as a goods receipt setup, block purchase order operations if not configured. The presenter suggests apps should either provide a friendly setup error or allow the system to continue working without full configuration.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1397.9,
+      "t_end": 1431.5,
+      "is_demoed": true,
+      "caveats": [
+        "multiple apps affected",
+        "requires explicit setup before use"
+      ],
+      "tags": [
+        "purchase order",
+        "setup requirements",
+        "app configuration"
+      ],
+      "system": "purchasing"
+    },
+    {
+      "name": "Incompatible field requirements across apps",
+      "description": "When multiple apps are installed, conflicting setup requirements can occur - one app requires a field to be blank while another requires it to have a value. This creates impossible configuration scenarios.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1549.8,
+      "t_end": 1607.2,
+      "is_demoed": false,
+      "caveats": [
+        "potential conflict when combining certain apps",
+        "user must resolve incompatibilities manually",
+        "system does not prevent these conflicts from occurring"
+      ],
+      "tags": [
+        "field conflicts",
+        "app compatibility",
+        "configuration",
+        "app requirements"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Continuous update loop detection",
+      "description": "Business Central detects when continuous update loops occur between page triggers and displays a warning message: A continuous update loop between page triggers were detected in the base application.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1607.2,
+      "t_end": 1677.6,
+      "is_demoed": true,
+      "caveats": [
+        "appears as a warning but does not prevent system operation",
+        "suggests developer should review update trigger code",
+        "indicates poor trigger design"
+      ],
+      "tags": [
+        "error detection",
+        "page triggers",
+        "update loops",
+        "developer guidance",
+        "trigger design"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "App-induced posting functionality disruption",
+      "description": "When multiple apps are installed with conflicting requirements or incomplete configurations, posting functionality can be disabled or become non-functional without clear error messages.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1681.1,
+      "t_end": 1699.1,
+      "is_demoed": true,
+      "caveats": [
+        "caused by app conflicts or improper configurations",
+        "no explicit error message indicates why posting is disabled"
+      ],
+      "tags": [
+        "posting",
+        "app conflicts",
+        "functionality disruption"
+      ],
+      "system": "development"
+    }
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "customer table",
+      "t": 653.2
+    },
+    {
+      "type": "page",
+      "name": "customer card",
+      "t": 567.2
+    },
+    {
+      "type": "page",
+      "name": "customer list",
+      "t": 404.2
+    },
+    {
+      "type": "table",
+      "name": "sales header",
+      "t": 854.5
+    },
+    {
+      "type": "page",
+      "name": "Diesel Setup",
+      "t": 966.2
+    },
+    {
+      "type": "page",
+      "name": "Material Property Setup",
+      "t": 1001.8
+    },
+    {
+      "type": "page",
+      "name": "Event Subscriptions",
+      "t": 1222
+    },
+    {
+      "type": "page",
+      "name": "Goods Receipt Setup",
+      "t": 1409.7
+    },
+    {
+      "type": "page",
+      "name": "Item Journal Template",
+      "t": 1447.8
+    },
+    {
+      "type": "other",
+      "name": "page triggers",
+      "t": 1631.8
+    },
+    {
+      "type": "other",
+      "name": "update trigger",
+      "t": 1655.5
+    }
+  ],
+  "presenters": [
+    {
+      "name": "Erik",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 42.9,
+      "text": "you know Microsoft is running uh Business Central in the multitenant mode. Uh means that you have one physical box or no, one VM.",
+      "why_it_matters": "Explains the foundational architecture that leads to the performance issue with 400+ apps.",
+      "check": "exact"
+    },
+    {
+      "t": 119.5,
+      "text": "if you have four tenants that you are using the same apps, aka the same objects, they use the same memory.",
+      "why_it_matters": "Describes the memory optimization strategy that becomes inefficient with many unique app combinations.",
+      "check": "exact"
+    },
+    {
+      "t": 158.8,
+      "text": "I hit what is known probably describe to me as a worst case scenario, which I can truly understand because hey, who installs 440",
+      "why_it_matters": "Acknowledges that 440 apps is unrealistic but useful for stress testing the platform limits.",
+      "check": "exact"
+    },
+    {
+      "t": 225,
+      "text": "the rumor is that this will be improved in version 30. So uh let I'm not going to repeat the the thing.",
+      "why_it_matters": "Indicates Microsoft has planned performance improvements for the compilation cache in version 30.",
+      "check": "exact"
+    },
+    {
+      "t": 299.7,
+      "text": "lots of apps have decided, well, you know, we're going to put stuff on your role center. Uh we're going to put stuff on",
+      "why_it_matters": "Demonstrates role center pollution problem caused by apps adding content to out-of-the-box role centers.",
+      "check": "exact"
+    },
+    {
+      "t": 335.9,
+      "text": "I prefer you add your own roles and your your own role centers",
+      "why_it_matters": "Supports Hougaard's advice against filling the standard role centers with app content.",
+      "check": "exact"
+    },
+    {
+      "t": 733.5,
+      "text": "80 plus apps either extending the page or extending the table. Uh so with that in mind That's actually pretty good.",
+      "why_it_matters": "Shows that despite 80+ app extensions, the customer card page still performs acceptably.",
+      "check": "exact"
+    },
+    {
+      "t": 876.5,
+      "text": "all extension fields are added into the same table and do we run out of fields? From this very scientific method here of just",
+      "why_it_matters": "Confirms that field extension limits are not a practical concern even with 400+ apps.",
+      "check": "exact"
+    },
+    {
+      "t": 897.1,
+      "text": "From this very scientific method here of just installing random apps, I can now confirm I don't think this is an issue.",
+      "why_it_matters": "Addresses concerns about field capacity limits when 400+ apps add extension fields to the same table.",
+      "check": "exact"
+    },
+    {
+      "t": 1232.3,
+      "text": "we have 15 hundred and nine uh on after login uh events triggered.",
+      "why_it_matters": "Demonstrates the massive scale of event subscription activity just from logging in with 400+ apps installed.",
+      "check": "exact"
+    },
+    {
+      "t": 1306.7,
+      "text": "these events are are basically triggered on every single session that is open, which means API calls, background task,",
+      "why_it_matters": "Supports the point that login event subscribers affect every session, not just the UI.",
+      "check": "exact"
+    },
+    {
+      "t": 1362.7,
+      "text": "on after modify record, uh you should really have a good reason to use uh triggers like that.",
+      "why_it_matters": "Highlights the performance impact of database-level triggers that execute on potentially millions of operations.",
+      "check": "exact"
+    },
+    {
+      "t": 1431.5,
+      "text": "Or maybe if the setup is not there, just have the purchase order work anyway even though your app is not configured.",
+      "why_it_matters": "Suggests that incomplete app setup should not prevent core Business Central functionality from operating.",
+      "check": "exact"
+    },
+    {
+      "t": 1582.8,
+      "text": "if your app is incomplete configured, then Business Central should probably just continue to work the way it is.",
+      "why_it_matters": "States the expectation that incomplete app configuration should not break system functionality",
+      "check": "exact"
+    },
+    {
+      "t": 1593.4,
+      "text": "two apps then one says this field has to be blank and another uh app requires that field to be to have a value",
+      "why_it_matters": "States the possible conflict between app requirements that the page describes.",
+      "check": "exact"
+    },
+    {
+      "t": 1607.2,
+      "text": "A continuous update loop between page triggers were detected in the base application.",
+      "why_it_matters": "Documents the error message shown when problematic update trigger patterns are detected",
+      "check": "exact"
+    },
+    {
+      "t": 1655.5,
+      "text": "Because this should not happen. You're doing an update through with an update through in the uh in the update trigger.",
+      "why_it_matters": "Explains the root cause: recursive update trigger calls that create infinite loops",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 225,
+      "kind": "coming-later",
+      "text": "the rumor is that this will be improved in version 30"
+    },
+    {
+      "t": 1631.8,
+      "kind": "other",
+      "text": "Learn more link provided for continuous update loop error message, but presenter indicates it is not helpful"
+    }
+  ],
+  "checks": {
+    "quotes_kept": 18,
+    "quotes_dropped": 0,
+    "evidence_verified": 0,
+    "evidence_unverified": 15
+  },
+  "windows": 3,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.024205
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.028367999999999997
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.011109
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.0328791
+    }
+  ]
+}

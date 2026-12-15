@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-policy-compliance",
   "title": "Understand Policy Compliance in Expense Agent",
-  "blob": "465044dd9405eb442658b1ee6ea5cfc2c9d83971",
-  "summary": "Expense Agent policy compliance combines deterministic Business Central rules and AI-assisted policy evaluation to help organizations review and flag non-compliant expenses before and after submission.",
+  "blob": "1b9c522c6add902527c592cd2818566b79ad13bd",
+  "summary": "Policy Compliance in Expense Agent explains how deterministic rules and AI-assisted policies work together to evaluate expense compliance, including rule results, policy evaluation outcomes, and how submitters and approvers find and act on compliance information.",
   "systems": [
     "copilot",
     "finance",
@@ -12,19 +12,23 @@
   "topics": [
     "expense management",
     "policy compliance",
-    "expense rules",
     "ai evaluation",
-    "expense agent",
+    "expense rules",
+    "expense policies",
+    "cost control",
+    "compliance status",
     "approval workflow"
   ],
   "objects": [],
   "features": [
-    "Deterministic expense rules",
+    "Expense Management Rules",
     "AI-assisted policy evaluation",
-    "Non-compliant status flagging",
-    "Policy snapshots in activity timeline",
-    "Background evaluation after submission",
-    "Submitter pre-submission checks"
+    "Policy compliance outcomes",
+    "Policy snapshot recording",
+    "Receipt proof requirements",
+    "Policy-driven itemization",
+    "Compliance status indicators",
+    "Background policy evaluation"
   ],
   "versions": [],
   "parts": 1,
@@ -33,7 +37,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004269,
+      "cost_usd": 0.004586,
       "pages_in_call": 1
     }
   ]

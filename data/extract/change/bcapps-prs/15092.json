@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15092",
+  "number": 15092,
+  "title": "Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Transfer lines now validate Qty. to Ship and Qty. to Receive against the unit of measure's quantity rounding precision, rejecting off-precision values with an error instead of silently rounding them during posting.",
+  "key_points": [
+    "Qty. to Ship and Qty. to Receive fields now use RoundAndValidateQty to enforce precision matching, consistent with the Quantity field and warehouse documents",
+    "Off-precision input (e.g., 0.5 when precision is 1) is rejected with a precision error rather than accepted and rounded during posting",
+    "Prevents discrepancies between posted transfer receipts and item ledger entries caused by silent rounding",
+    "Existing tests updated to expect precision errors; new tests added for partial transfer scenarios",
+    "No breaking changes for values from warehouse documents as they're already pre-validated"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004815,
+    "changes_in_call": 1
+  }
+}

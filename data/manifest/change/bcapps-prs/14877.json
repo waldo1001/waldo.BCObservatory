@@ -6,7 +6,7 @@
   "title": "Tests-Dimension: Re-enable Spanish Create Payment test in ERM Suggest Vendor Payment",
   "url": "https://github.com/microsoft/BCApps/pull/14877",
   "published_at": "2026-12-14T10:55:29Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
@@ -29,5 +29,8 @@
     ],
     "community_contribution": false,
     "title_key": "tests dimension re enable spanish create payment test in erm suggest vendor payment"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-15T00:19:51.183Z",
+  "retry_after": null
 }

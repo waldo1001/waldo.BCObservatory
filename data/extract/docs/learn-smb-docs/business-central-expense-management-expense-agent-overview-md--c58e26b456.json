@@ -2,33 +2,32 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview",
   "title": "Expense Agent Overview for Business Central",
-  "blob": "7f1d81a42d214d0f1d2bde9d1b4c9c25a4cbf608",
-  "summary": "Expense Agent is an AI-powered app that helps employees manage business expenses by capturing receipts, tracking spending, and submitting reports in Business Central. It provides receipt scanning, mileage tracking, expense reports, travel requests, and policy compliance features.",
+  "blob": "27d2193c291c72f2e289522bd43ef436d6941fd5",
+  "summary": "Expense Agent is an AI-powered app that helps employees capture receipts, track spending, and submit expense reports in Business Central through receipt scanning, mileage tracking, policy compliance, and approval workflows.",
   "systems": [
     "copilot",
-    "integration",
-    "finance"
+    "finance",
+    "integration"
   ],
   "topics": [
     "expense management",
     "receipt scanning",
-    "ai-powered",
-    "approval workflows",
     "policy compliance",
+    "approval workflows",
     "travel requests",
-    "expense reporting",
+    "mileage expenses",
     "mobile app"
   ],
   "objects": [],
   "features": [
-    "Receipt scanning",
-    "Mileage expenses",
-    "Expense tracking",
-    "Expense reports",
-    "Travel requests",
-    "Policy compliance",
-    "Approval workflows",
-    "Email receipt submission"
+    "Receipt scanning with AI detection",
+    "Mileage expense calculation",
+    "Expenses without receipts",
+    "Expense tracking and reporting",
+    "Travel request planning",
+    "Policy compliance checking",
+    "AI-assisted policy evaluation",
+    "Approval workflows"
   ],
   "versions": [],
   "parts": 1,
@@ -37,7 +36,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004207,
+      "cost_usd": 0.004304,
       "pages_in_call": 1
     }
   ]

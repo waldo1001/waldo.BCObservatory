@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-11-10T00:14:28.203Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:08.992Z",
-      "blob": "2af80cddb6cd35001a97b99b7f568a384e239871",
-      "words": 1142,
+      "at": "2026-12-15T00:19:05.761Z",
+      "blob": "82a3018227c63b80b220c3254443d8eea0e49475",
+      "words": 1257,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:18:20.109Z",
+      "at": "2026-12-15T00:19:18.365Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004476
+      "cost_usd": 0.004764
     },
     "summarized": {
-      "at": "2026-11-10T00:18:20.110Z",
+      "at": "2026-12-15T00:19:18.367Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:20.111Z",
+      "at": "2026-12-15T00:19:18.369Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:20.112Z",
+      "at": "2026-12-15T00:19:18.370Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-agent-travel-requests.md",
     "description": "Plan a business trip in Expense Agent, estimate costs, add travelers and per diem details, and submit a travel request before you incur expenses.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-11-19",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1142,
+    "words": 1257,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7f528af196f16c618c07a028cc32bad7a669a5c2d0c6adee583efac9a7c0e973"
+  "output_hash": "34f8f509a3385114d14e0738b1f8779e88dd79547e3eaaf3bebf5b666b044595"
 }

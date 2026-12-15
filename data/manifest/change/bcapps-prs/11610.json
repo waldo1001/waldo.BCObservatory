@@ -6,10 +6,35 @@
   "title": "Bug 660571: Obsoletion Skill: Add and fix CLEANSCHEMA tags",
   "url": "https://github.com/microsoft/BCApps/pull/11610",
   "published_at": "2026-12-14T11:31:49Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:19:16.545Z",
+      "change_class": "code",
+      "files": 26,
+      "al": 25,
+      "objects": 25,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:19:29.917Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.005484
+    },
+    "linked": {
+      "at": "2026-12-15T00:19:30.165Z",
+      "objects": 25,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-15T00:19:30.176Z",
+      "path": "content/changes/bcapps/11610.md"
     }
   },
   "input_hash": "4f0b99f230705caedd0479ad366a915e47e31019:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 660571 obsoletion skill add and fix cleanschema tags"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "157eed9c561064bdfc5bc742a418eae31aff3297fe29c89a480a9cd42f164331"
 }

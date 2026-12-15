@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-smb-docs",
   "tier": "official",
-  "title": "Upload Receipts and Create Mileage Expenses",
+  "title": "Upload Receipts and Create Expenses in Expense Agent",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:18:10.321Z",
-      "blob": "6edfe9a3e8bb225389bc85ad92c9b25a8d622550",
-      "words": 1478,
+      "at": "2026-12-15T00:19:47.585Z",
+      "blob": "85c1a773bb5a369639c6581d2fe4bfaa91a2ac78",
+      "words": 2021,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:18:21.480Z",
+      "at": "2026-12-15T00:20:11.655Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.005565
+      "cost_usd": 0.011122
     },
     "summarized": {
-      "at": "2026-11-10T00:18:21.480Z",
+      "at": "2026-12-15T00:20:11.656Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:21.481Z",
+      "at": "2026-12-15T00:20:11.658Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:21.481Z",
+      "at": "2026-12-15T00:20:11.659Z",
       "page": false
     }
   },
@@ -44,17 +44,17 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-agent-upload-receipts.md",
-    "description": "Upload receipts to Expense Agent for AI extraction or create mileage expenses with route-based distance calculation in the web app.",
-    "ms_date": "2026-11-03",
+    "description": "Upload receipts for AI extraction, create mileage expenses, or record expenses without an original receipt under your organization's policy in Expense Agent.",
+    "ms_date": "2026-12-03",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 1478,
+    "words": 2021,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f9314acc8e7a07d96dcb8c5c80469ec498ac7452e0e442eadee34c5dcd486315"
+  "output_hash": "66ca48129c3bef5a20074483dc370e8b86abf6edb6db66e8bd07bb19463ced22"
 }

@@ -6,10 +6,35 @@
   "title": "Subcontracting: Keep the purchase unit of measure when synchronizing component lines",
   "url": "https://github.com/microsoft/BCApps/pull/14896",
   "published_at": "2026-12-14T10:55:29Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:19:52.227Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-15T00:20:05.005Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004505
+    },
+    "linked": {
+      "at": "2026-12-15T00:20:05.249Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-15T00:20:11.646Z",
+      "path": "content/changes/bcapps/14896.md"
     }
   },
   "input_hash": "7c3c90822836726e7749b3c53785e661e149c30a:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "subcontracting keep the purchase unit of measure when synchronizing component lines"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "40155dfe5d2ad20b5d23bd46fe4f7b26dca08f7777bbfb8a42ccb32c5b6a4a4b"
 }

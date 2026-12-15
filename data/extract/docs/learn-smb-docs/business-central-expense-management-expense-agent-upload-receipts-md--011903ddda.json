@@ -1,21 +1,21 @@
 {
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-upload-receipts.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
-  "title": "Upload Receipts and Create Mileage Expenses",
-  "blob": "6edfe9a3e8bb225389bc85ad92c9b25a8d622550",
-  "summary": "Expense Agent automatically scans receipt images using AI to extract merchant, amount, date, and category details for expense reports, and supports creating mileage expenses by entering trip details with automatic distance calculation and currency conversion.",
+  "title": "Upload Receipts and Create Expenses in Expense Agent",
+  "blob": "85c1a773bb5a369639c6581d2fe4bfaa91a2ac78",
+  "summary": "Upload receipts and create expenses in Expense Agent for Business Central. The Expense Agent uses AI to scan receipts, extract details like merchant name and transaction date, and automatically add expenses to draft reports, with options to create mileage expenses and declarations for lost receipts.",
   "systems": [
     "copilot",
-    "finance",
-    "integration"
+    "finance"
   ],
   "topics": [
     "expense management",
-    "receipt scanning",
-    "ai extraction",
+    "receipt processing",
+    "ai automation",
     "mileage expenses",
-    "currency conversion",
-    "vat reclaim"
+    "vat reclaim",
+    "expense reports",
+    "mobile app"
   ],
   "objects": [
     {
@@ -24,14 +24,14 @@
     }
   ],
   "features": [
-    "Receipt image scanning with AI",
-    "Automatic data extraction from receipts",
-    "Mileage expense creation with route mapping",
+    "Receipt upload and AI scanning",
+    "Automatic expense category assignment",
+    "Mileage expense creation",
+    "No receipt declarations",
     "Automatic currency conversion",
-    "Draft report auto-assignment",
-    "VAT capture and tracking",
-    "Email submission of receipts",
-    "Mobile app support"
+    "VAT reclaim identification",
+    "Email receipt submission",
+    "Real-time processing status"
   ],
   "versions": [],
   "parts": 1,
@@ -40,7 +40,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005565,
+      "cost_usd": 0.011122,
       "pages_in_call": 1
     }
   ]

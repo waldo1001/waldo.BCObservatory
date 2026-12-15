@@ -6,10 +6,35 @@
   "title": "[W1][Event Request] Codeunit 1313 \"Correct Posted Purch. Invoice\" - OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice",
   "url": "https://github.com/microsoft/BCApps/pull/15127",
   "published_at": "2026-12-14T11:07:51Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-15T00:19:17.920Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 4,
+      "objects": 3,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-15T00:19:29.627Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.004318
+    },
+    "linked": {
+      "at": "2026-12-15T00:19:29.902Z",
+      "objects": 3,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-15T00:19:29.910Z",
+      "path": "content/changes/bcapps/15127.md"
     }
   },
   "input_hash": "519dae856169571cfd01164261288ca5daaad068:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": true,
     "title_key": "w1 event request codeunit 1313 correct posted purch invoice onbeforeupdatepurchaseorderlinesfromcancelledinvoice"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f9a1c3437ac3b1fd3b7c36037d28556945de7c1fa9814c31d6fdad31f5d7b431"
 }

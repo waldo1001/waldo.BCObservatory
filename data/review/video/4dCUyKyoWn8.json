@@ -1,0 +1,33 @@
+{
+  "video_id": "4dCUyKyoWn8",
+  "item_id": "video/yt-hougaard/4dCUyKyoWn8",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "Two quotes at t=1593.4 overlap and repeat the same sentence. Both are dropped, and one 24-word version is added back.",
+    "The quote at t=1631.8 repeats the t=1607.2 quote word for word, so it is dropped.",
+    "The quote at t=1699.1 is a 7-word fragment with no useful content, so it is dropped.",
+    "The last key point said conflicting app requirements caused posting to be disabled. In the transcript the field conflict is hypothetical ('I could also have installed two apps'), and the disabled posting is a separate observation. Rewritten to keep them apart.",
+    "The summary was ungrammatical ('as evidence of how many apps affect'), so it is rewritten.",
+    "Added quotes for two points the key points already make: event subscribers run on every session, and apps should add their own role centers.",
+    "All features stay 'unclear', which is correct: the video does not state a release status for any of them."
+  ],
+  "input_hash": "b7ee097eb976e94174404801fce47521a93192959d07fc2f357d3c6da553209f",
+  "by": "opus",
+  "at": "2026-12-15T00:19:47.449Z",
+  "applied": [
+    "dropped 4 quote(s)",
+    "quote at 1593s",
+    "quote at 1307s",
+    "quote at 336s",
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.162604
+  }
+}

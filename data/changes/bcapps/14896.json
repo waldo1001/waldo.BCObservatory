@@ -1,0 +1,72 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14896,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14896",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-14T10:55:29Z",
+  "merge_commit_sha": "7c3c90822836726e7749b3c53785e661e149c30a",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Subcontracting: Keep the purchase unit of measure when synchronizing component lines",
+  "body_hash": "c4b21be9fbf7756406b48e4df87506f2ee639cca1849e17c94b9419c07cc9e5c",
+  "fixes_issues": [],
+  "work_items": [
+    662060
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcReqWkshMakeOrd.Codeunit.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcPlanningTest.Codeunit.al",
+      "status": "modified",
+      "additions": 139,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 158,
+    "deletions": 3,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcReqWkshMakeOrd.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20516",
+        "type": "codeunit",
+        "id": 20516,
+        "name": "Subc. Req. Wksh. Make Ord.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20516"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

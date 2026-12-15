@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14896",
+  "number": 14896,
+  "title": "Subcontracting: Keep the purchase unit of measure when synchronizing component lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Purchase lines in subcontracting now preserve their unit of measure when synchronizing with production order components, converting quantities appropriately and rounding up to prevent under-procurement.",
+  "key_points": [
+    "Purchase unit of measure is kept instead of overwritten with component quantity",
+    "Component base quantity is converted to purchase unit using the unit's quantity-per conversion factor",
+    "Rounding is applied once at the purchase unit's precision to avoid intermediate rounding errors",
+    "Rounding up ensures the base quantity always covers the requirement",
+    "New regression tests verify correct behavior across different unit conversion scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": "The sync now keeps the purchase line's unit of measure",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004505,
+    "changes_in_call": 1
+  }
+}

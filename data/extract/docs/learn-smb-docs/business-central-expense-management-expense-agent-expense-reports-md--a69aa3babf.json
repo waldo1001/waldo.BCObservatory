@@ -2,31 +2,32 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-expense-reports.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-expense-reports",
   "title": "Create and Submit Expense Reports in Expense Agent",
-  "blob": "07e56912ff1ac053c32f16daab477b097b1d39fd",
-  "summary": "Create and submit expense reports in Expense Agent by grouping related expenses together for review and approval. The feature allows automatic report creation, manual organization, policy checking before submission, and viewing expense report history.",
+  "blob": "0332b8d86147b3c7c6444472d28c04af804e58a8",
+  "summary": "Expense Agent allows users to group related expenses into draft reports, add or move expenses between reports, optionally check policies before submission, and submit reports for approval. The agent automatically creates reports based on expense dates and handles travel request linked reports.",
   "systems": [
     "copilot",
     "integration",
-    "finance"
+    "platform"
   ],
   "topics": [
     "expense management",
     "expense reports",
-    "approval workflow",
+    "approval workflows",
     "policy compliance",
     "travel requests",
-    "receipts",
-    "expense tracking"
+    "receipts"
   ],
   "objects": [],
   "features": [
-    "Automatic expense report creation",
-    "Draft report management",
-    "Travel request integration",
-    "Expense policy pre-submission evaluation",
-    "Move expenses between reports",
-    "Report history timeline",
-    "Policy compliance checking"
+    "automatic report creation and matching",
+    "manual report renaming",
+    "add expenses to reports",
+    "move expenses between reports",
+    "AI-assisted policy evaluation",
+    "pre-submission policy checking",
+    "expense report submission",
+    "report history tracking",
+    "linked travel request reports"
   ],
   "versions": [],
   "parts": 1,
@@ -35,7 +36,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004159,
+      "cost_usd": 0.004294,
       "pages_in_call": 1
     }
   ]

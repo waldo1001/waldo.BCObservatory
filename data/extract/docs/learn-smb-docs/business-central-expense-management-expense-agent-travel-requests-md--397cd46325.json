@@ -2,30 +2,31 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-travel-requests.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests",
   "title": "Create and Submit Travel Requests in Expense Agent",
-  "blob": "2af80cddb6cd35001a97b99b7f568a384e239871",
-  "summary": "Create and submit travel requests in Expense Agent to get approval for business trips before incurring expenses, including traveler details, per diem information, and estimated costs.",
+  "blob": "82a3018227c63b80b220c3254443d8eea0e49475",
+  "summary": "Create and submit travel requests in Expense Agent to get approval for business trips before incurring expenses, including travelers, estimated costs, and per diem details. Use this to plan trips and generate linked expense reports once approved.",
   "systems": [
     "copilot",
-    "integration"
+    "integration",
+    "administration"
   ],
   "topics": [
-    "expense management",
     "travel requests",
+    "expense management",
     "approval workflow",
-    "expense agent",
     "per diem",
-    "cost estimation"
+    "estimated costs",
+    "mobile app"
   ],
   "objects": [],
   "features": [
-    "travel request creation",
-    "per diem allowances",
-    "estimated expenses",
-    "traveler management",
-    "approval workflow",
-    "receipt matching",
-    "linked expense reports",
-    "activity history"
+    "Create travel request",
+    "Add estimated costs",
+    "Per diem allowance",
+    "Edit and submit drafts",
+    "Revise returned requests",
+    "Receipt matching",
+    "Create replacement expense report",
+    "Travel request history"
   ],
   "versions": [],
   "parts": 1,
@@ -34,7 +35,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004476,
+      "cost_usd": 0.004764,
       "pages_in_call": 1
     }
   ]

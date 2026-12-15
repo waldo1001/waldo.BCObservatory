@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-overview",
   "published_at": "2026-12-14T11:36:11.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-10T00:17:53.574Z",
-      "blob": "7f1d81a42d214d0f1d2bde9d1b4c9c25a4cbf608",
-      "words": 806,
+      "at": "2026-12-15T00:18:22.669Z",
+      "blob": "27d2193c291c72f2e289522bd43ef436d6941fd5",
+      "words": 861,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-10T00:18:05.453Z",
+      "at": "2026-12-15T00:18:54.632Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.004207
+      "cost_usd": 0.004304
     },
     "summarized": {
-      "at": "2026-11-10T00:18:05.454Z",
+      "at": "2026-12-15T00:18:54.634Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-10T00:18:05.454Z",
+      "at": "2026-12-15T00:18:54.634Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-10T00:18:05.455Z",
+      "at": "2026-12-15T00:18:54.635Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/expense-management/expense-agent-overview.md",
     "description": "Use Expense Agent to capture receipts, track expenses, plan travel requests, and submit expense reports for approval with Business Central.",
-    "ms_date": "2026-11-04",
+    "ms_date": "2026-12-03",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 806,
+    "words": 861,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7d6a91f54561a59279fd9c308daa5dec7e098d742c6edd3a63d4e05cb62b2a2d"
+  "output_hash": "288c9b30460d672a8b726bf1d8d7367cea8d0edda7547ad7d357ef91f24c3ef5"
 }

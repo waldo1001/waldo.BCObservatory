@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15127",
+  "number": 15127,
+  "title": "[W1][Event Request] Codeunit 1313 \"Correct Posted Purch. Invoice\" - OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Adds an integration event OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice to codeunit 1313 for purchase invoice correction, allowing subscribers to handle or modify the update logic.",
+  "key_points": [
+    "New IsHandled integration event publisher added to the UpdatePurchaseOrderLinesFromCancelledInvoice procedure",
+    "Mirrors the existing OnBeforeUpdateSalesOrderLinesFromCancelledInvoice event from codeunit 1303",
+    "Event raised before existing logic including 'Restore Order Qty. on Return' check",
+    "Change applied consistently across W1, APAC, ES, and IT layers",
+    "No behavior change when no subscriber handles the event"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004318,
+    "changes_in_call": 1
+  }
+}

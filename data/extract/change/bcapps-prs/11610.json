@@ -1,0 +1,39 @@
+{
+  "item_id": "change/bcapps-prs/11610",
+  "number": 11610,
+  "title": "Bug 660571: Obsoletion Skill: Add and fix CLEANSCHEMA tags",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "copilot",
+    "manufacturing",
+    "fixed-assets",
+    "inventory",
+    "purchasing",
+    "sales"
+  ],
+  "summary": "CLEANSCHEMA guards are added, corrected, and their boundaries fixed across obsolete tables and fields in multiple applications and localized layers to ensure schema cleanup aligns with intended removal versions.",
+  "key_points": [
+    "Missing CLEANSCHEMA preprocessor guards added for obsolete tables like Avalara Company, SOA KPI, and Expense Agent fields",
+    "Guard version tags corrected for several tables including Invoice Post Buffer, G/L Entry Review Entry, and agent billing tables",
+    "Guard boundaries fixed to enclose complete field declarations rather than only properties",
+    "Grouped field guards split into individual guards in Manufacturing Setup while retaining version 30 conditions",
+    "Changes span W1 and localized layers (APAC, BE, FI, FR, GB, IT, RU, SE) for consistent schema cleanup control"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005484,
+    "changes_in_call": 1
+  }
+}

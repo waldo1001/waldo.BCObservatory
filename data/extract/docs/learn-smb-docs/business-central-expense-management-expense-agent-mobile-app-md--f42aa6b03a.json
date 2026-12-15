@@ -2,19 +2,20 @@
   "item_id": "docs/learn-smb-docs/business-central/expense-management/expense-agent-mobile-app.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app",
   "title": "Use the Expense Agent Mobile App (preview)",
-  "blob": "b6d64272b2a33257e95bc1f03e2feaec03b84d5c",
-  "summary": "The Expense Agent mobile app for iOS and Android lets users capture receipts with their camera, create expenses, manage travel requests, and submit reports for approval with offline capability.",
+  "blob": "96f0b7dbd8cb1e286458a3cbe41b3fca7c806d7e",
+  "summary": "The Expense Agent mobile app for iOS and Android lets users capture receipts, create expenses, submit reports, and approve documents from their phone with AI-powered receipt processing and offline support.",
   "systems": [
-    "copilot",
-    "integration"
+    "integration",
+    "copilot"
   ],
   "topics": [
     "expense management",
     "mobile app",
     "receipt scanning",
-    "travel planning",
+    "expense reports",
+    "travel requests",
     "approvals",
-    "ai processing"
+    "offline mode"
   ],
   "objects": [
     {
@@ -27,23 +28,25 @@
     }
   ],
   "features": [
-    "Receipt capture with edge detection",
-    "Multipage receipt scanning",
-    "AI-suggested expense details",
-    "Mileage expense calculation",
+    "Receipt capture with live edge detection",
+    "Multi-page receipt scanning",
+    "Photo and PDF upload",
+    "Mileage expense creation",
     "Travel request planning",
-    "Expense report approval workflow",
-    "Offline viewing and queuing",
-    "Camera and photo library access"
+    "Expense report submission",
+    "Approval workflow",
+    "Offline viewing"
   ],
-  "versions": [],
+  "versions": [
+    "preview"
+  ],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.012365,
+      "cost_usd": 0.012992,
       "pages_in_call": 1
     }
   ]
