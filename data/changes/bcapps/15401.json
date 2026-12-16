@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15401,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15401",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T19:38:05Z",
+  "merge_commit_sha": "57afde89788ade15d97731e8df102d17496b3bfb",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Bank. Acc. Reconciliation with Copilot] Support GPT-6 chat in the model switch and make it the default",
+  "body_hash": "1c04a2d2b2a266fd97e98be96f7bcd6d3b5c805ff699c517bd89536153a1d0ec",
+  "fixes_issues": [],
+  "work_items": [
+    665152
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/BankAccRecWithAI/app/src/BankRecAIMatchingImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 2,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 5,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/BankAccRecWithAI/app/src/BankRecAIMatchingImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7250",
+        "type": "codeunit",
+        "id": 7250,
+        "name": "Bank Rec. AI Matching Impl.",
+        "app": "BankAccRecWithAI",
+        "cc": "w1",
+        "page": "codeunit/7250"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "BankAccRecWithAI"
+  ]
+}

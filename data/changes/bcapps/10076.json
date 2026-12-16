@@ -1,0 +1,88 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 10076,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/10076",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T17:01:23Z",
+  "merge_commit_sha": "4731a6d14571154cd9865824e3934d53f1ba2d73",
+  "author": "pri-kise",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Integrations"
+  ],
+  "community_contribution": true,
+  "title": "Pass HideDialog to Report Distribution Management when sending electronic documents by e-mail",
+  "body_hash": "0e868a78325099633f68f2b6d8e03354dd199e8a1e46181fca9fba1bb1e621c8",
+  "fixes_issues": [
+    9009
+  ],
+  "work_items": [
+    652731
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Foundation/Reporting/DocumentSendingProfile.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Misc/DocumentSendingPostTests.Codeunit.al",
+      "status": "modified",
+      "additions": 213,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Misc/DummyElectronicDocExport.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 236,
+    "deletions": 3,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Foundation/Reporting/DocumentSendingProfile.Table.al",
+        "status": "modified",
+        "key": "table/60",
+        "type": "table",
+        "id": 60,
+        "name": "Document Sending Profile",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/60"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "platform"
+  ],
+  "apps": [
+    "Base Application"
+  ],
+  "issues": [
+    {
+      "number": 9009,
+      "title": "[Bug]: HideDialog is not transferred to codeunit 452 \"Report Distribution Management\" ",
+      "state": "closed"
+    }
+  ]
+}

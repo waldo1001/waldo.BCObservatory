@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/14947",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29x]-Fix Invoice Discount Test",
+  "url": "https://github.com/microsoft/BCApps/pull/14947",
+  "published_at": "2026-12-15T12:50:36Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:27.964Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "67fdbfad6fa831a01cb0ecc600dd23895bcff506:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14947,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "67fdbfad6fa831a01cb0ecc600dd23895bcff506",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "29x fix invoice discount test"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4142fbad71b7021f0affee88c26c0effad5c6933c6f29b2b4c9ba7e4aab02ffe"
+}

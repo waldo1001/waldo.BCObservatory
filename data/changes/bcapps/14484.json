@@ -1,0 +1,194 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14484,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14484",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T20:22:24Z",
+  "merge_commit_sha": "4229e3854541ccbe3705f38377845a6c193579ee",
+  "author": "miljance",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "AL: Apps (W1)",
+    "From Fork",
+    "Team: Integrations"
+  ],
+  "community_contribution": true,
+  "title": "[Bug][E-Document] \"New from file\" fails with Import Process Version 2.0: \"No method to structure the received e-document has been provided\"",
+  "body_hash": "2100028482c276e8bc3af212cc8568cc1201f59cca2dc8e2471019062e34b99d",
+  "fixes_issues": [
+    13923
+  ],
+  "work_items": [
+    658120
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/EDocumentDEHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/PEPPOL/EDocPEPPOLBIS30DE.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/XRechnungFormat.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ZUGFeRDFormat.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/PEPPOLBISXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/XRechnungXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 86,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/ZUGFeRDXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 66,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/src/Processing/API/Endpoints/NewEDocumentsAPI.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 12,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/src/Processing/EDocImport.Codeunit.al",
+      "status": "modified",
+      "additions": 30,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/Test/src/Processing/EDocProcessTest.Codeunit.al",
+      "status": "modified",
+      "additions": 234,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 479,
+    "deletions": 21,
+    "al": 6
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/EDocumentDEHelper.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/11038",
+        "type": "codeunit",
+        "id": 11038,
+        "name": "E-Document DE Helper",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/11038-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/PEPPOL/EDocPEPPOLBIS30DE.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/11035",
+        "type": "codeunit",
+        "id": 11035,
+        "name": "EDoc PEPPOL BIS 3.0 DE",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/11035-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/XRechnungFormat.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13914",
+        "type": "codeunit",
+        "id": 13914,
+        "name": "XRechnung Format",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13914-de"
+      },
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ZUGFeRDFormat.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13920",
+        "type": "codeunit",
+        "id": 13920,
+        "name": "ZUGFeRD Format",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/13920-de"
+      },
+      {
+        "path": "src/Apps/W1/EDocument/App/src/Processing/API/Endpoints/NewEDocumentsAPI.Page.al",
+        "status": "modified",
+        "key": "page/6115",
+        "type": "page",
+        "id": 6115,
+        "name": "New E-Documents API",
+        "app": "EDocument",
+        "cc": "w1",
+        "page": "page/6115"
+      },
+      {
+        "path": "src/Apps/W1/EDocument/App/src/Processing/EDocImport.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6140",
+        "type": "codeunit",
+        "id": 6140,
+        "name": "E-Doc. Import",
+        "app": "EDocument",
+        "cc": "w1",
+        "page": "codeunit/6140"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "EDocument",
+    "EDocumentDE"
+  ],
+  "issues": [
+    {
+      "number": 13923,
+      "title": "[Bug][E-Document] \"New from file\" fails with Import Process Version 2.0: \"No method to structure the received e-document has been provided\"",
+      "state": "closed"
+    }
+  ]
+}

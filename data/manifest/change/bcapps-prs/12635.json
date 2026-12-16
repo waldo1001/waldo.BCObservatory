@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/12635",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Retire XML DOM Management from BE INTERVAT VAT reports",
+  "url": "https://github.com/microsoft/BCApps/pull/12635",
+  "published_at": "2026-12-15T15:37:56Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:03.827Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "19cdb6f37a546f7546843a28810899aaa508f573:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 12635,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "19cdb6f37a546f7546843a28810899aaa508f573",
+    "author": "darjoo",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "retire xml dom management from be intervat vat reports"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12635): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:21.663Z",
+  "output_hash": "babbe9a46418b90e0afd02785859ef9b9885f9d22ccbe9140be73f54c9e2fc37"
+}

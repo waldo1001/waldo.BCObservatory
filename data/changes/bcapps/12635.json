@@ -1,0 +1,142 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12635,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12635",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T15:37:56Z",
+  "merge_commit_sha": "19cdb6f37a546f7546843a28810899aaa508f573",
+  "author": "darjoo",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Retire XML DOM Management from BE INTERVAT VAT reports",
+  "body_hash": "b4971348f808a743138d1f435da46b68492993456b80cc316baf54e223fe1d5b",
+  "fixes_issues": [],
+  "work_items": [
+    649587
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/INTERVATHelper.Codeunit.al",
+      "status": "modified",
+      "additions": 166,
+      "deletions": 17,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/Representative.Table.al",
+      "status": "modified",
+      "additions": 72,
+      "deletions": 14,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/VATAnnualListingDisk.Report.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 56,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/VATForm.Report.al",
+      "status": "modified",
+      "additions": 59,
+      "deletions": 82,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/VATVIESDeclarationDiskBE.Report.al",
+      "status": "modified",
+      "additions": 44,
+      "deletions": 55,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/Tests/Local/INTERVATXMLOutput.Codeunit.al",
+      "status": "added",
+      "additions": 694,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 1078,
+    "deletions": 224,
+    "al": 5
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/INTERVATHelper.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/11308",
+        "type": "codeunit",
+        "id": 11308,
+        "name": "INTERVAT Helper",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "codeunit/11308-be"
+      },
+      {
+        "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/Representative.Table.al",
+        "status": "modified",
+        "key": "table/11308",
+        "type": "table",
+        "id": 11308,
+        "name": "Representative",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "table/11308-be"
+      },
+      {
+        "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/VATAnnualListingDisk.Report.al",
+        "status": "modified",
+        "key": "report/11309",
+        "type": "report",
+        "id": 11309,
+        "name": "VAT Annual Listing - Disk",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "report/11309-be"
+      },
+      {
+        "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/VATForm.Report.al",
+        "status": "modified",
+        "key": "report/11307",
+        "type": "report",
+        "id": 11307,
+        "name": "VAT - Form",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "report/11307-be"
+      },
+      {
+        "path": "src/Layers/BE/BaseApp/Local/FinancialMgt/VAT/VATVIESDeclarationDiskBE.Report.al",
+        "status": "modified",
+        "key": "report/11315",
+        "type": "report",
+        "id": 11315,
+        "name": "VAT-VIES Declaration Disk BE",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "report/11315-be"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

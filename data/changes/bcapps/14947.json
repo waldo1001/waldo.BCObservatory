@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14947,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14947",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-15T12:50:36Z",
+  "merge_commit_sha": "67fdbfad6fa831a01cb0ecc600dd23895bcff506",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[29x]-Fix Invoice Discount Test",
+  "body_hash": "885f2316977e0cc789ca556b440aa3fa69ce84ff95bbba5ea1b1f80952a6ae60",
+  "fixes_issues": [],
+  "work_items": [
+    661634
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/AllocationAccount/Purchase/PurchaseAllocAccMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/Tests/ERM-Purchase/ERMPurchaseInvoice.Codeunit.al",
+      "status": "modified",
+      "additions": 176,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 236,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "cb915c85a53ebd68574fea523c9b30919d55f24b",
+    "objects": [
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/AllocationAccount/Purchase/PurchaseAllocAccMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/2679",
+        "type": "codeunit",
+        "id": 2679,
+        "name": "Purchase Alloc. Acc. Mgt.",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "codeunit/2679"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

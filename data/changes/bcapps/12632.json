@@ -1,0 +1,305 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12632,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12632",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T15:38:29Z",
+  "merge_commit_sha": "7aff6bc993acd9526a8270024a3c7ae6f217cdc5",
+  "author": "darjoo",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Retire XML DOM Management: Warehouse ADCS (native XML)",
+  "body_hash": "4c1435b1a7472ca9877a50bcb692122a9519f01d3704b4aefa468e56a620950b",
+  "fixes_issues": [],
+  "work_items": [
+    647963,
+    649587
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/ADCSCommunication.Codeunit.al",
+      "status": "modified",
+      "additions": 219,
+      "deletions": 68,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/ADCSManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 96,
+      "deletions": 23,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/ADCSWS.Codeunit.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformHeader.Table.al",
+      "status": "modified",
+      "additions": 31,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformLogoff.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformLogon.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformMainmenu.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 46,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformMoveActivityList.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPhysInventory.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPhysJournalList.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPickActivityList.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPutActivityList.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformWhseActivityLine.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Misc/ADCSTests.Codeunit.al",
+      "status": "modified",
+      "additions": 245,
+      "deletions": 49,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 15,
+    "additions": 750,
+    "deletions": 247,
+    "al": 14
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/ADCSCommunication.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7701",
+        "type": "codeunit",
+        "id": 7701,
+        "name": "ADCS Communication",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7701"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/ADCSManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7700",
+        "type": "codeunit",
+        "id": 7700,
+        "name": "ADCS Management",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7700"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/ADCSWS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7714",
+        "type": "codeunit",
+        "id": 7714,
+        "name": "ADCS WS",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7714"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformHeader.Table.al",
+        "status": "modified",
+        "key": "table/7700",
+        "type": "table",
+        "id": 7700,
+        "name": "Miniform Header",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/7700"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformLogoff.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7706",
+        "type": "codeunit",
+        "id": 7706,
+        "name": "Miniform Logoff",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7706"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformLogon.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7705",
+        "type": "codeunit",
+        "id": 7705,
+        "name": "Miniform Logon",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7705"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformMainmenu.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7707",
+        "type": "codeunit",
+        "id": 7707,
+        "name": "Miniform Mainmenu",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7707"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7702",
+        "type": "codeunit",
+        "id": 7702,
+        "name": "Miniform Management",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7702"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformMoveActivityList.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7710",
+        "type": "codeunit",
+        "id": 7710,
+        "name": "Miniform Move Activity List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7710"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPhysInventory.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7713",
+        "type": "codeunit",
+        "id": 7713,
+        "name": "Miniform Phys.-Inventory",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7713"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPhysJournalList.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7712",
+        "type": "codeunit",
+        "id": 7712,
+        "name": "Miniform Phys. Journal List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7712"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPickActivityList.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7708",
+        "type": "codeunit",
+        "id": 7708,
+        "name": "Miniform Pick Activity List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7708"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformPutActivityList.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7709",
+        "type": "codeunit",
+        "id": 7709,
+        "name": "Miniform Put Activity List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7709"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/ADCS/MiniformWhseActivityLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7711",
+        "type": "codeunit",
+        "id": 7711,
+        "name": "Miniform Whse. Activity Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7711"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "warehouse"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

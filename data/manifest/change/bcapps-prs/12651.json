@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/12651",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[FR] Remove XML DOM Management usage from SEPA ISO20022 FR report",
+  "url": "https://github.com/microsoft/BCApps/pull/12651",
+  "published_at": "2026-12-15T14:42:53Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:04.872Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "5945ae65660cca80706fb61ab3f417443c9fa7db:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 12651,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "5945ae65660cca80706fb61ab3f417443c9fa7db",
+    "author": "darjoo",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "fr remove xml dom management usage from sepa iso20022 fr report"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12651): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:23.076Z",
+  "output_hash": "54c364fadb08ae94649d6a92ebb42c965cdd45b4e7620142b87cd5b4983962ea"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14711,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14711",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T16:44:07Z",
+  "merge_commit_sha": "f4f82818c2bafbb973b643250bc0d4128360a8cb",
+  "author": "mynjj",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Changing ITs \"Close Income Statement Dim. ID\"",
+  "body_hash": "cff8af94d590e35885072d77f3519a2d38ba554fbf0f2d709502021f0b8df984",
+  "fixes_issues": [],
+  "work_items": [
+    660782
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/IT/BaseApp/Local/Finance/GeneralLedger/Reports/CloseOpenBalanceSheet.Report.al",
+      "status": "modified",
+      "additions": 31,
+      "deletions": 47,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/Tests/Local/ERMCloseIncomeStatementIT.Codeunit.al",
+      "status": "modified",
+      "additions": 118,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 149,
+    "deletions": 47,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/IT/BaseApp/Local/Finance/GeneralLedger/Reports/CloseOpenBalanceSheet.Report.al",
+        "status": "modified",
+        "key": "report/12113",
+        "type": "report",
+        "id": 12113,
+        "name": "Close/Open Balance Sheet",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "report/12113-it"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

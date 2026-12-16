@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14112",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Slice 638981: Add default production order location to Manufacturing Setup",
+  "url": "https://github.com/microsoft/BCApps/pull/14112",
+  "published_at": "2026-12-15T09:32:10Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    }
+  },
+  "input_hash": "f054945f0d20e91de711994d34f95fdcacc76351:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14112,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f054945f0d20e91de711994d34f95fdcacc76351",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "slice 638981 add default production order location to manufacturing setup"
+  }
+}

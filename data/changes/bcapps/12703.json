@@ -1,0 +1,62 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12703,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12703",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T19:52:28Z",
+  "merge_commit_sha": "42f06ad5802bdee70bf045357b78c84dae2eee2a",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate BE layer files",
+  "body_hash": "5206c450c7ba0f434d1ed0f9a6df6551a22056ad24046a8c7efd7df6892887a3",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/BE/BaseApp/Finance/Dimension/DimensionManagement.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 4165,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/DemoTool/CreateNoSeries.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 109,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 0,
+    "deletions": 4274,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/BE/BaseApp/Finance/Dimension/DimensionManagement.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

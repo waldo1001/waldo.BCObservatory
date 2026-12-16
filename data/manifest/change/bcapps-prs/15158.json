@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15158",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor",
+  "url": "https://github.com/microsoft/BCApps/pull/15158",
+  "published_at": "2026-12-15T16:14:01Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:19:44.441Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "d2e945ffcf387ea938c27903996b9631f3ede632:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 15158,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "d2e945ffcf387ea938c27903996b9631f3ede632",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "subcontracting cannot delete an unposted receipt invoice while wip remains at the subcontractor"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/15158): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:02.811Z",
+  "output_hash": "df26f7cbccec38d9b599acf0c03808e9d4431f8e742efb4d982e8f371e73b61f"
+}

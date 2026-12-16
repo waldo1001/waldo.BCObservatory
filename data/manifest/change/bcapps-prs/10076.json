@@ -1,0 +1,45 @@
+{
+  "id": "change/bcapps-prs/10076",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Pass HideDialog to Report Distribution Management when sending electronic documents by e-mail",
+  "url": "https://github.com/microsoft/BCApps/pull/10076",
+  "published_at": "2026-12-15T17:01:23Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:19:20.265Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "4731a6d14571154cd9865824e3934d53f1ba2d73:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 10076,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "4731a6d14571154cd9865824e3934d53f1ba2d73",
+    "author": "pri-kise",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Integrations"
+    ],
+    "community_contribution": true,
+    "title_key": "pass hidedialog to report distribution management when sending electronic documents by e mail"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/10076): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:19:38.577Z",
+  "output_hash": "49704ca2a3e16060ab605e04d3a9f5d38bacba62c1eaedd319651daff6c464bc"
+}

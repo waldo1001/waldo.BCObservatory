@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/12926",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Re-land native HttpClient for OCR Service Mgt. and obsolete Http Web Request Mgt.",
+  "url": "https://github.com/microsoft/BCApps/pull/12926",
+  "published_at": "2026-12-15T14:32:29Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:20.066Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    }
+  },
+  "input_hash": "8dfcb6eebeb0ed7c5f9bf96d4799f7c9fcce94e8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12926,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "8dfcb6eebeb0ed7c5f9bf96d4799f7c9fcce94e8",
+    "author": "darjoo",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "re land native httpclient for ocr service mgt and obsolete http web request mgt"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "66f50858bb2ccce41539936b13b015564f8575b31d2f67fee917d03341a33489"
+}

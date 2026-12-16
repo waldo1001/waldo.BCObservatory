@@ -1,0 +1,27 @@
+{
+  "id": "blog/yzhums-com/77891",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals",
+  "url": "https://yzhums.com/77891/",
+  "published_at": "2026-12-15T00:45:19.000Z",
+  "language": "en",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:14:47.677Z",
+      "path": "vault:posts/yzhums-com/77891.md",
+      "words": 352
+    }
+  },
+  "input_hash": "2026-12-15T00:45:21.000Z",
+  "attempts": 1,
+  "flags": [],
+  "last_error": "LLM call failed after 3 attempts (blog/yzhums-com/77891): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:15:13.892Z",
+  "output_hash": "b2384d24f2a1f291126a4a522bfc1ad57cffa603774afb198557873fcd738a0e"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15175",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Keep refund processing running when a shop is missing",
+  "url": "https://github.com/microsoft/BCApps/pull/15175",
+  "published_at": "2026-12-15T11:02:59Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:40.466Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "95e5f9b539707763b6a164acd607c7f533d90403:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15175,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "95e5f9b539707763b6a164acd607c7f533d90403",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify keep refund processing running when a shop is missing"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "fd2aae75d6e7e1bdea002115bc0d51f21dcac6c553c29ff92917b6161483e604"
+}

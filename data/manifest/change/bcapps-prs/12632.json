@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/12632",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Retire XML DOM Management: Warehouse ADCS (native XML)",
+  "url": "https://github.com/microsoft/BCApps/pull/12632",
+  "published_at": "2026-12-15T15:38:29Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:02.092Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 14,
+      "objects": 14,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "7aff6bc993acd9526a8270024a3c7ae6f217cdc5:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 12632,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7aff6bc993acd9526a8270024a3c7ae6f217cdc5",
+    "author": "darjoo",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "retire xml dom management warehouse adcs native xml"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12632): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:20.091Z",
+  "output_hash": "ce7380567356b1343de846835358e0c8d346c1389e9aab301e2cdcdaf50c9c58"
+}

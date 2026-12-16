@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/14982",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 651044: [Expense Agent] Enforce attestation statement rule violation",
+  "url": "https://github.com/microsoft/BCApps/pull/14982",
+  "published_at": "2026-12-15T12:39:11Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:37.096Z",
+      "change_class": "code",
+      "files": 14,
+      "al": 13,
+      "objects": 13,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "33991fdf241062d5570c1c2cc464331168196fbe:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14982,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "33991fdf241062d5570c1c2cc464331168196fbe",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 651044 expense agent enforce attestation statement rule violation"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b828b45bd8872920c26231dd83bf00a592a634f77e55b4712d118cf7c6ead0ce"
+}

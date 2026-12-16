@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/12620",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)",
+  "url": "https://github.com/microsoft/BCApps/pull/12620",
+  "published_at": "2026-12-15T14:03:09Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:23.960Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "68bdda93261b1f1dddca9c6ac1b857dc42f59c6f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12620,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "68bdda93261b1f1dddca9c6ac1b857dc42f59c6f",
+    "author": "darjoo",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "migrate soap web service request mgt off dotnet http getwebresponse getwebresponseerror callers"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8d5e135a618002d5f46a8a75e1d73d52378c493db2bc96e79eaa96a3241194d5"
+}

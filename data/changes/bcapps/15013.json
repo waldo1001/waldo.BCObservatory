@@ -1,0 +1,103 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15013,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15013",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-15T14:14:15Z",
+  "merge_commit_sha": "f8057795a0c6b0b5ebf7f634414a69f15f4df8c3",
+  "author": "BardurKnudsen",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Deliverable 660642: Handle Receipt number required vs. no receipt",
+  "body_hash": "f665d8949c42a738e89633c8b22b256ac79c9699297db90e3b2473b5ac4565df",
+  "fixes_issues": [],
+  "work_items": [
+    660642
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Tables/ExpenseRuleViolation.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/ExpenseRuleValidation.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACardReportLineTests.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EAReceiptMatchTests.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/ExpenseRuleViolationTest.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 51,
+    "deletions": 7,
+    "al": 2
+  },
+  "join": {
+    "major": "29",
+    "commit": "cb915c85a53ebd68574fea523c9b30919d55f24b",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Tables/ExpenseRuleViolation.Table.al",
+        "status": "modified",
+        "key": "table/6903",
+        "type": "table",
+        "id": 6903,
+        "name": "Expense Rule Violation",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/6903"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/ExpenseRuleValidation.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6902",
+        "type": "codeunit",
+        "id": 6902,
+        "name": "Expense Rule Validation",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6902"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

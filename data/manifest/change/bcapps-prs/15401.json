@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15401",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Bank. Acc. Reconciliation with Copilot] Support GPT-6 chat in the model switch and make it the default",
+  "url": "https://github.com/microsoft/BCApps/pull/15401",
+  "published_at": "2026-12-15T19:38:05Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:15:24.570Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "57afde89788ade15d97731e8df102d17496b3bfb:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 15401,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "57afde89788ade15d97731e8df102d17496b3bfb",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bank acc reconciliation with copilot support gpt 6 chat in the model switch and make it the default"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/15401): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:15:53.887Z",
+  "output_hash": "03285d35c5024ea9c25e0baf43350e237a3f2de9baa6124a22c9c23e5190487f"
+}

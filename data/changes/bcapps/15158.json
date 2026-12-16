@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15158,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15158",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-15T16:14:01Z",
+  "merge_commit_sha": "d2e945ffcf387ea938c27903996b9631f3ede632",
+  "author": "neeleshsinghal",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[29.x][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor",
+  "body_hash": "7180f5bc51aa13a433faada27365e2350d515227de4b0fb5349b4f7351b5c8f0",
+  "fixes_issues": [],
+  "work_items": [
+    660061
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcPurchSubcontTest.Codeunit.al",
+      "status": "modified",
+      "additions": 93,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 95,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "cb915c85a53ebd68574fea523c9b30919d55f24b",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20504",
+        "type": "codeunit",
+        "id": 20504,
+        "name": "Subc. Transfer Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20504"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

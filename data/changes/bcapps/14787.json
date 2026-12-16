@@ -1,0 +1,742 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14787,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14787",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-15T12:58:19Z",
+  "merge_commit_sha": "cb06468ccf9f91f8b6df070736a7d2a2f4792f2c",
+  "author": "AleksandricMarko",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Approved",
+    "Team: SCM",
+    "event-request",
+    "ext-backporting",
+    "request-for-external"
+  ],
+  "community_contribution": false,
+  "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-12-01",
+  "body_hash": "63ce38333d76fce54f3ce8d5c2f914782e3294286cf533f127a00b12fad6f77d",
+  "fixes_issues": [
+    14786
+  ],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Quality Management/app/src/Configuration/GenerationRule/QltyInspecGenRuleMgmt.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/General/SubcontractingManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProdOrderCompExt.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPriceManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/APAC/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/APAC/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DACH/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Purchases/Posting/PurchPost.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Local/Sales/Customer/CustomerCreditInformation.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NL/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Warehouse/Activity/WarehouseActivityLine.Table.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/SE/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ReplanProductionOrder.Report.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Warehouse/Activity/MfgCreatePutaway.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/Activity/CreatePick.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Warehouse/Activity/WarehouseActivityLine.Table.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 39,
+    "additions": 243,
+    "deletions": 49,
+    "al": 39
+  },
+  "join": {
+    "major": "29",
+    "commit": "cb915c85a53ebd68574fea523c9b30919d55f24b",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Quality Management/app/src/Configuration/GenerationRule/QltyInspecGenRuleMgmt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20405",
+        "type": "codeunit",
+        "id": 20405,
+        "name": "Qlty. Inspec. Gen. Rule Mgmt.",
+        "app": "Quality Management",
+        "cc": "w1",
+        "page": "codeunit/20405"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/General/SubcontractingManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20505",
+        "type": "codeunit",
+        "id": 20505,
+        "name": "Subcontracting Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20505"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProdOrderCompExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20524",
+        "type": "codeunit",
+        "id": 20524,
+        "name": "Subc. Prod. Order Comp. Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20524"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPriceManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20508",
+        "type": "codeunit",
+        "id": 20508,
+        "name": "Subc. Price Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20508"
+      },
+      {
+        "path": "src/Layers/APAC/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "au",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/APAC/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "au",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/BE/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "ch",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "ch",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/DACH/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "at",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Purchases/Posting/PurchPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/90",
+        "type": "codeunit",
+        "id": 90,
+        "name": "Purch.-Post",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "codeunit/90"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "fi",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "gb",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "gb",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Local/Sales/Customer/CustomerCreditInformation.Page.al",
+        "status": "modified",
+        "key": "page/10007",
+        "type": "page",
+        "id": 10007,
+        "name": "Customer Credit Information",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "page/10007-ca"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/NL/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "nl",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "no",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Warehouse/Activity/WarehouseActivityLine.Table.al",
+        "status": "modified",
+        "key": "table/5767",
+        "type": "table",
+        "id": 5767,
+        "name": "Warehouse Activity Line",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "table/5767"
+      },
+      {
+        "path": "src/Layers/SE/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "se",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+        "status": "modified",
+        "key": "table/5407",
+        "type": "table",
+        "id": 5407,
+        "name": "Prod. Order Component",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/5407"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ReplanProductionOrder.Report.al",
+        "status": "modified",
+        "key": "report/99001026",
+        "type": "report",
+        "id": 99001026,
+        "name": "Replan Production Order",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/99001026"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Warehouse/Activity/MfgCreatePutaway.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/99000893",
+        "type": "codeunit",
+        "id": 99000893,
+        "name": "Mfg. Create Put-away",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/99000893"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Purchases/Document/PurchaseHeader.Table.al",
+        "status": "modified",
+        "key": "table/38",
+        "type": "table",
+        "id": 38,
+        "name": "Purchase Header",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/38"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/80",
+        "type": "codeunit",
+        "id": 80,
+        "name": "Sales-Post",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/80"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/Activity/CreatePick.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7312",
+        "type": "codeunit",
+        "id": 7312,
+        "name": "Create Pick",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7312"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Warehouse/Activity/WarehouseActivityLine.Table.al",
+        "status": "modified",
+        "key": "table/5767",
+        "type": "table",
+        "id": 5767,
+        "name": "Warehouse Activity Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/5767"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/BE/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Sales/Posting/SalesPost.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "purchasing",
+    "sales",
+    "manufacturing",
+    "warehouse",
+    "inventory"
+  ],
+  "apps": [
+    "Base Application",
+    "Quality Management",
+    "Subcontracting"
+  ],
+  "issues": [
+    {
+      "number": 14786,
+      "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-12-01",
+      "state": "open"
+    }
+  ]
+}

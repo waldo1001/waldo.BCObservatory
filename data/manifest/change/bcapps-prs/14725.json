@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/14725",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Fail fast after technical item search errors",
+  "url": "https://github.com/microsoft/BCApps/pull/14725",
+  "published_at": "2026-12-15T12:48:39Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:28.898Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "24dbfc97db61f487ee84de00f6817256077e7ae8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14725,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "24dbfc97db61f487ee84de00f6817256077e7ae8",
+    "author": "AleksandricMarko",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa fail fast after technical item search errors"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f45da8a176b9c8253495cbf06b67eaae0a3edff240d0c71f7bc08157cafa170d"
+}

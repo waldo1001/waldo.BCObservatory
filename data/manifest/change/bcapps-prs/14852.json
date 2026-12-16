@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/14852",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "E-Documents: Keep draft net prices when the vendor uses prices including VAT",
+  "url": "https://github.com/microsoft/BCApps/pull/14852",
+  "published_at": "2026-12-15T17:40:42Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    }
+  },
+  "input_hash": "0ff7b8d2b7e38397c96f21d4d5ce0d05e23ffcdf:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14852,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0ff7b8d2b7e38397c96f21d4d5ce0d05e23ffcdf",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Engineering Factory",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "e documents keep draft net prices when the vendor uses prices including vat"
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-16T02:18:58.591Z"
+}

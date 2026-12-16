@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14935",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix customer statement email body layout fallback",
+  "url": "https://github.com/microsoft/BCApps/pull/14935",
+  "published_at": "2026-12-15T18:12:17Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    }
+  },
+  "input_hash": "3abe8a40a2194ab6ace881146fe5ec404a8989d0:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14935,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "3abe8a40a2194ab6ace881146fe5ec404a8989d0",
+    "author": "gggdttt",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix customer statement email body layout fallback"
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-16T02:18:29.834Z"
+}

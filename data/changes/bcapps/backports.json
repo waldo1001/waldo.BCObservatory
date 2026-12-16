@@ -1223,6 +1223,15 @@
       "title_key": "add procedures to import configuration packages and manage table operations in fabric api 13554"
     }
   ],
+  "13569": [
+    {
+      "number": 15285,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T09:43:47Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15285",
+      "title_key": "update expense policy defaults caption and search terms"
+    }
+  ],
   "13599": [
     {
       "number": 13600,
@@ -1610,6 +1619,33 @@
       "title_key": "clarify expense agent evaluation wording"
     }
   ],
+  "14711": [
+    {
+      "number": 14919,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T10:29:48Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14919",
+      "title_key": "changing its close income statement dim id"
+    }
+  ],
+  "14734": [
+    {
+      "number": 15288,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T09:44:10Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15288",
+      "title_key": "expense agent expose itemization support and refine validation"
+    }
+  ],
+  "14771": [
+    {
+      "number": 15073,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T11:50:53Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15073",
+      "title_key": "purchase invoice statistics does not display tax jurisdictions when first opened"
+    }
+  ],
   "14780": [
     {
       "number": 14815,
@@ -1635,6 +1671,15 @@
       "merged_at": "2026-12-11T09:27:19Z",
       "url": "https://github.com/microsoft/BCApps/pull/15072",
       "title_key": "adjust cost item entries fails with production blocked is output error when creating a rounding adjustment for existing output entries"
+    }
+  ],
+  "14849": [
+    {
+      "number": 15225,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T13:00:02Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15225",
+      "title_key": "bug 659631 29 x removing one create reminder filter clears all filters and prevents further editing"
     }
   ],
   "14860": [
@@ -1734,6 +1779,15 @@
       "merged_at": "2026-12-12T18:03:15Z",
       "url": "https://github.com/microsoft/BCApps/pull/15309",
       "title_key": "expense agent lost receipt under the no receipt limit and payment changes on manual expense report lines 15226"
+    }
+  ],
+  "15280": [
+    {
+      "number": 15333,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T10:21:30Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15333",
+      "title_key": "expense agent test handler warm up mirrors setup wizard add applydefaultsettings"
     }
   ],
   "unmatched": [
@@ -3612,6 +3666,34 @@
       "merged_at": "2026-12-14T13:19:02Z",
       "url": "https://github.com/microsoft/BCApps/pull/14792",
       "title_key": "bug 632233 soa pioneer no visibility about cc if received email contained cc they will be present in the outgoing mail as well but user is not aware"
+    },
+    {
+      "number": 15373,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T13:16:55Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15373",
+      "title_key": "bug 664238 expense management hide allow prepayment cash advance until the feature is implemented"
+    },
+    {
+      "number": 15180,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T13:42:22Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15180",
+      "title_key": "bug fix 696 clarify negative g l balances as credit balances"
+    },
+    {
+      "number": 15354,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T14:59:22Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15354",
+      "title_key": "a modal dialog is open in another window error when creating a production order"
+    },
+    {
+      "number": 14837,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-15T19:17:38Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14837",
+      "title_key": "permissions fix read only error in obsolete permission cleanup"
     }
   ]
 }

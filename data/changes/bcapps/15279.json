@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15279,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15279",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T17:57:17Z",
+  "merge_commit_sha": "adf0769aa5fbe99675b8e3b90cc014ecb55109e8",
+  "author": "t-prda",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Expense Agent] Test handler: warm-up mirrors setup wizard; add ApplyDefaultSettings",
+  "body_hash": "56f403aa2dc4fa75ddadcd55073ae8edbfafcd8baaedcbcb33f9e321824c9b2a",
+  "fixes_issues": [],
+  "work_items": [
+    664491
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 49,
+    "deletions": 5,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

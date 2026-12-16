@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/15228",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Fix and re-enable CardLineCannotBeDeclaredLostWhenNoReceiptIsNotAllowed after the 'Lost receipt' rename",
+  "url": "https://github.com/microsoft/BCApps/pull/15228",
+  "published_at": "2026-12-15T19:08:35Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    }
+  },
+  "input_hash": "3be95f5ebdb5f4eaa111b07c4e8bc4394a37b945:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15228,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "3be95f5ebdb5f4eaa111b07c4e8bc4394a37b945",
+    "author": "t-prda",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent fix and re enable cardlinecannotbedeclaredlostwhennoreceiptisnotallowed after the lost receipt rename"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-16T00:17:01.224Z",
+  "retry_after": null
+}

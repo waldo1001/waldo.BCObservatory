@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15240",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Preserve credit for returns before payment capture",
+  "url": "https://github.com/microsoft/BCApps/pull/15240",
+  "published_at": "2026-12-15T13:45:08Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:24.308Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "6d51189d0753ec66eeb4e77004b5cf62d01c387b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15240,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6d51189d0753ec66eeb4e77004b5cf62d01c387b",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify preserve credit for returns before payment capture"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1e3d72033a150fd65cd2b1e69c08d5599d89f0365e387365de9d4fea174d5abb"
+}

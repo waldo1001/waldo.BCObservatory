@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/14711",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Changing ITs \"Close Income Statement Dim. ID\"",
+  "url": "https://github.com/microsoft/BCApps/pull/14711",
+  "published_at": "2026-12-15T16:44:07Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:19:21.728Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "f4f82818c2bafbb973b643250bc0d4128360a8cb:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14711,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f4f82818c2bafbb973b643250bc0d4128360a8cb",
+    "author": "mynjj",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "changing its close income statement dim id"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/14711): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:19:40.430Z",
+  "output_hash": "f6a64e8760f4e5dfb7ccfee1694c6959d3504493b7bc733f4d35b798bdbab8a7"
+}

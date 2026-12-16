@@ -1,0 +1,46 @@
+{
+  "id": "change/bcapps-prs/9103",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Add missing var modifier to OnCalculatePreciseCostAmountsOnAfterFilterOpenInboundItemLedgerEntry",
+  "url": "https://github.com/microsoft/BCApps/pull/9103",
+  "published_at": "2026-12-15T11:59:02Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:38.458Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "42f2e89e0e2d2362880b7353e6b514388895c3a7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 9103,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "42f2e89e0e2d2362880b7353e6b514388895c3a7",
+    "author": "Franco111000",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM",
+      "event-request"
+    ],
+    "community_contribution": true,
+    "title_key": "add missing var modifier to oncalculateprecisecostamountsonafterfilteropeninbounditemledgerentry"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7f7aff269bda23346b4d90553c302af110f35b46e34a98e10d171ed0494fe9bf"
+}

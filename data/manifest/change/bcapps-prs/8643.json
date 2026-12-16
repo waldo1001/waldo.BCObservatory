@@ -1,0 +1,47 @@
+{
+  "id": "change/bcapps-prs/8643",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix Subcontracting feature flag handler ObsoleteReason",
+  "url": "https://github.com/microsoft/BCApps/pull/8643",
+  "published_at": "2026-12-15T16:15:25Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:19:23.260Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "fc9a0dfc6d9f9d32adf14a3c1c9994590df83ac5:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 8643,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fc9a0dfc6d9f9d32adf14a3c1c9994590df83ac5",
+    "author": "DennisFranzmannGOB",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Subcontracting",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "fix subcontracting feature flag handler obsoletereason"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/8643): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:19:44.465Z",
+  "output_hash": "f9761d3850aaaf79f58e9c4cbbd3d05ed60400c7413109af6eecaa6c2093d43b"
+}

@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-smb-docs",
   "tier": "official",
-  "title": "Export the SAF-T audit file format in Denmark",
+  "title": "Export files in the SAF-T audit file format in Denmark",
   "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
-  "published_at": "2026-10-09T08:32:48.000Z",
+  "published_at": "2026-12-15T13:26:22.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-16T00:24:51.111Z",
-      "blob": "9786191315ea54a0ad89633fb783428d006a3fb5",
-      "words": 302,
+      "at": "2026-12-16T00:14:47.808Z",
+      "blob": "21ca3e4717affc2644e525eb1f93e670590902f3",
+      "words": 827,
       "forms": 4
     },
     "extracted": {
@@ -38,8 +38,8 @@
       "page": false
     }
   },
-  "input_hash": "9786191315ea54a0ad89633fb783428d006a3fb5",
-  "attempts": 0,
+  "input_hash": "21ca3e4717affc2644e525eb1f93e670590902f3",
+  "attempts": 1,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
@@ -77,11 +77,11 @@
       "export data"
     ],
     "ai_usage": "ai-assisted",
-    "words": 302,
+    "words": 827,
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": null,
-  "retry_after": null,
-  "output_hash": "347f6fd6a2d76c2bfdb0b732957325492b36218a401ebed19dbc46edbd291217"
+  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:15:14.964Z",
+  "output_hash": "21ca3e4717affc2644e525eb1f93e670590902f3"
 }

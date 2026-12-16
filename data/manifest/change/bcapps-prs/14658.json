@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/14658",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Preserve purchase order VAT group in Get Order Lines",
+  "url": "https://github.com/microsoft/BCApps/pull/14658",
+  "published_at": "2026-12-15T19:10:11Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:17:01.209Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "b8a3919e22ff3fa9520afe707157512438a42014:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14658,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "b8a3919e22ff3fa9520afe707157512438a42014",
+    "author": "attilatoury",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "preserve purchase order vat group in get order lines"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/14658): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:17:48.658Z",
+  "output_hash": "24b8267706a13473e34bf561c34de047d86461d9578f47aaf5d82db6b155fd9b"
+}

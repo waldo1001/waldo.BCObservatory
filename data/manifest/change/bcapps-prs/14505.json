@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14505",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Bug 649010: Transfer Route bypasses Direct Transfer validation and creates orders that fail during posting",
+  "url": "https://github.com/microsoft/BCApps/pull/14505",
+  "published_at": "2026-12-15T09:33:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    }
+  },
+  "input_hash": "aca3048bce12cd89ae0ea72b866061a83892055b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14505,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "aca3048bce12cd89ae0ea72b866061a83892055b",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 649010 transfer route bypasses direct transfer validation and creates orders that fail during posting"
+  }
+}

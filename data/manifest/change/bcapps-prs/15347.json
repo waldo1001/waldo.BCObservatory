@@ -1,0 +1,45 @@
+{
+  "id": "change/bcapps-prs/15347",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix Root Folder lookup by loading external storage contents when the picker opens",
+  "url": "https://github.com/microsoft/BCApps/pull/15347",
+  "published_at": "2026-12-15T13:17:44Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:25.311Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "1fbe75515ad41303abb97f0e96c5987016770232:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15347,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1fbe75515ad41303abb97f0e96c5987016770232",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix root folder lookup by loading external storage contents when the picker opens"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7613d8951d55f2bc191d98e1e960b07a38d21fabe87c371a6ecf8316b1d110d6"
+}

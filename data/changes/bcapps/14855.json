@@ -1,0 +1,89 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14855,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14855",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T15:13:34Z",
+  "merge_commit_sha": "436a7c7caa2bc2c3e4641d8bae05acade0b9bc38",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Dataverse: Stop full sync review from rescheduling match-based coupling",
+  "body_hash": "0b3a158a2c2a28371c1f28940e419d371f5948868dcbcba19ef45c08e2e868df",
+  "fixes_issues": [],
+  "work_items": [
+    637739
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Integration/Dataverse/CRMFullSynchReviewLine.Table.al",
+      "status": "modified",
+      "additions": 26,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Integration/Dataverse/CRMIntegrationManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/CRM integration/CRMFullSynchronization.Codeunit.al",
+      "status": "modified",
+      "additions": 187,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 214,
+    "deletions": 8,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Integration/Dataverse/CRMFullSynchReviewLine.Table.al",
+        "status": "modified",
+        "key": "table/5373",
+        "type": "table",
+        "id": 5373,
+        "name": "CRM Full Synch. Review Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/5373"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Integration/Dataverse/CRMIntegrationManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5330",
+        "type": "codeunit",
+        "id": 5330,
+        "name": "CRM Integration Management",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5330"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

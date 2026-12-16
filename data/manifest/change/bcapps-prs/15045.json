@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15045",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Share the offline access token across companies connected to the same store",
+  "url": "https://github.com/microsoft/BCApps/pull/15045",
+  "published_at": "2026-12-15T11:14:01Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:39.451Z",
+      "change_class": "code",
+      "files": 14,
+      "al": 7,
+      "objects": 6,
+      "unjoined": 1
+    }
+  },
+  "input_hash": "bc1141db60fcb797fd725ff25d524b49966ed7bb:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15045,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "bc1141db60fcb797fd725ff25d524b49966ed7bb",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify share the offline access token across companies connected to the same store"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "54281b7eb87f7759921e913788b5afad824137bc887e8f22312e1f5b1593e90a"
+}

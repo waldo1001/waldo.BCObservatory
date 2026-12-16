@@ -1,0 +1,63 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12651,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12651",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T14:42:53Z",
+  "merge_commit_sha": "5945ae65660cca80706fb61ab3f417443c9fa7db",
+  "author": "darjoo",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[FR] Remove XML DOM Management usage from SEPA ISO20022 FR report",
+  "body_hash": "9c9e8d47384b8f85daf1e2b7711d81f023e5a4d45dde591df9c0032695bd313d",
+  "fixes_issues": [],
+  "work_items": [
+    649587
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/FR/PaymentManagementFR/app/src/Reports/SEPAISO20022FR.Report.al",
+      "status": "modified",
+      "additions": 54,
+      "deletions": 71,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 54,
+    "deletions": 71,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/FR/PaymentManagementFR/app/src/Reports/SEPAISO20022FR.Report.al",
+        "status": "modified",
+        "key": "report/10848",
+        "type": "report",
+        "id": 10848,
+        "name": "SEPA ISO20022 FR",
+        "app": "PaymentManagementFR",
+        "cc": "fr",
+        "page": "report/10848-fr"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "PaymentManagementFR"
+  ]
+}

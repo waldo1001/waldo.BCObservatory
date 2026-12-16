@@ -7,15 +7,15 @@
   "url": "https://gerardorenteria.blog/2026/09/28/git-version-2/",
   "published_at": "2026-09-28T19:43:42.000Z",
   "language": "es",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-20T00:23:38.616Z",
+      "at": "2026-12-16T00:17:08.709Z",
       "path": "vault:posts/gerardorenteria-blog/14469.md",
-      "words": 92
+      "words": 121
     },
     "extracted": {
       "at": "2026-10-20T08:12:23.922Z",
@@ -36,12 +36,12 @@
       "path": "content/posts/gerardorenteria-blog/14469.md"
     }
   },
-  "input_hash": "2026-10-19T20:46:06.000Z",
-  "attempts": 0,
+  "input_hash": "2026-12-15T13:48:49.000Z",
+  "attempts": 1,
   "flags": [],
-  "last_error": null,
-  "retry_after": null,
-  "output_hash": "9ca32ab8660232784e8bf33e6b3f09cdc6d7bd1787127cda190dceeb16a024ed",
+  "last_error": "LLM call failed after 3 attempts (blog/gerardorenteria-blog/14469): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:18:07.514Z",
+  "output_hash": "b7406f3170a45c180bf1db140e880e62f8c0ad490b22034c0e4cb8cdfd93318b",
   "review": {
     "state": "flagged",
     "by": "opus",

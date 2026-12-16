@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/14855",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Dataverse: Stop full sync review from rescheduling match-based coupling",
+  "url": "https://github.com/microsoft/BCApps/pull/14855",
+  "published_at": "2026-12-15T15:13:34Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:04.641Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "436a7c7caa2bc2c3e4641d8bae05acade0b9bc38:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14855,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "436a7c7caa2bc2c3e4641d8bae05acade0b9bc38",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "dataverse stop full sync review from rescheduling match based coupling"
+  },
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/14855): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:22.960Z",
+  "output_hash": "33fa20acfc6dcc09e7fa5ec5c7995e121b36a5389b0de5271eef279f8a0c6140"
+}

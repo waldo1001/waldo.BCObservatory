@@ -7,13 +7,13 @@
   "url": "https://gerardorenteria.blog/2026/10/19/cumulative-updates-for-business-central/",
   "published_at": "2026-10-19T20:41:41.000Z",
   "language": "es",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-20T00:21:18.891Z",
+      "at": "2026-12-16T00:16:57.426Z",
       "path": "vault:posts/gerardorenteria-blog/13744.md",
       "words": 267
     },
@@ -36,12 +36,12 @@
       "path": "content/posts/gerardorenteria-blog/13744.md"
     }
   },
-  "input_hash": "2026-10-19T20:41:41.000Z",
-  "attempts": 0,
+  "input_hash": "2026-12-15T14:36:30.000Z",
+  "attempts": 1,
   "flags": [],
-  "last_error": null,
-  "retry_after": null,
-  "output_hash": "6e129b9eb760ff2d816ef3ab1466e07a1fc112a6d1ec9ddb60b2376bb5053d51",
+  "last_error": "LLM call failed after 3 attempts (blog/gerardorenteria-blog/13744): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:17:38.268Z",
+  "output_hash": "b3129439ff9a34364d017ec801682b4dbbdbd10506e7b9555fc1480df6cbdeb3",
   "review": {
     "state": "reviewed",
     "by": "opus",

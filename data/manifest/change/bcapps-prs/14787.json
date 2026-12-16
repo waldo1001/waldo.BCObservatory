@@ -1,0 +1,48 @@
+{
+  "id": "change/bcapps-prs/14787",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-12-01",
+  "url": "https://github.com/microsoft/BCApps/pull/14787",
+  "published_at": "2026-12-15T12:58:19Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:27.003Z",
+      "change_class": "code",
+      "files": 39,
+      "al": 39,
+      "objects": 35,
+      "unjoined": 4
+    }
+  },
+  "input_hash": "cb06468ccf9f91f8b6df070736a7d2a2f4792f2c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14787,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "cb06468ccf9f91f8b6df070736a7d2a2f4792f2c",
+    "author": "AleksandricMarko",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Approved",
+      "Team: SCM",
+      "event-request",
+      "ext-backporting",
+      "request-for-external"
+    ],
+    "community_contribution": false,
+    "title_key": "backport 29 x extensibility request scm 2026 12 01"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "844cbcacbc609bf1c0a57aa5438192af6086e23124eb613dac88703344e6043d"
+}

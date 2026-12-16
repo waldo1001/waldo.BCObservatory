@@ -1,0 +1,93 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15347,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15347",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-15T13:17:44Z",
+  "merge_commit_sha": "1fbe75515ad41303abb97f0e96c5987016770232",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Fix Root Folder lookup by loading external storage contents when the picker opens",
+  "body_hash": "9e49d5e760a00969cfb58b0276ac2ff41585f1f6640e7d4a681e944589f819ec",
+  "fixes_issues": [],
+  "work_items": [
+    664995
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/External Storage - Document Attachments/Test/src/DAExtStorageImplTests.Codeunit.al",
+      "status": "modified",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/App/External File Storage/src/Lookup/StorageBrowser.Page.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test Library/External File Storage/src/ExtFileStorageTestLib.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test Library/External File Storage/src/TestFileStorageConnector.Codeunit.al",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 5,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/External File Storage/src/FileStoragePathTest.Codeunit.al",
+      "status": "modified",
+      "additions": 30,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 91,
+    "deletions": 12,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/External File Storage/src/Lookup/StorageBrowser.Page.al",
+        "status": "modified",
+        "key": "page/9455",
+        "type": "page",
+        "id": 9455,
+        "name": "Storage Browser",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/9455"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "platform"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

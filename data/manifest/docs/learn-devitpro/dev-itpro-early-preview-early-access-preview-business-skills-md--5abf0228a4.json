@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Business Skills in Business Central (Preview)",
+  "title": "Business Skills in Business Central (Early Access Preview for Partner Sandbox Environments Only)",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-business-skills",
-  "published_at": "2026-12-11T06:34:15.000Z",
+  "published_at": "2026-12-15T12:56:56.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-12T00:15:19.223Z"
     },
     "fetched": {
-      "at": "2026-12-12T00:17:09.862Z",
-      "blob": "58dcc3ed2c9c5ed1a98e74dfb529873a083b1c2f",
-      "words": 2132,
+      "at": "2026-12-16T00:15:53.874Z",
+      "blob": "b2e7dd2b2e53262127ea8a72c51e81ccd3ce8cb8",
+      "words": 2137,
       "forms": 0
     },
     "extracted": {
@@ -38,8 +38,8 @@
       "page": false
     }
   },
-  "input_hash": "58dcc3ed2c9c5ed1a98e74dfb529873a083b1c2f",
-  "attempts": 0,
+  "input_hash": "b2e7dd2b2e53262127ea8a72c51e81ccd3ce8cb8",
+  "attempts": 1,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2132,
+    "words": 2137,
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": null,
-  "retry_after": null,
-  "output_hash": "4675c1c2cabf33d7b8de6f80768afddde33eca3b1b3e1a7fc21659d1a0a1d30d"
+  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:16:17.090Z",
+  "output_hash": "b2e7dd2b2e53262127ea8a72c51e81ccd3ce8cb8"
 }

@@ -3,19 +3,19 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Edit with Copilot",
+  "title": "Edit with Copilot (Early Access Preview for Partner Sandbox Environments Only)",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-edit-with-copilot",
-  "published_at": "2026-11-23T10:12:32.000Z",
+  "published_at": "2026-12-15T12:56:56.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-28T00:16:46.912Z"
     },
     "fetched": {
-      "at": "2026-11-24T00:14:01.148Z",
-      "blob": "29f935e095573e3a8e3182376fa4b060baec40d6",
-      "words": 2254,
+      "at": "2026-12-16T00:15:57.732Z",
+      "blob": "430086ceece2c236923dc8423ba46906fc3184c1",
+      "words": 2259,
       "forms": 0
     },
     "extracted": {
@@ -38,8 +38,8 @@
       "page": false
     }
   },
-  "input_hash": "29f935e095573e3a8e3182376fa4b060baec40d6",
-  "attempts": 0,
+  "input_hash": "430086ceece2c236923dc8423ba46906fc3184c1",
+  "attempts": 1,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 2254,
+    "words": 2259,
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": null,
-  "retry_after": null,
-  "output_hash": "7e0a4efa888eaa4a60832a8166049b680a87cdf0c2bb8935b3d17b45e48de637"
+  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:16:26.839Z",
+  "output_hash": "430086ceece2c236923dc8423ba46906fc3184c1"
 }

@@ -5,17 +5,17 @@
   "tier": "official",
   "title": "Compliance with the bookkeeping act in Denmark",
   "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/compliance-denmark",
-  "published_at": "2026-10-09T08:32:48.000Z",
+  "published_at": "2026-12-15T13:26:22.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-16T00:23:29.645Z",
-      "blob": "e2dfce769151bf9bcf76c8a23dc70ee109c6b1b6",
-      "words": 3308,
+      "at": "2026-12-16T00:14:46.438Z",
+      "blob": "4dc9c5cb19fcbd3767ac5847b7838f1495ee52ee",
+      "words": 3283,
       "forms": 0
     },
     "extracted": {
@@ -38,14 +38,14 @@
       "page": false
     }
   },
-  "input_hash": "e2dfce769151bf9bcf76c8a23dc70ee109c6b1b6",
-  "attempts": 0,
+  "input_hash": "4dc9c5cb19fcbd3767ac5847b7838f1495ee52ee",
+  "attempts": 1,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/LocalFunctionality/Denmark/compliance-denmark.md",
     "description": "Learn how Business Central complies with the bookkeeping act in Denmark.",
-    "ms_date": "2026-10-08",
+    "ms_date": "2026-12-15",
     "ms_topic": "article",
     "search_form": [],
     "keywords": [
@@ -59,11 +59,11 @@
       "dk"
     ],
     "ai_usage": "ai-assisted",
-    "words": 3308,
+    "words": 3283,
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": null,
-  "retry_after": null,
-  "output_hash": "2dbd7c4df9ee17097e116ef5bee20de5b64873f3c4acaaa5e3ced92e3b8f6e06"
+  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:15:11.708Z",
+  "output_hash": "4dc9c5cb19fcbd3767ac5847b7838f1495ee52ee"
 }

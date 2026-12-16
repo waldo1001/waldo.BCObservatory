@@ -1,0 +1,27 @@
+{
+  "id": "blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center",
+  "pillar": "blog",
+  "source": "freddysblog",
+  "tier": "community",
+  "title": "AMD bought Taalas. What if small models can do 90% of the work?",
+  "url": "https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center/",
+  "published_at": "2026-12-10T19:00:00.000Z",
+  "language": "en",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:15:29.431Z",
+      "path": "vault:posts/freddysblog/https-freddysblog-com-2026-12-10-amd-taalas-and-the-ai-data-center--8895117453.md",
+      "words": 1559
+    }
+  },
+  "input_hash": "2026-12-10T19:00:00.000Z",
+  "attempts": 1,
+  "flags": [],
+  "last_error": "LLM call failed after 3 attempts (blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:15:55.573Z",
+  "output_hash": "66739c3db71b06141904ddcd4ad0d32f912c72ee338f5f42a229861f0e297016"
+}
