@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:50:52.796Z"
+  at: "2026-12-16T00:57:08.049Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bb651dccebf4da413e61ac661b0b0c017578c6628027a1dd2868c508d311f98a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al
     title: src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al (releases/29.x)
     date: null
-    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
+    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Profile "CREDIT MANAGER" (CA) in the CA country layer. Introduced in BC29, still in BC30.
 
-CA country layer · captioned "Credit and Collections Manager" · BC29-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al) · facts from BC29
+CA country layer · captioned "Credit and Collections Manager" · BC29-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Layers/NA/BaseApp/Profiles/CreditManager.Profile.al) · facts from BC29
 
 An object of the [CA localization](../../localizations/ca.md), not part of W1.
 

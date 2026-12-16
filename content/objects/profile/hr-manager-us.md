@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:50:52.796Z"
+  at: "2026-12-16T00:57:08.049Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d01610a69845ac668a7ff5d9aece4ac005fe6eeb428dc87346e5daa66423812e
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al
     title: src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al (releases/29.x)
     date: null
-    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
+    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Profile "HR MANAGER" (US) in the US country layer. Introduced in BC29, still in BC30.
 
-US country layer · captioned "Human Resources Manager" · BC29-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al) · facts from BC29
+US country layer · captioned "Human Resources Manager" · BC29-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Layers/NA/BaseApp/Profiles/HRManager.Profile.al) · facts from BC29
 
 An object of the [US localization](../../localizations/us.md), not part of W1.
 

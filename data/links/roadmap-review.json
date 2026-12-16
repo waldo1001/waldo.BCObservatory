@@ -1670,67 +1670,67 @@
       "docs/learn-devitpro/dev-itpro/developer/devenv-adding-tooltips.md@b3f648851ceba0d8": {
         "verdict": "drop",
         "reason": "Describes table-to-page field tooltip inheritance, not action inheritance from page/report objects.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-extension-example.md@0180c947b8f42bdb": {
         "verdict": "drop",
         "reason": "General extension walkthrough that only mentions tooltips as a topic.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "docs/learn-devitpro/dev-itpro/help/writing-guide.md@61388f242b7a2c10": {
         "verdict": "drop",
         "reason": "General authoring guide; no mention of action tooltip inheritance.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
-      "video/D_Lur52IrIg#9@1d309b6a70eb87de": {
+      "video/D_Lur52IrIg#9@53a30169fbe30361": {
         "verdict": "keep",
         "reason": "Directly describes actions inheriting tooltips from the page's ToolTip property.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/eUkx_VCcyoU#6@3d2207f3004d963c": {
         "verdict": "keep",
         "reason": "Report tooltips that can be inherited by page actions is part of this feature.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/lofGuQRe1BM#6@d75de812a6d47cf9": {
         "verdict": "drop",
         "reason": "Query tooltips are a different capability.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/M1S2_bgLd3Q#9@b48a0d1bb3ed1101": {
         "verdict": "drop",
         "reason": "Report column tooltips inherited from table fields is a different capability.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/OLN-2Ec2GMM#6@f695e7366814b10c": {
         "verdict": "drop",
         "reason": "Table field tooltip inheritance to pages is an older, different capability.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/tDcT_51ktqo#0@4d7203852c19dccc": {
         "verdict": "drop",
         "reason": "ErrorInfo AddAction tooltip parameter is unrelated to action inheritance from objects.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/tzeO0mc8RJo#2@ea0c0b45d432501a": {
         "verdict": "drop",
         "reason": "Tooltips on tables reused across pages is a different capability.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/Z0K38pXvjWk#0@dfc97e4e7cb85b9a": {
         "verdict": "keep",
         "reason": "Page-object ToolTip property, so tooltips need not be repeated on actions, is the basis of this feature.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/Z0K38pXvjWk#1@dfc97e4e7cb85b9a": {
         "verdict": "keep",
         "reason": "Directly explains navigation actions inheriting tooltips from the page object.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       },
       "video/Z0K38pXvjWk#2@dfc97e4e7cb85b9a": {
         "verdict": "keep",
         "reason": "Explains a page-level tooltip giving consistency wherever the page is referenced, which is this feature's benefit.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-16T01:02:02.118Z"
       }
     },
     "573314": {
@@ -3166,92 +3166,92 @@
       "docs/learn-devitpro/dev-itpro/developer/devenv-al-tool.md@93a59715cb771090": {
         "verdict": "keep",
         "reason": "The ALTool reference page explicitly lists static call graph analysis as one of the tool's capabilities.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
-      "video/D_Lur52IrIg#14@1d309b6a70eb87de": {
+      "video/D_Lur52IrIg#14@53a30169fbe30361": {
         "verdict": "keep",
         "reason": "Announces offline static call graph analysis across an extension and its dependencies, including finding public entry points.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#0@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "Introduces AL Graph, which builds call graphs for caller-callee and security analysis.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#1@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "Describes the graph query language, including tracing security boundaries.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#2@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "DGML export is the feature's visual export capability.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#3@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "SARIF export is one of the export formats, aimed at automated governance and agents.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#4@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "Explains the meta model extraction step used to build the call graph.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#5@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "Demonstrates auditing call paths with graph queries, here callers of the HTTP client.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/i0gBrA1tx50#6@58ba5959a21902b7": {
         "verdict": "keep",
         "reason": "Directly covers the debugging boundary audit and the risk of secrets becoming visible in the debugger.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#0@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Shows call graph generation, including flows from one app to another.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#1@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Shows the AL graph command for querying call graphs across apps.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#2@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Shows the extract command that builds the graph for one or more apps.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#3@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Shows the export command with selectors that limit what is exported.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#4@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Explains the query syntax, including filtering by debuggable status.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#5@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Demonstrates the visual DGML export.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#6@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Shows extracting the graph across a whole codebase compiled together.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#7@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Demonstrates selector-based querying of the call graph to find callers.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/urLsKPqOSbc#8@53de6c233bee27c9": {
         "verdict": "keep",
         "reason": "Demonstrates member selector syntax for finding the callers of specific methods in the graph.",
-        "at": "2026-11-30T14:55:02.321Z"
+        "at": "2026-12-16T01:02:02.119Z"
       }
     },
     "573338": {
@@ -3812,377 +3812,377 @@
       "docs/learn-smb-docs/business-central/qms-configuring-grades.md@03c940a805b1f2ff": {
         "verdict": "drop",
         "reason": "Result configuration is base functionality, not the improvements in this feature.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-contoso-coffee-demo-data.md@a900f95c26c07528": {
         "verdict": "drop",
         "reason": "Demo data setup page is general to the module.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-lot-blocking-unblocking.md@cb2257527d85fbff": {
         "verdict": "drop",
         "reason": "Describes lot blocking in general, not opening the responsible inspection from the error.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-manual-test-creation.md@375b3a4ba2493f3a": {
         "verdict": "drop",
         "reason": "General inspection page; doesn't describe automatic quantity calculation or the assignment prompt.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-non-compliant-processing.md@8855bfb1208992e0": {
         "verdict": "drop",
         "reason": "General handling of failed items, not destination bin selection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-overview.md@620ffd28c88a9798": {
         "verdict": "drop",
         "reason": "General module overview.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-production-output-testing.md@4abb0275be0944c0": {
         "verdict": "drop",
         "reason": "Production output walkthrough unrelated to these improvements.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-purchase-receipt-testing-simple.md@da3fc653c59f4a8f": {
         "verdict": "drop",
         "reason": "Manual inspection creation is an older capability.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-quality-workflows.md@2057c7a33cdae5ea": {
         "verdict": "drop",
         "reason": "General workflow page without destination bin or movement-method details.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-setup.md@87c9eb34df78676f": {
         "verdict": "drop",
         "reason": "General setup page.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-test-generation-rules.md@63bbcb1749a07f15": {
         "verdict": "drop",
         "reason": "Generation rules are a different capability.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/qms-troubleshooting.md@885bb22585426927": {
         "verdict": "drop",
         "reason": "General troubleshooting page.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "docs/learn-smb-docs/business-central/quality-inspect-subcontracted-output.md@4f858839e58b56c6": {
         "verdict": "drop",
         "reason": "Subcontracting inspection walkthrough is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/8KMcu4B_eTk#16@3343297810912637": {
         "verdict": "drop",
         "reason": "Warehouse troubleshooting from 2023, not quality management.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/8KMcu4B_eTk#6@3343297810912637": {
         "verdict": "drop",
         "reason": "Warehouse nothing-to-handle errors, unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/8KMcu4B_eTk#7@3343297810912637": {
         "verdict": "drop",
         "reason": "Pickable quantity analysis is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/8KMcu4B_eTk#8@3343297810912637": {
         "verdict": "drop",
         "reason": "Bin troubleshooting is unrelated to quality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
-      "video/H5EuObmeF4o#36@81bcc46a2071446e": {
+      "video/H5EuObmeF4o#36@61f95a0629a0e022": {
         "verdict": "drop",
         "reason": "Announces the extension in general only.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#0@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Introduces the extension in general.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#1@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Automatic triggering is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#10@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Attachments aren't part of this feature.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#11@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Automatic transfer order is older functionality, not destination bin selection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#12@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Item tracking preservation isn't part of this feature.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#13@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Sample size configuration is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#14@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Sales blocking is base behavior, not the error linking to the inspection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#15@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Reinspection is a different capability.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#16@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Certificate of analysis is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#17@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Non-conformance report is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#18@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Role center is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#19@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Setup data is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#20@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Result configuration is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#21@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Result visibility is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#22@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Transaction blocking setup is base functionality, not the error guidance.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#23@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Test parameters are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#24@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Allowable values are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#25@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Default test values are a different capability.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#26@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Pass/fail conditions are base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#27@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Evaluation sequence is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#28@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Boolean test type is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#29@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Option test type is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#3@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Manual triggering is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#30@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Table lookup is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#31@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Lookup filtering is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#32@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Lookup limits are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#33@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Lookup values table is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#34@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Lookup values are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#35@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Test types are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#36@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Templates are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#37@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Sampling configuration is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#38@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Generation rules are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#39@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Automatic creation is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#4@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Too general.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#40@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Base blocking behavior, not the error linking to the inspection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#41@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Setup page is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#42@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Original inspection actions, not destination bin selection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#43@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Item tracking change is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#44@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Quantity selection for adjustments is an older capability, not automatic calculation.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#45@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Sample quantity field is not the automatic calculation.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#46@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Workflow events are base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#47@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Workflow conditions are base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#48@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Blocking workflow response is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#49@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Workflow actions are base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#5@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Too general.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#50@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Original movement responses, without destination bin selection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#51@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "API integration is unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#52@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Built-in workflows are base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#6@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Receipt inspection is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#7@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Test execution is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#8@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Test descriptions are unrelated.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/m8-7-JKq4dc#9@fdabb055cdd1ada3": {
         "verdict": "drop",
         "reason": "Result determination is base functionality.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/sqjb_gsXqM8#0@937f145bc7fbdda4": {
         "verdict": "drop",
         "reason": "General extension announcement.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/WACQbAEVOJg#10@c2f396c7fd85751d": {
         "verdict": "drop",
         "reason": "Transfer blocking isn't the error that links to the responsible inspection.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/WACQbAEVOJg#11@c2f396c7fd85751d": {
         "verdict": "keep",
         "reason": "Shows role-based enforcement of who can assign inspections and change quantities, matching the rules and permissions part.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/WACQbAEVOJg#12@c2f396c7fd85751d": {
         "verdict": "keep",
         "reason": "Shows the prompt to assign the inspection to yourself when editing it.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       },
       "video/WACQbAEVOJg#13@c2f396c7fd85751d": {
         "verdict": "keep",
         "reason": "Shows passed and failed quantities filled in automatically from sample size when an inspection is finished.",
-        "at": "2026-11-30T14:55:02.312Z"
+        "at": "2026-12-16T01:02:02.119Z"
       }
     },
     "573351": {
@@ -4211,32 +4211,32 @@
       "docs/learn-devitpro/dev-itpro/developer/devenv-interface-method-lifecycle.md@2195583f01433551": {
         "verdict": "keep",
         "reason": "Documents the Default methods, the RequiredPending attribute and the AppSourceCop rules for evolving interface methods.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "at": "2026-12-16T01:02:02.199Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-interfaces-in-al.md@44c14f642362773d": {
         "verdict": "keep",
         "reason": "The interfaces page describes default interface methods and the RequiredPending transition to required methods.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "at": "2026-12-16T01:02:02.199Z"
       },
-      "video/D_Lur52IrIg#4@1d309b6a70eb87de": {
+      "video/D_Lur52IrIg#4@53a30169fbe30361": {
         "verdict": "keep",
         "reason": "Announces default method implementations for interfaces, with RequiredPending for methods that will become mandatory.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "at": "2026-12-16T01:02:02.199Z"
       },
       "video/H_PHi8pe53w#0@a690138468bf3d50": {
         "verdict": "keep",
         "reason": "Shows default method bodies in AL interfaces that let existing implementations keep working.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "at": "2026-12-16T01:02:02.199Z"
       },
       "video/lofGuQRe1BM#8@d75de812a6d47cf9": {
         "verdict": "drop",
         "reason": "Covers the older 2024 interface extension feature, not default implementations or RequiredPending.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "at": "2026-12-16T01:02:02.199Z"
       },
       "video/MNwTt06ZxwY#19@479041a494d87db7": {
         "verdict": "keep",
         "reason": "Explains the new AL feature that allows default implementations and optional methods in interfaces.",
-        "at": "2026-11-30T14:55:02.366Z"
+        "at": "2026-12-16T01:02:02.199Z"
       }
     },
     "573353": {
@@ -4520,37 +4520,37 @@
       "docs/learn-devitpro/dev-itpro/developer/devenv-checklist-submission-name-affix-range.md@f5a7c2e48329cb58": {
         "verdict": "drop",
         "reason": "Covers affixes, ID ranges and namespace naming in general, not namespace-aware translation identifiers.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-namespaces-structure.md@80f539158f5e715a": {
         "verdict": "drop",
         "reason": "Covers adopting namespaces and fully qualified names in general, with nothing on translation identifiers.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       },
-      "video/D_Lur52IrIg#7@1d309b6a70eb87de": {
+      "video/D_Lur52IrIg#7@53a30169fbe30361": {
         "verdict": "keep",
         "reason": "Directly demonstrates namespace-based translation keys that prevent collisions between objects with the same name.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       },
       "video/KmuTVkodRXM#0@b19cec27fe86df7c": {
         "verdict": "drop",
         "reason": "About a new namespace field in the All Objects with Captions table, a different capability.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       },
       "video/KmuTVkodRXM#1@b19cec27fe86df7c": {
         "verdict": "drop",
         "reason": "About formatting Record IDs with namespaces, a different capability.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       },
       "video/KmuTVkodRXM#2@b19cec27fe86df7c": {
         "verdict": "drop",
         "reason": "About evaluating Record IDs against namespaces, a different capability.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       },
       "video/TY82NR2hGEg#3@f5a6fc287029df94": {
         "verdict": "drop",
         "reason": "The original 2023 introduction of namespaces is an older, general capability.",
-        "at": "2026-12-02T01:03:16.397Z"
+        "at": "2026-12-16T01:02:02.204Z"
       }
     },
     "573360": {

@@ -2,10 +2,10 @@
   "inputs": [
     7,
     [
-      "123083d9467cd52f0997c45ac9b7188ff8f5ba88",
+      "cb915c85a53ebd68574fea523c9b30919d55f24b",
       "5",
       9478,
-      "123083d9467cd52f0997c45ac9b7188ff8f5ba88",
+      "cb915c85a53ebd68574fea523c9b30919d55f24b",
       "5",
       7106
     ]
@@ -134020,11 +134020,30 @@
         "kind": "internal",
         "obsolete": null,
         "subs": []
+      },
+      "OnDelLocationLinkedComponentsOnBeforeUpdateComponentLocations": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
+    "codeunit/20508": {
+      "OnGetSubcPriceForReqLineOnAfterSetFilters": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "codeunit/20517": {
       "OnAfterTransferSubcontractingFieldsBOMComponent": {
         "kind": "internal",
+        "obsolete": null,
+        "subs": []
+      }
+    },
+    "codeunit/20524": {
+      "OnHandleRoutingLinkCodeValidationOnBeforeRestoreLocationCode": {
+        "kind": "integration",
         "obsolete": null,
         "subs": []
       }
@@ -184068,6 +184087,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnAfterIsPickByExactRequestedUnitOfMeasure": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnAfterPickAccordingToFEFO": {
         "kind": "integration",
         "obsolete": null,
@@ -190157,6 +190181,11 @@
         "subs": []
       },
       "OnCopyToTempLinesOnAfterSetFilters": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnCreatePrepaymentLineForCreditMemoOnBeforeFindSalesInvoiceLines": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -209659,6 +209688,11 @@
         "subs": []
       },
       "OnAfterSetValues": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterUpdateRemQtyToPutAwayBaseFromProdOrderLine": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -232662,6 +232696,11 @@
         "subs": []
       },
       "OnAfterLastProdOrderRtngLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnDeleteUnreservedLowLevelProdOrderLinesOnBeforeProdOrderLineModify": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -262501,6 +262540,16 @@
         "obsolete": null,
         "subs": []
       },
+      "OnGetNeededQtyOnBeforeCalcCompQtyBase": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnGetNeededQtyOnBeforeExitAfterPreviousPosting": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnGetNeededQtyOnBeforeExitWithPreviousPosting": {
         "kind": "integration",
         "obsolete": null,
@@ -265730,6 +265779,11 @@
         "subs": []
       },
       "OnBeforeModifyOldWhseActivLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeOverReceiptProcessing": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -284977,7 +285031,7 @@
     }
   },
   "dead_events": {
-    "count": 22510
+    "count": 22520
   },
   "unresolved": [
     {
@@ -295279,7 +295333,7 @@
     "unresolved_ambiguous": 78,
     "subscribes": 5209,
     "edges": 20733,
-    "published_events": 26353,
-    "dead_events": 22510
+    "published_events": 26363,
+    "dead_events": 22520
   }
 }

@@ -14,17 +14,17 @@ review:
   at: "2026-11-05T00:43:05.545Z"
   flags: []
 generated:
-  at: "2026-12-15T00:50:52.796Z"
+  at: "2026-12-16T00:57:08.049Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: a7f50da049d72ed482a631214eb22a7ce0c7a4fde0bd90efff62628ab15caf51
+  input_hash: 9dc6136145b7e1b7e048162fdfbe3d768f715abfbf30b9a36e173d73efefab3e
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-es
     date: null
-    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
+    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
     t: null
     quote: null
 links:
@@ -48,6 +48,7 @@ links:
     - object/codeunit/816
     - object/codeunit/906
     - object/codeunit/1222
+    - object/codeunit/2679
     - object/codeunit/5342
     - object/codeunit/5987
     - object/codeunit/5988
@@ -185,10 +186,10 @@ country: ES
 version: "29"
 w1_version: "29"
 added_objects: 402
-replaced_objects: 144
+replaced_objects: 145
 removed_objects: 0
 added_fields: 313
-added_events: 64
+added_events: 66
 learn_folder: LocalFunctionality/Spain
 ---
 
@@ -217,13 +218,13 @@ Banking and general features: CCC bank account fields on company, bank, customer
 - Accounting: period transaction numbers, Close Income Statement changes, Income Stmt. Bal. Acc., Ignore Discounts, G/L accounts equivalence tool.
 - Extensibility: new events in Gen. Jnl.-Post Line, Sales-Post, Purch.-Post, VAT Entry, Payment Terms and Bank Account.
 
-Narrative written by Sonnet from the code diff and 46 Learn page summaries. In numbers: Spain (ES) localization of Business Central in BC29: 402 objects of its own, 144 W1 objects changed (313 fields and 64 events added). From the code; country apps outside the Base Application are not included yet.
+Narrative written by Sonnet from the code diff and 46 Learn page summaries. In numbers: Spain (ES) localization of Business Central in BC29: 402 objects of its own, 145 W1 objects changed (313 fields and 66 events added). From the code; country apps outside the Base Application are not included yet.
 
 ## By area
 
 | Area | W1 objects changed | Own objects | Fields added |
 |---|---|---|---|
-| [Finance](#finance) | 47 | 113 | 99 |
+| [Finance](#finance) | 48 | 113 | 99 |
 | [Sales](#sales) | 27 | 78 | 64 |
 | [Purchases](#purchases) | 28 | 57 | 64 |
 | [EServices](#eservices) | 0 | 83 | 0 |
@@ -251,7 +252,7 @@ Why: Learn explains that EC %, VAT cash accounting, period transaction numbers, 
 
 Objects: [codeunit/12 "Gen. Jnl.-Post Line"](../objects/codeunit/12.md), [codeunit/7000000 "CarteraManagement"](../objects/codeunit/7000000-es.md) (own), [table/254 "VAT Entry"](../objects/table/254.md), [table/325 "VAT Posting Setup"](../objects/table/325.md), [table/290 "VAT Amount Line"](../objects/table/290.md), [report/12 "VAT Statement"](../objects/report/12.md), [report/94 "Close Income Statement"](../objects/report/94.md), [table/98 "General Ledger Setup"](../objects/table/98.md).
 
-[All 160 objects of Finance in the diff](?ns=Finance#country-diff)
+[All 161 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Sales
 
@@ -444,8 +445,8 @@ Objects: [table/169 "Job Ledger Entry"](../objects/table/169.md).
 | [codeunit/13 "Gen. Jnl.-Post Batch"](../objects/codeunit/13.md) | +1 events, +3 procedures |
 | [codeunit/60 "Sales-Calc. Discount"](../objects/codeunit/60.md) | +1 events, +2 procedures |
 | [codeunit/70 "Purch.-Calc.Discount"](../objects/codeunit/70.md) | +1 events, +2 procedures |
-| [codeunit/80 "Sales-Post"](../objects/codeunit/80.md) | +2 events, +2 procedures |
-| [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md) | +2 events, +2 procedures |
+| [codeunit/80 "Sales-Post"](../objects/codeunit/80.md) | +3 events, +2 procedures |
+| [codeunit/90 "Purch.-Post"](../objects/codeunit/90.md) | +3 events, +2 procedures |
 | [codeunit/226 "CustEntry-Apply Posted Entries"](../objects/codeunit/226.md) | +1 events, +4 procedures |
 | [codeunit/227 "VendEntry-Apply Posted Entries"](../objects/codeunit/227.md) | +1 events, +3 procedures |
 | [codeunit/232 "Gen. Jnl.-Post+Print"](../objects/codeunit/232.md) | +1 events |
@@ -455,6 +456,7 @@ Objects: [table/169 "Job Ledger Entry"](../objects/table/169.md).
 | [codeunit/816 "Purch. Post Invoice"](../objects/codeunit/816.md) | +1 procedures |
 | [codeunit/906 "SO Activities Calculate"](../objects/codeunit/906.md) | +1 events |
 | [codeunit/1222 "SEPA CT-Prepare Source"](../objects/codeunit/1222.md) | +2 events |
+| [codeunit/2679 "Purchase Alloc. Acc. Mgt."](../objects/codeunit/2679.md) | +1 procedures |
 | [codeunit/5342 "CRM Synch. Helper"](../objects/codeunit/5342.md) | 1 procedures changed |
 | [codeunit/5987 "Serv-Posting Journals Mgt."](../objects/codeunit/5987.md) | +1 events, +2 procedures |
 | [codeunit/5988 "Serv-Documents Mgt."](../objects/codeunit/5988.md) | +1 procedures |

@@ -11,7 +11,7 @@ review:
   at: "2026-12-14T00:44:17.021Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-16T01:07:55.971Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -21,6 +21,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
     title: Align SQL Table Definitions for Cloud Migration
     date: "2026-11-17"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
+    title: Apply Company Configuration Packages
+    date: "2026-12-14"
     commit: null
     t: null
     quote: null
@@ -137,6 +144,20 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices
+    title: Configuration Package Best Practices
+    date: "2026-12-14"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq
+    title: Configuration Package FAQ for Business Central
+    date: "2026-12-14"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration
     title: Custom migration from any SQL source
     date: "2026-05-29"
@@ -154,6 +175,20 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-table-mapping
     title: Define Cloud Migration Table Mappings in Business Central
     date: "2026-11-17"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/admin-deploy-excel-addin
+    title: Deploy the Business Central Add-in for Excel
+    date: "2026-11-09"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization
+    title: Deploying a tenant customization
+    date: "2025-01-08"
     commit: null
     t: null
     quote: null
@@ -221,6 +256,13 @@ evidence:
     t: null
     quote: null
   - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management
+    title: Enabling Upcoming Features Ahead of Time
+    date: "2026-10-23"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-estimate-compressed-data-size
     title: Estimate Compressed Data Size for Business Central Online
     date: "2026-11-17"
@@ -231,6 +273,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data
     title: FAQ about Migrating to Business Central Online
     date: "2026-05-27"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/outlook-addins
+    title: Get the Outlook add-ins for the business inbox
+    date: "2021-08-31"
     commit: null
     t: null
     quote: null
@@ -248,64 +297,30 @@ evidence:
     commit: null
     t: null
     quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-manage-sl
-    title: Manage Dynamics SL Cloud Migration in Business Central
-    date: "2026-11-17"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-companies-live-tenant
-    title: Migrate Business Central Companies into Live Tenants
-    date: "2026-11-17"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-nav
-    title: Migrate Dynamics NAV to Business Central online
-    date: "2026-05-23"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-optimize-replication
-    title: Optimize Business Central Cloud Migration Performance
-    date: "2026-11-17"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare
-    title: Plan and Prepare for Business Central Cloud Migration
-    date: "2026-11-17"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-gp
-    title: Plan Dynamics GP Cloud Migration to Business Central
-    date: "2026-11-17"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-sl
-    title: Plan Dynamics SL Cloud Migration to Business Central
-    date: "2026-11-17"
-    commit: null
-    t: null
-    quote: null
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/business-processes
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup
   objects:
+    - object/page/1340
+    - object/page/1480
+    - object/page/1799
+    - object/page/1800
+    - object/page/1807
     - object/page/4003
+    - object/page/4750
+    - object/page/4751
+    - object/page/8610
+    - object/page/8613
+    - object/page/8614
+    - object/page/8615
+    - object/page/8620
+    - object/page/8632
   features: []
   topics:
+    - topic/dev-itpro/implement-business-central-online/prepare-business-central
     - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
   localizations: []
   videos: []
@@ -316,17 +331,31 @@ learn_toc_path:
 toc_file: dev-itpro/TOC.md
 parent: null
 children:
+  - topic/dev-itpro/implement-business-central-online/prepare-business-central
   - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
 coverage:
-  learn: 50
-  code: 1
+  learn: 67
+  code: 14
   video: 0
   blog: 0
   guideline: 0
 bc_forms:
+  - 1340
+  - 1480
+  - 1799
+  - 1800
+  - 1807
   - 2502
   - 4003
-member_hash: 59ca37223b907a596eb7c0bcc062efc59edc460232cfe61a2cf9c96311a76715
+  - 4750
+  - 4751
+  - 8610
+  - 8613
+  - 8614
+  - 8615
+  - 8620
+  - 8632
+member_hash: 7de4c0a7a9e2ca87b67292e2fb892db4d77497a7a67d01c2dab36b359750468d
 narrative: generated
 ---
 
@@ -356,6 +385,7 @@ The subtopic Migrate to Business Central online (47 pages) goes deeper on moving
 
 ## Subtopics
 
+- [Prepare Business Central](implement-business-central-online/prepare-business-central.md) (16 pages)
 - [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md) (47 pages)
 
 ## More Learn pages
@@ -363,12 +393,26 @@ The subtopic Migrate to Business Central online (47 pages) goes deeper on moving
 - [Business Central Business Process Planning Guide](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/business-processes): Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.
 - [Business Central Implementation and Migration Guide](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance): Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.
 - [Business Central Implementation Lifecycle Guide](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview): Plan a Business Central implementation or migration, define project responsibilities, test your processes, and prepare your users and support team for go-live.
+- [Trials and sign-ups for Business Central online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup): Learn how to let prospects try out a Business Central trial, and how you can configure and extend their trial experience.
 
 ## Business Central pages and reports
 
 The pages, reports and queries this hub's Learn pages name (ms.search.form, API reference), joined to the code by exact object id (data/index/docs-objects.json); a page shows the table it runs on.
 
+- [Page 1340 "Config Templates"](../../objects/page/1340.md) · captioned "Templates" · on [Table 8618 "Config. Template Header"](../../objects/table/8618.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 1480 "Excel Centralized Depl. Wizard"](../../objects/page/1480.md) · captioned "Excel Add-in Centralized Deployment" · on [Table 1480 "Edit in Excel Settings"](../../objects/table/1480.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 1799 "Data Migration Overview"](../../objects/page/1799.md) · on [Table 1799 "Data Migration Status"](../../objects/table/1799.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 1800 "Configuration Package Files"](../../objects/page/1800.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 1807 "Data Migration Settings"](../../objects/page/1807.md) · on [Table 1806 "Data Migration Setup"](../../objects/table/1806.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
 - [Page 4003 "Intelligent Cloud Management"](../../objects/page/4003.md) · captioned "Cloud Migration Management" · on [Table 4001 "Hybrid Replication Summary"](../../objects/table/4001.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 8610 "Config. Questionnaire"](../../objects/page/8610.md) · captioned "Configuration Questionnaire" · on [Table 8610 "Config. Questionnaire"](../../objects/table/8610.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 8613 "Config. Question Areas"](../../objects/page/8613.md) · on [Table 8611 "Config. Question Area"](../../objects/table/8611.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 8614 "Config. Package Card"](../../objects/page/8614.md) · on [Table 8623 "Config. Package"](../../objects/table/8623.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 8615 "Config. Packages"](../../objects/page/8615.md) · captioned "Configuration Packages" · on [Table 8623 "Config. Package"](../../objects/table/8623.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 8620 "Config. Template List"](../../objects/page/8620.md) · captioned "Configuration Templates" · on [Table 8618 "Config. Template Header"](../../objects/table/8618.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 8632 "Config. Worksheet"](../../objects/page/8632.md) · captioned "Configuration Worksheet" · on [Table 8622 "Config. Line"](../../objects/table/8622.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
 
 Learn also names 1 object with no object page: page/2502.
 

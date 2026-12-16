@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:50:52.796Z"
+  at: "2026-12-16T00:57:08.049Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ce3a1aabbab8eaa642e569a6b17f7bd0946e61b80216c34360e71358630b4e6f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Apps/W1/APIV2/app/src/Entitlements/AzureADApplicationAutomationAPIV2.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Apps/W1/APIV2/app/src/Entitlements/AzureADApplicationAutomationAPIV2.Entitlement.al
     title: src/Apps/W1/APIV2/app/src/Entitlements/AzureADApplicationAutomationAPIV2.Entitlement.al (releases/29.x)
     date: null
-    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
+    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Azure AD Application Automation APIV2" in APIV2 (Microsoft.API.V2). Introduced in BC29, still in BC30.
 
-APIV2 · Microsoft.API.V2 · BC29-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Apps/W1/APIV2/app/src/Entitlements/AzureADApplicationAutomationAPIV2.Entitlement.al) · facts from BC29
+APIV2 · Microsoft.API.V2 · BC29-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Apps/W1/APIV2/app/src/Entitlements/AzureADApplicationAutomationAPIV2.Entitlement.al) · facts from BC29
 
 ## Across versions
 

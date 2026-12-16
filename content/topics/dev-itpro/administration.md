@@ -12,7 +12,7 @@ review:
   at: "2026-12-15T01:01:34.467Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-16T01:07:55.971Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -303,23 +303,12 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/tenant-administration
   objects:
     - object/page/9
-    - object/page/1340
-    - object/page/1480
-    - object/page/1799
-    - object/page/1800
     - object/page/1801
     - object/page/1803
-    - object/page/1807
     - object/page/2500
     - object/page/3563
     - object/page/4750
     - object/page/4751
-    - object/page/8610
-    - object/page/8613
-    - object/page/8614
-    - object/page/8615
-    - object/page/8620
-    - object/page/8632
     - object/page/9882
     - object/page/20350
   features: []
@@ -327,8 +316,6 @@ links:
     - topic/dev-itpro/administration/understand-business-central-online
     - topic/dev-itpro/administration/admin-center
     - topic/dev-itpro/administration/entitlements-and-permissions
-    - topic/dev-itpro/administration/prepare-business-central
-    - topic/dev-itpro/administration/onboard-your-customers
     - topic/dev-itpro/administration/monitor-and-analyze-telemetry
     - topic/dev-itpro/administration/manage-technical-support
     - topic/dev-itpro/administration/automation-api
@@ -349,41 +336,28 @@ children:
   - topic/dev-itpro/administration/understand-business-central-online
   - topic/dev-itpro/administration/admin-center
   - topic/dev-itpro/administration/entitlements-and-permissions
-  - topic/dev-itpro/administration/prepare-business-central
-  - topic/dev-itpro/administration/onboard-your-customers
   - topic/dev-itpro/administration/monitor-and-analyze-telemetry
   - topic/dev-itpro/administration/manage-technical-support
   - topic/dev-itpro/administration/automation-api
   - topic/dev-itpro/administration/cloud-migration-api
 coverage:
-  learn: 230
-  code: 20
+  learn: 214
+  code: 9
   video: 0
   blog: 4
   guideline: 0
 bc_forms:
   - 9
-  - 1340
-  - 1480
-  - 1799
-  - 1800
   - 1801
   - 1803
-  - 1807
   - 2500
   - 2502
   - 3563
   - 4750
   - 4751
-  - 8610
-  - 8613
-  - 8614
-  - 8615
-  - 8620
-  - 8632
   - 9882
   - 20350
-member_hash: eca856d6b476c748e5fb4c9ebef21d5e5f6d143870e02a21cbf9ba6955c46a09
+member_hash: 1e003083181ab773fd76b591ac3638c3366c470509a9f59c207c21dce6f7c720
 narrative: generated
 ---
 
@@ -416,9 +390,7 @@ Start with "Understand Business Central online" if you are new to the service. G
 
 - [Understand Business Central online](administration/understand-business-central-online.md) (16 pages)
 - [Admin center](administration/admin-center.md) (31 pages)
-- [Entitlements and permissions](administration/entitlements-and-permissions.md) (3 pages)
-- [Prepare Business Central](administration/prepare-business-central.md) (16 pages)
-- [Onboard your customers](administration/onboard-your-customers.md) (8 pages)
+- [Entitlements and permissions](administration/entitlements-and-permissions.md) (10 pages)
 - [Monitor and analyze telemetry](administration/monitor-and-analyze-telemetry.md) (70 pages)
 - [Manage technical support](administration/manage-technical-support.md) (5 pages)
 - [Automation API](administration/automation-api.md) (55 pages)
@@ -452,23 +424,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 The pages, reports and queries this hub's Learn pages name (ms.search.form, API reference), joined to the code by exact object id (data/index/docs-objects.json); a page shows the table it runs on.
 
 - [Page 9 "Languages"](../../objects/page/9.md) · on [Table 8 "Language"](../../objects/table/8.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
-- [Page 1340 "Config Templates"](../../objects/page/1340.md) · captioned "Templates" · on [Table 8618 "Config. Template Header"](../../objects/table/8618.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 1480 "Excel Centralized Depl. Wizard"](../../objects/page/1480.md) · captioned "Excel Add-in Centralized Deployment" · on [Table 1480 "Edit in Excel Settings"](../../objects/table/1480.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 1799 "Data Migration Overview"](../../objects/page/1799.md) · on [Table 1799 "Data Migration Status"](../../objects/table/1799.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 1800 "Configuration Package Files"](../../objects/page/1800.md) · via [Prepare Business Central](administration/prepare-business-central.md)
 - [Page 1801 "Assisted Setup"](../../objects/page/1801.md) · on [Table 1990 "Guided Experience Item"](../../objects/table/1990.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
 - [Page 1803 "Assisted Company Setup Wizard"](../../objects/page/1803.md) · captioned "Company Setup" · on [Table 8627 "Config. Setup"](../../objects/table/8627.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
-- [Page 1807 "Data Migration Settings"](../../objects/page/1807.md) · on [Table 1806 "Data Migration Setup"](../../objects/table/1806.md) · via [Prepare Business Central](administration/prepare-business-central.md)
 - [Page 2500 "Extension Management"](../../objects/page/2500.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
 - [Page 3563 "Allowed Languages"](../../objects/page/3563.md) · on [Table 3563 "Allowed Language"](../../objects/table/3563.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
-- [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 8610 "Config. Questionnaire"](../../objects/page/8610.md) · captioned "Configuration Questionnaire" · on [Table 8610 "Config. Questionnaire"](../../objects/table/8610.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 8613 "Config. Question Areas"](../../objects/page/8613.md) · on [Table 8611 "Config. Question Area"](../../objects/table/8611.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 8614 "Config. Package Card"](../../objects/page/8614.md) · on [Table 8623 "Config. Package"](../../objects/table/8623.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 8615 "Config. Packages"](../../objects/page/8615.md) · captioned "Configuration Packages" · on [Table 8623 "Config. Package"](../../objects/table/8623.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 8620 "Config. Template List"](../../objects/page/8620.md) · captioned "Configuration Templates" · on [Table 8618 "Config. Template Header"](../../objects/table/8618.md) · via [Prepare Business Central](administration/prepare-business-central.md)
-- [Page 8632 "Config. Worksheet"](../../objects/page/8632.md) · captioned "Configuration Worksheet" · on [Table 8622 "Config. Line"](../../objects/table/8622.md) · via [Prepare Business Central](administration/prepare-business-central.md)
+- [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Entitlements and permissions](administration/entitlements-and-permissions.md)
+- [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Entitlements and permissions](administration/entitlements-and-permissions.md)
 - [Page 9882 "Report Res. Govern. Settings"](../../objects/page/9882.md) · captioned "Report Limits and Settings" · via [Understand Business Central online](administration/understand-business-central-online.md)
 - [Page 20350 "Connectivity Apps"](../../objects/page/20350.md) · on [Table 20350 "Connectivity App"](../../objects/table/20350.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
 

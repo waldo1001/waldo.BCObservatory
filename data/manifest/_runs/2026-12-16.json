@@ -1,0 +1,1457 @@
+{
+  "date": "2026-12-16",
+  "started_at": "2026-12-16T00:14:19.473Z",
+  "finished_at": "2026-12-16T01:10:28.475Z",
+  "status": "ok",
+  "pipeline": "0.2.0",
+  "runner": {
+    "node": "v22.23.4",
+    "runner_name": "macmini-bcobs"
+  },
+  "guard": {
+    "decision": "reduced",
+    "status": "unavailable:not_configured",
+    "five_hour": null,
+    "seven_day": null,
+    "resets_at": null,
+    "headroom": null,
+    "factor": 0.5,
+    "facts_only": false,
+    "detail": "BCOBS_USAGE_OAUTH_TOKEN unset"
+  },
+  "ingest": {
+    "sources": [
+      {
+        "id": "learn-smb-docs",
+        "kind": "docs-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 4,
+          "updated": 0,
+          "unchanged": 2159,
+          "removed": 0
+        },
+        "note": "2163 pages at ec5935d7b610",
+        "duration_ms": 8528
+      },
+      {
+        "id": "learn-devitpro",
+        "kind": "docs-git",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 3,
+          "updated": 0,
+          "unchanged": 5900,
+          "removed": 0
+        },
+        "note": "5904 pages at 59c66dddeb25",
+        "duration_ms": 11822
+      },
+      {
+        "id": "m365-roadmap",
+        "kind": "roadmap-api",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 135,
+          "removed": 0
+        },
+        "note": "135 Business Central items of 2430; snapshot unchanged",
+        "duration_ms": 469
+      },
+      {
+        "id": "al-language-extension",
+        "kind": "vsmarketplace",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 64,
+          "removed": 0
+        },
+        "note": "unchanged; latest 30.0.3128326 uploaded 2026-11-26",
+        "duration_ms": 474
+      },
+      {
+        "id": "ms-support-updates",
+        "kind": "support-updates",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 updates: 28.6, 28.5, 28.4",
+        "duration_ms": 1368
+      },
+      {
+        "id": "bcquality",
+        "kind": "guidelines-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 609,
+          "removed": 0
+        },
+        "note": "609 pages at f42e4585f2c1",
+        "duration_ms": 1053
+      },
+      {
+        "id": "alguidelines",
+        "kind": "guidelines-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 232,
+          "removed": 0
+        },
+        "note": "232 pages at 3ac948d772bc",
+        "duration_ms": 862
+      },
+      {
+        "id": "bcapps",
+        "kind": "code-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 3,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "note": "3/3 branches",
+        "duration_ms": 1012
+      },
+      {
+        "id": "bcapps-prs",
+        "kind": "github-pr",
+        "ok": true,
+        "counts": {
+          "new": 39,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "57 merged in main, releases/29.x; 4 bots, 11 backports skipped; cursor 2026-12-15",
+        "duration_ms": 9433
+      },
+      {
+        "id": "al-go-prs",
+        "kind": "github-pr",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 merged in main; 0 bots, 0 backports skipped; cursor 2026-12-15",
+        "duration_ms": 2894
+      },
+      {
+        "id": "bcquality-prs",
+        "kind": "github-pr",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "removed": 0
+        },
+        "note": "1 merged in main; 0 bots, 0 backports skipped; cursor 2026-12-10",
+        "duration_ms": 7016
+      },
+      {
+        "id": "sandbox-history",
+        "kind": "code-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 4,
+          "updated": 0,
+          "unchanged": 4,
+          "removed": 0
+        },
+        "note": "8/8 branches",
+        "duration_ms": 3324
+      },
+      {
+        "id": "onprem-history",
+        "kind": "code-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 2,
+          "removed": 0
+        },
+        "note": "2/2 branches",
+        "duration_ms": 613
+      },
+      {
+        "id": "yt-microsoft",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 156
+      },
+      {
+        "id": "yt-hougaard",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 151
+      },
+      {
+        "id": "yt-saurav",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 130
+      },
+      {
+        "id": "yt-areopa",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 83
+      },
+      {
+        "id": "yt-mibuso",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 70
+      },
+      {
+        "id": "yt-stefanmaron",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 100
+      },
+      {
+        "id": "yt-bcmusings",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 82
+      },
+      {
+        "id": "yt-dynamicscorner",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 94
+      },
+      {
+        "id": "waldo-be",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 17,
+          "removed": 0
+        },
+        "note": "17 posts via WordPress REST",
+        "duration_ms": 603
+      },
+      {
+        "id": "stefanmaron-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 26,
+          "removed": 0
+        },
+        "note": "26 posts via feed",
+        "duration_ms": 392
+      },
+      {
+        "id": "kauffmann-nl",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 posts via WordPress REST",
+        "duration_ms": 763
+      },
+      {
+        "id": "demiliani-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 97,
+          "removed": 0
+        },
+        "note": "98 posts via WordPress REST",
+        "duration_ms": 581
+      },
+      {
+        "id": "freddysblog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 9,
+          "removed": 0
+        },
+        "note": "10 posts via feed",
+        "duration_ms": 287
+      },
+      {
+        "id": "jpearson-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 6,
+          "removed": 0
+        },
+        "note": "6 posts via WordPress REST",
+        "duration_ms": 325
+      },
+      {
+        "id": "katson-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 5,
+          "removed": 0
+        },
+        "note": "5 posts via feed",
+        "duration_ms": 775
+      },
+      {
+        "id": "sauravdhyani-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 25,
+          "removed": 0
+        },
+        "note": "25 posts via feed",
+        "duration_ms": 395
+      },
+      {
+        "id": "gerardorenteria-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 6,
+          "updated": 0,
+          "unchanged": 69,
+          "removed": 0
+        },
+        "note": "75 posts via WordPress REST",
+        "duration_ms": 601
+      },
+      {
+        "id": "bertverbeek-nl",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 13,
+          "removed": 0
+        },
+        "note": "13 posts via WordPress REST",
+        "duration_ms": 992
+      },
+      {
+        "id": "kine-cz",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 posts via feed",
+        "duration_ms": 248
+      },
+      {
+        "id": "keytogoodcode-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "deferred": true,
+        "note": "scrape-only source: HTML ingest arrives with the blogs milestone (M3)",
+        "duration_ms": 1
+      },
+      {
+        "id": "olofsimren-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 14,
+          "removed": 0
+        },
+        "note": "14 posts via WordPress REST",
+        "duration_ms": 990
+      },
+      {
+        "id": "mohana-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 25,
+          "removed": 0
+        },
+        "note": "25 posts via feed",
+        "duration_ms": 387
+      },
+      {
+        "id": "duiliotacconi-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 21,
+          "removed": 0
+        },
+        "note": "21 posts via WordPress REST",
+        "duration_ms": 328
+      },
+      {
+        "id": "thinkaboutit-be",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 74,
+          "removed": 0
+        },
+        "note": "74 posts via WordPress REST",
+        "duration_ms": 347
+      },
+      {
+        "id": "thatnavguy-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 65,
+          "removed": 0
+        },
+        "note": "65 posts via feed",
+        "duration_ms": 203
+      },
+      {
+        "id": "dvlprlife-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 20,
+          "removed": 0
+        },
+        "note": "20 posts via feed",
+        "duration_ms": 308
+      },
+      {
+        "id": "tine-staric-net",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 9,
+          "removed": 0
+        },
+        "note": "9 posts via feed",
+        "duration_ms": 311
+      },
+      {
+        "id": "aardvarklabs-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 83,
+          "removed": 0
+        },
+        "note": "83 posts via WordPress REST",
+        "duration_ms": 495
+      },
+      {
+        "id": "vondervoort-be",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 6,
+          "removed": 0
+        },
+        "note": "6 posts via WordPress REST",
+        "duration_ms": 1264
+      },
+      {
+        "id": "thedynamicsexplorer-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 17,
+          "removed": 0
+        },
+        "note": "17 posts via WordPress REST",
+        "duration_ms": 394
+      },
+      {
+        "id": "vld-bc-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "deferred": true,
+        "note": "scrape-only source: HTML ingest arrives with the blogs milestone (M3)",
+        "duration_ms": 0
+      },
+      {
+        "id": "miljan-rs",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 7,
+          "removed": 0
+        },
+        "note": "7 posts via feed",
+        "duration_ms": 267
+      },
+      {
+        "id": "sshadows-dk",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 13,
+          "removed": 0
+        },
+        "note": "13 posts via feed",
+        "duration_ms": 209
+      },
+      {
+        "id": "vjeko-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 22,
+          "removed": 0
+        },
+        "note": "22 posts via feed",
+        "duration_ms": 196
+      },
+      {
+        "id": "nataliekarolak-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 posts via WordPress REST",
+        "duration_ms": 317
+      },
+      {
+        "id": "yzhums-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 381,
+          "removed": 0
+        },
+        "note": "382 posts via WordPress REST",
+        "duration_ms": 6590
+      },
+      {
+        "id": "jeremyvyska-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 13,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "note": "13 posts via feed (REST failed: HTTP 404 for https://jeremyvyska.com/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate_g)",
+        "duration_ms": 442
+      },
+      {
+        "id": "wingate365-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 17,
+          "removed": 0
+        },
+        "note": "17 posts via feed",
+        "duration_ms": 276
+      },
+      {
+        "id": "bccaptain-com-au",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 7,
+          "removed": 0
+        },
+        "note": "7 posts via feed",
+        "duration_ms": 258
+      },
+      {
+        "id": "wingate-combined",
+        "kind": "discovery",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "suggestions": [
+          {
+            "host": "abccgroup.com",
+            "count": 5,
+            "sample_title": "QuickBooks Enterprise Alternatives: 8 Signs You've Outgrown It and the ERP Options That Come Next",
+            "sample_url": "https://www.abccgroup.com/post/quickbooks-enterprise-alternatives"
+          },
+          {
+            "host": "javiarmesto.substack.com",
+            "count": 4,
+            "sample_title": "ALDC 6.0 da el paso a la factoría de desarrollo AL",
+            "sample_url": "https://javiarmesto.substack.com/p/aldc-60-da-el-paso-a-la-factoria"
+          },
+          {
+            "host": "techspheredynamics.com",
+            "count": 3,
+            "sample_title": "ALDC 6.0 brings a local development factory to Business Central",
+            "sample_url": "https://techspheredynamics.com/2026/12/14/aldc-6-local-al-development-factory-business-central/"
+          },
+          {
+            "host": "theworkbench.blog",
+            "count": 3,
+            "sample_title": "Copilot Studio | Memory Went GA, and Off Does Not Mean Deleted",
+            "sample_url": "http://www.theworkbench.blog/2026/12/copilot-studio-memory-went-ga-and-off.html"
+          },
+          {
+            "host": "hougaard.com",
+            "count": 2,
+            "sample_title": "Running Business Central with 400+ Apps Installed!",
+            "sample_url": "https://www.hougaard.com/running-business-central-with-400-apps-installed/"
+          },
+          {
+            "host": "linkedin.com",
+            "count": 2,
+            "sample_title": "Before Your AL Extension Calls AI, Check the Copilot Quota",
+            "sample_url": "https://www.linkedin.com/pulse/before-your-al-extension-calls-ai-check-copilot-quota-ammolh-saallvi-qwzof"
+          },
+          {
+            "host": "bcforfinance.com",
+            "count": 1,
+            "sample_title": "BC Financial Reports in action: a real IFRS 18 use case from D365PPUG London",
+            "sample_url": "https://bcforfinance.com/post/bc-financial-reports-in-action-a-real-ifrs-18-use-case-from-d365ppug-london"
+          },
+          {
+            "host": "cynthiapriebe.com",
+            "count": 1,
+            "sample_title": "1099s in Business Central: Getting 2026 Year-End Right",
+            "sample_url": "https://cynthiapriebe.com/1099s-in-business-central-getting-2026-year-end-right/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=1099s-in-business-central-getting-2026-year-end-right"
+          },
+          {
+            "host": "lubenheimer.com",
+            "count": 1,
+            "sample_title": "Microsoft Copilot Replaces Chat in Business Central v29 — A One-Way Door That Still Says Preview",
+            "sample_url": "https://lubenheimer.com/business-central-v29-microsoft-copilot-replaces-chat/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=business-central-v29-microsoft-copilot-replaces-chat"
+          },
+          {
+            "host": "oussamasabbouh.com",
+            "count": 1,
+            "sample_title": "AI in Business Central: Copilot, Agents & Architecture",
+            "sample_url": "https://oussamasabbouh.com/2026/12/04/business-central-ai-agents-complete-guide/"
+          },
+          {
+            "host": "smarterd365.com",
+            "count": 1,
+            "sample_title": "Is an all-in-one system just a bigger bill?",
+            "sample_url": "https://www.smarterd365.com/blog/is-an-all-in-one-system-just-a-bigger-bill"
+          },
+          {
+            "host": "ssosic.com",
+            "count": 1,
+            "sample_title": "AL Without VS Code: altool, Test Runs, Coverage and the AL Language Server",
+            "sample_url": "https://ssosic.com/development/al-without-vs-code-altool-test-runs-coverage-and-the-al-language-server/"
+          },
+          {
+            "host": "tobiasfenster.io",
+            "count": 1,
+            "sample_title": "Michael Irwin - What's new with Docker",
+            "sample_url": "https://tobiasfenster.io"
+          }
+        ],
+        "note": "50 digest entries, 13 unregistered hosts",
+        "duration_ms": 1006
+      }
+    ],
+    "totals": {
+      "sources": 53,
+      "failed": 0,
+      "deferred": 2,
+      "new": 56,
+      "changed": 20,
+      "updated": 0,
+      "unchanged": 10304,
+      "removed": 0
+    }
+  },
+  "plan": {
+    "quotas": {
+      "captions": 60,
+      "video_extract": 20,
+      "docs": 200,
+      "posts": 20,
+      "code_jobs": 1,
+      "hub_refresh": 30,
+      "roadmap_links": 20,
+      "topic_links": 20,
+      "learn_confirm": 40,
+      "learn_facts": 30,
+      "cautions": 20,
+      "topic_reviews": 7,
+      "coverage_reviews": 10,
+      "opus_reviews": 5,
+      "llm_calls_max": 225,
+      "preview_probes": 80,
+      "change_fetch": 60,
+      "changes": 20,
+      "change_narrative": 1,
+      "graph_jobs": 1,
+      "video_reviews": 10,
+      "post_reviews": 7,
+      "change_reviews": 7
+    },
+    "work": 71,
+    "executed": 71,
+    "skips": 0,
+    "quota_use": {
+      "unlimited": {
+        "selected": 8,
+        "available": 8,
+        "limit": null
+      },
+      "change_fetch": {
+        "selected": 42,
+        "available": 42,
+        "limit": 60
+      },
+      "posts": {
+        "selected": 20,
+        "available": 21,
+        "limit": 20
+      },
+      "code_jobs": {
+        "selected": 1,
+        "available": 4,
+        "limit": 1
+      }
+    },
+    "note": "stopped: done"
+  },
+  "llm": {
+    "calls": 342,
+    "cache_hits": 5,
+    "failures": 114,
+    "by_model": {
+      "claude-haiku-4-5-20251001": 261,
+      "claude-sonnet-5-5": 30,
+      "claude-opus-5-5": 51
+    },
+    "cost_usd": 0,
+    "tokens_by_model": {},
+    "day_cost_usd": 0,
+    "day_capped_usd": 0
+  },
+  "spend": {
+    "today_usd": 0,
+    "today_total_usd": 0,
+    "week_before_usd": 21.057668000000003,
+    "week_before_uncapped_usd": 0,
+    "night_cap_usd": 15,
+    "week_cap_usd": 80,
+    "allowance_usd": 15,
+    "binding": "night",
+    "exhausted": false
+  },
+  "items_changed": 76,
+  "errors": [
+    "localization es narrative: LLM call failed after 3 attempts (localization es narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/HixajKEd-A4: LLM call failed after 3 attempts (video/HixajKEd-A4): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/Hct_HE0KzEc: LLM call failed after 3 attempts (video/Hct_HE0KzEc): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/HYqjpyHZ84Q: LLM call failed after 3 attempts (video/HYqjpyHZ84Q): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/Hdp4KbbGpQA: LLM call failed after 3 attempts (video/Hdp4KbbGpQA): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/H_PHi8pe53w: LLM call failed after 3 attempts (video/H_PHi8pe53w): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/IAacWsvav1E: LLM call failed after 3 attempts (video/IAacWsvav1E): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/IDYhxt-8ImI: LLM call failed after 3 attempts (video/IDYhxt-8ImI): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/IIdtxatSw7A: LLM call failed after 3 attempts (video/IIdtxatSw7A): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/JI5KlMxrtoA: LLM call failed after 3 attempts (video/JI5KlMxrtoA): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/JI9OpaBx0nk: LLM call failed after 3 attempts (video/JI9OpaBx0nk): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/JKsLjwSh0SQ: LLM call failed after 3 attempts (video/JKsLjwSh0SQ): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/Jbo2DOCd7Pw: LLM call failed after 3 attempts (video/Jbo2DOCd7Pw): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/K8nFVw5M-Po: LLM call failed after 3 attempts (video/K8nFVw5M-Po): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KA1vHd1hITY: LLM call failed after 3 attempts (video/KA1vHd1hITY): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KAC_ukH-C7I: LLM call failed after 3 attempts (video/KAC_ukH-C7I): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KNy2KujjheU: LLM call failed after 3 attempts (video/KNy2KujjheU): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KN-X4gBu8nE: LLM call failed after 3 attempts (video/KN-X4gBu8nE): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KQRT25igPTk: LLM call failed after 3 attempts (video/KQRT25igPTk): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KYsrBoHVA70: LLM call failed after 3 attempts (video/KYsrBoHVA70): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "roadmap links video/KbXzMR4n4h8: LLM call failed after 3 attempts (video/KbXzMR4n4h8): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "feature/573355 coverage review: LLM call failed after 3 attempts (feature/573355 coverage review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "feature/573315 coverage review: LLM call failed after 3 attempts (feature/573315 coverage review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "feature/573338 coverage review: LLM call failed after 3 attempts (feature/573338 coverage review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "feature/573353 coverage review: LLM call failed after 3 attempts (feature/573353 coverage review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "feature/573323 coverage review: LLM call failed after 3 attempts (feature/573323 coverage review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/M0IzeLSn7qU +5: LLM call failed after 3 attempts (video/M0IzeLSn7qU +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/06vgkq2EXmA +5: LLM call failed after 3 attempts (video/06vgkq2EXmA +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/FBrZwXpOhmM +5: LLM call failed after 3 attempts (video/FBrZwXpOhmM +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/QCo-uIfPs9g +5: LLM call failed after 3 attempts (video/QCo-uIfPs9g +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/UQmuMPRlHek +5: LLM call failed after 3 attempts (video/UQmuMPRlHek +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/4HE3BBCcV84 +5: LLM call failed after 3 attempts (video/4HE3BBCcV84 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/_JkZCp64jNw +5: LLM call failed after 3 attempts (video/_JkZCp64jNw +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/e_x5QF0vXgs +5: LLM call failed after 3 attempts (video/e_x5QF0vXgs +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/ofq4OBTuPvE +5: LLM call failed after 3 attempts (video/ofq4OBTuPvE +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/qs1cg-GoDeQ +5: LLM call failed after 3 attempts (video/qs1cg-GoDeQ +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/z1H6nQCEIeY +5: LLM call failed after 3 attempts (video/z1H6nQCEIeY +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links video/lNASlydCidI +5: LLM call failed after 3 attempts (video/lNASlydCidI +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/aardvarklabs-blog/3097 +5: LLM call failed after 3 attempts (post/aardvarklabs-blog/3097 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/bertverbeek-nl/1290 +5: LLM call failed after 3 attempts (post/bertverbeek-nl/1290 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/demiliani-com/17741 +5: LLM call failed after 3 attempts (post/demiliani-com/17741 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/thinkaboutit-be/8400 +5: LLM call failed after 3 attempts (post/thinkaboutit-be/8400 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/ +5: LLM call failed after 3 attempts (post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/ +5): claude error (success): You've hit your session limit · resets 4:50am (E",
+    "topic links post/yzhums-com/65721 +5: LLM call failed after 3 attempts (post/yzhums-com/65721 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/yzhums-com/68484 +5: LLM call failed after 3 attempts (post/yzhums-com/68484 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic links post/yzhums-com/72069 +5: LLM call failed after 3 attempts (post/yzhums-com/72069 +5): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "learn confirm change/bcapps/11021 +7: LLM call failed after 3 attempts (change/bcapps/11021 +7): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "learn confirm change/bcapps/11664 +7: LLM call failed after 3 attempts (change/bcapps/11664 +7): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "learn confirm change/bcapps/11260 +7: LLM call failed after 3 attempts (change/bcapps/11260 +7): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "learn confirm change/bcapps/11593 +7: LLM call failed after 3 attempts (change/bcapps/11593 +7): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "learn confirm change/bcapps/10829 +7: LLM call failed after 3 attempts (change/bcapps/10829 +7): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al topic review: LLM call failed after 3 attempts (topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al topic review): claude error (success): You've hit your session limit · res",
+    "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al topic review: LLM call failed after 3 attempts (topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al topic review): claude error (success): You've hit your session limit · res",
+    "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages topic review: LLM call failed after 3 attempts (topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages topic review): claude error (success): You've hit your session limit · r",
+    "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages topic review: LLM call failed after 3 attempts (topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages topic review): claude error (success): You've hit your session limit · r",
+    "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al topic review: LLM call failed after 3 attempts (topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al topic review): claude error (success): You've hit your session limit · res",
+    "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler topic review: LLM call failed after 3 attempts (topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler topic review): claude error (success): You've hit your session limit · ",
+    "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures topic review: LLM call failed after 3 attempts (topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures topic review): claude error (success): You've hit your session li",
+    "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages: LLM call failed after 3 attempts (topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages narrative): claude error (success): You've hit your sessi",
+    "topic/dev-itpro/administration/entitlements-and-permissions: LLM call failed after 3 attempts (topic/dev-itpro/administration/entitlements-and-permissions narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/implement-business-central-online/prepare-business-central: LLM call failed after 3 attempts (topic/dev-itpro/implement-business-central-online/prepare-business-central narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/B",
+    "topic/business-central/copilot-and-agent-capabilities: LLM call failed after 3 attempts (topic/business-central/copilot-and-agent-capabilities narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/development: LLM call failed after 3 attempts (topic/dev-itpro/development narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/business-central-on-premises: LLM call failed after 3 attempts (topic/dev-itpro/business-central-on-premises narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/what-s-new-and-planned: LLM call failed after 3 attempts (topic/dev-itpro/what-s-new-and-planned narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/business-central/business-functionality: LLM call failed after 3 attempts (topic/business-central/business-functionality narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/implement-business-central-online: LLM call failed after 3 attempts (topic/dev-itpro/implement-business-central-online narrative): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics review: LLM call failed after 3 attempts (topic/business-central/business-functionality/fixed-assets/fixed-assets-analytics review): claude error (success): You've hit your session limit · resets 4:50am (Euro",
+    "topic/dev-itpro/business-central-on-premises/administration review: LLM call failed after 3 attempts (topic/dev-itpro/business-central-on-premises/administration review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/business-central-on-premises/deployment review: LLM call failed after 3 attempts (topic/dev-itpro/business-central-on-premises/deployment review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/get-started/develop review: LLM call failed after 3 attempts (topic/dev-itpro/get-started/develop review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "topic/dev-itpro/development/extension-lifecycle review: LLM call failed after 3 attempts (topic/dev-itpro/development/extension-lifecycle review): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/demiliani-com/17795 extracted: LLM call failed after 3 attempts (blog/demiliani-com/17795): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/compliance-denmark.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/yzhums-com/77891 extracted: LLM call failed after 3 attempts (blog/yzhums-com/77891): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/14484 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14484): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-bc-plugin-for-cowork.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15401 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15401): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12703 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12703): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center extracted: LLM call failed after 3 attempts (blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/gerardorenteria-blog/1968 fetched: The operation was aborted due to timeout",
+    "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-business-skills.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-edit-with-copilot.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15300 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15300): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/gerardorenteria-blog/14079 fetched: The operation was aborted due to timeout",
+    "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-environments.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/gerardorenteria-blog/13744 extracted: LLM call failed after 3 attempts (blog/gerardorenteria-blog/13744): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/14658 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14658): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "docs/learn-smb-docs/business-central/admin-set-up-data-sync.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/gerardorenteria-blog/14469 extracted: LLM call failed after 3 attempts (blog/gerardorenteria-blog/14469): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15109 fetched: The operation was aborted due to timeout",
+    "blog/gerardorenteria-blog/1940 fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/14935 fetched: fetch failed",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/ fetched: The operation was aborted due to timeout",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/ fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/14852 fetched: fetch failed",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15197 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15197): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/11028 extracted: LLM call failed after 3 attempts (change/bcapps-prs/11028): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/10076 extracted: LLM call failed after 3 attempts (change/bcapps-prs/10076): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/14711 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14711): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/8643 extracted: LLM call failed after 3 attempts (change/bcapps-prs/8643): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15158 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15158): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12634 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12634): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12632 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12632): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12635 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12635): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/14855 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14855): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12651 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12651): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12926 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12926): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15013 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15013): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/12620 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12620): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "change/bcapps-prs/15002 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15002): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+    "content: apps/recommendedapps.md: links.topics names topic/dev-itpro/administration/onboard-your-customers, which has no page",
+    "content: apps/recommendedapps.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: apps/recommendedapps.md: broken link ../topics/dev-itpro/administration/onboard-your-customers.md",
+    "content: apps/recommendedapps.md: broken link ../topics/dev-itpro/administration/prepare-business-central.md",
+    "content: objects/page/1340.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/1480.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/1799.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/1800.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/1807.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/4750.md: links.topics names topic/dev-itpro/administration/onboard-your-customers, which has no page",
+    "content: objects/page/4750.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/4751.md: links.topics names topic/dev-itpro/administration/onboard-your-customers, which has no page",
+    "content: objects/page/4751.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/8610.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/8613.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/8614.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/8615.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/8620.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/page/8632.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page",
+    "content: objects/table/1480.md: links.topics names topic/dev-itpro/administration/prepare-business-central, which has no page"
+  ],
+  "captions_retried": 0,
+  "checkpoints": 2,
+  "execution": {
+    "stop_reason": "done",
+    "deadline": "2026-12-16T05:35:00.000Z",
+    "items_touched": 71,
+    "stages_run": {
+      "docs:fetched": 8,
+      "blog:fetched": 15,
+      "change:fetched": 39,
+      "code:fetched": 1,
+      "code:extracted": 1,
+      "code:linked": 1,
+      "code:published": 1
+    },
+    "advanced": 62,
+    "skipped": 4,
+    "failed_attempts": 50,
+    "failed_final": 0,
+    "no_handler": 0,
+    "held": 0,
+    "parked": 6,
+    "quota_charged": {
+      "posts": 20,
+      "change_fetch": 42,
+      "code_jobs": 1,
+      "docs": 7,
+      "changes": 20,
+      "graph_jobs": 1
+    },
+    "regards": [
+      {
+        "at_calls": 27,
+        "decision": "reduced",
+        "status": "unavailable:not_configured"
+      },
+      {
+        "at_calls": 53,
+        "decision": "reduced",
+        "status": "unavailable:not_configured"
+      },
+      {
+        "at_calls": 84,
+        "decision": "reduced",
+        "status": "unavailable:not_configured"
+      },
+      {
+        "at_calls": 114,
+        "decision": "reduced",
+        "status": "unavailable:not_configured"
+      }
+    ],
+    "errors": [
+      "blog/demiliani-com/17795 extracted: LLM call failed after 3 attempts (blog/demiliani-com/17795): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/compliance-denmark.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/yzhums-com/77891 extracted: LLM call failed after 3 attempts (blog/yzhums-com/77891): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/14484 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14484): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-bc-plugin-for-cowork.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15401 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15401): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12703 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12703): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center extracted: LLM call failed after 3 attempts (blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/gerardorenteria-blog/1968 fetched: The operation was aborted due to timeout",
+      "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-business-skills.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-edit-with-copilot.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15300 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15300): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/gerardorenteria-blog/14079 fetched: The operation was aborted due to timeout",
+      "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-environments.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/gerardorenteria-blog/13744 extracted: LLM call failed after 3 attempts (blog/gerardorenteria-blog/13744): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/14658 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14658): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "docs/learn-smb-docs/business-central/admin-set-up-data-sync.md extracted: LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/gerardorenteria-blog/14469 extracted: LLM call failed after 3 attempts (blog/gerardorenteria-blog/14469): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15109 fetched: The operation was aborted due to timeout",
+      "blog/gerardorenteria-blog/1940 fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/14935 fetched: fetch failed",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/ fetched: The operation was aborted due to timeout",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/ fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/14852 fetched: fetch failed",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15197 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15197): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/11028 extracted: LLM call failed after 3 attempts (change/bcapps-prs/11028): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/10076 extracted: LLM call failed after 3 attempts (change/bcapps-prs/10076): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/14711 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14711): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/8643 extracted: LLM call failed after 3 attempts (change/bcapps-prs/8643): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15158 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15158): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12634 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12634): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/ extracted: LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12632 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12632): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12635 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12635): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/14855 extracted: LLM call failed after 3 attempts (change/bcapps-prs/14855): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12651 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12651): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12926 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12926): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15013 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15013): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/12620 extracted: LLM call failed after 3 attempts (change/bcapps-prs/12620): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+      "change/bcapps-prs/15002 extracted: LLM call failed after 3 attempts (change/bcapps-prs/15002): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)"
+    ],
+    "parked_left": 0
+  },
+  "code": {
+    "version_diffs": 7,
+    "country_diffs": 46,
+    "timelines": 19,
+    "deprecations": 3,
+    "written": 46,
+    "relations": 3,
+    "field_docs": 3,
+    "matrix": false,
+    "docs_objects": {
+      "links": 5356,
+      "missing": 108,
+      "obsolete": 43,
+      "undocumented": 51,
+      "written": 2
+    },
+    "graph": {
+      "runs": [
+        {
+          "major": "29",
+          "written": true,
+          "edges": 15961,
+          "unresolved": 1363,
+          "ms": 2130684
+        }
+      ]
+    },
+    "narratives": {
+      "ready": 22,
+      "refreshed": 0,
+      "failed": 1,
+      "waiting": [],
+      "stopped": "done"
+    },
+    "crosslinks": {
+      "pages": 6458,
+      "rows": 11377,
+      "certain": 2880,
+      "by": {
+        "code": 5953,
+        "override": 33,
+        "model": 5391
+      },
+      "learn_pages": 1909,
+      "written": true,
+      "errors": []
+    },
+    "cautions": {
+      "items": 790,
+      "cautions": 1782,
+      "objects": 67,
+      "attached": 92,
+      "written": false
+    },
+    "pages": {
+      "objects": 25972,
+      "written": 25777,
+      "removed": 0,
+      "localizations": 22,
+      "own_objects": 9232
+    },
+    "related": {
+      "pages": 10988,
+      "rows": 38442,
+      "by_rank": {
+        "1": 990,
+        "2": 67,
+        "3": 20364,
+        "4": 1903,
+        "5": 7695,
+        "6": 7283,
+        "7": 140
+      },
+      "written": true
+    },
+    "apps": {
+      "apps": 98,
+      "written": 2,
+      "removed": 0
+    }
+  },
+  "narrative_reviews": {
+    "localization": {
+      "candidates": 0,
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0,
+      "stopped": "done"
+    },
+    "digest": {
+      "candidates": 0,
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0,
+      "stopped": "done"
+    }
+  },
+  "changes": {
+    "fetched": 39,
+    "skipped_non_code": 4,
+    "held": 3,
+    "pages": 1823,
+    "relinked": 38,
+    "rerendered": 87,
+    "api_calls": 107,
+    "narrated": 0
+  },
+  "previews": {
+    "probed": 6,
+    "refreshed": 6,
+    "failed": 0,
+    "rerendered": 6,
+    "flipped": [],
+    "channels": 0
+  },
+  "roadmap_links": {
+    "units": 4012,
+    "stale": 1476,
+    "calls": 20,
+    "matched": 0,
+    "rejected": 0,
+    "related": 0,
+    "failed": 20,
+    "cost_usd": 0,
+    "rejections": [],
+    "stopped": "quota",
+    "classified": 0,
+    "unclassified": 0,
+    "pages": 772,
+    "review": {
+      "candidates": 24,
+      "reviewed": 5,
+      "kept": 32,
+      "dropped": 87,
+      "failed": 5,
+      "cost_usd": 0,
+      "stopped": "quota"
+    }
+  },
+  "topic_links": {
+    "units": 3631,
+    "stale": 1244,
+    "calls": 20,
+    "matched": 0,
+    "rejected": 0,
+    "failed": 20,
+    "cost_usd": 0,
+    "rejections": [],
+    "second": {
+      "due": 14,
+      "called": 0,
+      "matched": 0
+    },
+    "stopped": "quota"
+  },
+  "cautions": {
+    "due": 0,
+    "posts": 0,
+    "calls": 0,
+    "cautions": 0,
+    "failed": 0,
+    "cost_usd": 0,
+    "stopped": "done"
+  },
+  "learn_confirm": {
+    "units": 5400,
+    "stale": 1400,
+    "called": 40,
+    "calls": 5,
+    "picks": 0,
+    "rejected": 0,
+    "failed": 5,
+    "cost_usd": 0,
+    "rejections": [],
+    "stopped": "quota"
+  },
+  "topic_reviews": {
+    "candidates": 185,
+    "calls": 7,
+    "reviewed": 0,
+    "kept": 0,
+    "dropped": 0,
+    "failed": 7,
+    "cost_usd": 0,
+    "stopped": "quota"
+  },
+  "reviews": {
+    "video": {
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0
+    },
+    "post": {
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0,
+      "candidates": 0,
+      "failed": 0,
+      "reset": 0,
+      "rerendered": 0,
+      "stopped": "done"
+    },
+    "change": {
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0,
+      "candidates": 0,
+      "failed": 0,
+      "reset": 0,
+      "rerendered": 0,
+      "stopped": "done"
+    }
+  },
+  "guidelines": {
+    "rerendered": 0,
+    "pages": 609
+  },
+  "learn_facts": {
+    "due": 0,
+    "pages": 0,
+    "calls": 0,
+    "facts": 0,
+    "dropped": 0,
+    "failed": 0,
+    "cost_usd": 0,
+    "stopped": "done"
+  },
+  "hubs": {
+    "topics": 608,
+    "narrated": 557,
+    "refreshed": 0,
+    "failed": 9,
+    "backlog": 0,
+    "stopped": "done",
+    "reviewed": 0,
+    "review_fixed": 0,
+    "review_rejected": 0,
+    "review_backlog": 112
+  },
+  "learn_identifiers": {
+    "items": 0,
+    "filled": 0,
+    "prefetched": 0,
+    "missing": 0,
+    "ms": 1088,
+    "rule": 2
+  },
+  "content": {
+    "pages": 31226,
+    "errors": 29
+  },
+  "leak": {
+    "vault": "scanned",
+    "raw_docs": 1312,
+    "files_scanned": 37462,
+    "findings": 0,
+    "blocked": false
+  }
+}

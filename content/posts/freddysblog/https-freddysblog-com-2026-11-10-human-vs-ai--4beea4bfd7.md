@@ -21,7 +21,7 @@ review:
   at: "2026-11-15T00:47:29.654Z"
   flags: []
 generated:
-  at: "2026-11-15T00:17:15.357Z"
+  at: "2026-12-16T00:14:19.473Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -66,7 +66,7 @@ preview:
   image_h: null
   site_name: Freddys blog
   favicon: https://freddysblog.com/assets/images/site/favicon.png
-  probed_at: "2026-11-15T00:42:41.587Z"
+  probed_at: "2026-12-16T01:00:38.450Z"
 ---
 
 # “Human” vs. AI

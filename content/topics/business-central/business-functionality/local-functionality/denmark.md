@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:42.712Z"
   flags: []
 generated:
-  at: "2026-11-26T01:05:31.204Z"
+  at: "2026-12-16T01:07:55.971Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -41,7 +41,7 @@ evidence:
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export
-    title: Export the SAF-T audit file format in Denmark
+    title: Export files in the SAF-T audit file format in Denmark
     date: "2026-10-08"
     commit: null
     t: null

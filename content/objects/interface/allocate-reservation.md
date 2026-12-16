@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:50:52.796Z"
+  at: "2026-12-16T00:57:08.049Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4deb3de0e3c68bb694fc4783fac124710b4bac2be0cb74ab0550000d1241a20d
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/W1/BaseApp/Inventory/Tracking/AllocateReservation.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Layers/W1/BaseApp/Inventory/Tracking/AllocateReservation.Interface.al
     title: src/Layers/W1/BaseApp/Inventory/Tracking/AllocateReservation.Interface.al (releases/29.x)
     date: null
-    commit: 123083d9467cd52f0997c45ac9b7188ff8f5ba88
+    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Allocate Reservation" in Base Application (Microsoft.Inventory.Tracking). 4 public procedures. Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Inventory.Tracking · BC23-30 · [source at 123083d9](https://github.com/microsoft/BCApps/blob/123083d9467cd52f0997c45ac9b7188ff8f5ba88/src/Layers/W1/BaseApp/Inventory/Tracking/AllocateReservation.Interface.al) · facts from BC29
+Base Application · Microsoft.Inventory.Tracking · BC23-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Layers/W1/BaseApp/Inventory/Tracking/AllocateReservation.Interface.al) · facts from BC29
 
 ## Procedures
 
