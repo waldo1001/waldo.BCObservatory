@@ -21,7 +21,7 @@
     }
   },
   "input_hash": "f8057795a0c6b0b5ebf7f634414a69f15f4df8c3:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15013,
@@ -38,7 +38,7 @@
     "community_contribution": false,
     "title_key": "deliverable 660642 handle receipt number required vs no receipt"
   },
-  "last_error": null,
-  "retry_after": null,
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/15013): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:44.567Z",
   "output_hash": "bd8f61e128e8e6d6ed74c356eb623f11391e066942c22e2b929ec253a566e456"
 }

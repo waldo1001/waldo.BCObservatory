@@ -6,14 +6,22 @@
   "title": "[master]Prevent Non-Inventory Purchase Lines from Reserving against Unrelated Production Components",
   "url": "https://github.com/microsoft/BCApps/pull/15124",
   "published_at": "2026-12-14T10:37:29Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:45.888Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "ebf2d9cb8cf2ce3b897cf0db94dfd20bae375335:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15124,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "master prevent non inventory purchase lines from reserving against unrelated production components"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-15T02:20:23.392Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2f4d3074be679c1b716c41c8715c929a7f033479b2bc16251c0f135a417b3207"
 }

@@ -21,7 +21,7 @@
     }
   },
   "input_hash": "354a2e3de78406cb18202fdbf11e9e409620046c:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15002,
@@ -37,7 +37,7 @@
     "community_contribution": false,
     "title_key": "multiple shipment dates consolidated into one invoice e document result in the same date used for all lines in e document log files for xrechnung and zugferd in the german version"
   },
-  "last_error": null,
-  "retry_after": null,
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/15002): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:48.050Z",
   "output_hash": "b3072e2daa8e444aea5a82cb3ed5d51d2e653c722f15e05bb542f4434a341352"
 }

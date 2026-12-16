@@ -21,7 +21,7 @@
     }
   },
   "input_hash": "68bdda93261b1f1dddca9c6ac1b857dc42f59c6f:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 12620,
@@ -38,7 +38,7 @@
     "community_contribution": false,
     "title_key": "migrate soap web service request mgt off dotnet http getwebresponse getwebresponseerror callers"
   },
-  "last_error": null,
-  "retry_after": null,
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12620): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:48.021Z",
   "output_hash": "8d5e135a618002d5f46a8a75e1d73d52378c493db2bc96e79eaa96a3241194d5"
 }

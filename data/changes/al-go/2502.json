@@ -1,0 +1,82 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 2502,
+  "repo": "microsoft/AL-Go",
+  "source": "al-go-prs",
+  "url": "https://github.com/microsoft/AL-Go/pull/2502",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-14T12:05:45Z",
+  "merge_commit_sha": "c82a86024ccc1d02b3b847b2a54530d32d14ea33",
+  "author": "aholstrup1",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Normalize warning paths using per-build repository roots",
+  "body_hash": "ee064336396a073fc14c4a18e53c680ce2809591c3873cc1d5a5f0a0be35fed5",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "Actions/.Modules/CheckForWarningsUtils.psm1",
+      "status": "modified",
+      "additions": 53,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "Actions/.Modules/CompileFromWorkspace.psm1",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "RELEASENOTES.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "Tests/CheckForWarningsUtils.Test.ps1",
+      "status": "modified",
+      "additions": 92,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "Tests/CompileFromWorkspace.Test.ps1",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 151,
+    "deletions": 8,
+    "al": 2
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "Actions/.Modules/CheckForWarningsUtils.psm1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "Actions/.Modules/CompileFromWorkspace.psm1",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

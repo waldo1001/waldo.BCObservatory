@@ -1,0 +1,72 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15320,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15320",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-15T10:38:38Z",
+  "merge_commit_sha": "6285064d2b8bc9d92d87ca1a4f48794c32143b4b",
+  "author": "DhavalMore88",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: SCM"
+  ],
+  "community_contribution": true,
+  "title": "[29.x]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
+  "body_hash": "1281b4abf75c939dc2fc8565c2ba36658f2012804cff9f295217fa40e9913ac6",
+  "fixes_issues": [],
+  "work_items": [
+    664864
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Journal/CalculateInventoryValue.Report.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Costing/SCMCETAFCostingRevaluation.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 62,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "cb915c85a53ebd68574fea523c9b30919d55f24b",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Journal/CalculateInventoryValue.Report.al",
+        "status": "modified",
+        "key": "report/5899",
+        "type": "report",
+        "id": 5899,
+        "name": "Calculate Inventory Value",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/5899"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

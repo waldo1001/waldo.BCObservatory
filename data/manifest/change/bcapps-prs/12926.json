@@ -21,7 +21,7 @@
     }
   },
   "input_hash": "8dfcb6eebeb0ed7c5f9bf96d4799f7c9fcce94e8:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 12926,
@@ -37,7 +37,7 @@
     "community_contribution": false,
     "title_key": "re land native httpclient for ocr service mgt and obsolete http web request mgt"
   },
-  "last_error": null,
-  "retry_after": null,
+  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12926): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
+  "retry_after": "2026-12-16T02:20:44.197Z",
   "output_hash": "66f50858bb2ccce41539936b13b015564f8575b31d2f67fee917d03341a33489"
 }

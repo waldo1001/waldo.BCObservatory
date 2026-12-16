@@ -6,10 +6,18 @@
   "title": "[29.x]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
   "url": "https://github.com/microsoft/BCApps/pull/15320",
   "published_at": "2026-12-15T10:38:38Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-16T00:20:42.898Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "6285064d2b8bc9d92d87ca1a4f48794c32143b4b:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "unexpected behavior when backdating standard cost revaluation after production and transfers"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ad20a2fa27fb6102cca72cf43847c52c15824774b3880f243ae9639dd1e8ba4b"
 }
