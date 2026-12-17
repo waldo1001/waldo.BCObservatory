@@ -50,6 +50,9 @@ test("3. testRole: test, runner, library or support", () => {
   assert.equal(testRole(obj(al("codeunit", 3, "Runner", "Subtype = TestRunner;")), "Tests-ERM"), "runner");
   assert.equal(testRole(obj(al("codeunit", 130509, "Library - Sales")), "Application Test Library"), "library");
   assert.equal(testRole(obj(al("codeunit", 4, "Anything")), "System Application Test Library"), "library", "a codeunit of a test-library app");
+  assert.equal(testRole(obj(al("codeunit", 9, "Any Name")), "Tests-TestLibraries"), "library", "BCApps spells that app Tests-TestLibraries, with no space");
+  assert.equal(testRole(obj(al("codeunit", 10, "Any Name")), "Business Foundation Test Libraries"), "library");
+  assert.equal(testRole(obj(al("codeunit", 11, "Installer", "Subtype = Install;")), "Application Test Library"), "support", "Install and Upgrade codeunits are no library");
   assert.equal(testRole(obj(al("codeunit", 5, "Library - ERM")), "Tests-ERM"), "library", "a name that starts with Library, in any test app");
   assert.equal(testRole(obj(al("table", 6, "Library Setup")), "Application Test Library"), "support", "only codeunits are library");
   assert.equal(testRole(obj(al("table", 7, "ERM Test Setup")), "Tests-ERM"), "support");
