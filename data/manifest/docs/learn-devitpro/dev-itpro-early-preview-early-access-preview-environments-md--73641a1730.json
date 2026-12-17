@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-environments",
   "published_at": "2026-12-15T12:56:56.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,27 +19,27 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-12-12T00:17:18.988Z",
+      "at": "2026-12-17T00:12:37.482Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003122
+      "cost_usd": 0.006624
     },
     "summarized": {
-      "at": "2026-12-12T00:17:18.989Z",
+      "at": "2026-12-17T00:12:37.502Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-12-12T00:17:18.990Z",
+      "at": "2026-12-17T00:12:37.504Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-12-12T00:17:18.991Z",
+      "at": "2026-12-17T00:12:37.505Z",
       "page": false
     }
   },
   "input_hash": "bb5fb6b84af27f1c7224d5d80b11ae99e981799f",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
@@ -54,7 +54,7 @@
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:17:38.262Z",
-  "output_hash": "bb5fb6b84af27f1c7224d5d80b11ae99e981799f"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e5015a3421daf78eb42fdd6dd9ba003848936b9ac6b7533fcdce8262a54dbcb0"
 }

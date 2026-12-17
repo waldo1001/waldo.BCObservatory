@@ -7,15 +7,15 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
   "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:19:47.803Z",
-      "blob": "9ae35b2b13cd39eebed2ca63ba9819a74ff2da34",
-      "words": 1575,
+      "at": "2026-12-17T00:13:05.253Z",
+      "blob": "8a8b4d48e0a54cdf4ddd4cc76cd57773f4ee1c02",
+      "words": 653,
       "forms": 2
     },
     "extracted": {
@@ -44,9 +44,9 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/migrate-gp-overview.md",
-    "description": "Understand how Dynamics GP cloud migration works, from assessment and setup through data replication, transformation, validation, and going live online.",
-    "ms_date": "2026-11-17",
-    "ms_topic": "upgrade-and-migration-article",
+    "description": "Plan your Dynamics GP migration to Business Central online. Explore the migration roadmap, supported data, readiness checks, and links to detailed guidance.",
+    "ms_date": "2026-12-15",
+    "ms_topic": "overview",
     "search_form": [
       {
         "raw": "2502",
@@ -64,11 +64,11 @@
       "edge"
     ],
     "ai_usage": "ai-assisted",
-    "words": 1575,
+    "words": 653,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "967385dbf14b12a6c43ee8df327639b2b7082f7751b1a0ecd25b64340a66f8df"
+  "output_hash": "8a8b4d48e0a54cdf4ddd4cc76cd57773f4ee1c02"
 }

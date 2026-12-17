@@ -2,17 +2,21 @@
   "item_id": "docs/learn-smb-docs/business-central/admin-set-up-data-sync.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/admin-set-up-data-sync",
   "title": "Set up companies to synchronize master data",
-  "blob": "6b0362c50150cef9ff84d23383c5427011afd8af",
-  "summary": "Master data synchronization setup enables subsidiaries to pull customer, vendor, item, and employee data from a source company to avoid manual entry in multiple companies.",
+  "blob": "b79001634668ca3cc2198c31ef7fd41ad14baac2",
+  "summary": "Set up master data synchronization between Business Central companies to pull data from a source company to subsidiary companies. Covers same-environment and cross-environment scenarios, table/field configuration, and initial synchronization.",
   "systems": [
     "administration",
+    "platform",
     "integration"
   ],
   "topics": [
     "master data",
     "synchronization",
+    "data management",
     "subsidiaries",
-    "data management"
+    "cross-environment",
+    "job queues",
+    "coupling"
   ],
   "objects": [
     {
@@ -28,17 +32,39 @@
       "name": "Master Data Initial Synchronization"
     },
     {
-      "type": "codeunit",
-      "name": "MDM Cross-Env Change Detector"
+      "type": "page",
+      "name": "Microsoft Entra Applications"
+    },
+    {
+      "type": "page",
+      "name": "Privacy Notices"
+    },
+    {
+      "type": "page",
+      "name": "View - Integration Synchronization Jobs"
+    },
+    {
+      "type": "page",
+      "name": "Cross-Environment Connection Setup"
+    },
+    {
+      "type": "page",
+      "name": "Select Coupling Criteria"
+    },
+    {
+      "type": "page",
+      "name": "Permission Sets"
     }
   ],
   "features": [
     "uni-directional synchronization",
-    "same-environment synchronization",
-    "cross-environment synchronization",
+    "pull model data sync",
+    "job queue entry automation",
     "match-based coupling",
     "table filtering",
-    "job queue integration"
+    "field-level control",
+    "cross-environment setup",
+    "certificate and secret authentication"
   ],
   "versions": [],
   "parts": 1,
@@ -47,8 +73,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003757,
-      "pages_in_call": 8
+      "cost_usd": 0.015826,
+      "pages_in_call": 1
     }
   ]
 }

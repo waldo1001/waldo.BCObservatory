@@ -7,7 +7,7 @@
   "url": "https://thinkaboutit.be/2026/12/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-2/",
   "published_at": "2026-12-16T09:57:37.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -16,6 +16,24 @@
       "at": "2026-12-17T00:12:05.825Z",
       "path": "vault:posts/thinkaboutit-be/8456.md",
       "words": 302
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:37.353Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.007312
+    },
+    "summarized": {
+      "at": "2026-12-17T00:12:37.359Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:37.360Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:37.415Z",
+      "path": "content/posts/thinkaboutit-be/8456.md"
     }
   },
   "input_hash": "2026-12-16T09:57:37.000Z",
@@ -23,5 +41,5 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "abfff5d95ac39b0f9a1a829dc622947c511d17ac82576281978bd9e0ce4684f8"
+  "output_hash": "95bf0f4c03892fafcebefeeebb41ccd9df9d8539b159b83e6fd963a7b13b69b7"
 }

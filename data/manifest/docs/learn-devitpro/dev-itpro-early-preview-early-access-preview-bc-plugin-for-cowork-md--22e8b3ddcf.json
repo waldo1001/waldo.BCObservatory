@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-bc-plugin-for-cowork",
   "published_at": "2026-12-15T12:56:56.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -17,10 +17,29 @@
       "blob": "ba9e1587ea241e0b9f1ce9beda528edb1b7ed760",
       "words": 1558,
       "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:37.479Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 2,
+      "cost_usd": 0.006624
+    },
+    "summarized": {
+      "at": "2026-12-17T00:12:37.493Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:37.494Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:37.495Z",
+      "page": false
     }
   },
   "input_hash": "ba9e1587ea241e0b9f1ce9beda528edb1b7ed760",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
@@ -43,7 +62,7 @@
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:50.762Z",
-  "output_hash": "ba9e1587ea241e0b9f1ce9beda528edb1b7ed760"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "86d1704935de458558a4428f31ca4be4dd8365adf94b9b00c419b81f43d4d582"
 }

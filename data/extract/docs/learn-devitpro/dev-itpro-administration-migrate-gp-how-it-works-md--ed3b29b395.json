@@ -1,0 +1,39 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-gp-how-it-works.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-how-it-works",
+  "title": "How Dynamics GP Cloud Migration Works",
+  "blob": "be592c7d22961ffbfa121bbf48d559ab4476d58d",
+  "summary": "How Dynamics GP cloud migration works through data replication and transformation using Azure Data Factory components to migrate on-premises SQL Server data to Business Central online.",
+  "systems": [
+    "integration",
+    "administration"
+  ],
+  "topics": [
+    "cloud migration",
+    "dynamics gp",
+    "data replication",
+    "azure data factory",
+    "integration runtime",
+    "data transformation"
+  ],
+  "objects": [],
+  "features": [
+    "cloud migration components",
+    "data replication",
+    "data transformation",
+    "integration runtime",
+    "azure data factory pipelines",
+    "on-premises to cloud migration"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.003209,
+      "pages_in_call": 1
+    }
+  ]
+}

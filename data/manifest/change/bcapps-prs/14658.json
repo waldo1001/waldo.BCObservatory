@@ -6,7 +6,7 @@
   "title": "Preserve purchase order VAT group in Get Order Lines",
   "url": "https://github.com/microsoft/BCApps/pull/14658",
   "published_at": "2026-12-15T19:10:11Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -25,6 +25,16 @@
       "kind": "fix",
       "behavior": true,
       "cost_usd": 0.003351
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:34.981Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:34.987Z",
+      "path": "content/changes/bcapps/14658.md"
     }
   },
   "input_hash": "b8a3919e22ff3fa9520afe707157512438a42014:c1",
@@ -46,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5a437a6375a699c85db16c4deee8244f9ba4a2cd5f6533db24ef4f6d5b84df15"
+  "output_hash": "1f5161a9c64eb30e27722619b895947b1ac771997304f375e51409bc9a4c91e3"
 }

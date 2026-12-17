@@ -1,0 +1,65 @@
+{
+  "item_id": "blog/yzhums-com/77891",
+  "url": "https://yzhums.com/77891/",
+  "title": "Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals",
+  "source": "yzhums-com",
+  "published_at": "2026-12-15T00:45:19.000Z",
+  "words": 352,
+  "summary": "Business Central 2026 release wave 2 (29.2) introduces approval workflow support for Fixed Asset Journals, enabling organizations to require approval before posting fixed asset transactions like acquisitions and disposals.",
+  "key_points": [
+    "Fixed Asset Journals now support approval workflows, matching capabilities available for Sales Orders, Purchase Orders and General Journals",
+    "Organizations can apply the new FA Journal Batch Approval Workflow template to control fixed asset transactions before posting",
+    "Useful for companies requiring approvals on acquisitions, depreciation adjustments and disposals",
+    "Users follow the same approval process: Send Approval Request, then approve or reject before posting",
+    "Feature was not available in BC29.1; it requires the BC29.2 update"
+  ],
+  "systems": [
+    "finance",
+    "fixed-assets"
+  ],
+  "topics": [
+    "approval workflows",
+    "fixed assets",
+    "journals",
+    "document control"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Workflows"
+    },
+    {
+      "type": "page",
+      "name": "Workflow Templates"
+    }
+  ],
+  "features": [
+    "Fixed Asset Journal approval workflows",
+    "FA Journal Batch Approval Workflow template",
+    "Approval request functionality for journals",
+    "Pre-posting transaction control"
+  ],
+  "versions": [
+    "2026 release wave 2",
+    "29.2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Organizations can use approval workflows with Fixed Asset Journals, providing additional control over fixed asset transactions before they are posted.",
+      "why_it_matters": "States the core capability and benefit of the new feature"
+    },
+    {
+      "text": "This is particularly useful when companies require approval for fixed asset transactions, such as acquisitions, depreciation adjustments, or disposals.",
+      "why_it_matters": "Identifies the key use cases where this feature provides business value"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007312,
+    "posts_in_call": 4
+  }
+}

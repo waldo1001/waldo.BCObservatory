@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12713,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12713",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T18:11:46Z",
+  "merge_commit_sha": "6ee3c281e3daf4af6afa48c66baa431c33cdfb24",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate IN layer files",
+  "body_hash": "a69c86e6e727c5ddd1fe05f7abb6cd33a52a1b0bf8d125f872b075b555642087",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 4,
+    "additions": 0,
+    "deletions": 155,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

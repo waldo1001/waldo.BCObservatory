@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/admin-set-up-data-sync",
   "published_at": "2026-12-15T12:24:11.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,27 +19,27 @@
       "forms": 10
     },
     "extracted": {
-      "at": "2026-11-18T00:21:21.013Z",
+      "at": "2026-12-17T00:12:37.483Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 4,
-      "cost_usd": 0.003757
+      "objects": 9,
+      "cost_usd": 0.015826
     },
     "summarized": {
-      "at": "2026-11-18T00:21:21.076Z",
+      "at": "2026-12-17T00:12:37.506Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-18T00:21:21.083Z",
+      "at": "2026-12-17T00:12:37.507Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-18T00:21:21.084Z",
+      "at": "2026-12-17T00:12:37.508Z",
       "page": false
     }
   },
   "input_hash": "b79001634668ca3cc2198c31ef7fd41ad14baac2",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
@@ -105,7 +105,7 @@
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:17:48.661Z",
-  "output_hash": "b79001634668ca3cc2198c31ef7fd41ad14baac2"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "df9c0bdd94908389ad138dc148d414deacc3efde61c4e6a6a204bb8fece5ab3a"
 }

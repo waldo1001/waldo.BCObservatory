@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:37.132Z"
+  at: "2026-12-17T00:12:42.341Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 828fc8c442b15e19893dbd97ce22d0917597f4d8
+  input_hash: bf3f866e3a6f748237c5f31488432f0ef9b4f7dd
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/new-price-source-must-add-candidate-and-trigger-recalculation.md
     title: "microsoft/BCQuality: A new price source needs both a calculation candidate and a recalculation trigger"
-    date: "2026-09-30"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -126,6 +126,8 @@ both calls, in the correct order, in one step.
 
 See sample: [`new-price-source-must-add-candidate-and-trigger-recalculation.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/new-price-source-must-add-candidate-and-trigger-recalculation.good.al).
 
+For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+
 ## Anti Pattern
 
 Subscribing to `OnAfterAddSources` to register a custom field as a price
@@ -180,4 +182,4 @@ Price,' and add the Location Code as a source."
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

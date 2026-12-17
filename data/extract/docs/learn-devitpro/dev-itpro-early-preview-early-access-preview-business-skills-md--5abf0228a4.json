@@ -1,54 +1,42 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-business-skills.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-business-skills",
-  "title": "Business Skills in Business Central (Preview)",
-  "blob": "58dcc3ed2c9c5ed1a98e74dfb529873a083b1c2f",
-  "summary": "Business skills are shared organizational assets stored in Business Central that guide Copilot and custom agents by describing business processes and work procedures in natural language. This early access preview allows users to create, activate, and use business skills to enhance how Copilot and agents execute tasks.",
+  "title": "Business Skills in Business Central (Early Access Preview for Partner Sandbox Environments Only)",
+  "blob": "b2e7dd2b2e53262127ea8a72c51e81ccd3ce8cb8",
+  "summary": "Business skills are reusable organizational assets stored in Business Central that guide Copilot and agents by describing business processes and work tasks in natural language to improve task execution during early access preview.",
   "systems": [
     "copilot",
-    "administration",
     "platform"
   ],
   "topics": [
     "business skills",
     "copilot",
     "agents",
-    "preview",
-    "task guidance",
-    "ai",
-    "workflow automation"
+    "early access preview",
+    "task guidance"
   ],
   "objects": [
     {
       "type": "page",
       "name": "Business skills"
-    },
-    {
-      "type": "page",
-      "name": "Copilot"
     }
   ],
   "features": [
-    "business skills creation and authoring",
-    "skill discovery and matching",
-    "Copilot integration",
+    "business skill authoring",
+    "copilot integration",
     "custom agent integration",
-    "skill activation",
-    "usage-based billing for agents",
-    "feedback submission"
+    "skill discovery",
+    "skill activation"
   ],
-  "versions": [
-    "version 30.0.59454.0",
-    "2024 release wave 2"
-  ],
+  "versions": [],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.011695,
-      "pages_in_call": 1
+      "cost_usd": 0.006624,
+      "pages_in_call": 7
     }
   ]
 }

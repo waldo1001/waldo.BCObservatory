@@ -7,7 +7,7 @@
   "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/",
   "published_at": "2026-12-15T13:45:12.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:14:46.815Z",
       "path": "vault:posts/demiliani-com/17795.md",
       "words": 3007
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:37.355Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.007312
+    },
+    "summarized": {
+      "at": "2026-12-17T00:12:37.422Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:37.425Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:37.437Z",
+      "path": "content/posts/demiliani-com/17795.md"
     }
   },
   "input_hash": "2026-12-15T14:52:00.000Z",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/demiliani-com/17795): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:11.704Z",
-  "output_hash": "00d7665c89da3a38bcd29e7db6ded3a1aac0cea25d3fe8f27a21e7d4130f0730"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "dabe705ef37fca39b7a1a40c820d09b4c1a31ecbff36545691316670eee01a62"
 }

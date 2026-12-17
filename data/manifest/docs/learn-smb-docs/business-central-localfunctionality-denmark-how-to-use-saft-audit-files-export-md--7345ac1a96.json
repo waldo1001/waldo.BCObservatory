@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
   "published_at": "2026-12-15T13:26:22.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,27 +19,27 @@
       "forms": 4
     },
     "extracted": {
-      "at": "2026-10-16T00:24:56.074Z",
+      "at": "2026-12-17T00:12:37.478Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 1,
-      "cost_usd": 0.003217
+      "objects": 3,
+      "cost_usd": 0.006624
     },
     "summarized": {
-      "at": "2026-10-16T00:24:56.075Z",
+      "at": "2026-12-17T00:12:37.490Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-16T00:24:56.076Z",
+      "at": "2026-12-17T00:12:37.491Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-16T00:24:56.077Z",
+      "at": "2026-12-17T00:12:37.492Z",
       "page": false
     }
   },
   "input_hash": "21ca3e4717affc2644e525eb1f93e670590902f3",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
@@ -81,7 +81,7 @@
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:14.964Z",
-  "output_hash": "21ca3e4717affc2644e525eb1f93e670590902f3"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "39f72b5bfea8ff460dcccf1b0604b928636acace4792a0ffb4609e2942019114"
 }

@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run",
   "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:19:05.455Z",
-      "blob": "66f7aadbd859719b6ede235fd714eeacc5d87a98",
-      "words": 510,
+      "at": "2026-12-17T00:12:41.297Z",
+      "blob": "3b0e8162bac464a0501fde343debdcea564a3fcb",
+      "words": 532,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-19T00:19:18.527Z",
+      "at": "2026-12-17T00:12:52.088Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.003644
+      "cost_usd": 0.004023
     },
     "summarized": {
-      "at": "2026-11-19T00:19:18.527Z",
+      "at": "2026-12-17T00:12:52.090Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:19:18.528Z",
+      "at": "2026-12-17T00:12:52.091Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:19:18.528Z",
+      "at": "2026-12-17T00:12:52.092Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/migrate-data-replication-run.md",
     "description": "Learn how to run and monitor cloud migration data replication from an on-premises database to Business Central online and resolve replication errors.",
-    "ms_date": "2026-11-17",
+    "ms_date": "2026-12-15",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 510,
+    "words": 532,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "87da5f1fb0f4adc0b29dd8f62d1a70b7133910d0f831eabb01560d5f98a10eeb"
+  "output_hash": "9ea6d455ffa21ce04fcccfb9f536ac0326705317d8e9e0165e1c140b798048b8"
 }

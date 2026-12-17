@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/demiliani-com/17795",
+  "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/",
+  "title": "MCP Events and the Business Central MCP server.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-15T13:45:12.000Z",
+  "words": 3007,
+  "summary": "MCP Events is a new extension to the Model Context Protocol that enables Business Central and other systems to proactively notify AI assistants of events rather than requiring assistants to repeatedly poll for changes, using external business events as the ideal implementation mechanism.",
+  "key_points": [
+    "MCP Events lets business systems push event notifications to AI assistants instead of requiring repeated polling, reducing costs and latency",
+    "Three delivery methods exist: polling (assistant asks periodically), push (system keeps connection open), and webhook (system posts to web address)",
+    "Business Central's external business events map directly to MCP Events requirements and already have catalogs, subscriptions, permissions and stable names",
+    "Events include identifiers for duplicate detection, permissions tied to tools, and digitally signed webhook messages for security",
+    "A bridge service can bridge to MCP Events today using existing Business Central external business events until native support is added"
+  ],
+  "systems": [
+    "integration",
+    "copilot",
+    "platform"
+  ],
+  "topics": [
+    "mcp protocol",
+    "ai agents",
+    "external events",
+    "webhooks",
+    "business events",
+    "integration"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "MCP Server Configuration"
+    }
+  ],
+  "features": [
+    "MCP Events protocol support",
+    "Event catalog publishing",
+    "Event subscriptions",
+    "Webhook delivery for events",
+    "External business events",
+    "Event-driven AI assistants",
+    "Digital message signing"
+  ],
+  "versions": [
+    "2026 release wave 1"
+  ],
+  "language": "en",
+  "quotes": [],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007312,
+    "posts_in_call": 4
+  }
+}

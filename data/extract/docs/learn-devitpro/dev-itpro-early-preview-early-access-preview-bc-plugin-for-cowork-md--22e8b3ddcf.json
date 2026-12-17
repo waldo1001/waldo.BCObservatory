@@ -1,0 +1,48 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-bc-plugin-for-cowork.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-bc-plugin-for-cowork",
+  "title": "Business Central plugin for Copilot Cowork (Early Access Preview for Partner Sandbox Environments Only)",
+  "blob": "ba9e1587ea241e0b9f1ce9beda528edb1b7ed760",
+  "summary": "The Business Central plugin for Copilot Cowork connects Cowork to Business Central environments, allowing users to find business data, analyze records, and complete processes using their Business Central permissions across Cowork and other Microsoft 365 services.",
+  "systems": [
+    "copilot",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "copilot cowork",
+    "plugin",
+    "mcp server",
+    "early access preview",
+    "business data"
+  ],
+  "objects": [
+    {
+      "type": "api",
+      "name": "Business Central API pages"
+    },
+    {
+      "type": "api",
+      "name": "Business Central API queries"
+    }
+  ],
+  "features": [
+    "copilot cowork plugin",
+    "business central mcp server",
+    "read-only access",
+    "dynamic tool mode",
+    "agent integration",
+    "data query tools"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.006624,
+      "pages_in_call": 7
+    }
+  ]
+}

@@ -23,16 +23,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:26.099Z"
+  at: "2026-12-17T00:12:46.395Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ca52f518d7f9b9922486ef85f408a457e5843ac2
+  input_hash: efd28e38b2a94c88faccf64454bfedc62df283b9
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/round-calculated-unit-prices-to-unit-amount-precision.md
     title: "microsoft/BCQuality: Code that calculates a unit price rounds it to the currency's Unit-Amount Rounding Precision"
-    date: "2026-10-19"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -114,6 +114,8 @@ Prefer adjusting the standard result to replacing it. Let the price calculation 
 
 See sample: [`round-calculated-unit-prices-to-unit-amount-precision.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/round-calculated-unit-prices-to-unit-amount-precision.good.al).
 
+For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+
 ## Anti Pattern
 
 These shapes are the anti-pattern:
@@ -151,4 +153,4 @@ See sample: [`round-calculated-unit-prices-to-unit-amount-precision.bad.al`](htt
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

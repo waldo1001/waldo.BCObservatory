@@ -2,18 +2,19 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run",
   "title": "Run and Manage Cloud Migration Data Replication",
-  "blob": "66f7aadbd859719b6ede235fd714eeacc5d87a98",
-  "summary": "Run and manage cloud migration data replication to move data from on-premises or other systems to Business Central online, including diagnostic runs, monitoring progress, and troubleshooting.",
+  "blob": "3b0e8162bac464a0501fde343debdcea564a3fcb",
+  "summary": "Run and manage data replication to migrate data from on-premises or Dynamics GP/SL databases to Business Central online. Use this to execute diagnostic runs, monitor migration progress, troubleshoot issues, and control migration lifecycle.",
   "systems": [
     "integration",
-    "administration"
+    "administration",
+    "platform"
   ],
   "topics": [
     "cloud migration",
     "data replication",
-    "on-premises",
-    "online migration",
-    "data transfer",
+    "on-premises to online",
+    "migration management",
+    "diagnostics",
     "troubleshooting"
   ],
   "objects": [
@@ -23,12 +24,13 @@
     }
   ],
   "features": [
-    "diagnostics run",
+    "diagnostic run",
     "run data replication",
     "migration log monitoring",
     "pause migration",
     "abandon migration",
-    "rerun data replication"
+    "rerun data replication",
+    "cloud migration setup"
   ],
   "versions": [],
   "parts": 1,
@@ -37,7 +39,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003644,
+      "cost_usd": 0.004023,
       "pages_in_call": 1
     }
   ]

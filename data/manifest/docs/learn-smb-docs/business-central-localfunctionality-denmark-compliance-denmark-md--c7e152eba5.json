@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/compliance-denmark",
   "published_at": "2026-12-15T13:26:22.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,27 +19,27 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-16T00:23:53.132Z",
+      "at": "2026-12-17T00:12:37.477Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 9,
-      "cost_usd": 0.014817
+      "objects": 6,
+      "cost_usd": 0.006624
     },
     "summarized": {
-      "at": "2026-10-16T00:23:53.134Z",
+      "at": "2026-12-17T00:12:37.487Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-16T00:23:53.135Z",
+      "at": "2026-12-17T00:12:37.488Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-16T00:23:53.136Z",
+      "at": "2026-12-17T00:12:37.489Z",
       "page": false
     }
   },
   "input_hash": "4dc9c5cb19fcbd3767ac5847b7838f1495ee52ee",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
@@ -63,7 +63,7 @@
     "identifiers": [],
     "identifiers_rule": 2
   },
-  "last_error": "LLM call failed after 3 attempts (1 Learn page part(s)): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:11.708Z",
-  "output_hash": "4dc9c5cb19fcbd3767ac5847b7838f1495ee52ee"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "70fdbe7ef30078ccdbd33eeaa972045c9e4245754def83ee271a59fcc84780b8"
 }

@@ -1,33 +1,42 @@
 {
   "item_id": "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
-  "title": "Export the SAF-T audit file format in Denmark",
-  "blob": "9786191315ea54a0ad89633fb783428d006a3fb5",
-  "summary": "Export and import Standard Audit File for Tax (SAF-T) files in the Danish localization using the Audit File Export app for tax authority compliance.",
+  "title": "Export files in the SAF-T audit file format in Denmark",
+  "blob": "21ca3e4717affc2644e525eb1f93e670590902f3",
+  "summary": "Export Business Central data in Standard Audit File for Tax (SAF-T) format for Danish tax reporting in versions DK 1.0 or DK 2.1 with data validation checks for VAT posting, G/L accounts, source codes, and bank account information.",
   "systems": [
     "finance",
-    "localization"
+    "localization",
+    "reporting"
   ],
   "topics": [
     "saf-t",
+    "denmark",
     "audit file",
     "tax reporting",
-    "denmark",
-    "export",
-    "import"
+    "data export"
   ],
   "objects": [
     {
       "type": "page",
+      "name": "Audit File Export Setup"
+    },
+    {
+      "type": "page",
       "name": "Import SAF-T Files"
+    },
+    {
+      "type": "page",
+      "name": "VAT Posting Setup"
     }
   ],
   "features": [
-    "SAF-T audit file export",
-    "SAF-T file import",
-    "XML/ZIP format support",
-    "Denmark-specific fields",
-    "Audit File Export app"
+    "SAF-T DK 1.0 export",
+    "SAF-T DK 2.1 export",
+    "data validation",
+    "CVR number export",
+    "tax code mapping",
+    "bank account validation"
   ],
   "versions": [],
   "parts": 1,
@@ -36,8 +45,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003217,
-      "pages_in_call": 1
+      "cost_usd": 0.006624,
+      "pages_in_call": 7
     }
   ]
 }

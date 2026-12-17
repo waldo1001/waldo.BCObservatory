@@ -3,14 +3,39 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "migrate gp how it works",
+  "title": "How Dynamics GP Cloud Migration Works",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-how-it-works",
   "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:12:47.894Z",
+      "blob": "be592c7d22961ffbfa121bbf48d559ab4476d58d",
+      "words": 409,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:58.798Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 0,
+      "cost_usd": 0.003209
+    },
+    "summarized": {
+      "at": "2026-12-17T00:12:58.799Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:58.799Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:58.800Z",
+      "page": false
     }
   },
   "input_hash": "be592c7d22961ffbfa121bbf48d559ab4476d58d",
@@ -18,6 +43,18 @@
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
-    "path": "dev-itpro/administration/migrate-gp-how-it-works.md"
-  }
+    "path": "dev-itpro/administration/migrate-gp-how-it-works.md",
+    "description": "Understand how Dynamics GP data moves to Business Central online, including the migration components, table replication, transformation, and timing.",
+    "ms_date": "2026-12-15",
+    "ms_topic": "concept-article",
+    "search_form": [],
+    "keywords": [],
+    "ai_usage": "ai-assisted",
+    "words": 409,
+    "identifiers": [],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "29b9baa35866474f617deed5d22766aee75f7ba6f647b1153fe5a26067ad1b7f"
 }

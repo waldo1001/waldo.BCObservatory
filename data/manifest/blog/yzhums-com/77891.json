@@ -7,7 +7,7 @@
   "url": "https://yzhums.com/77891/",
   "published_at": "2026-12-15T00:45:19.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:14:47.677Z",
       "path": "vault:posts/yzhums-com/77891.md",
       "words": 352
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:37.356Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.007312
+    },
+    "summarized": {
+      "at": "2026-12-17T00:12:37.439Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:37.440Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:37.446Z",
+      "path": "content/posts/yzhums-com/77891.md"
     }
   },
   "input_hash": "2026-12-15T00:45:21.000Z",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/yzhums-com/77891): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:13.892Z",
-  "output_hash": "b2384d24f2a1f291126a4a522bfc1ad57cffa603774afb198557873fcd738a0e"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c0e652d9f09e1d4e03dab7f69aef6b21d6eb878bdb72afa657df35073a65447a"
 }

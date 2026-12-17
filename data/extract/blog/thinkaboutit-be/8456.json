@@ -1,0 +1,66 @@
+{
+  "item_id": "blog/thinkaboutit-be/8456",
+  "url": "https://thinkaboutit.be/2026/12/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-2/",
+  "title": "Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?",
+  "source": "thinkaboutit-be",
+  "published_at": "2026-12-16T09:57:37.000Z",
+  "words": 302,
+  "summary": "Business Central 2026 release wave 2 update 29.2 brings the Expense Agent capabilities to general availability, including AI-driven approvals and automatic expense reports, plus Fixed Asset Journal approval workflows and several platform hotfixes.",
+  "key_points": [
+    "Expense Agent features like AI-driven approvals, automatic trip-based expense reports, VAT reporting and duplicate detection are now generally available",
+    "Fixed Asset Journal approval workflows are now generally available; previously unavailable",
+    "Auto Paste feature enables efficient field population from clipboard content in public preview",
+    "Custom Report Layouts page marked obsolete with notification to migrate to newer Report Layouts functionality",
+    "Platform includes AI model updates to GPT-5.6 and fixes for Word report printing, SharePoint uploads and web client connection recovery"
+  ],
+  "systems": [
+    "finance",
+    "reporting",
+    "copilot"
+  ],
+  "topics": [
+    "expense management",
+    "approval workflows",
+    "fixed assets",
+    "reporting",
+    "ai capabilities",
+    "platform updates"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Custom Report Layouts"
+    },
+    {
+      "type": "page",
+      "name": "Report Layouts"
+    }
+  ],
+  "features": [
+    "Expense Agent with AI-driven approvals",
+    "Automatic expense reports per trip",
+    "VAT reporting for expenses",
+    "Duplicate detection for expenses",
+    "Fixed Asset Journal approval workflows",
+    "Auto Paste for field population"
+  ],
+  "versions": [
+    "2026 release wave 2",
+    "29.2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "the Custom Report Layouts page is now explicitly marked as obsolete, including a notification when opening the page.",
+      "why_it_matters": "Alerts users to migrate legacy custom report layouts to newer functionality"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007312,
+    "posts_in_call": 4
+  }
+}

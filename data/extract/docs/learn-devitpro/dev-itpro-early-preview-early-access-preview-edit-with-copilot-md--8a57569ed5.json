@@ -1,52 +1,39 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/early-preview/early-access-preview-edit-with-copilot.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-edit-with-copilot",
-  "title": "Edit with Copilot",
-  "blob": "29f935e095573e3a8e3182376fa4b060baec40d6",
-  "summary": "Edit with Copilot is an early access preview feature that enables Copilot to create, edit, delete Business Central records and run actions using natural language instructions within your user permissions.",
+  "title": "Edit with Copilot (Early Access Preview for Partner Sandbox Environments Only)",
+  "blob": "430086ceece2c236923dc8423ba46906fc3184c1",
+  "summary": "Edit with Copilot allows users to complete Business Central tasks by using natural language to create, modify, and delete records and run actions while Copilot reasons over the Business Central UI with user permissions in early access preview.",
   "systems": [
     "copilot",
-    "platform",
-    "development"
+    "platform"
   ],
   "topics": [
-    "copilot",
-    "ai",
+    "edit with copilot",
+    "early access preview",
     "natural language",
-    "data editing",
-    "preview",
-    "early access",
-    "automation",
-    "sandbox"
+    "record editing",
+    "business central ui"
   ],
-  "objects": [
-    {
-      "type": "page",
-      "name": "Extension Management"
-    }
-  ],
+  "objects": [],
   "features": [
-    "create records",
-    "edit records",
-    "delete records",
-    "run actions",
-    "natural language processing",
-    "user permission inheritance",
-    "audit logging",
-    "observability"
+    "copilot chat",
+    "record creation",
+    "record editing",
+    "record deletion",
+    "action execution",
+    "observability logging",
+    "audit trail"
   ],
-  "versions": [
-    "version 30.0.56564.0",
-    "update 29.0"
-  ],
+  "versions": [],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.011905,
-      "pages_in_call": 1
+      "cost_usd": 0.006624,
+      "pages_in_call": 7
     }
   ]
 }
