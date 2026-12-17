@@ -421,7 +421,8 @@ export function renderTestObjectPage(o: AlObject, info: TestInfo, pageKey: strin
     for (const p of tests) { const h = handlersOf(p).join(", "); lines.push(`| ${cell(p.name)} | ${at(p).replace(/^\[line (\d+)\]/, "[$1]")} |${h ? ` ${cell(h)}` : ""} |`); }
     lines.push("");
     const other = o.procedures.filter((p) => !isTest(p));
-    if (other.length) lines.push(`## Other procedures (${other.length})`, "", other.map((p) => `${cell(p.name)} (${[handlerNames.has(p.name) ? "handler" : "", p.scope !== "global" ? p.scope : "", p.event ? p.event : "", at(p)].filter(Boolean).join(", ")})`).join(", "), "");
+    // one list item per procedure: a long comma line is one unsliceable row for the MCP's section budget (D93), and the biggest test codeunits have 1,000+
+    if (other.length) lines.push(`## Other procedures (${other.length})`, "", ...other.map((p) => `- ${cell(p.name)} (${[handlerNames.has(p.name) ? "handler" : "", p.scope !== "global" ? p.scope : "", p.event ? p.event : "", at(p)].filter(Boolean).join(", ")})`), "");
   } else {
     const pub = o.procedures.filter((p) => !p.event && p.scope !== "local");
     const local = o.procedures.filter((p) => !p.event && p.scope === "local").length;

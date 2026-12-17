@@ -86,7 +86,7 @@ test("7. page of a test codeunit: tests with line links and handlers, handler ro
   assert.ok(t.content.includes(`| ExternalDocNoNotificationForOrder | [${ord.line}](${url(ord.line)}) | RecallNotificationHandler, SendNotificationHandler |`), "two [HandlerFunctions] attributes: the union");
   assert.match(t.content, /\| PlainTest \| \[\d+\]\(.*\) \| \|\n/);
   const snh = proc(erm, "SendNotificationHandler");
-  assert.match(t.content, /## Other procedures \(3\)\n\n[^\n]*Initialize[^\n]*/);
+  assert.match(t.content, /## Other procedures \(3\)\n\n- [^\n]*Initialize[^\n]*/);
   assert.ok(t.content.includes(`SendNotificationHandler (handler, [line ${snh.line}](${url(snh.line)}))`), "a function named in a [HandlerFunctions] is a handler");
   assert.match(t.content, /TestPermissions \| Disabled/);
   assert.match(t.content, /\[source at c29t\]\(https:\/\/github\.com\/microsoft\/BCApps\/blob\/c29t\/src\/Layers\/W1\/Tests\/ERM\/ExternalDocNoTestsSales\.Codeunit\.al\)/);
