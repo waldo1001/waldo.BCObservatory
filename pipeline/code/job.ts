@@ -12,9 +12,9 @@
  * lines of objects whose files changed. Only the major's `snapshot_source` (config/versions.json) runs; the other
  * code items are declined. Quota: code_jobs (one item per night).
  */
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { createRequire } from "node:module";
-import { join, relative, resolve } from "node:path";
+import { basename, join, relative, resolve } from "node:path";
 import { loadConfig } from "../lib/config.js";
 import { ensureDir, listFiles, removeIfExists, writeJson, writeText } from "../lib/fsx.js";
 import { git } from "../lib/git.js";
@@ -38,7 +38,15 @@ export interface SourceCodeConfig {
   country_apps?: string;
   /** Regex of app folder names left out of a country view (demo data is not localization). */
   country_apps_exclude?: string;
+  /** The W1 core's test and Test Library apps (D134) → data/code/<major>/tests. */
+  tests?: TestsConfig;
 }
+/**
+ * Where a source keeps its test apps: a glob of app folders (`src/Layers/W1/Tests/*` in BCApps, `Tests-*` in the sandbox
+ * history; `*` is the app folder, directories only) plus single app folders. Every app is named by the `name` in its
+ * app.json (the folder names differ between sources, the app names do not), else by its folder.
+ */
+export interface TestsConfig { glob: string; apps: { path: string | string[] }[] }
 interface Versions { majors: Record<string, Record<string, unknown>>; repos: Record<string, string>; code: Record<string, SourceCodeConfig> }
 const REPO_KEY: Record<string, string> = { bcapps: "bcapps", "sandbox-history": "sandbox_history", "onprem-history": "onprem_history" };
 const BRANCH_FIELD: Record<string, string> = { bcapps: "bcapps_branch", "sandbox-history": "sandbox_branch", "onprem-history": "onprem_branch" };
@@ -69,12 +77,40 @@ export async function sparseCheckout(url: string, branch: string, paths: string[
   return (await git(["rev-parse", "HEAD"], dir)).trim();
 }
 
-/** Expand an `apps` glob (`src/Apps/W1/*\/app`) into one CodeApp per existing folder, named after the `*` segment. */
-export function expandApps(root: string, glob: string): CodeApp[] {
-  const [before, after] = glob.split("*");
-  const parent = resolve(root, before);
-  if (!existsSync(parent)) return [];
-  return readdirSync(parent).sort().map((name) => ({ app: name, path: `${before}${name}${after}` })).filter((a) => existsSync(resolve(root, a.path)));
+/**
+ * Expand an `apps` glob (`src/Apps/W1/*\/app`, `Tests-*`, `src/Layers/W1/Tests/*`) into one CodeApp per existing folder.
+ * The `*` stands for a folder name, or for the rest of one after a prefix (`Tests-*`); only directories match, so a loose
+ * file next to the app folders (`InstallCodeunit.Codeunit.al`, `AppTests.code-workspace`) is never an app. The app is
+ * named after the `*` segment, or with `byAppJson` after the `name` in the folder's app.json (folder name without one).
+ */
+export function expandApps(root: string, glob: string, byAppJson = false): CodeApp[] {
+  const star = glob.indexOf("*");
+  if (star < 0) return [];
+  const head = glob.slice(0, star), tail = glob.slice(star + 1);
+  const slash = head.lastIndexOf("/");
+  const parent = head.slice(0, slash + 1), prefix = head.slice(slash + 1);
+  const cut = tail.indexOf("/");
+  const suffix = cut < 0 ? tail : tail.slice(0, cut), rest = cut < 0 ? "" : tail.slice(cut);
+  const dir = resolve(root, parent);
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).sort()
+    .filter((n) => n.length >= prefix.length + suffix.length && n.startsWith(prefix) && n.endsWith(suffix) && statSync(resolve(dir, n)).isDirectory())
+    .map((n) => ({ name: n, path: `${parent}${n}${rest}` })).filter((a) => existsSync(resolve(root, a.path)))
+    .map((a) => ({ app: byAppJson ? appJsonName(resolve(root, a.path)) ?? a.name : a.name, path: a.path }));
+}
+/** The `name` in an app folder's app.json (BOM tolerated), or null. */
+function appJsonName(dir: string): string | null {
+  try { return String(JSON.parse(readFileSync(join(dir, "app.json"), "utf8").replace(/^\uFEFF/, "")).name ?? "") || null; } catch { return null; }
+}
+/** The test apps of a checkout (D134): the glob's folders, then the configured single folders that exist; one entry per path. */
+export function testApps(root: string, t: TestsConfig): CodeApp[] {
+  const out = expandApps(root, t.glob, true);
+  for (const a of t.apps) {
+    const found = (Array.isArray(a.path) ? a.path : [a.path]).find((p) => existsSync(resolve(root, p)));
+    if (!found) { log.warn(`test app: none of ${JSON.stringify(a.path)} exists in ${root}`); continue; }
+    if (!out.some((x) => x.path === found)) out.push({ app: appJsonName(resolve(root, found)) ?? basename(found), path: found });
+  }
+  return out;
 }
 
 export const candidatePaths = (a: ConfiguredApp): string[] => (Array.isArray(a.path) ? a.path : [a.path]);
@@ -261,18 +297,34 @@ export function* iterSnapshot(dataDir: string, major: string, country: string): 
   }
 }
 
+/**
+ * The tests snapshot of one major (D134): the W1 core's test and Test Library apps, extracted like the first-party apps
+ * (metadata only, no docs) into data/code/<major>/tests, `country: "tests"`. A snapshot of its own, so the W1 and apps
+ * snapshots, diffs, counts and narratives do not change. Returns what was written.
+ */
+export async function extractTestSnapshot(root: string, t: TestsConfig, m: { dataDir: string; major: string; source: string; repo: string; branch: string; commit: string; build: string | null; docs: boolean }): Promise<{ objects: number; files: number; errors: number; apps: string[] }> {
+  const apps = testApps(root, t);
+  const r = await extractApps(root, apps, { version: m.major, country: "tests", layer: "base", docs: m.docs });
+  writeSnapshot(m.dataDir, [...r.objects.values()], { source: m.source, repo: m.repo, major: m.major, country: "tests", layer: "base", branch: m.branch, commit: m.commit, build: m.build, apps: apps.map((a) => a.app), files: r.files, parse_errors: r.errors });
+  return { objects: r.objects.size, files: r.files, errors: r.errors, apps: apps.map((a) => a.app) };
+}
+
 // ---------------------------------------------------------------------------------------------- stage handlers
 
-export interface CodeDeps { checkout: typeof sparseCheckout; cacheDir: string }
+/** `versions` is a seam for tests; the nightly reads config/versions.json. */
+export interface CodeDeps { checkout: typeof sparseCheckout; cacheDir: string; versions?: Versions }
+
+/** Sparse-checkout paths of the test apps: the glob (one `*` = the app folder) and the single folders. */
+export const testPaths = (t: TestsConfig): string[] => [t.glob, ...t.apps.flatMap((a) => (Array.isArray(a.path) ? a.path : [a.path]))];
 
 /** `fetched`: check out W1 (and BCApps country layers) for this job. */
 export function codeFetched(deps: CodeDeps): StageHandler {
   return {
-    accepts: (item) => !!jobFor(item),
+    accepts: (item) => !!jobFor(item, deps.versions),
     run: async (item) => {
-      const job = jobFor(item)!;
+      const job = jobFor(item, deps.versions)!;
       const layers = job.cfg.layers_root ? [`${job.cfg.layers_root}/*/${job.cfg.layer_app}`, `${job.cfg.layers_root}/*/.layer`, job.cfg.layers_config!.slice(0, job.cfg.layers_config!.lastIndexOf("/"))] : [];
-      const paths = [...job.cfg.w1.flatMap(candidatePaths), ...layers, ...(job.cfg.apps ? [job.cfg.apps] : []), ...(job.cfg.country_apps ? [job.cfg.country_apps.replace("<layer>", "*")] : [])];
+      const paths = [...job.cfg.w1.flatMap(candidatePaths), ...(job.cfg.tests ? testPaths(job.cfg.tests) : []), ...layers, ...(job.cfg.apps ? [job.cfg.apps] : []), ...(job.cfg.country_apps ? [job.cfg.country_apps.replace("<layer>", "*")] : [])];
       const sha = await deps.checkout(job.repo, job.branch, paths, codeCheckoutDir(deps.cacheDir, job));
       return { data: { commit: sha, branch: job.branch } };
     },
@@ -287,9 +339,9 @@ export function codeFetched(deps: CodeDeps): StageHandler {
 export function codeExtracted(deps: CodeDeps): StageHandler {
   return {
     lane: "code",
-    accepts: (item) => !!jobFor(item),
+    accepts: (item) => !!jobFor(item, deps.versions),
     run: async (item, ctx) => {
-      const job = jobFor(item)!;
+      const job = jobFor(item, deps.versions)!;
       const root = codeCheckoutDir(deps.cacheDir, job);
       const commit = (await git(["rev-parse", "HEAD"], root)).trim();
       const base = { source: job.source, repo: job.repo };
@@ -312,6 +364,8 @@ export function codeExtracted(deps: CodeDeps): StageHandler {
         writeSnapshot(ctx.dataDir, [...a.objects.values()], { ...base, major: job.major, country: "apps", layer: "base", branch: job.branch, commit, build: w1.build, apps: apps.map((x) => x.app), files: a.files, parse_errors: a.errors });
         appObjects = a.objects.size;
       }
+      let testObjects = 0;
+      if (job.cfg.tests) testObjects = (await extractTestSnapshot(root, job.cfg.tests, { dataDir: ctx.dataDir, major: job.major, ...base, branch: job.branch, commit, build: w1.build, docs: false })).objects;
       const countries: Record<string, { added: number; replaced: number; absent: number }> = {};
       if (job.cfg.layers_root) {
         const parents = layerParents(root, job.cfg);
@@ -359,7 +413,7 @@ export function codeExtracted(deps: CodeDeps): StageHandler {
         }
       }
       log.info(`code ${job.source}/${job.major}: ${w1.objects.size} W1 objects, ${Object.keys(countries).length} countries`);
-      return { output_hash: commit, data: { commit, w1_objects: w1.objects.size, app_objects: appObjects, files: w1.files, parse_errors: w1.errors, countries } };
+      return { output_hash: commit, data: { commit, w1_objects: w1.objects.size, app_objects: appObjects, test_objects: testObjects, files: w1.files, parse_errors: w1.errors, countries } };
     },
   };
 }

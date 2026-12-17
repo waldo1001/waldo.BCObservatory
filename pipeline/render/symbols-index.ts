@@ -22,7 +22,7 @@ import { exists, listFiles, readJson, readText, removeIfExists, writeText } from
 import { sha256 } from "../lib/text.js";
 import { objectKey } from "../code/extract.js";
 import { iterSnapshot, snapshotDir, type SnapshotManifest } from "../code/job.js";
-import { APPS, type AlDiff, type MemberChange } from "../code/diff.js";
+import { APPS, TESTS, type AlDiff, type MemberChange } from "../code/diff.js";
 import { captionText } from "./object.js";
 import { objectPagesByKey, pagesMajor, type EventsIndex, type ObjectPages } from "./objects-index.js";
 import { SHARD_BYTES } from "./search.js";
@@ -69,6 +69,18 @@ export function renderSymbolsIndex(contentDir: string, dataDir: string, pages: O
         for (const p of o.procedures) {
           if (p.event === "integration" || p.event === "business") rows.events.push([pk, p.name, p.event, subs.get(`${pk} ${p.name}`) ?? 0, cutText(p.doc), p.obsolete?.state ?? null]);
           else if (p.scope === "global" && !p.event) rows.procs.push([pk, p.name, p.params.length, p.returns ?? null, cutText(p.doc), p.obsolete?.state ?? null]);
+        }
+      }
+    }
+    // Microsoft's Library codeunits (D134): the helpers a developer looks for ("CreateSalesHeader"). A [Test] procedure and the
+    // other test objects are no symbols; `objects` stays the product's count.
+    if (exists(resolve(snapshotDir(dataDir, major, TESTS), "manifest.json"))) {
+      for (const o of iterSnapshot(dataDir, major, TESTS)) {
+        const t = pages.testPageOfKey.get(objectKey(o));
+        if (!t || t.role !== "library") continue;
+        for (const p of o.procedures) {
+          if (p.event === "integration" || p.event === "business") rows.events.push([t.pk, p.name, p.event, subs.get(`${t.pk} ${p.name}`) ?? 0, cutText(p.doc), p.obsolete?.state ?? null]);
+          else if (p.scope === "global" && !p.event) rows.procs.push([t.pk, p.name, p.params.length, p.returns ?? null, cutText(p.doc), p.obsolete?.state ?? null]);
         }
       }
     }

@@ -368,9 +368,11 @@ export function refreshCodeDerived(dataDir: string, majors: string[], o: { cache
 function countriesOf(dataDir: string, major: string): string[] {
   const dir = resolve(dataDir, "code", major);
   if (!existsSync(dir)) return [];
-  return readdirSyncSafe(dir).filter((cc) => cc !== "w1" && cc !== APPS && manifestOf(dataDir, major, cc)).sort();
+  return readdirSyncSafe(dir).filter((cc) => cc !== "w1" && cc !== APPS && cc !== TESTS && manifestOf(dataDir, major, cc)).sort();
 }
 import { readdirSync } from "node:fs";
 /** data/code/<major>/apps holds first-party apps: a snapshot of its own, not a country. */
 export const APPS = "apps";
+/** data/code/<major>/tests holds the W1 core's test and Test Library apps (D134): a snapshot of its own, not a country. */
+export const TESTS = "tests";
 const readdirSyncSafe = (d: string) => { try { return readdirSync(d); } catch { return []; } };

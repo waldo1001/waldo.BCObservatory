@@ -1,11 +1,11 @@
 ---
 issue: 69
-status: draft
+status: implemented
 ---
 
 # Microsoft's test apps as pages: test codeunits, their handlers and the Library codeunits, with links to the lines
 
-Status: proposed, 2026-12-17. Decision: D134 (reserved, appended to `docs/DECISIONS.md` at ship time). Milestone: M66. Owner: waldo.
+Status: implemented, 2026-12-17 (branch `build/microsoft-test-apps`, section 12). Decision: D134 (reserved, appended to `docs/DECISIONS.md` at ship time). Milestone: M66. Owner: waldo.
 Scope: the code pillar's config and job (a third snapshot kind `tests` beside `w1` and `apps`), the object pages, the
 object, symbol and file indexes, the site and the MCP as readers of those pages. Every claim below was verified against
 the tree at `77ae7ed2f` (origin/main, nightly of 2026-12-17) on 2026-12-17; upstream numbers come from a sparse clone of
@@ -123,8 +123,8 @@ with what parameters" without leaving the Observatory.
 app (for example `Tests-ERM`).
 
 **Search**: test objects are search records of type `object` (D86 symbol search covers their procedures and
-`event:` symbols as for any object); `bc_search(app: "Tests-ERM")` already filters by app. No new MCP parameter, no MCP
-release: the pages arrive through the same index the MCP reads.
+`event:` symbols as for any object); `bc_search(app: "Tests-ERM")` already filters by app. No new MCP parameter. (Corrected at build time: the
+pages do need two section keys in `packages/mcp/src/sections.ts`, so there is an MCP release, 0.15.3; section 12.)
 
 **Site**: every test object has its markdown twin (`/objects/codeunit/132940.md`), which is what the MCP reads
 (`packages/mcp/src/server.ts:109`). Only `test_role: library` objects (240 codeunits, 4,527 procedures) also get an HTML page;
@@ -390,23 +390,92 @@ component that prints `app`); home counts and heatmap input; `CONTENT-NOTICE.md`
 
 ## 11. Definition of Done
 
-- [ ] Section 5 tests 1 to 12 pass; `npm run typecheck && npm test && npm run validate:content && npm run check:leak` pass.
-- [ ] `data/code/{28,29,30}/tests/` exist, the BC30 object and `[Test]` counts match section 1 within 2%, and the collision
+- [x] Section 5 tests 1 to 12 pass; `npm run typecheck && npm test && npm run validate:content` pass (validate:content with the 10 topic-link errors that main has too; `check:leak` not run: it needs the vault, only the Mini has it).
+- [x] `data/code/{28,29,30}/tests/` exist, the BC30 object and `[Test]` counts match section 1 within 2%, and the collision
       count for BC28, BC29 and BC30 is written down.
-- [ ] The isolation check of section 7 shows no changed product object page, diff or localization page.
-- [ ] Codeunit 130509 "Library - Sales" and Codeunit 132940 "External Doc. No. Tests-Sales" are found by `bc_search` and
+- [x] The isolation check of section 7 shows no changed product object page, diff or localization page.
+- [x] Codeunit 130509 "Library - Sales" and Codeunit 132940 "External Doc. No. Tests-Sales" are found by `bc_search` and
       read by `bc_cat` and `bc_get_object` from the built data, with working line links.
-- [ ] The site builds, `scripts/site-size.ts` reports growth of at most 45 MB and a total under 800 MB (or the owner decided
+- [x] The site builds, `scripts/site-size.ts` reports growth of at most 45 MB and a total under 800 MB (or the owner decided
       otherwise, written down), and both are recorded next to the 756.9 MB baseline.
-- [ ] A test codeunit has its markdown twin and no HTML page; a Library codeunit has both.
-- [ ] No procedure body and no source line is stored anywhere (`npm run check:leak`, and a grep of `content/objects` test
-      pages for `begin` and `end;` finds none).
-- [ ] D134 appended to docs/DECISIONS.md; PLAN M66 marked shipped; HANDOFF entry moved from "Open specs" to "Where
+- [x] A test codeunit has its markdown twin and no HTML page; a Library codeunit has both.
+- [x] No procedure body and no source line is stored anywhere (a grep of `content/objects` test pages for `begin` and `end;`
+      finds none; `npm run check:leak` needs the vault and runs on the Mini only: not run here).
+- [x] D134 appended to docs/DECISIONS.md; PLAN M66 marked shipped; HANDOFF entry moved from "Open specs" to "Where
       things stand"; section 12 "Built, deviations" inserted (this section kept as 13, marked applied) and status
       implemented in the frontmatter and the body. A League build leaves the spec alone and writes section 12 and the
       status lines into docs/built/microsoft-test-apps.md; the PR's review moves them in (sdd-build section 4, sdd-review section 6).
 
-## 12. Proposed edits to other files (not applied)
+## 12. Built, deviations
+
+Built 2026-12-17 by hand (a manual `sdd-build` session, not the League) on `build/microsoft-test-apps`, from `origin/main` at
+`d1e7a6d`. Phase 1 (snapshots), phase 2 (pages, indexes, site), phase 3 (documents, ship-time edits, MCP version), with the
+owner's decisions after each report.
+
+**Measured (all numbers measured unless marked estimate).**
+- Gate (task 1): Pages run 50048467910, 756.9 MB tar, headroom 143.1 MB (at least 100 MB, so phase 2 went ahead after the report).
+  A local build of the same code without tests gives 756.9 MB too (identical to the run).
+- Site: 790.0 MB tar with the tests, **+33.1 MB** (spec estimate +35 MB), headroom to 900 MB 110.0 MB, 10 MB under the 800 MB
+  warning. By section: objects +29.6 MB (51,984 to 54,508 files), index +1.5 MB, everything else unchanged. 31,323 to 31,561
+  pages built (+238 HTML pages). The compact-row fallback (task 9) was not needed; the ceilings were not touched.
+- Snapshots (`data/code/<major>/tests/`): BC28 2,069 objects 30.56 MB, BC29 2,231 objects 31.4 MB, BC30 2,287 objects 31.65 MB
+  (ceiling 40 MB), 0 parse errors, extraction about 7.5 s a major, heap +247 to +269 MB on a developer Mac (not measured on
+  the Mini: operator step).
+- Against section 1, BC30: objects 2,287 (spec 2,279, +0.4%), `[Test]` procedures 44,820 (45,195, -0.8%), `Subtype = Test`
+  codeunits 1,620 (1,625, -0.3%); 238 Library codeunits (spec 240). All within 2%.
+- Collisions: 0 real `type/id` collisions with a product page in BC28, BC29 and BC30 (`test_collisions` absent in the run
+  report). The only shared key is the nameless `dotnet/` pseudo-object (7 in BC30 and BC29, 4 in BC28).
+- Pages: 2,286 (test 1,623, runner 9, library 238, support 416), 27.9 MB of markdown (estimate was 30 MB). `data/code/29` and
+  `30/files.json` gain 2,226 and 2,282 test entries; the `changes-relink` phase re-joined 0 records and re-rendered 0 change
+  pages.
+- Isolation: the nightly's code phases rendered with and without the tests snapshots differ only in the test pages, the indexes
+  they change and timestamps; every product page is byte-identical (the scratch run also rewrites about 100 unrelated files from
+  drift that main has too: those were discarded). `bc_get_object` of Codeunit 80 "Sales-Post" is byte-identical before and after.
+- Site: `site/dist/objects/codeunit/132940.md` exists and `132940/index.html` does not; `130509.md` and `130509/index.html` both
+  exist; all 2,286 test pages have a twin and exactly the 238 Library pages have HTML. `bc_search "Library - Sales"` returns
+  Codeunit 130509, `bc_get_object` of it shows `CreateSalesHeader` with its line link, `bc_search` with `app: "Tests-ERM"`
+  returns test objects, `bc_search "NoSeriesCopilotAccuTests"` returns Codeunit 133689. No test page has a `begin` or `end;` line.
+
+**Deviations from the spec.**
+1. `npm run nightly -- --stages derive` does not render object pages (it reruns change pages, digests, sources, search, objects
+   and symbols indexes and the graph only), so the content commit was generated by a scratch script that runs the nightly's code
+   phases in order (`refreshCodeDerived`, `refreshDocsObjects`, `renderCodePages`, `refreshRelated`, `renderAppPages`, the
+   derive phases, and the `changes-relink` phase).
+2. The 7 nameless `dotnet` pseudo-objects (4 in BC28) get no test page (owner decision, phase 1 report).
+3. "Other procedures" is a list with one item per procedure, not the comma line of section 2: the largest test codeunits have
+   1,000+ procedures (70 KB), one unsliceable row for the MCP's section budget (D93). Found by the real-pages test in
+   `tests/unit/mcp-sections.test.ts`.
+4. The MCP knows two more section keys, `tests` and `other_procedures`, and ignores a count in a heading (`Tests (3)`); the
+   headings pin in `tests/unit/mcp-sections.test.ts` now counts 36 literals and 27 headings.
+5. `pipeline/code/docs-objects.ts` also lists the folders under `data/code/<major>/`; the spec did not name it as a reader. It
+   skips `tests` like the others (`tests/unit/test-apps-isolation.test.ts`).
+6. The change page does not print "(TESTS layer)" for a test file it joins.
+7. `content/objects/llms.txt` gets one line saying how many pages are test code; the per-type lists stay product-only.
+8. The symbol rows of Library codeunits are read from the pages' major (the first of narrative_order with a W1 snapshot); a
+   Library codeunit that exists only in another major has a page but no symbol rows.
+9. The test pages are in the search index (`data/index/pages-objects-*`, +2,286 rows), so `bc_search` and the finder find them;
+   the site's Pagefind does not (no HTML page). `objects.json`, fields and events stay product-only.
+10. One name clash across the two sets: `codeunit 134099 "Purchase Documents"` (Tests-ERM-Purchase) has the name of product
+    `codeunit 8066`, so `bc_get_object("codeunit", "Purchase Documents")` lists two matches. Their ids do not clash.
+11. The phase 1 isolation test (`test-apps-isolation.test.ts`) now expects test pages and `cc: "tests"` file entries instead of
+    byte-identical page trees; the product part is still compared byte for byte. The library rule of `test-role.ts` matches
+    `/test[\s-]*librar(y|ies)/i` (the biggest library app is `Tests-TestLibraries`), which gives 238 Library codeunits.
+12. **The spec's premise "no MCP release" was wrong.** `packages/mcp/src/sections.ts` changed (deviation 4), so MCP 0.15.3 is
+    released: a patch, as 0.15.1 (D130, cache cleanup) and 0.15.2 (D133, a retry hint and instructions) were; minors went to a
+    new tool or data layer (0.13.0, 0.14.0, 0.15.0), and no tool or parameter changed here. Places the version lives
+    (`git grep -n '0\.15\.2' -- ':!package-lock.json' ':!docs/'`): `packages/mcp/package.json:3`,
+    `packages/mcp/mcpb/manifest.json:5`, `packages/mcp/src/server.ts:46`, the workspace entry of `package-lock.json`, and the
+    sentence in `plugin/README.md:3`. `plugin/.claude-plugin/plugin.json` (0.12.0) does not pin the server and is unchanged;
+    `bc-observatory@latest` is what the configs install. Verified, not assumed: an MCP at 0.15.2 (`sections.ts` of `origin/main`)
+    parses all 1,975 codeunit pages of the test apps and slices the 202 that are over the budget through every one of its section keys, with
+    no answer over the budget; the only difference is that the keys carry the count (`tests_3`, `other_procedures_7`), so
+    `section: "tests"` finds nothing on a server older than 0.15.3. Operator step after the merge:
+    `gh workflow run publish-mcp.yml --ref main` (D40); npm has 0.15.2 on 2026-12-17.
+
+**Not verified.** `npm run check:leak` (needs the vault); the Mini's peak heap (spec risk 5); the first nightly with the tests
+snapshot; whether bc-code-atlas holds test apps in another corpus (risk 7: the pages say nothing about atlas).
+
+## 13. Proposed edits to other files (applied, with the corrections of section 12)
 
 **`docs/DECISIONS.md`**, appended at ship time:
 

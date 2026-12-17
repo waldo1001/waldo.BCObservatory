@@ -1564,3 +1564,25 @@ Numbered, append-only. Each entry: decision, why, consequence. See `docs/PLAN.md
   and then, the regex graders carry the result. A first LLM grader for "no Learn search" flipped the same way and is
   now a regex. Rejected: nudging every Learn search (noise on Azure questions); a hint on the answer's first line (tests pin
   it). MCP 0.15.2, plugin 0.12.0.
+
+- **D134 Microsoft's W1 core tests are indexed as structure with pointers, never as source (2026-12-17, M66, MCP 0.15.3).** Issue
+  #69 reported that the Observatory has no Microsoft test apps; verified: `config/versions.json` extracted no test folder
+  and the data held no `Subtype = Test` codeunit in BC23 to BC30. A third snapshot kind `tests` (`data/code/<major>/tests/`,
+  `country: "tests"`, never a country) holds the test and Test Library apps of Base Application, System Application and Business
+  Foundation for BC28 to BC30 (BCApps for BC29 and BC30, the sandbox history for BC28), so W1, first-party-app and country
+  snapshots, diffs and counts do not change. Test objects get object pages: test codeunits with their `[Test]` procedures and
+  handler attributes, Library codeunits with signatures, runners and support objects as lists; every procedure links to its
+  line at the snapshot commit, and the `test_role` frontmatter field (`test`, `runner`, `library`, `support`) says what the
+  object is. Procedure bodies are not stored (D10); `CONTENT-NOTICE.md` only says the test apps are covered the same way. Every
+  test object has a markdown twin (what the MCP reads); only the Library codeunits also get an HTML page, and only their
+  global procedures and events enter the symbol index. Test pages are not counted with the product's objects (home, About,
+  llms.txt, object lists, atlas, galaxy, coverage heatmap, `objects.json`) and have no relations, calls, countries or Learn
+  sections. A page key a product page already has gets `-test` (none exists today); an object with neither id nor name has no page.
+  Built and measured 2026-12-17: 2,286 pages (test 1,623, runner 9, library 238, support 416; 27.9 MB of markdown), snapshots
+  of 30.6, 31.4 and 31.7 MB for BC28 to BC30, and the Pages tar 790.0 MB against 756.9 MB before (+33.1 MB, estimate was +35 MB;
+  headroom to 900 MB 110.0 MB, 10 MB under the 800 MB warning). Rejected: storing test source (at least 273.6 MB of test `.al`
+  upstream against 143.1 MB of headroom, and D10); an HTML page for every test object (+96 to +125 MB); curated excerpts (an
+  exception to D10 and a file to maintain); test objects in `w1` (every W1 count and diff would change); atlas only (no test
+  app found in its default corpus, 2026-12-17). The pages need two MCP section keys (`tests`, `other_procedures`), so the spec's
+  "no MCP release" did not hold: MCP 0.15.3 (patch: no tool or parameter changed). Spec `docs/specs/microsoft-test-apps.md`,
+  issue #69.

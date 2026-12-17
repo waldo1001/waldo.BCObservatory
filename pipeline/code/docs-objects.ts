@@ -18,7 +18,7 @@ import { exists, readJson, writeJson } from "../lib/fsx.js";
 import type { ManifestItem } from "../lib/manifest.js";
 import { objectKey, type AlObject } from "./extract.js";
 import { readSnapshot, snapshotDir, type SnapshotManifest } from "./job.js";
-import type { AlDiff } from "./diff.js";
+import { TESTS, type AlDiff } from "./diff.js";
 
 export interface SearchForm { raw: string; id: number | null; kind: string | null }
 /** `ms.search.form` entry → object key; null for UI entry points (TellMe, RoleExplorer, HelpAndSupport). */
@@ -101,7 +101,7 @@ function knownObjects(dataDir: string, majors: string[]): Map<string, Known> {
 function countriesWithW1(dataDir: string, major: string): string[] {
   const p = resolve(dataDir, "code", major, "w1", "manifest.json");
   if (!exists(p)) return [];
-  return ["w1", ...readdirSync(resolve(dataDir, "code", major)).filter((cc) => cc !== "w1" && exists(resolve(snapshotDir(dataDir, major, cc), "manifest.json")))];
+  return ["w1", ...readdirSync(resolve(dataDir, "code", major)).filter((cc) => cc !== "w1" && cc !== TESTS && exists(resolve(snapshotDir(dataDir, major, cc), "manifest.json")))];
 }
 
 export function docsObjects(items: ManifestItem[], known: Map<string, Known>, majors: string[], commits: Record<string, string>, api: ApiIndex = new Map()): { index: DocsObjects; refs: Map<string, DocRef[]> } {

@@ -234,9 +234,12 @@ test("every object-page heading the renderer emits has a fixed key, and no other
   const cut = src.search(/\/\/ -+ localizations/);
   assert.ok(cut > 0, "the localizations marker");
   const literals = [...src.slice(0, cut).matchAll(/"## ([^"]+)"/g)].map((m) => m[1]);
-  const headings = [...new Set(literals)];
-  assert.equal(literals.length, 26, literals.join(", "));
-  assert.equal(headings.length, 25);
+  // a test object's page (D134) repeats ten of the literals and adds two headings that carry a count: "## Tests (3)"
+  const counted = [...src.slice(0, cut).matchAll(/`## ([A-Za-z ]+) \(\$\{/g)].map((m) => m[1]);
+  const headings = [...new Set([...literals, ...counted])];
+  assert.equal(literals.length, 36, literals.join(", "));
+  assert.deepEqual(counted, ["Tests", "Other procedures"]);
+  assert.equal(headings.length, 27);
   for (const h of headings) assert.ok(OBJECT_KEYS[h], `no key for "## ${h}"`);
   assert.deepEqual(Object.keys(OBJECT_KEYS).sort(), headings.sort());
 });

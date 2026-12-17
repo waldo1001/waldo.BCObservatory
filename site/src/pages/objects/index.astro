@@ -1,12 +1,13 @@
 ---
 import { getCollection } from "astro:content";
+import { productObjects } from "../../lib/test-pages";
 import List from "../../layouts/List.astro";
 import Instruments from "../../components/Instruments.astro";
 import { siteInstrumentCards } from "../../lib/instruments";
 import { countLabel, section } from "../../../../pipeline/lib/sections";
 import { NS_SYSTEM } from "../../../../pipeline/lib/systems";
 import { majors as majorsOf } from "../../lib/versions";
-const all = await getCollection("objects");
+const all = productObjects(await getCollection("objects")); // test objects (D134) are not in the atlas or its counts
 // D65: the first-party apps facet links each app page
 const apps = (await getCollection("apps")).sort((a, b) => Number(b.data.counts?.objects ?? 0) - Number(a.data.counts?.objects ?? 0) || String(a.data.title).localeCompare(String(b.data.title)));
 const counts = new Map<string, number>();

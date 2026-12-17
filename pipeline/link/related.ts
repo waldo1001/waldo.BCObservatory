@@ -298,7 +298,7 @@ export function loadRelatedInput(dataDir: string, contentDir: string): RelatedIn
   const topics = readJsonOr<{ topics?: { id: string; title: string; parent: string | null; children: string[]; system: string | null }[] }>(resolve(dataDir, "hubs", "topics.json"), {}).topics ?? [];
   const hubs: RelHub[] = topics.map((h) => ({ id: h.id, title: h.title, parent: h.parent ?? null, children: h.children ?? [], system: h.system ?? null }));
   const pages = (section: string) => listFiles(resolve(contentDir, section), ".md").map((f) => frontmatterOf(readText(f))).filter((fm): fm is Record<string, any> => !!fm?.id);
-  const allObjects = pages("objects").filter((fm) => fm.type === "object");
+  const allObjects = pages("objects").filter((fm) => fm.type === "object" && !fm.test_role); // test objects (D134) have no hubs, no app page
   // a country's own object has no hubs and no app; it still counts for names, as in the graph
   const objectPages = allObjects.filter((fm) => !fm.country);
   const objects: RelObject[] = objectPages.map((fm) => ({ id: fm.id, title: String(fm.title), object_type: String(fm.object_type), topics: (fm.links?.topics ?? []).map(String), app: fm.app ? String(fm.app) : null, system: objectSystem(fm.namespace) }));

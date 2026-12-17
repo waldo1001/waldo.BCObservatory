@@ -14,10 +14,6 @@ the owner applies `spec-approved` to that issue: branch `league/<issue>-<topic>`
 whose issue carries that label, or that has such a branch or PR, is the League's: do not build it by hand (take it over
 with `CLAUDE.md` "Taking over from the League"), and do not approve a spec you are building. `/sdd-build <spec>` builds
 one in either mode.
-- **Microsoft's test apps, D134** (`docs/specs/microsoft-test-apps.md`, M66, issue #69). Status: proposed 2026-12-17, nothing
-  implemented. Start with task 1 (read the Pages size headroom from the latest run: 143.1 MB on 2026-12-17) and the red tests
-  of section 5. Until it lands the Observatory has no Microsoft test code: readers get the 20 BCQuality testing rules and pull
-  request summaries, and upstream tests on GitHub (`microsoft/BCApps`, `src/Layers/W1/Tests`).
 - **Layered answers, D106** (`docs/specs/layered-answers.md`, M44, issue #26). Status: built 2026-10-23 on stacked
   branches `build/layered-answers` and `-p1` to `-p6`, one PR per phase (#27 docs, #28 cross-links, #29 key facts, #30
   cautions, then hotfix lists, brief and search, never-less); merge in order. Not done until the first nightly ran:
@@ -34,6 +30,18 @@ edges and 1,350 unresolved, because a manual control run shared the BC30 checkou
 questions in its section 12).
 
 ## Where things stand
+
+**Built 2026-12-17 on `build/microsoft-test-apps`, not merged yet (MCP 0.15.3; MCP needs its publish):**
+- **Microsoft's test apps (D134, M66, issue #69).** A `tests` snapshot per major (BC28 to BC30), 2,286 object pages with
+  `test_role`, Library procedures in the symbol index, test files in `files.json`, the "Test code" chip, HTML only for the 238
+  Library codeunits. Measured: Pages tar 790.0 MB (+33.1 MB), snapshots about 31 MB per major. Spec section 12 lists the
+  deviations. Operator steps, in order: (1) merge the PR; (2) `gh workflow run publish-mcp.yml --ref main` (D40) for MCP
+  0.15.3: the section keys `tests` and `other_procedures` are in `packages/mcp/src/sections.ts`, and a server older than
+  0.15.3 still reads test pages, only under the keys `tests_<n>` and `other_procedures_<n>`; (3) read the first nightly:
+  the run report's `code.pages.test_objects` is 2,286 and `test_collisions` is absent, and the Mini's peak heap against the
+  763 MB below (the test extraction adds about 250 MB on a developer Mac; spec risk 5: above 10%, make it its own job
+  item); (4) the first Pages run's step "Size budget" says about 790 MB. Not done: `npm run check:leak` (needs the vault, so
+  only the Mini can run it) and the ask on issue #69 whether "data-driven tests" means the AI Test Toolkit.
 
 **Shipped 2026-12-07 (plugin 0.12.0 and MCP 0.15.2; MCP needs its publish):**
 - **A Business Central side check goes to the Observatory first (D133, M65).** `bcobs-lookup` and the other bcobs skills

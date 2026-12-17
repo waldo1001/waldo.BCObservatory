@@ -73,6 +73,26 @@ a `claude setup-token` token returns `unavailable:scope`.
 - The weekly narrative (`data/changes/narratives/<week>.json`) is one Sonnet call when a week's changes move
   (`quotas.change_narrative`); delete the file to have it written again.
 
+## Microsoft's test apps (D134)
+
+- What: a third snapshot kind, `data/code/<major>/tests/` (`country: "tests"`, not a country), for BC28 to BC30: the test and
+  Test Library apps of the W1 core. Config: `code.bcapps.tests` (BC29 `releases/29.x`, BC30 `main`) and
+  `code.sandbox-history.tests` (BC28, the StefanMaron mirror) in `config/versions.json`, each a `glob` plus the `apps`
+  (folder names; the name in the app's `app.json` is what the page shows). Adding a test app is one line there.
+- Readers: every reader of the folders under `data/code/<major>/` skips `tests` (`TESTS` in `pipeline/code/diff.ts`); a new
+  reader that lists them must do the same, or a "tests" country appears.
+- Pages: `renderCodePages` writes one page per test object (`content/objects/<type>/<id>.md`, `test_role` set); a page key a
+  W1, app or country page already has gets `-test` and the run report names it (`code.pages.test_collisions`, expected
+  absent; none exist in BC28 to BC30). An object with neither id nor name (the `dotnet` pseudo-objects) has no page.
+- Size, measured on 2026-12-17: snapshots 30.6, 31.4 and 31.7 MB for BC28, BC29, BC30 (ceiling 40 MB per major); 2,286 pages,
+  27.9 MB of markdown; the Pages tar grew 33.1 MB (756.9 to 790.0 MB). Only `library` objects have an HTML page. Read
+  the step "Size budget" of the Pages run after a change here; the warning starts at 800 MB.
+- Memory: extraction of the test apps adds 247 to 269 MB heap per major (measured on a developer Mac, not on the Mini).
+  After the first nightly with it, compare the nightly's peak heap with the 763 MB in `docs/HANDOFF.md`; above 10%,
+  run the test extraction as its own job item (spec risk 5).
+- Files: `data/code/<major>/files.json` has entries for test files (`cc: "tests"`), so a pull request that touches a test
+  lists its test page. Existing change records are not re-joined by this (the join commit does not move).
+
 ## Re-extraction after an extractor bump
 
 - A new `EXTRACTOR_VERSION` (`pipeline/code/extract.ts`) changes every code item's `input_hash` (`<sha>:x<n>`), so

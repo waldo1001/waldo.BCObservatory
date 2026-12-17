@@ -26,9 +26,10 @@ import { sha256 } from "../lib/text.js";
 import { objectKey, toolTipOf, type AlAction, type AlControl, type AlField, type AlObject, type AlProcedure } from "../code/extract.js";
 import { boundField, loadFieldDocs, type FieldDoc, type FieldDocs } from "../code/field-docs.js";
 import { isSkeleton, iterSnapshot, snapshotDir, type SnapshotManifest } from "../code/job.js";
-import { APPS, deprecations, type AlDiff, type ObjectDiff } from "../code/diff.js";
+import { APPS, TESTS, deprecations, type AlDiff, type ObjectDiff } from "../code/diff.js";
 import { callsIncoming, callsOutgoing, incoming, outgoing, readCalls, type CallEdge, type Calls, type RelEdge, type Relations } from "../code/relations.js";
 import { areaOf } from "../lib/systems.js";
+import { handlersOf, testRole, type TestRole } from "./test-role.js";
 import { versionRanges } from "../lib/versions.js";
 import { loadDocsObjects, type DocRef, type DocsObjects } from "../code/docs-objects.js";
 import { PIPELINE_VERSION } from "../version.js";
@@ -67,6 +68,27 @@ export interface CallsView { calls: Calls; in: Map<string, CallEdge[]>; out: Map
 export interface OwnObject { obj: AlObject; cc: string; major: string; manifest: SnapshotManifest; versions: string[] }
 /** Page key of a country's own object: the id alone would collide between countries. */
 export const ownPageKey = (o: Pick<AlObject, "type" | "id" | "name">, cc: string) => `${objectPageKey(o)}-${cc}`;
+/** A test object (D134) across the majors: its own life from the tests snapshots, and the major its page is rendered from. */
+export interface TestInfo { ref: Pick<AlObject, "type" | "id" | "name">; major: string; versions: string[]; changed: string[] }
+/** An object with neither an id nor a name (`dotnet.al`, 7 in BC30) has nothing to page: no test page (D134). */
+export const hasTestPage = (o: Pick<AlObject, "id" | "name">) => o.id !== null || o.name.trim() !== "";
+/** Suffix of a test page whose `type/id` a W1, first-party app or country page already has. */
+export const TEST_COLLISION_SUFFIX = "-test";
+/**
+ * Page keys of the test objects: `<type>/<id>`, and `<type>/<id>-test` when that key is taken by a product page (`taken`).
+ * A key that is taken twice has no page. Returns the contested page keys for the run report.
+ */
+export function testPageKeys(tests: Iterable<[string, Pick<AlObject, "type" | "id" | "name">]>, taken: ReadonlySet<string>): { keys: Map<string, string>; collisions: string[] } {
+  const used = new Set(taken), keys = new Map<string, string>(), collisions: string[] = [];
+  for (const [k, ref] of [...tests].sort(([a], [b]) => a.localeCompare(b, "en", { numeric: true }))) {
+    let pk = objectPageKey(ref);
+    if (used.has(pk)) { collisions.push(pk); pk = `${pk}${TEST_COLLISION_SUFFIX}`; }
+    if (used.has(pk)) continue;
+    used.add(pk); keys.set(k, pk);
+  }
+  return { keys, collisions };
+}
+
 export interface ObjectWorld {
   majors: string[]; preferred: Map<string, { obj: AlObject; major: string; manifest: SnapshotManifest }>; life: Map<string, Life>;
   replacedIn: Map<string, string[]>; docs: DocsObjects | null; topicsByUrl: Map<string, string[]>;
@@ -90,6 +112,8 @@ export interface ObjectWorld {
   crossLinks?: CrossLinks;
   /** D106: cautions the relevance guard attached, per page id (data/links/cautions.json). */
   cautions?: Record<string, Attached[]>;
+  /** Microsoft's test objects by object key (D134); the objects themselves are streamed when their pages are written. */
+  tests?: Map<string, TestInfo>;
 }
 
 /** Everything the object pages need, read once. */
@@ -121,6 +145,23 @@ export function loadObjectWorld(dataDir: string, contentDir: string): ObjectWorl
     for (const part of parts(m)) for (const o of iterSnapshot(dataDir, m, part)) {
       const k = objectKey(o);
       if (!preferred.has(k)) preferred.set(k, { obj: o, major: m, manifest: part === "w1" ? w1m : appm });
+    }
+  }
+  // Microsoft's test apps (D134): a life per object from their own snapshots, the major each page is rendered from; one
+  // object at a time, the objects are read again when the pages are written
+  const tests = new Map<string, TestInfo & { hash: string }>();
+  const testRank = (m: string) => { const i = order.indexOf(m); return i < 0 ? 99 : i; };
+  for (const m of majors) {
+    if (!exists(resolve(snapshotDir(dataDir, m, TESTS), "manifest.json"))) continue;
+    const seen = new Set<string>();
+    for (const o of iterSnapshot(dataDir, m, TESTS)) {
+      if (!hasTestPage(o)) continue;
+      const k = objectKey(o);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      const t = tests.get(k);
+      if (!t) tests.set(k, { ref: { type: o.type, id: o.id, name: o.name }, major: m, versions: [m], changed: [], hash: o.hash });
+      else { t.versions.push(m); if (t.hash !== o.hash) t.changed.push(m); t.hash = o.hash; if (testRank(m) < testRank(t.major)) t.major = m; }
     }
   }
   // countries that replace an object, in the newest major they have
@@ -164,7 +205,7 @@ export function loadObjectWorld(dataDir: string, contentDir: string): ObjectWorl
   const changes = new Map<string, ChangeRef[]>(exists(cbo) ? Object.entries(readJson<Record<string, unknown>>(cbo)).filter(([k]) => k !== "schema") as [string, ChangeRef[]][] : []);
   const fieldDocs = new Map<string, FieldDocs>();
   for (const m of majors) { const fd = loadFieldDocs(dataDir, m); if (fd) fieldDocs.set(m, fd); }
-  return { majors, preferred, life: new Map([...life].map(([k, { hash: _h, ...l }]) => [k, l])), replacedIn, docs: loadDocsObjects(dataDir), topicsByUrl, relations, calls, countryOnly, changes, fieldDocs, crossLinks: loadCrossLinks(dataDir), cautions: loadCautionLinks(dataDir) };
+  return { majors, preferred, life: new Map([...life].map(([k, { hash: _h, ...l }]) => [k, l])), replacedIn, docs: loadDocsObjects(dataDir), topicsByUrl, relations, calls, countryOnly, changes, fieldDocs, crossLinks: loadCrossLinks(dataDir), cautions: loadCautionLinks(dataDir), tests: new Map([...tests].map(([k, { hash: _h, ...t }]) => [k, t])) };
 }
 
 const REL_CAP = 50;
@@ -175,7 +216,7 @@ function countriesOf(dataDir: string): string[] {
   const set = new Set<string>();
   const root = resolve(dataDir, "code");
   if (!exists(root)) return [];
-  for (const m of readdirSync(root).filter((d) => /^\d+$/.test(d))) for (const cc of readdirSync(resolve(root, m))) if (cc !== "w1" && cc !== APPS) set.add(cc);
+  for (const m of readdirSync(root).filter((d) => /^\d+$/.test(d))) for (const cc of readdirSync(resolve(root, m))) if (cc !== "w1" && cc !== APPS && cc !== TESTS) set.add(cc);
   return [...set].sort();
 }
 
@@ -323,6 +364,77 @@ export function renderObjectPage(o: AlObject, w: ObjectWorld, major: string, man
   lines.push("Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).", "");
   // the closing pointer (D75): what we hold is above; the atlas only for bodies and per-procedure edges
   lines.push(...askYourAgent(o, own?.cc ?? null, callLines.length ? major : null));
+  return `---\n${toYaml(fm, { lineWidth: 0, version: "1.1" })}---\n\n${lines.join("\n").replace(/\n{3,}/g, "\n\n").trim()}\n`;
+}
+
+// ---------------------------------------------------------------------------------------------- test objects (D134)
+
+const MIRROR_REPO = "https://github.com/StefanMaron/MSDyn365BC.Sandbox.Code.History";
+
+/**
+ * The page of a Microsoft test object (D134): what is in the code (tests, handlers, library signatures, properties), a link per
+ * procedure to its line on GitHub, never a body. No relations, calls, countries, Learn or changes: those sections belong to product objects.
+ * `info` is the object's life across the tests snapshots, `pageKey` its page key (`<type>/<id>`, or `-test` after a collision).
+ */
+export function renderTestObjectPage(o: AlObject, info: TestInfo, pageKey: string, manifest: SnapshotManifest, majors: string[], now: Date): string {
+  const role: TestRole = testRole(o, o.app ?? "");
+  const title = titleOf(o);
+  const src = githubBlob(manifest.repo, manifest.commit, o.file);
+  const at = (p: AlProcedure) => `[line ${p.line}](${src}#L${p.line})`;
+  const events = o.procedures.filter((p) => p.event && p.event !== "subscriber");
+  const subs = o.procedures.filter((p) => p.subscribes_to);
+  const isTest = (p: AlProcedure) => p.attributes.some((a) => a.name.toLowerCase() === "test");
+  const tests = role === "test" ? o.procedures.filter(isTest) : [];
+  const handlerNames = new Set(tests.flatMap(handlersOf));
+  const mirror = manifest.source !== "bcapps";
+  const sinceOldest = info.versions[0] === majors[0];
+  const removedAfter = info.versions.at(-1) !== majors.at(-1);
+  const summary = [
+    `${title}${o.app ? ` in ${o.app}` : ""}${o.namespace ? ` (${o.namespace})` : ""}: Microsoft test code, ${role === "test" ? `${tests.length} tests` : role === "runner" ? "a test runner" : role === "library" ? "a test library codeunit" : "test support"}.`,
+    `${sinceOldest ? `Present since at least BC${info.versions[0]}` : `Introduced in BC${info.versions[0]}`}${info.versions.at(-1) !== info.versions[0] ? `, still in BC${info.versions.at(-1)}` : ""}${info.changed.length ? `, changed in ${versionRanges(info.changed)}` : ""}${removedAfter ? `, gone after BC${info.versions.at(-1)}` : ""}.`,
+  ].join(" ");
+  const fm = {
+    id: `object/${pageKey}`, type: "object", title, summary, tier: "official", language: "en",
+    tags: [o.type, ...(o.app ? [o.app.toLowerCase()] : []), "test code"],
+    versions: { introduced: sinceOldest ? null : info.versions[0], last_changed: info.changed.at(-1) ?? null, deprecated: null },
+    review: reviewOf(false),
+    generated: { at: now.toISOString(), pipeline: PIPELINE_VERSION, prompts: {}, input_hash: sha256(`${o.hash}|${info.versions}|${info.changed}|${manifest.commit}|${role}`) },
+    evidence: [{ kind: "code", url: src, title: `${o.file} (${manifest.branch})`, date: null, commit: manifest.commit, t: null, quote: null }],
+    links: { learn: [], objects: [], features: [], topics: [], localizations: [], videos: [], posts: [], guidelines: [] },
+    object_type: o.type, object_id: o.id, name: o.name, namespace: o.namespace, app: o.app, extends: o.extends,
+    first_version: info.versions[0], last_version: info.versions.at(-1)!, present_in: info.versions, changed_in: info.changed, source_major: info.major,
+    obsolete: o.obsolete, countries: [] as string[], ms_search_form_ids: [] as number[], test_role: role,
+    counts: { fields: o.fields.length, procedures: o.procedures.length, events: events.length, subscribers: subs.length, ...(role === "test" ? { tests: tests.length } : {}) },
+  };
+  validateOrThrow("frontmatter.object", fm, `test object page ${pageKey}`);
+
+  const lines: string[] = [`# ${title}`, "", `> ${summary}`, "",
+    `${o.app ?? "unknown app"}${o.namespace ? ` · ${o.namespace}` : ""} · ${versionRanges(info.versions)} · [source at ${manifest.commit.slice(0, 8)}](${src}) · facts from BC${info.major}`, "",
+    "Test code, not product code: part of Microsoft's own test apps, listed here so a question about a test or a library helper finds it. Procedure bodies are not stored here (D10); the line links open the source on GitHub.", "",
+    ...(mirror ? [`The BC${info.major} code of the test apps comes from the [community mirror of the Business Central sandbox code](${MIRROR_REPO}), not Microsoft's repository; the links below point into that mirror.`, ""] : [])];
+  const props = KEY_PROPS.filter((k) => k !== "Permissions").concat("TestPermissions").map((k) => [k, propOf(o.properties, k)] as const).filter(([, v]) => v !== null);
+  if (props.length) lines.push("## Properties", "", "| Property | Value |", "|---|---|", ...props.map(([k, v]) => `| ${k} | ${cell(v!)} |`), "");
+  if (o.fields.length) lines.push("## Fields", "", "| No. | Name | Type |", "|---|---|---|", ...o.fields.map((f) => `| ${f.id} | ${cell(f.name)} | ${cell(f.type)} |`), "");
+  if (o.values.length) lines.push("## Values", "", "| Ordinal | Name |", "|---|---|", ...o.values.map((v) => `| ${v.id} | ${cell(v.name) || "(blank)"} |`), "");
+  if (role === "test") {
+    lines.push(`## Tests (${tests.length})`, "", "| Procedure | Line | Handlers |", "|---|---|---|");
+    for (const p of tests) { const h = handlersOf(p).join(", "); lines.push(`| ${cell(p.name)} | ${at(p).replace(/^\[line (\d+)\]/, "[$1]")} |${h ? ` ${cell(h)}` : ""} |`); }
+    lines.push("");
+    const other = o.procedures.filter((p) => !isTest(p));
+    // one list item per procedure: a long comma line is one unsliceable row for the MCP's section budget (D93), and the biggest test codeunits have 1,000+
+    if (other.length) lines.push(`## Other procedures (${other.length})`, "", ...other.map((p) => `- ${cell(p.name)} (${[handlerNames.has(p.name) ? "handler" : "", p.scope !== "global" ? p.scope : "", p.event ? p.event : "", at(p)].filter(Boolean).join(", ")})`), "");
+  } else {
+    const pub = o.procedures.filter((p) => !p.event && p.scope !== "local");
+    const local = o.procedures.filter((p) => !p.event && p.scope === "local").length;
+    if (events.length) lines.push("## Events published", "", ...events.map((p) => `- \`${cell(sig(p))}\` (${p.event}) (${at(p)})`), "");
+    if (subs.length) lines.push("## Event subscriptions", "", ...subs.map((p) => `- ${cell(p.name)} subscribes to ${p.subscribes_to!.object_type} "${cell(p.subscribes_to!.object_name)}" ${cell(p.subscribes_to!.event)} (${at(p)})`), "");
+    if (pub.length) lines.push("## Procedures", "", ...pub.map((p) => `- \`${cell(sig(p))}\`${p.scope !== "global" ? ` (${p.scope})` : ""} (${at(p)})${p.doc ? `: ${cell(p.doc)}` : ""}`), ...(local ? ["", `Plus ${local} local procedures.`] : []), "");
+    else if (local) lines.push("## Procedures", "", `${local} local procedures, no public ones.`, "");
+  }
+  if (o.triggers.length) lines.push("## Triggers", "", o.triggers.join(", "), "");
+  lines.push("## Across versions", "", `- Present in: ${versionRanges(info.versions)}`, `- Changed (declaration) in: ${info.changed.length ? versionRanges(info.changed) : "none"}`, "");
+  lines.push("Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).", "");
+  lines.push("## Ask your agent", "", `Test pages hold structure and links to the lines on GitHub; the bodies are on GitHub, never here (D10). Open the line link for the source of a test or a library helper.`, "");
   return `---\n${toYaml(fm, { lineWidth: 0, version: "1.1" })}---\n\n${lines.join("\n").replace(/\n{3,}/g, "\n\n").trim()}\n`;
 }
 
@@ -614,7 +726,11 @@ export function renderLocalizationPage(cc: string, d: AlDiff, older: { major: st
 
 // ---------------------------------------------------------------------------------------------- run
 
-export interface CodePagesRun { objects: number; written: number; removed: number; localizations: number; own_objects?: number }
+export interface CodePagesRun {
+  objects: number; written: number; removed: number; localizations: number; own_objects?: number;
+  /** Test object pages (D134) and the page keys a test object shares with a product page (they got `-test`). */
+  test_objects?: number; test_collisions?: string[];
+}
 
 export function renderCodePages(dataDir: string, contentDir: string, now = new Date()): CodePagesRun {
   const w = loadObjectWorld(dataDir, contentDir);
@@ -659,6 +775,25 @@ export function renderCodePages(dataDir: string, contentDir: string, now = new D
     if (writeIfChanged(objectPagePath(contentDir, pk), renderObjectPage(own.obj, w, own.major, own.manifest, now, hasLoc, own))) run.written++;
     run.own_objects = (run.own_objects ?? 0) + 1;
   }
+  // Microsoft's test objects (D134): pages of their own, from their own snapshots, streamed one object at a time
+  if (w.tests?.size) {
+    const { keys, collisions } = testPageKeys([...w.tests].map(([k, t]) => [k, t.ref] as [string, TestInfo["ref"]]), used);
+    const done = new Set<string>();
+    for (const m of w.majors) {
+      const mp = resolve(snapshotDir(dataDir, m, TESTS), "manifest.json");
+      if (!exists(mp)) continue;
+      const manifest = readJson<SnapshotManifest>(mp);
+      for (const o of iterSnapshot(dataDir, m, TESTS)) {
+        const k = objectKey(o), info = w.tests.get(k), pk = keys.get(k);
+        if (!info || !pk || info.major !== m || done.has(k)) continue;
+        done.add(k);
+        wanted.add(pk);
+        if (writeIfChanged(objectPagePath(contentDir, pk), renderTestObjectPage(o, info, pk, manifest, w.majors, now))) run.written++;
+      }
+    }
+    run.test_objects = done.size;
+    if (collisions.length) run.test_collisions = collisions;
+  }
   run.objects = wanted.size;
   for (const f of listFiles(resolve(contentDir, "objects"), ".md")) {
     const pk = relative(resolve(contentDir, "objects"), f).replace(/\.md$/, "");
@@ -682,11 +817,11 @@ export function renderCodePages(dataDir: string, contentDir: string, now = new D
     run.localizations++;
   }
   for (const f of listFiles(resolve(contentDir, "localizations"), ".md")) if (!byCountry.has(f.slice(f.lastIndexOf("/") + 1, -3))) removeIfExists(f);
-  renderCodeIndexes(contentDir, w, pageKeys, byCountry);
+  renderCodeIndexes(contentDir, w, pageKeys, byCountry, run.test_objects ?? 0);
   return run;
 }
 
-function renderCodeIndexes(contentDir: string, w: ObjectWorld, pageKeys: Map<string, string>, byCountry: Map<string, { major: string; path: string }[]>): void {
+function renderCodeIndexes(contentDir: string, w: ObjectWorld, pageKeys: Map<string, string>, byCountry: Map<string, { major: string; path: string }[]>, testObjects = 0): void {
   const byType = new Map<string, { pk: string; o: AlObject }[]>();
   for (const [k, pk] of pageKeys) { const o = w.preferred.get(k)!.obj; byType.set(o.type, [...(byType.get(o.type) ?? []), { pk, o }]); }
   const types = [...byType.keys()].sort();
@@ -694,7 +829,8 @@ function renderCodeIndexes(contentDir: string, w: ObjectWorld, pageKeys: Map<str
     "> Every W1 and first-party app object of Business Central (BC" + w.majors.join(", BC") + "), extracted from the code: fields, keys, procedures, events,",
     "> subscriptions, obsolete state, versions, countries that replace it, Learn pages naming it. Frontmatter: schemas/frontmatter.object.json.",
     "> Related objects (both documented in one hub) and the object's first-party app page (content/apps/): data/links/related.json.", "",
-    `${pageKeys.size} objects. Per type:`, "", ...types.map((t) => `- [${TYPE_LABEL[t] ?? t}](${t}/llms.txt): ${byType.get(t)!.length}`), ""];
+    `${pageKeys.size} objects. Per type:`, "", ...types.map((t) => `- [${TYPE_LABEL[t] ?? t}](${t}/llms.txt): ${byType.get(t)!.length}`), "",
+    ...(testObjects ? [`${testObjects.toLocaleString("en")} more pages are Microsoft's test code (test_role in the frontmatter, D134): structure and links to the lines on GitHub, never source. They are not in the lists below; find them with bc_search (filter app, for example "Tests-ERM") or bc_get_object.`, ""] : [])];
   writeIfChangedText(resolve(contentDir, "objects", "llms.txt"), top.join("\n"));
   for (const t of types) {
     const rows = byType.get(t)!.sort((a, b) => (a.o.id ?? 0) - (b.o.id ?? 0) || a.o.name.localeCompare(b.o.name));

@@ -14,7 +14,7 @@ export const DEFAULT_BUDGET = 30_000, MIN_BUDGET = 5_000;
 export const PREVIEW_ROWS = 5, ROW_CLIP = 200, PROSE_CLIP = 800, HEAD_LINE_MAX = 120;
 export const FM_LIST_CHARS = 600, FM_LIST_MIN = 3, RESERVE = 300;
 
-/** The 25 headings pipeline/render/object.ts emits on object pages, with the key an agent passes as `section`. */
+/** The 27 headings pipeline/render/object.ts emits on object pages (two of them, Tests and Other procedures, of a test object, D134), with the key an agent passes as `section`. */
 export const OBJECT_KEYS: Record<string, string> = {
   "Properties": "properties",
   "Fields": "fields",
@@ -26,6 +26,8 @@ export const OBJECT_KEYS: Record<string, string> = {
   "Trigger event subscribers": "trigger_subscribers",
   "Event subscriptions": "subscriptions",
   "Procedures": "procedures",
+  "Tests": "tests",
+  "Other procedures": "other_procedures",
   "Triggers": "triggers",
   "Relations": "relations",
   "Referenced by": "referenced_by",
@@ -66,7 +68,9 @@ export function budgetOf(env: string | undefined): number {
 }
 
 export function sectionKey(heading: string): string {
-  return OBJECT_KEYS[heading] ?? snake(heading);
+  // a count in the heading ("Tests (3)", D134) is not part of the key
+  const bare = heading.replace(/\s+\(\d+\)$/, "");
+  return OBJECT_KEYS[bare] ?? snake(bare);
 }
 
 /** Head, rows and tail of a section's lines (D93 4.1, rules 1-5). No text of the page is lost. */

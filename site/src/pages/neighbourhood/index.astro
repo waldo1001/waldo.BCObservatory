@@ -5,6 +5,7 @@
  * code/neighbours/<major>/<system>.json; the list is the first view and the picture a second one on it.
  */
 import { getCollection } from "astro:content";
+import { isTestPage } from "../../lib/test-pages";
 import Base from "../../layouts/Base.astro";
 import Badges from "../../components/Badges.astro";
 import Breadcrumb from "../../components/Breadcrumb.astro";
@@ -18,7 +19,7 @@ const majors = relationMajors();
 // tier and review per object: the common pair once, the exceptions by key (today every object page is official, derived: D77)
 const pairs = new Map<string, number>(), byKey: Record<string, string> = {};
 for (const e of await getCollection("objects")) {
-  if (e.data.country) continue;
+  if (e.data.country || isTestPage(e.data)) continue;
   const pair = `${e.data.tier ?? "official"}|${e.data.review?.state ?? "derived"}`;
   pairs.set(pair, (pairs.get(pair) ?? 0) + 1);
   byKey[`${e.data.object_type}/${e.data.object_id ?? String(e.data.name).toLowerCase()}`] = pair;

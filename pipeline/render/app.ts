@@ -150,7 +150,7 @@ export function renderAppPages(dataDir: string, contentDir: string, now = new Da
   const apps = firstPartyApps(dataDir);
   const dir = resolve(contentDir, "apps");
   const pages = (section: string) => listFiles(resolve(contentDir, section), ".md").map((f) => frontmatterOf(readText(f))).filter((fm): fm is Record<string, any> => !!fm?.id);
-  const objectPages = pages("objects").filter((fm) => fm.type === "object");
+  const objectPages = pages("objects").filter((fm) => fm.type === "object" && !fm.test_role); // test objects (D134) are no app objects
   const byApp = new Map<string, AppObject[]>();
   for (const fm of objectPages) {
     if (fm.country || !fm.app || !apps.has(String(fm.app))) continue;

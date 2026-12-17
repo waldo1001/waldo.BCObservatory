@@ -24,7 +24,8 @@ cross-referenced, agent-first knowledge base. This file is the entry point for h
    `data/code/timelines/`, version diffs in `data/code/diffs/version/`. A localization (BE, NL, ...) is an overlay on
    W1; see `content/localizations/` and `data/code/diffs/country/`.
 5. Sections: `topics/` (Learn hubs), `objects/<type>/<id>` (AL objects of W1 and Microsoft's first-party apps,
-   BC28-30), `localizations/`, `features/` (Microsoft 365 roadmap), `videos/`, `posts/` (community, derived),
+   BC28-30; also the W1 core's test objects, recognisable by `test_role` in the frontmatter: structure, handlers and Library
+   signatures with links to the lines on GitHub, never source, and not counted with the product's objects; `data/code/<major>/tests/`, D134), `localizations/`, `features/` (Microsoft 365 roadmap), `videos/`, `posts/` (community, derived),
    `sources/` (footprints), `digests/` (weekly, with the deprecation radar), `changes/<repo>/<n>` (merged pull
    requests of Microsoft's Business Central repositories, BCApps ones joined to the object pages they changed, D61),
    `releases/al-<version>` (the AL Language extension's changelog, one page per version, D85), `hotfixes/<update>` (Microsoft
@@ -77,7 +78,7 @@ cross-referenced, agent-first knowledge base. This file is the entry point for h
 | `schemas/` | JSON Schemas for frontmatter, sources, manifest items, graph, AL objects, diffs, LLM outputs |
 | `pipeline/` | the nightly pipeline: `lib`, `orchestrator`, `ingest`, `caption`, `extract`, `code`, `summarize`, `link`, `validate`, `review`, `render` |
 | `content/` | generated knowledge base (markdown + frontmatter) |
-| `data/` | generated machine data: manifest, captions (Microsoft only), code JSON, indexes, graph, roadmap, overrides |
+| `data/` | generated machine data: manifest, captions (Microsoft only), code JSON (`data/code/<major>/{w1,apps,tests,<cc>}`; `tests` is Microsoft's W1 core test apps, D134, not a country), indexes, graph, roadmap, overrides |
 | `site/` | Astro site, deployed to GitHub Pages; `site/src/about/about.md` is the owner's hand-written About text (D83), the one prose file that is not generated: edit it directly |
 | `packages/mcp/` | the `bc-observatory` MCP server (npx) |
 | `plugin/` | Claude Code plugin (skills + MCP config) |

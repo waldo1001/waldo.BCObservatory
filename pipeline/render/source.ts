@@ -126,7 +126,7 @@ export function renderSourcesAndCoverage(contentDir: string, dataDir: string, no
   const counts: Coverage["counts"] = Object.fromEntries(systems.map((s) => [s, Object.fromEntries(pillars.map((p) => [p, 0]))]));
   const bump = (s: string | undefined, p: string) => { if (s && counts[s]) counts[s][p]++; };
   for (const { fm } of pages) {
-    if (fm.type === "object") bump(objectSystem(fm.namespace), "objects");
+    if (fm.type === "object") { if (!fm.test_role) bump(objectSystem(fm.namespace), "objects"); } // test objects (D134) are not coverage
     else if (fm.type === "video") bump(fm.system, "videos");
     else if (fm.type === "post") bump(fm.system, "posts");
     else if (fm.type === "feature") bump(fm.system, "features");
