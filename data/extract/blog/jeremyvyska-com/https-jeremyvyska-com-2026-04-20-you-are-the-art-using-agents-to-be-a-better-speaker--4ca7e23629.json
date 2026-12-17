@@ -1,0 +1,62 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/",
+  "url": "https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/",
+  "title": "You Are the Art – Using Agents to Be a Better Speaker",
+  "source": "jeremyvyska-com",
+  "published_at": "2026-04-20T20:29:57.000Z",
+  "words": 1913,
+  "summary": "A presenter shares how AI tools helped analyze a conference talk recording to measure delivery mechanics and psychological design elements, enabling data-driven improvement of speaking craft. The post argues that AI's value lies in helping humans see themselves more clearly during skill development, not in replacing human judgment.",
+  "key_points": [
+    "Speaker recorded a 90-minute talk and used AI analysis tools to extract delivery metrics like speaking pace, filler word frequency, pause timing, and landmark tracking against the outline",
+    "Analysis revealed specific improvements needed: speaking too fast in Act 1 (200+ WPM), saying 'like' and 'actually' excessively, and using the central thesis word only twice across 87 minutes",
+    "A second layer of analysis was added based on speech coaching frameworks (Kirkpatrick, Cialdini, Kahneman, Edmondson) to evaluate psychological design, influence principles, and call-to-action clarity",
+    "The core insight follows Brandon Sanderson's principle that growth comes from the creator's transformation during the work, not from AI outputs; the AI enables measurement while human judgment drives improvement"
+  ],
+  "systems": [
+    "copilot",
+    "development"
+  ],
+  "topics": [
+    "ai agents",
+    "skill development",
+    "measurement",
+    "public speaking",
+    "coaching",
+    "feedback analysis"
+  ],
+  "objects": [],
+  "features": [
+    "speech analysis",
+    "transcript evaluation",
+    "filler word detection",
+    "pace measurement",
+    "pause inventory",
+    "refrain tracking",
+    "psychological safety markers",
+    "call-to-action auditing"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "The AI didn't get better at evaluating speakers. I got better at evaluating myself.",
+      "why_it_matters": "Captures the core insight that AI's value is in augmenting human capability and self-awareness, not replacing human judgment or expertise."
+    },
+    {
+      "text": "You are the art, in this case, the AI helps you see yourself more clearly while you're making it.",
+      "why_it_matters": "Directly applies Sanderson's thesis to practical tool use, showing how AI supports creative growth through enhanced self-perception during skill development."
+    },
+    {
+      "text": "The people getting real leverage from AI aren't the ones generating the most output. Those people are mostly just producing mediocre work faster.",
+      "why_it_matters": "Highlights a critical distinction about AI effectiveness: strategic placement of AI tools around expertise amplifies results more than wholesale output generation."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011751,
+    "posts_in_call": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12707,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12707",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T10:30:56Z",
+  "merge_commit_sha": "359ac17f7b3f97dd46b2574f18e6c0178a95ca6b",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate CZ layer files",
+  "body_hash": "3444f4a6ca0a9bdbf5bd1dd2ad779158253858717a59c1eabae146c1063a403d",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/CZ/BaseApp/Sales/FinanceCharge/FinanceChargeMemoLine.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1270,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CZ/Tests/Report/ERMFinancialReports.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 3070,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/CZ/Tests/SCM-Assembly/SCMKittingD3Part1.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1680,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/CZ/Tests/SCM-Assembly/SCMKittingItemprofit.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1239,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/CZ/Tests/TestLibraries/dotnet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 54,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 0,
+    "deletions": 7313,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/CZ/BaseApp/Sales/FinanceCharge/FinanceChargeMemoLine.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

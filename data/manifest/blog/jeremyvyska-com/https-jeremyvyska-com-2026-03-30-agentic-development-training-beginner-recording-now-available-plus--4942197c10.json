@@ -7,15 +7,39 @@
   "url": "https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/",
   "published_at": "2026-03-30T19:21:15.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:15:58.604Z",
+      "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md",
+      "words": 581
+    },
+    "extracted": {
+      "at": "2026-12-17T00:16:17.336Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.004994
+    },
+    "summarized": {
+      "at": "2026-12-17T00:16:17.338Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:16:17.339Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:16:17.348Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md"
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-16T02:18:56.651Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ed30f4a98dbcfe468f92322ed6d5c7429ea12e0495a23095377bc431401ebd9b"
 }

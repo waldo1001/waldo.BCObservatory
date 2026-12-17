@@ -6,10 +6,18 @@
   "title": "[Main]-XRechnung/ZUGFeRD - G/L Account and Fixed Asset lines without Unit of Measure Code ",
   "url": "https://github.com/microsoft/BCApps/pull/14988",
   "published_at": "2026-12-16T05:35:19Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:17:01.601Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
     }
   },
   "input_hash": "627d4b794c0974084a56c66089b62967d46f8209:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "xrechnung zugferd g l account and fixed asset lines without unit of measure code"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a3742c0241b9cbfef410fb7ae528fe708a219ade06133c53505fd9dede001146"
 }

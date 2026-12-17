@@ -1,0 +1,112 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15380,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15380",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T11:09:42Z",
+  "merge_commit_sha": "c126dc0ab47691cbe385c72a6e1a736c6e5b9040",
+  "author": "kckMS",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Show readable troubleshooting report conversations",
+  "body_hash": "065a189da9cb126b83fc555e3257ca3ed76411e73d0cd5fc3673d51889334661",
+  "fixes_issues": [],
+  "work_items": [
+    651767
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/AI/README.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "src/System Application/App/AI/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingFormatter.Codeunit.al",
+      "status": "added",
+      "additions": 251,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionCard.Page.al",
+      "status": "modified",
+      "additions": 38,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test Library/AI/src/CopilotTestLibrary.Codeunit.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/AI/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/System Application/Test/AI/src/TroubleshootingReportTest.Codeunit.al",
+      "status": "added",
+      "additions": 217,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 7,
+    "additions": 520,
+    "deletions": 9,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionCard.Page.al",
+        "status": "modified",
+        "key": "page/7786",
+        "type": "page",
+        "id": 7786,
+        "name": "Troubleshooting Session Card",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7786"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingFormatter.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

@@ -6,10 +6,18 @@
   "title": "Bank Rec. with Copilot: Don't fail match proposals when no unmatched lines remain",
   "url": "https://github.com/microsoft/BCApps/pull/14878",
   "published_at": "2026-12-16T11:28:52Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:16:58.535Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "c1e3364c7f97509bb4ac52d59b3d5d1ce67a754a:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": false,
     "title_key": "bank rec with copilot don t fail match proposals when no unmatched lines remain"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c5040bcc28b4ebb5149dfa26e4d66f9659d2f5f4cb3567848f4d867b8301ef49"
 }

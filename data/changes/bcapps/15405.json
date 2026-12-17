@@ -1,0 +1,121 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15405,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15405",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T10:05:40Z",
+  "merge_commit_sha": "fa2fa747bf26b58d7dadb55801432adc4615fb3d",
+  "author": "Alexander-Ya",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Expense Agent] Restrict corporate card samples to evaluation companies",
+  "body_hash": "2824df84e04646b2d449f53a6e0965cd084b30936288d1463069f4663ed30855",
+  "fixes_issues": [],
+  "work_items": [
+    665268
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardProviders.Page.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/EACreateCorpCardSetup.Codeunit.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Pages/ExpenseAgentSetup.Page.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardSelectionTests.Codeunit.al",
+      "status": "modified",
+      "additions": 60,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardSelectionUITests.Codeunit.al",
+      "status": "modified",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/Helper/EACorpCardTestLib.Codeunit.al",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 124,
+    "deletions": 1,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardProviders.Page.al",
+        "status": "modified",
+        "key": "page/7434",
+        "type": "page",
+        "id": 7434,
+        "name": "EA Corp Card Providers",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7434"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/EACreateCorpCardSetup.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7442",
+        "type": "codeunit",
+        "id": 7442,
+        "name": "EA Create Corp Card Setup",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7442"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Pages/ExpenseAgentSetup.Page.al",
+        "status": "modified",
+        "key": "page/6996",
+        "type": "page",
+        "id": 6996,
+        "name": "Expense Agent Setup",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/6996"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

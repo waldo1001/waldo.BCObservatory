@@ -7,7 +7,7 @@
   "url": "https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/",
   "published_at": "2026-04-20T20:29:57.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,6 +16,24 @@
       "at": "2026-12-17T00:15:14.907Z",
       "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2026-04-20-you-are-the-art-using-agents-to-be-a-better-speaker--4ca7e23629.md",
       "words": 1913
+    },
+    "extracted": {
+      "at": "2026-12-17T00:15:31.509Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.011751
+    },
+    "summarized": {
+      "at": "2026-12-17T00:15:31.510Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:15:31.511Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:15:31.523Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2026-04-20-you-are-the-art-using-agents-to-be-a-better-speaker--4ca7e23629.md"
     }
   },
   "input_hash": null,
@@ -23,5 +41,5 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8cfc0f2f332d5ce1b0d1e468baca2ed8d65257c2457fa6b097cace5f89e9331b"
+  "output_hash": "3840af1192653c74e026ae80c30c452341c3dadd5dcac647d986ae4ba36e3455"
 }

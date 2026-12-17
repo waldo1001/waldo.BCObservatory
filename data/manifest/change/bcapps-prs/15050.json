@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "25631f892716446f4e51fa46b3459779ae56b54d:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15050,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "all e unit cost lcy is recalculated incorrectly after adjusting vat amount from statistics when prices including vat is enabled"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-17T02:16:49.952Z"
 }

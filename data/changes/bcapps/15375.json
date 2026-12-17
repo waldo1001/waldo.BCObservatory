@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15375,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15375",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-16T11:24:13Z",
+  "merge_commit_sha": "6a9de8cfab677a6adf418222e3d3fa34cade7c43",
+  "author": "neeleshsinghal",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[29.X]-[BCMVP #86]Field not copied to Finance Charge Memo in Finnish Localization",
+  "body_hash": "8962c6efc4c735aeeb6ed22d1739b633289c154d95997e69fa1376e610cb7190",
+  "fixes_issues": [],
+  "work_items": [
+    659766
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/FI/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/Tests/Local/ReferenceNoTest.Codeunit.al",
+      "status": "modified",
+      "additions": 96,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 98,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "29",
+    "commit": "fd7800f4221d4716ae7eeb5e342a4fab101b5de6",
+    "objects": [
+      {
+        "path": "src/Layers/FI/BaseApp/Sales/Reminder/ReminderLine.Table.al",
+        "status": "modified",
+        "key": "table/296",
+        "type": "table",
+        "id": 296,
+        "name": "Reminder Line",
+        "app": "Base Application",
+        "cc": "fi",
+        "page": "table/296"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

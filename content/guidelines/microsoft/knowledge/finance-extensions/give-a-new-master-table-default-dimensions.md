@@ -23,16 +23,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-17T00:15:58.457Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a3f43d147777a3ccf96ab775a22a2fa48f2e55f2
+  input_hash: 14c5fc40dec363b837429e4eda3dcccb88ad173f
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md
     title: "microsoft/BCQuality: Give a new master table default dimensions, and a custom document a Dimension Set ID"
-    date: "2026-12-08"
-    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -108,6 +108,8 @@ For a custom document, keep `Dimension Set ID` and the shortcut dimension fields
 
 See sample: [`give-a-new-master-table-default-dimensions.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.good.al).
 
+For designing dimensions for a feature end to end, start from [plan the dimension sources of a custom document](../feature-design/plan-the-dimension-sources-of-a-custom-document.md).
+
 ## Anti Pattern
 
 Add global dimension fields to a new master table and stop there. Users can set default dimensions on the Default Dimensions page, but the record's global dimension fields never update. Renaming or deleting the record leaves orphaned `Default Dimension` rows. Copying dimension codes into a custom document's own code fields, without a `Dimension Set ID`, gives posting nothing to transfer.
@@ -135,4 +137,4 @@ See sample: [`give-a-new-master-table-default-dimensions.bad.al`](https://github
 
 ---
 
-From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

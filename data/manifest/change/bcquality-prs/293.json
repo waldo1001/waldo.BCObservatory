@@ -6,10 +6,18 @@
   "title": "Add an experimental AL feature design skill",
   "url": "https://github.com/microsoft/BCQuality/pull/293",
   "published_at": "2026-12-16T09:15:20Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:17:08.088Z",
+      "change_class": "code",
+      "files": 21,
+      "al": 7,
+      "objects": 0,
+      "unjoined": 7
     }
   },
   "input_hash": "840b632c7b7190100be0c362ba8daa5cba798318:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "add an experimental al feature design skill"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4cb7aac82882e43fcf30a8960c720e32b02632480ff360d87b7229c047985dfd"
 }

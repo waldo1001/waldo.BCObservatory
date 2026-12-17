@@ -1,0 +1,64 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15417,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15417",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T10:30:56Z",
+  "merge_commit_sha": "13383979a9092cbce8b491d0486df4fb2cc65c62",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[SOA] Allow the Sales Order Agent to update Application Area Setup",
+  "body_hash": "0023b570771ff0b65556f11f36be4166503ed4d1f20736034798a69de3e2ca38",
+  "fixes_issues": [],
+  "work_items": [
+    663011
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/SalesOrderAgent/app/src/Permissions/SOAEdit.permissionset.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/SalesOrderAgent/app/src/Permissions/SOAEdit.permissionset.al",
+        "status": "modified",
+        "key": "permissionset/4405",
+        "type": "permissionset",
+        "id": 4405,
+        "name": "SOA - Edit",
+        "app": "SalesOrderAgent",
+        "cc": "w1",
+        "page": "permissionset/4405"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "SalesOrderAgent"
+  ]
+}

@@ -6,7 +6,7 @@
   "title": "Disable auto-merge for AL-Go pull requests",
   "url": "https://github.com/microsoft/BCApps/pull/15267",
   "published_at": "2026-12-16T15:15:47Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -30,5 +30,8 @@
     ],
     "community_contribution": false,
     "title_key": "disable auto merge for al go pull requests"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-17T00:15:45.185Z",
+  "retry_after": null
 }

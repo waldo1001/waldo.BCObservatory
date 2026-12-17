@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "334b5bbfdf6b053c96980602a9d22c7b6df5b0fa:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15434,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "route application owned files to bc app reviewers"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-17T02:15:27.931Z"
 }

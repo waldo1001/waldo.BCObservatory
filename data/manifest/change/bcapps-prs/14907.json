@@ -6,10 +6,18 @@
   "title": "[Item Tracking] Address review feedback on tracking code change validation",
   "url": "https://github.com/microsoft/BCApps/pull/14907",
   "published_at": "2026-12-16T11:44:24Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:16:57.552Z",
+      "change_class": "code",
+      "files": 28,
+      "al": 22,
+      "objects": 13,
+      "unjoined": 9
     }
   },
   "input_hash": "9bf373f0777fb1fa5ed158bcad582a66e9e8a470:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "item tracking address review feedback on tracking code change validation"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "fa63f30965100e2fe33d34b930ab32f2b10eebbf7c3cd1aea48955814da31f09"
 }

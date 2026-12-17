@@ -6,10 +6,18 @@
   "title": "Bank: Keep automatic matches when Apply Automatically runs again",
   "url": "https://github.com/microsoft/BCApps/pull/14891",
   "published_at": "2026-12-16T11:28:53Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:16:57.888Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 1,
+      "unjoined": 1
     }
   },
   "input_hash": "433a685d37bfd1b7377491792d28e8d0ad3bf766:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "bank keep automatic matches when apply automatically runs again"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "306dd62fcf03d164b51199e71b80668f65666cd56e7c5bfc333b8387177bd035"
 }

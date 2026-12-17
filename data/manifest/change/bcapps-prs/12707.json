@@ -6,10 +6,18 @@
   "title": "Remove duplicate CZ layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12707",
   "published_at": "2026-12-16T10:30:56Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:16:59.773Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
     }
   },
   "input_hash": "359ac17f7b3f97dd46b2574f18e6c0178a95ca6b:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "remove duplicate cz layer files"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f70ab6f81bda541e79cb6e22e75964dfb8958b64f8e256ba4e3daa44fe4e827a"
 }

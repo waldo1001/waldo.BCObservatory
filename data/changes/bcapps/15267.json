@@ -1,0 +1,41 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15267,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15267",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T15:15:47Z",
+  "merge_commit_sha": "6154953698950c2ccefb4f8843af24a713056c5b",
+  "author": "mazhelez",
+  "author_type": "User",
+  "labels": [
+    "Build: Automation",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Disable auto-merge for AL-Go pull requests",
+  "body_hash": "b500e11b9f5debd7e1aeffbc22e2eadf9365d86221ad3f6f2500cbadcc8ba220",
+  "fixes_issues": [],
+  "work_items": [
+    664232
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

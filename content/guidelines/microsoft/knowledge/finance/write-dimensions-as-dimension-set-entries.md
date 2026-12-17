@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:01.545Z"
+  at: "2026-12-17T00:16:51.525Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0764f20103d6c354bee47de880ee9cd76886173a
+  input_hash: 79ac54a96acbe27caeb9ba46669b4652eea59ad1
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/write-dimensions-as-dimension-set-entries.md
     title: "microsoft/BCQuality: Copy complete posting dimension sets, not only shortcut projections"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -82,6 +82,8 @@ When line-specific dimensions must survive a header change, use the appropriate 
 
 See sample: [`write-dimensions-as-dimension-set-entries.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/write-dimensions-as-dimension-set-entries.good.al).
 
+To design a feature that carries its own data through this process, see [plan the dimension sources of a custom document](../feature-design/plan-the-dimension-sources-of-a-custom-document.md).
+
 ## Anti Pattern
 
 A routine intended to copy **all** posting dimensions copies only global/shortcut codes, or assigns a set ID without synchronizing the destination's stored projections. Require evidence of a complete-transfer intent and inspect surrounding validation; an explicit change to one selected dimension or a read-only filter is not this defect.
@@ -109,4 +111,4 @@ See sample: [`write-dimensions-as-dimension-set-entries.bad.al`](https://github.
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

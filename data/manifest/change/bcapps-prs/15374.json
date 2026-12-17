@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "9b5b2cad18e1326284aa9ca6a52205c938acb56e:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15374,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "soa fix incoming email contact warnings and sender display"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-17T02:15:58.582Z"
 }

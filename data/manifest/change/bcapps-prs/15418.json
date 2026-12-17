@@ -6,10 +6,18 @@
   "title": "[29.x]-Multiple Shipment Dates consolidated into one Invoice / E-Document result in the same date used for all lines in E-Document log files for XRECHNUNG and ZUGFeRD in the German version.",
   "url": "https://github.com/microsoft/BCApps/pull/15418",
   "published_at": "2026-12-16T11:59:24Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:16:56.874Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
     }
   },
   "input_hash": "1bfb32a6077ac8270789f4b48d0f059e810fd324:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "multiple shipment dates consolidated into one invoice e document result in the same date used for all lines in e document log files for xrechnung and zugferd in the german version"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "75b745ee9ee2cd3829d019d986550768811b1e301df193c3953355eecfeb6576"
 }

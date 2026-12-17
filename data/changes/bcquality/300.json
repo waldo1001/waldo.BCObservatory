@@ -1,0 +1,392 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 300,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/300",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-16T12:19:48Z",
+  "merge_commit_sha": "63d8cb1e909872e161bea39de2bd92a54fb92bd0",
+  "author": "demiliani",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Complete the AL feature design maps and cross-domain links",
+  "body_hash": "4f86dbc88212b9e26a0200ebd709192f99d9630255a167c50de61a8b05e9620f",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "docs/using-bcquality.md",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 3,
+      "class": "docs"
+    },
+    {
+      "path": "microsoft/knowledge/data-modeling/activate-new-price-calculation-handler-via-onfindsupportedsetup.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/data-modeling/dimension-management-wiring.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/data-modeling/extend-price-source-type-must-sync-document-subset-enum.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/data-modeling/new-price-source-must-add-candidate-and-trigger-recalculation.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/data-modeling/round-calculated-unit-prices-to-unit-amount-precision.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.bad.al",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.good.al",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.md",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.bad.al",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.good.al",
+      "status": "added",
+      "additions": 74,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.md",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-a-change-to-a-shipped-feature.md",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-a-custom-document-with-posting.md",
+      "status": "added",
+      "additions": 53,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-a-custom-field-across-a-process.md",
+      "status": "added",
+      "additions": 79,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-gl-account-determination-for-a-finance-feature.md",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.bad.al",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.good.al",
+      "status": "added",
+      "additions": 113,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.md",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.bad.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.good.al",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.md",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/finance/post-ledger-entries-through-posting-codeunits.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/finance/write-dimensions-as-dimension-set-entries.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 30,
+    "additions": 1042,
+    "deletions": 3,
+    "al": 29
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/data-modeling/activate-new-price-calculation-handler-via-onfindsupportedsetup.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/data-modeling/dimension-management-wiring.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/data-modeling/extend-price-source-type-must-sync-document-subset-enum.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/data-modeling/new-price-source-must-add-candidate-and-trigger-recalculation.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/data-modeling/round-calculated-unit-prices-to-unit-amount-precision.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-a-change-to-a-shipped-feature.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-a-custom-document-with-posting.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-a-custom-field-across-a-process.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-gl-account-determination-for-a-finance-feature.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/finance/post-ledger-entries-through-posting-codeunits.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/finance/write-dimensions-as-dimension-set-entries.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

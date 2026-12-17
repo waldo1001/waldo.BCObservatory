@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:00.850Z"
+  at: "2026-12-17T00:16:47.687Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: aefb6bb1b8b4e51a543ea030a2a17efd2a1b21eb
+  input_hash: bdc180c412fee04f7872f2ff21cfb2aac3625eb1
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/post-ledger-entries-through-posting-codeunits.md
     title: "microsoft/BCQuality: Create financial ledger entries through the owning posting engine"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -108,6 +108,8 @@ Exclude temporary buffers and the standard engine's own insertion points. A chec
 
 See sample: [`post-ledger-entries-through-posting-codeunits.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/post-ledger-entries-through-posting-codeunits.good.al).
 
+To design a feature that carries its own data through this process, see [post finance journal lines from feature code in a dedicated batch](../finance-extensions/post-finance-journal-lines-from-code-in-a-dedicated-batch.md), [carry Gen. Journal Line fields to G/L, VAT and bank entries, and plan their reversal](../finance-extensions/carry-gen-journal-line-fields-to-gl-vat-and-bank-entries.md) and [plan G/L account determination and posting for a finance feature](../feature-design/plan-gl-account-determination-for-a-finance-feature.md).
+
 ## Anti Pattern
 
 Create posted financial effects by directly inserting the Finance-owned records named above outside their owning posting workflow. Resolve the actual record type, operation, and lifecycle; do not match `*Ledger Entry` as a wildcard. Balanced debit/credit values, copied dimensions, `Insert(true)`, and a lock around entry-number allocation do not turn raw inserts into a complete posting.
@@ -139,4 +141,4 @@ See sample: [`post-ledger-entries-through-posting-codeunits.bad.al`](https://git
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

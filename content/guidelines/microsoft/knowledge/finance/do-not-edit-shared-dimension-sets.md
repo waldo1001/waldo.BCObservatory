@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:00.595Z"
+  at: "2026-12-17T00:16:30.314Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 97b29f233a1da621b404356dc0d30c43e299120d
+  input_hash: ba102f983679c0e94a3a08bddff0e0e4ced11e7a
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md
     title: "microsoft/BCQuality: Change a transaction's dimension set reference, not a shared set's membership"
-    date: "2026-09-21"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -78,6 +78,8 @@ For already-posted G/L dimensions, use the supported dimension-correction workfl
 
 See sample: [`do-not-edit-shared-dimension-sets.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.good.al).
 
+To design a feature that carries its own data through this process, see [plan the dimension sources of a custom document](../feature-design/plan-the-dimension-sources-of-a-custom-document.md).
+
 ## Anti Pattern
 
 Follow a general-journal, financial-document, or Finance-ledger `Dimension Set ID` to a **persistent** `Dimension Set Entry` and modify, rename, or delete its dimension/value membership in order to change that one transaction. Inspect `IsTemporary` guards, aliases, and the fields written before reporting: the same operations on a temporary working copy are expected.
@@ -102,4 +104,4 @@ See sample: [`do-not-edit-shared-dimension-sets.bad.al`](https://github.com/micr
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

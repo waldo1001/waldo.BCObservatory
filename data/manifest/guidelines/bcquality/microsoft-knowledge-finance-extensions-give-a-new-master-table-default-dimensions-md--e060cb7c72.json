@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md",
   "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-09T00:12:45.088Z"
     },
     "fetched": {
-      "at": "2026-12-09T00:18:28.600Z",
-      "blob": "a3f43d147777a3ccf96ab775a22a2fa48f2e55f2",
-      "words": 362,
+      "at": "2026-12-17T00:15:50.893Z",
+      "blob": "14c5fc40dec363b837429e4eda3dcccb88ad173f",
+      "words": 381,
       "forms": 0
     },
     "published": {
-      "at": "2026-12-09T00:18:28.815Z",
+      "at": "2026-12-17T00:15:58.575Z",
       "path": "content/guidelines/microsoft/knowledge/finance-extensions/give-a-new-master-table-default-dimensions.md"
     }
   },
@@ -46,7 +46,7 @@
       "dimension-set-id"
     ],
     "ai_usage": null,
-    "words": 362,
+    "words": 381,
     "identifiers": [
       "OnAfterUpdateGlobalDimCode",
       "UpdateDefaultDim",
@@ -96,5 +96,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "a3f43d147777a3ccf96ab775a22a2fa48f2e55f2"
+  "output_hash": "14c5fc40dec363b837429e4eda3dcccb88ad173f"
 }

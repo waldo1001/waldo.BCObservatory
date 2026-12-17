@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "21833a4350ca1b0640f06d1ea7de440a46a1f4a5:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15384,
@@ -31,5 +31,7 @@
     ],
     "community_contribution": true,
     "title_key": "test disabled after bcapps v30 uptake power bi synchronizer tests 4 methods fail aggregator pending deployable count changed"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-17T02:16:20.434Z"
 }

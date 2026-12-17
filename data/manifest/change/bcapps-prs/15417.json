@@ -6,10 +6,18 @@
   "title": "[SOA] Allow the Sales Order Agent to update Application Area Setup",
   "url": "https://github.com/microsoft/BCApps/pull/15417",
   "published_at": "2026-12-16T10:30:56Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:17:00.485Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "13383979a9092cbce8b491d0486df4fb2cc65c62:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "soa allow the sales order agent to update application area setup"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d552a91128d07d59ae55a4922c21cf55f6af915771195305c698f7e6a27e1674"
 }

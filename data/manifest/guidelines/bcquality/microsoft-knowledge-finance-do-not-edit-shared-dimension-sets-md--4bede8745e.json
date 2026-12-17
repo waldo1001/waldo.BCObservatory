@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md",
   "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:28:00.544Z",
-      "blob": "97b29f233a1da621b404356dc0d30c43e299120d",
-      "words": 271,
+      "at": "2026-12-17T00:16:17.353Z",
+      "blob": "ba102f983679c0e94a3a08bddff0e0e4ced11e7a",
+      "words": 292,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:28:00.651Z",
+      "at": "2026-12-17T00:16:30.346Z",
       "path": "content/guidelines/microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md"
     }
   },
@@ -42,7 +42,7 @@
       "temporary"
     ],
     "ai_usage": null,
-    "words": 271,
+    "words": 292,
     "identifiers": [
       "GetDimensionSetID",
       "IsTemporary"
@@ -77,5 +77,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "97b29f233a1da621b404356dc0d30c43e299120d"
+  "output_hash": "ba102f983679c0e94a3a08bddff0e0e4ced11e7a"
 }

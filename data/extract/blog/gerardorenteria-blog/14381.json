@@ -14,7 +14,8 @@
     "Displays language status tooltips when hovering over highlighted entries"
   ],
   "systems": [
-    "development"
+    "development",
+    "administration"
   ],
   "topics": [
     "translation",
@@ -36,14 +37,6 @@
   ],
   "versions": [],
   "language": "en",
-  "trimmed_for_policy": 0,
-  "prompt_version": 1,
-  "llm": {
-    "model": "claude-haiku-4-5-20251001",
-    "cached": false,
-    "cost_usd": 0.011703,
-    "posts_in_call": 1
-  },
   "quotes": [
     {
       "text": "nothing prevents you from publishing an extension without a language for the markets that really need it",
@@ -53,5 +46,13 @@
       "text": "This extension validates that required language translation files are present, manages regional variations, and highlights incomplete translations as you work.",
       "why_it_matters": "Summarizes the three main capabilities that address translation file management throughout development"
     }
-  ]
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": true,
+    "cost_usd": null,
+    "posts_in_call": 1
+  }
 }
