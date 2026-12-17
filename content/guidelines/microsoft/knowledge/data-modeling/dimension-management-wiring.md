@@ -20,16 +20,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:54.208Z"
+  at: "2026-12-17T00:12:06.258Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d7eec38843bdb13ae395724b120b5f84843dde97
+  input_hash: de0d9d5bf751a9e0e1d11681ceb554e6203eeb20
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/dimension-management-wiring.md
     title: "microsoft/BCQuality: Wire dimension support through DimensionManagement, not ad hoc fields"
-    date: "2026-09-29"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -94,6 +94,8 @@ For a document table, when the field that attaches the document to a master reco
 
 See sample: [`dimension-management-wiring.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/dimension-management-wiring.good.al).
 
+For designing dimensions for a feature end to end, start from [plan the dimension sources of a custom document](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.md).
+
 ## Anti Pattern
 
 Adding a dimension-looking field with only a `TableRelation` to Dimension Value, and no call into `DimensionManagement` at all. The field accepts input but never becomes a real Default Dimension record, so it does not validate against blocked values and does not flow into postings.
@@ -111,4 +113,4 @@ See sample: [`dimension-management-wiring.bad.al`](https://github.com/microsoft/
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

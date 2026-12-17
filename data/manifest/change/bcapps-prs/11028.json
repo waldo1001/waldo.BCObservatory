@@ -6,7 +6,7 @@
   "title": "[Quality Management] Add public rule engine facade for automatic inspection creation",
   "url": "https://github.com/microsoft/BCApps/pull/11028",
   "published_at": "2026-12-15T17:05:37Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:25.344Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003124
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:26.214Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:26.226Z",
+      "path": "content/changes/bcapps/11028.md"
     }
   },
   "input_hash": "ef849aee135e34d2a7ec196693bf0faaae4cb1e5:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 11028,
@@ -40,7 +57,7 @@
     "community_contribution": true,
     "title_key": "quality management add public rule engine facade for automatic inspection creation"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/11028): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:21.744Z",
-  "output_hash": "6eddf30f65718dc288a2605e35df715e218e2f81997abf77273076b93a7e0c26"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "81a39b9574afe15552884b3eb62913b915965d6b8184174609c6e17e4a177b06"
 }

@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14711",
+  "number": 14711,
+  "title": "Changing ITs \"Close Income Statement Dim. ID\"",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "The Close/Open Balance Sheet report optimizes performance by iterating only relevant entries for the year being closed instead of all entries, using a dimension combination map.",
+  "key_points": [
+    "Replaces full iteration over all entries with iteration only on relevant year entries",
+    "Maintains a map of adhoc dimension IDs to Dimension Set IDs for caching",
+    "Improves performance for end-of-year closing operations in IT tenants",
+    "Preserves correctness of dimension combination tracking with new ID assignment strategy"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Instead of reiterating over all entries, only the relevant entries for the year to be closed.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003124,
+    "changes_in_call": 6
+  }
+}

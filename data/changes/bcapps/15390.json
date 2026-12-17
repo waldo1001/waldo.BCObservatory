@@ -1,0 +1,211 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15390,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15390",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T20:44:40Z",
+  "merge_commit_sha": "270a1b383f686e6cb21bcc91b3622636b0738e7b",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "[MAIN] TDS rounding mechanism -Required document-wise not line wise",
+  "body_hash": "6ce508ed57d5c3d87400b0d8187bb077aa59fc322285265082b08899bef3cd2d",
+  "fixes_issues": [],
+  "work_items": [
+    650944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/IN/INTDS/app/TDSBase/src/codeunit/TDSStatsManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INTDS/app/TDSBase/src/table/TDSEntry.Table.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/codeunit/TDSStatistics.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/pageextension/PostedPurchInvStatistics.PageExt.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/pageextension/PurchaseInvoiceStatistics.PageExt.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/pageextension/PurchaseOrderStatistics.PageExt.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/INTaxEngine/app/TaxEngine-PostingHandler/src/PostingManagement/codeunit/TaxPostingBufferMgmt.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/page/TaxInformationFactbox.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/INTaxEngine/app/TaxEngine-UseCaseBuilder/src/Statistics/Codeunit/TaxDocumentStatsMgmt.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 9,
+    "additions": 91,
+    "deletions": 0,
+    "al": 9
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/IN/INTDS/app/TDSBase/src/codeunit/TDSStatsManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/18695",
+        "type": "codeunit",
+        "id": 18695,
+        "name": "TDS Stats Management",
+        "app": "INTDS",
+        "cc": "in",
+        "page": "codeunit/18695-in"
+      },
+      {
+        "path": "src/Apps/IN/INTDS/app/TDSBase/src/table/TDSEntry.Table.al",
+        "status": "modified",
+        "key": "table/18689",
+        "type": "table",
+        "id": 18689,
+        "name": "TDS Entry",
+        "app": "INTDS",
+        "cc": "in",
+        "page": "table/18689-in"
+      },
+      {
+        "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/codeunit/TDSStatistics.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/18719",
+        "type": "codeunit",
+        "id": 18719,
+        "name": "TDS Statistics",
+        "app": "INTDS",
+        "cc": "in",
+        "page": "codeunit/18719-in"
+      },
+      {
+        "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/pageextension/PostedPurchInvStatistics.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/18716",
+        "type": "pageextension",
+        "id": 18716,
+        "name": "Posted Purch. Inv Statistics",
+        "app": "INTDS",
+        "cc": "in",
+        "page": "pageextension/18716-in"
+      },
+      {
+        "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/pageextension/PurchaseInvoiceStatistics.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/18717",
+        "type": "pageextension",
+        "id": 18717,
+        "name": "Purchase Invoice Statistics",
+        "app": "INTDS",
+        "cc": "in",
+        "page": "pageextension/18717-in"
+      },
+      {
+        "path": "src/Apps/IN/INTDS/app/TDSOnPurchase/src/pageextension/PurchaseOrderStatistics.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/18719",
+        "type": "pageextension",
+        "id": 18719,
+        "name": "Purchase Order Statistics",
+        "app": "INTDS",
+        "cc": "in",
+        "page": "pageextension/18719-in"
+      },
+      {
+        "path": "src/Apps/W1/INTaxEngine/app/TaxEngine-PostingHandler/src/PostingManagement/codeunit/TaxPostingBufferMgmt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20343",
+        "type": "codeunit",
+        "id": 20343,
+        "name": "Tax Posting Buffer Mgmt.",
+        "app": "INTaxEngine",
+        "cc": "w1",
+        "page": "codeunit/20343"
+      },
+      {
+        "path": "src/Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/page/TaxInformationFactbox.Page.al",
+        "status": "modified",
+        "key": "page/20240",
+        "type": "page",
+        "id": 20240,
+        "name": "Tax Information Factbox",
+        "app": "INTaxEngine",
+        "cc": "w1",
+        "page": "page/20240"
+      },
+      {
+        "path": "src/Apps/W1/INTaxEngine/app/TaxEngine-UseCaseBuilder/src/Statistics/Codeunit/TaxDocumentStatsMgmt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20301",
+        "type": "codeunit",
+        "id": 20301,
+        "name": "Tax Document Stats Mgmt.",
+        "app": "INTaxEngine",
+        "cc": "w1",
+        "page": "codeunit/20301"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance",
+    "purchasing"
+  ],
+  "apps": [
+    "INTDS",
+    "INTaxEngine"
+  ]
+}

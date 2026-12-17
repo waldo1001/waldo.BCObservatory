@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15206",
+  "number": 15206,
+  "title": "[Agent] Uptake platform consumption summaries and quota APIs",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Agent consumption tracking adopts the platform's V2 APIs for summaries and quotas, replacing temporary raw-log readers while preserving V1 fallback and existing public signatures.",
+  "key_points": [
+    "Uptakes platform V2 consumption summaries and quota APIs instead of raw-log readers",
+    "Uses Agent Utilities to calculate consumed Copilot credits with generation awareness",
+    "Moves Agent Task Consumption page to access-controlled virtual table with Credit Source",
+    "Skips quota percentage display when external quota is unavailable to avoid false warnings",
+    "Delegates row access enforcement to platform instead of building AL filters"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Uptake the platform's V2 consumption summaries and quota APIs, replacing the temporary raw-log readers.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003124,
+    "changes_in_call": 6
+  }
+}

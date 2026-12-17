@@ -2,12 +2,11 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/cloud-migration-prerequisites-gp.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-gp",
   "title": "Dynamics GP Migration Prerequisites for Business Central",
-  "blob": "c17d56bc335a8372d564a4d8d2d5c4778d90f71f",
-  "summary": "Prerequisites for migrating Dynamics GP on-premises environments to Business Central online, including destination tenant requirements, permission sets, migration apps, source environment specifications, SQL Server database requirements, and integration runtime setup.",
+  "blob": "e9706ed0f88b3f04aa3be3528b1a0e91e5c030af",
+  "summary": "Prerequisites for migrating Dynamics GP on-premises environments to Business Central online, including destination tenant requirements, permission sets, migration apps, and source system specifications.",
   "systems": [
     "administration",
-    "integration",
-    "platform"
+    "integration"
   ],
   "topics": [
     "cloud migration",
@@ -15,18 +14,18 @@
     "prerequisites",
     "permissions",
     "sql server",
-    "data migration",
-    "integration runtime"
+    "data migration"
   ],
   "objects": [],
   "features": [
-    "SUPER permission set",
+    "SUPER permission set requirement",
     "Intelligent Cloud Base app",
-    "Intelligent Cloud permission set",
-    "Cloud Migration Setup",
-    "self-hosted integration runtime",
-    "SQL Server authentication",
-    "data backup migration"
+    "Dynamics GP Intelligent Cloud app",
+    "Dynamics GP Intelligent Cloud US app",
+    "Dynamics GP History SmartLists app",
+    "Self-hosted integration runtime",
+    "SQL Server 2016 SP1 or later",
+    "Cloud Migration Setup assisted setup"
   ],
   "versions": [],
   "parts": 1,
@@ -35,7 +34,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003902,
+      "cost_usd": 0.004067,
       "pages_in_call": 1
     }
   ]

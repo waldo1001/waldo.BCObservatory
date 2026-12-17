@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14658",
+  "number": 14658,
+  "title": "Preserve purchase order VAT group in Get Order Lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Purchase Invoice 'Get Order Lines' now preserves the VAT product posting group from the purchase order line instead of defaulting to the item configuration, preventing silent loss of deliberate VAT overrides.",
+  "key_points": [
+    "VAT product posting group from purchase order line is preserved on new invoice lines",
+    "Validation occurs before unit cost copy, preventing VAT-inclusive cost rebasing",
+    "Improves transparency when order lines have intentional VAT group overrides",
+    "Existing matched order lines remain unchanged",
+    "Missing VAT setup is now properly rejected instead of silently defaulting"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "finance"
+  ],
+  "quote": "Purchase Invoice → Get Order Lines currently defaults a new invoice line's VAT Product Posting Group from the item, losing a deliberate override",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003351,
+    "changes_in_call": 6
+  }
+}

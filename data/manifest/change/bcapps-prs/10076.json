@@ -6,7 +6,7 @@
   "title": "Pass HideDialog to Report Distribution Management when sending electronic documents by e-mail",
   "url": "https://github.com/microsoft/BCApps/pull/10076",
   "published_at": "2026-12-15T17:01:23Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:25.345Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003124
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:26.431Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:26.440Z",
+      "path": "content/changes/bcapps/10076.md"
     }
   },
   "input_hash": "4731a6d14571154cd9865824e3934d53f1ba2d73:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 10076,
@@ -39,7 +56,7 @@
     "community_contribution": true,
     "title_key": "pass hidedialog to report distribution management when sending electronic documents by e mail"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/10076): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:38.577Z",
-  "output_hash": "49704ca2a3e16060ab605e04d3a9f5d38bacba62c1eaedd319651daff6c464bc"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "22d8f8604bc5706866bd6a26207649b08add5594eb356dbd934babe618858472"
 }

@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/12703",
+  "number": 12703,
+  "title": "Remove duplicate BE layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Duplicate Belgium layer files that were compiler-token equivalent to their W1 counterparts were removed to reduce maintenance overhead and prevent drift.",
+  "key_points": [
+    "Removed 2 redundant Belgium layer source files",
+    "Files were exact compiler-token equivalents to W1 sources",
+    "Materialized Belgium view inherits W1 sources after removal",
+    "Reduces maintenance burden and inconsistency risk",
+    "No behavior change; compilation result unchanged"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "platform",
+    "localization"
+  ],
+  "quote": "The BE layer contains country or region sources that are compiler-token equivalent to their W1 counterparts",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003351,
+    "changes_in_call": 6
+  }
+}

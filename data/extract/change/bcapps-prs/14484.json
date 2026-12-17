@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14484",
+  "number": 14484,
+  "title": "[Bug][E-Document] \"New from file\" fails with Import Process Version 2.0: \"No method to structure the received e-document has been provided\"",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "E-document import with version 2.0 now properly stores file format when importing from files, fixing failures in XRechnung, ZUGFeRD and PEPPOL BIS 3.0 DE formats, and correctly sets draft format for XRechnung services.",
+  "key_points": [
+    "Files imported via 'New from file' and 'Replace Source Document' now store format based on file extension",
+    "XRechnung document format now automatically sets corresponding draft format",
+    "Shared GetFileFormatFromFileName procedure used consistently across import paths",
+    "Format switching between XRechnung, ZUGFeRD and PEPPOL BIS 3.0 updates draft format",
+    "Manual draft format selection is preserved when already set"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003351,
+    "changes_in_call": 6
+  }
+}

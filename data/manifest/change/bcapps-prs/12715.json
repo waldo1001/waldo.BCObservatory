@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/12715",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Remove duplicate IT layer files",
+  "url": "https://github.com/microsoft/BCApps/pull/12715",
+  "published_at": "2026-12-16T16:47:08Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "028896c80180695f4f1d1523e6628a6d317fdd0f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12715,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "028896c80180695f4f1d1523e6628a6d317fdd0f",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "remove duplicate it layer files"
+  }
+}

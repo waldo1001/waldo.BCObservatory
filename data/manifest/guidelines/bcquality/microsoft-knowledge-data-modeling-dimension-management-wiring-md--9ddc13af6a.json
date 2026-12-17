@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Wire dimension support through DimensionManagement, not ad hoc fields",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/dimension-management-wiring.md",
-  "published_at": "2026-09-29T10:48:17.000Z",
+  "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,17 +13,17 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:27:54.140Z",
-      "blob": "d7eec38843bdb13ae395724b120b5f84843dde97",
-      "words": 548,
+      "at": "2026-12-17T00:12:06.217Z",
+      "blob": "de0d9d5bf751a9e0e1d11681ceb554e6203eeb20",
+      "words": 567,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:27:54.329Z",
+      "at": "2026-12-17T00:12:06.381Z",
       "path": "content/guidelines/microsoft/knowledge/data-modeling/dimension-management-wiring.md"
     }
   },
-  "input_hash": "d7eec38843bdb13ae395724b120b5f84843dde97",
+  "input_hash": "de0d9d5bf751a9e0e1d11681ceb554e6203eeb20",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -43,7 +43,7 @@
       "getdefaultdimid"
     ],
     "ai_usage": null,
-    "words": 548,
+    "words": 567,
     "identifiers": [
       "ValidateDimValueCode",
       "SaveDefaultDim",
@@ -87,5 +87,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d7eec38843bdb13ae395724b120b5f84843dde97"
+  "output_hash": "de0d9d5bf751a9e0e1d11681ceb554e6203eeb20"
 }

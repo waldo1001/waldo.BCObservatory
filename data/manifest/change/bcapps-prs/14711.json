@@ -6,7 +6,7 @@
   "title": "Changing ITs \"Close Income Statement Dim. ID\"",
   "url": "https://github.com/microsoft/BCApps/pull/14711",
   "published_at": "2026-12-15T16:44:07Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:25.347Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.003124
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:26.637Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:26.645Z",
+      "path": "content/changes/bcapps/14711.md"
     }
   },
   "input_hash": "f4f82818c2bafbb973b643250bc0d4128360a8cb:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14711,
@@ -37,7 +54,7 @@
     "community_contribution": false,
     "title_key": "changing its close income statement dim id"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/14711): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:40.430Z",
-  "output_hash": "f6a64e8760f4e5dfb7ccfee1694c6959d3504493b7bc733f4d35b798bdbab8a7"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "45c49ca85ec4e9403feafad173ab5279f5e6bdf1e819358fc9c29c79dd101d57"
 }

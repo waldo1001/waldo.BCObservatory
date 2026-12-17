@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Dynamics GP Migration Prerequisites for Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-gp",
-  "published_at": "2026-11-18T12:18:21.000Z",
+  "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,32 +13,32 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:18:24.860Z",
-      "blob": "c17d56bc335a8372d564a4d8d2d5c4778d90f71f",
-      "words": 498,
+      "at": "2026-12-17T00:12:06.591Z",
+      "blob": "e9706ed0f88b3f04aa3be3528b1a0e91e5c030af",
+      "words": 496,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-19T00:18:38.881Z",
+      "at": "2026-12-17T00:12:15.575Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.003902
+      "cost_usd": 0.004067
     },
     "summarized": {
-      "at": "2026-11-19T00:18:38.882Z",
+      "at": "2026-12-17T00:12:15.576Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:18:38.882Z",
+      "at": "2026-12-17T00:12:15.577Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:18:38.883Z",
+      "at": "2026-12-17T00:12:15.578Z",
       "page": false
     }
   },
-  "input_hash": "c17d56bc335a8372d564a4d8d2d5c4778d90f71f",
+  "input_hash": "e9706ed0f88b3f04aa3be3528b1a0e91e5c030af",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -50,11 +50,11 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 498,
+    "words": 496,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "071eaf56683649532807fedeb673076c5b383d5ec59a2fe0b050a44cd2e0afe3"
+  "output_hash": "1383fd1939fb84d06fa24ccfa986f1c9f1d945a4de0316f96256ea267721d0c2"
 }

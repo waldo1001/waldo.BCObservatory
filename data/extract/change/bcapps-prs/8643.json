@@ -1,0 +1,41 @@
+{
+  "item_id": "change/bcapps-prs/8643",
+  "number": 8643,
+  "title": "Fix Subcontracting feature flag handler ObsoleteReason",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "The Subcontracting feature flag handler's obsolete messages are clarified to explain it is a temporary migration guard pending cleanup of legacy conditional compilation blocks.",
+  "key_points": [
+    "Updates ObsoleteReason for the codeunit and IsSubcontractingEnabled procedure",
+    "Explains the codeunit is temporary and will be removed after legacy cleanup",
+    "Documentation-only change with no functional impact"
+  ],
+  "change_kind": "obsoletion",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [
+    {
+      "object": "Subc. Feature Flag Handler",
+      "member": null,
+      "replacement": null
+    },
+    {
+      "object": "Subc. Feature Flag Handler",
+      "member": "IsSubcontractingEnabled",
+      "replacement": null
+    }
+  ],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003124,
+    "changes_in_call": 6
+  }
+}

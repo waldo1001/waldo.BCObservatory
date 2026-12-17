@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15437",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Isolate electronic document formats in document sending tests",
+  "url": "https://github.com/microsoft/BCApps/pull/15437",
+  "published_at": "2026-12-16T18:04:46Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "7dbbecd13a6eb16ed374d47478e46833f893ef0f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15437,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7dbbecd13a6eb16ed374d47478e46833f893ef0f",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "isolate electronic document formats in document sending tests"
+  }
+}

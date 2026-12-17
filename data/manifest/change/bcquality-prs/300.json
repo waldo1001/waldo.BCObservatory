@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/300",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Complete the AL feature design maps and cross-domain links",
+  "url": "https://github.com/microsoft/BCQuality/pull/300",
+  "published_at": "2026-12-16T12:19:48Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "63d8cb1e909872e161bea39de2bd92a54fb92bd0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 300,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "63d8cb1e909872e161bea39de2bd92a54fb92bd0",
+    "author": "demiliani",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "complete the al feature design maps and cross domain links"
+  }
+}

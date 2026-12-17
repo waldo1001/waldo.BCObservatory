@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Extend Price Source Type and its matching document subset enum together, with the same ID",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/extend-price-source-type-must-sync-document-subset-enum.md",
-  "published_at": "2026-09-30T11:22:38.000Z",
+  "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,17 +13,17 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:27:36.733Z",
-      "blob": "02e628729807ed0cd9b3098d4d0e1c79de994b6c",
-      "words": 438,
+      "at": "2026-12-17T00:12:06.448Z",
+      "blob": "d3f5ebd2085d13f1c888a6eaf3ee79252cf2508c",
+      "words": 453,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:27:36.779Z",
+      "at": "2026-12-17T00:12:06.529Z",
       "path": "content/guidelines/microsoft/knowledge/data-modeling/extend-price-source-type-must-sync-document-subset-enum.md"
     }
   },
-  "input_hash": "02e628729807ed0cd9b3098d4d0e1c79de994b6c",
+  "input_hash": "d3f5ebd2085d13f1c888a6eaf3ee79252cf2508c",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -41,7 +41,7 @@
       "pricing"
     ],
     "ai_usage": null,
-    "words": 438,
+    "words": 453,
     "identifiers": [],
     "identifiers_rule": 2,
     "bcq": {
@@ -72,5 +72,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "02e628729807ed0cd9b3098d4d0e1c79de994b6c"
+  "output_hash": "d3f5ebd2085d13f1c888a6eaf3ee79252cf2508c"
 }

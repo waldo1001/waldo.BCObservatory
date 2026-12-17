@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:27:36.224Z"
+  at: "2026-12-17T00:12:05.954Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3654468a7531e0187919c6ecd5c9a02b44000a29
+  input_hash: 7278253390eca671a7f9925b92a26b37aaf90a4d
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/activate-new-price-calculation-handler-via-onfindsupportedsetup.md
     title: "microsoft/BCQuality: Activate a new Price Calculation Handler through OnFindSupportedSetup, not just by implementing it"
-    date: "2026-09-30"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    date: "2026-12-16"
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -125,6 +125,8 @@ Calculation Setup"` row; `FindSetup` resolves that before it ever checks
 
 See sample: [`activate-new-price-calculation-handler-via-onfindsupportedsetup.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/activate-new-price-calculation-handler-via-onfindsupportedsetup.good.al).
 
+For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+
 ## Anti Pattern
 
 Extending `Price Calculation Handler` and implementing the `Price
@@ -186,4 +188,4 @@ use the default implementation."
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

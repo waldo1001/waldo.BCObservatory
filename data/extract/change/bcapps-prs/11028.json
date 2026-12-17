@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/11028",
+  "number": 11028,
+  "title": "[Quality Management] Add public rule engine facade for automatic inspection creation",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Quality Management exposes public rule engine facade for automatic inspection creation through the generation rule engine without opening dialogs or raising errors.",
+  "key_points": [
+    "Adds two public procedures for creating inspections through the rule engine automatically",
+    "Accepts up to four record variants to match the app's automatic creation paths",
+    "Provides tracked-source overload for handling multiple tracking specification lines",
+    "Returns inspection headers and deduplicates results when multiple lines resolve to same inspection",
+    "Takes generation rule filter as parameter to prevent cross-trigger rule matching"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003124,
+    "changes_in_call": 6
+  }
+}

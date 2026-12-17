@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15300",
+  "number": 15300,
+  "title": "[Master]-Subscription Billing: Create Contract Invoice fails with \"document is linked to a contract\" when the vendor has IRS 1099 Vendor Setup (US)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed a failure in Subscription Billing's Create Contract Invoice that occurred when a vendor had IRS 1099 Vendor Setup configured.",
+  "key_points": [
+    "Resolves contract invoice creation failure with US IRS 1099 vendor setup",
+    "Minimal code change addressing the specific compatibility issue",
+    "Includes regression test coverage for the scenario",
+    "Affects vendors with 1099 vendor configuration in US localization"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003351,
+    "changes_in_call": 6
+  }
+}

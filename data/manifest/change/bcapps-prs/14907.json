@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14907",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Item Tracking] Address review feedback on tracking code change validation",
+  "url": "https://github.com/microsoft/BCApps/pull/14907",
+  "published_at": "2026-12-16T11:44:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "9bf373f0777fb1fa5ed158bcad582a66e9e8a470:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14907,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9bf373f0777fb1fa5ed158bcad582a66e9e8a470",
+    "author": "AleksandricMarko",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "item tracking address review feedback on tracking code change validation"
+  }
+}

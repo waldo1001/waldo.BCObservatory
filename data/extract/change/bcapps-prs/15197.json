@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/15197",
+  "number": 15197,
+  "title": "Expose subcontractor lookup event to extensions",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "The OnBeforeGetSubcontractor event in Subcontracting Management is converted from internal to integration, allowing extensions to customize vendor lookup.",
+  "key_points": [
+    "Changes OnBeforeGetSubcontractor from internal to integration event",
+    "Enables extensions to customize subcontractor retrieval and Subc. Location Code",
+    "Event signature and standard behavior remain unchanged when unhandled"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003124,
+    "changes_in_call": 6
+  }
+}

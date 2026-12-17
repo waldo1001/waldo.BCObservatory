@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15258",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Master]-[BCMVP #86] Field not copied to Finance Charge Memo in Finnish Localization",
+  "url": "https://github.com/microsoft/BCApps/pull/15258",
+  "published_at": "2026-12-16T12:45:08Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "bae3e65fa17b682b70f67b8c5b39b5f86310fcb5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15258,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "bae3e65fa17b682b70f67b8c5b39b5f86310fcb5",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "master bcmvp 86 field not copied to finance charge memo in finnish localization"
+  }
+}

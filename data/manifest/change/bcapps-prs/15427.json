@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15427",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Add Copilot Cowork to early access preview features",
+  "url": "https://github.com/microsoft/BCApps/pull/15427",
+  "published_at": "2026-12-16T18:04:27Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "5fbfd0f0b18127dd5ad125500ba8eb066aeb1923:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15427,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "5fbfd0f0b18127dd5ad125500ba8eb066aeb1923",
+    "author": "msft-sam",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "add copilot cowork to early access preview features"
+  }
+}

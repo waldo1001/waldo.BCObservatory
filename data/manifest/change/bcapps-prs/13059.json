@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/13059",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Bug]: [Subscription Billing] Create Billing Documents assigns the document no. to Usage Data Billing rows outside the billing line period",
+  "url": "https://github.com/microsoft/BCApps/pull/13059",
+  "published_at": "2026-12-16T16:38:59Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "fc83c9c328fb684661417a2d0a55f1171e4acf11:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13059,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fc83c9c328fb684661417a2d0a55f1171e4acf11",
+    "author": "miljance",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "bug subscription billing create billing documents assigns the document no to usage data billing rows outside the billing line period"
+  }
+}

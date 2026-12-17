@@ -6,7 +6,7 @@
   "title": "Fix Subcontracting feature flag handler ObsoleteReason",
   "url": "https://github.com/microsoft/BCApps/pull/8643",
   "published_at": "2026-12-15T16:15:25Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:25.348Z",
+      "prompt": "extract-change@1",
+      "kind": "obsoletion",
+      "behavior": false,
+      "cost_usd": 0.003124
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:26.924Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:26.939Z",
+      "path": "content/changes/bcapps/8643.md"
     }
   },
   "input_hash": "fc9a0dfc6d9f9d32adf14a3c1c9994590df83ac5:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 8643,
@@ -41,7 +58,7 @@
     "community_contribution": true,
     "title_key": "fix subcontracting feature flag handler obsoletereason"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/8643): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:44.465Z",
-  "output_hash": "f9761d3850aaaf79f58e9c4cbbd3d05ed60400c7413109af6eecaa6c2093d43b"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "613ca9477bbfc539de645cb8282c085ebe37c3152ba1c57f22450bed0fb9d4c5"
 }

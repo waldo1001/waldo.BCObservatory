@@ -3,9 +3,9 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Record.RecordId() Method",
+  "title": "Record.RecordId Method in AL | Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-recordid-method",
-  "published_at": "2026-10-07T12:07:15.000Z",
+  "published_at": "2026-12-16T11:45:21.000Z",
   "language": "en",
   "state": "fetched",
   "stages": {
@@ -13,25 +13,25 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-07T18:13:06.222Z",
-      "blob": "affa647f3227de088ea4f18fdad59dd55369f853",
-      "words": 246,
+      "at": "2026-12-17T00:11:57.661Z",
+      "blob": "da40beda8e755025081c99b3afbf54205353ee6f",
+      "words": 279,
       "forms": 0
     }
   },
-  "input_hash": "affa647f3227de088ea4f18fdad59dd55369f853",
+  "input_hash": "da40beda8e755025081c99b3afbf54205353ee6f",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/methods-auto/record/record-recordid-method.md",
-    "description": "Gets the RecordId of the record that is currently selected in the table.",
-    "ms_date": "2026-10-01",
+    "description": "Get a record's RecordId in AL and format it with a localized table caption or a fully qualified table name that includes the AL namespace.",
+    "ms_date": "2026-12-16",
     "ms_topic": "reference",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 246,
+    "ai_usage": "ai-assisted",
+    "words": 279,
     "identifiers": [
       "RecordId",
       "MyRecord",
@@ -41,5 +41,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "affa647f3227de088ea4f18fdad59dd55369f853"
+  "output_hash": "da40beda8e755025081c99b3afbf54205353ee6f"
 }

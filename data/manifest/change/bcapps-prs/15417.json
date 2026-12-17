@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15417",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Allow the Sales Order Agent to update Application Area Setup",
+  "url": "https://github.com/microsoft/BCApps/pull/15417",
+  "published_at": "2026-12-16T10:30:56Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "13383979a9092cbce8b491d0486df4fb2cc65c62:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15417,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "13383979a9092cbce8b491d0486df4fb2cc65c62",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa allow the sales order agent to update application area setup"
+  }
+}

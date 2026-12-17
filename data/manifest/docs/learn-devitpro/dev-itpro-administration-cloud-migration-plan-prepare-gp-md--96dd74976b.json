@@ -5,17 +5,17 @@
   "tier": "official",
   "title": "Plan Dynamics GP Cloud Migration to Business Central",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-gp",
-  "published_at": "2026-11-18T12:18:21.000Z",
+  "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
-  "state": "published",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:18:11.502Z",
-      "blob": "0a313025ab868ca7584098a0fb0e84a643ebbad4",
-      "words": 639,
+      "at": "2026-12-17T00:12:06.249Z",
+      "blob": "3efc5b24f5862306e96fb88652d9113592cac75f",
+      "words": 786,
       "forms": 0
     },
     "extracted": {
@@ -38,23 +38,23 @@
       "page": false
     }
   },
-  "input_hash": "0a313025ab868ca7584098a0fb0e84a643ebbad4",
+  "input_hash": "3efc5b24f5862306e96fb88652d9113592cac75f",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
     "description": "Plan your Dynamics GP migration to Business Central online, select company data, test replication, and schedule the final backup, upgrade, and validation.",
-    "ms_date": "2026-11-17",
+    "ms_date": "2026-12-15",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 639,
+    "words": 786,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "ce056e8d73b5953b8d728330fbc9814f269b335842cfe4c41882ce368b376f89"
+  "output_hash": "3efc5b24f5862306e96fb88652d9113592cac75f"
 }

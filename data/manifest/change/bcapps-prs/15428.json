@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15428",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Manufacturing] Quantity field is now available in Production BOM lines ",
+  "url": "https://github.com/microsoft/BCApps/pull/15428",
+  "published_at": "2026-12-16T18:04:46Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "40fa2fb94adac4cc00f1f8df43c34d4622539fc1:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15428,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "40fa2fb94adac4cc00f1f8df43c34d4622539fc1",
+    "author": "6CRIPT",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "manufacturing quantity field is now available in production bom lines"
+  }
+}

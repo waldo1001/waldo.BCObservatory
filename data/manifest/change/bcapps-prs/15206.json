@@ -1,0 +1,63 @@
+{
+  "id": "change/bcapps-prs/15206",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Agent] Uptake platform consumption summaries and quota APIs",
+  "url": "https://github.com/microsoft/BCApps/pull/15206",
+  "published_at": "2026-12-16T20:15:24Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:12:07.394Z",
+      "change_class": "code",
+      "files": 7,
+      "al": 5,
+      "objects": 4,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:25.323Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": true,
+      "cost_usd": 0.003124
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:25.597Z",
+      "objects": 4,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:25.716Z",
+      "path": "content/changes/bcapps/15206.md"
+    }
+  },
+  "input_hash": "b9556fa7e78e958958248cd28d04fe4393b60813:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15206,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "b9556fa7e78e958958248cd28d04fe4393b60813",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "AL: System Application",
+      "AL: Tools",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "agent uptake platform consumption summaries and quota apis"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7b854b857fe690a3434d54edc05f8e59031542fd92042308b075c841a7b0413c"
+}

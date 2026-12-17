@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14666",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Sales Order Agent] Verify requested units before creating quotes",
+  "url": "https://github.com/microsoft/BCApps/pull/14666",
+  "published_at": "2026-12-16T16:47:08Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "25c490ead26fae3574cc649914b4fca091af2be4:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14666,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "25c490ead26fae3574cc649914b4fca091af2be4",
+    "author": "AleksandricMarko",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "sales order agent verify requested units before creating quotes"
+  }
+}

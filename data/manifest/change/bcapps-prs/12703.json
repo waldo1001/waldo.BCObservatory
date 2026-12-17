@@ -6,7 +6,7 @@
   "title": "Remove duplicate BE layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12703",
   "published_at": "2026-12-15T19:52:28Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 0,
       "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:26.950Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003351
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:27.710Z",
+      "objects": 0,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:27.720Z",
+      "path": "content/changes/bcapps/12703.md"
     }
   },
   "input_hash": "42f06ad5802bdee70bf045357b78c84dae2eee2a:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12703,
@@ -39,7 +56,7 @@
     "community_contribution": true,
     "title_key": "remove duplicate be layer files"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12703): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:53.892Z",
-  "output_hash": "4abf5cce7182ae2c92fb475a5296ffba3a375a6ec24c796e2566eaa50dedf9df"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "be6625049ebee2662254a87591bcf3cff4e95077427f2b9695af924c51c8f1e3"
 }

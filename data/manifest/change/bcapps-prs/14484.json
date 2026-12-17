@@ -6,7 +6,7 @@
   "title": "[Bug][E-Document] \"New from file\" fails with Import Process Version 2.0: \"No method to structure the received e-document has been provided\"",
   "url": "https://github.com/microsoft/BCApps/pull/14484",
   "published_at": "2026-12-15T20:22:24Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 6,
       "objects": 6,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:26.949Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003351
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:27.469Z",
+      "objects": 6,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:27.478Z",
+      "path": "content/changes/bcapps/14484.md"
     }
   },
   "input_hash": "4229e3854541ccbe3705f38377845a6c193579ee:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14484,
@@ -40,7 +57,7 @@
     "community_contribution": true,
     "title_key": "bug e document new from file fails with import process version 2 0 no method to structure the received e document has been provided"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/14484): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:15:16.743Z",
-  "output_hash": "686dcc928d7687ed9679d52637cf30f30a431aa08c6d25896d83742f28e5c30b"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2ce357a5bd73e1488bcc7f59aa12d867fab1d10b423759c4928624a063292d3f"
 }

@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/15390",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MAIN] TDS rounding mechanism -Required document-wise not line wise",
+  "url": "https://github.com/microsoft/BCApps/pull/15390",
+  "published_at": "2026-12-16T20:44:40Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:12:06.896Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 9,
+      "objects": 9,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:26.948Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003351
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:27.187Z",
+      "objects": 9,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:27.202Z",
+      "path": "content/changes/bcapps/15390.md"
+    }
+  },
+  "input_hash": "270a1b383f686e6cb21bcc91b3622636b0738e7b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15390,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "270a1b383f686e6cb21bcc91b3622636b0738e7b",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "tds rounding mechanism required document wise not line wise"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5a20231be818ba0245c8aa2716e23eb601d60d805329a6c4e1d825bc79a202c7"
+}

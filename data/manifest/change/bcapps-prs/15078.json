@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15078",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "feedback Saf-T for No collected and merge to the main branch",
+  "url": "https://github.com/microsoft/BCApps/pull/15078",
+  "published_at": "2026-12-16T19:47:27Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "7d06fc3b62662f1d005324391aafb653242dc73a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15078,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7d06fc3b62662f1d005324391aafb653242dc73a",
+    "author": "AndersLarsenMicrosoft",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "feedback saf t for no collected and merge to the main branch"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/15384",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main]-Test disabled after BCApps v30 uptake: Power BI Synchronizer Tests (4 methods) fail (aggregator pending/deployable count changed)",
+  "url": "https://github.com/microsoft/BCApps/pull/15384",
+  "published_at": "2026-12-16T13:29:23Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-17T00:11:31.754Z"
+    }
+  },
+  "input_hash": "21833a4350ca1b0640f06d1ea7de440a46a1f4a5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15384,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "21833a4350ca1b0640f06d1ea7de440a46a1f4a5",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Ownership: Manual",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "test disabled after bcapps v30 uptake power bi synchronizer tests 4 methods fail aggregator pending deployable count changed"
+  }
+}

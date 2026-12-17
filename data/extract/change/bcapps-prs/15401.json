@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15401",
+  "number": 15401,
+  "title": "[Bank. Acc. Reconciliation with Copilot] Support GPT-6 chat in the model switch and make it the default",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Bank Account Reconciliation with Copilot now supports GPT-6 chat model and uses it as the default fallback instead of GPT-4.1, with options to override via Key Vault secret.",
+  "key_points": [
+    "Adds GPT-6 chat preview and latest deployments to model switch options",
+    "GPT-6 chat latest becomes the new default fallback, replacing GPT-4.1 latest",
+    "Allows override through BankRecWithAIModelSwitch Key Vault secret",
+    "GPT-6 chat shows improved accuracy in entry matching and G/L account matching",
+    "Aligns with platform migration from GPT-5.6 Ceres to GPT-6 chat"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "This PR adds GPT-6 chat to that switch and makes GPT-6 chat latest the fallback, replacing GPT-4.1 latest",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003351,
+    "changes_in_call": 6
+  }
+}

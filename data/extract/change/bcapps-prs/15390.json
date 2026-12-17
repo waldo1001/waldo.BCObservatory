@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15390",
+  "number": 15390,
+  "title": "[MAIN] TDS rounding mechanism -Required document-wise not line wise",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "purchasing"
+  ],
+  "summary": "Integration events were added to India TDS and Tax Engine to enable document-level TDS rounding logic, allowing partners to implement consistent rounding through separate extensions without affecting standard calculations.",
+  "key_points": [
+    "Adds integration events to TDS and Tax Engine codeunits for document-level rounding",
+    "Enables partners to implement document-wise rounding through separate extensions",
+    "Standard calculation and posting logic remains unchanged",
+    "Without subscribers, behavior stays the same as before",
+    "Ensures component amounts, Total TDS, and posting amounts remain consistent"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "The required integration events have been added to India TDS and Tax Engine",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003351,
+    "changes_in_call": 6
+  }
+}

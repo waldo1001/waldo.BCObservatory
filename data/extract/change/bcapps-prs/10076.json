@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/10076",
+  "number": 10076,
+  "title": "Pass HideDialog to Report Distribution Management when sending electronic documents by e-mail",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "Document Sending Profile now properly initializes the HideDialog state for Report Distribution Management when sending electronic documents by e-mail, suppressing the Email Editor dialog.",
+  "key_points": [
+    "Initializes HideDialog state before calling SendXmlEmailAttachment",
+    "Applies fix to both customer and vendor e-mail sending paths",
+    "Prevents Email Editor dialog from showing when user selected default settings",
+    "Adds regression tests to DocumentSendingPostTests"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Call InitializeFrom(not ShowDialog) before SendXmlEmailAttachment in both the customer and vendor e-mail paths.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003124,
+    "changes_in_call": 6
+  }
+}

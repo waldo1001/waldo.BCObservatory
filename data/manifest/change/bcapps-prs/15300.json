@@ -6,7 +6,7 @@
   "title": "[Master]-Subscription Billing: Create Contract Invoice fails with \"document is linked to a contract\" when the vendor has IRS 1099 Vendor Setup (US)",
   "url": "https://github.com/microsoft/BCApps/pull/15300",
   "published_at": "2026-12-15T19:16:00Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:26.952Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003351
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:34.739Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:34.746Z",
+      "path": "content/changes/bcapps/15300.md"
     }
   },
   "input_hash": "881422193d78d7ac237d21c4008b2438e6fc016c:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15300,
@@ -38,7 +55,7 @@
     "community_contribution": false,
     "title_key": "master subscription billing create contract invoice fails with document is linked to a contract when the vendor has irs 1099 vendor setup us"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/15300): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:16:26.846Z",
-  "output_hash": "a75e90760466b7f524aab131c6573549df2c992f64c249562b055a372ca02a0e"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5baa086561cc116af20546de10df4236891948f633d656901008fec92002d565"
 }

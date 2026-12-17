@@ -6,7 +6,7 @@
   "title": "Expose subcontractor lookup event to extensions",
   "url": "https://github.com/microsoft/BCApps/pull/15197",
   "published_at": "2026-12-15T17:39:00Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:12:25.324Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003124
+    },
+    "linked": {
+      "at": "2026-12-17T00:12:25.935Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:12:25.943Z",
+      "path": "content/changes/bcapps/15197.md"
     }
   },
   "input_hash": "e3b9fc8fa0a352f5f0df137259610065d4cf4637:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15197,
@@ -40,7 +57,7 @@
     "community_contribution": true,
     "title_key": "expose subcontractor lookup event to extensions"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/15197): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:21.077Z",
-  "output_hash": "13e40a6938d5c01177eb6d861720863b70423bf79db1e68bc58baf68933e8cf2"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4c977e2558a95e65148bb65b3b6fbdb0b7330dc70db89db76b944ae90d9c6416"
 }
