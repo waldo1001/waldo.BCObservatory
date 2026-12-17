@@ -1,0 +1,120 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14740,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14740",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T00:22:15Z",
+  "merge_commit_sha": "945d0d88ad34149e0f40f983146d704b916483bb",
+  "author": "neeleshsinghal",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[master]VAT-VIES Declaration XML summary report includes different UID numbers from different countries not well consolidated in the Austrian version.",
+  "body_hash": "ca60afb66edd86964af731f97ee8804f655894aa3b658740ac031575d9bc9ab4",
+  "fixes_issues": [],
+  "work_items": [
+    661414
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/CH/BaseApp/Local/Finance/VAT/VATVIESDeclarationXML.Report.al",
+      "status": "modified",
+      "additions": 64,
+      "deletions": 28,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/Tests/Local/VATViesDeclarationXML.Codeunit.al",
+      "status": "modified",
+      "additions": 140,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/DACH/BaseApp/Local/Finance/VAT/VATVIESDeclarationXML.Report.al",
+      "status": "modified",
+      "additions": 64,
+      "deletions": 28,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DACH/Tests/Local/VATViesDeclarationXML.Codeunit.al",
+      "status": "modified",
+      "additions": 140,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/DE/BaseApp/Local/Finance/VAT/VATVIESDeclarationXML.Report.al",
+      "status": "modified",
+      "additions": 64,
+      "deletions": 28,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DE/Tests/Local/VATViesDeclarationXML.Codeunit.al",
+      "status": "modified",
+      "additions": 140,
+      "deletions": 2,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 612,
+    "deletions": 90,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/CH/BaseApp/Local/Finance/VAT/VATVIESDeclarationXML.Report.al",
+        "status": "modified",
+        "key": "report/11108",
+        "type": "report",
+        "id": 11108,
+        "name": "VAT - VIES Declaration XML",
+        "app": "Base Application",
+        "cc": "ch",
+        "page": "report/11108-ch"
+      },
+      {
+        "path": "src/Layers/DACH/BaseApp/Local/Finance/VAT/VATVIESDeclarationXML.Report.al",
+        "status": "modified",
+        "key": "report/11108",
+        "type": "report",
+        "id": 11108,
+        "name": "VAT - VIES Declaration XML",
+        "app": "Base Application",
+        "cc": "at",
+        "page": "report/11108-at"
+      },
+      {
+        "path": "src/Layers/DE/BaseApp/Local/Finance/VAT/VATVIESDeclarationXML.Report.al",
+        "status": "modified",
+        "key": "report/11108",
+        "type": "report",
+        "id": 11108,
+        "name": "VAT - VIES Declaration XML",
+        "app": "Base Application",
+        "cc": "de",
+        "page": "report/11108-de"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

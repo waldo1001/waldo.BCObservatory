@@ -6,14 +6,22 @@
   "title": "E-Documents: Keep draft net prices when the vendor uses prices including VAT",
   "url": "https://github.com/microsoft/BCApps/pull/14852",
   "published_at": "2026-12-15T17:40:42Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:17:10.619Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
     }
   },
   "input_hash": "0ff7b8d2b7e38397c96f21d4d5ce0d05e23ffcdf:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14852,
@@ -31,6 +39,7 @@
     "community_contribution": false,
     "title_key": "e documents keep draft net prices when the vendor uses prices including vat"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-16T02:18:58.591Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f585dd291925800e1d6ec820f2c456bc7f725c213bfe150d9a9b69c46da3d963"
 }

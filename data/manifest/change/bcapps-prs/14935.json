@@ -6,14 +6,22 @@
   "title": "Fix customer statement email body layout fallback",
   "url": "https://github.com/microsoft/BCApps/pull/14935",
   "published_at": "2026-12-15T18:12:17Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:17:09.930Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "3abe8a40a2194ab6ace881146fe5ec404a8989d0:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 14935,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "fix customer statement email body layout fallback"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-16T02:18:29.834Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "08a0d9f9319da93c633b792cf5ece03cb45a913c1ae05d70b0182a7c8c4df8d2"
 }
