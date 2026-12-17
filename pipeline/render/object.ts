@@ -434,7 +434,7 @@ export function renderTestObjectPage(o: AlObject, info: TestInfo, pageKey: strin
   if (o.triggers.length) lines.push("## Triggers", "", o.triggers.join(", "), "");
   lines.push("## Across versions", "", `- Present in: ${versionRanges(info.versions)}`, `- Changed (declaration) in: ${info.changed.length ? versionRanges(info.changed) : "none"}`, "");
   lines.push("Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).", "");
-  lines.push("## Ask your agent", "", `Test pages hold structure and links to the lines on GitHub; the bodies are on GitHub, never here (D10). Open the line link for the source of a test or a library helper. The call graph of bc-code-atlas covers the product code, not these test apps.`, "");
+  lines.push("## Ask your agent", "", `Test pages hold structure and links to the lines on GitHub; the bodies are on GitHub, never here (D10). Open the line link for the source of a test or a library helper.`, "");
   return `---\n${toYaml(fm, { lineWidth: 0, version: "1.1" })}---\n\n${lines.join("\n").replace(/\n{3,}/g, "\n\n").trim()}\n`;
 }
 
