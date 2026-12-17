@@ -115,6 +115,7 @@ export function buildGraph(contentDir: string, _siteBase = "", related: Record<s
     let fm: Record<string, any>;
     try { fm = matter(readText(f)).data; } catch { continue; }
     if (!fm.id || !fm.type) continue;
+    if (fm.test_role) continue; // Microsoft's test objects (D134) are not in the galaxy
     pages.push({ id: fm.id, fm, path: relative(contentDir, f).replace(/\.md$/, "") });
   }
   pages.sort((a, b) => a.id.localeCompare(b.id));

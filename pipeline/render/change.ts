@@ -87,7 +87,7 @@ export function renderChangePage(item: ManifestItem, rec: ChangeRecord, x: Chang
   lines.push("");
   if (objects.length || rec.join.unjoined.length) {
     lines.push("## AL objects touched", "");
-    for (const o of objects) lines.push(`- ${hasPage(o.page) ? `[${cell(objectTitle(o))}](../../objects/${o.page}.md)` : cell(objectTitle(o))}${o.app ? `, ${o.app}` : ""}${o.cc !== "w1" ? ` (${o.cc.toUpperCase()} layer)` : ""}: ${o.status}`);
+    for (const o of objects) lines.push(`- ${hasPage(o.page) ? `[${cell(objectTitle(o))}](../../objects/${o.page}.md)` : cell(objectTitle(o))}${o.app ? `, ${o.app}` : ""}${o.cc !== "w1" && o.cc !== "tests" ? ` (${o.cc.toUpperCase()} layer)` : ""}: ${o.status}`);
     // an added file waits for tonight's snapshot; a modified one is in an app the snapshot does not cover
     for (const u of rec.join.unjoined) lines.push(`- ${ruleOf(u.path) ? `[\`${cell(u.path)}\`](../../guidelines/${encodeURI(u.path)})` : `\`${cell(u.path)}\``}: ${u.status}${u.reason === "not-in-snapshot" ? `, not in the BC${rec.join.major ?? "?"} snapshot${u.status === "added" ? " yet" : ""}` : ""}`);
     lines.push("");

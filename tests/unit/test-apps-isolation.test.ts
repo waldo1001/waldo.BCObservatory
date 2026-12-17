@@ -1,8 +1,8 @@
 /**
  * D134, phase 1: a `data/code/<major>/tests/` snapshot is not a country. Every reader that lists the folders under
  * data/code/<major>/ must skip it, or the next derive writes a "tests" country diff, a localization page and a
- * `tests` country in the docs join. Page and index support for test objects is phase 2; until then the tests snapshot
- * changes no page, index, diff or localization.
+ * `tests` country in the docs join. A test object's own pages and index rows are tests/unit/test-apps-pages.test.ts;
+ * here: the tests snapshot changes no product page, diff or localization.
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -45,14 +45,17 @@ test("a tests snapshot is not a country: no country diff, no matrix, no localiza
   assert.ok(!existsSync(join(w.contentDir, "localizations/tests.md")));
 });
 
-test("phase 1: with or without a tests snapshot the derived data, pages and file index are byte-identical", async () => {
+test("with or without a tests snapshot the derived data, the product pages and the product file index are byte-identical", async () => {
   const [a, b] = [await world(false), await world(true)];
   refreshCodeDerived(a.dataDir, ["28", "29"]); refreshCodeDerived(b.dataDir, ["28", "29"]);
   renderCodePages(a.dataDir, a.contentDir, new Date("2026-12-17T00:00:00Z")); renderCodePages(b.dataDir, b.contentDir, new Date("2026-12-17T00:00:00Z"));
   const derived = (d: string) => tree(join(d, "code")).filter((f) => !f.includes("/tests/") && !f.startsWith("/29/tests"));
   assert.deepEqual(derived(b.dataDir), derived(a.dataDir), "same derived files");
-  assert.deepEqual(tree(b.contentDir), tree(a.contentDir), "same pages");
-  assert.deepEqual(buildFileIndex(b.dataDir, "29")!.files, buildFileIndex(a.dataDir, "29")!.files, "no test file in the PR join index yet (phase 2)");
+  const testPages = ["/objects/codeunit/132940.md", "/objects/page/132999.md"];
+  assert.deepEqual(tree(b.contentDir).filter((f) => !testPages.includes(f)), tree(a.contentDir), "same product pages; the two test pages are the only addition");
+  assert.deepEqual(tree(b.contentDir).filter((f) => testPages.includes(f)), testPages);
+  const fileIndex = (w: { dataDir: string }) => Object.fromEntries(Object.entries(buildFileIndex(w.dataDir, "29")!.files).filter(([, e]) => e.cc !== "tests"));
+  assert.deepEqual(fileIndex(b), fileIndex(a), "the product part of the PR join index is the same; test files are entries of their own (cc tests)");
   assert.deepEqual(readJson<any>(join(b.dataDir, "code/deprecations/29.json")), readJson<any>(join(a.dataDir, "code/deprecations/29.json")));
 });
 

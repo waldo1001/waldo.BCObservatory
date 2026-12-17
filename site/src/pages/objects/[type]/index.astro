@@ -1,8 +1,9 @@
 ---
 import { getCollection } from "astro:content";
+import { productObjects } from "../../../lib/test-pages";
 import List from "../../../layouts/List.astro";
 export async function getStaticPaths() {
-  const all = await getCollection("objects");
+  const all = productObjects(await getCollection("objects")); // the lists hold product objects; test objects are found by search (D134)
   const types = [...new Set(all.map((e) => e.data.object_type as string))];
   return types.map((type) => ({ params: { type }, props: { rows: all.filter((e) => e.data.object_type === type).sort((a, b) => (a.data.object_id ?? 0) - (b.data.object_id ?? 0) || a.data.name.localeCompare(b.data.name)) } }));
 }

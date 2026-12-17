@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
+import { countEntries } from "../lib/test-pages";
 import { latestRun } from "../lib/state";
 import { contentSections, type SectionId } from "../../../pipeline/lib/sections";
 
@@ -21,7 +22,7 @@ const SAYS: Partial<Record<SectionId, (n: number, site: string) => string>> = {
 
 export const GET: APIRoute = async () => {
   const run = latestRun();
-  const counts = Object.fromEntries(await Promise.all(contentSections().map(async (s) => [s.id, (await getCollection(s.id as any)).length]))) as Record<string, number>;
+  const counts = Object.fromEntries(await Promise.all(contentSections().map(async (s) => [s.id, countEntries(await getCollection(s.id as any))]))) as Record<string, number>;
   const site = `${import.meta.env.SITE}${import.meta.env.BASE_URL}`;
   const text = [
     "# BC Observatory",

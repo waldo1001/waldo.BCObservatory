@@ -153,6 +153,10 @@
         "actions": {
           "type": "integer",
           "description": "pages and page extensions extracted at extractor 4 on (D65): actions, listed under Actions"
+        },
+        "tests": {
+          "type": "integer",
+          "description": "test objects (D134): procedures carrying [Test]"
         }
       }
     },
@@ -170,6 +174,10 @@
         "implements": { "type": "integer", "description": "interfaces this object implements" },
         "implemented_by": { "type": "integer", "description": "on an interface: objects that implement it" }
       }
+    },
+    "test_role": {
+      "enum": ["test", "runner", "library", "support"],
+      "description": "D134: what an object of Microsoft's test apps is. test = codeunit Subtype Test, runner = TestRunner, library = a codeunit of a test-library app or named Library..., support = anything else in a test app. Absent on product objects."
     },
     "country": {
       "type": "string",

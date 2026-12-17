@@ -45,6 +45,7 @@ const g = fm.generated ?? {};
       {chip && <a href={chip.href}>{chip.label}</a>}
       <Badges tier={fm.tier} review={fm.review?.state} status={fm.type === "feature" ? fm.status : null} />
       {fm.obsolete?.state && <span class="badge obsolete">obsolete - {String(fm.obsolete.state).toLowerCase()}</span>}
+      {fm.test_role && <span class="badge">Test code</span>}
     </div>
     <h1 class={long ? "long" : undefined}>{fm.title}</h1>
     {ns && <p class="ns">{ns}</p>}
@@ -63,7 +64,8 @@ const g = fm.generated ?? {};
       <div class="main"><slot /></div>
       <aside class="side" aria-label="About this page">
         <slot name="side" />
-        <PageGalaxy id={String(fm.id)} system={system} connections={connections}><slot name="locator" /></PageGalaxy>
+        {/* a Microsoft test object (D134) is not in the galaxy: no neighbourhood, no connections */}
+        {!fm.test_role && <PageGalaxy id={String(fm.id)} system={system} connections={connections}><slot name="locator" /></PageGalaxy>}
         <Related id={String(fm.id)} />
         <details class="prov">
           <summary>Provenance</summary>
